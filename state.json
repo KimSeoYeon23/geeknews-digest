@@ -1,0 +1,235 @@
+{
+ "items": {
+  "https://news.hada.io/topic?id=38178": {
+   "id": "https://news.hada.io/topic?id=38178",
+   "title": "Show GN: HimitsuObfuscator - LLVM 17 기반의 GPL 제약 없는 화이트리스트 방식 C/C++ 난독화 도구",
+   "link": "https://news.hada.io/topic?id=38178",
+   "published": "2026-12-01T13:23:42+09:00",
+   "summary": [],
+   "cat": "security",
+   "sent": true
+  },
+  "https://news.hada.io/topic?id=38174": {
+   "id": "https://news.hada.io/topic?id=38174",
+   "title": "정수 격자와 모듈 격자를 위한 은하급 준다항 시간 Quantum Algorithms [pdf]",
+   "link": "https://news.hada.io/topic?id=38174",
+   "published": "2026-12-01T11:36:49+09:00",
+   "summary": [],
+   "cat": null,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38173": {
+   "id": "https://news.hada.io/topic?id=38173",
+   "title": "Best Buy, 오프라인 매장에서 실물 미디어 판매 공식 재개",
+   "link": "https://news.hada.io/topic?id=38173",
+   "published": "2026-12-01T11:33:49+09:00",
+   "summary": [
+    "Best Buy가 2024년 초 DVD와 Blu-ray 판매를 중단한 뒤, 수집가 수요에 힘입어 대부분의 매장에서 4K UHD 신작 영화 판매를 재개함",
+    "판매 재개는 11월 17일 The Odyssey 4K UHD 디스크 입고로 시작됐으며, CEO Jason Bonfig가 실적 발표에서 이를 확인함"
+   ],
+   "cat": null,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38172": {
+   "id": "https://news.hada.io/topic?id=38172",
+   "title": "The Last Boring Slide - 스스로 고쳐 쓰는 AI 발표 자료",
+   "link": "https://news.hada.io/topic?id=38172",
+   "published": "2026-12-01T11:20:02+09:00",
+   "summary": [
+    "평범한 슬라이드로 시작해, 화면 속 커서가 ‘이 슬라이드는 별로다’ 라고 쓰고 디자인을 고치기 시작하는 인터랙티브 3D 발표 자료",
+    "AI가 다음 세대 AI를 만드는 데 기여하면 개발 속도가 얼마나 빨라질 수 있는지를 점점 커지는 도미노와 날짜마다 크기가 달라지는 2027년 달력으로 보여줌"
+   ],
+   "cat": "ai",
+   "sent": true
+  },
+  "https://news.hada.io/topic?id=38171": {
+   "id": "https://news.hada.io/topic?id=38171",
+   "title": "Show GN: SUNO 가사 다운로더 - Suno 곡 가사를 SRT·LRC 자막으로 한 번에 저장하는 크롬 확장",
+   "link": "https://news.hada.io/topic?id=38171",
+   "published": "2026-12-01T11:17:57+09:00",
+   "summary": [
+    "Suno 곡 커버 위에 LRC · SRT · TXT 버튼이 생기고, 누르면 싱크된 가사 파일이 저장됩니다.",
+    "플레이리스트에서는 가사가 있는 곡만 ZIP 하나로 모아 줍니다."
+   ],
+   "cat": null,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38170": {
+   "id": "https://news.hada.io/topic?id=38170",
+   "title": "Show GN: 데이북스 - 읽은 날 달력에 스탬프를 찍는 독서 습관 앱",
+   "link": "https://news.hada.io/topic?id=38170",
+   "published": "2026-12-01T11:15:56+09:00",
+   "summary": [
+    "책을 읽은 날 달력에 스탬프를 찍습니다. 몇 쪽까지 읽었는지는 10초면 적어요.",
+    "연속으로 읽은 날, 최고 기록, 하루하루 칸이 채워지는 독서 잔디를 보여 줍니다."
+   ],
+   "cat": null,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38169": {
+   "id": "https://news.hada.io/topic?id=38169",
+   "title": "2027년 AI 엔지니어가 되는 가장 빠른 방법 - 전 Codex 개발자의 조언 [영상]",
+   "link": "https://news.hada.io/topic?id=38169",
+   "published": "2026-12-01T11:10:01+09:00",
+   "summary": [
+    "응용 AI 엔지니어 채용에서는 실제 사용자 문제를 풀고, 서비스 규모에 맞게 시스템을 설계하는 능력을 중요하게 봄. 기존 소프트웨어 개발 경험도 여기에 활용할 수 있음",
+    "포트폴리오는 실제 사용자가 있는 문제 하나를 깊게 파고들어 만들 것. 작은 프로젝트라도 직접 써 본 사람의 피드백을 받아 개선한 과정이 있으면 설계 판단을 보여줄 수 있음"
+   ],
+   "cat": "ai",
+   "sent": true
+  },
+  "https://news.hada.io/topic?id=38168": {
+   "id": "https://news.hada.io/topic?id=38168",
+   "title": "DevRel은 마케팅보다 저널리즘에 가깝다, 채용도 그에 맞춰야 한다",
+   "link": "https://news.hada.io/topic?id=38168",
+   "published": "2026-12-01T11:00:02+09:00",
+   "summary": [
+    "DevRel(Developer Relations)은 개발자가 제품을 쓰면서 어디서 막히는지 직접 확인하고, 외부 개발자의 피드백을 제품팀과 엔지니어링팀에 전달해 개선으로 이어지게 하는 역할임",
+    "마케팅의 하위 조직이 아닌 협력 파트너여야 하며, Developer Advocate는 제품을 평가하고 개선을 촉발하는 역할을 맡아야 함"
+   ],
+   "cat": null,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38167": {
+   "id": "https://news.hada.io/topic?id=38167",
+   "title": "Show GN: 비밀 산타 - 이모지 3개와 힌트 한 줄로 남기는 익명 크리스마스 편지",
+   "link": "https://news.hada.io/topic?id=38167",
+   "published": "2026-12-01T10:24:04+09:00",
+   "summary": [
+    "스택: Vite, React, TypeScript, Tailwind CSS, Supabase, Cloudflare Pages"
+   ],
+   "cat": null,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38166": {
+   "id": "https://news.hada.io/topic?id=38166",
+   "title": "사려 깊은 사람들이 빠지는 커리어의 함정 10가지",
+   "link": "https://news.hada.io/topic?id=38166",
+   "published": "2026-12-01T10:10:02+09:00",
+   "summary": [
+    "호기심, 공감, 도움을 주려는 마음 같은 강점도 조직 안에서는 커리어의 함정으로 이어질 수 있으며, 강점이 약점으로 바뀌는 순간은 그때그때 알아차리기 어려움",
+    "아무도 맡지 않는 문제를 돕다 보면 정작 자신이 무슨 일을 하는지 설명하기 어려워질 수 있음. 동료들의 우려를 대신 꺼냈다가, 당사자들이 물러서면서 혼자 그 문제를 떠안을 수도 있음"
+   ],
+   "cat": null,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38165": {
+   "id": "https://news.hada.io/topic?id=38165",
+   "title": "실제로 학습에 도움이 되는 노트 필기법",
+   "link": "https://news.hada.io/topic?id=38165",
+   "published": "2026-12-01T10:00:03+09:00",
+   "summary": [
+    "나중에 참고할 기록이 필요하다면 빠짐없이 적는 게 좋음. 내용을 이해하고 기억하려면 핵심을 골라 자기 말로 정리하고, 이미 아는 내용과 연결하는 과정이 도움이 됨",
+    "종이 필기는 타이핑보다 느리기 때문에 중요한 정보를 먼저 골라야 하며, 이 과정이 학습을 지원함. 디지털 기기를 쓰더라도 그대로 옮겨 적기보다 핵심을 선별하고 재구성해야 함"
+   ],
+   "cat": null,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38164": {
+   "id": "https://news.hada.io/topic?id=38164",
+   "title": "Windows는 지금까지 삭제한 모든 사진의 썸네일을 보관함",
+   "link": "https://news.hada.io/topic?id=38164",
+   "published": "2026-12-01T09:50:02+09:00",
+   "summary": [
+    "윈도우의 파일 탐색기가 미리보기를 만든 사진은 원본을 삭제한 뒤에도 썸네일이 캐시에 남을 수 있음",
+    "디지털 포렌식에서는 썸네일 캐시를 단서로 활용할 수 있음. Windows에는 앱 실행 기록, USB 저장장치 연결 이력, 최근에 연 파일도 각각 남을 수 있음"
+   ],
+   "cat": "security",
+   "sent": true
+  },
+  "https://news.hada.io/topic?id=38163": {
+   "id": "https://news.hada.io/topic?id=38163",
+   "title": "Show GN: 고팡 HWP→HWPX - 공공문서 1,061건을 한글 저장본과 같게 바꾸는 웹 변환기",
+   "link": "https://news.hada.io/topic?id=38163",
+   "published": "2026-12-01T09:48:31+09:00",
+   "summary": [
+    "11월 초 정부 문서의 HWPX 전환이 화제가 되면서, 예전 HWP를 HWPX로 바꾸는 도구가 부족하다는 이야기가 나왔습니다.",
+    "한컴이 내놓은 변환기는 한글이 깔린 윈도 PC가 있어야 합니다. 웹 변환 사이트들은 문서를 서버로 올립니다. 공문서를 올리기는 꺼려졌습니다."
+   ],
+   "cat": null,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38162": {
+   "id": "https://news.hada.io/topic?id=38162",
+   "title": "에이전트 하네스 비쥬얼 가이드",
+   "link": "https://news.hada.io/topic?id=38162",
+   "published": "2026-12-01T09:38:33+09:00",
+   "summary": [
+    "에이전트 하네스는 모델이 요청한 도구를 실행하고, 그 결과를 모델에 돌려주며, 작업 기록을 저장하는 실행 환경임. 같은 모델도 하네스에 따라 쓸 수 있는 도구와 작업을 이어가는 방식이 달라짐",
+    "TinyAgent와 Pi는 공통 기반인 추론/행동/관찰 반복 구조를 보여주며, Pi는 여기에 대화 압축, 세션 분기, 정밀 편집, 실행 중 지시 변경을 더함"
+   ],
+   "cat": "ai",
+   "sent": true
+  },
+  "https://news.hada.io/topic?id=38161": {
+   "id": "https://news.hada.io/topic?id=38161",
+   "title": "미래에 대한 통제권은 인간에게 남아 있어야 한다",
+   "link": "https://news.hada.io/topic?id=38161",
+   "published": "2026-12-01T09:34:32+09:00",
+   "summary": [
+    "OpenAI는 인간의 역량과 통제권을 보장하기 위해 더 똑똑한 AI 개발을 계속하되, 초지능이 인간보다 얼마나 뛰어나질 수 있는지에는 한계를 두어야 한다고 밝힘",
+    "AI 개발사들이 경쟁을 이어가면서도 초지능 개발에 적용할 공통 안전 기준을 마련하자고 제안함. 안전 검증에 시간을 쓰는 기업이 경쟁에서 불리해지지 않도록 하려는 취지임"
+   ],
+   "cat": "ai",
+   "sent": true
+  },
+  "https://news.hada.io/topic?id=38160": {
+   "id": "https://news.hada.io/topic?id=38160",
+   "title": "Anthropic의 격자 암호 연구 결과에 대한 CIRG의 초기 평가",
+   "link": "https://news.hada.io/topic?id=38160",
+   "published": "2026-12-01T09:32:03+09:00",
+   "summary": [
+    "독립 암호학자 그룹 CIRG(Cryptography Incident Review Group) 는 Anthropic의 새 양자 알고리듬을 현행 양자내성암호 표준인 ML-KEM과 ML-DSA에 적용하면, 이미 실용 범위를 벗어난 기존 공격보다도 훨씬 많은 연산이 필요하다고 평가함",
+    "연구의 의미는 일부 Ring-LWE와 Module-LWE 문제에서 특정 매개변수가 커질수록, 공격에 필요한 계산량이 기존에 알려진 방법보다 느리게 늘어난다는 데 있음. 현행 표준은 그 매개변수를 고정하고 다른 값을 늘려 보안 수준을 높임"
+   ],
+   "cat": "ai",
+   "sent": true
+  },
+  "https://news.hada.io/topic?id=38159": {
+   "id": "https://news.hada.io/topic?id=38159",
+   "title": "Astrobook - Astro 기반의 가벼운 Storybook 대안",
+   "link": "https://news.hada.io/topic?id=38159",
+   "published": "2026-12-01T09:30:02+09:00",
+   "summary": [
+    "버튼, 입력창 같은 UI 컴포넌트를 앱 전체와 분리해 브라우저에서 확인하는 도구",
+    "컴포넌트의 상태나 설정을 예제로 만들어서 모아보는게 가능"
+   ],
+   "cat": null,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38158": {
+   "id": "https://news.hada.io/topic?id=38158",
+   "title": "Show GN: Floaterm: Float AGI Project (플로텀) - 세션이 바뀌어도 기억과 할 일을 이어받는 맥용 터미널",
+   "link": "https://news.hada.io/topic?id=38158",
+   "published": "2026-12-01T09:17:04+09:00",
+   "summary": [],
+   "cat": "ai",
+   "sent": true
+  },
+  "https://news.hada.io/topic?id=38156": {
+   "id": "https://news.hada.io/topic?id=38156",
+   "title": "Advent of Code 2026 - 12월 1일 첫 퍼즐 공개 예정",
+   "link": "https://news.hada.io/topic?id=38156",
+   "published": "2026-12-01T09:02:36+09:00",
+   "summary": [
+    "Advent of Code 2026의 첫 퍼즐은 12월 1일에 공개될 예정임",
+    "공개 시각은 자정임"
+   ],
+   "cat": null,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38155": {
+   "id": "https://news.hada.io/topic?id=38155",
+   "title": "혼자 만든 웹 MMORPG가 누적 9만 시간을 넘기며 겪은 일들",
+   "link": "https://news.hada.io/topic?id=38155",
+   "published": "2026-12-01T08:44:12+09:00",
+   "summary": [
+    "누적 9만 시간 돌파: 직업 레벨 10 이상 2,650개 계정에서 누적 95,060시간 달성 (초기 추정치 제외 실측 기준)",
+    "대규모 월드 레이드: 최고 동접 239명 기록 이후 마장기·쌍둥이 사슴"
+   ],
+   "cat": null,
+   "sent": false
+  }
+ },
+ "last_sent": "2026-12-01"
+}
