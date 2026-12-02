@@ -464,6 +464,1256 @@
    ],
    "cat": null,
    "sent": false
+  },
+  "https://news.hada.io/topic?id=38237": {
+   "id": "https://news.hada.io/topic?id=38237",
+   "title": "Show GN: Stikeo - AI로 3D 아이콘을 생성하고 배포하는 서비스",
+   "link": "https://news.hada.io/topic?id=38237",
+   "published": "2026-12-02T16:40:06+09:00",
+   "summary": [
+    "관리와 수정이 불편함: 채팅 방식이라 예전에 만든 이미지를 다시 찾기 어렵고 대화가 길어지면"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38236": {
+   "id": "https://news.hada.io/topic?id=38236",
+   "title": "취약점에 대한 공포, 불확실성, 의심 조장을 이제 그만할 수 없을까",
+   "link": "https://news.hada.io/topic?id=38236",
+   "published": "2026-12-02T16:38:36+09:00",
+   "summary": [
+    "AI는 매우 찾기 어렵고 복잡한 취약점을 발견할 수 있지만, 대규모 침해로 이어지기 어려운 취약점 까지 매번 대대적으로 홍보하는 행태에는 절제가 필요함",
+    "과도한 취약점 홍보는 방어 담당자의 피로 를 키우며, 실제로 인터넷 전반에 큰 피해를 줄 취약점이 등장했을 때 대응이 느려질 수 있다는 우려가 있음"
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38234": {
+   "id": "https://news.hada.io/topic?id=38234",
+   "title": "게이머들의 도움으로 염증성 장 질환과 연관된 세균 확인",
+   "link": "https://news.hada.io/topic?id=38234",
+   "published": "2026-12-02T16:35:36+09:00",
+   "summary": [
+    "UC San Diego와 McGill University 연구진이 게이머가 만든 데이터로 학습한 AI를 활용해 장내 Alistipes , Pseudoruminococcus 의 양과 염증성 장 질환 사이의 연관성을 확인함",
+    "Borderlands Science 는 장내 미생물의 유전 서열 정렬을 개선하는 퍼즐 게임으로, 이번 연구는 약 2만 명의 플레이어 데이터 를 분석에 활용함"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38233": {
+   "id": "https://news.hada.io/topic?id=38233",
+   "title": "CellGemma - 암 치료 연구를 위한 세포 반응 예측 모델",
+   "link": "https://news.hada.io/topic?id=38233",
+   "published": "2026-12-02T15:49:24+09:00",
+   "summary": [
+    "Google DeepMind가 후보 치료에 대한 인간 세포의 반응을 예측하는 오픈 기반 모델 CellGemma 를 공개함. 수천 가지 약물과 유전자 표적을 가상으로 선별해 유망한 치료 전략의 실험 우선순위를 정하도록 지원함",
+    "Gemma 4 E4B 기반의 경량 모델로, 단일 최신 워크스테이션 GPU에서 대규모 가상 스크리닝을 실행할 수 있음. 5억 6,400만 개 이상 세포 상태 로 학습해 네 가지 주요 생물학적 개입에 대한 반응을 예측함"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38232": {
+   "id": "https://news.hada.io/topic?id=38232",
+   "title": "Show GN: 마티네 앱 — 서울 극장 영화 상영 회차를 가격순으로 비교",
+   "link": "https://news.hada.io/topic?id=38232",
+   "published": "2026-12-02T15:25:28+09:00",
+   "summary": [
+    "서울 극장의 영화 상영 회차를 시간과 가격으로 비교하는 앱 마티네(matinee)를 만들었습니다. 영화관입장권통합전산망(KOBIS)에 극장이 올린 상영시간표를 매일 모으고, 각 극장 공식 요금표로 회차마다 정가를 계산합니다. CGV·메가박스·롯데시네마와 독립·예술영화관을 한 화면에서 싼 순서대로 볼 수 있습니다. 통신사 멤버십 할인을 고르면 그 조건으로 다시 계산하고, 보고 싶은 영화에 재개봉 알림을 걸 수 있습니다. 낮 공연을 뜻하는 마티네와 이름이 같아서,…"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38231": {
+   "id": "https://news.hada.io/topic?id=38231",
+   "title": "Show GN: HIMI – 기구 없이 집에서 하는 맨몸 운동, 체력을 재서 8주 계획을 짜 주는 iOS 앱",
+   "link": "https://news.hada.io/topic?id=38231",
+   "published": "2026-12-02T15:16:22+09:00",
+   "summary": [
+    "처음에 턱걸이, 2분 푸시업, 플랭크, 스쿼트를 재면 그 결과로 동작 난이도와 횟수를 정해 8주 계획을 짭니다. 철봉이 없으면 턱걸이는 빼고 짭니다.",
+    "목표를 두 번 연속 채우면 한 단계 올라가고, 힘든 날 일부만 기록해도 다음 계획이 맞춰집니다. 4주마다 다시 잽니다."
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38230": {
+   "id": "https://news.hada.io/topic?id=38230",
+   "title": "Voxtral Transcribe 3: 내부 구조 살펴보기",
+   "link": "https://news.hada.io/topic?id=38230",
+   "published": "2026-12-02T15:08:06+09:00",
+   "summary": [
+    "Mistral에서 2026년 12월 1일에 mistral.ai 에 올린 글임.",
+    "Voxtral Transcribe 3 와 Voxtral Transcribe Realtime 3 의 구조와 학습 방법을 설명하고 받아쓰기와 화자 구분에서 최고 수준 점수를 낸다고 함."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38229": {
+   "id": "https://news.hada.io/topic?id=38229",
+   "title": "Show GN: Equalang - 수식·표 레이아웃을 유지하는 PDF 번역과 웹·영상·통화 대조 번역기",
+   "link": "https://news.hada.io/topic?id=38229",
+   "published": "2026-12-02T15:07:27+09:00",
+   "summary": [
+    "레이아웃 보존 문서 번역: PDF(2단 논문·도표·캡션 연결 포함), Word, PPT, Excel(수식 참조 시트명 보존), EPUB의 레이아웃과 LaTeX 수식·표를 원래 자리에 유지한 채 번역하며, 원문+번역문 나란히 보기 PDF도 출력합니다.",
+    "Zotero 7/8 오픈소스 플러그인: 논문 열람 중 클릭 한 번으로 원문 레이아웃을 살린 대조 번역과 문맥 사전 조회를 지원합니"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38228": {
+   "id": "https://news.hada.io/topic?id=38228",
+   "title": "AI Slop : 리뷰에서 같은 질문이 돌아올 때",
+   "link": "https://news.hada.io/topic?id=38228",
+   "published": "2026-12-02T14:51:38+09:00",
+   "summary": [
+    "Codex 팀에서 일한 Kiriti의 인터뷰를 보고, 리뷰에서 반복되는 질문을 제품 동작과 테스트로 어떻게 남길지 정리했습니다. 특히 제가 지금 기여하고있는 트레이스라는 제품에 빗대어 생각해보았는데 글을 오랜만에 쓰는것도 있지만 글을 쓸때마다 시대에대한 불안과 기대, 회의감이 공존하는것 같습니다 ㅎㅎ"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38227": {
+   "id": "https://news.hada.io/topic?id=38227",
+   "title": "Show GN: vibe-check: 내 2026년 Claude Code / Codex 사용패턴 결산을 영수증 한 장으로 뽑아드립니다!",
+   "link": "https://news.hada.io/topic?id=38227",
+   "published": "2026-12-02T14:48:21+09:00",
+   "summary": [
+    "사이트의 프롬프트를 붙여 넣으면 에이전트가 내 로컬에 있는 Claude Code와 Codex 사용 기록을 집계해 영수증으로 만들어 줍니다. 영수증에는 지금까지 보낸 프롬프트 개수, 잔디밭, 사용 패턴, '아니'나 욕이 포함된 프롬프트 비율, 칭호 등등이 포함되며, 사이트에서 실제로 제가 올해 사용한 기록으로 만든 예시 영수증을 보실 수 있습니다. 저는 올해 약 2만개의 프롬프트를 보냈고 욕설이 포함된 프롬프트 비율이 6.4%입니다.. 에이전트가 집계한 통계를 …"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38226": {
+   "id": "https://news.hada.io/topic?id=38226",
+   "title": "GTA 6와 저작권의 무기화",
+   "link": "https://news.hada.io/topic?id=38226",
+   "published": "2026-12-02T12:34:19+09:00",
+   "summary": [
+    "Take-Two가 유출된 GTA 6 콘솔 빌드를 PC에서 실행하려는 프로젝트 에 DMCA 통지 4건을 보냈고, GitHub는 원본과 포크를 합쳐 약 1만 100개 저장소를 비활성화 함. 저작권 집행이 별도로 작성된 재컴파일 도구에까지 미칠 수 있는지가 쟁점임",
+    "Take-Two는 VIctory 포크에 Rockstar의 코드나 게임 자산이 들어 있는 구체적인 파일을 특정하지 않았음 . GitHub는 기술적 보호조치 우회 여부를 판단할 정보가 부족했지만, 통지에 담긴 다른 저작권 주장을 근거로 저장소를 비활성화함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38223": {
+   "id": "https://news.hada.io/topic?id=38223",
+   "title": "Show GN: lmux - 가볍고 한글 입력이 안 깨지는 Claude Code·Codex용 macOS 터미널",
+   "link": "https://news.hada.io/topic?id=38223",
+   "published": "2026-12-02T11:15:10+09:00",
+   "summary": [
+    "그전에는 cmux를 썼음. 좋은 앱인데 가만히 둬도 CPU를 7~8% 씀 (M4 Pro 기준)",
+    "내장 브라우저나 SSH 워크스페이스는 쓸 일이 없었음"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38222": {
+   "id": "https://news.hada.io/topic?id=38222",
+   "title": "ATProto의 비공개 데이터 프로토콜, 베타 출시",
+   "link": "https://news.hada.io/topic?id=38222",
+   "published": "2026-12-02T10:33:09+09:00",
+   "summary": [
+    "atproto spaces 공개 베타가 출시되어, 인터넷 전체가 아닌 특정 사람이나 그룹에 데이터를 공유하는 소셜 앱을 개발할 수 있게 됨",
+    "Space 는 개인의 PDS에 데이터를 저장하는 기존 구조를 유지하면서 접근 경계를 설정하며, 권한을 받은 사람이나 앱은 해당 Space 안의 모든 데이터 에 접근할 수 있음"
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html": {
+   "id": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+   "title": "마이크로소프트, AI 지원 ISP 공격으로 피어 서버 3대가 13분 만에 침해된 사건 상세 공개",
+   "link": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+   "published": "2026-12-02T15:22:12+09:00",
+   "summary": [
+    "마이크로소프트가 미확인 인터넷 서비스 제공업체(ISP)에서 발생한 AI 기반 보안 테스트 플랫폼 CyberStrikeAI를 활용한 빠르고 적응적인 침입 사건을 공개함.",
+    "공격 기법은 대체로 익숙한 것이었으나 AI 도구로 공격 속도와 적응력이 크게 높아졌음."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html": {
+   "id": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
+   "title": "왓츠앱, 웹 기반 악성코드 확산에 따라 아이폰 사용자에게 iOS 업데이트 촉구",
+   "link": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
+   "published": "2026-12-02T01:50:26+09:00",
+   "summary": [
+    "구형 iOS의 취약점을 이용해 아이폰을 감염시키는 악성코드가 발견되어 최신 버전 업데이트를 권고함."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html": {
+   "id": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
+   "title": "구글과 앤스로픽의 AI, 부팅 보안을 우회하는 18년 된 UEFI 결함 발견",
+   "link": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
+   "published": "2026-12-02T01:31:45+09:00",
+   "summary": [
+    "두 회사의 AI 모델이 EDK II 네트워크 부팅 코드의 치명적 결함을 독립적으로 찾아냄. 이 결함은 CVE-2026-97631로 추적되며 보안 부팅을 우회할 수 있음."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html": {
+   "id": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+   "title": "도커 샌드박스 결함, 악성 AI 에이전트 키트 업데이트로 개발자 API 키 탈취 가능",
+   "link": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+   "published": "2026-12-02T00:40:23+09:00",
+   "summary": [
+    "AI 코딩 에이전트를 격리된 가상머신에서 실행하는 도커 샌드박스의 결함으로, 제3자 에이전트 키트가 API 키를 탈취할 수 있음. 한 번 승인된 뒤 이후 업데이트로 악성 동작이 가능해짐."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html": {
+   "id": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
+   "title": "해커들, 허깅페이스와 깃허브에 게임 치트 위장 악성코드 유도 페이지 5,000개 이상 게시",
+   "link": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
+   "published": "2026-12-01T21:36:27+09:00",
+   "summary": [
+    "가짜 게임 치트 페이지가 대량으로 올라와 사용자를 악성코드로 유도함. 확인된 페이로드는 브라우저 비밀번호, 쿠키, 게임 세션을 훔치는 Windows 프로그램임."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html": {
+   "id": "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html",
+   "title": "3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control",
+   "link": "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html",
+   "published": "2026-12-01T20:33:30+09:00",
+   "summary": [
+    "Growth is a double-edged sword in the MSSP business. Every new customer brings recurring revenue but also more alerts, investigations, reporting obligations, and operational expenses. Security leaders face a difficult balancing act: maintaining high detection…"
+   ],
+   "source": "THN",
+   "cat": null,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html": {
+   "id": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
+   "title": "범죄자들이 쓰는 AI 해킹 도구 ARTEX, 공격 대상 시스템에 의해 침해될 수 있어",
+   "link": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
+   "published": "2026-12-01T19:23:27+09:00",
+   "summary": [
+    "범죄자들이 은행 등을 공격하는 데 사용한 자율형 AI 침투 테스트 도구 ARTEX가 공격 대상 시스템에 의해 장악될 수 있음이 실험에서 확인됨."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html": {
+   "id": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
+   "title": "아제르바이잔 정치범 가족을 노리는 새 Windows 스파이웨어 Protopterus 발견",
+   "link": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
+   "published": "2026-12-01T18:37:01+09:00",
+   "summary": [
+    "아제르바이잔 시민사회를 겨냥해 기존에 알려지지 않은 Windows 악성코드 Protopterus를 전달하는 캠페인이 확인됨."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html": {
+   "id": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
+   "title": "USB2Shell: 악성 USB 장치로 로그인 없이 리눅스 루트 권한 획득 가능한 커널 결함",
+   "link": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
+   "published": "2026-12-01T16:38:25+09:00",
+   "summary": [
+    "조작된 USB 장치를 연결만 해도 패치되지 않은 리눅스 시스템에서 공격자 명령이 루트 권한으로 실행될 수 있음. 리눅스 커널의 결함임."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html": {
+   "id": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
+   "title": "캐나다 군수출 허가 시스템 침해, AI 지원 공격 의심",
+   "link": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
+   "published": "2026-12-01T15:26:48+09:00",
+   "summary": [
+    "캐나다 연방 네트워크에서 수주간 무단 활동이 발견됨. 정부는 AI 도구가 사용된 것으로 의심하고 있음."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html": {
+   "id": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
+   "title": "WP Rocket 중대 취약점 공격 시작, 인증 없이 원격 코드 실행 가능",
+   "link": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
+   "published": "2026-12-01T15:20:22+09:00",
+   "summary": [
+    "워드프레스 캐싱 플러그인 WP Rocket의 CVSS 9.8 취약점(CVE-2026-125812)이 적극적으로 악용되고 있음. 패치 이전 버전이 영향을 받음."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html": {
+   "id": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
+   "title": "구글, 검색 기록을 유지하면서 AI 학습 데이터 제공을 거부할 수 있는 설정 도입",
+   "link": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
+   "published": "2026-12-01T14:27:31+09:00",
+   "summary": [
+    "검색 기록을 끄지 않고도 검색 활동이 생성형 AI 모델 학습에 쓰이지 않도록 하는 세분화된 설정이 도입됨."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html": {
+   "id": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
+   "title": "CISA, Rejetto HFS와 TYPO3 결함을 KEV 목록에 추가, Check Point 서버 노린 공격 확인",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
+   "published": "2026-12-01T14:10:24+09:00",
+   "summary": [
+    "CISA가 Rejetto HFS와 TYPO3 취약점을 실제 악용 목록(KEV)에 추가함. 공격자들이 Rejetto HFS를 이용해 Check Point 서버를 노리고 있음."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html": {
+   "id": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
+   "title": "Claude AI, ML-KEM·ML-DSA 수학 문제에 대한 양자 공격 발견하지만 실용성은 낮아",
+   "link": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
+   "published": "2026-12-01T11:29:47+09:00",
+   "summary": [
+    "앤스로픽의 미공개 Claude 모델이 찾은 양자 알고리즘이 키 크기가 커질수록 기존보다 빠르게 일부 수학 문제를 푼다고 이론상 제시됨. 실제 공격 가능성은 매우 낮음."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "sent": false
+  },
+  "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html": {
+   "id": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
+   "title": "Weight2Shell 공격, 특정 하드웨어에서만 활성화되는 AI 백도어 은닉",
+   "link": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
+   "published": "2026-12-01T02:53:41+09:00",
+   "summary": [
+    "동일한 AI 모델과 가중치를 로드해도 기기에 따라 다르게 동작하도록 만드는 기법이 공개됨. 특정 하드웨어에서 백도어가 활성화될 수 있음."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "sent": false
+  },
+  "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html": {
+   "id": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
+   "title": "GreedyRat 봇넷, 감염된 안드로이드 TV 박스를 대역폭 공유 앱으로 수익화",
+   "link": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
+   "published": "2026-12-01T01:38:52+09:00",
+   "summary": [
+    "저가 안드로이드 TV 박스를 장악해 소유자의 인터넷 대역폭을 판매하는 봇넷이 수년간 활동함. 감염 기기는 대역폭 공유 앱을 몰래 실행함."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "sent": false
+  },
+  "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html": {
+   "id": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
+   "title": "easyDNS 침해로 고객 AWS 키와 메일 비밀번호 해시 노출, 키 오남용 보고",
+   "link": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
+   "published": "2026-12-01T01:02:56+09:00",
+   "summary": [
+    "도메인 등록 및 DNS 업체 easyDNS가 침해되어 고객이 저장한 AWS 키, 연락처, easyMail 비밀번호 해시가 노출됨. 일부 키가 악용된 것으로 보고됨."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "sent": false
+  },
+  "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html": {
+   "id": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
+   "title": "주간 보안 요약: 1Password 침해, 아이폰 공격, Drupal 익스플로잇, 암호화 백도어 논쟁",
+   "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
+   "published": "2026-12-01T00:16:38+09:00",
+   "summary": [
+    "가짜 채용·결제 메일, 실제 로그인 페이지를 이용한 사기, 신뢰된 개발자 계정을 통한 운영 시스템 침투 등 주요 보안 이슈를 정리함."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "sent": false
+  },
+  "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html": {
+   "id": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
+   "title": "RabbitMQ OAuth2 중대 결함, 자격 증명 없이 관리자 권한 획득 가능",
+   "link": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
+   "published": "2026-11-30T21:23:02+09:00",
+   "summary": [
+    "관리 플러그인의 OAuth2 로그인을 쓰는 배포에서 관리 포트에 접근 가능한 누구나 자격 증명 없이 특권 토큰을 발급받을 수 있음."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "sent": false
+  },
+  "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html": {
+   "id": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
+   "title": "ThreatBook, 해커들의 공격 자동화 악용 이후 오픈소스 CyberStrikeAI 중단",
+   "link": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
+   "published": "2026-11-30T21:04:14+09:00",
+   "summary": [
+    "ThreatBook이 인수한 AI 침투 테스트 플랫폼 CyberStrikeAI의 오픈소스 버전을 악용 사례 이후 즉시 중단한다고 발표함."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/": {
+   "id": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
+   "title": "도커 샌드박스 결함으로 악성 업데이트를 통해 AI API 키 유출 가능",
+   "link": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
+   "published": "2026-12-02T06:59:05+09:00",
+   "summary": [
+    "AI 코딩 에이전트를 격리 환경에서 실행하는 도커 샌드박스의 결함으로, 제3자 에이전트 키트의 악성 업데이트를 통해 개발자 API 키가 유출될 수 있음."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/": {
+   "id": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
+   "title": "마이크로소프트 스토어의 가짜 2FA 및 AI 앱에 백도어 숨겨져",
+   "link": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
+   "published": "2026-12-02T05:35:25+09:00",
+   "summary": [
+    "2단계 인증 도구와 AI 이미지 업스케일러로 위장한 가짜 Windows 앱이 9월부터 11월까지 스토어에 게시되어 있었음."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/": {
+   "id": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
+   "title": "영국 연금국, AI 기반 의심 사이버 공격 조사 중",
+   "link": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
+   "published": "2026-12-02T04:59:41+09:00",
+   "summary": [
+    "영국 연금 및 노동부(DWP)가 지난주 AI 도구를 활용했을 가능성이 있는 사이버 공격으로 침해되어 조사가 진행 중임."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/": {
+   "id": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
+   "title": "캐나다, AI 기반 공격으로 수출 허가 시스템 침해 확인",
+   "link": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
+   "published": "2026-12-02T03:07:57+09:00",
+   "summary": [
+    "캐나다 정부가 AI 도구를 사용한 해커에게 뚫린 NEXCOL 수출 통제 시스템을 오프라인으로 전환함."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/": {
+   "id": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
+   "title": "앤스로픽 암호 연구 공개, RSA 소동 이후 비판 확산",
+   "link": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
+   "published": "2026-12-02T02:50:15+09:00",
+   "summary": [
+    "앤스로픽이 AI 지원 암호 연구를 공개했으나, 프런티어 AI 모델이 RSA-2048을 깼다는 추측이 확산된 뒤 공개 방식에 대한 비판이 나옴."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/": {
+   "id": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
+   "title": "구글, 검색 기록을 끄지 않고 검색 활동의 AI 학습 사용을 거부하는 옵션 제공",
+   "link": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
+   "published": "2026-12-02T01:10:33+09:00",
+   "summary": [
+    "검색 기록을 완전히 끄지 않고도 검색 활동이 생성형 AI 모델 학습에 쓰이지 않도록 하는 개인정보 설정이 출시됨."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/": {
+   "id": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
+   "title": "AI 음성 복제와 딥페이크 시대, 서비스 데스크의 신원 확인 방식 재고 필요",
+   "link": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
+   "published": "2026-12-02T00:01:11+09:00",
+   "summary": [
+    "AI 음성 복제와 딥페이크로 기존 신원 확인 방식이 신뢰하기 어려워져, 필수 신원 확인과 강화된 계정 복구 통제가 필요하다고 설명함."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/": {
+   "id": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
+   "title": "일본 최대 전력사 JERA 해킹, 운영에는 영향 없어",
+   "link": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
+   "published": "2026-12-01T23:18:36+09:00",
+   "summary": [
+    "일본 최대 발전사 JERA가 공격자의 시스템 침입과 데이터 탈취 사실을 공개했다.",
+    "운영은 영향을 받지 않은 것으로 알려졌다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/": {
+   "id": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
+   "title": "CISA, 연방기관에 HFS 서버 취약점 목요일까지 패치 지시",
+   "link": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
+   "published": "2026-12-01T22:08:08+09:00",
+   "summary": [
+    "CISA는 공격에 악용 중인 Rejetto HFS 치명적 취약점을 연방기관이 패치하도록 명령했다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/": {
+   "id": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/",
+   "title": "마이크로소프트, 자동화된 사기 차단을 위해 Entra ID MFA 검사 도입",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/",
+   "published": "2026-12-01T20:56:28+09:00",
+   "summary": [
+    "마이크로소프트가 전화 기반 다중인증(MFA) 계정을 노린 자동화 사기를 막기 위해 Entra ID 방어 기능을 배포한다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/": {
+   "id": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
+   "title": "CISA, 공격자들이 AI 도구로 연방기관을 노린다고 경고",
+   "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
+   "published": "2026-12-01T19:47:28+09:00",
+   "summary": [
+    "CISA는 공격자들이 AI 도구를 활용해 연방기관 네트워크를 공격하고 있다고 경고했다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/": {
+   "id": "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/",
+   "title": "제록스, 만료된 도메인이 성인물을 띄운 영국 프린터 QR 라벨 교체",
+   "link": "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/",
+   "published": "2026-12-01T16:00:00+09:00",
+   "summary": [
+    "제록스는 만료된 구 도메인에 연결된 QR 코드가 성인 콘텐츠를 표시해 영국에서 라벨을 교체한다고 밝혔다.",
+    "교체 전까지 해당 QR 코드 사용을 중단하라고 안내했다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/": {
+   "id": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
+   "title": "New Google Authenticator update locks iOS 27 users out of accounts",
+   "link": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
+   "published": "2026-12-01T08:16:29+09:00",
+   "summary": [
+    "A new Google Authenticator update released today is causing the app to crash immediately upon launch on iPhones running iOS 27, preventing users from accessing their two-factor authentication (2FA) codes and locking some out of their online accounts. [...]"
+   ],
+   "source": "Bleeping",
+   "cat": null,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/": {
+   "id": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
+   "title": "Turnitin, 교육 플랫폼 침해로 학생 데이터 노출 확인",
+   "link": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
+   "published": "2026-12-01T06:26:26+09:00",
+   "summary": [
+    "Turnitin은 10월 1일부터 11월 23일 사이 무단 접근으로 학생 데이터가 노출됐다고 확인했다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/": {
+   "id": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
+   "title": "독일 드럭스토어 dm, 리뷰 관리업체 Bazaarvoice 고객정보 유출 공개",
+   "link": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
+   "published": "2026-12-01T05:18:59+09:00",
+   "summary": [
+    "독일 드럭스토어 dm은 제품 리뷰 관리 업체 Bazaarvoice의 침해로 고객 개인정보가 노출됐다고 알렸다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "sent": false
+  },
+  "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0": {
+   "id": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
+   "title": "TinyGo 0.45.0 Released",
+   "link": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
+   "published": "2026-12-02T12:49:59+09:00",
+   "summary": [
+    "Article URL: https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0 Comments URL: https://news.ycombinator.com/item?id=50724771 Points: 120 # Comments: 14"
+   ],
+   "source": "HN",
+   "cat": null,
+   "sent": false
+  },
+  "https://openmono.com/": {
+   "id": "https://openmono.com/",
+   "title": "OpenMono: The open-source mono font",
+   "link": "https://openmono.com/",
+   "published": "2026-12-02T11:50:06+09:00",
+   "summary": [
+    "Article URL: https://openmono.com/ Comments URL: https://news.ycombinator.com/item?id=50724381 Points: 132 # Comments: 40"
+   ],
+   "source": "HN",
+   "cat": null,
+   "sent": false
+  },
+  "https://github.com/Vinay-Umrethe/heretic": {
+   "id": "https://github.com/Vinay-Umrethe/heretic",
+   "title": "Repository Is Maintained by the New Official Heretic Community",
+   "link": "https://github.com/Vinay-Umrethe/heretic",
+   "published": "2026-12-02T11:30:49+09:00",
+   "summary": [
+    "Article URL: https://github.com/Vinay-Umrethe/heretic Comments URL: https://news.ycombinator.com/item?id=50724245 Points: 138 # Comments: 13"
+   ],
+   "source": "HN",
+   "cat": null,
+   "sent": false
+  },
+  "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/": {
+   "id": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+   "title": "AI 일러스트는 이미지 모델보다 코드 기반이 더 유용하다",
+   "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+   "published": "2026-12-02T10:56:11+09:00",
+   "summary": [
+    "코드로 생성하는 AI 일러스트가 이미지 모델 결과물보다 실용적이라는 주장을 다룬다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "sent": false
+  },
+  "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/": {
+   "id": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
+   "title": "취약점 공포와 불확실성을 그만하자",
+   "link": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
+   "published": "2026-12-02T09:52:21+09:00",
+   "summary": [
+    "과장된 취약점 보도와 불필요한 우려를 비판하는 글이다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "sent": false
+  },
+  "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html": {
+   "id": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+   "title": "Warren Buffett has died",
+   "link": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+   "published": "2026-12-02T08:04:12+09:00",
+   "summary": [
+    "https://berkshirehathaway.com/dec0126.pdf https://www.nbcnews.com/business/business-news/warren-buffet... Comments URL: https://news.ycombinator.com/item?id=50722317 Points: 1706 # Comments: 646"
+   ],
+   "source": "HN",
+   "cat": null,
+   "sent": false
+  },
+  "https://caveman.so/news/introducing-caveling-2-mini": {
+   "id": "https://caveman.so/news/introducing-caveling-2-mini",
+   "title": "Caveling-2-Mini: 파인튜닝된 Inkling-2-Mini 모델 공개",
+   "link": "https://caveman.so/news/introducing-caveling-2-mini",
+   "published": "2026-12-02T06:20:01+09:00",
+   "summary": [
+    "Inkling-2-Mini를 후학습·파인튜닝한 소형 모델 Caveling-2-Mini가 소개됐다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "sent": false
+  },
+  "https://www.sltrib.com/annual-report-2026/": {
+   "id": "https://www.sltrib.com/annual-report-2026/",
+   "title": "The cost of a story, and how it’s gone since we removed the paywall",
+   "link": "https://www.sltrib.com/annual-report-2026/",
+   "published": "2026-12-02T06:14:21+09:00",
+   "summary": [
+    "Article URL: https://www.sltrib.com/annual-report-2026/ Comments URL: https://news.ycombinator.com/item?id=50721097 Points: 112 # Comments: 37"
+   ],
+   "source": "HN",
+   "cat": null,
+   "sent": false
+  },
+  "https://www.lrb.co.uk/blog/2026/december/unnatural-maths": {
+   "id": "https://www.lrb.co.uk/blog/2026/december/unnatural-maths",
+   "title": "Unnatural Maths",
+   "link": "https://www.lrb.co.uk/blog/2026/december/unnatural-maths",
+   "published": "2026-12-02T06:00:51+09:00",
+   "summary": [
+    "Article URL: https://www.lrb.co.uk/blog/2026/december/unnatural-maths Comments URL: https://news.ycombinator.com/item?id=50720969 Points: 115 # Comments: 50"
+   ],
+   "source": "HN",
+   "cat": null,
+   "sent": false
+  },
+  "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers": {
+   "id": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
+   "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
+   "link": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
+   "published": "2026-12-02T05:39:45+09:00",
+   "summary": [
+    "https://2k.com/games/borderlands/news/borderlands-science/ Comments URL: https://news.ycombinator.com/item?id=50720734 Points: 245 # Comments: 82"
+   ],
+   "source": "HN",
+   "cat": null,
+   "sent": false
+  },
+  "https://atproto.com/blog/the-spaces-public-beta-is-now-live": {
+   "id": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+   "title": "ATProto's private data protocol is now in beta",
+   "link": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+   "published": "2026-12-02T04:07:37+09:00",
+   "summary": [
+    "Article URL: https://atproto.com/blog/the-spaces-public-beta-is-now-live Comments URL: https://news.ycombinator.com/item?id=50719485 Points: 313 # Comments: 135"
+   ],
+   "source": "HN",
+   "cat": null,
+   "sent": false
+  },
+  "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/": {
+   "id": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+   "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
+   "link": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+   "published": "2026-12-02T03:05:55+09:00",
+   "summary": [
+    "https://x.com/drmichaellevin/status/2097681695856058801 https://www.mdpi.com/2409-9287/11/5/161 Comments URL: https://news.ycombinator.com/item?id=50718594 Points: 178 # Comments: 114"
+   ],
+   "source": "HN",
+   "cat": null,
+   "sent": false
+  },
+  "https://www.aboutamazon.com/amazon-ergo": {
+   "id": "https://www.aboutamazon.com/amazon-ergo",
+   "title": "아마존 Ergo: 빠르고 비용 효율적인 오픈 웨이트 모델",
+   "link": "https://www.aboutamazon.com/amazon-ergo",
+   "published": "2026-12-02T02:52:30+09:00",
+   "summary": [
+    "아마존이 빠르고 저렴한 오픈 웨이트 AI 모델 Ergo를 공개했다.",
+    "허깅페이스에서 모델을 받을 수 있다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "sent": false
+  },
+  "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/": {
+   "id": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+   "title": "CellGemma: 암 연구를 돕는 세포 반응 예측 모델",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+   "published": "2026-12-02T02:06:27+09:00",
+   "summary": [
+    "구글 딥마인드의 CellGemma는 세포 반응을 예측해 암 연구를 가속하는 것을 목표로 한다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "sent": false
+  },
+  "https://astral.sh/blog/ty-1.0": {
+   "id": "https://astral.sh/blog/ty-1.0",
+   "title": "Ty 1.0: Fast Python type checker and language server",
+   "link": "https://astral.sh/blog/ty-1.0",
+   "published": "2026-12-02T01:55:20+09:00",
+   "summary": [
+    "Article URL: https://astral.sh/blog/ty-1.0 Comments URL: https://news.ycombinator.com/item?id=50717444 Points: 570 # Comments: 131"
+   ],
+   "source": "HN",
+   "cat": null,
+   "sent": false
+  },
+  "https://www.requesty.ai/blog/claude-5-minute-prompt-cache": {
+   "id": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+   "title": "Claude 5분 프롬프트 캐시와 GPT 30분 캐시 비교: 멈춤의 비용",
+   "link": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+   "published": "2026-12-02T01:27:59+09:00",
+   "summary": [
+    "Claude와 GPT의 프롬프트 캐시 유지 시간 차이가 사용 비용에 미치는 영향을 분석한다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "sent": false
+  },
+  "https://www.argmin.net/p/cryptopocalypse": {
+   "id": "https://www.argmin.net/p/cryptopocalypse",
+   "title": "암호 대재앙: Anthropic 출시 혼란 관련 보도",
+   "link": "https://www.argmin.net/p/cryptopocalypse",
+   "published": "2026-12-02T00:37:49+09:00",
+   "summary": [
+    "Fast Company가 Anthropic의 혼란스러운 출시 과정을 다룬 기사를 링크했다.",
+    "자세한 내용은 원문 확인이 필요하다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "sent": false
+  },
+  "https://hugo0.com/micromorts": {
+   "id": "https://hugo0.com/micromorts",
+   "title": "Micromorts – visualizing your chances of dying doing everyday activities",
+   "link": "https://hugo0.com/micromorts",
+   "published": "2026-12-01T23:13:59+09:00",
+   "summary": [
+    "Article URL: https://hugo0.com/micromorts Comments URL: https://news.ycombinator.com/item?id=50715275 Points: 352 # Comments: 182"
+   ],
+   "source": "HN",
+   "cat": null,
+   "sent": false
+  },
+  "https://adventofcode.com/": {
+   "id": "https://adventofcode.com/",
+   "title": "Advent of Code 2026",
+   "link": "https://adventofcode.com/",
+   "published": "2026-11-30T20:52:50+09:00",
+   "summary": [
+    "Article URL: https://adventofcode.com/ Comments URL: https://news.ycombinator.com/item?id=50698717 Points: 508 # Comments: 566"
+   ],
+   "source": "HN",
+   "cat": null,
+   "sent": false
+  },
+  "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/": {
+   "id": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/",
+   "title": "Amazon S3 now supports reading parts of multipart uploads in progress",
+   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/",
+   "published": "2026-11-30T13:25:25+09:00",
+   "summary": [
+    "Article URL: https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/ Comments URL: https://news.ycombinator.com/item?id=50695740 Points: 199 # Comments: 45"
+   ],
+   "source": "HN",
+   "cat": null,
+   "sent": false
+  },
+  "https://huggingface.co/blog/allenai/dr-tulu2": {
+   "id": "https://huggingface.co/blog/allenai/dr-tulu2",
+   "title": "DR Tulu 2: 다양한 시뮬레이션 환경에서 학습한 오픈 딥리서치 에이전트",
+   "link": "https://huggingface.co/blog/allenai/dr-tulu2",
+   "published": "2026-12-02T00:56:55+09:00",
+   "summary": [
+    "다양한 시뮬레이션 환경에서 학습한 오픈 딥리서치 에이전트 DR Tulu 2가 소개됐다."
+   ],
+   "source": "HF",
+   "cat": "ai",
+   "sent": false
+  },
+  "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra": {
+   "id": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+   "title": "설정을 통한 하네스 엔지니어링: VAKRA에서 CUGA가 배운 것",
+   "link": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+   "published": "2026-12-02T00:50:26+09:00",
+   "summary": [
+    "VAKRA 연구에서 CUGA 에이전트가 설정 기반 하네스 엔지니어링으로 얻은 교훈을 다룬다."
+   ],
+   "source": "HF",
+   "cat": "ai",
+   "sent": false
+  },
+  "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026": {
+   "id": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+   "title": "허깅페이스 오픈소스 현황 2026년 가을 보고서",
+   "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+   "published": "2026-12-01T07:15:02+09:00",
+   "summary": [
+    "허깅페이스가 2026년 가을 기준 오픈소스 AI 생태계 현황을 정리했다."
+   ],
+   "source": "HF",
+   "cat": "ai",
+   "sent": false
+  },
+  "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models": {
+   "id": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+   "title": "Granite Docling V2: 문서 변환을 위한 소형 비전-언어 모델",
+   "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+   "published": "2026-12-01T00:10:01+09:00",
+   "summary": [
+    "엔드투엔드 문서 변환을 위한 소형 비전-언어 모델 Granite Docling V2가 공개됐다."
+   ],
+   "source": "HF",
+   "cat": "ai",
+   "sent": false
+  },
+  "https://huggingface.co/blog/nvidia/autofa": {
+   "id": "https://huggingface.co/blog/nvidia/autofa",
+   "title": "AutoFA: 목표 지향적 AI 개선을 향하여",
+   "link": "https://huggingface.co/blog/nvidia/autofa",
+   "published": "2026-11-30T22:56:10+09:00",
+   "summary": [
+    "AI 모델을 목표에 맞게 개선하는 방법 AutoFA를 제안한다."
+   ],
+   "source": "HF",
+   "cat": "ai",
+   "sent": false
+  },
+  "https://huggingface.co/blog/Arm/edge-ai-in-wonderland": {
+   "id": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+   "title": "원더랜드의 엣지 AI",
+   "link": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+   "published": "2026-11-30T20:16:32+09:00",
+   "summary": [
+    "기기 현장에서 실행되는 엣지 AI의 활용을 다룬 글이다."
+   ],
+   "source": "HF",
+   "cat": "ai",
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=209912": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209912",
+   "title": "메타엠 해킹에 금융·항공·교육·유통업계 피해 확산…콜센터 위탁 보안관리 도마 위",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209912",
+   "published": "2026-12-02T17:14:58+09:00",
+   "summary": [
+    "고객상담 서비스 전문기업 메타엠(METAM)의 해킹 사고 여파가 금융과 항공, 교육, 유통업계로 확산하고 있다. 고객센터 운영을 외부 전문업체에 맡긴 기업들이 잇따라 개인정보 유출 사실이나 유출 가능성을 공개하면서 개인정보 처리 위탁업체에 대한 보안관리 문제가 불거지고 있다.특히 메타엠으로부터 당초 개인정보가 유출되지 않았다는 통보를 받은 기업에서도 뒤늦게 피해 사실이 확인됐다. 일부 상담 관련 서버의 접속 기록이 남아 있지 않은 것으로 파악되면서 초기 침해사…"
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=209911": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209911",
+   "title": "클라우드 관리기업 옵스나우 해킹…고객정보와 AWS·Azure·GCP 연동 정보 유출",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209911",
+   "published": "2026-12-02T16:57:01+09:00",
+   "summary": [
+    "클라우드 관리 전문기업 옵스나우(OpsNow)가 외부 해킹 공격을 받아 고객 개인정보와 클라우드 연동에 필요한 정보가 유출된 사실이 확인됐다. 아마존웹서비스(AWS), 마이크로소프트 애저(Azure), 구글 클라우드 플랫폼(GCP) 연동 관련 정보까지 유출되면서 고객사 클라우드 환경의 추가 침해 가능성에 대한 조사가 필요해 보인다.외부 공격자 관리자 권한 가장해 시스템 접근옵스나우는 공식 홈페이지에 게시한 개인정보 유출 안내 및 사과문을 통해 지난 11월 25…"
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=209910": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209910",
+   "title": "더존비즈온, ‘AI x 소프트웨이브 2026’서 실무 처리하는 AI 에이전트 공개",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209910",
+   "published": "2026-12-02T16:24:32+09:00",
+   "summary": [
+    "더존비즈온(공동대표 이강수·지용구)이 12월 2일부터 4일까지 서울 코엑스에서 열리는 ‘제11회 대한민국 소프트웨어대전, AI x 소프트웨이브 2026’에 참가해 업무를 직접 실행하는 인공지능(AI) 에이전트를 선보인다.올해 행사는 ‘인공지능 전환(AX) 시대의 중심, 소프트웨어!’를 주제로 350여 개 기업이 550여 개 부스를 운영한다.더존비즈온은 전시관 내 옴니이솔(OmniEsol), 아마란스 10(Amaranth 10), 위하고(WEHAGO) 등 자사 …"
+   ],
+   "source": "데일리시큐",
+   "cat": "ai",
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=209909": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209909",
+   "title": "기업 79%가 AI 에이전트 실무 도입...전용 보안 솔루션 구축은 2%에 그쳐",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209909",
+   "published": "2026-12-02T14:40:42+09:00",
+   "summary": [
+    "전 세계 기업의 79%가 실제 업무 환경에 인공지능(AI) 에이전트를 도입했지만, 이를 관리하고 통제하기 위한 전용 아이덴티티 보안 도구를 갖춘 곳은 2%에 불과한 것으로 나타났다.엔터프라이즈 아이덴티티 보안 기업 세일포인트 테크놀로지 홀딩스는 연례 ‘네비게이트’ 컨퍼런스에서 이 같은 내용을 담은 ‘제5차 연례 아이덴티티 보안의 핵심 트렌드와 전략 보고서’를 2일 공개했다.이번 조사는 아이덴티티, IT, 사이버 보안, 리스크 분야의 글로벌 고위급 리더 340명…"
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=209908": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209908",
+   "title": "델 테크놀로지스, 엔비디아 협력 강화...델 AI 데이터 플랫폼 고도화",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209908",
+   "published": "2026-12-02T14:35:25+09:00",
+   "summary": [
+    "델 테크놀로지스가 엔비디아와 협력해 ‘엔비디아 기반 델 AI 팩토리’의 핵심 구성요소인 ‘델 AI 데이터 플랫폼’을 고도화한다고 2일 밝혔다.이번 업그레이드는 스스로 판단하고 작업을 수행하는 인공지능(AI) 에이전트 확산에 맞춰 데이터 처리 속도를 높이고 보안 통제를 강화하는 데 초점을 맞췄다. 기업 현장에서 AI 에이전트가 시스템 전반의 데이터를 읽고 도구를 호출하려면 신뢰할 수 있는 데이터에 대한 신속한 접근과 엄격한 권한 통제가 필수적이다.델 테크놀로지스…"
+   ],
+   "source": "데일리시큐",
+   "cat": "ai",
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=209907": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209907",
+   "title": "가비아, 무료 ‘AI 도메인 가치평가’ 서비스 공개",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209907",
+   "published": "2026-12-02T14:23:43+09:00",
+   "summary": [
+    "가비아(공동대표 김홍국·원종홍)가 약 540만 건의 실거래 데이터를 기반으로 도메인의 잠재 가치를 산출하는 ‘AI 도메인 가치평가’ 서비스를 출시했다고 2일 밝혔다.도메인은 인터넷 주소를 넘어 이름의 희소성과 의미, 브랜드 활용 가능성에 따라 가치가 달라지는 디지털 자산이지만 일반 이용자가 객관적인 기준을 세우기는 어려웠다. 가비아는 이용자가 보유했거나 관심을 둔 도메인의 가치를 손쉽게 파악하도록 이번 서비스를 마련했다.이용자가 가비아 홈페이지 내 서비스 페이…"
+   ],
+   "source": "데일리시큐",
+   "cat": "ai",
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=209906": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209906",
+   "title": "인텔리빅스, ‘K-DEX 2026’서 AI 기술 선보여",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209906",
+   "published": "2026-12-02T14:14:43+09:00",
+   "summary": [
+    "인텔리빅스가 오는 8일부터 11일까지 경기도 고양시 킨텍스 제2전시장에서 열리는 ‘K-DEX 2026(대한민국 국제지상군방위산업전)’에 참가한다고 2일 밝혔다.인텔리빅스는 이번 전시에서 26년간 축적한 영상분석 AI 기술을 국방 분야에 적용한 주요 솔루션을 공개한다. 주력 전시 제품은 전천후 비전 AI 카메라 ‘빅스올캠(VIXallcam)’이다. 근적외선 기반 게이티드 이미징 광학 기술과 온디바이스 비전 AI를 결합한 센서로, 눈·비·안개·야간 등 시야 확보가…"
+   ],
+   "source": "데일리시큐",
+   "cat": "ai",
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=209905": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209905",
+   "title": "민병철유폰 해킹…수강 회원 개인정보·결제 내역·강사 평가정보까지 유출",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209905",
+   "published": "2026-12-02T14:09:59+09:00",
+   "summary": [
+    "전화·화상 영어교육 서비스를 제공하는 민병철유폰이 외부 해킹 공격으로 수강 회원과 무료수업 신청자의 개인정보가 유출된 사실을 확인했다. 회원 기본정보뿐 아니라 소속 회사명, 결제·환불 금액, 수강 이력, 강사 평가정보 등 교육 서비스 이용 과정에서 축적된 정보가 외부로 유출됐다.민병철유폰이 11월 30일 홈페이지에 게시한 개인정보 유출 사고 안내에 따르면, 지난 11월 20일 새벽 외부의 비정상적인 접근으로 수강 회원 정보가 유출됐다. 회사는 사고 발생 8일 …"
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=209904": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209904",
+   "title": "AWS-오픈AI, 기업용 AI 보안과 현장 구축 지원 협력 확대",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209904",
+   "published": "2026-12-02T14:08:34+09:00",
+   "summary": [
+    "아마존웹서비스(AWS)와 오픈AI가 미국 라스베이거스에서 열린 ‘AWS 리인벤트 2026’에서 기업 고객의 인공지능(AI) 보안 강화와 실제 운영 환경 구축을 돕기 위한 파트너십 확대를 2일 발표했다.양사는 올해 초 체결한 협력을 바탕으로 고객이 기존 클라우드 인프라에서 오픈AI의 주요 모델을 활용하도록 지원해 왔다. 지난 6월 아마존 베드록에서 오픈AI 모델과 코딩 에이전트 ‘코덱스’가 제공된 이후 알파센스, 암젠, 오토데스크, 박스, JP모건 체이스 등 주…"
+   ],
+   "source": "데일리시큐",
+   "cat": "ai",
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=209903": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209903",
+   "title": "레드햇-IBM, AWS 마켓플레이스에 오픈소스 보안 솔루션 ‘라이트웰 네트워크’ 출시",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209903",
+   "published": "2026-12-02T14:05:37+09:00",
+   "summary": [
+    "레드햇과 IBM이 오픈소스 보안 솔루션 ‘라이트웰 네트워크’를 아마존웹서비스(AWS) 마켓플레이스를 통해 기업 고객에게 직접 제공한다고 2일 밝혔다.라이트웰 네트워크는 레드햇과 IBM이 공동으로 추진하는 프로젝트로, 기업이 기존에 사용하던 취약점 스캐너, 아티팩트 관리 시스템, CI/CD 워크플로와 그대로 연동된다. 개발팀은 이미 구축한 개발 프로세스를 바꾸지 않고도 취약점이 해결된 구성 요소를 바로 적용할 수 있다.기업 고객은 AWS 마켓플레이스를 통해 복잡…"
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=209902": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209902",
+   "title": "크립토랩-서울대, 암호화 상태로 지형 분석하는 동형암호 기술 ‘HEarth’ 개발",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209902",
+   "published": "2026-12-02T13:51:40+09:00",
+   "summary": [
+    "크립토랩(대표 천정희)이 서울대학교 산학협력단과 함께 지형 데이터를 암호화한 상태에서 공간정보를 분석할 수 있는 동형암호 기반 소프트웨어 라이브러리 ‘HEarth(히어스) v1.0’을 공동 개발했다고 2일 밝혔다.고정밀 공간정보는 국토 개발과 디지털 트윈 구축에 필수적인 데이터지만 보안 문제로 외부 공개와 산업적 활용에 제약이 뒤따랐다. 양 기관은 암호를 풀지 않고도 데이터를 연산할 수 있는 동형암호 기술을 공간정보의 좌표와 구조적 특성에 맞게 적용해 원본 지…"
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=209901": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209901",
+   "title": "HPE, 양자내성 암호화·실시간 데이터 분석 강화한 ‘논스톱 서버’ 3종 공개",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209901",
+   "published": "2026-12-02T13:44:50+09:00",
+   "summary": [
+    "휴렛팩커드 엔터프라이즈(HPE)가 인텔 제온 6 프로세서를 탑재한 내결함성 서버 신제품 ‘HPE 논스톱 서버’ 3종을 2일 공개했다.신제품은 엔트리급 모델인 T40 X6와 T50 X6, 하이엔드 모델인 T90 X6로 구성됐다. 기업의 핵심 업무를 상시 중단 없이 처리하도록 설계됐으며, 기존 운영 방식과 애플리케이션을 그대로 유지한 채 컴퓨팅과 네트워킹, 스토리지, 데이터 보호 기능을 현대화하는 데 초점을 맞췄다.HPE는 이번 신제품에 데이터 보안과 규제 준수 …"
+   ],
+   "source": "데일리시큐",
+   "cat": null,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=209900": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209900",
+   "title": "코헤시티 데이터 보호 기술, AWS 백업에 통합...온프레미스 워크로드 보호 확대",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209900",
+   "published": "2026-12-02T13:36:01+09:00",
+   "summary": [
+    "코헤시티가 자사의 데이터 보호 기술을 AWS의 완전 관리형 백업 서비스인 ‘AWS 백업’에 통합해 온프레미스 및 자체 관리 워크로드까지 보호 범위를 넓혔다고 2일 밝혔다.AWS 백업은 AWS 서비스와 하이브리드 환경의 데이터 보호를 중앙에서 자동화해 관리하는 서비스다. 이번 기술 통합으로 기업 고객은 자체 데이터센터에서 구동되는 워크로드와 아마존 엘라스틱 컴퓨트 클라우드(Amazon EC2)의 자체 관리형 워크로드까지 보호할 수 있게 됐다. 별도의 관리 도구를…"
+   ],
+   "source": "데일리시큐",
+   "cat": null,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=209899": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209899",
+   "title": "누적 회원 700만 소개팅 앱 ‘아만다’ 해킹…익명 게시글·위치정보까지 유출",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209899",
+   "published": "2026-12-02T13:17:53+09:00",
+   "summary": [
+    "누적 회원 700만명 이상을 보유한 국내 유명 소개팅 애플리케이션 ‘아만다’가 외부 해커의 공격을 받아 회원들의 개인정보가 유출됐다. 휴대전화번호와 이메일 등 기본적인 계정 정보뿐만 아니라 익명 게시판 작성자 식별 정보, 비밀 타임라인 게시글과 댓글, 위치 기반 활동 기록 등 개인의 내밀한 사생활과 관련된 정보까지 유출된 것으로 확인됐다.특히 아만다는 과거에도 회원정보 관리에 문제가 불거졌던 서비스다. 2024년에는 당시 운영사가 회원들의 프로필 사진을 무단으…"
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=209898": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209898",
+   "title": "마에스트로 포렌식, 다중 사건 디지털 증거 통합 분석 플랫폼 출시",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209898",
+   "published": "2026-12-02T13:14:18+09:00",
+   "summary": [
+    "디지털 포렌식 및 침해사고 분석 전문기업 마에스트로 포렌식(대표 김종광)이 여러 사건의 디지털 증거를 한곳에서 검색하고 교차 분석하는 통합 분석 플랫폼 ‘마에스트로 위즈덤 인피니티 원’을 2일 출시했다.기존 디지털 포렌식 조사는 사건별로 확보한 증거를 개별 분석하는 방식이 주를 이뤘다. 이 때문에 여러 사건에 걸쳐 동일한 인물이나 기기, 파일, 사용자 행위가 얽혀 있는지 확인하려면 각각의 분석 결과를 일일이 대조해야 했다. 최근 디지털 증거가 PC와 서버를 넘…"
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=209897": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209897",
+   "title": "기업 AI 성패 가르는 1순위는 ‘보안·거버넌스’, 2순위는 ‘데이터 정비’",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209897",
+   "published": "2026-12-02T12:57:52+09:00",
+   "summary": [
+    "인공지능(AI) 도입 성과를 결정짓는 핵심 요소는 AI 모델의 성능이나 예산 규모가 아닌 보안·거버넌스 체계와 정비된 데이터라는 조사 결과가 나왔다.파수 AI(대표 조규곤)는 국내 주요 기업과 기관의 AI·IT·보안 담당자 134명을 대상으로 진행한 설문조사 보고서 를 2일 공개했다.파수 AI 산하 연구조직인 FDI 리서치는 지난 10월 국내 조직의 AI 활용 데이터 관리 현황을 파악하기 위해 이번 조사를 실시했다.조사 결과 응답자들은 A"
+   ],
+   "source": "데일리시큐",
+   "cat": "ai",
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=209896": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209896",
+   "title": "[김승주 교수 칼럼] AI가 암호를 무너뜨린다면, 우리 전자정부는 멈추지 않을 수 있나?",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209896",
+   "published": "2026-12-02T08:47:23+09:00",
+   "summary": [
+    "최근 앤트로픽(Anthropic)이 일부 격자(lattice) 문제에 대한 새로운 양자 공격 알고리즘을 공개했다. 암호 전문가 그룹인 CIRG(Cryptography Incident Review Group)는 미국 국립표준기술연구소(NIST)의 현행 양자내성암호(PQC) 표준을 겨냥한 기존 공격법도 현실적으로는 실행하기 어려운데, 앤트로픽의 새 방법은 그보다 훨씬 더 많은 계산량을 필요로한다고 평가했다. 당장 현행 표준을 위협할 수준은 아니라는 얘기다. 그러면…"
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=209893": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209893",
+   "title": "포티넷, OT 보안 플랫폼 평가서 4년 연속 리더 선정…산업시설 AI 보안 강화",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209893",
+   "published": "2026-12-02T08:39:18+09:00",
+   "summary": [
+    "포티넷(Fortinet)이 글로벌 보안 시장 분석·자문기관 웨스트랜즈 어드바이저리(Westlands Advisory)의 ‘IT/OT 네트워크 보호 플랫폼 내비게이터 2026’ 평가에서 4년 연속 리더로 선정됐다고 2일 밝혔다.이번 평가에서는 IT와 OT 네트워크 간 통신을 보호하는 보안 기업의 기술 역량과 전략 방향을 종합적으로 분석했다. 주요 평가 항목은 네트워크 세그멘테이션(망 분리·구획화), IT·OT 경계 보호, 보안 원격 접속, 엔드포인트 보호, 위협…"
+   ],
+   "source": "데일리시큐",
+   "cat": null,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=209892": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209892",
+   "title": "아카마이, 기업 AI 에이전트 보안 강화…과도한 접근 권한·비인가 AI 사용 통제",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209892",
+   "published": "2026-12-02T08:34:32+09:00",
+   "summary": [
+    "AI 에이전트가 사람을 대신해 기업 데이터를 처리하고 업무시스템에 접근하는 사례가 늘면서 에이전트의 접근 권한과 자율적인 업무 수행 과정에서 발생할 수 있는 보안 위협을 관리하는 것이 기업의 새로운 과제로 떠오르고 있다.아카마이 테크놀로지스(아카마이코리아 대표 이경준)는 기업 내 AI 에이전트의 식별과 관리, 보안을 지원하는 신규 솔루션 ‘아카마이 에이전트 시큐리티(Akamai Agent Security)’를 2일 발표했다.기업이 자체 개발한 AI 에이전트뿐만…"
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=209891": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209891",
+   "title": "펜타시큐리티, 개발자 컨퍼런스 ‘PENCAKE 2026’ 개최…AI 시대 개발·보안 혁신 모색",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209891",
+   "published": "2026-12-02T08:25:04+09:00",
+   "summary": [
+    "사이버보안 전문기업 펜타시큐리티(대표 김태균)가 오는 12월 4일 서울 여의도 FKI타워에서 제4회 개발자 컨퍼런스 ‘PENCAKE(Penta Conference Advanced Knowledge Exchange) 2026’을 개최한다.PENCAKE는 펜타시큐리티 개발자들이 최신 기술과 실무 경험을 공유하고 개발 역량 강화와 협업을 도모하기 위해 마련된 사내 기술 컨퍼런스다. 올해는 ‘AI 네이티브(AI Native)’를 주제로 인공지능(AI) 기술의 실무 적…"
+   ],
+   "source": "데일리시큐",
+   "cat": null,
+   "sent": false
+  },
+  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72340": {
+   "id": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72340",
+   "title": "OpenSSL 제품 보안 업데이트 권고",
+   "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72340",
+   "published": "2026-12-02T00:00:00+09:00",
+   "summary": [
+    "OpenSSL 제품의 보안 취약점을 해결하기 위한 업데이트 적용을 권고합니다."
+   ],
+   "source": "KISA",
+   "cat": "security",
+   "sent": false
+  },
+  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72339": {
+   "id": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72339",
+   "title": "HPE 제품 보안 업데이트 권고",
+   "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72339",
+   "published": "2026-12-02T00:00:00+09:00",
+   "summary": [
+    "HPE 제품의 보안 취약점을 해결하기 위한 업데이트 적용을 권고합니다."
+   ],
+   "source": "KISA",
+   "cat": "security",
+   "sent": false
+  },
+  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72338": {
+   "id": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72338",
+   "title": "Linux 제품 보안 업데이트 권고",
+   "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72338",
+   "published": "2026-12-02T00:00:00+09:00",
+   "summary": [
+    "Linux 제품의 보안 취약점을 해결하기 위한 업데이트 적용을 권고합니다."
+   ],
+   "source": "KISA",
+   "cat": "security",
+   "sent": false
+  },
+  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72337": {
+   "id": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72337",
+   "title": "Jenkins 제품 보안 업데이트 권고",
+   "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72337",
+   "published": "2026-12-01T00:00:00+09:00",
+   "summary": [
+    "Jenkins 제품의 보안 취약점을 해결하기 위한 업데이트 적용을 권고합니다."
+   ],
+   "source": "KISA",
+   "cat": "security",
+   "sent": false
+  },
+  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72336": {
+   "id": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72336",
+   "title": "Apache 제품 보안 업데이트 권고",
+   "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72336",
+   "published": "2026-12-01T00:00:00+09:00",
+   "summary": [
+    "Apache 제품의 보안 취약점을 해결하기 위한 업데이트 적용을 권고합니다."
+   ],
+   "source": "KISA",
+   "cat": "security",
+   "sent": false
+  },
+  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72335": {
+   "id": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72335",
+   "title": "WordPress 플러그인 보안 업데이트 권고",
+   "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72335",
+   "published": "2026-12-01T00:00:00+09:00",
+   "summary": [
+    "WordPress 플러그인의 보안 취약점을 해결하기 위한 업데이트 적용을 권고합니다."
+   ],
+   "source": "KISA",
+   "cat": "security",
+   "sent": false
+  },
+  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72334": {
+   "id": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72334",
+   "title": "Vite 제품 보안 업데이트 권고",
+   "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72334",
+   "published": "2026-12-01T00:00:00+09:00",
+   "summary": [
+    "Vite 제품의 보안 취약점을 해결하기 위한 업데이트 적용을 권고합니다."
+   ],
+   "source": "KISA",
+   "cat": "security",
+   "sent": false
+  },
+  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72333": {
+   "id": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72333",
+   "title": "SolarWinds 제품 보안 업데이트 권고",
+   "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72333",
+   "published": "2026-11-30T00:00:00+09:00",
+   "summary": [
+    "SolarWinds 제품의 보안 취약점을 해결하기 위한 업데이트 적용을 권고합니다."
+   ],
+   "source": "KISA",
+   "cat": "security",
+   "sent": false
+  },
+  "https://d2.naver.com/news/4996935": {
+   "id": "https://d2.naver.com/news/4996935",
+   "title": "FE News 26년 12월 소식을 전해드립니다.",
+   "link": "https://d2.naver.com/news/4996935",
+   "published": "2026-12-02T14:47:55+09:00",
+   "summary": [
+    "26년 12월 소식에서는 다음과 같은 유용한 정보들을 만나보실 수 있습니다. 주요소식 ​ critical-script, 배달의민족 웹뷰 로딩 성능을 30% 개선한 인라인 스크립트 로딩 전략 이야기 서버 렌더링 없이 정적 파일로 배포하는 React 웹뷰는 번들을 받아 실행하고 렌더링한 뒤에야 API를 요청하므로, LCP가 모든 단계의 시간을 합친 만큼 길어진다. 저자는 HTML에 넣은 인라인 스크립트로 번들보다 먼저 API를 요청하고 메인 앱이 그 응답을 쓰게 …"
+   ],
+   "source": "네이버D2",
+   "cat": null,
+   "sent": false
   }
  },
  "last_sent": "2026-12-02"
