@@ -2,7 +2,7 @@ name: geeknews-digest
 
 on:
   schedule:
-    - cron: "0 */2 * * *" # 2시간마다 수집, 00:00 UTC(= 09:00 KST) 이후 첫 실행에서 전송
+    - cron: "7 */2 * * *" # 2시간마다(:07) 수집, 00:00 UTC(= 09:00 KST) 이후 첫 실행에서 전송
   workflow_dispatch:
     inputs:
       force:
