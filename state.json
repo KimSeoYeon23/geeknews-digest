@@ -2267,6 +2267,150 @@
    "source": "HN",
    "cat": "ai",
    "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/": {
+   "id": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
+   "title": "자율형 AI 공격, Perplexity 클라우드 자격 증명 탈취 시도",
+   "link": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
+   "published": "2026-12-03T06:06:22+09:00",
+   "summary": [
+    "자율형 AI 해킹 에이전트가 Perplexity를 표적으로 삼아 Amazon Bedrock을 통해 고급 AI 모델에 접근할 수 있는 클라우드 자격 증명을 훔치려 했으나 실패한 것으로 전해졌다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/": {
+   "id": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/",
+   "title": "새 안드로이드 악성코드 TZRat, 피해자 화면을 몰래 실시간 송출",
+   "link": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/",
+   "published": "2026-12-03T05:57:23+09:00",
+   "summary": [
+    "새로 발견된 안드로이드 원격 접근 트로이목마 TZRat은 공유 알림이나 상태 표시줄 표시 없이 기기 화면 전체를 실시간으로 스트리밍할 수 있다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "sent": false
+  },
+  "https://www.dwarkesh.com/p/no-internal-external-gap": {
+   "id": "https://www.dwarkesh.com/p/no-internal-external-gap",
+   "title": "Anthropic과 OpenAI는 비공개 내부 모델을 공개해야 한다",
+   "link": "https://www.dwarkesh.com/p/no-internal-external-gap",
+   "published": "2026-12-03T05:28:54+09:00",
+   "summary": [
+    "내부에서만 쓰이는 최신 모델과 외부 공개 모델 사이의 격차를 줄여야 한다는 주장으로, 두 회사의 내부 모델 공개를 촉구하는 글이다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "sent": false
+  },
+  "https://words.filippo.io/nsa-advisory/": {
+   "id": "https://words.filippo.io/nsa-advisory/",
+   "title": "NSA 권고문을 어떻게 볼 것인가",
+   "link": "https://words.filippo.io/nsa-advisory/",
+   "published": "2026-12-03T04:24:41+09:00",
+   "summary": [
+    "NSA가 발표한 보안 권고의 내용과 그 의미를 암호학 관점에서 짚어 보는 분석 글이다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "sent": false
+  },
+  "https://codeberg.org/ziglang/zig/pulls/37793": {
+   "id": "https://codeberg.org/ziglang/zig/pulls/37793",
+   "title": "Zig gets improved float parser/formatter",
+   "link": "https://codeberg.org/ziglang/zig/pulls/37793",
+   "published": "2026-12-03T03:42:21+09:00",
+   "summary": [
+    "Article URL: https://codeberg.org/ziglang/zig/pulls/37793 Comments URL: https://news.ycombinator.com/item?id=50733624 Points: 115 # Comments: 23"
+   ],
+   "source": "HN",
+   "cat": null,
+   "sent": false
+  },
+  "https://8e9f.github.io/amber_eye/": {
+   "id": "https://8e9f.github.io/amber_eye/",
+   "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
+   "link": "https://8e9f.github.io/amber_eye/",
+   "published": "2026-12-03T03:38:35+09:00",
+   "summary": [
+    "Article URL: https://8e9f.github.io/amber_eye/ Comments URL: https://news.ycombinator.com/item?id=50733552 Points: 123 # Comments: 64"
+   ],
+   "source": "HN",
+   "cat": null,
+   "sent": false
+  },
+  "https://engineering.moab.com/posts/subminute-ci/": {
+   "id": "https://engineering.moab.com/posts/subminute-ci/",
+   "title": "Subminute CI",
+   "link": "https://engineering.moab.com/posts/subminute-ci/",
+   "published": "2026-12-03T02:54:06+09:00",
+   "summary": [
+    "Article URL: https://engineering.moab.com/posts/subminute-ci/ Comments URL: https://news.ycombinator.com/item?id=50732761 Points: 106 # Comments: 43"
+   ],
+   "source": "HN",
+   "cat": null,
+   "sent": false
+  },
+  "https://twitter.com/FortniteStatus/status/2128130519758234032": {
+   "id": "https://twitter.com/FortniteStatus/status/2128130519758234032",
+   "title": "Fortnite is now available on Linux through Proton",
+   "link": "https://twitter.com/FortniteStatus/status/2128130519758234032",
+   "published": "2026-12-03T02:42:25+09:00",
+   "summary": [
+    "Article URL: https://twitter.com/FortniteStatus/status/2128130519758234032 Comments URL: https://news.ycombinator.com/item?id=50732593 Points: 157 # Comments: 80"
+   ],
+   "source": "HN",
+   "cat": null,
+   "sent": false
+  },
+  "https://www.apple.com": {
+   "id": "https://www.apple.com",
+   "title": "Apple honors Warren Buffett on their homepage",
+   "link": "https://www.apple.com",
+   "published": "2026-12-03T02:21:17+09:00",
+   "summary": [
+    "Article URL: https://www.apple.com Comments URL: https://news.ycombinator.com/item?id=50732263 Points: 248 # Comments: 78"
+   ],
+   "source": "HN",
+   "cat": null,
+   "sent": false
+  },
+  "https://news.ycombinator.com/item?id=50716606": {
+   "id": "https://news.ycombinator.com/item?id=50716606",
+   "title": "Ask HN: Who is hiring? (December 2026)",
+   "link": "https://news.ycombinator.com/item?id=50716606",
+   "published": "2026-12-02T01:01:40+09:00",
+   "summary": [
+    "Please state the location and include REMOTE for remote work, REMOTE (US) or similar if the country is restricted, and ONSITE when remote work is not an option. Please only post if you personally are part of the hiring company—no recruiting firms or job board…"
+   ],
+   "source": "HN",
+   "cat": null,
+   "sent": false
+  },
+  "https://huggingface.co/blog/voice-code-bench": {
+   "id": "https://huggingface.co/blog/voice-code-bench",
+   "title": "Voice Code Bench, Open ASR 리더보드에 합류",
+   "link": "https://huggingface.co/blog/voice-code-bench",
+   "published": "2026-12-02T09:00:00+09:00",
+   "summary": [
+    "음성 코드 벤치마크 Voice Code Bench가 음성 인식(ASR) 모델을 비교하는 Open ASR 리더보드에 새로 추가됐다."
+   ],
+   "source": "HF",
+   "cat": "ai",
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=209913": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209913",
+   "title": "[단독] 기업 MRO 전문기업 서브원 해킹…임직원은 물론 고객사·협력사 개인정보까지 유출",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209913",
+   "published": "2026-12-03T06:54:29+09:00",
+   "summary": [
+    "기업 소모성자재(MRO) 구매·유통 전문기업 서브원(SERVEONE)이 외부 해킹 공격을 받아 자사 직원은 물론 일부 고객사와 협력사 임직원의 개인정보까지 유출된 것으로 확인됐다.서브원이 지난 11월 14일 공식 홈페이지에 게시한 개인정보 유출 사고 안내문에 따르면 외부 공격자는 11월 10일경 회사 경영지원 시스템에 비인가 접근했다. 회사는 12일 개인정보 유출 사실을 인지했다.유출된 개인정보는 성명, 아이디, 이메일, 생년월일, 사무실 주소와 전화번호, 암…"
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "sent": false
   }
  },
  "last_sent": "2026-12-02"
