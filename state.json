@@ -2194,6 +2194,79 @@
    "source": "HN",
    "cat": null,
    "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/": {
+   "id": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
+   "title": "AI 침투 테스트 도구가 ISP 리눅스 서버 침해와 고객 정보 탈취에 악용됨",
+   "link": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
+   "published": "2026-12-03T04:30:57+09:00",
+   "summary": [
+    "해커들이 침투 테스트 프레임워크 CyberStrikeAI를 악용해 한 인터넷 서비스 제공업체(ISP)의 리눅스 시스템에 침입했다.",
+    "이들은 가입자 기록을 조회하고 PHP 웹셸을 심은 것으로 알려졌다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/": {
+   "id": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
+   "title": "폭스콘, 해커의 1,500만 달러 요구 후 보안 침해 사실 확인",
+   "link": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
+   "published": "2026-12-03T04:28:48+09:00",
+   "summary": [
+    "전자제품 제조사 폭스콘은 위협 행위자 WhiteArmor가 55GB 데이터를 탈취했다고 주장하며 1,500만 달러를 요구한 뒤 보안 침해를 확인했다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "sent": false
+  },
+  "https://marcarea.com/weblog/2026/11/04/ai-and-me": {
+   "id": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+   "title": "프리랜서 웹 개발의 종말",
+   "link": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+   "published": "2026-12-03T03:00:41+09:00",
+   "summary": [
+    "AI의 발전으로 프리랜서 웹 개발 시장이 어떻게 변화하는지 다룬 글이다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "sent": false
+  },
+  "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings": {
+   "id": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
+   "title": "의원들, 엔비디아 젠슨 황의 국가안보 관련 '고의적 외면' 지적",
+   "link": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
+   "published": "2026-12-03T01:47:26+09:00",
+   "summary": [
+    "미국 의원들이 엔비디아 CEO 젠슨 황이 국가안보 문제에 대해 고의적으로 외면했다고 청문회에서 지적했다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "sent": false
+  },
+  "https://anil.recoil.org/notes/ai-prepping": {
+   "id": "https://anil.recoil.org/notes/ai-prepping",
+   "title": "중기적 관점에서의 AI '대비'",
+   "link": "https://anil.recoil.org/notes/ai-prepping",
+   "published": "2026-12-03T01:04:33+09:00",
+   "summary": [
+    "AI 발전에 중장기적으로 대비하는 방법을 개인적 관점에서 논한 글이다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "sent": false
+  },
+  "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880": {
+   "id": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+   "title": "엔비디아, 스페이스X와 협력해 우주 데이터센터 구축 추진",
+   "link": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+   "published": "2026-12-03T00:41:51+09:00",
+   "summary": [
+    "엔비디아가 스페이스X와 협력하여 데이터센터를 우주에 배치하는 계획을 발표했다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "sent": false
   }
  },
  "last_sent": "2026-12-02"
