@@ -1714,6 +1714,69 @@
    "source": "네이버D2",
    "cat": null,
    "sent": false
+  },
+  "https://news.hada.io/topic?id=38242": {
+   "id": "https://news.hada.io/topic?id=38242",
+   "title": "Show GN: Blyck - AI가 열려 있는 터미널·SSH·DB 화면을 직접 보고 명령을 실행하는 데스크톱 작업대",
+   "link": "https://news.hada.io/topic?id=38242",
+   "published": "2026-12-02T18:07:33+09:00",
+   "summary": [
+    "Blyck은 터미널·SSH·DB·편집기를 한 창에 두고, AI 채팅(Claude 또는 Codex)이 지금 열려 있는 칸을 직접 읽고 필요한 명령이나 SQL을 실행하는 Windows·macOS 앱입니다. blyck.dev에서 받아 설치하면 카드 등록 없이 14일 체험이 시작되고, 앱 안의 예시 DB(작은 가게 주문 장부)에 \"지난달 가장 많이 팔린 상품 5개\"처럼 물어보면 흐름을 바로 볼 수 있습니다. Blyck을 만들고 있는 이종민입니다. AI에게 서버 문제를…"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38239": {
+   "id": "https://news.hada.io/topic?id=38239",
+   "title": "Show GN: Kubeast - 내 권한 안에서만 읽고 바꾸는 AI가 들어간 쿠버네티스 멀티 클러스터 웹 콘솔(Opensource)",
+   "link": "https://news.hada.io/topic?id=38239",
+   "published": "2026-12-02T16:50:09+09:00",
+   "summary": [
+    "Kubeast는 쿠버네티스 클러스터 여러 개를 웹 콘솔 하나에서 보고 관리하는 오픈소스예요. 콘솔 안의 AI 어시스턴트에게 클러스터 상황을 물어볼 수도 있어요. 위 링크의 체험판에서 설치나 가입, 메일 입력 없이 콘솔 화면 여덟 개를 바로 눌러 볼 수 있습니다. 화면은 예시 데이터로 채웠고, 체험판에는 모델이 없어서 AI 채팅엔 미리 준비한 대화가 나와요. 컴퓨터에서 보시면 편해요. 제가 혼자 만들고 있는 개인 프로젝트이고, MIT 라이선스로 공개했어요. 왜 …"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html": {
+   "id": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
+   "title": "TZRat: 안드로이드 기기를 몰래 장악해 화면을 원격 전송하는 신종 악성코드",
+   "link": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
+   "published": "2026-12-02T18:26:17+09:00",
+   "summary": [
+    "TZRat은 감염된 안드로이드 기기를 원격으로 제어하고 피해자 화면을 공격자 서버로 실시간 전송하는 새로운 악성코드 계열이다.",
+    "이 악성코드를 유포하는 캠페인이 안드로이드 기기를 대상으로 진행되고 있는 것으로 보고됐다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/": {
+   "id": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/",
+   "title": "구글, 안드로이드 보안 및 사기 방지 기능 강화",
+   "link": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/",
+   "published": "2026-12-02T17:54:02+09:00",
+   "summary": [
+    "구글이 온라인 사기, 의심스러운 전화, 소셜 엔지니어링 공격으로부터 사용자를 보호하기 위해 안드로이드의 보안·개인정보 기능을 개선했다고 발표했다.",
+    "Google has announced new Android security and privacy improvements to protect users against online scams, suspicious calls, and social engineering attacks."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "sent": false
+  },
+  "https://xetera.dev/article/finding-your-isp-routers-credentials": {
+   "id": "https://xetera.dev/article/finding-your-isp-routers-credentials",
+   "title": "ISP 공유기의 기본 관리자 계정 정보를 찾는 방법",
+   "link": "https://xetera.dev/article/finding-your-isp-routers-credentials",
+   "published": "2026-12-02T09:08:29+09:00",
+   "summary": [
+    "인터넷 제공업체(ISP) 공유기의 로그인 자격 증명을 찾는 방법을 다룬 글이다.",
+    "Finding your ISP router's credentials"
+   ],
+   "source": "HN",
+   "cat": "security",
+   "sent": false
   }
  },
  "last_sent": "2026-12-02"
