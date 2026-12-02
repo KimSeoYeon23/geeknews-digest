@@ -229,7 +229,242 @@
    ],
    "cat": null,
    "sent": false
+  },
+  "https://news.hada.io/topic?id=38216": {
+   "id": "https://news.hada.io/topic?id=38216",
+   "title": "워런 버핏 별세",
+   "link": "https://news.hada.io/topic?id=38216",
+   "published": "2026-12-02T09:37:37+09:00",
+   "summary": [
+    "Warren Buffett이 96세로 별세했으며 Berkshire Hathaway가 사망 소식을 발표함. 약 1,600억 달러의 개인 재산을 일군 투자자이자 자선사업가였음",
+    "Berkshire를 이끈 60년 동안 연복리 수익률 약 20% 를 기록해 S&P 500의 거의 두 배에 달하는 성과를 냄"
+   ],
+   "cat": null,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38215": {
+   "id": "https://news.hada.io/topic?id=38215",
+   "title": "Cursor가 이제 Grok Build가 됩니다",
+   "link": "https://news.hada.io/topic?id=38215",
+   "published": "2026-12-02T09:30:02+09:00",
+   "summary": [
+    "AI 개발 시대를 열었던 Cursor가 SpaceX에 인수된 뒤, 이제 Grok Build로 이름을 바꿈",
+    "기존 IDE 기능, 에이전트 세션, 타사 모델 지원은 그대로 이용할 수 있음"
+   ],
+   "cat": "ai",
+   "sent": true
+  },
+  "https://news.hada.io/topic?id=38214": {
+   "id": "https://news.hada.io/topic?id=38214",
+   "title": "Show GN: 지역별 용달 요금 – 실제 화물 운송 5년 데이터 기반 요금 통계",
+   "link": "https://news.hada.io/topic?id=38214",
+   "published": "2026-12-02T09:20:44+09:00",
+   "summary": [
+    "전국 17개"
+   ],
+   "cat": null,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38213": {
+   "id": "https://news.hada.io/topic?id=38213",
+   "title": "Ask GN: Flutter/RN 앱을 iOS 로 처음 내보낼 때 제일 오래 걸린 단계가 뭐였나요?",
+   "link": "https://news.hada.io/topic?id=38213",
+   "published": "2026-12-02T09:17:40+09:00",
+   "summary": [],
+   "cat": null,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38212": {
+   "id": "https://news.hada.io/topic?id=38212",
+   "title": "슬롭 코드 패턴 총정리",
+   "link": "https://news.hada.io/topic?id=38212",
+   "published": "2026-12-02T09:03:52+09:00",
+   "summary": [
+    "슬롭(slop) 은 겉보기엔 멀쩡하지만 코드만 늘리고 유지보수를 어렵게 만드는 코드를 뜻함. AI가 작성한 코드에서 발견한 패턴을 위험도와 수정 방법까지 함께 정리함",
+    "불필요한 추상화는 목적이 불분명한 저수준 클래스, 사라진 의존성을 붙잡는 파사드, 한 번만 쓰는 재사용 구조 등으로 나타남"
+   ],
+   "cat": "ai",
+   "sent": true
+  },
+  "https://news.hada.io/topic?id=38211": {
+   "id": "https://news.hada.io/topic?id=38211",
+   "title": "Backblaze, B2 파일 이름을 광고 추적기에 다시 전송",
+   "link": "https://news.hada.io/topic?id=38211",
+   "published": "2026-12-02T08:31:18+09:00",
+   "summary": [
+    "Simon Fondrie-Teitler가 Backblaze 사이트를 확인한 결과, 사용자 파일 이름이 LinkedIn으로 전송되고 있다고 밝힘",
+    "확인 계기는 Backblaze의 새 개인정보 처리방침을 둘러싼 논란이었음"
+   ],
+   "cat": "security",
+   "sent": true
+  },
+  "https://news.hada.io/topic?id=38210": {
+   "id": "https://news.hada.io/topic?id=38210",
+   "title": "2026년 Advent of Code",
+   "link": "https://news.hada.io/topic?id=38210",
+   "published": "2026-12-02T07:31:45+09:00",
+   "summary": [
+    "Advent of Code는 다양한 수준의 프로그래머를 위한 프로그래밍 퍼즐 어드벤트 캘린더로, 원하는 언어로 풀 수 있음",
+    "12월 1일부터 12일까지 한국 시간 오후 2시에 새 문제가 열림. 하루에 두 문제씩, 총 24개의 별을 모을 수 있음"
+   ],
+   "cat": null,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38209": {
+   "id": "https://news.hada.io/topic?id=38209",
+   "title": "Michael Caine 별세",
+   "link": "https://news.hada.io/topic?id=38209",
+   "published": "2026-12-02T06:33:05+09:00",
+   "summary": [
+    "배우 Michael Caine이 93세로 런던 자택에서 별세했으며, 가족은 아내와 자녀, 손주들이 지켜보는 가운데 평온하게 세상을 떠났다고 밝힘",
+    "60년에 걸쳐 영화 160편에 출연했으며, 《Hannah and Her Sisters》와 《The Cider House Rules》로 아카데미 남우조연상을 두 차례 수상함"
+   ],
+   "cat": null,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38207": {
+   "id": "https://news.hada.io/topic?id=38207",
+   "title": "ty 1.0: 빠른 Python 타입 검사기와 언어 서버",
+   "link": "https://news.hada.io/topic?id=38207",
+   "published": "2026-12-02T05:47:28+09:00",
+   "summary": [
+    "Astral이 Rust로 작성한 ty 1.0을 출시하고 이제 프로덕션 사용을 권장함. mypy, Pyright, Pyrefly의 대안으로 개발한 Python 타입 검사기이자 언어 서버임",
+    "OpenAI의 기본 타입 검사기로 수백만 줄의 핵심 Python 코드를 검사하고 있으며, 내부 전환 결과 속도는 중앙값 기준 24배 향상, 최대 메모리 사용량은 73% 감소함"
+   ],
+   "cat": null,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38206": {
+   "id": "https://news.hada.io/topic?id=38206",
+   "title": "Claude 5분 프롬프트 캐시 vs GPT 30분 캐시: 잠시 멈추는 데 드는 비용",
+   "link": "https://news.hada.io/topic?id=38206",
+   "published": "2026-12-02T05:44:28+09:00",
+   "summary": [
+    "코딩 에이전트는 프롬프트 캐시가 만료되면 이전 대화와 도구 출력을 다시 캐시에 써야 함. Requesty가 30일간 API 사용량을 분석한 결과, 이 추가 비용은 전체 청구액의 Claude 23.1%, GPT 9.3% 였음",
+    "비교한 모델의 기본 캐시 유지 시간은 Claude 5분, GPT 최소 30분이었음. 5~30분 쉬었다가 재개할 때 발생한 추가 비용만 보면 전체 청구액의 Claude 15.2%, GPT 0.8%였음"
+   ],
+   "cat": "ai",
+   "sent": true
+  },
+  "https://news.hada.io/topic?id=38205": {
+   "id": "https://news.hada.io/topic?id=38205",
+   "title": "Amazon Ergo: 빠르고 비용 효율적인 오픈 웨이트 모델",
+   "link": "https://news.hada.io/topic?id=38205",
+   "published": "2026-12-02T05:41:28+09:00",
+   "summary": [
+    "Amazon이 기업용 에이전트와 소프트웨어 개발을 위한 추론 모델 Ergo를 오픈 웨이트로 공개함. 자체 하드웨어에서 실행하거나 자체 데이터로 맞춤화할 수 있음",
+    "Amazon이 공개한 코딩 벤치마크 7개에서 미국 오픈 웨이트 모델 중 1위를 기록함. 학습에서 제외한 Amazon 내부 업무 평가에서는 비교 대상 오픈 웨이트 모델과 이전 세대 비공개 모델인 GPT-5.5, Opus 4.8을 앞섬"
+   ],
+   "cat": "ai",
+   "sent": true
+  },
+  "https://news.hada.io/topic?id=38204": {
+   "id": "https://news.hada.io/topic?id=38204",
+   "title": "Micromorts - 일상 활동 중 사망할 확률 시각화",
+   "link": "https://news.hada.io/topic?id=38204",
+   "published": "2026-12-02T04:57:58+09:00",
+   "summary": [
+    "100만 분의 1의 사망 확률을 뜻하는 마이크로모트로 활동별 위험을 비교하며, 177개 위험의 계산값과 범위, 주의사항을 공개함",
+    "각 수치는 동일한 모집단과 기간의 사망자 수와 노출량으로 계산하며, 집계 자료가 없는 경우 신뢰도가 낮은 추정치로 표시하고 가정을 명시함"
+   ],
+   "cat": null,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38203": {
+   "id": "https://news.hada.io/topic?id=38203",
+   "title": "C++도 따라잡아야 한다 - 라이브러리와 패키지 도구부터",
+   "link": "https://news.hada.io/topic?id=38203",
+   "published": "2026-12-02T04:54:58+09:00",
+   "summary": [
+    "C++의 현대적 애플리케이션 개발을 가로막는 핵심은 메모리 안전성만이 아니라 조합 가능한 라이브러리와 일관된 패키지 도구의 부족임",
+    "C++ 대신 Rust로 개발한 Runvil은 기존 라이브러리를 결합해 50일 만에 AI 프롬프트 런타임, 추론 게이트웨이, 플러그인, 데스크톱 IDE를 갖췄으며, 언어 선택의 결정적 제약은 개발 일정이었음"
+   ],
+   "cat": null,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38202": {
+   "id": "https://news.hada.io/topic?id=38202",
+   "title": "마이클 케인 별세",
+   "link": "https://news.hada.io/topic?id=38202",
+   "published": "2026-12-02T04:51:58+09:00",
+   "summary": [
+    "영국 배우 Michael Caine이 런던 자택에서 93세로 별세했으며, 소속사 Creative Artists Agency가 사망을 확인함",
+    "전후 빈곤한 노동계급 가정 출신으로 100편이 넘는 영화에 출연했으며, 코미디부터 첩보물, 드라마, 역사 대작까지 폭넓은 배역을 소화함"
+   ],
+   "cat": null,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38201": {
+   "id": "https://news.hada.io/topic?id=38201",
+   "title": "블랙프라이데이 직후, 주력으로 사용하던 Claude 모델 이용이 정지됐다",
+   "link": "https://news.hada.io/topic?id=38201",
+   "published": "2026-12-02T03:39:41+09:00",
+   "summary": [
+    "온라인 상점용 AI 고객지원 서비스를 운영하는 Konvo AI는 배송 문의와 반품이 몰리는 블랙프라이데이 직후 Claude Opus 5.5 이용이 정지됐다고 밝힘",
+    "일주일 전 추론 제공업체가 정책 위반 가능성을 알리며 24시간 내 해명을 요구함. Konvo AI는 의심받은 요청이 에이전트 변경 전후의 답변을 비교하는 회귀 테스트였다고 밝혔으며, 구체적인 정지 사유는 전달받지 못함"
+   ],
+   "cat": "ai",
+   "sent": true
+  },
+  "https://news.hada.io/topic?id=38200": {
+   "id": "https://news.hada.io/topic?id=38200",
+   "title": "암호화의 종말? ‘AI가 RSA를 깼다’는 소문은 어떻게 퍼졌나",
+   "link": "https://news.hada.io/topic?id=38200",
+   "published": "2026-12-02T03:36:40+09:00",
+   "summary": [
+    "AI 기업이 2048비트 RSA를 해독했다는 소문과 달리, Anthropic이 공개한 결과는 특정 양자내성 암호 제안을 겨냥한 순수 이론적 양자 알고리듬이었음",
+    "새 양자 알고리듬은 일부 격자 문제에서 이론적 개선을 보였지만, 현행 ML-KEM과 ML-DSA에 적용하면 기존 공격보다 훨씬 많은 연산이 필요함"
+   ],
+   "cat": "security",
+   "sent": true
+  },
+  "https://news.hada.io/topic?id=38199": {
+   "id": "https://news.hada.io/topic?id=38199",
+   "title": "양자내성암호는 여전히 안전하다",
+   "link": "https://news.hada.io/topic?id=38199",
+   "published": "2026-12-02T02:38:18+09:00",
+   "summary": [
+    "Anthropic이 격자 기반 암호 문제를 푸는 새로운 양자 알고리듬 연구를 공개했지만, 순수 이론 연구로 현재 배포된 ML-KEM과 ML-DSA의 보안에는 영향을 주지 않음",
+    "공격을 단순하게 구현해도 최소 수십억 개의 논리 큐비트가 필요하며, 이를 실행할 양자컴퓨터는 아직 존재하지 않음"
+   ],
+   "cat": "security",
+   "sent": true
+  },
+  "https://news.hada.io/topic?id=38198": {
+   "id": "https://news.hada.io/topic?id=38198",
+   "title": "목표는 효과가 없다. 자신의 가치관에 의지하라",
+   "link": "https://news.hada.io/topic?id=38198",
+   "published": "2026-12-02T02:35:18+09:00",
+   "summary": [
+    "목표 설정과 달성은 별개이며, 원하는 결과를 정하는 것만으로는 일상이 바뀌지 않음",
+    "새로운 목표를 이루려면 현재 활동 일부를 새로운 습관으로 대체해야 하지만, 무엇을 포기할지 정하는 어려움 때문에 목표를 미루거나 잊기 쉬움"
+   ],
+   "cat": null,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38197": {
+   "id": "https://news.hada.io/topic?id=38197",
+   "title": "가짜 Meta Ads Manager 앱들이 App Store 심사 통과, 두 앱은 Apple 검색 광고 최상단에 노출",
+   "link": "https://news.hada.io/topic?id=38197",
+   "published": "2026-12-02T01:34:38+09:00",
+   "summary": [
+    "정상 업무 도구로 심사를 통과한 뒤 원격 스위치로 Meta 로그인 화면을 활성화하는 사칭 앱들이 발견됨. 앱 업데이트 없이 동작을 바꿔 승인 당시와 다른 기능을 실행함",
+    "2026년 11월 30일과 12월 1일, 서로 다른 사칭 앱이 Apple 검색 광고 최상단에 올라 공식 Meta 앱보다 먼저 노출됨"
+   ],
+   "cat": "security",
+   "sent": true
+  },
+  "https://news.hada.io/topic?id=38195": {
+   "id": "https://news.hada.io/topic?id=38195",
+   "title": "Show GN: 순수 Swift HTML5·Readability 패키지 OozooHTML과 웹 리더에서 분리한 Swift 패키지 3종",
+   "link": "https://news.hada.io/topic?id=38195",
+   "published": "2026-12-01T23:29:58+09:00",
+   "summary": [
+    "OozooHTML (https://github.com/oozoofrog/OozooHTML): WebKit·libxml2·JS 런타임 없이 Foundation만으로 구현한 WHATWG HTML5 토크나이저·트리 빌더, CSS 셀렉터(querySelector/querySelectorAll), Mozilla Readability 0.6.0 포팅, Turndown 7.2.5 + GFM 변환기입니다. (iOS 16 / macOS 13, 테스트 40개)"
+   ],
+   "cat": null,
+   "sent": false
   }
  },
- "last_sent": "2026-12-01"
+ "last_sent": "2026-12-02"
 }
