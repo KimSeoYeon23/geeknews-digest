@@ -1777,6 +1777,79 @@
    "source": "HN",
    "cat": "security",
    "sent": false
+  },
+  "https://news.hada.io/topic?id=38246": {
+   "id": "https://news.hada.io/topic?id=38246",
+   "title": "코드 기반 AI 일러스트레이션은 이미지 모델이 만든 이미지보다 더 유용함",
+   "link": "https://news.hada.io/topic?id=38246",
+   "published": "2026-12-02T20:33:57+09:00",
+   "summary": [
+    "2026년 하반기 프런티어 LLM은 시각적 추론과 디자인 능력이 향상되어 텍스트 출력만으로도 코드를 작성해 유용한 이미지를 만들고 수정할 수 있음",
+    "Gemini 4 Neon으로 만든 카카포 보호 포스터는 SVG 결과물이라 텍스트와 개별 요소를 직접 편집할 수 있었음"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html": {
+   "id": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
+   "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
+   "link": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
+   "published": "2026-12-02T20:30:00+09:00",
+   "summary": [
+    "Almost every time I talk with people about AI, it's being pushed from the top down. Leadership decides the company needs it, and people in HR, finance, legal, and business development are expected to start using new tools. It rarely starts from the bottom up,…"
+   ],
+   "source": "THN",
+   "cat": "ai",
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/": {
+   "id": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
+   "title": "HPE warns of hardcoded credentials in Networking COP platform",
+   "link": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
+   "published": "2026-12-02T20:31:04+09:00",
+   "summary": [
+    "Hewlett Packard Enterprise (HPE) released security updates to patch 21 vulnerabilities in its Networking Central On-Premises (COP) management platform, including two maximum-severity hardcoded credentials flaws. [...]"
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/": {
+   "id": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
+   "title": "FBI warns of scammers impersonating European venture capitalists",
+   "link": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
+   "published": "2026-12-02T19:16:28+09:00",
+   "summary": [
+    "The FBI warned technology startups across the United States that criminals are targeting them by posing as European venture capitalists. [...]"
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "sent": false
+  },
+  "https://deepmind.google/models/gemma/cellgemma/": {
+   "id": "https://deepmind.google/models/gemma/cellgemma/",
+   "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+   "link": "https://deepmind.google/models/gemma/cellgemma/",
+   "published": "2026-12-02T17:41:23+09:00",
+   "summary": [
+    "Article URL: https://deepmind.google/models/gemma/cellgemma/ Comments URL: https://news.ycombinator.com/item?id=50726701 Points: 192 # Comments: 46"
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "sent": false
+  },
+  "https://sharamp.com/personal/moat/": {
+   "id": "https://sharamp.com/personal/moat/",
+   "title": "The Moat Is Sinking",
+   "link": "https://sharamp.com/personal/moat/",
+   "published": "2026-12-02T07:15:36+09:00",
+   "summary": [
+    "Article URL: https://sharamp.com/personal/moat/ Comments URL: https://news.ycombinator.com/item?id=50721809 Points: 130 # Comments: 135"
+   ],
+   "source": "HN",
+   "cat": null,
+   "sent": false
   }
  },
  "last_sent": "2026-12-02"
