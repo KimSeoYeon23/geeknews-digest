@@ -1,0 +1,12 @@
+name = "news-schedule-trigger"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+[triggers]
+crons = [
+  "0 */2 * * *",
+  "37 22 * * 3",
+  "0 13 * * 4",
+  "30 12 * * 6",
+  "35 * * * *",
+]
