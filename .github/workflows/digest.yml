@@ -25,14 +25,67 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install -r requirements.txt
-      - run: python digest.py --send ${{ inputs.force && '--force' || '' }}
+      - name: Install dependencies
+        run: |
+          set -o pipefail
+          pip install -r requirements.txt 2>&1 | tee -a /tmp/digest.log
+      - name: Run digest
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          set -o pipefail
+          python digest.py --send ${{ inputs.force && '--force' || '' }} 2>&1 | tee -a /tmp/digest.log
       - name: commit state
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add state.json
-          git diff --cached --quiet || (git commit -m "update state" && git push)
+          set -o pipefail
+          {
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add state.json
+            git diff --cached --quiet || (git commit -m "update state" && git push)
+          } 2>&1 | tee -a /tmp/digest.log
+      - name: Notify error to Discord
+        if: failure()
+        env:
+          DISCORD_ERROR_WEBHOOK_URL: ${{ secrets.DISCORD_ERROR_WEBHOOK_URL }}
+          CATEGORY: geeknews
+          WORKFLOW_NAME: ${{ github.workflow }}
+          EVENT_NAME: ${{ github.event_name }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request
+          from pathlib import Path
+
+          url = os.environ.get("DISCORD_ERROR_WEBHOOK_URL", "").strip()
+          if not url:
+              raise SystemExit(0)
+
+          log_path = Path("/tmp/digest.log")
+          tail = ""
+          if log_path.exists():
+              lines = log_path.read_text(errors="replace").splitlines()[-40:]
+              tail = "\n".join(lines).replace("```", "'''")
+
+          header = (
+              f"🚨 **[{os.environ['CATEGORY']}] 워크플로우 실행 실패**\n"
+              f"작업: {os.environ['WORKFLOW_NAME']} | 이벤트: `{os.environ['EVENT_NAME']}`\n"
+              f"실행 로그: {os.environ['RUN_URL']}"
+          )
+          if tail:
+              budget = max(100, 1950 - len(header) - 10)
+              if len(tail) > budget:
+                  tail = "…\n" + tail[-(budget - 2):]
+              content = f"{header}\n```\n{tail}\n```"
+          else:
+              content = header
+
+          body = json.dumps({"content": content[:1950], "flags": 4, "allowed_mentions": {"parse": []}}).encode()
+          req = urllib.request.Request(
+              url,
+              data=body,
+              headers={"User-Agent": "DiscordBot (error-notifier, 1.0)", "Content-Type": "application/json"},
+          )
+          urllib.request.urlopen(req, timeout=20).read()
+          PY
