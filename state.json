@@ -1850,6 +1850,18 @@
    "source": "HN",
    "cat": null,
    "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/": {
+   "id": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/",
+   "title": "WhatsApp, 구형 iOS 기기의 로그인 차단",
+   "link": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/",
+   "published": "2026-12-02T22:05:42+09:00",
+   "summary": [
+    "WhatsApp이 악성코드 공격으로부터 기기를 보호하기 위해 오래된 iOS 버전을 사용하는 iPhone 사용자들을 모두 로그아웃시키고 로그인을 막고 있다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "sent": false
   }
  },
  "last_sent": "2026-12-02"
