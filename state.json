@@ -1976,6 +1976,224 @@
    "source": "HF",
    "cat": "ai",
    "sent": false
+  },
+  "https://news.hada.io/topic?id=38261": {
+   "id": "https://news.hada.io/topic?id=38261",
+   "title": "경쟁 우위의 해자가 가라앉고 있다",
+   "link": "https://news.hada.io/topic?id=38261",
+   "published": "2026-12-03T02:37:39+09:00",
+   "summary": [
+    "개발자가 찾아내는 에이전트 조율 기법과 작업 흐름 은 자신의 장기적 경쟁력보다 Anthropic이 모델에 흡수할 아이디어를 제공하는 무급 실험이 될 수 있음",
+    "모델이 래퍼 제품의 경쟁 우위를 잠식한 것처럼, 엔지니어가 구축한 작업 방식 도 같은 위협을 받을 수 있음"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38260": {
+   "id": "https://news.hada.io/topic?id=38260",
+   "title": "벤치마크 점수는 왜 왜곡되기 시작하나 — 지수 개편과 Terminal-Bench 2.1 이후의 급락",
+   "link": "https://news.hada.io/topic?id=38260",
+   "published": "2026-12-03T02:37:26+09:00",
+   "summary": [
+    "Folkbench 팀에서 썼습니다. 2026년 12월 1일까지의 공개 평가 방법 변경 기록과 강화학습 논문을 정리한 글입니다. 핵심은 이겁니다. 모델이 일곱 주 만에 추론 능력을 잃은 게 아니라, 자가 바뀌었습니다. 9월 초 Artificial Analysis Intelligence Index v4.3에서는 선두 오픈 웨이트 모델이 클로즈드 선두와 3점 차이였습니다. 공개 Terminal-Bench 2.1에서는 DeepSeek V4.1 Flash(90.6%),…"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38259": {
+   "id": "https://news.hada.io/topic?id=38259",
+   "title": "NSA, 포스트 양자 암호로 즉각 전환 권고",
+   "link": "https://news.hada.io/topic?id=38259",
+   "published": "2026-12-03T02:34:39+09:00",
+   "summary": [
+    "NSA 가 국가안보시스템(NSS) 소유자, 운영자, 공급업체에 포스트 양자 암호(PQC) 전환을 즉시 가속하라고 권고함",
+    "Frontier SI 기업들의 최근 발견 은 기존 양자컴퓨팅 우려와 함께 민감한 정보를 보호하는 암호 시스템에 중대한 위협이 됨"
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38258": {
+   "id": "https://news.hada.io/topic?id=38258",
+   "title": "쓰라린 교훈이 당신의 AI 팩토리를 집어삼켰다",
+   "link": "https://news.hada.io/topic?id=38258",
+   "published": "2026-12-03T01:40:25+09:00",
+   "summary": [
+    "더 크고 똑똑한 모델이 등장하면 모델 위에 덧붙인 워크플로와 하네스 가 효용을 잃지만, 많은 사용자는 수개월 동안 낡은 방식을 고수함",
+    "복잡한 지시가 항상 성능을 높이지는 않음. Zstd 구현 에이전트 실험 에서는 추가 지시가 없는 조건이 평균을 크게 웃돌았고, 인기 있는 테스트 스킬은 부진했음"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38257": {
+   "id": "https://news.hada.io/topic?id=38257",
+   "title": "\"AI\"에 반대하는 이유",
+   "link": "https://news.hada.io/topic?id=38257",
+   "published": "2026-12-03T01:37:25+09:00",
+   "summary": [
+    "대규모 언어 모델(LLM) 의 사용과 생성물 소비에 대한 개인적 반대 이유를 윤리, 개인, 사회의 세 범주로 나눔",
+    "윤리적 반대의 핵심은 창작물의 무단 이용과 에너지 낭비 , 그리고 경제적 권력과 정보 통제력이 소수의 LLM 소유자에게 집중되는 문제임"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38256": {
+   "id": "https://news.hada.io/topic?id=38256",
+   "title": "ISP 공유기의 인증 정보 찾기",
+   "link": "https://news.hada.io/topic?id=38256",
+   "published": "2026-12-03T00:40:41+09:00",
+   "summary": [
+    "ISP 공유기를 직접 제어하는 PPPoE 서버 에 연결하고 PAP 인증을 요청하면, 공유기가 보내는 사용자 이름과 비밀번호를 캡처해 개인 공유기로 교체하는 데 사용할 수 있음",
+    "단순히 패킷을 수집하는 것만으로는 부족하며, PPPoE 연결 수립과 인증 협상 까지 진행해야 인증 정보가 전송됨"
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38255": {
+   "id": "https://news.hada.io/topic?id=38255",
+   "title": "이런 식으로 말하는 사람들을 믿지 말라",
+   "link": "https://news.hada.io/topic?id=38255",
+   "published": "2026-12-03T00:37:41+09:00",
+   "summary": [
+    "예술을 ‘ 콘텐츠 엔진 ’과 ‘ 가치사슬 ’로만 다루는 경영 언어는 창작자와 창작 과정에 대한 존중을 밀어내고 있음",
+    "Warner Bros를 인수한 David Ellison 의 CNBC 발언은 좋은 영화나 관객보다 사업 영역별 승리, 스트리밍 규모, 수익성에 집중됨"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38254": {
+   "id": "https://news.hada.io/topic?id=38254",
+   "title": "Show GN: quiry - 바이브코딩으로 만든 서비스를 위한 고객 문의 채팅",
+   "link": "https://news.hada.io/topic?id=38254",
+   "published": "2026-12-03T00:00:27+09:00",
+   "summary": [
+    "채널톡에서 실제로 쓰는 기능, 몇 개나 되시나요? 저희는 적어 보고 나서야 알았습니다. 지난주에 채널톡을 해지했습니다. 메뉴에 070 번호를 만드는 칸이 있길래 별생각 없이 하나 만들어 뒀는데 한 통도 걸지 않은 그 번호 값으로 13,266원이 결제됐고 환불은 안 된다는 답이 돌아왔거든요. 규정이 그렇다니 어쩔 수 없었지만 괜히 기분이 상해서 저희가 채널톡에서 실제로 무슨 일을 하고 있었는지 적어 봤더니 목록이 생각보다 짧았습니다. 고객이 사이트에서 문의를 남…"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38253": {
+   "id": "https://news.hada.io/topic?id=38253",
+   "title": "Squashfs: 다수의 AI 관련 문제와 AI 스타일 문제 수정",
+   "link": "https://news.hada.io/topic?id=38253",
+   "published": "2026-12-02T23:50:18+09:00",
+   "summary": [
+    "Squashfs의 23개 패치 시리즈 를 둘러싸고, Andrew Morton의 AI 보조 검토와 유지보수자 Phillip Lougher의 반발이 충돌함",
+    "Morton은 Claude Fable 검토에서 발견한 08/23 의 디버그 출력 오류에 대해 수정 패치를 대기열에 올렸으며, Lougher도 해당 오류는 인정함"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38252": {
+   "id": "https://news.hada.io/topic?id=38252",
+   "title": "Michael Levin의 ‘플라톤적 공간 가설’, 창발적 행동의 설명을 목표로 함",
+   "link": "https://news.hada.io/topic?id=38252",
+   "published": "2026-12-02T23:47:17+09:00",
+   "summary": [
+    "Tufts University의 생물학자 Michael Levin 은 세포, 생물, AI 에이전트의 형태와 행동이 비물리적 ‘플라톤적 공간’ 에 존재하는 패턴에서 비롯된다는 가설을 제안함",
+    "인간 세포로 만든 anthrobot 의 신경 조직 복구, 개구리 배아 세포로 만든 xenobot 의 새로운 자기복제 방식처럼 직접 설계하거나 훈련하지 않은 행동이 가설의 출발점임"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38251": {
+   "id": "https://news.hada.io/topic?id=38251",
+   "title": "TinyGo 0.45.0 - reflect 런타임 타입 생성과 함수 호출 지원 확대",
+   "link": "https://news.hada.io/topic?id=38251",
+   "published": "2026-12-02T23:44:17+09:00",
+   "summary": [
+    "reflect 지원이 대폭 확대 되어 런타임에 타입을 생성하고 함수와 메서드를 호출하며 채널을 조작할 수 있음",
+    "이번 버전부터 Go 1.26 이상이 필수 이며, 0.44.0 이후 메인 저장소에 560개 넘는 커밋이 반영된 역대 최대 규모 릴리스임"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html": {
+   "id": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
+   "title": "구글, 안드로이드 비디오 디코더와 IMS 결함 수정… 사용자 조작 없이 원격 코드 실행 가능",
+   "link": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
+   "published": "2026-12-03T00:30:43+09:00",
+   "summary": [
+    "Android 17 QPR2에서 수정된 보안 결함 3건으로, 공격자가 사용자 조작 없이 기기에서 코드를 실행할 수 있다고 구글이 CVE 설명에서 밝힘.",
+    "이 결함들은 구글이 분기 릴리스에서 공개한 85개 결함에 포함됨."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/": {
+   "id": "https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/",
+   "title": "AI 에이전트가 열린 웹을 검문소 웹으로 바꾸고 있다",
+   "link": "https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/",
+   "published": "2026-12-03T02:18:56+09:00",
+   "summary": [
+    "AI 에이전트와 자동화 트래픽이 열린 웹을 바꾸고 있으며, 플랫폼들은 서비스 보호를 위해 신원 증명을 점점 더 요구함.",
+    "Token Security는 '검문소 웹'의 등장과 AI 에이전트에 별도 신원과 권한 관리가 필요한 이유를 살펴봄."
+   ],
+   "source": "Bleeping",
+   "cat": "ai",
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/": {
+   "id": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/",
+   "title": "pCloud, 해커가 암호화된 비밀번호 금고에 접근한 사실 확인",
+   "link": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/",
+   "published": "2026-12-03T01:06:23+09:00",
+   "summary": [
+    "pCloud Pass는 최근 공개된 사이버 공격 중 암호화된 금고 데이터 사본이 노출됐다고 사용자에게 알림.",
+    "암호화되어 있더라도 금고 데이터가 유출되었으므로 사용자의 대응이 필요함."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "sent": false
+  },
+  "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/": {
+   "id": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+   "title": "NSA, 포스트 양자 암호로의 즉시 전환 권고",
+   "link": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+   "published": "2026-12-03T00:52:27+09:00",
+   "summary": [
+    "NSA가 국가안보시스템 소유자, 운영자, 공급업체에 포스트 양자 암호 전환을 즉시 가속하라고 권고함.",
+    "양자컴퓨터 위협에 대비해 민감한 정보를 보호하는 암호 체계를 서둘러 바꿔야 한다는 내용임."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "sent": false
+  },
+  "https://gamemaker.io/en/blog/gamemaker-ai-contributions": {
+   "id": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+   "title": "GameMaker, 일관성 확보를 위해 Godot의 AI 정책 채택",
+   "link": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+   "published": "2026-12-02T23:48:05+09:00",
+   "summary": [
+    "GameMaker가 Godot의 AI 기여 정책을 채택하고 AI 생성물 기여에 관한 기준을 정리함.",
+    "해당 글은 Hacker News에서 149점, 댓글 124개를 받음."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "sent": false
+  },
+  "https://cepr.harvard.edu/news/2026/11/strict-cell-phone-bans-seem-plug-about-half-leak-harvard-economist-finds-locking": {
+   "id": "https://cepr.harvard.edu/news/2026/11/strict-cell-phone-bans-seem-plug-about-half-leak-harvard-economist-finds-locking",
+   "title": "Economist finds locking up students' phones adds 1–2 weeks of learning a year",
+   "link": "https://cepr.harvard.edu/news/2026/11/strict-cell-phone-bans-seem-plug-about-half-leak-harvard-economist-finds-locking",
+   "published": "2026-12-02T22:30:34+09:00",
+   "summary": [
+    "Article URL: https://cepr.harvard.edu/news/2026/11/strict-cell-phone-bans-seem-plug-about-half-leak-harvard-economist-finds-locking Comments URL: https://news.ycombinator.com/item?id=50728799 Points: 146 # Comments: 82"
+   ],
+   "source": "HN",
+   "cat": null,
+   "sent": false
   }
  },
  "last_sent": "2026-12-02"
