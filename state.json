@@ -4012,6 +4012,22 @@
    "cat": null,
    "score": 0,
    "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/": {
+   "id": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+   "title": "21년 된 치명적 리눅스 결함으로 해커가 방화벽 규칙을 우회할 수 있음",
+   "link": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+   "published": "2026-12-04T04:21:39+09:00",
+   "summary": [
+    "이번 문제는 리눅스 커널 Netfilter의 연결 추적(conntrack) 하위 시스템에 약 21년 전부터 존재해 온 치명적 취약점이다. 방화벽은 이 연결 추적 정보를 바탕으로 트래픽을 통제하므로, 해당 정보가 잘못되면 방화벽 정책 자체가 무력화될 수 있다. 취약점은 CVE-2026-139281로 식별되며 CVSS 점수는 9.1이다.",
+    "핵심 원인은 조작된 IPv6 패킷 조각(fragment)과 긴 확장 헤더에 있다. 내부 바이트 오프셋 계산이 오버플로되어 잘리면서 재조립 과정에서 패킷 헤더 데이터가 손상되고, 연결 추적이 트래픽을 잘못 분류한다. 커널 개발자가 제시한 예시에서는 UDP 53번(DNS)으로 기록된 패킷의 실제 페이로드가 UDP 9999번으로 전달되는 것으로 나타났다.",
+    "취약점은 2006년 1월 공개된 리눅스 커널 2.6.15 버전에서 도입되었다. 인증되지 않은 원격 공격자가 방화벽 규칙을 우회해 제한된 네트워크 서비스에 접근할 수 있으며, 발견자는 프랑스 ANSSI의 Jérémy Jean이다. 패치는 5.10.275, 5.15.226, 6.1.193, 6.6.163, 6.12.119, 6.18.65, 7.3.6, 7.4-rc1에 반영되었다.",
+    "배포판별 대응은 차이가 있다. Red Hat은 critical(CVSS 9.1)로 평가했고 Debian 12와 13이 영향을 받는 것으로 나타났다. Canonical은 medium(CVSS 6.9)으로 분류했으며 영향받는 Ubuntu 버전은 아직 검토 중이다. 패치 적용 전까지는 IPv6를 필요하지 않은 시스템에서 비활성화하는 것이 권장된다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 5,
+   "sent": false
   }
  },
  "last_sent": "2026-12-03"
