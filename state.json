@@ -2860,6 +2860,150 @@
    "cat": "security",
    "score": 4,
    "sent": false
+  },
+  "https://news.hada.io/topic?id=38290": {
+   "id": "https://news.hada.io/topic?id=38290",
+   "title": "Zig, 개선된 부동소수점 파서와 포매터 도입",
+   "link": "https://news.hada.io/topic?id=38290",
+   "published": "2026-12-03T12:32:36+09:00",
+   "summary": [
+    "Zig의 std.fmt.float 에 새로운 부동소수점 변환 구현 fp 가 병합됨. 기존 API 호환을 목표로 하면서 f64뿐 아니라 다양한 부동소수점 타입을 지원함",
+    "구현자가 수행한 벤치마크에서 포매팅은 ryu 대비 약 2배 , 파싱은 eisel-lemire 대비 10~20% 빨랐으며, 포매팅 속도는 zmij의 Zig 구현과 대체로 비슷했음"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38289": {
+   "id": "https://news.hada.io/topic?id=38289",
+   "title": "Laravel, Rust와 Go 기반 풀스택 웹 프레임워크 공개",
+   "link": "https://news.hada.io/topic?id=38289",
+   "published": "2026-12-03T12:16:01+09:00",
+   "summary": [
+    "Laravel의 창시자 Taylor Otwell이 Laravel Rust(12/1)와 Laravel Go(12/2)의 첫 베타 버전을 공개",
+    "기존 PHP 버전의 개발 생산성과 설계 철학을 유지하면서 각 언어의 타입 시스템과 실행 모델을 활용하도록 재설계"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38288": {
+   "id": "https://news.hada.io/topic?id=38288",
+   "title": "Amazon, 첫 오픈 웨이트 모델 Ergo 공개",
+   "link": "https://news.hada.io/topic?id=38288",
+   "published": "2026-12-03T11:46:37+09:00",
+   "summary": [
+    "Amazon이 자체 개발한 첫 오픈 웨이트 모델 Ergo를 공개했다. 매개변수가 1조 1,000억 개이며 장기 작업에 맞춰 설계되어 AI 에이전트 활용에 적합하다고 소개됐다.",
+    "기업 자체 인프라에서 실행하거나 SGLang, vLLM으로 서비스할 수 있다. AWS는 Amazon Bedrock과 Trainium3에서 초당 400개 이상의 출력 토큰을 생성하고, 터보 모드에서는 초당 2,200개에 도달한다고 밝혔다.",
+    "Amazon 자체 칩과 AI 시스템에 최적화되어 있어, 다른 환경에서의 초기 배포가 얼마나 수월할지는 아직 불분명하다. 에이전트 작업의 처리 시간과 작업당 비용을 줄이는 것이 목표로 제시됐다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 5,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38287": {
+   "id": "https://news.hada.io/topic?id=38287",
+   "title": "Amber Eye: 최상위 수준의 플레이에 다가가는 Slay the Spire 엔진",
+   "link": "https://news.hada.io/topic?id=38287",
+   "published": "2026-12-03T11:43:37+09:00",
+   "summary": [
+    "Amber Eye는 Slay the Spire의 Ironclad A20H를 플레이하는 엔진이다. 실제 게임 100판 평가에서 90승을 거두었고 최장 19연승을 기록했다.",
+    "게임 규칙에 대한 사전 지식이 거의 없는 신경망을 AlphaZero 방식으로 학습했으며, 데스크톱 한 대에서 약 한 달 동안 약 1,380만 판을 플레이했다. 평가 때는 시드와 RNG 상태를 모르는 조건에서 행동당 약 26만 2,000개 상태를 탐색했다.",
+    "후반에는 카드를 소진해 덱을 줄이고 카드를 반복 사용하는 루프 덱을 강하게 선호한다. 다만 전투 중 체력, 피해량, 포션을 낭비하는 실수가 잦아 높은 승률과 대조를 이룬다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38286": {
+   "id": "https://news.hada.io/topic?id=38286",
+   "title": "OpenSSH의 양자내성 암호화",
+   "link": "https://news.hada.io/topic?id=38286",
+   "published": "2026-12-03T11:40:37+09:00",
+   "summary": [
+    "OpenSSH는 양자 컴퓨터 공격에 안전하다고 여겨지는 키 합의 알고리듬을 지원하며, 모든 SSH 연결에서 이를 사용하도록 권장한다. 현재 양자 컴퓨터가 암호를 해독할 수준은 아니지만, 지금 수집한 트래픽을 나중에 해독하는 공격에 대비해야 한다.",
+    "양자내성 키 합의는 OpenSSH 9.0부터 기본으로 사용됐으며, 10.0에서는 mlkem768x25519-sha256이 새 기본값이 됐다.",
+    "OpenSSH 10.1은 양자내성이 없는 키 합의를 선택한 연결에 경고를 표시한다. 서버를 업그레이드하고 KexAlgorithms 설정을 확인하는 것이 권장된다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38285": {
+   "id": "https://news.hada.io/topic?id=38285",
+   "title": "Show GN: 소원등 – 소원을 적어 3D 밤하늘에 연등으로 날리는 웹사이트",
+   "link": "https://news.hada.io/topic?id=38285",
+   "published": "2026-12-03T10:56:13+09:00",
+   "summary": [
+    "🏮 연등에 소원 쓰고 날리기 — 글씨, 손그림, 사진 중에 골라 씁니다",
+    "🪢 내 등에 매달려 같이 날아오르기 — 날린 등을 잡고 하늘까지 따라 올라갑니다"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://twitter.com/Steve_Yegge/status/2127977854944288923": {
+   "id": "https://twitter.com/Steve_Yegge/status/2127977854944288923",
+   "title": "After a year of tinkering, my factory is finally running smoothly",
+   "link": "https://twitter.com/Steve_Yegge/status/2127977854944288923",
+   "published": "2026-12-03T06:52:43+09:00",
+   "summary": [
+    "Article URL: https://twitter.com/Steve_Yegge/status/2127977854944288923 Comments URL: https://news.ycombinator.com/item?id=50736864 Points: 115 # Comments: 191"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://github.com/finiteloop/truss": {
+   "id": "https://github.com/finiteloop/truss",
+   "title": "Truss: 에이전트가 작성한 소프트웨어에 최적화된 프로그래밍 언어",
+   "link": "https://github.com/finiteloop/truss",
+   "published": "2026-12-03T03:51:35+09:00",
+   "summary": [
+    "Truss는 사람이 직접 코드를 쓰지 않고 AI 에이전트가 작성하는 소프트웨어를 전제로 설계된 프로그래밍 언어다. 작성 편의보다 정확성과 성능 검증을 우선하며, 작성 단계에 토큰을 더 써서 프로그램의 정확성과 성능을 확보하는 방향을 택했다.",
+    "핵심 단위는 계약(contract)이다. 계약은 데이터 구조와 함수, 반환값, 접근 가능한 메모리, 변경 가능한 상태 등 형식 검증된 동작을 명시하며, 각 구현체(provider)는 증명 파일을 함께 제공해 계약 준수를 입증한다.",
+    "컴파일러는 계약의 주장을 바탕으로 정확성 증명을 생성하고, 구현체의 증명은 처음부터 다시 만드는 것보다 훨씬 빠르게 검증할 수 있다고 설명된다. 형식 검증의 부담을 패키지 작성자에게 넘겨 대규모 코드베이스에도 적용할 수 있게 한다는 점이 실무적 의미다. 프로젝트는 아직 프로토타입 단계다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=209923": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209923",
+   "title": "[CISO 조찬세미나] 세일포인트 “인간과 AI 에이전트 보안, 하나의 통제체계로 관리해야”",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209923",
+   "published": "2026-12-03T12:48:31+09:00",
+   "summary": [
+    "인공지능(AI) 에이전트가 기업의 핵심 업무를 수행하는 시대가 도래하면서 보안의 중심축도 변화하고 있다. 사람뿐만 아니라 스스로 판단하고 데이터를 조회하며 업무를 수행하는 AI 에이전트의 접근 권한까지 통제해야 하는 시대가 된 것이다.천유 보이(CHERN-YUE BOEY) 세일포인트(SailPoint) 아태 지역 총괄 수석부사장은 12월 2일 서울 여의도 콘래드서울호텔에서 열린 데일리시큐 CISO 조찬세미나에서 ‘다가오는 AGI 시대, AI 에이전트와 인간의 공존을 지휘하다’를 주제로 강연했다.보이 수석부사장은 AI 에이전트가 기업"
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 2,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=209922": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209922",
+   "title": "[CISO 조찬] 배승권 KISA 센터장 “AI는 24시간 내 취약점 무기화, 기업 조치는 43일...상시점검 체계 구축해야”",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209922",
+   "published": "2026-12-03T12:36:07+09:00",
+   "summary": [
+    "AI가 사이버 공격의 속도와 규모를 바꾸면서 기업의 취약점 관리체계가 한계에 놓였다. 공격자가 취약점을 무기화하는 데 걸리는 시간은 24시간 미만으로 줄었지만, 실제 악용된 취약점을 조치하는 중앙값은 43일이다.",
+    "CVE 등록 취약점은 2023년 2만 8,818건, 2024년 3만 9,962건, 2025년 4만 8,185건으로 늘었고 2026년 9월 말까지 7만 2,812건이 공개됐다. 2025년 악용이 확인된 884건 중 29%는 공개 당일 이전에 이미 공격에 쓰였다.",
+    "KEV 완전 조치율은 38%에서 26%로 떨어졌고 조치 기간 중앙값은 32일에서 43일로 늘었다. 앤트로픽 미토스, 허깅페이스 침해, 아르텍스 사례처럼 AI 에이전트의 권한 통제와 검증 역량이 중요해졌다.",
+    "KISA는 GPT-5.5-Cyber를 활용해 6월 2일부터 9월 25일까지 523건의 취약점을 찾았고, 전문가 검증과 동의 범위 내 점검 원칙을 지켰다. 기업은 AI 탐지 결과를 검증하고 상시 점검과 신속한 패치 체계를 갖춰야 한다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 3,
+   "sent": false
   }
  },
  "last_sent": "2026-12-03"
