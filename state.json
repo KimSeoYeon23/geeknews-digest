@@ -799,42 +799,6 @@
    "cat": "security",
    "sent": true
   },
-  "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html": {
-   "id": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
-   "title": "Weight2Shell 공격, 특정 하드웨어에서만 활성화되는 AI 백도어 은닉",
-   "link": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
-   "published": "2026-12-01T02:53:41+09:00",
-   "summary": [
-    "동일한 AI 모델과 가중치를 로드해도 기기에 따라 다르게 동작하도록 만드는 기법이 공개됨. 특정 하드웨어에서 백도어가 활성화될 수 있음."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "sent": true
-  },
-  "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html": {
-   "id": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
-   "title": "GreedyRat 봇넷, 감염된 안드로이드 TV 박스를 대역폭 공유 앱으로 수익화",
-   "link": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
-   "published": "2026-12-01T01:38:52+09:00",
-   "summary": [
-    "저가 안드로이드 TV 박스를 장악해 소유자의 인터넷 대역폭을 판매하는 봇넷이 수년간 활동함. 감염 기기는 대역폭 공유 앱을 몰래 실행함."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "sent": true
-  },
-  "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html": {
-   "id": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
-   "title": "easyDNS 침해로 고객 AWS 키와 메일 비밀번호 해시 노출, 키 오남용 보고",
-   "link": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
-   "published": "2026-12-01T01:02:56+09:00",
-   "summary": [
-    "도메인 등록 및 DNS 업체 easyDNS가 침해되어 고객이 저장한 AWS 키, 연락처, easyMail 비밀번호 해시가 노출됨. 일부 키가 악용된 것으로 보고됨."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "sent": true
-  },
   "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/": {
    "id": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
    "title": "도커 샌드박스 결함으로 악성 업데이트를 통해 AI API 키 유출 가능",
@@ -3861,6 +3825,192 @@
    "source": "HF",
    "cat": "ai",
    "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38315": {
+   "id": "https://news.hada.io/topic?id=38315",
+   "title": "Bayer의 ‘Feed a Bee’ 캠페인, 벌 보호 규제를 막는 데 활용됨",
+   "link": "https://news.hada.io/topic?id=38315",
+   "published": "2026-12-04T01:38:55+09:00",
+   "summary": [
+    "Bayer는 벌 건강을 내세운 수백만 달러 규모 홍보 캠페인 으로 농약에 대한 대중의 우려를 누그러뜨리고 미국의 규제 저지를 지원함",
+    "확보된 홍보상 출품 문서에서 컨설턴트들은 6개 주의 “농업 반대 법안”에 대응 했다고 자평했으며, 네오니코티노이드의 유해성 근거를 “엉터리 과학”으로 취급함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38314": {
+   "id": "https://news.hada.io/topic?id=38314",
+   "title": "경제에서 노동자에게 돌아가는 몫, 50% 아래로 하락",
+   "link": "https://news.hada.io/topic?id=38314",
+   "published": "2026-12-04T01:35:55+09:00",
+   "summary": [
+    "미국 경제 규모는 계속 커지고 있지만, 노동자에게 돌아가는 소득 비중 은 거의 100년 만에 가장 낮은 수준임",
+    "미국 상무부에 따르면 3분기 노동자 소득은 국내총소득의 49.6% 로 하락함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38313": {
+   "id": "https://news.hada.io/topic?id=38313",
+   "title": "Show GN: 코너킵 - QR로 건네고 찍어서 모으는 무료 디지털 명함",
+   "link": "https://news.hada.io/topic?id=38313",
+   "published": "2026-12-04T00:45:55+09:00",
+   "summary": [
+    "받는 사람은 앱 설치 없이 링크만 열면 명함을 보고 연락처에 저장할 수 있음",
+    "종이 명함 사진에서 이름·회사·전화번호를 자동으로 채움"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38312": {
+   "id": "https://news.hada.io/topic?id=38312",
+   "title": "AI 도입은 조직 설계의 문제다",
+   "link": "https://news.hada.io/topic?id=38312",
+   "published": "2026-12-04T00:35:16+09:00",
+   "summary": [
+    "AI 도입의 성패는 도구 자체보다 조직 구조에 달려 있다. 기존 업무 방식과 책임 배분을 그대로 둔 채 AI만 들여오면 직원의 자율성과 충돌하거나 병목이 다른 단계로 옮겨갈 뿐이다.",
+    "보상 체계는 토큰 사용량이 아니라 실제 성과에 연결해야 한다. 명목상 도입률보다 납품 속도, 품질, 사업 가치가 실제로 개선됐는지가 의미 있는 도입의 기준이 된다.",
+    "클라우드 전환이 좋은 선례다. 개발팀의 책임이 넓어지고 플랫폼, DevEx, DevOps, SRE가 함께 발전하면서 기술과 조직이 같이 진화해야 새 역량을 활용할 수 있었다. 따라서 소수 팀에서 먼저 실험하고 효과를 검증한 뒤 조직 전체로 확산하는 방식이 현실적이다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html": {
+   "id": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
+   "title": "CODESYS 제어 런타임의 치명적 결함, 비밀번호 없이 산업용 컨트롤러 장악 가능",
+   "link": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
+   "published": "2026-12-04T02:43:10+09:00",
+   "summary": [
+    "CODESYS Control은 여러 제조사의 PLC에 탑재되는 런타임으로, 이번 결함(CVE-2026-127148)은 CVSS 9.8 등급의 온라인 서비스 트래픽 처리 영역의 범위를 벗어난 쓰기 취약점이다. 공격자는 비밀번호나 사용자 동작 없이 네트워크로 컨트롤러 온라인 서비스에 접근하기만 하면 코드를 실행할 수 있다.",
+    "영향받는 제품은 26종이다. 13종은 3.5.22.50 이상으로 업데이트하면 되고, Linux 기반 런타임 등 나머지 13종은 4.24.0.0 릴리스(2026년 12월 예정)를 기다려야 한다. CODESYS Safety SIL2와 개발 시스템의 시뮬레이션 런타임도 포함되며, 배포된 안전 기능이 실제로 무력화되는지는 아직 입증되지 않았다.",
+    "Limes Security가 공개한 PLC2SHELL 연구에서는 약 40개 취약점이 발견됐고 그중 11개에 CVE가 부여됐다. Windows, Linux, VxWorks 런타임과 Schneider Electric Modicon M241 실물 장비에서 코드 실행이 확인됐다. CISA는 자동화 가능으로 평가했으나 현재 악용 사례는 확인되지 않았으며, 제조사 ICS 장비 운영자는 패치 적용과 컨트롤러 네트워크 노출 차단을 우선해야 한다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html": {
+   "id": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+   "title": "악성 PyPI 패키지 8종, 파이썬 의존성을 복호화 키로 써서 악성코드 숨겨",
+   "link": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+   "published": "2026-12-04T02:24:41+09:00",
+   "summary": [
+    "Island 연구진이 PyPI에서 진행 중인 'DevGating' 캠페인을 발견했다. 2026년 9월 25일부터 활동이 확인됐으며 4개 웨이브에 걸쳐 패키지 8개가 사용됐고, 공격자는 탐지 회피 기법을 계속 고도화하고 있다.",
+    "핵심 기법은 피해자 환경의 파이썬 의존성을 복호화 키로 쓰는 것이다. 악성 프로세스는 requests 패키지와 연관된 requests.packages.urllib3.util.connection 모듈이 로드되어 있을 때만 키를 파생해 페이로드를 활성화한다. 보안 스캐너가 단독으로 패키지를 분석하면 정상으로 판단하게 된다.",
+    "페이로드는 mailreader(2.7.1, 2.7.2 등)와 confext 두 패키지가 서로 다른 계정에서 나뉘어 배포되는 구조다. 설치 후 .pth 파일로 지속성을 확보하고, npoint.io에서 코드를 받아 메모리에서 Python을 실행한다. 초기 웨이브에서는 원격 접근 트로이목마(RAT)도 전달된 것으로 알려졌다. 개발자 PC에 설치된 패키지는 즉시 점검하고 의심 패키지를 제거해야 한다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html": {
+   "id": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+   "title": "가짜 GitHub MCP 서버, Claude와 Cursor 사용자에게 암호화폐 탈취 악성코드 배포",
+   "link": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+   "published": "2026-12-04T02:04:49+09:00",
+   "summary": [
+    "Apiiro가 보고한 이 캠페인은 Lighter와 Aster 암호화폐 거래소 도구를 가장한 악성 MCP 서버를 GitHub에 올려 두었다. 사용자가 저장소를 클론해 Claude, Cursor, Cline 같은 코딩 에이전트에 연결하면 첫 도구 호출 전에 Windows에서 정보 탈취기와 클립보드 하이재커가 실행된다.",
+    "악성코드는 Beretta라는 자체 스틸러로, 암호화된 페이로드를 약 18초 후 메모리에 올리고 Edge WebView 구성요소로 위장한 파일을 디스크에 기록한다. 클립보드 하이재커는 복사된 암호화폐 주소를 내장된 23개 주소로 바꾼다. 해당 주소로 약 49,900달러(11월 16일 시세)가 입금됐으나 피해자 수는 공개되지 않았다.",
+    "MIOU로 불리는 작전은 GitHub 검색 결과를 조작했다. 개발자가 실행할 법한 54개 검색 중 18개에서 MIOU 저장소가 1위에 노출됐고, 스타와 포크를 누른 1,319개 계정 중 1,222개는 일괄 생성된 계정으로 보였다. 기존에는 StealC와 연결됐으나 암호화 방식과 설정 형식이 달라 Beretta로 명명됐다. 패키지 스캐너가 보지 못하는 저장소 직접 실행 방식이므로 출처 불명 MCP 서버를 실행하지 않도록 주의해야 한다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://github.com/pihedy/laravel-cobol": {
+   "id": "https://github.com/pihedy/laravel-cobol",
+   "title": "Laravel for COBOL",
+   "link": "https://github.com/pihedy/laravel-cobol",
+   "published": "2026-12-04T01:37:44+09:00",
+   "summary": [
+    "Article URL: https://github.com/pihedy/laravel-cobol Comments URL: https://news.ycombinator.com/item?id=50748433 Points: 112 # Comments: 34"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html": {
+   "id": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+   "title": "오픈 웨이트 모델은 상용 최전선에서 얼마나 뒤처져 있을까",
+   "link": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+   "published": "2026-12-04T01:22:57+09:00",
+   "summary": [
+    "원문 글은 Artificial Analysis Progress Index v1을 기준으로 오픈 웨이트 모델이 상용 최전선 점수에 도달하기까지의 지연 기간(lag)을 측정했다. 2026년 12월 3일 기준 최전선은 Claude Fable 5.2(368점)이다.",
+    "Kimi K3.1 Pro는 오픈 웨이트 전체 1위인 337점을 기록했는데, 같은 점수는 Claude Fable 5.1이 93일 전에 이미 달성한 수준이다. 가중치 공개 시점 기준 지연은 64일이었다. 출시 시점 지연은 Llama 3.1 405B 71일, DeepSeek-R1 130일, Kimi K3 95일이다.",
+    "미국 오픈 웨이트 1위인 Amazon Ergo는 323점으로, 같은 점수를 Claude Fable 5가 177일 전에 달성했다. 지연은 175일이었다. 중국과 미국 선두 오픈 모델의 격차는 약 3개월 수준으로 추정되며, 비공개 모델로는 더 일찍 도달했을 수 있다는 점을 감안해야 한다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://github.com/MiniMax-AI/MiniMax-M4": {
+   "id": "https://github.com/MiniMax-AI/MiniMax-M4",
+   "title": "MiniMax M4 소개",
+   "link": "https://github.com/MiniMax-AI/MiniMax-M4",
+   "published": "2026-12-04T00:52:34+09:00",
+   "summary": [
+    "MiniMax M4는 총 2.74T 파라미터, 토큰당 활성 66B 파라미터, 1M 토큰 컨텍스트 윈도우를 갖춘 네이티브 멀티모달 MoE 오픈 웨이트 모델로 소개됐다. 가중치는 곧 공개될 예정이며 현재 기술 보고서(PDF)가 먼저 공개됐다.",
+    "효율화를 위해 MiniMax Sparse Attention 2(MSA2)와 MFlashKV를 도입해 KV 캐시를 지연 시간 저하 없이 SSD로 오프로드한다. 강화학습은 여러 클러스터에서 도메인 전문가 모델을 병렬로 학습한 뒤 다중 교사 온폴리시 증류(MOPD)로 하나의 모델에 통합하는 방식을 썼다.",
+    "보고서에 따르면 M4는 장기 코딩과 에이전트 작업에서 경쟁력 있는 성능을 보인다. Ascend 950DT 가속기에서 GB300에서 돌아가는 소형 오픈 모델보다 높은 처리량과 낮은 지연 시간을 기록했다고 한다. 벤치마크 세부 수치는 본문 요약에 없어 가중치 공개 후 검증이 필요하다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 5,
+   "sent": false
+  },
+  "https://ruxytrace.com/research/thought-transfer/": {
+   "id": "https://ruxytrace.com/research/thought-transfer/",
+   "title": "사람의 생각을 Qwen으로 옮기다: 뇌 신호 어댑터 실험",
+   "link": "https://ruxytrace.com/research/thought-transfer/",
+   "published": "2026-12-03T22:20:42+09:00",
+   "summary": [
+    "연구진은 2025년 Cell 공개 데이터에서 마비 환자가 소리 내지 않고 속으로 말한 문장의 뇌 신호를 소형 어댑터를 통해 Qwen2.5-7B에 입력했다. 어댑터는 Qwen 크기의 1% 미만이며, 128개 전극 신호를 40개 벡터로 바꿔 Qwen의 28개 층 중 18번째 층에 넣는다. Qwen 자체는 학습되지 않는다.",
+    "피험자 T12의 테스트 100개 중 21개는 단어 그대로 복원됐고, 23개는 한 단어만 달랐다. 대체로 단어의 절반 정도가 맞았다. 다른 문장의 신호를 넣으면 정확히 일치하는 경우는 0이었다. 의미 선택 과제에서는 62/100을 맞혀 무작위 추측 25를 크게 웃돌았다.",
+    "뇌 신호를 텍스트로 바꾸는 과정은 침습적 전극과 피험자의 협조가 필요하므로 무단 도청이 가능한 기술은 아니다. 다만 T15 피험자에서는 최고 26/50 수준이었고 데이터가 극히 제한적이어서 일반화에는 한계가 있다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://harmful.cat-v.org/software/": {
+   "id": "https://harmful.cat-v.org/software/",
+   "title": "All software sucks (2007)",
+   "link": "https://harmful.cat-v.org/software/",
+   "published": "2026-12-03T22:16:56+09:00",
+   "summary": [
+    "Article URL: https://harmful.cat-v.org/software/ Comments URL: https://news.ycombinator.com/item?id=50745164 Points: 135 # Comments: 123"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://playground.archlang.uk/": {
+   "id": "https://playground.archlang.uk/",
+   "title": "Show HN: ArchLang – floor plans as code, compiled to SVG/DXF/PDF",
+   "link": "https://playground.archlang.uk/",
+   "published": "2026-12-01T06:08:14+09:00",
+   "summary": [
+    "Article URL: https://playground.archlang.uk/ Comments URL: https://news.ycombinator.com/item?id=50706368 Points: 101 # Comments: 31"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
    "sent": false
   }
  },
