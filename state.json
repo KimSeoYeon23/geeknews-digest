@@ -957,30 +957,6 @@
    "cat": null,
    "sent": false
   },
-  "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/": {
-   "id": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
-   "title": "Turnitin, 교육 플랫폼 침해로 학생 데이터 노출 확인",
-   "link": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
-   "published": "2026-12-01T06:26:26+09:00",
-   "summary": [
-    "Turnitin은 10월 1일부터 11월 23일 사이 무단 접근으로 학생 데이터가 노출됐다고 확인했다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/": {
-   "id": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
-   "title": "독일 드럭스토어 dm, 리뷰 관리업체 Bazaarvoice 고객정보 유출 공개",
-   "link": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
-   "published": "2026-12-01T05:18:59+09:00",
-   "summary": [
-    "독일 드럭스토어 dm은 제품 리뷰 관리 업체 Bazaarvoice의 침해로 고객 개인정보가 노출됐다고 알렸다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "sent": true
-  },
   "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0": {
    "id": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
    "title": "TinyGo 0.45.0 Released",
@@ -3196,19 +3172,6 @@
    "score": 0,
    "sent": false
   },
-  "https://riddle.press/the-e-ink-computing-challenge/": {
-   "id": "https://riddle.press/the-e-ink-computing-challenge/",
-   "title": "The E-ink Computing Challenge",
-   "link": "https://riddle.press/the-e-ink-computing-challenge/",
-   "published": "2026-12-01T05:30:18+09:00",
-   "summary": [
-    "Article URL: https://riddle.press/the-e-ink-computing-challenge/ Comments URL: https://news.ycombinator.com/item?id=50705804 Points: 135 # Comments: 51"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://www.dailysecu.com/news/articleView.html?idxno=209940": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209940",
    "title": "AWS, 개발팀 전용 AI 협업 공간 ‘공유 키로 크루’ 공개",
@@ -4000,19 +3963,6 @@
    "score": 0,
    "sent": false
   },
-  "https://playground.archlang.uk/": {
-   "id": "https://playground.archlang.uk/",
-   "title": "Show HN: ArchLang – floor plans as code, compiled to SVG/DXF/PDF",
-   "link": "https://playground.archlang.uk/",
-   "published": "2026-12-01T06:08:14+09:00",
-   "summary": [
-    "Article URL: https://playground.archlang.uk/ Comments URL: https://news.ycombinator.com/item?id=50706368 Points: 101 # Comments: 31"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/": {
    "id": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
    "title": "21년 된 치명적 리눅스 결함으로 해커가 방화벽 규칙을 우회할 수 있음",
@@ -4027,6 +3977,362 @@
    "source": "Bleeping",
    "cat": "security",
    "score": 5,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38327": {
+   "id": "https://news.hada.io/topic?id=38327",
+   "title": "인간의 생각을 Qwen으로 전달하기",
+   "link": "https://news.hada.io/topic?id=38327",
+   "published": "2026-12-04T05:33:17+09:00",
+   "summary": [
+    "공개된 뇌 신호 기록을 작은 어댑터로 Qwen2.5-7B에 연결해, 참가자가 머릿속으로 말한 문장을 복원하는 연구임. 한 참가자의 테스트 기록 100개 중 21개를 단어 단위까지 정확히 재현함.",
+    "어댑터는 뇌 신호를 40개 벡터로 바꿔 Qwen의 18번째 층에 전달하며, 중간에 텍스트로 변환하지 않고 Qwen 모델 자체는 수정하지 않음. 문장 의미를 고르는 4지선다 평가에서 사고 사슬(CoT)로 문장을 먼저 쓰게 하면 62%를 맞혔지만, 바로 답하게 하면 무작위 추측 수준인 25%에 머묾.",
+    "Llama-3.1-8B에서도 의미 전달은 가능했으나 문장 전체의 정확한 복원은 훨씬 어려웠음. 본문이 여기서 잘려 있어 나머지 세부 결과는 확인되지 않음. 뇌 신호를 언어모델에 직접 연결하는 방식의 가능성과 사고 내용 해독에 따른 프라이버시 우려를 함께 보여줌."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38326": {
+   "id": "https://news.hada.io/topic?id=38326",
+   "title": "Show HN: 스템 추출과 NAM 리그를 지원하는 오픈소스 기타 연습 스튜디오",
+   "link": "https://news.hada.io/topic?id=38326",
+   "published": "2026-12-04T04:52:42+09:00",
+   "summary": [
+    "guitarist.tools는 곡의 악기별 트랙 분리, 기타 타브 악보 작성, NAM 리그 기반 재생을 결합한 무료 오픈소스 기타 연습 스튜디오임. 웹 버전과 데스크톱 버전을 함께 제공함.",
+    "웹 버전은 브라우저에서 타브 악보, 뉴럴 앰프, 연습 도구를 쓸 수 있고, 데스크톱 버전은 로컬 트랙 추출과 저지연 네이티브 오디오를 지원함. 곡에서 기타, 드럼, 베이스, 보컬을 로컬 AI로 분리할 수 있음.",
+    "실제 템포 변화를 따라가는 Smart Metronome과 구간 반복, 속도 조절로 연습할 수 있음. 멀티트랙 타브 편집기로 주법과 리듬을 기록하고, NAM 캡처와 캐비닛 임펄스 응답, 이펙트를 조합한 사용자 리그를 구성할 수 있음. 음원 분리를 클라우드가 아닌 로컬에서 처리한다는 점이 개인 연습 환경에서 장점임."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38325": {
+   "id": "https://news.hada.io/topic?id=38325",
+   "title": "Adobe Acrobat Pro 2020 영구 라이선스, 더 이상 지원되지 않음",
+   "link": "https://news.hada.io/topic?id=38325",
+   "published": "2026-12-04T04:49:42+09:00",
+   "summary": [
+    "Acrobat Pro 2020 영구 라이선스 사용자들이 12월 2일부터 실행과 정품 인증에 실패한다고 보고함. 계정에 등록된 일련번호를 다시 입력해도 인증되지 않는 사례가 있음",
+    "Adobe 커뮤니티 매니저는 문제를 인지하고 조사 중 이라고 답변했지만, 영구 라이선스 지원 종료를 공식 확인하지는 않음"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38324": {
+   "id": "https://news.hada.io/topic?id=38324",
+   "title": "Superlogical의 터미널 앱 Rex, 초대 없이 무료로 이용 가능",
+   "link": "https://news.hada.io/topic?id=38324",
+   "published": "2026-12-04T04:46:42+09:00",
+   "summary": [
+    "Superlogical이 예고했던 첫 제품 인 터미널 멀티플렉서 Rex가 전면 공개됨 . macOS와 iPhone/iPad 앱, Linux/Windows/FreeBSD용 서버를 초대나 계정 없이 무료로 이용 가능",
+    "앱을 닫거나 연결을 끊어도 Rex 서버에서 작업이 계속 실행 되며, 다른 기기에서 같은 세션에 접속해 이어갈 수 있음"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38323": {
+   "id": "https://news.hada.io/topic?id=38323",
+   "title": "오픈 웨이트 모델은 얼마나 뒤처져 있을까?",
+   "link": "https://news.hada.io/topic?id=38323",
+   "published": "2026-12-04T04:43:42+09:00",
+   "summary": [
+    "주요 오픈 웨이트 모델 여러 개는 가중치가 공개된 시점에 독점 모델이 약 2~6개월 전에 이미 도달한 성능을 기록함. 오픈 모델과 폐쇄형 모델의 성능 격차가 아직 존재한다는 뜻임.",
+    "비교에는 Artificial Analysis Progress Index v1을 사용함. 일반에 공개된 독점 모델이 같은 점수에 처음 도달한 날부터 오픈 웨이트 가중치 공개일까지를 격차로 계산함. 12월 3일 기준 폐쇄형 선두는 Claude Fable 5.2(368점), 오픈 웨이트 선두는 Kimi K3.1 Pro(337점)였음.",
+    "Claude Fable 5.1이 337점에 먼저 도달한 시점은 Kimi의 가중치 공개일보다 64일 앞섰고, 12월 3일 기준으로는 93일 앞섬. 본문이 중간에 끊겨 미국 오픈 웨이트 선두 Amazon Ergo의 수치는 확인되지 않음. 오픈 모델을 평가하는 기업은 이 격차를 도입 시점 판단의 기준으로 참고할 수 있음."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38322": {
+   "id": "https://news.hada.io/topic?id=38322",
+   "title": "Prelude 9B - 유럽의 개방형 모델",
+   "link": "https://news.hada.io/topic?id=38322",
+   "published": "2026-12-04T04:40:42+09:00",
+   "summary": [
+    "OpenEuroLLM이 첫 공식 모델 Prelude 9B를 공개함. 새로운 모델 제품군의 출발점이 되는 밀집형 텍스트 전용 기반 모델임.",
+    "유럽 슈퍼컴퓨터 Leonardo에서 GPU 1,024개로 약 10조 토큰을 학습함. Qwen 3 구조(36개 층, 밀집형 디코더 전용, RoPE, WSD)를 따르며, 자체 학습한 256k SentencePiece BPE 토크나이저를 사용함. 학습 컨텍스트는 4K였고 이후 256k 토큰까지 확장함.",
+    "학습 데이터는 35개 언어를 담고 있으며 전체의 80%가 영어, 수학, 코드임. 다국어 벤치마크(Belebele, Global MMLU, INCLUDE 등)에서 평가된 개방형 모델 중 상위권을 기록함. 다만 지시 학습과 안전 필터링이 되지 않은 기반 모델이라 챗봇으로 바로 배포하기에는 부적합하며, 가중치, 데이터, 코드, 로그가 모두 Apache 2.0으로 공개됨."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38321": {
+   "id": "https://news.hada.io/topic?id=38321",
+   "title": "기사 한 편의 비용, 그리고 페이월을 없앤 뒤의 변화",
+   "link": "https://news.hada.io/topic?id=38321",
+   "published": "2026-12-04T03:47:49+09:00",
+   "summary": [
+    "The Salt Lake Tribune이 2026년 5월 페이월을 폐지하고 자발적 기부로 전환 한 뒤, 기존 구독자의 90%가 10월까지 후원을 유지함",
+    "일반 기사 한 편의 제작비는 약 1,300달러 , Stratos 데이터센터 프로젝트 보도 비용은 약 3만5,000달러 였으며, 후자는 상당수 고정비를 제외한 보수적 추정치임"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38320": {
+   "id": "https://news.hada.io/topic?id=38320",
+   "title": "Meta, IRL 앱 발표",
+   "link": "https://news.hada.io/topic?id=38320",
+   "published": "2026-12-04T03:44:49+09:00",
+   "summary": [
+    "IRL 은 가까운 지역 이벤트와 할 일을 찾아보는 앱임",
+    "주변 이벤트 를 간편하게 둘러볼 수 있음"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38319": {
+   "id": "https://news.hada.io/topic?id=38319",
+   "title": "COBOL을 위한 Laravel",
+   "link": "https://news.hada.io/topic?id=38319",
+   "published": "2026-12-04T03:41:49+09:00",
+   "summary": [
+    "Laravel for COBOL 은 Laravel식 개발 경험을 COBOL로 구현한 AI 우선 풀스택 웹 프레임워크이며, Laravel 공식 프로젝트와 무관한 비공식 풍자 프로젝트 임",
+    "라우팅, 미들웨어, VSAM 드라이버 기반 ORM , 일부 Blade 템플릿 기능이 구현됐으며, DB2 드라이버와 조건문/반복문 템플릿 기능은 아직 개발 대상임"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38318": {
+   "id": "https://news.hada.io/topic?id=38318",
+   "title": "MiniMax M4 발표 - 100만 토큰을 지원하는 멀티모달 MoE 모델",
+   "link": "https://news.hada.io/topic?id=38318",
+   "published": "2026-12-04T03:38:49+09:00",
+   "summary": [
+    "MiniMax M4는 텍스트, 이미지, 동영상을 입력받는 MoE 모델 로, 100만 토큰 컨텍스트를 지원함. 전체 파라미터는 2조 7,400억 개 , 토큰당 활성 파라미터는 660억 개",
+    "API, M Plan, MiniMax Code 에서 이용할 수 있으며, 모델 가중치는 추후 공개 예정. API 가격은 100만 토큰당 입력 0.80달러, 출력 3.10달러, 캐시 입력 0.05달러"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 5,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38317": {
+   "id": "https://news.hada.io/topic?id=38317",
+   "title": "Show HN: misa77 - zstd보다 최대 3배 빠른 압축 해제와 더 높은 압축률",
+   "link": "https://news.hada.io/topic?id=38317",
+   "published": "2026-12-04T02:39:15+09:00",
+   "summary": [
+    "misa77 0.9.0 은 한 번 압축하고 여러 번 읽는 용도에 맞춘 LZ 기반 압축 라이브러리로, 느린 압축 속도를 감수하고 단일 스레드 인메모리 압축 해제 처리량을 우선함",
+    "공개한 Silesia 벤치마크 에서 레벨 11~13은 zstd 레벨 11~22와 비슷한 압축률로 약 2.5~3배 빠르게 압축을 해제했으며, 게임 에셋에서는 레벨 12~13의 압축률도 zstd보다 높았음"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38316": {
+   "id": "https://news.hada.io/topic?id=38316",
+   "title": "NSA가 서두르라고 하는 이유",
+   "link": "https://news.hada.io/topic?id=38316",
+   "published": "2026-12-04T02:36:15+09:00",
+   "summary": [
+    "NSA는 국가안보시스템 소유자, 운영자, 공급업체 에 양자내성암호(PQC) 전환을 가속하라고 촉구함. 수십 년간 운용할 수 있는 장비를 다루는 만큼, 스스로 일정을 정할 수 있을 때 전환해야 함",
+    "ONCD, NSA, CISA는 AI 기업들이 현재 사용 중인 암호에 영향을 주는 발견 을 공유했다고 밝혔지만, 대상 알고리듬이나 보안 여유 감소 폭, 공격 비용은 공개하지 않음"
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html": {
+   "id": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
+   "title": "21년 된 리눅스 커널 치명적 결함, 조작된 IPv6 패킷으로 방화벽 우회 가능",
+   "link": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
+   "published": "2026-12-04T03:23:43+09:00",
+   "summary": [
+    "리눅스 커널 Netfilter 연결 추적 기능에 치명적 결함이 있어, 원격 공격자가 조작된 IPv6 트래픽으로 상태 기반 방화벽 규칙을 우회할 수 있음. 취약점은 CVE-2026-139281로 추적되며 Red Hat은 9.1점(10점 만점)으로 평가함. 인증이나 사용자 상호작용이 필요 없음.",
+    "원인은 단편화된 IPv6 패킷을 재조립하는 코드(net/ipv6/netfilter/nf_conntrack_reasm.c)에서, 위치 값을 255까지만 담을 수 있는 변수에 저장하는 데 있음. 긴 IPv6 확장 헤더 체인이 이 값을 넘기면 값이 되돌아가 재조립 중 잘못된 바이트가 덮어쓰여, 기록된 목적지와 실제 전달 목적지가 달라짐. 예시에서는 DNS 포트 53으로 기록된 패킷이 실제로는 UDP 9999 포트로 전달됨.",
+    "2006년 conntrack 서브시스템 도입(2.6.15) 이후 약 21년간 존재한 결함임. 5.10, 5.15, 6.1, 6.6, 6.12, 6.18, 7.3 브랜치에 수정 버전이 배포되기 시작했으나 Debian 안정 버전과 Ubuntu 커널은 아직 패치 전임. 실무에서는 패치 전까지 필요 없는 시스템의 IPv6 비활성화를 고려하고, 호스트 방화벽만 믿고 있는 민감 서비스를 점검해야 함."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html": {
+   "id": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
+   "title": "ThreatsDay: AI 공격 100여 개 기업 표적, GPU 루트 취약점 등 주간 보안 동향",
+   "link": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
+   "published": "2026-12-04T02:45:35+09:00",
+   "summary": [
+    "AI 기반 대량 자격 증명 탈취 캠페인 React2Keys가 React2Shell 취약점(CVE-2025-55182)을 이용해 전 세계 400개 기관의 Next.js 호스트 19,000곳에서 5만 개 이상의 자격 증명을 빼냄. 공격자는 6개 공개 인증서 투명성 로그를 3분마다 감시해 새로 배포된 도메인을 즉시 스캔함.",
+    "탈취 대상은 AI 제공업체 키(Anthropic, OpenAI, Google Gemini), AWS, Azure, GCP 클라우드 키, 데이터베이스, 암호화폐 거래소 키 등임. 공격은 2026년 11월 9일 시작되었고 마지막 유출은 11월 19일에 확인됨. Odoo(CVE-2026-25137)와 WordPress(CVE-2026-63030, CVE-2026-60137) 취약점을 노린 대체 공격 경로도 발견됨.",
+    "해커 포럼 BreachForums의 새 버전이 경쟁 포럼에 털려 71만 1,000개의 이메일 주소가 공개됨. Microsoft는 전화 기반 MFA를 노린 자동화 사기를 막기 위해 Entra ID에 새 방어 기능을 도입함. 기업은 Next.js와 WordPress 패치를 우선 적용하고, 클라우드 키 로테이션과 MFA 설정을 점검해야 함."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/": {
+   "id": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
+   "title": "미국변호사협회, AI 기반 사이버 공격으로 웹사이트 장기 중단",
+   "link": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
+   "published": "2026-12-04T06:39:06+09:00",
+   "summary": [
+    "미국변호사협회(ABA)는 AI 기반 악성 활동이 급증했다며 2026년 11월 24일부터 웹사이트를 자발적으로 오프라인 전환함. 중단이 일주일을 넘긴 상태임. ABA는 법률 전문가 단체로 연수 제공, 윤리 기준 수립, 로스쿨 인증을 담당함.",
+    "BleepingComputer가 입수한 정보에 따르면 ABA가 보안 침해를 당하고 금전 요구(extortion)를 받았다는 주장이 있으나, 매체는 독립적으로 검증하지 못했음. ABA는 침해 여부와 금전 요구에 대해 답하지 않았고, 공격 유형이나 AI 사용 방식도 공개하지 않았음.",
+    "웹사이트 중단으로 온라인 회원 갱신이 막혔으나, 갱신 지연으로 회원 자격이 정지되지는 않는다고 밝힘. 행사 등록은 Cvent 플랫폼으로 가능함. 같은 시기 텍스처 주 변호사협회도 예방 차원에서 시스템을 일부 중단했다가 복구했으며, 데이터 영향은 확인되지 않았다고 발표함. 단체들은 AI 기반 공격의 확산에 대비해야 함."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/": {
+   "id": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
+   "title": "vBulletin 치명적 결함, 로그인 없이 명령 실행 가능",
+   "link": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
+   "published": "2026-12-04T06:04:26+09:00",
+   "summary": [
+    "vBulletin 포럼 소프트웨어에 원격 코드 실행 취약점이 발견되어, 인증되지 않은 공격자가 요청 한 번으로 PHP 함수나 OS 명령을 실행할 수 있음. 취약점은 vBulletin2Shell로 불리며 CVE-2026-137330, CVSS 9.3으로 분류됨. 영향 버전은 6.2.2, 6.2.3, 6.2.4의 Patch Level 1 이전 버전임.",
+    "원인은 안전하지 않은 PHP 역직렬화로, 인증되지 않은 입력에서 생성 가능한 PHP 객체를 제한하지 않음. 연구자 Duarte Santos는 웹 서버 계정 권한으로 명령을 실행하고 결과를 응답으로 받는 것을 시연했고, 공개 PoC 익스플로잇도 게시함. 설정 파일을 통해 비공개 메시지, 이메일 주소, 비밀번호 해시가 노출될 수 있음.",
+    "패치는 11월 19일 보안 릴리스로 배포되었고, 공개는 2주 뒤에 이뤄짐. 현재까지 실제 공격 사례는 보고되지 않음. 패치를 즉시 적용할 수 없는 관리자는 /ajax/render/contententry_editor 대상 POST 요청과 routestring 형식 우회를 WAF에서 차단해야 함. 같은 연구자가 찾은 추가 취약점 6건 중 2건(CVE-2026-137328, 137329)은 패치되었으나 나머지 4건은 상태가 불분명함."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://nixos.org/blog/announcements/2026/nixos-2611/": {
+   "id": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+   "title": "NixOS 26.11",
+   "link": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+   "published": "2026-12-04T04:24:34+09:00",
+   "summary": [
+    "Article URL: https://nixos.org/blog/announcements/2026/nixos-2611/ Comments URL: https://news.ycombinator.com/item?id=50751083 Points: 197 # Comments: 77"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://tailscale.com/blog/pqc-key-exchange": {
+   "id": "https://tailscale.com/blog/pqc-key-exchange",
+   "title": "Post-quantum key exchange in Tailscale v1.106",
+   "link": "https://tailscale.com/blog/pqc-key-exchange",
+   "published": "2026-12-04T03:29:02+09:00",
+   "summary": [
+    "Tailscale 클라이언트 v1.106에 양자내성 암호(PQC) 키 교환이 도입됨. NSA가 2026년 12월 2일 국가안보 시스템에 PQC 전환을 서두르라고 권고한 직후 나온 첫 단계 조치임. NSA는 AI 연구소가 현재 쓰이는 일부 암호 체계에 영향을 주는 발견을 비공개로 알렸다고 밝혔으나 대상 암호는 특정하지 않음.",
+    "v1.106 이상 기기끼리 터널을 맺을 때 표준 WireGuard 핸드셰이크에 임시 ML-KEM-768 키 합의 단계를 추가한 하이브리드 핸드셰이크를 자동으로 사용함. 두 방식 중 하나라도 안전하면 키는 안전하게 유지되며, 구버전 기기와는 기존 WireGuard 핸드셰이크로 폴백함. 암호학자 Deirdre Connolly가 프로토콜 변경을 검토함.",
+    "목적은 '지금 수집하고 나중에 해독(harvest now, decrypt later)' 공격으로부터 과거 트래픽을 보호하는 것임. 공격자는 업데이트된 클라이언트에서 기록한 트래픽의 키를 얻으려면 WireGuard와 ML-KEM-768을 모두 깨야 함. Tailscale은 PQC 전환을 내년에도 이어갈 계획이라고 밝힘."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://openeurollm.eu/blog/prelude-announcement": {
+   "id": "https://openeurollm.eu/blog/prelude-announcement",
+   "title": "Prelude 9B open European model",
+   "link": "https://openeurollm.eu/blog/prelude-announcement",
+   "published": "2026-12-04T02:32:51+09:00",
+   "summary": [
+    "OpenEuroLLM 컨소시엄이 첫 공식 모델 Prelude 9B를 공개함. 밀집형 텍스트 전용 기반 모델이며, 새로운 모델 제품군의 출발점임. 기반 모델, 사전 어닐링과 사후 어닐링 체크포인트, 중간 체크포인트, 학습 데이터, 학습 설정과 코드, W&B 로그, 평가 결과를 Apache 2.0으로 공개함.",
+    "유럽 슈퍼컴퓨터 Leonardo(CINECA)에서 GPU 1,024개로 약 10조 토큰을 학습함. Qwen 3 구조(36개 층, 밀집형 디코더 전용, untied 임베딩, RoPE, WSD)를 따르며, 자체 학습한 256k SentencePiece 토크나이저(128k 변형도 제공)를 사용함. 컨텍스트 길이는 4K로 학습 후 256k 토큰까지 확장함.",
+    "학습 데이터는 DCLM, Nemotron-CC, FinePDFs, HPLT 3.0 등에서 가져온 35개 언어 데이터이며, 전체의 80%가 영어, 수학, 코드임. 다국어 벤치마크에서는 개방형 모델 중 상위권을 기록했고 영어 벤치마크에서도 비슷한 규모의 완전 공개 모델과 경쟁력이 있음. 다만 지시 학습과 안전 필터링이 되지 않아 챗봇으로 바로 쓰기보다는 파인튜닝 연구 기반으로 적합하며, 후속 지시 학습 모델은 수 주 내 공개 예정임."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.superlogical.com/updates/rex-available-to-everyone": {
+   "id": "https://www.superlogical.com/updates/rex-available-to-everyone",
+   "title": "Rex is now available to everyone",
+   "link": "https://www.superlogical.com/updates/rex-available-to-everyone",
+   "published": "2026-12-04T02:20:53+09:00",
+   "summary": [
+    "Article URL: https://www.superlogical.com/updates/rex-available-to-everyone Comments URL: https://news.ycombinator.com/item?id=50749139 Points: 444 # Comments: 183"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://community.adobe.com/questions-9/adobe-acrobat-pro-2020-perpetual-license-won-t-active-since-today-1658778": {
+   "id": "https://community.adobe.com/questions-9/adobe-acrobat-pro-2020-perpetual-license-won-t-active-since-today-1658778",
+   "title": "Adobe Acrobat Pro 2020 perpetual license no longer supported",
+   "link": "https://community.adobe.com/questions-9/adobe-acrobat-pro-2020-perpetual-license-won-t-active-since-today-1658778",
+   "published": "2026-12-04T00:40:23+09:00",
+   "summary": [
+    "Article URL: https://community.adobe.com/questions-9/adobe-acrobat-pro-2020-perpetual-license-won-t-active-since-today-1658778 Comments URL: https://news.ycombinator.com/item?id=50747415 Points: 248 # Comments: 177"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://github.com/giovantenne/nixorium": {
+   "id": "https://github.com/giovantenne/nixorium",
+   "title": "Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs",
+   "link": "https://github.com/giovantenne/nixorium",
+   "published": "2026-12-03T23:15:12+09:00",
+   "summary": [
+    "Article URL: https://github.com/giovantenne/nixorium Comments URL: https://news.ycombinator.com/item?id=50746009 Points: 104 # Comments: 38"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://mistral.ai/news/mistral-crash-dynamics/": {
+   "id": "https://mistral.ai/news/mistral-crash-dynamics/",
+   "title": "미스트랄 크래시 다이내믹스(Crashtral): 자동차 충돌 물리 기반 모델",
+   "link": "https://mistral.ai/news/mistral-crash-dynamics/",
+   "published": "2026-12-03T23:02:25+09:00",
+   "summary": [
+    "배경: 엔지니어링 기업들은 AI가 자사 제품의 물리 법칙을 이해하고 설계 데이터와 IP를 통제할 수 있기를 원하고 있다. 미스트랄은 2026년에만 자동차, 항공우주, 반도체, 제조 분야의 10개 기업이 엔지니어링 분야 주권 AI 파트너로 자사를 선택했다고 밝혔으며, 그중 5곳은 유럽 상위 10개 산업기업에 속한다.",
+    "핵심 기술: 미스트랄의 'Forged 모델' 계열 첫 물리 파운데이션 모델인 Crashtral(Mistral Crash Dynamics)은 정면 충돌 상황에서 차량 전체의 충돌 궤적을 예측하고, 한 차량에서 학습한 충돌 물리를 다른 차량으로 일반화한다. 연구진은 단일 사전학습 모델이 차량과 시뮬레이션 정밀도를 넘어 일반화되는 점과, 그 일반화 성능이 LLM과 유사한 스케일링 법칙에 따라 규모가 커질수록 향상된다는 두 가설을 검증했다고 설명했다.",
+    "성능: 평가에서 구조물 변형을 밀리미터 단위 정확도로 예측했으며, 충돌 예측 결과는 수 초 안에 나온다. 이를 통해 엔지니어는 고충실도 시뮬레이션과 물리 시제품 검증 전에 많은 설계안을 빠르게 탐색할 수 있다.",
+    "실무 시사점: 현재 얼리 프리뷰 단계이며 가중치는 2027년 1월 Hugging Face에 공개될 예정이다. 공개 후 고객은 Mistral Forge를 통해 자사 데이터를 보유한 채 모델을 미세조정할 수 있어, 자동차 기업의 개발 기간 단축에 활용될 전망이다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.daemonology.net/blog/2026-12-02-Launching-S3-Wormhole.html": {
+   "id": "https://www.daemonology.net/blog/2026-12-02-Launching-S3-Wormhole.html",
+   "title": "Launching S3 Wormhole",
+   "link": "https://www.daemonology.net/blog/2026-12-02-Launching-S3-Wormhole.html",
+   "published": "2026-12-03T06:15:08+09:00",
+   "summary": [
+    "Article URL: https://www.daemonology.net/blog/2026-12-02-Launching-S3-Wormhole.html Comments URL: https://news.ycombinator.com/item?id=50736311 Points: 127 # Comments: 33"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.nhm.ac.uk/discover/stellers-sea-cow-first-historical-extinction-of-marine-mammal-at-human-hands.html": {
+   "id": "https://www.nhm.ac.uk/discover/stellers-sea-cow-first-historical-extinction-of-marine-mammal-at-human-hands.html",
+   "title": "Steller's sea cow: First historical extinction of a marine mammal at human hands",
+   "link": "https://www.nhm.ac.uk/discover/stellers-sea-cow-first-historical-extinction-of-marine-mammal-at-human-hands.html",
+   "published": "2026-12-01T19:17:41+09:00",
+   "summary": [
+    "Article URL: https://www.nhm.ac.uk/discover/stellers-sea-cow-first-historical-extinction-of-marine-mammal-at-human-hands.html Comments URL: https://news.ycombinator.com/item?id=50713045 Points: 123 # Comments: 37"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
    "sent": false
   }
  },
