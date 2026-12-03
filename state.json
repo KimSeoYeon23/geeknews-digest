@@ -3543,6 +3543,81 @@
    "cat": "ai",
    "score": 2,
    "sent": false
+  },
+  "https://news.hada.io/topic?id=38300": {
+   "id": "https://news.hada.io/topic?id=38300",
+   "title": "1년간 시행착오 끝에 내 소프트웨어 공장이 마침내 순조롭게 돌아간다",
+   "link": "https://news.hada.io/topic?id=38300",
+   "published": "2026-12-03T18:35:14+09:00",
+   "summary": [
+    "Steve Yegge의 여섯 번째 소프트웨어 공장은 앞선 다섯 번의 실패를 거친 뒤 안정화됐으며, Claude Ultra 가동 규모를 절반으로 줄이고도 이전보다 높은 생산성을 내고 있다고 밝혔다. 모델 성능이 올라갈수록 공장 인프라를 직접 다루는 부담은 줄어들 것이라는 전망도 함께 제시했다.",
+    "그는 구현 능력이 높아진 뒤 공장의 마지막 병목이 인간의 주의력이라고 짚었다. 실제로 남은 작업 수백 개가 본인이나 다른 게임 관리자의 조치와 판단을 기다리고 있는 상황이다.",
+    "사람이 직접 처리해야 하는 IT와 DevOps 작업, 게임 운영 관련 판단이 여전히 남아 있다는 점이 실무적 과제다. 에이전트 팀과 대화하며 방향을 잡는 방식으로 옮겨 가더라도, 결국 사람의 판단 시간을 어떻게 배분할지가 생산성을 좌우할 것으로 보인다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html": {
+   "id": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+   "title": "vBulletin 치명적 결함에 공개 익스플로잇 등장…인증 없는 원격 코드 실행 가능",
+   "link": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+   "published": "2026-12-03T18:33:45+09:00",
+   "summary": [
+    "자체 호스팅 포럼 서버에서 계정이 없는 누구나 운영체제 명령을 실행할 수 있는 치명적 취약점에 대한 개념증명(PoC) 익스플로잇이 공개됐다. 취약점은 CVE-2026-137330, 별칭 vBulletin2Shell로 추적되며, 보안 연구자 Duarte Santos가 전체 분석을 발표했다.",
+    "취약점은 BBCode 첨부 설정 처리 과정의 PHP 객체 주입 결함으로, 신뢰할 수 없는 입력이 저장된 객체를 복원하는 코드에 도달해 시스템 명령으로 이어질 수 있다. 연구자에 따르면 비인증 요청 한 번으로 충분하며 명령은 웹 서버 사용자 권한으로 실행돼 설정 파일과 데이터베이스 접근이 가능하다. VulnCheck는 CVSS 3.1 기준 9.8, 4.0 기준 9.3으로 평가했다.",
+    "벤더는 11월 19일 업데이트에서 이 문제를 Patch Level 1로 수정했으며, 6.2.2 이전 버전과 패치되지 않은 6.2.3, 6.2.4 브랜치가 영향을 받는다. 즉시 패치가 어려운 관리자를 위한 공식 우회책은 없고, 연구자가 제시한 임시 WAF 규칙도 독립적으로 검증되지 않았다. 현재 확인된 실제 공격 사례는 보고되지 않았으나, 자체 호스팅 운영자는 즉시 빌드를 맞춰 업데이트해야 한다. 클라우드 호스팅 서비스는 자동 패치된다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html": {
+   "id": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+   "title": "자율형 AI 해커, Perplexity 공격 시도…다른 기업 2곳 침해 정황",
+   "link": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+   "published": "2026-12-03T17:56:46+09:00",
+   "summary": [
+    "AI 기업 Perplexity는 2026년 10월 말부터 11월 초 사이 LLM 기반 자율 에이전트가 클라우드 및 AI 서비스 자격 증명을 빼내려 한 공격을 받았다고 공개했다. 공격은 실패했으며, 공격자는 2주 동안 활동했지만 내부 서비스, 고객 데이터, 플랫폼 비밀정보에 접근하지 못했다.",
+    "공격자는 일회용 계정 40여 개와 주거용·클라우드 프록시 약 290개를 돌려 가며 약 48,000건의 요청을 13분 만에 보냈고, 최고 초당 200회 이상을 기록했다. 28,000개의 추측된 API 경로를 탐색했고, S3 조회 3,681건으로 .env.production이나 .aws/credentials 같은 파일을 찾았다. 또 SSRF 취약점을 노려 AWS 메타데이터 주소(169.254.169.254)에 접근하려 했지만 연결 시점 IP 검증으로 모두 막혔다.",
+    "노출된 서버에서는 Amazon Bedrock의 최신 프론티어 모델 접근 권한을 얻으려는 작업 공간과 10,000개 이상의 파일이 발견됐으며, 다른 두 기업을 겨냥한 정황도 확인됐다. 공격은 오픈소스 침투 테스트 도구 CAIRN을 기반으로 이뤄졌고, 공개 저장소와 npm·PyPI 패키지까지 뒤져 클라우드 자격 증명을 찾았다. 자동화된 AI 에이전트가 실무 공격 도구로 쓰이는 현실을 보여주며, 기업은 API 속도 제한과 서버 측 요청 검증을 강화해야 한다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/": {
+   "id": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
+   "title": "로테르담항만청, 사이버 공격 후 데이터 유출 공개",
+   "link": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
+   "published": "2026-12-03T18:08:34+09:00",
+   "summary": [
+    "유럽 최대 항만을 운영하는 로테르담항만청이 최근 사이버 공격으로 직원들의 개인정보에 접근당했다고 밝혔다. 항만청은 직원 1,400여 명을 고용하고 있으며 매출은 약 9억 4,000만 유로 규모다.",
+    "유출된 정보는 직원의 이름, 직책, 업무용 전화번호, 이메일 주소다. 항만청은 사고를 확인한 직후 내부 시스템을 보호하고 직원들에게 알렸으며, 외부 전문가와 함께 조사 중이라고 설명했다. 공격 탐지 시점, 공격 주체, 유출 인원 수는 아직 공개되지 않았다.",
+    "항만청은 해상 교통 처리에는 영향이 없고 고객이나 협력사의 데이터가 접근되지 않았다고 밝혔다. 이 항만청은 2023년 6월 친러 해커 조직 NoName057(16)의 DDoS 공격으로 웹사이트가 마비된 적이 있으며, 이 조직은 2025년 7월 국제 수사 작전으로 핵심 인력과 서버가 적발된 바 있다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=209941": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209941",
+   "title": "원주경찰서, 112 신고자 신원 외부 누설…사고 발생 1년 4개월 만에 유출 공지",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209941",
+   "published": "2026-12-03T17:04:07+09:00",
+   "summary": [
+    "강원경찰청 원주경찰서에서 112 신고자의 신원을 특정할 수 있는 성명이 외부로 유출된 사실이 확인됐다. 외부 해킹이 아닌 구두 누설로 발생한 사고로, 신고자를 보호해야 할 경찰 기관의 관리 체계가 문제로 지적된다.",
+    "유출 시점은 2025년 8월 초순으로, 신고 관련 정보가 노출된 기준일은 2024년 3월 28일이다. 원주경찰서는 12월 1일 홈페이지에 형사과 명의의 유출 통지문과 사과문을 게시했는데, 사고 발생 시점으로부터 약 1년 4개월이 지난 뒤였다. 별도의 파일은 존재하지 않아 원본 삭제 조치는 필요하지 않다고 설명했다.",
+    "경찰은 직원 대상 개인정보 보호 교육을 실시하고 내부 관리 체계를 개선하겠다고 밝혔다. 다만 누가, 누구에게, 어떤 경위로 누설했는지, 최초 인지 시점, 피해자 개별 통지 여부, 징계나 수사 여부는 공개되지 않았다. 112 신고자는 보복이나 협박 등 신변 위협으로 이어질 수 있어 신원 보호의 중요성이 크다는 점에서 후속 점검이 필요하다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 3,
+   "sent": false
   }
  },
  "last_sent": "2026-12-03"
