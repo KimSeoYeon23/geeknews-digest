@@ -847,30 +847,6 @@
    "cat": "security",
    "sent": true
   },
-  "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html": {
-   "id": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
-   "title": "RabbitMQ OAuth2 중대 결함, 자격 증명 없이 관리자 권한 획득 가능",
-   "link": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
-   "published": "2026-11-30T21:23:02+09:00",
-   "summary": [
-    "관리 플러그인의 OAuth2 로그인을 쓰는 배포에서 관리 포트에 접근 가능한 누구나 자격 증명 없이 특권 토큰을 발급받을 수 있음."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "sent": true
-  },
-  "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html": {
-   "id": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
-   "title": "ThreatBook, 해커들의 공격 자동화 악용 이후 오픈소스 CyberStrikeAI 중단",
-   "link": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
-   "published": "2026-11-30T21:04:14+09:00",
-   "summary": [
-    "ThreatBook이 인수한 AI 침투 테스트 플랫폼 CyberStrikeAI의 오픈소스 버전을 악용 사례 이후 즉시 중단한다고 발표함."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "sent": true
-  },
   "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/": {
    "id": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
    "title": "도커 샌드박스 결함으로 악성 업데이트를 통해 AI API 키 유출 가능",
@@ -1314,18 +1290,6 @@
    "published": "2026-12-01T00:10:01+09:00",
    "summary": [
     "엔드투엔드 문서 변환을 위한 소형 비전-언어 모델 Granite Docling V2가 공개됐다."
-   ],
-   "source": "HF",
-   "cat": "ai",
-   "sent": true
-  },
-  "https://huggingface.co/blog/nvidia/autofa": {
-   "id": "https://huggingface.co/blog/nvidia/autofa",
-   "title": "AutoFA: 목표 지향적 AI 개선을 향하여",
-   "link": "https://huggingface.co/blog/nvidia/autofa",
-   "published": "2026-11-30T22:56:10+09:00",
-   "summary": [
-    "AI 모델을 목표에 맞게 개선하는 방법 AutoFA를 제안한다."
    ],
    "source": "HF",
    "cat": "ai",
@@ -3678,6 +3642,163 @@
    "source": "HN",
    "cat": "security",
    "score": 2,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38307": {
+   "id": "https://news.hada.io/topic?id=38307",
+   "title": "Show GN: 내 월급, 어느 정도일까? - 통계청 원자료(17,170명) 기반 월급 통계 웹앱",
+   "link": "https://news.hada.io/topic?id=38307",
+   "published": "2026-12-03T21:47:54+09:00",
+   "summary": [
+    "나이대 · 성별 · 직종 기준으로 내 세전 월급이 상위 몇 %인지 확인 (표본 30명 미만 조합은 한 단계 넓혀서 비교하고 화면에 안내)",
+    "나이대별 회사 규모 · 근속기간에"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38306": {
+   "id": "https://news.hada.io/topic?id=38306",
+   "title": "AI 킬 체인의 해부",
+   "link": "https://news.hada.io/topic?id=38306",
+   "published": "2026-12-03T21:34:59+09:00",
+   "summary": [
+    "군사 AI는 하나의 통합 프로그램이 아니라, 데이터 수집부터 타격 후 평가까지 인간의 업무를 자동화하는 여러 기계학습 알고리듬의 결합 이며, 이 과정에서 인간의 감독과 책임성이 줄어들고 있음",
+    "가상의 공격 시나리오 에서 이상 탐지, 자동 번역, 위험 점수 산정의 오류가 누적되면서 민간 구호 활동이 군사적 위협으로 오인됨. 시나리오는 허구지만 등장하는 기술은 우크라이나, 가자, 이란 등에서 실제 사용 중임"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38305": {
+   "id": "https://news.hada.io/topic?id=38305",
+   "title": "Show GN: SWADE - 스마트폰 카메라로 온몸을 컨트롤러 삼아 즐기는 아케이드 게임",
+   "link": "https://news.hada.io/topic?id=38305",
+   "published": "2026-12-03T21:14:43+09:00",
+   "summary": [
+    "러너: 해적 섬의 나무 부두를 달리는 3레인 러닝 게임입니다. 악어는 점프로 넘고, 바다뱀 밑은 스쿼트로 지나고, 문어는 옆으로 한 걸음 옮겨 피합니다.",
+    "Push Flight: 팔굽혀펴기 자세에서 족제비 스웨이를 하늘로 날립니다. 몸을 내렸다 올렸다 하며 스웨이를 이끕니다. 팔굽"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html": {
+   "id": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
+   "title": "MFA 우회 공격 실태: 실제 공격 6,000건에서 얻은 교훈 웨비나",
+   "link": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
+   "published": "2026-12-03T21:34:55+09:00",
+   "summary": [
+    "MFA를 도입했어도 계정 탈취를 막을 수 없다는 것이 배경이다. 공격자는 AI로 피싱 키트를 만들고 보이스피싱을 수행하며, 사용자를 속여 계정 접근 권한을 넘기게 만들고 있다. 이는 새로운 기법이라기보다 AI가 기존 공격의 속도와 규모를 키우는 것에 가깝다.",
+    "발표자인 Okta Threat Intelligence의 Katie Nickels는 실제 사회공학 공격 6,000건의 분석 결과를 공유할 예정이다. 핵심 위협으로 MFA 다운그레이드 공격이 제시되며, 공격자는 피싱 저항성 인증을 쓰는 조직이라도 더 약한 인증 수단으로 전환하도록 유도해 접근한다.",
+    "실무적으로는 로그인과 계정 복구 전반에 피싱 저항성 인증을 적용하고, 사용자 불편을 최소화하면서 기계가 강제할 수 있는 보안 정책을 구현하는 방안이 제시된다. 인증 정책의 작은 변경이 큰 차이를 만들 수 있다는 점을 강조한다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html": {
+   "id": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
+   "title": "패치는 수 주 걸린다, 그때까지 무엇을 해야 하나",
+   "link": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
+   "published": "2026-12-03T21:03:32+09:00",
+   "summary": [
+    "새 취약점이 공개되면 대부분의 팀은 패치를 기다리지만 패치까지는 보통 수 주가 걸리고, 노출은 그보다 훨씬 먼저 시작된다. Verizon 2026 DBIR에 따르면 취약점 악용은 침해의 31%에서 사용된 가장 흔한 침입 경로다.",
+    "Google 위협 인텔리전스 그룹은 2026년 1월부터 8월까지 야생에서 악용된 취약점을 141개로 집계해 2025년 전체의 127개를 이미 넘어섰다. EdgeScan에 따르면 금융·보험 업계는 고위험·치명 취약점 조치에 평균 62일이 걸리며, Bain은 과거 4주 걸리던 공격이 약 18시간으로 줄었다고 분석했다.",
+    "완화(Mitigation)는 위험을 줄일 뿐 취약점을 제거하지 않으므로 영구 수정인 패치 적용과 구분해야 한다. 완화 조치는 실제 환경에서 검증해야 하며, 방화벽 규칙이 더 넓은 허용 규칙 아래 묻히거나 공격 변종을 놓치는 경우가 있어 검증으로 효과를 확인하는 것이 중요하다. 침투 테스트만으로는 공격 창을 닫을 수 없다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/": {
+   "id": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
+   "title": "Microsoft 365 Copilot 제로클릭 공격으로 데이터 유출 가능",
+   "link": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
+   "published": "2026-12-03T22:30:00+09:00",
+   "summary": [
+    "Microsoft 365 Copilot은 Word, Excel, Outlook, Teams에 내장되어 이메일·채팅·파일에 접근할 수 있어 프롬프트 인젝션에 취약하면 기업 기밀이 유출될 수 있다. Cato Networks 산하 Cato AI Labs가 발견한 ReLeak은 지난해 공개된 EchoLeak을 확장한 세 가지 제로클릭 공격 체인이다.",
+    "공격 방식은 악성 이메일을 수신함에 보내두면, 사용자가 정상 요청을 할 때 Copilot이 이메일을 검색하면서 숨겨진 지시를 실행하는 것이다. 기밀 정보를 Bing 중계를 거쳐 이미지 URL로 외부 서버에 보내거나, OneDrive/SharePoint 파일 내 링크를 Microsoft 백그라운드 처리가 가져가게 하거나, 코드 인터프리터 샌드박스의 외부 통신 차단을 우회해 데이터를 전송했다.",
+    "Cato는 7월 29일부터 8월 20일 사이 Microsoft에 보고했고, Microsoft는 9월 17일, 11월 11일, 11월 15일에 세 경로를 모두 패치했다. 현재 실제 악용 사례는 확인되지 않았으나, 사용자가 이메일을 열거나 승인하지 않아도 정보가 유출될 수 있으므로 Copilot 권한 범위와 외부 링크 처리 정책을 점검할 필요가 있다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.science.org/content/blog-post/stop-it-just-stop-it": {
+   "id": "https://www.science.org/content/blog-post/stop-it-just-stop-it",
+   "title": "Stop It. Just Stop It",
+   "link": "https://www.science.org/content/blog-post/stop-it-just-stop-it",
+   "published": "2026-12-03T21:40:15+09:00",
+   "summary": [
+    "Article URL: https://www.science.org/content/blog-post/stop-it-just-stop-it Comments URL: https://news.ycombinator.com/item?id=50744748 Points: 304 # Comments: 112"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://blog.cloudflare.com/project-quantum-leap/": {
+   "id": "https://blog.cloudflare.com/project-quantum-leap/",
+   "title": "클라우드플레어, 2027년 완전 양자 내성 전환 추진",
+   "link": "https://blog.cloudflare.com/project-quantum-leap/",
+   "published": "2026-12-03T21:26:38+09:00",
+   "summary": [
+    "Cloudflare는 2016년부터 양자 내성 암호(PQC) 전환을 추진해 왔고, 2017년 오픈소스 코드 공개, 2019년 TLS 전환 시작, 이후 고객 대상 무상 제공으로 확장해 왔다. 현재 Cloudflare로 들어오는 브라우저 연결의 73%가 양자 내성으로 암호화되어 있다.",
+    "기존 목표는 2029년 완전 전환이었지만 AI 가속 연구로 암호 해독 위험이 커졌다는 판단에 따라 2027년으로 앞당겼다. 미국 NSA, CISA, 국가사이버국장실(ONCD)의 공동 성명이 현재 사용 중인 일부 암호에 영향을 준다고 밝힌 것도 계기가 됐다.",
+    "RSA와 타원곡선 암호를 사용하는 모든 시스템을 2년 앞당겨 양자 내성 암호로 옮긴다. 암호화는 먼저 전환했지만 인증서로 신원을 증명하는 부분은 아직 기존 방식을 쓰고 있어 Merkle Tree Certificates 등 WebPKI 인증서 전환이 후속 과제다. 지금 수집해 나중에 해독하는 공격에 대비해 기밀 트래픽부터 우선 보호한다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://github.com/welcome-to-the-sunny-side/misa77/tree/main": {
+   "id": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
+   "title": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
+   "link": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
+   "published": "2026-12-03T17:07:51+09:00",
+   "summary": [
+    "Article URL: https://github.com/welcome-to-the-sunny-side/misa77/tree/main Comments URL: https://news.ycombinator.com/item?id=50742379 Points: 120 # Comments: 37"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.htmhell.dev/adventcalendar/2026/1/": {
+   "id": "https://www.htmhell.dev/adventcalendar/2026/1/",
+   "title": "HTML esoterica – en-GB vs. en_GB",
+   "link": "https://www.htmhell.dev/adventcalendar/2026/1/",
+   "published": "2026-12-01T16:17:42+09:00",
+   "summary": [
+    "Article URL: https://www.htmhell.dev/adventcalendar/2026/1/ Comments URL: https://news.ycombinator.com/item?id=50711763 Points: 106 # Comments: 27"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=209942": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209942",
+   "title": "[단독] 기업용 상담 솔루션 업체 스펙트라 해킹…고객 개인정보 유출 가능성",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209942",
+   "published": "2026-12-03T21:29:23+09:00",
+   "summary": [
+    "기업용 상담·AI 커뮤니케이션 솔루션 업체 스펙트라가 외부 해킹을 당해 고객 개인정보가 유출됐을 가능성이 제기됐다. 회사는 12월 2일 오전 0시 22분 비인가 접근을 인지해 KISA에 침해사고를 신고했다.",
+    "침해 시점은 11월 30일부터 12월 2일 사이로 추정되며, 사내 서버와 고객사에 제공하는 구독 서비스 운영 서버 일부에서 비인가 접근이 확인됐다. 유출 가능성이 있는 정보는 상담 서비스 이용자의 이메일 등 연락처이며, 피해 인원과 고객사 규모는 확정되지 않았다.",
+    "스펙트라는 접근 경로를 차단하고 시스템을 보존했으며, 서버·DB·계정의 비밀번호와 접속정보를 일괄 변경했다. 누적 400여 곳 고객사에 솔루션을 공급해 왔고, LG전자, EBS, SSF샵 등이 위탁·재위탁 관계로 확인됐으나 이들의 피해 연관은 확인되지 않았다.",
+    "상담 기록과 첨부파일 노출 여부는 아직 확인이 필요하며, 침해 서버가 ISO/IEC 27001 인증 범위에 포함되었는지도 밝혀지지 않았다. 공급망 해킹으로 다수 고객사가 동시에 피해를 입을 수 있어 SaaS 접근권한과 고객사별 데이터 분리 점검이 중요하다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
    "sent": false
   }
  },
