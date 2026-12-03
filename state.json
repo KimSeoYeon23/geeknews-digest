@@ -1283,18 +1283,6 @@
    "cat": null,
    "sent": false
   },
-  "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/": {
-   "id": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/",
-   "title": "Amazon S3 now supports reading parts of multipart uploads in progress",
-   "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/",
-   "published": "2026-11-30T13:25:25+09:00",
-   "summary": [
-    "Article URL: https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/ Comments URL: https://news.ycombinator.com/item?id=50695740 Points: 199 # Comments: 45"
-   ],
-   "source": "HN",
-   "cat": null,
-   "sent": false
-  },
   "https://huggingface.co/blog/allenai/dr-tulu2": {
    "id": "https://huggingface.co/blog/allenai/dr-tulu2",
    "title": "DR Tulu 2: 다양한 시뮬레이션 환경에서 학습한 오픈 딥리서치 에이전트",
@@ -3003,6 +2991,277 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38292": {
+   "id": "https://news.hada.io/topic?id=38292",
+   "title": "Laravel Go - Go용 풀스택 웹 프레임워크",
+   "link": "https://news.hada.io/topic?id=38292",
+   "published": "2026-12-03T13:31:30+09:00",
+   "summary": [
+    "Laravel for Go 는 규모가 크고 견고한 애플리케이션 개발을 위한 풀스택 웹 프레임워크로, 현대 웹 개발의 기반 기능을 기본 제공함",
+    "라우팅과 요청 검증 , 여러 저장소 백엔드를 지원하는 세션 및 캐시 기능을 갖춤"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html": {
+   "id": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
+   "title": "이란 연계 해커, 미국·영국 수도·에너지 시스템 공격 확대",
+   "link": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
+   "published": "2026-12-03T14:44:47+09:00",
+   "summary": [
+    "친이란 해킹 조직이 미국과 영국의 상수도, 하수처리, 에너지 기관의 인터넷에 노출된 산업제어시스템(ICS)을 겨냥한 지속적 공격을 벌이고 있다. Palo Alto Networks Unit 42는 이 활동을 TGR-STA-1128로 추적하며, Bauxite, Cyber Av3ngers, Hydro Kitten, UNC5691 등의 이름으로도 알려져 있다. 이 조직은 2023년부터 중요 인프라를 노려 왔다.",
+    "2023년 말의 기회주의적 공격은 OT 장비 화면에 이념적 메시지를 띄우는 수준이었지만, 최근에는 여러 제조사의 장비를 겨냥한 체계적 캠페인으로 바뀌었다. Unit 42에 따르면 2025년 2월부터 2026년 8월까지 18개월 동안 단일 벤더 도구에서 다중 벤더 ICS 도구로 발전했다.",
+    "공격자는 인터넷에 노출된 프로그래머블 로직 컨트롤러(PLC)에 정상적인 산업 통신 프로토콜로 접속해 프로젝트 파일을 빼내고, 제어 로직과 추가 명령(AOI)을 수정하거나 삭제한다. 또한 HMI와 SCADA 화면에 표시되는 값을 조작할 수 있다.",
+    "2026년 10월에는 프랑스의 수백 개 슈퍼마켓에서 허술하게 보호된 냉장 제어기를 조작해 냉각 온도를 바꾸고 지속적인 가열과 제상 주기를 강제해 식품 재고를 망가뜨린 사건이 있었다. 수도와 에너지 등 공공 인프라를 운영하는 기관은 노출된 PLC와 원격 접속 설정을 즉시 점검해야 한다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://openai.com/index/joint-statement-post-quantum-cryptography/": {
+   "id": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+   "title": "주요 AI·클라우드 기업, 양자내성암호 전환 지지 공동성명 발표",
+   "link": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+   "published": "2026-12-03T12:58:00+09:00",
+   "summary": [
+    "아마존, 앤트로픽, 애플, 클라우드플레어, 구글, 마이크로소프트, OpenAI, 오라클이 공동 성명을 내고 미국 정부의 양자내성암호(PQC) 전환 지침을 지지한다고 밝혔다. 2026년 12월 2일자 발표다.",
+    "성명은 조직들이 NIST의 PQC 표준 알고리즘으로 옮겨가고 가능한 한 빨리 전환 속도를 높이라는 지침을 강조한다. 참여 기업들은 인터넷 전반에서 조직과 정부가 이 전환을 시행하도록 지원하겠다고 밝혔다.",
+    "이 발표는 공개 웹 서비스를 운영하는 기업들이 함께 전환 일정을 맞추겠다는 신호로 볼 수 있다. 실무에서는 인증서와 TLS 구성, 서드파티 라이브러리의 PQC 지원 여부를 함께 점검할 필요가 있다.",
+    "다만 제공된 본문은 짧아 구체적인 알고리즘 적용 일정이나 기술 세부 사항은 확인되지 않는다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://guitarist.tools": {
+   "id": "https://guitarist.tools",
+   "title": "Show HN: Open-source guitar practice studio with stem extraction and NAM rigs",
+   "link": "https://guitarist.tools",
+   "published": "2026-12-03T05:40:38+09:00",
+   "summary": [
+    "Article URL: https://guitarist.tools Comments URL: https://news.ycombinator.com/item?id=50735795 Points: 104 # Comments: 35"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://status.kagi.com/cmx6g51q90c2t1bp7gdhw9x95": {
+   "id": "https://status.kagi.com/cmx6g51q90c2t1bp7gdhw9x95",
+   "title": "Kagi Us-East4 Outage",
+   "link": "https://status.kagi.com/cmx6g51q90c2t1bp7gdhw9x95",
+   "published": "2026-12-03T03:17:12+09:00",
+   "summary": [
+    "Article URL: https://status.kagi.com/cmx6g51q90c2t1bp7gdhw9x95 Comments URL: https://news.ycombinator.com/item?id=50733106 Points: 103 # Comments: 32"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://huggingface.co/blog/qvac/visionpsy2-blog": {
+   "id": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+   "title": "VisionPsy2: 10억 파라미터 미만 온디바이스 VLM의 한계 확장",
+   "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+   "published": "2026-12-03T14:01:31+09:00",
+   "summary": [
+    "허깅페이스에 공개된 VisionPsy2 모델은 이미지와 텍스트를 입력받아 텍스트를 생성하는 Image-Text-to-Text 방식의 비전-언어 모델(VLM)이다. 모델 규모는 약 0.9B(9억 파라미터)로 표기되어 있다.",
+    "페이지에는 3월 2일 업데이트 기록, 약 176만 회의 조회 또는 다운로드 수치, 861개의 좋아요가 표시되어 있다. 본문에는 학습 데이터, 벤치마크 점수, 세부 아키텍처 정보가 없어 성능 수치는 확인할 수 없다.",
+    "기기 내 실행을 목표로 하는 소형 VLM이라는 점에서 모바일이나 엣지 환경의 멀티모달 기능 검토 대상이 될 수 있다. 도입 전에는 모델 카드의 라이선스와 평가 결과를 직접 확인해야 한다."
+   ],
+   "source": "HF",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=209930": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209930",
+   "title": "액센츄어, 한 개 환경서 침해사고 조사…랜섬웨어 조직 ‘35GB 탈취’ 주장",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209930",
+   "published": "2026-12-03T13:45:04+09:00",
+   "summary": [
+    "글로벌 컨설팅 기업 액센츄어는 랜섬웨어 조직 INC 랜섬(INC Ransom)이 자료 약 35GB를 탈취했다고 주장한 데 대해 침해사고를 조사 중이라고 12월 2일 밝혔다. 회사는 현재까지 파악한 사고 범위가 한 개 환경에 한정된다고 설명했다.",
+    "공격자가 주장한 자료에는 액센츄어 임직원과 네트워크 인프라 정보, 업무를 위탁한 고객사의 파일이 포함됐다. 실제 반출량과 고객사 파일 포함 여부는 독립적으로 확인되지 않았다.",
+    "회사는 자사 또는 고객사 시스템 전반으로 피해가 번졌다는 증거는 찾지 못했다고 밝혔다. 다만 해당 환경의 업무 용도, 침해 시점, 개별 고객 자료 여부는 공개하지 않았다.",
+    "국내에서 액센츄어에 프로젝트를 맡긴 기업은 고객 문서가 저장됐는지, 고객 시스템 접속에 쓰는 계정이나 인증키가 보관됐는지 확인해 후속 조치를 정해야 한다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=209929": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209929",
+   "title": "미 NSA, 국가안보 시스템에 양자내성암호 전환 촉구…AI 암호 연구에 공식 입장",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209929",
+   "published": "2026-12-03T13:40:46+09:00",
+   "summary": [
+    "미국 국가안보국(NSA)은 12월 2일 국가안보 시스템 운영기관과 공급업체에 양자내성암호(PQC) 전환을 즉시 앞당기라고 권고했다. AI 기업들이 현재 쓰이는 일부 암호체계의 안전성에 영향을 주는 연구 결과를 미국 정부에 알린 뒤 나온 조치다.",
+    "백악관 국가사이버국장실(ONCD), NSA, 사이버보안·인프라보안국(CISA)은 공동성명에서 관련 기업과 협의한 결과 최근 AI 발전이 당장 광범위한 암호 위협으로 이어질 가능성은 낮다고 평가했다. 영향을 받는 알고리즘이나 실제 해독 사례는 공개하지 않았고, 최근 논란이 된 RSA-2048 해독설도 확인되지 않았다.",
+    "NSA 권고는 수십 년간 기밀을 유지해야 하는 국가안보 시스템에 초점을 맞춘다. 공격자가 지금은 풀 수 없는 암호문을 미리 수집해 두었다가 나중에 해독하는 위협이 주된 우려다.",
+    "국내 공공·금융기관은 보호 기간이 긴 자료와 그 자료에 쓰는 암호를 먼저 파악해야 한다. 인증서, 통신장비, 업무시스템별로 교체 가능성과 공급업체 지원 여부를 확인해 전환 순서를 정하는 것이 실무 첫 단계다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=209928": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209928",
+   "title": "퍼플렉시티 겨냥한 AI 공격, 13분간 4만8천 건…목표는 클라우드 접근 권한",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209928",
+   "published": "2026-12-03T13:37:51+09:00",
+   "summary": [
+    "AI 검색 서비스 퍼플렉시티는 클라우드 인증정보를 노린 AI 에이전트의 공격을 차단했다고 12월 2일 밝혔다. 공격은 10월 말 시작되었고, 집중된 11월 2일에는 13분 동안 약 4만8천 건의 요청이 들어왔다.",
+    "공격자의 목표는 AWS의 AI 모델 서비스 아마존 베드록에 접근할 수 있는 자격증명을 확보하는 것이었다. 공격에 쓰인 AI 에이전트는 사람이 정한 목표를 수행하며 막히면 다른 경로를 자동으로 탐색했다.",
+    "퍼플렉시티는 애플리케이션 로그에서 새로 만든 계정들이 외부 웹주소의 콘텐츠를 반복적으로 불러오는 이상 징후를 포착했다. 요청 목적지를 검사하는 기능과 사용자별 접근 권한 확인이 내부 서비스로 향하는 요청을 차단했으며, 약 2주간 내부 서비스나 고객 데이터 접근 사례는 없었다고 밝혔다.",
+    "조사 과정에서 공격자 서버에서 다른 기업 두 곳의 침입 정황이 발견되어 11월 4일 해당 기업 보안팀에 통보됐다. 외부 문서나 링크를 읽는 AI 기능은 사내 서버 접근 권한을 제한하고 신규 계정의 집중 요청을 모니터링해야 한다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=209927": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209927",
+   "title": "HPE 네트워크 관리 장비에 고정 자격증명…CVSS 10점 취약점 2건 패치",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209927",
+   "published": "2026-12-03T13:34:49+09:00",
+   "summary": [
+    "휴렛팩커드엔터프라이즈(HPE)는 사내 네트워크를 관리하는 센트럴 온프레미시스(COP)에서 취약점 21건을 수정했다. 이 중 2건은 CVSS 3.1 기준 최고점인 10.0점을 받았다.",
+    "CVE-2026-137285는 제품에 고정된 인증정보 때문에 정상 계정 없이 원격 관리 접속으로 장비의 전체 관리 권한을 얻을 수 있는 결함이다. CVE-2026-137286은 내장 인증정보로 민감한 정보에 접근할 수 있는 문제다. 공개 당시 실제 공격 사례는 확인되지 않았다.",
+    "영향을 받는 2.5.8.0부터 2.5.8.12 버전은 2.5.8.13 이상으로 업데이트해야 한다. 한국인터넷진흥원(KISA)도 12월 2일 보호나라 공지로 두 취약점을 안내했다.",
+    "HPE는 웹 관리 화면과 명령줄 관리 기능을 전용 관리망에서만 접근하도록 제한하고 방화벽 정책을 적용할 것을 권고했다. 사용자 활동 기록도 함께 남겨야 한다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=209926": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209926",
+   "title": "폭스콘, 그룹 서버 해킹…공격자는 1,500만 달러 요구",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209926",
+   "published": "2026-12-03T13:31:46+09:00",
+   "summary": [
+    "대만 전자제품 위탁생산업체 폭스콘은 그룹 일부 서버가 침해된 사실을 12월 2일 확인했다. 랜섬웨어 조직 화이트아머(WhiteArmor)가 회사 자료를 탈취했다며 1,500만 달러를 요구한 뒤 나온 입장이다.",
+    "화이트아머는 11월 29일 자체 유출 사이트에 폭스콘을 올리고 임직원과 입사 지원자 정보, 협력사 자료, 공장 출입 기록, 입찰 문서를 탈취했다고 주장했다. 폭스콘은 자료가 다크웹에 등장했다는 사실을 인지했으며 침해된 서버를 보호하고 관련 취약점을 패치했다고 밝혔다.",
+    "회사는 조사 시점까지 서버 암호화 흔적은 없었고 IT 서비스와 사업이 정상 운영 중이며 재무·영업에 중대한 영향도 없었다고 설명했다. 최초 침입일, 실제 반출량, 영향받은 인원이나 협력사 수는 공개하지 않았다.",
+    "국내 전자부품 협력사는 폭스콘과 공유한 자료가 유출 대상인지 먼저 확인해야 한다. 입찰 정보를 아는 상대가 보낸 메일이나 대금 계좌 변경 요청은 기존 담당자 연락망으로 재확인하는 것이 안전하다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=209925": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209925",
+   "title": "미 금융사 오세익웰스 해킹, 333만6,120명 영향…사회보장번호·계좌번호 노출 우려",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209925",
+   "published": "2026-12-03T13:28:32+09:00",
+   "summary": [
+    "미국 증권·투자자문사 오세익웰스(Osaic Wealth)의 침해사고로 333만6,120명이 영향을 받은 것으로 나타났다. 회사가 12월 1일 텍사스주에 신고한 전체 규모이며, 이 가운데 텍사스 주민은 19만3,976명이다.",
+    "오세익웰스는 11월 9일 무단 접근 징후를 발견했다. 외부 전문가와 조사한 결과 공격자는 11월 1일부터 9일까지 시스템에 접근해 열람 가능한 자료 일부를 확보했고, 11월 15일 관련 자료의 개인정보 항목을 파악했다.",
+    "캘리포니아주 법무부에 공개된 고객 통지문에 따르면 노출 가능성이 있는 정보는 이름, 미국 사회보장번호, 계좌번호, 전화번호, 이메일 주소 등이다. 최초 침입 경로와 공격자 신원은 공개되지 않았다.",
+    "사회보장번호와 금융계좌 정보가 함께 노출되면 피해자를 사칭한 금융 접근이나 피싱에 악용될 수 있다. 회사는 대상자에게 12개월간 신용 모니터링을 제공했으며, 본인이 승인하지 않은 거래는 계좌 명세서와 신용보고서에서 확인하라고 당부했다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=209924": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209924",
+   "title": "일본 락스루, 클라우드 두 곳서 정보 노출…회원 기록 511만 건 유출 가능성",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209924",
+   "published": "2026-12-03T13:26:44+09:00",
+   "summary": [
+    "일본 인쇄·전자상거래 기업 락스루(RAKSUL)는 외부 클라우드 서비스 두 곳의 침해사고로 회원 기록 약 511만 건에 유출 가능성이 생겼다고 12월 2일 밝혔다. 피해 인원은 서비스 간 중복이 제거되지 않은 수치다.",
+    "첫 사고는 11월 13일 고객 분석 서비스 카르테(KARTE)에서 발생했다. 락스루 약 419만 건, 포장재 플랫폼 단보루원 약 86만 건, 웹페이지 제작 서비스 페라이치 약 6만 건이 대상이며, 항목은 회원 ID, 업종, 지역, 이름 등으로 서비스마다 달랐다.",
+    "두 번째 사고는 노션 AI의 처리 위탁사 파이어웍스 AI(Fireworks AI)에서 발생했다. 10월 5일부터 24일까지의 대화 기록 일부가 유출되어 고객, 거래처, 입사 지원자, 임직원 3,929명의 이름과 연락처, 주문번호, 문의 내용이 포함됐다.",
+    "락스루는 두 사건을 일본 개인정보보호위원회에 신고하고 카르테 연동 경로를 차단했다. 기업이 AI에 입력한 고객 문의나 채용 관련 대화도 외부 위탁사에 남을 수 있으므로, 대화 기록을 넘기는 업체와 보관 기간을 계약과 대조해 확인해야 한다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://yozm.wishket.com/magazine/detail/4068": {
+   "id": "https://yozm.wishket.com/magazine/detail/4068",
+   "title": "업무 2주를 15분 단위로 쟀더니 AI 지분은 3.4%였다",
+   "link": "https://yozm.wishket.com/magazine/detail/4068",
+   "published": "2026-12-03T15:01:12.882685+09:00",
+   "summary": [
+    "9일 동안 기록한 업무 3,105분 가운데 AI에 맡기거나 내가 만든 도구가 처리한 칸은 105분, 3.4%였다. AI가 일부라도 거든 칸까지 넣으면 210분, 6.8%였다. 기록 전 예상은 60% 이상이었다.",
+    "이 숫자에는 넉 달 동안 만든 도구들이 이미 줄여 놓은 시간이 빠져 있다. 1시간 걸리던 일이 5분이 되면, 15분 기록표에는 그 일이 거의 보이지 않는다. 이번 2주에 돌린 도구만 따져도 249분이 줄었고, 한 달로 보면 7시간 가까이 된다."
+   ],
+   "source": "요즘IT",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://yozm.wishket.com/magazine/detail/4065": {
+   "id": "https://yozm.wishket.com/magazine/detail/4065",
+   "title": "AI로 성과를 낸 회사는 무엇이 달랐을까, 앤트로픽이 인터뷰한 58곳",
+   "link": "https://yozm.wishket.com/magazine/detail/4065",
+   "published": "2026-12-03T15:01:12.882685+09:00",
+   "summary": [
+    "요즘 프로덕트 메이커는 바로 쓸 수 있는 소식을 매주 세 가지 골라 전하며, 이번 호는 클로드 아티팩트 앱 설치, 뉴욕타임스의 포토샵 업데이트 제한, 앤트로픽의 기업 58곳 인터뷰를 소개합니다.",
+    "앤트로픽은 11월 24일 클로드 아티팩트를 맥과 윈도 앱으로 설치하는 'Install as app' 베타를 내놨습니다. 설치된 앱은 자체 창과 아이콘을 갖고, 알림과 메뉴 막대 표시, 클로드 호출, 캘린더나 이메일 같은 커넥터 정보 접근이 가능하며 요청은 요금제 사용 한도에 포함됩니다.",
+    "권한은 기본, 앱 권한, 전체 컴퓨터 접근의 세 단계로 나뉘며, 전체 접근은 본인이 만든 앱이나 Team·Enterprise 조직 내 앱에만 줄 수 있습니다. 앤트로픽은 설치 전 앱을 검수하지 않으므로 신뢰할 수 있는 앱에만 전체 접근을 주라고 안내합니다.",
+    "뉴욕타임스는 프리랜서 사진가들에게 포토샵 2027(28.0.0) 이후 버전을 쓰지 말라고 요청했습니다. 새 버전의 AI 기능이 사진에 'AI 생성' 표시 메타데이터를 남길 수 있어, 보정을 최소화하는 언론 사진의 신뢰를 해칠 수 있기 때문입니다. 어도비는 C2PA 기록을 자동으로 붙이고 라이트룸에서도 끌 수 없어 사진가들이 이런 표시를 고려해야 합니다."
+   ],
+   "source": "요즘IT",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://yozm.wishket.com/magazine/detail/4064": {
+   "id": "https://yozm.wishket.com/magazine/detail/4064",
+   "title": "전방 배치 PM? 전방 배치 마케터? FDE의 진화",
+   "link": "https://yozm.wishket.com/magazine/detail/4064",
+   "published": "2026-12-03T15:01:12.882685+09:00",
+   "summary": [
+    "Fin, The role nobody talks about in forward-deployed AI teams (2026.6.24)",
+    "Jasper, Jasper Expands Forward-Deployed Model, Pairing Marketers With Engineers (2026.11.10)"
+   ],
+   "source": "요즘IT",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://yozm.wishket.com/magazine/detail/4063": {
+   "id": "https://yozm.wishket.com/magazine/detail/4063",
+   "title": "쿠버네티스 자격증, 이번 사이버 위크에 장바구니에 담을 것은?",
+   "link": "https://yozm.wishket.com/magazine/detail/4063",
+   "published": "2026-12-03T15:01:12.882685+09:00",
+   "summary": [
+    "지난 5년 동안은 사이버 위크가 매번 월요일인 사이버 먼데이에 시작했는데 올해는 그보다 사흘 이른 블랙 프라이데이에 시작합니다. 리눅스 재단은 11월 27일부터 29일까지를 블랙 프라이데이, 11월 30일부터 12월 4일까지를 사이버 위크로 나누어 부르지만 할인 코드는 기간 구분 없이 똑같이 사용할 수 있습니다.",
+    "클라우드 네이티브 컴퓨팅 재단 (CNCF, Cloud Native Computing Foundation) 이 11월 10일에 쿠버네티스 네트워크를 다루는 실기 자격증인 CKNE를 정식으로 출시했고 시험 정가는 CKA와 같은 $445 (한화 약 60만 원) 입니다. 출시에 맞춰 리눅스 재단의 쿠버스트로넛 번들도 기존 5개에 CKNE를 더한 6개 묶음으로 바뀌었고 정가도 $1,645에서 $1,995로 올랐습니다. 같은 재단의 쿠버스트로넛 프로그램 페이지에는 2027년 2월 15일부터 새로 쿠버스트로넛이 되려면 CKNE까지 6개를 모두 따야 한다고 적혀 있습니다. 또 제가 11월 12일에 리눅스 재단 교육팀에서 받은 안내에 따르면 지금 쿠버스트로넛인 분도 그날 이후에 갱신할 때는 CKNE가 있어야 한다고 합니다. 그날 전에 갱신하면 지금과 같다는 것은 KubeCon North America 2026에서 CNCF의 교육과 자격증을 총괄하는 크리스토프 소티에 (Christophe Sauthier) 에게 직접 확인했습니다. 그래서 이번 사이버 위크에 쿠버스트로넛을 준비하거나 갱신을 앞두고 계신다면 CKNE까지 고려하시는 게 좋겠습니다. 다만 CNCF의 쿠버스트로넛 페이지와 FAQ에는 아직 이 변화가 반영되지 않아서 지금의 5개만 적혀 있습니다."
+   ],
+   "source": "요즘IT",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://yozm.wishket.com/magazine/detail/4062": {
+   "id": "https://yozm.wishket.com/magazine/detail/4062",
+   "title": "3일 만에 만든 리센느 팬사이트, 회원 5,000명이 넘었습니다",
+   "link": "https://yozm.wishket.com/magazine/detail/4062",
+   "published": "2026-12-03T15:01:12.882685+09:00",
+   "summary": [
+    "최신 리센느 관련 유튜브 영상 큐레이션",
+    "내가 뭘 봤는지 기록"
+   ],
+   "source": "요즘IT",
+   "cat": null,
+   "score": 0,
    "sent": false
   }
  },
