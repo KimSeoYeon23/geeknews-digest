@@ -835,18 +835,6 @@
    "cat": "security",
    "sent": true
   },
-  "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html": {
-   "id": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
-   "title": "주간 보안 요약: 1Password 침해, 아이폰 공격, Drupal 익스플로잇, 암호화 백도어 논쟁",
-   "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
-   "published": "2026-12-01T00:16:38+09:00",
-   "summary": [
-    "가짜 채용·결제 메일, 실제 로그인 페이지를 이용한 사기, 신뢰된 개발자 계정을 통한 운영 시스템 침투 등 주요 보안 이슈를 정리함."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "sent": true
-  },
   "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/": {
    "id": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
    "title": "도커 샌드박스 결함으로 악성 업데이트를 통해 AI API 키 유출 가능",
@@ -1283,18 +1271,6 @@
    "cat": "ai",
    "sent": true
   },
-  "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models": {
-   "id": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-   "title": "Granite Docling V2: 문서 변환을 위한 소형 비전-언어 모델",
-   "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-   "published": "2026-12-01T00:10:01+09:00",
-   "summary": [
-    "엔드투엔드 문서 변환을 위한 소형 비전-언어 모델 Granite Docling V2가 공개됐다."
-   ],
-   "source": "HF",
-   "cat": "ai",
-   "sent": true
-  },
   "https://www.dailysecu.com/news/articleView.html?idxno=209912": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209912",
    "title": "메타엠 해킹에 금융·항공·교육·유통업계 피해 확산…콜센터 위탁 보안관리 도마 위",
@@ -1566,54 +1542,6 @@
    "published": "2026-12-02T00:00:00+09:00",
    "summary": [
     "Linux 제품의 보안 취약점을 해결하기 위한 업데이트 적용을 권고합니다."
-   ],
-   "source": "KISA",
-   "cat": "security",
-   "sent": true
-  },
-  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72337": {
-   "id": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72337",
-   "title": "Jenkins 제품 보안 업데이트 권고",
-   "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72337",
-   "published": "2026-12-01T00:00:00+09:00",
-   "summary": [
-    "Jenkins 제품의 보안 취약점을 해결하기 위한 업데이트 적용을 권고합니다."
-   ],
-   "source": "KISA",
-   "cat": "security",
-   "sent": true
-  },
-  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72336": {
-   "id": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72336",
-   "title": "Apache 제품 보안 업데이트 권고",
-   "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72336",
-   "published": "2026-12-01T00:00:00+09:00",
-   "summary": [
-    "Apache 제품의 보안 취약점을 해결하기 위한 업데이트 적용을 권고합니다."
-   ],
-   "source": "KISA",
-   "cat": "security",
-   "sent": true
-  },
-  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72335": {
-   "id": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72335",
-   "title": "WordPress 플러그인 보안 업데이트 권고",
-   "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72335",
-   "published": "2026-12-01T00:00:00+09:00",
-   "summary": [
-    "WordPress 플러그인의 보안 취약점을 해결하기 위한 업데이트 적용을 권고합니다."
-   ],
-   "source": "KISA",
-   "cat": "security",
-   "sent": true
-  },
-  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72334": {
-   "id": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72334",
-   "title": "Vite 제품 보안 업데이트 권고",
-   "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72334",
-   "published": "2026-12-01T00:00:00+09:00",
-   "summary": [
-    "Vite 제품의 보안 취약점을 해결하기 위한 업데이트 적용을 권고합니다."
    ],
    "source": "KISA",
    "cat": "security",
@@ -3799,6 +3727,140 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38311": {
+   "id": "https://news.hada.io/topic?id=38311",
+   "title": "Cloudflare, 양자내성암호 전면 전환 목표를 2027년으로 앞당겨",
+   "link": "https://news.hada.io/topic?id=38311",
+   "published": "2026-12-03T23:39:17+09:00",
+   "summary": [
+    "Cloudflare는 양자컴퓨터가 기존 암호를 위협할 수 있다는 우려에 대비해 모든 제품과 내부 인프라의 양자내성 암호(PQC) 전환 목표를 2029년에서 2027년으로 앞당겼다. AI로 가속된 연구 진전, 자체 위험 분석, 미국 정부 기관의 공동 성명이 일정 단축의 계기가 되었다.",
+    "공동 성명은 최근 발전이 현재 암호 체계에 즉각적이고 광범위한 위협을 주지는 않는다고 평가했다. Cloudflare로 들어오는 브라우저 연결의 73%는 이미 양자내성 방식으로 통신 내용을 보호받고 있다.",
+    "접속한 사이트의 진위를 확인하는 인증서는 여전히 기존 암호 방식에 의존하므로, 이번에 인증서와 토큰의 전환 일정도 함께 앞당겼다. 본문이 잘려 있어 2027년 1분기 등 세부 단계의 전체 내용은 확인되지 않는다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38310": {
+   "id": "https://news.hada.io/topic?id=38310",
+   "title": "그만하라. 제발 그만하라: 몇 년 안에 질병을 정복한다는 약속",
+   "link": "https://news.hada.io/topic?id=38310",
+   "published": "2026-12-03T23:36:17+09:00",
+   "summary": [
+    "Anthropic의 Dario Amodei 가 IPO를 앞둔 영상 발표에서 암, 알츠하이머병, 심장병, 정신질환이 10년도 안 돼 과거의 유물 이 될 것이라고 전망함",
+    "이런 낙관론은 처음이 아님. Microsoft 는 2016년에 5~10년 내 암 치료를 이야기했고, DeepMind의 Demis Hassabis도 2025년에 비슷한 발언을 함"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38308": {
+   "id": "https://news.hada.io/topic?id=38308",
+   "title": "에이전트 하네스에도 eBPF가 필요하다",
+   "link": "https://news.hada.io/topic?id=38308",
+   "published": "2026-12-03T22:36:32+09:00",
+   "summary": [
+    "에이전트가 하네스 코드를 직접 수정하면 실행 통제가 무너질 수 있다. ext는 이를 막기 위해 제한된 인터페이스로 실행 정책을 작성하고, 검증을 통과한 정책만 적용하는 실험적 시스템이다.",
+    "eBPF식 보호 모델을 채택해 토큰 집계와 비용 제한 같은 핵심 메커니즘은 하네스가 소유한다. 에이전트는 컨텍스트 압축 시점, 출력 보존, 추론 강도 등 작업 방식에 관한 결정만 내린다.",
+    "Z3 검증기가 정책 적용 전에 모델링된 모든 유효 입력에서 기본 규칙과 운영자 규칙 충족 여부를 확인한다. 별도 556회 실행 감사에서도 검사 대상 규칙 위반은 발견되지 않았다.",
+    "Claude Code 기반 실험에서 장기 작업의 반복 사례가 언급되었으나 본문이 잘려 세부 수치는 확인되지 않는다. 에이전트의 자율성은 넓히면서 비용과 안전 통제는 하네스 쪽에 두는 설계라는 점이 실무적 시사점이다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html": {
+   "id": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
+   "title": "Lunex 스틸러, 가짜 Google 번역 확장프로그램으로 유럽 호스피탈리티 기업 노려",
+   "link": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
+   "published": "2026-12-03T23:13:09+09:00",
+   "summary": [
+    "정보 탈취 악성코드이자 MaaS 플랫폼인 Lunex가 유럽 숙박·요식 등 호스피탈리티 업계를 겨냥하고 있다. Ontinue가 2026년 9월 처음 문서화했으며, ClickFix식 가짜 Cloudflare 확인 화면으로 유포된다.",
+    "기존 MSI 설치파일 대신 약 22MB 규모의 난독화된 JScript 파일이 쓰인다. 이 파일이 PowerShell 스테이저, 로더, 커스텀 암호화 DLL, 최종 스틸러를 차례로 풀어내며, 로더 LunexLoader는 UAC를 우회하고 BYOVD 기법으로 보안 솔루션을 무력화한다.",
+    "스틸러는 Google 번역을 사칭한 Chrome 확장을 로드해 모든 페이지의 CSP 헤더를 제거한다. 또한 네이티브 메시징 호스트 com.lunex.explorer로 공격자에게 파일 접근과 명령 실행 권한을 준다.",
+    "Lunex는 적어도 2026년 6월부터 유통된 것으로 보인다. 계층 구조가 정적 탐지를 피하도록 설계되어 있어, 스크립트 호스트가 숨겨진 PowerShell을 실행하거나 %LOCALAPPDATA%에 단명 실행파일을 만들고 새 브라우저 확장을 설치하는 행위를 탐지하는 것이 효과적이다. 초기 침투 경로는 확인되지 않았으나 스피어피싱이 의심된다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/": {
+   "id": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
+   "title": "공격자들이 ClickFix를 더 긴 공격 체인으로 확장하는 방식",
+   "link": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
+   "published": "2026-12-04T00:01:11+09:00",
+   "summary": [
+    "ClickFix는 가짜 CAPTCHA로 사용자가 명령을 붙여넣게 만드는 기법이다. Huntress는 이를 네트워크 전체로 퍼지는 침투의 첫 단계로 쓰는 사례를 추적했으며, 올해 Huntress EDR에서 ClickFix는 거의 99%가 높은 심각도로 탐지됐다.",
+    "악성광고로 Bing에서 Westlaw를 검색한 사용자가 타이포스쿼팅 도메인을 거쳐 가짜 사이트로 유도되었고, LinkedIn이나 부동산 검색도 같은 방식으로 악용되었다. 침해된 치과 사이트의 동의 팝업이 가짜 Cloudflare 「사람인지 확인」 창을 띄운 사례도 확인됐다.",
+    "붙여넣은 PowerShell은 색상 터미널 메시지와 녹색으로 바뀌는 진행 막대를 띄워 검증이 진행되는 것처럼 꾸민다. 치과 사이트 사례는 완전한 Cloudflare 보안 챌린지 창을 재현했다.",
+    "9월 사례에서 공격자는 Active Directory를 열거하고 역방향 SSH 터널을 연 뒤 WinRM으로 도메인 컨트롤러에 접근해 새 계정을 만들고 관리자 그룹 추가를 시도했다. 2월 사례는 서버와 DC 2대에, 5월 사례는 11개 호스트에 확산되었고, IT 소프트웨어로 위장한 RAT도 두 건에서 확인됐다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/": {
+   "id": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
+   "title": "디바이스 코드 피싱 캠페인, 305개 Entra 테넌트에 악성 기기 등록",
+   "link": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
+   "published": "2026-12-03T23:14:17+09:00",
+   "summary": [
+    "진행 중인 디바이스 코드 피싱 캠페인이 Microsoft Entra ID 환경에 악성 Windows 기기를 등록하고 있다. 공격자가 기기 등록을 통해 조직 내부 접근 기반을 확보하려는 것으로 보인다.",
+    "305개 조직에서 400대 이상의 불법 기기가 등록된 것으로 보고됐다. 원문이 짧아 구체적인 공격 절차, 초기 침해 경로, 탐지 방법은 확인되지 않는다.",
+    "실무적으로는 Entra 기기 등록 정책과 디바이스 코드 인증 흐름의 로그를 점검하는 것이 필요하다. 원문 정보가 제한적이므로 추가 판단은 후속 보도를 참고해야 한다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.grilled.media/feed-a-bee/": {
+   "id": "https://www.grilled.media/feed-a-bee/",
+   "title": "Bayer's 'Feed a Bee' campaign was used to fight bee protections",
+   "link": "https://www.grilled.media/feed-a-bee/",
+   "published": "2026-12-03T23:43:06+09:00",
+   "summary": [
+    "Article URL: https://www.grilled.media/feed-a-bee/ Comments URL: https://news.ycombinator.com/item?id=50746447 Points: 124 # Comments: 43"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.wsj.com/economy/jobs/american-workers-gross-domestic-income-73176236": {
+   "id": "https://www.wsj.com/economy/jobs/american-workers-gross-domestic-income-73176236",
+   "title": "Workers' share of economic pie has slid to less than 50%",
+   "link": "https://www.wsj.com/economy/jobs/american-workers-gross-domestic-income-73176236",
+   "published": "2026-12-03T22:25:18+09:00",
+   "summary": [
+    "Article URL: https://www.wsj.com/economy/jobs/american-workers-gross-domestic-income-73176236 Comments URL: https://news.ycombinator.com/item?id=50745275 Points: 205 # Comments: 165"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://huggingface.co/blog/allenai/molmo3": {
+   "id": "https://huggingface.co/blog/allenai/molmo3",
+   "title": "Molmo 3: 개방형 비전-언어 모델에 3D 이해와 그라운딩 도입",
+   "link": "https://huggingface.co/blog/allenai/molmo3",
+   "published": "2026-12-04T00:55:32+09:00",
+   "summary": [
+    "비전-언어 모델은 이미지를 설명할 수 있어도 물체까지의 거리, 표면 방향, 다른 시점에서의 가시성 같은 3D 기하 이해가 부족해 로보틱스, AR, 3D 재구성 분야에서 한계가 있다. Molmo 3는 가중치, 데이터, 코드를 공개한 개방형 모델군으로 이 문제를 다룬다.",
+    "Molmo 2의 일반 이미지·영상 이해 능력을 유지하면서 거리 추정, 표면 방향 파악, 여러 카메라 시점에서 같은 점 찾기, 자연어로 지정한 객체를 점·마스크·3D 박스로 찾는 능력을 더했다. 포인팅은 MolmoPoint의 어텐션 기반 특수 토큰 구조를 사용하며, 분할 마스크도 별도 모델 없이 생성한다.",
+    "저자들은 point-to-depth와 point-to-normal 예측에서 Gemini 4 Argon, GPT-6 Astra 같은 폐쇄형 모델보다 앞선다고 보고했다. Molmo 3 4B는 로봇 조작 벤치마크에서 비슷한 크기의 Qwen 모델과 대등했고, 공간 난도가 높은 과제에서는 더 나은 성능을 보였다.",
+    "Molmo 3 4B와 8B 모델, 학습 데이터, 학습 코드를 함께 공개해 연구자가 기능을 재현하고 개조할 수 있게 했다. 로보틱스와 AR 등 공간 이해가 필요한 응용에서 개방형 모델을 활용할 여지가 넓어졌다."
+   ],
+   "source": "HF",
+   "cat": "ai",
+   "score": 3,
    "sent": false
   }
  },
