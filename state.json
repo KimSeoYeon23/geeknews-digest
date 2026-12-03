@@ -475,7 +475,7 @@
    ],
    "source": "GeekNews",
    "cat": "ai",
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38236": {
    "id": "https://news.hada.io/topic?id=38236",
@@ -488,7 +488,7 @@
    ],
    "source": "GeekNews",
    "cat": "security",
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38234": {
    "id": "https://news.hada.io/topic?id=38234",
@@ -501,7 +501,7 @@
    ],
    "source": "GeekNews",
    "cat": "ai",
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38233": {
    "id": "https://news.hada.io/topic?id=38233",
@@ -514,7 +514,7 @@
    ],
    "source": "GeekNews",
    "cat": "ai",
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38232": {
    "id": "https://news.hada.io/topic?id=38232",
@@ -552,7 +552,7 @@
    ],
    "source": "GeekNews",
    "cat": "ai",
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38229": {
    "id": "https://news.hada.io/topic?id=38229",
@@ -577,7 +577,7 @@
    ],
    "source": "GeekNews",
    "cat": "ai",
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38227": {
    "id": "https://news.hada.io/topic?id=38227",
@@ -589,7 +589,7 @@
    ],
    "source": "GeekNews",
    "cat": "ai",
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38226": {
    "id": "https://news.hada.io/topic?id=38226",
@@ -628,7 +628,7 @@
    ],
    "source": "GeekNews",
    "cat": "security",
-   "sent": false
+   "sent": true
   },
   "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html": {
    "id": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
@@ -641,7 +641,7 @@
    ],
    "source": "THN",
    "cat": "security",
-   "sent": false
+   "sent": true
   },
   "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html": {
    "id": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
@@ -653,7 +653,7 @@
    ],
    "source": "THN",
    "cat": "security",
-   "sent": false
+   "sent": true
   },
   "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html": {
    "id": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
@@ -665,7 +665,7 @@
    ],
    "source": "THN",
    "cat": "security",
-   "sent": false
+   "sent": true
   },
   "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html": {
    "id": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
@@ -677,7 +677,7 @@
    ],
    "source": "THN",
    "cat": "security",
-   "sent": false
+   "sent": true
   },
   "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html": {
    "id": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
@@ -689,7 +689,7 @@
    ],
    "source": "THN",
    "cat": "security",
-   "sent": false
+   "sent": true
   },
   "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html": {
    "id": "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html",
@@ -713,7 +713,7 @@
    ],
    "source": "THN",
    "cat": "security",
-   "sent": false
+   "sent": true
   },
   "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html": {
    "id": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
@@ -725,7 +725,7 @@
    ],
    "source": "THN",
    "cat": "security",
-   "sent": false
+   "sent": true
   },
   "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html": {
    "id": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
@@ -737,7 +737,7 @@
    ],
    "source": "THN",
    "cat": "security",
-   "sent": false
+   "sent": true
   },
   "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html": {
    "id": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
@@ -749,7 +749,7 @@
    ],
    "source": "THN",
    "cat": "security",
-   "sent": false
+   "sent": true
   },
   "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html": {
    "id": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
@@ -761,7 +761,7 @@
    ],
    "source": "THN",
    "cat": "security",
-   "sent": false
+   "sent": true
   },
   "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html": {
    "id": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
@@ -773,7 +773,7 @@
    ],
    "source": "THN",
    "cat": "security",
-   "sent": false
+   "sent": true
   },
   "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html": {
    "id": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
@@ -785,7 +785,7 @@
    ],
    "source": "THN",
    "cat": "security",
-   "sent": false
+   "sent": true
   },
   "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html": {
    "id": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
@@ -797,7 +797,7 @@
    ],
    "source": "THN",
    "cat": "security",
-   "sent": false
+   "sent": true
   },
   "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html": {
    "id": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
@@ -809,7 +809,7 @@
    ],
    "source": "THN",
    "cat": "security",
-   "sent": false
+   "sent": true
   },
   "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html": {
    "id": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
@@ -821,7 +821,7 @@
    ],
    "source": "THN",
    "cat": "security",
-   "sent": false
+   "sent": true
   },
   "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html": {
    "id": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
@@ -833,7 +833,7 @@
    ],
    "source": "THN",
    "cat": "security",
-   "sent": false
+   "sent": true
   },
   "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html": {
    "id": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
@@ -845,7 +845,7 @@
    ],
    "source": "THN",
    "cat": "security",
-   "sent": false
+   "sent": true
   },
   "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html": {
    "id": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
@@ -857,7 +857,7 @@
    ],
    "source": "THN",
    "cat": "security",
-   "sent": false
+   "sent": true
   },
   "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html": {
    "id": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
@@ -869,7 +869,7 @@
    ],
    "source": "THN",
    "cat": "security",
-   "sent": false
+   "sent": true
   },
   "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/": {
    "id": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
@@ -881,7 +881,7 @@
    ],
    "source": "Bleeping",
    "cat": "security",
-   "sent": false
+   "sent": true
   },
   "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/": {
    "id": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
@@ -893,7 +893,7 @@
    ],
    "source": "Bleeping",
    "cat": "security",
-   "sent": false
+   "sent": true
   },
   "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/": {
    "id": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
@@ -905,7 +905,7 @@
    ],
    "source": "Bleeping",
    "cat": "security",
-   "sent": false
+   "sent": true
   },
   "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/": {
    "id": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
@@ -917,7 +917,7 @@
    ],
    "source": "Bleeping",
    "cat": "security",
-   "sent": false
+   "sent": true
   },
   "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/": {
    "id": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
@@ -929,7 +929,7 @@
    ],
    "source": "Bleeping",
    "cat": "security",
-   "sent": false
+   "sent": true
   },
   "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/": {
    "id": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
@@ -941,7 +941,7 @@
    ],
    "source": "Bleeping",
    "cat": "security",
-   "sent": false
+   "sent": true
   },
   "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/": {
    "id": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
@@ -953,7 +953,7 @@
    ],
    "source": "Bleeping",
    "cat": "security",
-   "sent": false
+   "sent": true
   },
   "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/": {
    "id": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
@@ -966,7 +966,7 @@
    ],
    "source": "Bleeping",
    "cat": "security",
-   "sent": false
+   "sent": true
   },
   "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/": {
    "id": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
@@ -978,7 +978,7 @@
    ],
    "source": "Bleeping",
    "cat": "security",
-   "sent": false
+   "sent": true
   },
   "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/": {
    "id": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/",
@@ -990,7 +990,7 @@
    ],
    "source": "Bleeping",
    "cat": "security",
-   "sent": false
+   "sent": true
   },
   "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/": {
    "id": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
@@ -1002,7 +1002,7 @@
    ],
    "source": "Bleeping",
    "cat": "security",
-   "sent": false
+   "sent": true
   },
   "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/": {
    "id": "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/",
@@ -1015,7 +1015,7 @@
    ],
    "source": "Bleeping",
    "cat": "security",
-   "sent": false
+   "sent": true
   },
   "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/": {
    "id": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
@@ -1039,7 +1039,7 @@
    ],
    "source": "Bleeping",
    "cat": "security",
-   "sent": false
+   "sent": true
   },
   "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/": {
    "id": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
@@ -1051,7 +1051,7 @@
    ],
    "source": "Bleeping",
    "cat": "security",
-   "sent": false
+   "sent": true
   },
   "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0": {
    "id": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
@@ -1099,7 +1099,7 @@
    ],
    "source": "HN",
    "cat": "ai",
-   "sent": false
+   "sent": true
   },
   "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/": {
    "id": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
@@ -1111,7 +1111,7 @@
    ],
    "source": "HN",
    "cat": "security",
-   "sent": false
+   "sent": true
   },
   "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html": {
    "id": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
@@ -1135,7 +1135,7 @@
    ],
    "source": "HN",
    "cat": "ai",
-   "sent": false
+   "sent": true
   },
   "https://www.sltrib.com/annual-report-2026/": {
    "id": "https://www.sltrib.com/annual-report-2026/",
@@ -1208,7 +1208,7 @@
    ],
    "source": "HN",
    "cat": "ai",
-   "sent": false
+   "sent": true
   },
   "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/": {
    "id": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
@@ -1220,7 +1220,7 @@
    ],
    "source": "HN",
    "cat": "ai",
-   "sent": false
+   "sent": true
   },
   "https://astral.sh/blog/ty-1.0": {
    "id": "https://astral.sh/blog/ty-1.0",
@@ -1244,7 +1244,7 @@
    ],
    "source": "HN",
    "cat": "ai",
-   "sent": false
+   "sent": true
   },
   "https://www.argmin.net/p/cryptopocalypse": {
    "id": "https://www.argmin.net/p/cryptopocalypse",
@@ -1257,7 +1257,7 @@
    ],
    "source": "HN",
    "cat": "ai",
-   "sent": false
+   "sent": true
   },
   "https://hugo0.com/micromorts": {
    "id": "https://hugo0.com/micromorts",
@@ -1305,7 +1305,7 @@
    ],
    "source": "HF",
    "cat": "ai",
-   "sent": false
+   "sent": true
   },
   "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra": {
    "id": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
@@ -1317,7 +1317,7 @@
    ],
    "source": "HF",
    "cat": "ai",
-   "sent": false
+   "sent": true
   },
   "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026": {
    "id": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
@@ -1329,7 +1329,7 @@
    ],
    "source": "HF",
    "cat": "ai",
-   "sent": false
+   "sent": true
   },
   "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models": {
    "id": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
@@ -1341,7 +1341,7 @@
    ],
    "source": "HF",
    "cat": "ai",
-   "sent": false
+   "sent": true
   },
   "https://huggingface.co/blog/nvidia/autofa": {
    "id": "https://huggingface.co/blog/nvidia/autofa",
@@ -1353,7 +1353,7 @@
    ],
    "source": "HF",
    "cat": "ai",
-   "sent": false
+   "sent": true
   },
   "https://huggingface.co/blog/Arm/edge-ai-in-wonderland": {
    "id": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
@@ -1365,7 +1365,7 @@
    ],
    "source": "HF",
    "cat": "ai",
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=209912": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209912",
@@ -1377,7 +1377,7 @@
    ],
    "source": "데일리시큐",
    "cat": "security",
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=209911": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209911",
@@ -1389,7 +1389,7 @@
    ],
    "source": "데일리시큐",
    "cat": "security",
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=209910": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209910",
@@ -1401,7 +1401,7 @@
    ],
    "source": "데일리시큐",
    "cat": "ai",
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=209909": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209909",
@@ -1413,7 +1413,7 @@
    ],
    "source": "데일리시큐",
    "cat": "security",
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=209908": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209908",
@@ -1425,7 +1425,7 @@
    ],
    "source": "데일리시큐",
    "cat": "ai",
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=209907": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209907",
@@ -1437,7 +1437,7 @@
    ],
    "source": "데일리시큐",
    "cat": "ai",
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=209906": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209906",
@@ -1449,7 +1449,7 @@
    ],
    "source": "데일리시큐",
    "cat": "ai",
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=209905": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209905",
@@ -1461,7 +1461,7 @@
    ],
    "source": "데일리시큐",
    "cat": "security",
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=209904": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209904",
@@ -1473,7 +1473,7 @@
    ],
    "source": "데일리시큐",
    "cat": "ai",
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=209903": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209903",
@@ -1485,7 +1485,7 @@
    ],
    "source": "데일리시큐",
    "cat": "security",
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=209902": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209902",
@@ -1497,7 +1497,7 @@
    ],
    "source": "데일리시큐",
    "cat": "security",
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=209901": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209901",
@@ -1533,7 +1533,7 @@
    ],
    "source": "데일리시큐",
    "cat": "security",
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=209898": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209898",
@@ -1545,7 +1545,7 @@
    ],
    "source": "데일리시큐",
    "cat": "security",
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=209897": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209897",
@@ -1557,7 +1557,7 @@
    ],
    "source": "데일리시큐",
    "cat": "ai",
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=209896": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209896",
@@ -1569,7 +1569,7 @@
    ],
    "source": "데일리시큐",
    "cat": "security",
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=209893": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209893",
@@ -1593,7 +1593,7 @@
    ],
    "source": "데일리시큐",
    "cat": "security",
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=209891": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209891",
@@ -1617,7 +1617,7 @@
    ],
    "source": "KISA",
    "cat": "security",
-   "sent": false
+   "sent": true
   },
   "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72339": {
    "id": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72339",
@@ -1629,7 +1629,7 @@
    ],
    "source": "KISA",
    "cat": "security",
-   "sent": false
+   "sent": true
   },
   "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72338": {
    "id": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72338",
@@ -1641,7 +1641,7 @@
    ],
    "source": "KISA",
    "cat": "security",
-   "sent": false
+   "sent": true
   },
   "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72337": {
    "id": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72337",
@@ -1653,7 +1653,7 @@
    ],
    "source": "KISA",
    "cat": "security",
-   "sent": false
+   "sent": true
   },
   "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72336": {
    "id": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72336",
@@ -1665,7 +1665,7 @@
    ],
    "source": "KISA",
    "cat": "security",
-   "sent": false
+   "sent": true
   },
   "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72335": {
    "id": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72335",
@@ -1677,7 +1677,7 @@
    ],
    "source": "KISA",
    "cat": "security",
-   "sent": false
+   "sent": true
   },
   "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72334": {
    "id": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72334",
@@ -1689,7 +1689,7 @@
    ],
    "source": "KISA",
    "cat": "security",
-   "sent": false
+   "sent": true
   },
   "https://d2.naver.com/news/4996935": {
    "id": "https://d2.naver.com/news/4996935",
@@ -1738,7 +1738,7 @@
    ],
    "source": "THN",
    "cat": "security",
-   "sent": false
+   "sent": true
   },
   "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/": {
    "id": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/",
@@ -1751,7 +1751,7 @@
    ],
    "source": "Bleeping",
    "cat": "security",
-   "sent": false
+   "sent": true
   },
   "https://xetera.dev/article/finding-your-isp-routers-credentials": {
    "id": "https://xetera.dev/article/finding-your-isp-routers-credentials",
@@ -1764,7 +1764,7 @@
    ],
    "source": "HN",
    "cat": "security",
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38246": {
    "id": "https://news.hada.io/topic?id=38246",
@@ -1777,7 +1777,7 @@
    ],
    "source": "GeekNews",
    "cat": "ai",
-   "sent": false
+   "sent": true
   },
   "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html": {
    "id": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
@@ -1789,7 +1789,7 @@
    ],
    "source": "THN",
    "cat": "ai",
-   "sent": false
+   "sent": true
   },
   "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/": {
    "id": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
@@ -1801,7 +1801,7 @@
    ],
    "source": "Bleeping",
    "cat": "security",
-   "sent": false
+   "sent": true
   },
   "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/": {
    "id": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
@@ -1813,7 +1813,7 @@
    ],
    "source": "Bleeping",
    "cat": "security",
-   "sent": false
+   "sent": true
   },
   "https://deepmind.google/models/gemma/cellgemma/": {
    "id": "https://deepmind.google/models/gemma/cellgemma/",
@@ -1825,7 +1825,7 @@
    ],
    "source": "HN",
    "cat": "ai",
-   "sent": false
+   "sent": true
   },
   "https://sharamp.com/personal/moat/": {
    "id": "https://sharamp.com/personal/moat/",
@@ -1849,7 +1849,7 @@
    ],
    "source": "Bleeping",
    "cat": "security",
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38250": {
    "id": "https://news.hada.io/topic?id=38250",
@@ -1888,7 +1888,7 @@
    ],
    "source": "THN",
    "cat": "security",
-   "sent": false
+   "sent": true
   },
   "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html": {
    "id": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
@@ -1901,7 +1901,7 @@
    ],
    "source": "THN",
    "cat": "security",
-   "sent": false
+   "sent": true
   },
   "https://eugenrochko.com/robots": {
    "id": "https://eugenrochko.com/robots",
@@ -1913,7 +1913,7 @@
    ],
    "source": "HN",
    "cat": "ai",
-   "sent": false
+   "sent": true
   },
   "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this": {
    "id": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
@@ -1938,7 +1938,7 @@
    ],
    "source": "HN",
    "cat": "ai",
-   "sent": false
+   "sent": true
   },
   "https://www.microcontroland.org/en/projet.html": {
    "id": "https://www.microcontroland.org/en/projet.html",
@@ -1962,7 +1962,7 @@
    ],
    "source": "HF",
    "cat": "ai",
-   "sent": false
+   "sent": true
   },
   "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual": {
    "id": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
@@ -1975,7 +1975,7 @@
    ],
    "source": "HF",
    "cat": "ai",
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38261": {
    "id": "https://news.hada.io/topic?id=38261",
@@ -1988,7 +1988,7 @@
    ],
    "source": "GeekNews",
    "cat": "ai",
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38260": {
    "id": "https://news.hada.io/topic?id=38260",
@@ -2000,7 +2000,7 @@
    ],
    "source": "GeekNews",
    "cat": "ai",
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38259": {
    "id": "https://news.hada.io/topic?id=38259",
@@ -2013,7 +2013,7 @@
    ],
    "source": "GeekNews",
    "cat": "security",
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38258": {
    "id": "https://news.hada.io/topic?id=38258",
@@ -2026,7 +2026,7 @@
    ],
    "source": "GeekNews",
    "cat": "ai",
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38257": {
    "id": "https://news.hada.io/topic?id=38257",
@@ -2039,7 +2039,7 @@
    ],
    "source": "GeekNews",
    "cat": "ai",
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38256": {
    "id": "https://news.hada.io/topic?id=38256",
@@ -2052,7 +2052,7 @@
    ],
    "source": "GeekNews",
    "cat": "security",
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38255": {
    "id": "https://news.hada.io/topic?id=38255",
@@ -2090,7 +2090,7 @@
    ],
    "source": "GeekNews",
    "cat": "ai",
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38252": {
    "id": "https://news.hada.io/topic?id=38252",
@@ -2103,7 +2103,7 @@
    ],
    "source": "GeekNews",
    "cat": "ai",
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38251": {
    "id": "https://news.hada.io/topic?id=38251",
@@ -2129,7 +2129,7 @@
    ],
    "source": "THN",
    "cat": "security",
-   "sent": false
+   "sent": true
   },
   "https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/": {
    "id": "https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/",
@@ -2142,7 +2142,7 @@
    ],
    "source": "Bleeping",
    "cat": "ai",
-   "sent": false
+   "sent": true
   },
   "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/": {
    "id": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/",
@@ -2155,7 +2155,7 @@
    ],
    "source": "Bleeping",
    "cat": "security",
-   "sent": false
+   "sent": true
   },
   "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/": {
    "id": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
@@ -2168,7 +2168,7 @@
    ],
    "source": "HN",
    "cat": "security",
-   "sent": false
+   "sent": true
   },
   "https://gamemaker.io/en/blog/gamemaker-ai-contributions": {
    "id": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
@@ -2181,7 +2181,7 @@
    ],
    "source": "HN",
    "cat": "ai",
-   "sent": false
+   "sent": true
   },
   "https://cepr.harvard.edu/news/2026/11/strict-cell-phone-bans-seem-plug-about-half-leak-harvard-economist-finds-locking": {
    "id": "https://cepr.harvard.edu/news/2026/11/strict-cell-phone-bans-seem-plug-about-half-leak-harvard-economist-finds-locking",
@@ -2206,7 +2206,7 @@
    ],
    "source": "Bleeping",
    "cat": "security",
-   "sent": false
+   "sent": true
   },
   "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/": {
    "id": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
@@ -2218,7 +2218,7 @@
    ],
    "source": "Bleeping",
    "cat": "security",
-   "sent": false
+   "sent": true
   },
   "https://marcarea.com/weblog/2026/11/04/ai-and-me": {
    "id": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
@@ -2230,7 +2230,7 @@
    ],
    "source": "HN",
    "cat": "ai",
-   "sent": false
+   "sent": true
   },
   "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings": {
    "id": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
@@ -2242,7 +2242,7 @@
    ],
    "source": "HN",
    "cat": "ai",
-   "sent": false
+   "sent": true
   },
   "https://anil.recoil.org/notes/ai-prepping": {
    "id": "https://anil.recoil.org/notes/ai-prepping",
@@ -2254,7 +2254,7 @@
    ],
    "source": "HN",
    "cat": "ai",
-   "sent": false
+   "sent": true
   },
   "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880": {
    "id": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
@@ -2266,7 +2266,7 @@
    ],
    "source": "HN",
    "cat": "ai",
-   "sent": false
+   "sent": true
   },
   "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/": {
    "id": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
@@ -2278,7 +2278,7 @@
    ],
    "source": "Bleeping",
    "cat": "security",
-   "sent": false
+   "sent": true
   },
   "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/": {
    "id": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/",
@@ -2290,7 +2290,7 @@
    ],
    "source": "Bleeping",
    "cat": "security",
-   "sent": false
+   "sent": true
   },
   "https://www.dwarkesh.com/p/no-internal-external-gap": {
    "id": "https://www.dwarkesh.com/p/no-internal-external-gap",
@@ -2302,7 +2302,7 @@
    ],
    "source": "HN",
    "cat": "ai",
-   "sent": false
+   "sent": true
   },
   "https://words.filippo.io/nsa-advisory/": {
    "id": "https://words.filippo.io/nsa-advisory/",
@@ -2314,7 +2314,7 @@
    ],
    "source": "HN",
    "cat": "security",
-   "sent": false
+   "sent": true
   },
   "https://codeberg.org/ziglang/zig/pulls/37793": {
    "id": "https://codeberg.org/ziglang/zig/pulls/37793",
@@ -2398,7 +2398,7 @@
    ],
    "source": "HF",
    "cat": "ai",
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=209913": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209913",
@@ -2410,8 +2410,131 @@
    ],
    "source": "데일리시큐",
    "cat": "security",
+   "sent": true
+  },
+  "https://news.hada.io/topic?id=38263": {
+   "id": "https://news.hada.io/topic?id=38263",
+   "title": "최근에 변이체를 죽여 본 적 있나요?",
+   "link": "https://news.hada.io/topic?id=38263",
+   "published": "2026-12-03T08:03:22+09:00",
+   "summary": [
+    "변이 커버리지(mutation coverage) 는 코드에 작은 오류를 의도적으로 넣고 테스트가 이를 잡아내는 비율을 측정해, 단순한 코드 실행 여부보다 테스트의 버그 탐지 능력을 직접 확인함",
+    "구문 커버리지와 분기 커버리지 100% 도 잘못된 동작을 걸러낸다는 보장은 아님. 비용 정산 스크립트 예제에서는 모든 분기를 실행하는 테스트가 실제 오타를 놓침"
+   ],
+   "source": "GeekNews",
+   "cat": null,
    "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/": {
+   "id": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
+   "title": "Osaic Wealth 데이터 유출, 330만 명의 개인정보 노출",
+   "link": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
+   "published": "2026-12-03T07:32:39+09:00",
+   "summary": [
+    "독립 브로커딜러이자 투자자문사인 Osaic Wealth가 민감한 개인정보가 노출된 보안 사고를 고객에게 통지하고 있다.",
+    "유출 규모는 약 330만 명으로 보고됐다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "sent": true
+  },
+  "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html": {
+   "id": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+   "title": "포스트 양자 WireGuard, WireGuard v2 및 AI 발견 동향",
+   "link": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+   "published": "2026-12-03T06:26:00+09:00",
+   "summary": [
+    "WireGuard 메일링 리스트에 올라온 글로, 양자 내성 암호를 적용한 WireGuard와 v2 계획, AI를 활용한 발견 사례를 다룬다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "sent": true
+  },
+  "https://www.openssh.org/pq.html": {
+   "id": "https://www.openssh.org/pq.html",
+   "title": "OpenSSH 포스트 양자 암호 지원",
+   "link": "https://www.openssh.org/pq.html",
+   "published": "2026-12-03T04:42:32+09:00",
+   "summary": [
+    "OpenSSH의 양자 내성 암호(Post-Quantum Cryptography) 적용 현황을 소개하는 공식 페이지다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "sent": true
+  },
+  "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem": {
+   "id": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+   "title": "AI 도입은 조직 설계의 문제다",
+   "link": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+   "published": "2026-12-03T03:22:32+09:00",
+   "summary": [
+    "AI 도입의 성패는 기술보다 조직 구조와 역할 설계에 달려 있다는 주장을 다룬다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "sent": true
+  },
+  "https://github.com/laravel/go": {
+   "id": "https://github.com/laravel/go",
+   "title": "Laravel Go",
+   "link": "https://github.com/laravel/go",
+   "published": "2026-12-03T03:16:11+09:00",
+   "summary": [
+    "Article URL: https://github.com/laravel/go Comments URL: https://news.ycombinator.com/item?id=50733083 Points: 125 # Comments: 108"
+   ],
+   "source": "HN",
+   "cat": null,
+   "sent": false
+  },
+  "https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396": {
+   "id": "https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396",
+   "title": "북한 연계 '노트북 팜' 의심 주택, 캐나다 RCMP 급습",
+   "link": "https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396",
+   "published": "2026-12-03T01:35:22+09:00",
+   "summary": [
+    "북한 원격 근무자가 미국 등 기업에 위장 취업하는 데 쓰인 것으로 의심되는 B.C. 주택을 RCMP가 압수수색했다.",
+    "원격 취업 사기를 이용한 북한의 사이버 자금 조달 및 침투 활동과 관련된 사건이다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "sent": true
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=209916": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209916",
+   "title": "티오더 해킹, 가맹점 비밀번호·계좌번호 털리고 고객 방문 기록까지 유출",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209916",
+   "published": "2026-12-03T07:33:57+09:00",
+   "summary": [
+    "테이블오더 서비스 기업 티오더(t’order)가 외부 해킹 공격을 받아 가맹점주와 매장 이용 고객의 개인정보 및 계약정보 등이 유출된 것으로 확인됐다. 가맹점 계정의 아이디와 비밀번호는 물론 일부 매장의 계좌번호까지 유출됐다.티오더는 12월 2일 개인정보 유출 사고 공지를 통해 지난 11월 29일 신원 미상의 외부 공격자가 자사 일부 시스템에 불법 접근해 정보를 조회·반출한 사실을 확인했다고 밝혔다. 회사는 사고 발생 당일 이를 인지하고 침입 경로를 차단했다.…"
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "sent": true
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=209915": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209915",
+   "title": "프로야구 NC 다이노스 홈페이지 해킹…접속 키 유출로 회원 개인정보 대거 노출",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209915",
+   "published": "2026-12-03T07:21:10+09:00",
+   "summary": [
+    "프로야구 NC 다이노스(엔씨다이노스) 구단 홈페이지가 해킹당해 회원들의 개인정보가 유출됐다. 만 14세 미만 아동의 법정대리인 본인확인 관련 정보까지 유출된 것으로 확인됐다.엔씨다이노스는 12월 2일 공식 홈페이지를 통해 지난 11월 29일 개인정보 유출 사고가 발생했으며, 12월 1일 유출 사실을 확인했다고 밝혔다.외부 공격자는 구단 홈페이지 서비스의 유출된 접속 키를 이용해 시스템에 비인가 접근한 것으로 파악됐다. 접속 키가 외부로 유출된 경위와 구체적인 …"
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "sent": true
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=209914": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209914",
+   "title": "망고페이, 잇단 해킹에 관리자 시스템 분리…가맹점 관리 시스템 전면 개편",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209914",
+   "published": "2026-12-03T07:08:13+09:00",
+   "summary": [
+    "두 차례 해킹 공격으로 개인정보 유출 사고가 발생한 결제 서비스 망고페이(MangoPay)가 관리자 기능을 별도 시스템으로 분리하고 가맹점 관리 시스템의 전면 개편에 착수했다.망고페이 운영사 엠피솔루션스는 12월 1일 공식 공지를 통해 공격에 이용된 침해 경로를 차단하고 서버의 보안 결함을 수정하는 등 1차 보안 강화 조치를 완료했다고 밝혔다.앞서 망고페이는 지난 11월 16일부터 17일까지 외부 공격자의 서버 무단 접속으로 가맹점 3곳의 결제 고객 개인정보가…"
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "sent": true
   }
  },
- "last_sent": "2026-12-02"
+ "last_sent": "2026-12-03"
 }
