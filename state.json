@@ -449,18 +449,6 @@
    "cat": "security",
    "sent": true
   },
-  "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html": {
-   "id": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
-   "title": "해커들, 허깅페이스와 깃허브에 게임 치트 위장 악성코드 유도 페이지 5,000개 이상 게시",
-   "link": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
-   "published": "2026-12-01T21:36:27+09:00",
-   "summary": [
-    "가짜 게임 치트 페이지가 대량으로 올라와 사용자를 악성코드로 유도함. 확인된 페이로드는 브라우저 비밀번호, 쿠키, 게임 세션을 훔치는 Windows 프로그램임."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "sent": true
-  },
   "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/": {
    "id": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
    "title": "도커 샌드박스 결함으로 악성 업데이트를 통해 AI API 키 유출 가능",
@@ -553,18 +541,6 @@
    "summary": [
     "일본 최대 발전사 JERA가 공격자의 시스템 침입과 데이터 탈취 사실을 공개했다.",
     "운영은 영향을 받지 않은 것으로 알려졌다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/": {
-   "id": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
-   "title": "CISA, 연방기관에 HFS 서버 취약점 목요일까지 패치 지시",
-   "link": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
-   "published": "2026-12-01T22:08:08+09:00",
-   "summary": [
-    "CISA는 공격에 악용 중인 Rejetto HFS 치명적 취약점을 연방기관이 패치하도록 명령했다."
    ],
    "source": "Bleeping",
    "cat": "security",
@@ -5189,6 +5165,78 @@
    "source": "HN",
    "cat": "security",
    "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38368": {
+   "id": "https://news.hada.io/topic?id=38368",
+   "title": "Show GN: molcajete - Rust와 WebGL2로 다시 만든 Apache Guacamole 호환 웹 원격 데스크톱",
+   "link": "https://news.hada.io/topic?id=38368",
+   "published": "2026-12-04T20:53:59+09:00",
+   "summary": [
+    "브라우저 탭에서 RDP, VNC, SSH에 바로 붙는 Apache Guacamole 호환 원격 데스크톱 게이트웨이 molcajete를 직접 만들어 Apache 2.0으로 공개합니다. 게이트웨이와 데몬은 Rust로, 브라우저 클라이언트는 Rust/WebAssembly로 작성했습니다. Docker Compose(저장소 deploy/compose.yml), Homebrew(macOS·Linux), Scoop(Windows) 및 네이티브 바이너리로 설정 파일 없이 바로 띄울 수 있습니다. 웹 UI가 바이너리에 내장되어 있어 실행 후 로그에 나오는 초기 비밀번호로 바로 로그인됩니다. brew install molcajete-dev/tap/molcajete brew services start molcajete mol…"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38366": {
+   "id": "https://news.hada.io/topic?id=38366",
+   "title": "Show GN: RSeekLite – Rust로 만든 저메모리 파일 검색기, 문서 본문 검색 및 MCP 지원",
+   "link": "https://news.hada.io/topic?id=38366",
+   "published": "2026-12-04T20:44:08+09:00",
+   "summary": [
+    "실시간 인덱스 갱신 및 NTFS MFT·USN Journal 지원(선택적 서비스)",
+    "메모리 매핑(mmap) 기반 검색 캐시 및 SQLite 인덱스"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html": {
+   "id": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+   "title": "GitHub 커밋 기록에서 중국어권 해커의 스파이 명령 80,409건 노출",
+   "link": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+   "published": "2026-12-04T21:02:04+09:00",
+   "summary": [
+    "GitHub를 C2(명령제어) 서버로 사용한 침해 세트가 공개된 뒤, 커밋 기록 분석을 통해 약 2년간 이어진 더 넓은 사이버 스파이 캠페인이 드러났다. 'Operation ShadowCloud'로 명명된 이 클러스터는 아시아와 아프리카의 정부 기관을 겨냥해 GitDoor, GraphDoor 같은 백도어를 사용해 왔다.",
+    "Apiiro는 12월 2일 후속 보고서에서 GitDoor 백도어를 통해 GitHub로 전송된 스파이 명령 80,409건과 23개국 피해자를 확인했으며, 연결된 운영자 저장소는 104개라고 밝혔다. 가장 이른 명령은 2024년 11월로 거슬러 올라가며, 피해자로부터 요청된 파일은 2,902개에 달한다. 주로 정부·외교, 군사·국방, 자격증명, 메일 데이터, LINE·Signal·Telegram·WhatsApp 메신저 정보가 대상이었다.",
+    "표적 국가는 미국, 페루, 브라질, 이탈리아, 우간다, 인도, 태국, 베트남, 대만, 필리핀 등 5개 대륙에 걸쳐 있다. 공개 이후에도 활동은 계속되었고, 2026년 11월 23일 필리핀 국가영양위원회를 공격한 사례도 확인되었다. 운영자들은 Windows 프로그램 494개를 업로드했으며 그중 347개는 VirusTotal에 기록이 없었다.",
+    "확인된 도구 중에는 CVE-2026-42980 Windows 커널 익스플로잇이 포함된다. 이 취약점은 2026년 6월 Microsoft가 패치한 것으로, 대만 국민당(KMT) 관련 저장소를 통해 Exchange 2010 서버에 한 차례 업로드되었다. 연구원은 이것이 7월 공개된 PoC를 백도어 실행에 맞게 수정한 것으로 보며, 실제 성공 여부는 확인되지 않았다고 밝혔다. 실무적으로는 패치 미적용 환경에서 n-day 공격이 실제 배치되고 있다는 점에 유의해야 한다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/": {
+   "id": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
+   "title": "OpenEMR 의료 소프트웨어 취약점, 자격증명 탈취에 악용",
+   "link": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
+   "published": "2026-12-04T22:05:24+09:00",
+   "summary": [
+    "오픈소스 전자의무기록(EHR) 시스템 OpenEMR의 여러 취약점이 공개 후 24시간 이내에 공격자들에게 악용되기 시작했다. OpenEMR은 전 세계 10만 곳 이상의 의료기관에서 약 2억 명의 환자 정보를 관리하는 데 쓰이는 시스템이다.",
+    "VulnCheck 허니팟에서 7개국 14개 IP 주소로부터 1,000건이 넘는 공격이 기록되었으며, 11월 9일부터 27일까지 OpenEMR 전용 공격 1,053건이 포착되었다. 악용된 취약점은 8개로, 수술비 시트 SQL 인젝션(CVE-2026-124469, 594건)이 가장 많았고, 임의 파일 읽기/쓰기, 환자 검색 인증 우회, OS 명령 주입 등이 포함되었다.",
+    "공격 후 활동은 주로 자격증명 탈취와 PHP 웹셸 배포였으며 4분 이내에 이루어졌다. 한 IP는 여러 아키텍처용 임플란트를 배포해 권한이 허용되면 SSH 백도어까지 설치했다. 이 취약점들은 장기간 악용되었음에도 아직 CISA KEV 카탈로그에 등재되지 않았다.",
+    "대응을 위해 8.5.0 버전으로 즉시 업그레이드해야 하며, 즉시 패치가 어렵다면 해당 시스템의 직접 인터넷 접근을 차단해야 한다. 외부에 노출된 취약 인스턴스는 VulnCheck 보고서의 침해지표(IoC), 특히 웹셸과 SSH 키를 점검해야 한다. 의료 데이터 특성상 침해 시 피해 영향이 크다는 점에서 우선순위를 높게 두어야 한다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.timdbg.com/posts/dbgos-actor-model/": {
+   "id": "https://www.timdbg.com/posts/dbgos-actor-model/",
+   "title": "An OS with no threads: The Actor Model",
+   "link": "https://www.timdbg.com/posts/dbgos-actor-model/",
+   "published": "2026-12-04T18:34:13+09:00",
+   "summary": [
+    "Article URL: https://www.timdbg.com/posts/dbgos-actor-model/ Comments URL: https://news.ycombinator.com/item?id=50758542 Points: 124 # Comments: 55"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
    "sent": false
   }
  },
