@@ -1,14 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=38178": {
-   "id": "https://news.hada.io/topic?id=38178",
-   "title": "Show GN: HimitsuObfuscator - LLVM 17 기반의 GPL 제약 없는 화이트리스트 방식 C/C++ 난독화 도구",
-   "link": "https://news.hada.io/topic?id=38178",
-   "published": "2026-12-01T13:23:42+09:00",
-   "summary": [],
-   "cat": "security",
-   "sent": true
-  },
   "https://news.hada.io/topic?id=38216": {
    "id": "https://news.hada.io/topic?id=38216",
    "title": "워런 버핏 별세",
@@ -537,30 +528,6 @@
    "published": "2026-12-01T15:20:22+09:00",
    "summary": [
     "워드프레스 캐싱 플러그인 WP Rocket의 CVSS 9.8 취약점(CVE-2026-125812)이 적극적으로 악용되고 있음. 패치 이전 버전이 영향을 받음."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html": {
-   "id": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
-   "title": "구글, 검색 기록을 유지하면서 AI 학습 데이터 제공을 거부할 수 있는 설정 도입",
-   "link": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
-   "published": "2026-12-01T14:27:31+09:00",
-   "summary": [
-    "검색 기록을 끄지 않고도 검색 활동이 생성형 AI 모델 학습에 쓰이지 않도록 하는 세분화된 설정이 도입됨."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html": {
-   "id": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
-   "title": "CISA, Rejetto HFS와 TYPO3 결함을 KEV 목록에 추가, Check Point 서버 노린 공격 확인",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
-   "published": "2026-12-01T14:10:24+09:00",
-   "summary": [
-    "CISA가 Rejetto HFS와 TYPO3 취약점을 실제 악용 목록(KEV)에 추가함. 공격자들이 Rejetto HFS를 이용해 Check Point 서버를 노리고 있음."
    ],
    "source": "THN",
    "cat": "security",
@@ -4561,6 +4528,110 @@
     "Article URL: https://healeycodes.com/fingerprinting-chess-players-by-their-move-timings Comments URL: https://news.ycombinator.com/item?id=50747426 Points: 106 # Comments: 32"
    ],
    "source": "HN",
+   "cat": "security",
+   "score": 2,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38355": {
+   "id": "https://news.hada.io/topic?id=38355",
+   "title": "Show GN: 두고두고 -  저장만 해 두고 잊어버린 게시물, 두고두고 다시 꺼내 보세요.",
+   "link": "https://news.hada.io/topic?id=38355",
+   "published": "2026-12-04T14:01:51+09:00",
+   "summary": [
+    "\"나중에 봐야지\" 하고 저장한 게시물, 막상 다시 찾으려면 어디 있는지 몰라 한참 헤맨 적 없으신가요? 인스타그램, 스레드, 유튜브… 앱마다 흩어진 저장 목록을 하나하나 뒤져 본 적도 있으실 거예요. 두고두고는 여러 SNS에 흩어진 저장·나중에 보기 게시물을 한곳에 모아, 필요할 때 바로 찾아볼 수 있게 도와주며, 특정 시점 전 해당 정보에 대한 알림 기능도 제공하는 서비스 입니다. 혼자 보는 정보 뿐 아니라, 공유노트에 초대를 통해 여러명이서 확인하고 댓글 등 의견 나눔도 가능합니다. 추후 앱 기반으로 출시하게 되면 원본 …"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38353": {
+   "id": "https://news.hada.io/topic?id=38353",
+   "title": "S3 Wormhole 출시, S3를 경유해 AWS 가용 영역 간 전송 비용을 줄이는 네트워킹 기술",
+   "link": "https://news.hada.io/topic?id=38353",
+   "published": "2026-12-04T13:33:28+09:00",
+   "summary": [
+    "S3 Wormhole 은 같은 리전의 EC2와 S3 사이 데이터 전송이 무료라는 점을 활용해, S3를 경유하는 가용 영역 간 통신에서 영역 간 데이터 전송 요금 을 피함",
+    "출발지와 목적지 가용 영역의 EC2 엔드포인트 가 각각 트래픽을 S3 객체로 기록하고 다시 읽어 네트워크에 주입하며, 서비스 자체는 무료지만 인스턴스와 S3 요청 비용은 발생함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38350": {
+   "id": "https://news.hada.io/topic?id=38350",
+   "title": "Qwen4-35B-A3B - 100만 토큰 컨텍스트를 지원하는 멀티모달 MoE 모델",
+   "link": "https://news.hada.io/topic?id=38350",
+   "published": "2026-12-04T12:40:01+09:00",
+   "summary": [
+    "Qwen4-35B-A3B는 Hugging Face Transformers 형식의 후학습 가중치와 설정 파일이 공개된 멀티모달 모델로, 비전 인코더를 갖춘 언어 모델이다. 언어 모델 파라미터 350억 개 중 30억 개만 활성화하는 MoE 구조로 추론 비용을 낮춘다.",
+    "선형 어텐션과 희소 어텐션을 결합해 긴 시퀀스의 추론 속도와 캐시 효율을 높였고, 기본 컨텍스트 길이는 1,048,576토큰(약 100만 토큰)이다. 추론 강도는 4단계를 지원하며 기본값은 high다.",
+    "개선 초점은 장기 에이전트 작업과 지식 업무 수행 능력이며, 프런트엔드 개발, 3D 모델링, 게임 개발처럼 시각적 결과물을 만드는 코딩 작업도 주요 개선 영역으로 제시됐다.",
+    "100만 토큰급 긴 문맥을 적은 활성 파라미터로 처리할 수 있어 자체 배포 환경에서 긴 문서 분석과 에이전트 워크플로 활용 가능성이 넓어진다. 본문이 잘려 있어 세부 벤치마크 수치는 확인되지 않는다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 5,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38349": {
+   "id": "https://news.hada.io/topic?id=38349",
+   "title": "AI로 제품을 만들기 위해 빅테크를 그만두다",
+   "link": "https://news.hada.io/topic?id=38349",
+   "published": "2026-12-04T12:37:01+09:00",
+   "summary": [
+    "소프트웨어 개발 경험이 거의 없던 경력 23년 이상의 제품 설계 엔지니어가 AI 코딩 도구로 DrawSolve를 직접 만들었다. 이 도구는 손그림이나 화이트보드 사진과 자연어 문제를 입력받아 공학 계산을 수행한다.",
+    "AI는 웹사이트, 로그인, 결제처럼 반복적인 구현 작업에는 강했지만, 새로운 핵심 로직에서는 불필요한 복잡성을 더하거나 필요한 정보의 존재 여부를 놓쳤다. 에이전트는 어려운 일을 쉽게 만들기보다 쉬운 일을 없애 어려운 판단만 남기는 방식으로 활용됐다.",
+    "1,000회가 넘는 세션에서 설계 결정을 일관되게 유지하려면 명확한 제약 조건을 정하고, 이를 기록하고 강제하는 체계가 필요했다.",
+    "에이전트 코딩의 생산성은 모델 성능보다 제약과 결정 기록을 관리하는 체계 설계에 달려 있음을 보여준다. 도메인 전문가가 직접 제품을 만든 사례로서 실무적 시사점이 크다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html": {
+   "id": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+   "title": "해커, cPanel·WHM용 Acronis 백업 플러그인 공격에 악용",
+   "link": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+   "published": "2026-12-04T13:19:14+09:00",
+   "summary": [
+    "미국 CISA가 cPanel·WHM용 Acronis Backup 플러그인과 Plesk for Linux용 Acronis Backup 확장에 영향을 주는 고위험 취약점을 KEV 카탈로그에 추가했다. 실제 악용 증거가 확인되었다는 것이 근거다.",
+    "CVE-2026-87887(CVSS 7.5)은 부적절한 권한 부여로 민감 정보가 노출되는 취약점이다. 영향 버전은 cPanel·WHM 플러그인 build 1.9.3.1031 이전, Plesk 확장 build 1.8.12.659 이전이다.",
+    "벤더는 1.9.4 사용자에게 1.9.3으로 다운그레이드하라고 권고했고 rpm 명령어를 안내했다. 수정 빌드는 준비 중이며, 공격은 제한적이고 표적형으로 보고됐다. 보호 계획의 비정상 변경과 백업 옵션의 알 수 없는 pre/post 명령을 점검해야 한다.",
+    "연방 기관은 2026년 12월 17일까지 패치해야 한다. 같은 제품의 CVE-2026-87886(CVSS 7.8)에 이어 두 번째로 실제 공격에 쓰인 취약점이라 관리자의 즉시 점검이 필요하다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://claude.com/resources/articles/introducing-personal-finance-in-claude": {
+   "id": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+   "title": "Claude의 개인 금융(Personal Finance) 기능 출시",
+   "link": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+   "published": "2026-12-04T09:23:05+09:00",
+   "summary": [
+    "은행 앱을 일일이 열어 직접 계산하던 번거로움을 줄이기 위해 Claude가 은행과 카드 계정을 연결해 자연어로 자금 상황을 묻고 답하는 Personal Finance 기능을 베타로 내놨다. 미국의 Pro, Max, Ultra 요금제 사용자가 이번 주부터 순차적으로 이용할 수 있다.",
+    "연결된 계정의 지출을 합산해 카테고리별로 나누고, 다음 결제 예정 내역을 반영해 급여일 전 남는 금액(예시 1,393.22달러)을 보여준다. 중복 청구, 예상치 못한 수수료, 점차 오른 요금을 찾고 APR 기준 이자 누적액도 계산하며, 주간 지출 차트와 대시보드를 만들어준다.",
+    "접근은 읽기 전용이며 송금, 자산 관리, 투자는 할 수 없다. 은행 연결은 Plaid를 통해 사용자가 직접 로그인해 승인하므로 Claude는 은행 비밀번호를 보지 못하고, 선택한 계정의 잔액, 신용 한도, 최대 2년치 거래 내역만 조회한다.",
+    "허브 대화는 모델 학습에 사용되지 않으며 계정 연결은 언제든 해제할 수 있다. 광고나 자체 금융상품 추천은 없다고 밝혔지만, AI 답변에 오류가 있을 수 있어 중요한 수치는 거래 내역과 은행 자료로 재확인해야 한다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=209953": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209953",
+   "title": "김창오 KT CPO “AI 발전 속도 늦출순 없어…AI 위험 통제 역량이 미래 보안 경쟁력\"",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209953",
+   "published": "2026-12-04T13:24:05+09:00",
+   "summary": [
+    "\"인공지능이 사이버공격에 필요한 전문지식의 진입장벽을 낮추고 취약점 발굴부터 공격 실행까지 자동화하면서 기존의 인간 중심 보안체계가 한계에 직면했다. 기업의 사이버보안 전략도 정기적인 점검과 사후 대응에서 벗어나 AI 기반의 지속적인 검증과 실시간 대응, 위험관리 중심으로 전환해야 한다.\" 김창오 KT 개인정보보호최고책임자(CPO·상무)는 12월 3일 서울 광화문 KT 온마당에서 열린 ‘AIDC 사이버회복력 강화 기술 워크숍’에서 ‘Trusted AIDC: AI 시대, 데이터와 인프라 보안의 새로운 패러다임’을 주제로 강연했다.이날"
+   ],
+   "source": "데일리시큐",
    "cat": "security",
    "score": 2,
    "sent": false
