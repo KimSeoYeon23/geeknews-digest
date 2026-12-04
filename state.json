@@ -485,18 +485,6 @@
    "cat": "security",
    "sent": true
   },
-  "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html": {
-   "id": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
-   "title": "아제르바이잔 정치범 가족을 노리는 새 Windows 스파이웨어 Protopterus 발견",
-   "link": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
-   "published": "2026-12-01T18:37:01+09:00",
-   "summary": [
-    "아제르바이잔 시민사회를 겨냥해 기존에 알려지지 않은 Windows 악성코드 Protopterus를 전달하는 캠페인이 확인됨."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "sent": true
-  },
   "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/": {
    "id": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
    "title": "도커 샌드박스 결함으로 악성 업데이트를 통해 AI API 키 유출 가능",
@@ -4803,6 +4791,303 @@
    "source": "토스",
    "cat": null,
    "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38364": {
+   "id": "https://news.hada.io/topic?id=38364",
+   "title": "OpenAI, 약 26조원 규모 자금 조달에 난항: “거품에서 바람이 빠졌다”",
+   "link": "https://news.hada.io/topic?id=38364",
+   "published": "2026-12-04T18:38:16+09:00",
+   "summary": [
+    "OpenAI가 투자 유치 목표를 낮추고도 200억 달러 규모 펀딩 라운드를 마무리하지 못해 어려움을 겪고 있다는 소식이다. Financial Times 보도에 따르면 투자자들은 불투명한 재무 정보와 빠른 현금 소진을 우려하고 있다.",
+    "OpenAI의 지난 분기 영업손실은 135억 달러에 달하며, 경쟁사 Anthropic은 기업공개 후 기록적인 810억 달러를 조달해 OpenAI에 압박을 더하고 있다. OpenAI는 소비자 중심 전략으로 비용 효율성이 떨어졌고, 현재 기업 대상 매출이 전체의 과반을 차지한다.",
+    "AI 업계 전반의 지출 우려와 침체가 겹치면서 대형 AI 기업의 자금 조달 환경이 불확실해졌다. 투자 시장에서는 AI 기업의 재무 투명성과 수익성 검증이 더 중요한 평가 기준이 될 것으로 보인다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38363": {
+   "id": "https://news.hada.io/topic?id=38363",
+   "title": "Chrome에서 HTTPS 연결을 안전하게 유지하기",
+   "link": "https://news.hada.io/topic?id=38363",
+   "published": "2026-12-04T18:35:16+09:00",
+   "summary": [
+    "Chrome은 2027년 3월 15일부터 ECDSA P-256 키를 사용하는 인증기관(CA)에 대한 신뢰를 중단할 계획이다. 이 CA의 인증서 체인을 쓰는 웹사이트는 기한 전에 인증서를 교체해야 한다.",
+    "기한 이후에도 해당 TLS 인증서를 사용하면 Chrome에서 전체 페이지 경고 화면이 표시되어 접속이 크게 제한된다. 운영자는 인증서 체인 전체의 CA 키를 점검하고 CA나 호스팅 제공업체와 협력해 대체 인증서를 설치해야 한다.",
+    "Chrome은 서버 자체 키도 ECDSA P-256에서 전환하도록 권고하며, 이는 새로운 공격으로부터 트래픽을 보호하기 위한 조치다. 운영자는 인증서 관리 현황을 미리 점검해 서비스 중단을 막아야 한다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38362": {
+   "id": "https://news.hada.io/topic?id=38362",
+   "title": "Show GN: 고냐 스톱이냐 - 화투 짝을 맞추면 패가 일어나 도깨비를 막는 고스톱 디펜스 게임",
+   "link": "https://news.hada.io/topic?id=38362",
+   "published": "2026-12-04T17:22:43+09:00",
+   "summary": [
+    "고스톱처럼 손패와 바닥패 짝을 맞추면, 먹은 패가 길 위에 일어나 몰려오는 도깨비를 막습니다.",
+    "족보가 눈에 보이는 효과로 나옵니다. 고도리를 하면 새 세 마리가 날아와 싸우고, 광 다섯 장은 각각 주인공 인물로 합류합니다."
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/": {
+   "id": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
+   "title": "메타, 페이스북·인스타그램 사기 광고 방치로 EU 대규모 과징금 위기",
+   "link": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
+   "published": "2026-12-04T18:44:22+09:00",
+   "summary": [
+    "유럽연합 집행위원회는 메타가 페이스북과 인스타그램에서 수백만 건, 수십억 노출에 달하는 사기 광고로부터 이용자를 보호하지 못했다며 전 세계 연간 매출의 최대 6%에 달하는 과징금을 부과할 수 있다고 경고했다. 이는 디지털서비스법(DSA)에 따른 예비 판정이다.",
+    "집행위원회는 메타가 사기 광고를 식별한 뒤에도 차단하지 않았고, 대량으로 광고를 게재하는 자동화 계정을 탐지해 비활성화하지 않았으며, 신고 도구도 부족했다고 지적했다. AI로 생성되거나 조작된 공인 이미지를 이용한 투자 사기 광고도 충분히 평가하지 않았다.",
+    "메타는 2025년에 1억 5900만 건 이상의 사기 광고를 삭제했고 그중 92%는 신고 전에 제거했다며 판정에 반박했다. 다만 로이터의 2025년 11월 보도에 따르면 메타는 2024년 매출의 10%가 사기 및 금지 상품 광고에서 나올 것으로 예측한 것으로 알려져 있어, 규제 압박이 이어질 가능성이 크다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/": {
+   "id": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
+   "title": "우울웍스, 호주 1400만 명 개인정보 유출 공개",
+   "link": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
+   "published": "2026-12-04T17:38:40+09:00",
+   "summary": [
+    "호주 최대 슈퍼마켓 체인 Woolworths Group은 공격자가 고객 데이터베이스에 접근해 호주인 최대 1400만 명의 개인정보가 유출됐다고 발표했다. 유출 항목에는 이름, 생년월일, 주소, 이메일, 전화번호, Everyday Rewards 카드 번호가 포함된다.",
+    "회사는 신용카드 정보, 은행 계좌, 비밀번호는 영향을 받지 않았으며 뉴질랜드 고객은 피해가 없다고 설명했다. 해당 시스템은 격리돼 오프라인 상태이고, 웹사이트와 Everyday Rewards 앱 접근도 임시로 제한됐다.",
+    "회사는 호주 사이버보안센터와 정보커미셔너 사무소에 신고했으며, 침해 발견 시점과 랜섬 요구 여부는 공개하지 않았다. 최근 호주 2위 유통업체 Coles의 보안 사고와 연관성이 있는지는 확인되지 않았으므로, 이용자는 비정상적인 메시지와 링크를 주의해야 한다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.noemamag.com/intellectual-debt-after-generative-ai/": {
+   "id": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+   "title": "Intellectual Debt After Generative AI",
+   "link": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+   "published": "2026-12-04T16:24:44+09:00",
+   "summary": [
+    "Article URL: https://www.noemamag.com/intellectual-debt-after-generative-ai/ Comments URL: https://news.ycombinator.com/item?id=50757517 Points: 139 # Comments: 117"
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://blog.google/security/keeping-https-connections-safe-in-chrome/": {
+   "id": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+   "title": "Keeping HTTPS Connections Safe in Chrome",
+   "link": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+   "published": "2026-12-04T14:16:56+09:00",
+   "summary": [
+    "Hacker News에 게시된 Google 블로그 글로, Chrome에서 HTTPS 연결을 안전하게 유지하는 방법을 다룬 것으로 보인다. 본문이 SVG 아이콘 코드 조각으로만 구성되어 구체적인 기술 내용은 확인되지 않는다.",
+    "원문 링크와 Hacker News 게시 정보(점수 229, 댓글 119)만 확인된다. 세부 정책이나 적용 시점 등은 본문에서 확인되지 않으므로 정확한 내용은 원문 블로그를 참고하는 것이 적절하다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://futurism.com/artificial-intelligence/openai-financial-trouble": {
+   "id": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+   "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+   "link": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+   "published": "2026-12-04T13:14:12+09:00",
+   "summary": [
+    "OpenAI가 200억 달러 규모 펀딩 라운드를 마무리하지 못하고 있다는 Financial Times 보도를 Futurism이 정리한 글이다. OpenAI는 9월 300억 달러, 1조 4천억 달러 이상 기업가치를 목표로 했으나 수요 부진으로 목표를 낮췄다.",
+    "OpenAI는 분기 영업손실 135억 달러를 기록했으며, 이는 Anthropic의 전체 생애 영업손실을 넘는 규모다. Anthropic은 IPO 후 810억 달러를 조달했고 기업가치는 1조 5천억 달러로 평가됐다.",
+    "OpenAI는 9월 연간 매출 전망을 500억 달러로 제시했다가 한 달 전 대비 약 200억 달러 낮춘 것으로 알려져 투자자 신뢰가 흔들리고 있다. 투자자들은 재무 투명성과 현금 소진 속도를 주요 리스크로 보고 있어 AI 기업 자금 조달 환경의 변화를 살펴볼 필요가 있다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=209966": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209966",
+   "title": "캐시워크 관리자 계정 해킹…회원 17명 개인정보 유출, 인증 토큰까지 노출",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209966",
+   "published": "2026-12-04T18:07:28+09:00",
+   "summary": [
+    "건강관리 앱 캐시워크를 운영하는 넛지헬스케어가 관리자 계정에 대한 무차별 로그인 공격을 받아 회원 17명의 개인정보가 유출됐다. 공격자는 11월 1일 관리자 페이지에 접속해 회원 정보를 조회했으며, 회사는 29일 뒤인 11월 30일에야 침해 사실을 확인했다.",
+    "유출 항목에는 아이디, 회원코드, 성별, 생년월일, 키·몸무게 등 신체정보가 포함되며, 피해 회원 17명 중 16명의 인증 토큰과 14명의 푸시 토큰이 노출됐다. 인증 토큰이 악용되면 계정 도용이 가능하므로 회사는 해당 토큰을 무효화하고 관리자 접근을 차단했다.",
+    "비밀번호, 주민등록번호, 금융정보는 유출 항목에서 제외됐다고 밝혔다. 다만 관리자 계정의 다중인증(MFA) 적용 여부와 로그인 시도 차단 기능, 관계기관 신고 여부는 확인되지 않았으므로 관리자 계정 보안과 침해사고 탐지 체계를 점검할 필요가 있다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=209965": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209965",
+   "title": "심리상담 플랫폼 트로스트 해킹…정신과 진료 경험·상담사 메모·감정일기까지 유출",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209965",
+   "published": "2026-12-04T18:01:27+09:00",
+   "summary": [
+    "심리상담 플랫폼 트로스트를 운영하는 다인이 외부 공격으로 이용자와 상담사의 개인정보가 유출됐다고 12월 4일 공지했다. 공격자는 11월 26일부터 30일까지 닷새간 시스템에 불법 접근해 정보를 조회·반출했으며, 회사는 12월 1일 침해 사실을 인지했다.",
+    "유출된 정보에는 정신과 진료 경험, 심리상담 고민 내용, 상담사 메모, 감정일기 본문 등 정신건강 관련 민감정보가 포함됐다. 일부 상담사의 주민등록번호와 계좌번호, 신분증 파일 경로도 노출되었으며, 기업 고객 임직원의 사번과 개인 인증키도 유출 항목에 들어갔다.",
+    "회사는 서비스 전체 접속을 차단하고 토큰을 무효화했으며 12월 2일 KISA, 4일 개인정보보호위원회에 신고했다. 전체 피해 인원과 침입 경로, 악용된 취약점은 공개되지 않았으므로, 민감정보 암호화와 탈퇴 회원 데이터 보관 실태에 대한 점검이 필요하다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=209964": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209964",
+   "title": "윌로그, 국방혁신기술보안협회-한국해군과학기술학회와 국방 물류 보안 협력",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209964",
+   "published": "2026-12-04T17:55:51+09:00",
+   "summary": [
+    "AIoT(지능형 사물인터넷) 기반 공급망 인텔리전스 기업 윌로그가 지난 3일 제주신협연수원에서 국방혁신기술보안협회, 한국해군과학기술학회와 국방 스마트 물류 체계 고도화 및 보안 강화를 위한 업무협약(MOU)을 체결했다.협약식에는 정경두 국방혁신기술보안협회 이사장, 신승민 한국해군과학기술학회 학회장, 배성훈 윌로그 대표이사 등 주요 관계자가 참석했다.이번 협약은 세 기관이 보유한 전문 역량과 인프라를 결합해 함정, 탄약, 군수물자의 상태 모니터링 과정에 보안 기술을 적용하고 국방 정보통신기술(ICT)과 공급망 보안 체계를 강화하기 위"
+   ],
+   "source": "데일리시큐",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=209963": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209963",
+   "title": "NH투자증권·삼성증권 해킹 피해 확대…각각 2859명·1727명 개인정보 유출 추가 확인",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209963",
+   "published": "2026-12-04T17:50:40+09:00",
+   "summary": [
+    "국내 증권사를 겨냥한 해킹으로 개인정보 유출 피해가 확대되고 있다. NH투자증권은 MTS 보안점검 중 고객 2859명의 성명, 계좌번호, 계좌 종류가 유출된 사실을 추가로 확인했다.",
+    "NH투자증권은 앞서 1일 발표한 5102명에 더해 피해 규모가 늘었으며, 2일 이상 징후를 발견한 뒤 관련 IP를 차단했다. 삼성증권은 홈페이지 고객의 소리(VOC) 시스템 해킹과 관련해 1727명을 추가 확인해 최종 피해자가 1만 3895명으로 집계됐다.",
+    "삼성증권은 피해 고객에게 1인당 3만원의 지원금을 지급하고, 보이스피싱 피해 보상보험을 1년간 지원하며 2027년 1월 국내주식 온라인 거래수수료를 면제한다. 유출된 금융정보를 이용한 2차 피해 방지를 위해 이상거래 탐지와 본인확인 절차 강화가 중요해졌다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=209962": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209962",
+   "title": "한국해킹보안협회, 11일 '제17회 SecureKorea 2026 컨퍼런스' 개최",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209962",
+   "published": "2026-12-04T17:48:19+09:00",
+   "summary": [
+    "한국해킹보안협회가 윤재옥 국회의원실과 공동으로 오는 11일 오후 1시 30분 서울 여의도 국회의원회관 제1소회의실에서 '제17회 SecureKorea 2026 컨퍼런스'를 개최한다. 올해 행사는 '대한민국을 방어하라'를 주제로 열린다.행사에서는 정보보호 발전에 기여한 유공자 시상이 진행된다. 부총리 겸 과학기술정보통신부 장관 표창과 SecureKorea 대상, 기업·개인·교육·공공 4개 부문 시상을 비롯해 한국인터넷진흥원장 표창과 한국전자통신연구원장 표창이 수여된다.주요 강연 프로그램으로는 과학기술정보통신부가 'AI 확산에 따른 사"
+   ],
+   "source": "데일리시큐",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=209961": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209961",
+   "title": "AI스페라, AI·위협 인텔리전스 결합한 '크리미널 IP SBOM' 개발 방향 발표",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209961",
+   "published": "2026-12-04T17:24:40+09:00",
+   "summary": [
+    "AI스페라가 지난 3일 서울 종로구 KT 광화문빌딩에서 열린 'AIDC 사이버회복력 강화 기술 워크숍'에서 AI와 위협 인텔리전스를 결합한 '크리미널 IP SBOM(Criminal IP SBOM)'의 개발 방향을 발표했다.한국사이버안보학회가 주최한 이번 행사는 국가 AI 데이터센터(AIDC)의 사이버회복력을 높이기 위한 방어 기술을 논의하는 자리다.강병탁 AI스페라 대표는 'SBOM이 찾아낸 수만 개의 취약점, AI는 무엇부터 패치할까'를 주제로 자사 보안 제품에 소프트웨어 자재명세서(SBOM)를 적용하며 겪은 현장의 과제와 개선"
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 2,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=209960": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209960",
+   "title": "엔피코어, 일본 보안 기업 사쿠사와 손잡고 '랜섬마루' 현지 보급",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209960",
+   "published": "2026-12-04T17:19:01+09:00",
+   "summary": [
+    "엔피코어가 12월부터 파이오링크의 일본 현지 법인 파이오플랫폼을 통해 랜섬웨어 대응 솔루션 '랜섬마루(RansomMARU)'를 일본 시장에 공급한다. 일본 통신·네트워크 장비 기업 SaXa 역시 11월 27일 공식 발표를 통해 12월부터 자사 보안 장비의 선택 사양으로 랜섬마루를 제공한다고 밝혔다.최근 일본에서는 중소기업을 중심으로 랜섬웨어 피해가 잇따르고 있다. 일본 경찰청 집계에 따르면 2026년 상반기 접수된 랜섬웨어 피해 신고 123건 가운데 79건(약 64%)이 중소기업에서 발생했다. 이는 2020년 하반기 관련 통계를 집"
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 2,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=209959": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209959",
+   "title": "코헤시티, 오픈AI 사이버 모델로 제품 보안 취약점 사전 점검",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209959",
+   "published": "2026-12-04T17:12:38+09:00",
+   "summary": [
+    "데이터 보안 기업 코헤시티가 자사 제품의 잠재 보안 취약점을 찾기 위해 OpenAI의 GPT 사이버 모델을 도입한다. 테스트는 ITDR 소프트웨어부터 시작되며, 개발 초기 단계에서 취약점을 식별하고 검증하는 것이 목적이다.",
+    "코헤시티는 OpenAI의 '신뢰 기반 사이버 접근' 프로그램을 통해 '데이브레이크 레드'와 '데이브레이크 블루' 모델 접근 권한을 받았다. 엔지니어들은 이 모델로 악용 가능한 취약점을 조사하고 위험도를 판단한 뒤 수정 작업을 지시하며, 기존 정적 분석과 침투 테스트를 보완한다.",
+    "검증된 결과는 기존 제품 개발 프로세스를 거쳐 우선순위에 따라 향후 제품 업데이트에 반영된다. 코헤시티는 140개국 이상에 솔루션을 제공하며, 적용 범위를 아이덴티티 보안에서 플랫폼 복원력 전반으로 넓힐 계획이다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://yozm.wishket.com/magazine/detail/4076": {
+   "id": "https://yozm.wishket.com/magazine/detail/4076",
+   "title": "초보 AX 담당자가 AI보다 먼저 봐야 할 것",
+   "link": "https://yozm.wishket.com/magazine/detail/4076",
+   "published": "2026-12-04T19:01:09.237892+09:00",
+   "summary": [
+    "ERP 등 전사 시스템이 아니라 엑셀로 돌아간다 : 일이 기록되는 시스템이 업무와 맞지 않습니다.",
+    "손으로 옮겨 입력한다 : 흩어진 데이터와 제각각인 기준을 사람이 손으로 맞추고 있습니다."
+   ],
+   "source": "요즘IT",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://yozm.wishket.com/magazine/detail/4074": {
+   "id": "https://yozm.wishket.com/magazine/detail/4074",
+   "title": "AI 덕분에 독자들이 너무 부지런해지자, 도널드 커누스가 내린 결정",
+   "link": "https://yozm.wishket.com/magazine/detail/4074",
+   "published": "2026-12-04T19:01:09.237892+09:00",
+   "summary": [
+    "안녕하세요, 요즘 프로덕트 메이커입니다. 프로덕트 소식은 넘쳐나지만 대부분 이런 게 나왔대에서 끝납니다. 그래서 뭘 어떻게 하라고? 내 작업에 어떻게 써먹지? 거기까진 연결이 잘 안 되죠. 따라서 요즘 프로덕트 메이커는 바로 쓸 수 있는 것, 그 중에서도 주목해볼 만한 것을 엄선해서 매주 금요일에 전달드리려 합니다. 요즘 프로덕트 메이커는 매주 세 가지를 골라 전합니다: 써볼 것 : Clipy - 말로 설명하며 녹화하면 AI 에이전트도 함께 보는 화면 녹화기 참고할 것 : AI로 찾은 오류 제보가 쏟아지자, 도널드 커누스는 어떻게 했을까 적용해볼 것 : 그림을 이미지 모델 대신 코드로 그리게 하면 무엇이 달라질까 <출처: Clipy, GitHub > 1. 써볼 것: 말로 설명하며 녹화하면 AI 에이전트도 …"
+   ],
+   "source": "요즘IT",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://yozm.wishket.com/magazine/detail/4072": {
+   "id": "https://yozm.wishket.com/magazine/detail/4072",
+   "title": "앤트로픽·AWS·OpenAI는 FDE에게 무엇을 가르치나",
+   "link": "https://yozm.wishket.com/magazine/detail/4072",
+   "published": "2026-12-04T19:01:09.237892+09:00",
+   "summary": [
+    "AWS는 2026년 6월 10억 달러 규모의 FDE 조직을 출범시켰고, OpenAI는 파트너 생태계에 1억 5천만 달러를 투입해 연말까지 인증 컨설턴트 30만 명을 목표로 했으며, 앤트로픽은 2027년 말까지 FDE 1만 명을 기르겠다며 1억 달러를 투자했다. 세 회사 모두 고객과 관계를 맺은 컨설팅사 등 파트너 인력 교육에 공을 들이고 있다.",
+    "앤트로픽은 Claude FDE 학습 경로(강의 11개, 약 9.5시간)에서 고객 사용 사례 파일럿 계획 작성을 목표로 하고, Delivery Methodology 강의로 사용 사례 선정, 기준선 측정, 내부 챔피언 육성, 실패 예방을 가르친다. 샌프란시스코·뉴욕·런던 대면 레지던시 후에는 12주간 실제 배포를 이끌어야 배지를 받는다.",
+    "AWS는 FDE 업무를 Ground(데이터와 업무 맥락), Orchestrate(에이전트·신원 관리·장애 복구), Prove(평가·보안·사람의 통제) 세 경로로 나누었다. 자격은 강의 수료가 아니라 AWS 환경의 실습 검증으로 주며, 후기에 따르면 FDE Validated는 약 6시간, Advanced는 약 12시간이 더 걸렸다.",
+    "OpenAI의 FDE 팀은 2025년 초에 만들어져 기업의 배포 격차를 메우는 것을 목표로 한다. 세 회사의 교육 방향을 보면 도구 사용법보다 어떤 사용 사례를 고르고 성과를 어떻게 재고 프로젝트를 끝까지 이끄는지가 FDE의 핵심 역량으로 요구되고 있다."
+   ],
+   "source": "요즘IT",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://yozm.wishket.com/magazine/detail/4071": {
+   "id": "https://yozm.wishket.com/magazine/detail/4071",
+   "title": "AI 광고를 만들면서 직접 체험한 것들",
+   "link": "https://yozm.wishket.com/magazine/detail/4071",
+   "published": "2026-12-04T19:01:09.237892+09:00",
+   "summary": [
+    "제약이 결과물의 형태를 결정한다 <출처: 작가 ChatGPT로 생성> 브랜드 IP 영상을 하나 만들었습니다. 27초짜리입니다. 기획부터 캐릭터 설계, 영상 생성, 편집, 저작권 등록 신청까지 혼자 했습니다. 이 글은 그 과정에서 부딪힌 제약들과, 그 제약이 어떻게 결과물의 형태를 결정했는지에 대한 기록입니다. 왜 영상이었나 옵티스랩에는 네 개의 자회사가 있습니다. 법률, 탈모, 피부, 성형. 각각 다른 도메인이고 다른 검색어를 다룹니다. 문제는 본사까지 다섯 사이트가 겉으로는 로고 색만 다른 똑같은 사이트처럼 보인다는 것이었습니다. 다섯을 하나의 이야기로 묶을 방법이 필요했고, 블랙 코미디 광고가 그 답이 될 수 있다고 봤습니다. 콘티는 이렇게 잡았습니다. 안개 낀 늪지대에서 5인방이 정체불명의 무리와 싸…"
+   ],
+   "source": "요즘IT",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://yozm.wishket.com/magazine/detail/4070": {
+   "id": "https://yozm.wishket.com/magazine/detail/4070",
+   "title": "세컨드브레인 5개월 운용기: 잘 쌓일수록 방향을 잃다",
+   "link": "https://yozm.wishket.com/magazine/detail/4070",
+   "published": "2026-12-04T19:01:09.237892+09:00",
+   "summary": [
+    "<출처: ChatGPT> 2026년 8월 3일, 클로드 코드 (Claude Code) 로 굴리던 세컨드브레인의 기록을 한꺼번에 들여다봤습니다. 7월 한 달 동안 링크드인 (LinkedIn) 과 스레드 (Threads) 에 올린 글은 43편이었는데, 같은 기간 실제로 팔리고 있던 강의 두 개는 제자리였습니다. 7월 15일에 저는 할 일 목록에 강의 판매 메일 발송을 ‘지금 유일하게 할 일’이라고 썼어요. 7월 11일 첫 발송에서는 판매 흐름에 들어온 사람이 몇 명뿐이라 결제가 없다는 것만으로는 아무것도 알 수 없었어요. 받을 사람을 늘려 다시 보내는 게 다음 차례였거든요. 메일을 받겠다고 동의한 사람들의 명단도, 보낼 메일도 이미 준비돼 있었어요. 그런데 저는 그 메일을 19일 동안 보내지 않았습니다. 그사…"
+   ],
+   "source": "요즘IT",
+   "cat": "ai",
+   "score": 2,
    "sent": false
   }
  },
