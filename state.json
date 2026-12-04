@@ -128,66 +128,6 @@
    "cat": "ai",
    "sent": true
   },
-  "https://news.hada.io/topic?id=38204": {
-   "id": "https://news.hada.io/topic?id=38204",
-   "title": "Micromorts - 일상 활동 중 사망할 확률 시각화",
-   "link": "https://news.hada.io/topic?id=38204",
-   "published": "2026-12-02T04:57:58+09:00",
-   "summary": [
-    "100만 분의 1의 사망 확률을 뜻하는 마이크로모트로 활동별 위험을 비교하며, 177개 위험의 계산값과 범위, 주의사항을 공개함",
-    "각 수치는 동일한 모집단과 기간의 사망자 수와 노출량으로 계산하며, 집계 자료가 없는 경우 신뢰도가 낮은 추정치로 표시하고 가정을 명시함"
-   ],
-   "cat": null,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38203": {
-   "id": "https://news.hada.io/topic?id=38203",
-   "title": "C++도 따라잡아야 한다 - 라이브러리와 패키지 도구부터",
-   "link": "https://news.hada.io/topic?id=38203",
-   "published": "2026-12-02T04:54:58+09:00",
-   "summary": [
-    "C++의 현대적 애플리케이션 개발을 가로막는 핵심은 메모리 안전성만이 아니라 조합 가능한 라이브러리와 일관된 패키지 도구의 부족임",
-    "C++ 대신 Rust로 개발한 Runvil은 기존 라이브러리를 결합해 50일 만에 AI 프롬프트 런타임, 추론 게이트웨이, 플러그인, 데스크톱 IDE를 갖췄으며, 언어 선택의 결정적 제약은 개발 일정이었음"
-   ],
-   "cat": null,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38202": {
-   "id": "https://news.hada.io/topic?id=38202",
-   "title": "마이클 케인 별세",
-   "link": "https://news.hada.io/topic?id=38202",
-   "published": "2026-12-02T04:51:58+09:00",
-   "summary": [
-    "영국 배우 Michael Caine이 런던 자택에서 93세로 별세했으며, 소속사 Creative Artists Agency가 사망을 확인함",
-    "전후 빈곤한 노동계급 가정 출신으로 100편이 넘는 영화에 출연했으며, 코미디부터 첩보물, 드라마, 역사 대작까지 폭넓은 배역을 소화함"
-   ],
-   "cat": null,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38201": {
-   "id": "https://news.hada.io/topic?id=38201",
-   "title": "블랙프라이데이 직후, 주력으로 사용하던 Claude 모델 이용이 정지됐다",
-   "link": "https://news.hada.io/topic?id=38201",
-   "published": "2026-12-02T03:39:41+09:00",
-   "summary": [
-    "온라인 상점용 AI 고객지원 서비스를 운영하는 Konvo AI는 배송 문의와 반품이 몰리는 블랙프라이데이 직후 Claude Opus 5.5 이용이 정지됐다고 밝힘",
-    "일주일 전 추론 제공업체가 정책 위반 가능성을 알리며 24시간 내 해명을 요구함. Konvo AI는 의심받은 요청이 에이전트 변경 전후의 답변을 비교하는 회귀 테스트였다고 밝혔으며, 구체적인 정지 사유는 전달받지 못함"
-   ],
-   "cat": "ai",
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38200": {
-   "id": "https://news.hada.io/topic?id=38200",
-   "title": "암호화의 종말? ‘AI가 RSA를 깼다’는 소문은 어떻게 퍼졌나",
-   "link": "https://news.hada.io/topic?id=38200",
-   "published": "2026-12-02T03:36:40+09:00",
-   "summary": [
-    "AI 기업이 2048비트 RSA를 해독했다는 소문과 달리, Anthropic이 공개한 결과는 특정 양자내성 암호 제안을 겨냥한 순수 이론적 양자 알고리듬이었음",
-    "새 양자 알고리듬은 일부 격자 문제에서 이론적 개선을 보였지만, 현행 ML-KEM과 ML-DSA에 적용하면 기존 공격보다 훨씬 많은 연산이 필요함"
-   ],
-   "cat": "security",
-   "sent": true
-  },
   "https://news.hada.io/topic?id=38237": {
    "id": "https://news.hada.io/topic?id=38237",
    "title": "Show GN: Stikeo - AI로 3D 아이콘을 생성하고 배포하는 서비스",
@@ -390,30 +330,6 @@
    "cat": "security",
    "sent": true
   },
-  "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/": {
-   "id": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
-   "title": "영국 연금국, AI 기반 의심 사이버 공격 조사 중",
-   "link": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
-   "published": "2026-12-02T04:59:41+09:00",
-   "summary": [
-    "영국 연금 및 노동부(DWP)가 지난주 AI 도구를 활용했을 가능성이 있는 사이버 공격으로 침해되어 조사가 진행 중임."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/": {
-   "id": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
-   "title": "캐나다, AI 기반 공격으로 수출 허가 시스템 침해 확인",
-   "link": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
-   "published": "2026-12-02T03:07:57+09:00",
-   "summary": [
-    "캐나다 정부가 AI 도구를 사용한 해커에게 뚫린 NEXCOL 수출 통제 시스템을 오프라인으로 전환함."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "sent": true
-  },
   "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0": {
    "id": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
    "title": "TinyGo 0.45.0 Released",
@@ -529,30 +445,6 @@
    "published": "2026-12-02T05:39:45+09:00",
    "summary": [
     "https://2k.com/games/borderlands/news/borderlands-science/ Comments URL: https://news.ycombinator.com/item?id=50720734 Points: 245 # Comments: 82"
-   ],
-   "source": "HN",
-   "cat": null,
-   "sent": false
-  },
-  "https://atproto.com/blog/the-spaces-public-beta-is-now-live": {
-   "id": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
-   "title": "ATProto's private data protocol is now in beta",
-   "link": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
-   "published": "2026-12-02T04:07:37+09:00",
-   "summary": [
-    "Article URL: https://atproto.com/blog/the-spaces-public-beta-is-now-live Comments URL: https://news.ycombinator.com/item?id=50719485 Points: 313 # Comments: 135"
-   ],
-   "source": "HN",
-   "cat": null,
-   "sent": false
-  },
-  "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/": {
-   "id": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
-   "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
-   "link": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
-   "published": "2026-12-02T03:05:55+09:00",
-   "summary": [
-    "https://x.com/drmichaellevin/status/2097681695856058801 https://www.mdpi.com/2409-9287/11/5/161 Comments URL: https://news.ycombinator.com/item?id=50718594 Points: 178 # Comments: 114"
    ],
    "source": "HN",
    "cat": null,
@@ -1873,19 +1765,6 @@
    "published": "2026-12-03T00:27:15+09:00",
    "summary": [
     "In September of 2021, my father told me he was struggling to open PDFs. As part of his job, he had to view many PDFs with millions of vector paths that were generated by CAD software, and we could not find any PDF viewer that would render them at more than a few frames per second. I thought that if we simply converted those paths into triangles the GPU could just blast through them. Today, after …"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.jalopnik.com/2329199/highway-michigan-left-turn-crashes-median-u-turn/": {
-   "id": "https://www.jalopnik.com/2329199/highway-michigan-left-turn-crashes-median-u-turn/",
-   "title": "The Michigan Left is a clever highway fix for cutting left-turn crashes",
-   "link": "https://www.jalopnik.com/2329199/highway-michigan-left-turn-crashes-median-u-turn/",
-   "published": "2026-12-02T03:52:27+09:00",
-   "summary": [
-    "Article URL: https://www.jalopnik.com/2329199/highway-michigan-left-turn-crashes-median-u-turn/ Comments URL: https://news.ycombinator.com/item?id=50719276 Points: 131 # Comments: 176"
    ],
    "source": "HN",
    "cat": null,
@@ -5359,6 +5238,147 @@
    "source": "HN",
    "cat": "ai",
    "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38382": {
+   "id": "https://news.hada.io/topic?id=38382",
+   "title": "Wax: WebAssembly를 위한 사용자 친화적 문법",
+   "link": "https://news.hada.io/topic?id=38382",
+   "published": "2026-12-05T04:02:58+09:00",
+   "summary": [
+    "Wax 는 WebAssembly를 직접 작성하는 개발자를 위한 Rust 스타일 문법으로, 각 구문이 Wasm 명령어와 타입에 직접 대응함",
+    "OCaml로 구현한 도구 모음이 Wax, WAT, 바이너리 Wasm 을 모든 방향으로 변환하며, 두 텍스트 형식 사이에서는 주석도 보존함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38381": {
+   "id": "https://news.hada.io/topic?id=38381",
+   "title": "Got PQC? - TLS 엔드포인트의 양자 내성 키 교환 협상 여부 확인 도구",
+   "link": "https://news.hada.io/topic?id=38381",
+   "published": "2026-12-05T03:31:48+09:00",
+   "summary": [
+    "Got PQC?는 TLS 엔드포인트가 양자 내성 키 교환(PQC)을 협상하는지 확인하는 도구로, 사용자가 입력한 도메인의 TLS 엔드포인트를 대상으로 검사를 수행합니다. 양자 컴퓨터가 기존 공개키 암호를 위협할 수 있어 PQC 지원 여부를 점검하는 수요가 커지고 있습니다.",
+    "검사 항목은 양자 내성 키 교환 협상 여부이며, 결과를 통해 해당 도메인이 PQC를 지원하는지 바로 알 수 있습니다.",
+    "PQC를 지원하지 않는 서비스를 위해 HAProxy로 양자 내성 암호화와 TLS 종료를 활성화하는 방법을 안내하는 가이드가 함께 제공됩니다. 운영자는 이 가이드를 참고해 TLS 계층에서 PQC를 도입할 수 있습니다. 다만 원문 본문이 짧아 도구의 세부 검사 방식이나 지원 범위는 확인된 정보에 한정됩니다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/": {
+   "id": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+   "title": "JetBrains TeamCity 치명적 취약점 악용, 빌드 에이전트 탈취 공격 확산",
+   "link": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+   "published": "2026-12-05T04:18:19+09:00",
+   "summary": [
+    "JetBrains TeamCity On-Premises에서 인증 우회 취약점 CVE-2026-136858이 공개된 지 하루 만에 빌드 에이전트를 탈취하려는 공격이 관측되었습니다. 보안업체 watchTowr는 고객사 전반에서 이 취약점에 대한 실제 악용 시도를 확인했다고 밝혔습니다.",
+    "공격자는 빌드 에이전트 ID를 추측하는 방식으로 악용할 수 있으며, 이 ID는 보통 1부터 시작해 예측이 쉽습니다. 신뢰된 워커로 위장하면 작업에 전달되는 자격 증명을 탈취하거나 거짓 빌드 결과, 변조된 산출물을 후속 빌드에 주입할 수 있습니다.",
+    "JetBrains는 2026.1.7, 2026.2.3, 2026.3 이상 버전으로 업데이트를 강력히 권고했으며, 2021.2 이후 버전에는 재시작 없이 적용 가능한 보안 패치 플러그인도 제공합니다. TeamCity Cloud는 이미 수정되었습니다.",
+    "관리자는 teamcity-server.log에서 기존 에이전트와 다른 인증 토큰이 나타나는 로그와 비어 있지 않은 토큰을 점검해야 합니다. 악용이 의심되면 로그와 빌드 결과를 보존하고, 자격 증명을 교체하며, /app/agents 경로를 정상 에이전트 IP로 제한해야 합니다. 앞서 9월에도 CISA가 CVE-2026-63077 악용 랜섬웨어 공격을 경고한 바 있습니다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/": {
+   "id": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+   "title": "구글 크롬, 양자 내성 전환 가속화로 ECDSA P-256 CA 인증서 차단 예정",
+   "link": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+   "published": "2026-12-05T03:09:49+09:00",
+   "summary": [
+    "구글은 2027년 3월 15일부터 크롬이 ECDSA P-256(secp256r1) 키로 발급된 인증기관(CA) 인증서를 더 이상 신뢰하지 않겠다고 발표했습니다. P-256은 RSA보다 작은 키로 널리 쓰이는 타원곡선 암호인데, 양자 컴퓨터 등장에 대비해 양자 내성 암호로 전환을 서두르는 조치입니다.",
+    "이 기한 이후 영향을 받는 인증서 체인을 사용하는 사이트를 방문하면 크롬이 전체 화면 보안 경고를 표시합니다. BleepingComputer 분석에 따르면 구글, Cloudflare, OpenAI, xAI, Anthropic API, FBI 웹사이트 등이 P-256 CA 키가 포함된 인증서 체인을 사용하고 있습니다. 구글은 해당 CA에 이미 연락했으며, 운영자에게 기한 전에 인증서를 교체하도록 권고했습니다.",
+    "구글은 웹사이트 운영자에게 자체 ECDSA P-256 서버 키를 교체하고 하이브리드 ML-KEM 키 합의를 도입할 것을 강하게 권장했습니다. 또한 내년 초 CA와 함께 Merkle Tree Certificates(MTC) 지원을 도입해 웹사이트가 양자 내성 방식으로 자신을 인증할 수 있도록 할 계획입니다.",
+    "이 발표는 미국 NSA가 AI 기업들이 암호 시스템 보안에 영향을 줄 발견을 보고했다고 경고한 직후 나왔습니다. NSA와 ONCD, CISA의 공동 성명은 현재 평가상 즉각적이고 광범위한 위협은 없다고 밝혔지만, 업계와 정부가 디지털 인프라를 신속히 업그레이드해야 한다고 강조했습니다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://spectrum.ieee.org/anthropic-ipo-security": {
+   "id": "https://spectrum.ieee.org/anthropic-ipo-security",
+   "title": "Claude, 오래된 탈옥(jailbreak) 공격에 여전히 취약하다는 보도",
+   "link": "https://spectrum.ieee.org/anthropic-ipo-security",
+   "published": "2026-12-05T03:03:19+09:00",
+   "summary": [
+    "IEEE Spectrum 기사 제목은 Anthropic IPO 보안 침묵이 Claude 악용 문제를 가린다는 내용으로, 해커뉴스(HN)에서 122포인트와 댓글 51개를 얻었습니다. 원문 본문은 웹 페이지 스크립트와 스타일 코드만 포함되어 있어 구체적인 취약점 정보는 확인되지 않습니다.",
+    "제목에 따르면 Claude가 과거 알려진 탈옥 기법에 여전히 속는다는 점이 핵심 쟁점으로 보입니다. 다만 사용된 기법, 영향 범위, 재현 조건 등은 본문에서 확인되지 않습니다.",
+    "IPO를 앞둔 기업의 보안 관련 공개 범위가 쟁점이라는 점에서, AI 서비스를 도입하는 조직은 공급업체의 보안 공개 수준과 탈옥 방어 상태를 점검할 필요가 있습니다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://blesswrong.com": {
+   "id": "https://blesswrong.com",
+   "title": "Into which trinitarian heresy hath ye fallen?",
+   "link": "https://blesswrong.com",
+   "published": "2026-12-05T02:48:54+09:00",
+   "summary": [
+    "Article URL: https://blesswrong.com Comments URL: https://news.ycombinator.com/item?id=50764235 Points: 117 # Comments: 71"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.filfre.net/2026/12/icewind-dale/": {
+   "id": "https://www.filfre.net/2026/12/icewind-dale/",
+   "title": "Icewind Dale",
+   "link": "https://www.filfre.net/2026/12/icewind-dale/",
+   "published": "2026-12-05T02:08:25+09:00",
+   "summary": [
+    "Article URL: https://www.filfre.net/2026/12/icewind-dale/ Comments URL: https://news.ycombinator.com/item?id=50763626 Points: 101 # Comments: 56"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve": {
+   "id": "https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve",
+   "title": "I pen plotted secp256k1 (Bitcoin's elliptic curve)",
+   "link": "https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve",
+   "published": "2026-12-05T01:47:29+09:00",
+   "summary": [
+    "Article URL: https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve Comments URL: https://news.ycombinator.com/item?id=50763308 Points: 104 # Comments: 35"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://github.com/weavon/weavon": {
+   "id": "https://github.com/weavon/weavon",
+   "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+   "link": "https://github.com/weavon/weavon",
+   "published": "2026-12-05T01:03:19+09:00",
+   "summary": [
+    "Hi HN, I built Weavon, a drop-in Pandoc 3.13 replacement written in safe Rust. Pandoc ships as a 195 MB binary, and producing PDFs usually requires installing gigabytes of TeX Live. Weavon is a single 9.3 MB stripped binary on macOS ARM64 with no runtime dependencies beyond libSystem. It supports all 52 Pandoc 3.13 input formats and 77 output formats, including Lua 5.4.8, LPeg, citeproc, and 194 …"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://tarides.com/blog/2026-11-26-wax/": {
+   "id": "https://tarides.com/blog/2026-11-26-wax/",
+   "title": "Wax: A User-Friendly Syntax for WebAssembly",
+   "link": "https://tarides.com/blog/2026-11-26-wax/",
+   "published": "2026-12-05T00:12:21+09:00",
+   "summary": [
+    "Article URL: https://tarides.com/blog/2026-11-26-wax/ Comments URL: https://news.ycombinator.com/item?id=50761885 Points: 123 # Comments: 29"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
    "sent": false
   }
  },
