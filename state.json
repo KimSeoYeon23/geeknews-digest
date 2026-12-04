@@ -80,54 +80,6 @@
    "cat": null,
    "sent": false
   },
-  "https://news.hada.io/topic?id=38209": {
-   "id": "https://news.hada.io/topic?id=38209",
-   "title": "Michael Caine 별세",
-   "link": "https://news.hada.io/topic?id=38209",
-   "published": "2026-12-02T06:33:05+09:00",
-   "summary": [
-    "배우 Michael Caine이 93세로 런던 자택에서 별세했으며, 가족은 아내와 자녀, 손주들이 지켜보는 가운데 평온하게 세상을 떠났다고 밝힘",
-    "60년에 걸쳐 영화 160편에 출연했으며, 《Hannah and Her Sisters》와 《The Cider House Rules》로 아카데미 남우조연상을 두 차례 수상함"
-   ],
-   "cat": null,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38207": {
-   "id": "https://news.hada.io/topic?id=38207",
-   "title": "ty 1.0: 빠른 Python 타입 검사기와 언어 서버",
-   "link": "https://news.hada.io/topic?id=38207",
-   "published": "2026-12-02T05:47:28+09:00",
-   "summary": [
-    "Astral이 Rust로 작성한 ty 1.0을 출시하고 이제 프로덕션 사용을 권장함. mypy, Pyright, Pyrefly의 대안으로 개발한 Python 타입 검사기이자 언어 서버임",
-    "OpenAI의 기본 타입 검사기로 수백만 줄의 핵심 Python 코드를 검사하고 있으며, 내부 전환 결과 속도는 중앙값 기준 24배 향상, 최대 메모리 사용량은 73% 감소함"
-   ],
-   "cat": null,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38206": {
-   "id": "https://news.hada.io/topic?id=38206",
-   "title": "Claude 5분 프롬프트 캐시 vs GPT 30분 캐시: 잠시 멈추는 데 드는 비용",
-   "link": "https://news.hada.io/topic?id=38206",
-   "published": "2026-12-02T05:44:28+09:00",
-   "summary": [
-    "코딩 에이전트는 프롬프트 캐시가 만료되면 이전 대화와 도구 출력을 다시 캐시에 써야 함. Requesty가 30일간 API 사용량을 분석한 결과, 이 추가 비용은 전체 청구액의 Claude 23.1%, GPT 9.3% 였음",
-    "비교한 모델의 기본 캐시 유지 시간은 Claude 5분, GPT 최소 30분이었음. 5~30분 쉬었다가 재개할 때 발생한 추가 비용만 보면 전체 청구액의 Claude 15.2%, GPT 0.8%였음"
-   ],
-   "cat": "ai",
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38205": {
-   "id": "https://news.hada.io/topic?id=38205",
-   "title": "Amazon Ergo: 빠르고 비용 효율적인 오픈 웨이트 모델",
-   "link": "https://news.hada.io/topic?id=38205",
-   "published": "2026-12-02T05:41:28+09:00",
-   "summary": [
-    "Amazon이 기업용 에이전트와 소프트웨어 개발을 위한 추론 모델 Ergo를 오픈 웨이트로 공개함. 자체 하드웨어에서 실행하거나 자체 데이터로 맞춤화할 수 있음",
-    "Amazon이 공개한 코딩 벤치마크 7개에서 미국 오픈 웨이트 모델 중 1위를 기록함. 학습에서 제외한 Amazon 내부 업무 평가에서는 비교 대상 오픈 웨이트 모델과 이전 세대 비공개 모델인 GPT-5.5, Opus 4.8을 앞섬"
-   ],
-   "cat": "ai",
-   "sent": true
-  },
   "https://news.hada.io/topic?id=38237": {
    "id": "https://news.hada.io/topic?id=38237",
    "title": "Show GN: Stikeo - AI로 3D 아이콘을 생성하고 배포하는 서비스",
@@ -318,18 +270,6 @@
    "cat": "security",
    "sent": true
   },
-  "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/": {
-   "id": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
-   "title": "마이크로소프트 스토어의 가짜 2FA 및 AI 앱에 백도어 숨겨져",
-   "link": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
-   "published": "2026-12-02T05:35:25+09:00",
-   "summary": [
-    "2단계 인증 도구와 AI 이미지 업스케일러로 위장한 가짜 Windows 앱이 9월부터 11월까지 스토어에 게시되어 있었음."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "sent": true
-  },
   "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0": {
    "id": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
    "title": "TinyGo 0.45.0 Released",
@@ -397,54 +337,6 @@
    "published": "2026-12-02T08:04:12+09:00",
    "summary": [
     "https://berkshirehathaway.com/dec0126.pdf https://www.nbcnews.com/business/business-news/warren-buffet... Comments URL: https://news.ycombinator.com/item?id=50722317 Points: 1706 # Comments: 646"
-   ],
-   "source": "HN",
-   "cat": null,
-   "sent": false
-  },
-  "https://caveman.so/news/introducing-caveling-2-mini": {
-   "id": "https://caveman.so/news/introducing-caveling-2-mini",
-   "title": "Caveling-2-Mini: 파인튜닝된 Inkling-2-Mini 모델 공개",
-   "link": "https://caveman.so/news/introducing-caveling-2-mini",
-   "published": "2026-12-02T06:20:01+09:00",
-   "summary": [
-    "Inkling-2-Mini를 후학습·파인튜닝한 소형 모델 Caveling-2-Mini가 소개됐다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "sent": true
-  },
-  "https://www.sltrib.com/annual-report-2026/": {
-   "id": "https://www.sltrib.com/annual-report-2026/",
-   "title": "The cost of a story, and how it’s gone since we removed the paywall",
-   "link": "https://www.sltrib.com/annual-report-2026/",
-   "published": "2026-12-02T06:14:21+09:00",
-   "summary": [
-    "Article URL: https://www.sltrib.com/annual-report-2026/ Comments URL: https://news.ycombinator.com/item?id=50721097 Points: 112 # Comments: 37"
-   ],
-   "source": "HN",
-   "cat": null,
-   "sent": false
-  },
-  "https://www.lrb.co.uk/blog/2026/december/unnatural-maths": {
-   "id": "https://www.lrb.co.uk/blog/2026/december/unnatural-maths",
-   "title": "Unnatural Maths",
-   "link": "https://www.lrb.co.uk/blog/2026/december/unnatural-maths",
-   "published": "2026-12-02T06:00:51+09:00",
-   "summary": [
-    "Article URL: https://www.lrb.co.uk/blog/2026/december/unnatural-maths Comments URL: https://news.ycombinator.com/item?id=50720969 Points: 115 # Comments: 50"
-   ],
-   "source": "HN",
-   "cat": null,
-   "sent": false
-  },
-  "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers": {
-   "id": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
-   "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
-   "link": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
-   "published": "2026-12-02T05:39:45+09:00",
-   "summary": [
-    "https://2k.com/games/borderlands/news/borderlands-science/ Comments URL: https://news.ycombinator.com/item?id=50720734 Points: 245 # Comments: 82"
    ],
    "source": "HN",
    "cat": null,
@@ -938,18 +830,6 @@
    "source": "HN",
    "cat": "ai",
    "sent": true
-  },
-  "https://www.microcontroland.org/en/projet.html": {
-   "id": "https://www.microcontroland.org/en/projet.html",
-   "title": "Microcontrôland: A fictional country simulated by 7 ESP32 microcontrollers",
-   "link": "https://www.microcontroland.org/en/projet.html",
-   "published": "2026-12-02T06:47:47+09:00",
-   "summary": [
-    "Article URL: https://www.microcontroland.org/en/projet.html Comments URL: https://news.ycombinator.com/item?id=50721509 Points: 108 # Comments: 24"
-   ],
-   "source": "HN",
-   "cat": null,
-   "sent": false
   },
   "https://huggingface.co/blog/allenai/molmoweb2": {
    "id": "https://huggingface.co/blog/allenai/molmoweb2",
@@ -5375,6 +5255,120 @@
    "published": "2026-12-05T00:12:21+09:00",
    "summary": [
     "Article URL: https://tarides.com/blog/2026-11-26-wax/ Comments URL: https://news.ycombinator.com/item?id=50761885 Points: 123 # Comments: 29"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38387": {
+   "id": "https://news.hada.io/topic?id=38387",
+   "title": "양자 비상사태에서 대부분의 자금을 구하기 위한 하드 포크 방안 (2024)",
+   "link": "https://news.hada.io/topic?id=38387",
+   "published": "2026-12-05T05:39:14+09:00",
+   "summary": [
+    "양자컴퓨터로 자금 탈취가 갑자기 현실화하더라도 복구용 하드 포크로 대부분의 사용자 자금을 지킬 수 있다는 방안임. 이를 위해 체인 하드 포크와 새 지갑 소프트웨어 다운로드가 필요하다고 제시함.",
+    "Ethereum에서 한 번이라도 거래한 계정은 서명 과정에서 공개키가 노출되어 양자 공격에 취약함. 반면 거래 없이 주소만 공개된 계정은 해시 덕분에 상대적으로 안전함.",
+    "복구의 핵심은 대부분의 개인키가 시드 문구 등에서 해시 연산으로 파생된다는 점임. 개인키 자체가 아니라 파생에 사용한 비밀값을 안다는 사실을 증명하는 방식으로 소유권을 확인하도록 설계함.",
+    "본문이 중간에서 끊겨 대규모 탈취 대응 절차의 세부 단계는 확인되지 않음. 그래도 실무적으로는 지갑 이전 준비와 거래 이력 관리가 중요하다는 점을 시사함."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38386": {
+   "id": "https://news.hada.io/topic?id=38386",
+   "title": "CleanYourTV: Android TV와 Google TV의 광고와 불필요한 앱 제거",
+   "link": "https://news.hada.io/topic?id=38386",
+   "published": "2026-12-05T05:36:14+09:00",
+   "summary": [
+    "Android TV와 Google TV에는 광고 서비스와 불필요한 기본 앱이 탑재되어 있어 사용자 불편이 큼. CleanYourTV는 이를 정리하는 오픈소스 프로젝트이며, 가벼운 홈 화면 런처로 교체하는 기능도 제공함.",
+    "루팅이나 시스템 앱 삭제 없이 광고 서비스와 기본 앱을 비활성화하는 방식임. Claude Code 등 셸 접근이 가능한 코딩 어시스턴트에 프롬프트를 전달하면 ADB로 TV에 연결해 사용자 확인을 받으며 작업하고, 스크린샷으로 결과를 검증함.",
+    "변경 전 백업과 복원 스크립트를 만들어 언제든 되돌릴 수 있도록 설계됨. 다만 기기와 펌웨어에 따라 런처 교체가 불가능할 수 있고, 필수 패키지를 잘못 비활성화하면 기능 문제가 생길 수 있어 주의가 필요함."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38385": {
+   "id": "https://news.hada.io/topic?id=38385",
+   "title": "소프트웨어의 미래는 오픈소스다",
+   "link": "https://news.hada.io/topic?id=38385",
+   "published": "2026-12-05T04:43:12+09:00",
+   "summary": [
+    "구현 비용의 급락 으로 코드 자체가 경쟁 장벽이 되기 어려워지고, 소프트웨어의 희소 가치가 신뢰, 유통, 생태계의 구심력으로 이동하고 있음",
+    "비슷한 제품이 넘치는 시장에서는 소스코드 비공개가 경쟁을 막기보다 사용자의 검증을 가로막음. 오픈소스 는 직접 실행하고 내부를 살펴보며 수정에 참여할 수 있게 함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38384": {
+   "id": "https://news.hada.io/topic?id=38384",
+   "title": "OpenAI 매출 목표 미달 우려에 기술주 매도세 확산",
+   "link": "https://news.hada.io/topic?id=38384",
+   "published": "2026-12-05T04:40:12+09:00",
+   "summary": [
+    "OpenAI가 9월 이후 매출 확대에 어려움을 겪으며 내부 목표에 미달하고 있음. Wall Street Journal 보도에 따르면 최신 모델 GPT-6.2의 부진한 출시 성과가 주된 원인으로 꼽힘.",
+    "11월 말 연환산 매출은 500억 달러로 두 달 전과 거의 같았으며, 내부 4분기 전망치보다 약 20% 낮았음. 이 소식에 기술주 매도세가 확산되어 한국 코스피는 5.2%, 일본 닛케이는 2.7% 하락함.",
+    "AI 부문 직접 노출 종목이 적은 런던 FTSE 100은 매도세를 피함. OpenAI는 잠재적 상장을 앞두고 투자 유치 규모를 축소하고 목표 기업가치를 1조 2,500억 달러로 낮춰, AI 관련 투자 심리 변동성이 커질 수 있음을 보여줌."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38383": {
+   "id": "https://news.hada.io/topic?id=38383",
+   "title": "HN 채용 동향",
+   "link": "https://news.hada.io/topic?id=38383",
+   "published": "2026-12-05T04:37:12+09:00",
+   "summary": [
+    "HN 채용 동향"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/": {
+   "id": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+   "title": "G.SKILL 공식 웹사이트 해킹…소프트웨어 다운로드로 악성코드 배포",
+   "link": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+   "published": "2026-12-05T06:56:42+09:00",
+   "summary": [
+    "메모리와 게이밍 주변기기 제조사 G.SKILL의 공식 사이트 gskill.com이 해킹되어 소프트웨어 다운로드 링크가 외부 도메인 gskill[.]cfd로 바뀌었음. 이 도메인은 2026년 12월 1일 등록되었고 헝가리 IP에서 호스팅되며, Windows 기기에 백도어를 심는 악성코드를 배포함.",
+    "악성 설치 파일은 서명되지 않은 MSI로, Trident Z Lighting Control 소프트웨어로 위장함. 정상 서명된 Twake Desktop 실행 파일을 악용하되, Twake.exe가 아니라 app.asar 내부의 gui/main.js를 변조해 악성 JavaScript가 자동 로드되도록 함.",
+    "악성코드는 Windows 로그인 시 자동 실행되도록 등록되며, privatel11ayer[.]com 명령제어 서버로 컴퓨터 이름, 사용자명, 감염 식별자를 전송함. 약 3분마다 새 명령을 확인해 추가 악성코드를 내려받아 실행할 수 있어, 해당 다운로드를 받은 사용자는 즉시 점검이 필요함."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/": {
+   "id": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
+   "title": "Our next chapter: Thunderbird Technologies Corporation",
+   "link": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
+   "published": "2026-12-05T03:12:51+09:00",
+   "summary": [
+    "Article URL: https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/ Comments URL: https://news.ycombinator.com/item?id=50764602 Points: 116 # Comments: 56"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/": {
+   "id": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
+   "title": "Rare books destroyed in truck crash, upending Oakland man's future",
+   "link": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
+   "published": "2026-12-05T02:56:12+09:00",
+   "summary": [
+    "https://oaklandside.org/2026/06/15/pratum-eviction-occult-bo... https://oaklandside.org/2026/07/29/sold-oakland-bookseller-e... Comments URL: https://news.ycombinator.com/item?id=50764364 Points: 154 # Comments: 43"
    ],
    "source": "HN",
    "cat": null,
