@@ -13,6 +13,7 @@ import re
 import socket
 import sys
 from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
+import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
@@ -48,6 +49,7 @@ MAX_PER_CAT = 10
 COLOR_AI = 0x5865F2
 COLOR_SECURITY = 0xED4245
 FLAG_SUPPRESS_NOTIFICATIONS = 4096
+MAX_PAYLOAD_BYTES = 10_000
 MAX_BODY_CHARS = 3500
 MAX_ARTICLE_BYTES = 256 * 1024
 NS = {
@@ -668,37 +670,31 @@ def build_embed_payloads(items, today):
             embed["description"] = desc
         embeds.append(embed)
 
-    chunks = []
+    ai_n = sum(1 for i in ordered if i["cat"] == "ai")
+    sec_n = sum(1 for i in ordered if i["cat"] == "security")
+    head_content = f"# 📰 {today} AI·보안 뉴스 요약 (AI {ai_n}건 · 보안 {sec_n}건)"
+
+    def make_payload(chunk_idx, chunk_embeds):
+        if chunk_idx == 0:
+            return {"content": head_content, "embeds": chunk_embeds, "allowed_mentions": {"parse": []}}
+        return {"embeds": chunk_embeds, "flags": FLAG_SUPPRESS_NOTIFICATIONS, "allowed_mentions": {"parse": []}}
+
+    payloads = []
     cur = []
     cur_chars = 0
     for embed in embeds:
         e_chars = _embed_chars(embed)
-        if cur and (len(cur) >= 10 or cur_chars + e_chars > 5500):
-            chunks.append(cur)
+        candidate = make_payload(len(payloads), cur + [embed])
+        candidate_bytes = len(json.dumps(candidate, ensure_ascii=False).encode("utf-8"))
+        if cur and (len(cur) >= 10 or cur_chars + e_chars > 5500 or candidate_bytes > MAX_PAYLOAD_BYTES):
+            payloads.append(make_payload(len(payloads), cur))
             cur = [embed]
             cur_chars = e_chars
         else:
             cur.append(embed)
             cur_chars += e_chars
     if cur:
-        chunks.append(cur)
-
-    ai_n = sum(1 for i in ordered if i["cat"] == "ai")
-    sec_n = sum(1 for i in ordered if i["cat"] == "security")
-    payloads = []
-    for idx, chunk in enumerate(chunks):
-        if idx == 0:
-            payloads.append({
-                "content": f"# 📰 {today} AI·보안 뉴스 요약 (AI {ai_n}건 · 보안 {sec_n}건)",
-                "embeds": chunk,
-                "allowed_mentions": {"parse": []},
-            })
-        else:
-            payloads.append({
-                "embeds": chunk,
-                "flags": FLAG_SUPPRESS_NOTIFICATIONS,
-                "allowed_mentions": {"parse": []},
-            })
+        payloads.append(make_payload(len(payloads), cur))
     return payloads
 
 
@@ -739,8 +735,13 @@ def http(url, data=None, ua="Mozilla/5.0 (compatible; geeknews-digest/1.0)"):
     if data is not None:
         headers["Content-Type"] = "application/json"
     req = urllib.request.Request(url, data=data, headers=headers)
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return r.read().decode("utf-8", errors="replace")
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            return r.read().decode("utf-8", errors="replace")
+    except urllib.error.HTTPError as e:
+        err_body = e.read().decode("utf-8", errors="replace")[:500]
+        print(f"HTTP {e.code} ({urlsplit(url).netloc}): {err_body}")
+        raise
 
 
 def send(state, webhook, now):
@@ -748,7 +749,7 @@ def send(state, webhook, now):
     pending = sorted((v for v in state["items"].values() if v["cat"] and not v["sent"]), key=lambda v: v["published"])
     picked = select_top_items(pending)
     for payload in build_embed_payloads(picked, today):
-        body = json.dumps(payload).encode()
+        body = json.dumps(payload, ensure_ascii=False).encode("utf-8")
         http(webhook, body, ua="DiscordBot (geeknews-digest, 1.0)")
     for v in pending:
         v["sent"] = True
