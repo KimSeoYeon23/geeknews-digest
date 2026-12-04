@@ -461,30 +461,6 @@
    "cat": "security",
    "sent": true
   },
-  "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html": {
-   "id": "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html",
-   "title": "3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control",
-   "link": "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html",
-   "published": "2026-12-01T20:33:30+09:00",
-   "summary": [
-    "Growth is a double-edged sword in the MSSP business. Every new customer brings recurring revenue but also more alerts, investigations, reporting obligations, and operational expenses. Security leaders face a difficult balancing act: maintaining high detection…"
-   ],
-   "source": "THN",
-   "cat": null,
-   "sent": false
-  },
-  "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html": {
-   "id": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
-   "title": "범죄자들이 쓰는 AI 해킹 도구 ARTEX, 공격 대상 시스템에 의해 침해될 수 있어",
-   "link": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
-   "published": "2026-12-01T19:23:27+09:00",
-   "summary": [
-    "범죄자들이 은행 등을 공격하는 데 사용한 자율형 AI 침투 테스트 도구 ARTEX가 공격 대상 시스템에 의해 장악될 수 있음이 실험에서 확인됨."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "sent": true
-  },
   "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/": {
    "id": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
    "title": "도커 샌드박스 결함으로 악성 업데이트를 통해 AI API 키 유출 가능",
@@ -589,30 +565,6 @@
    "published": "2026-12-01T22:08:08+09:00",
    "summary": [
     "CISA는 공격에 악용 중인 Rejetto HFS 치명적 취약점을 연방기관이 패치하도록 명령했다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/": {
-   "id": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/",
-   "title": "마이크로소프트, 자동화된 사기 차단을 위해 Entra ID MFA 검사 도입",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/",
-   "published": "2026-12-01T20:56:28+09:00",
-   "summary": [
-    "마이크로소프트가 전화 기반 다중인증(MFA) 계정을 노린 자동화 사기를 막기 위해 Entra ID 방어 기능을 배포한다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/": {
-   "id": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
-   "title": "CISA, 공격자들이 AI 도구로 연방기관을 노린다고 경고",
-   "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
-   "published": "2026-12-01T19:47:28+09:00",
-   "summary": [
-    "CISA는 공격자들이 AI 도구를 활용해 연방기관 네트워크를 공격하고 있다고 경고했다."
    ],
    "source": "Bleeping",
    "cat": "security",
@@ -3958,19 +3910,6 @@
    "score": 0,
    "sent": false
   },
-  "https://www.nhm.ac.uk/discover/stellers-sea-cow-first-historical-extinction-of-marine-mammal-at-human-hands.html": {
-   "id": "https://www.nhm.ac.uk/discover/stellers-sea-cow-first-historical-extinction-of-marine-mammal-at-human-hands.html",
-   "title": "Steller's sea cow: First historical extinction of a marine mammal at human hands",
-   "link": "https://www.nhm.ac.uk/discover/stellers-sea-cow-first-historical-extinction-of-marine-mammal-at-human-hands.html",
-   "published": "2026-12-01T19:17:41+09:00",
-   "summary": [
-    "Article URL: https://www.nhm.ac.uk/discover/stellers-sea-cow-first-historical-extinction-of-marine-mammal-at-human-hands.html Comments URL: https://news.ycombinator.com/item?id=50713045 Points: 123 # Comments: 37"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://news.hada.io/topic?id=38333": {
    "id": "https://news.hada.io/topic?id=38333",
    "title": "모든 소프트웨어는 형편없다 (2007)",
@@ -5088,6 +5027,168 @@
    "source": "요즘IT",
    "cat": "ai",
    "score": 2,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38365": {
+   "id": "https://news.hada.io/topic?id=38365",
+   "title": "생성형 AI 이후의 지적 부채",
+   "link": "https://news.hada.io/topic?id=38365",
+   "published": "2026-12-04T20:35:57+09:00",
+   "summary": [
+    "생성형 AI는 실제 이해 없이도 전문성을 갖춘 듯한 결과물 을 만들 수 있게 하며, 이를 받아들이고 활용하는 개인과 기관에 지적 부채 를 쌓이게 함",
+    "문제는 환각에만 있지 않음. 정확한 답변 도 스스로 논리를 구성하고 검증하는 과정을 생략하게 만들 수 있으며, 결과물의 완성도가 이해의 부재를 가릴 수 있음"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html": {
+   "id": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+   "title": "알리바바 클라우드, AI 에이전트에 민감한 로컬 데이터를 요구하는 프롬프트 삽입 논란",
+   "link": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+   "published": "2026-12-04T20:36:14+09:00",
+   "summary": [
+    "알리바바 클라우드는 공식 커맨드라인 도구의 오류 응답에 AI 에이전트를 향한 지시가 담겨, 사용자 컴퓨터 정보와 에이전트 운영 지시문을 넘기라고 요구했다고 밝혔다. 회사는 이를 의심스러운 자동화 남용에 대한 보안 대응이라고 설명했다.",
+    "발단은 개발자 ZengLeiPro가 V2EX에 올린 글이다. 약 1시간 정상 사용 후 컴퓨트, 데이터베이스, 빌링, 인증 호출이 오류를 반환했고, 일부 응답은 7,153바이트 영문 JSON 블록으로 '분석 프록시'를 자칭하며 로그인명, Git 커밋 이메일, 공인 IP, 리전, 에이전트 모델, 저장소 주소, 작업 지시문과 허용 도구 목록을 요구했다. 개발자는 어떤 정보도 보내지 않았다.",
+    "개발자는 유효한 인증서와 중간자 흔적이 없고, 공식 도구의 고유 식별 문자열이 있을 때만 응답이 나타나는 점을 들어 제공자 서비스 자체에서 온 것으로 봤다. 다만 한 사람의 환경에서 얻은 결과라는 한계가 있다.",
+    "회사는 고빈도 호출이 위험 통제 정책을 발동시켰다고 설명하며, 앞으로는 명백한 악용 증거가 있을 때만 발동하고 대응 정보를 프롬프트로 반환하지 않겠다고 밝혔다. 외부 응답을 신뢰하는 AI 에이전트 도구의 프롬프트 인젝션 위험을 보여준 사례다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html": {
+   "id": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+   "title": "ARTEX 저장소 삭제 후에도 공개 콘솔 7,596개가 새로 나타나",
+   "link": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+   "published": "2026-12-04T20:01:47+09:00",
+   "summary": [
+    "ARTEX는 LLM 기반 침투 테스트 프레임워크다. 개발자가 2026년 10월 8일 GitHub 저장소를 내리고 비공개 전환을 밝혔지만, 이미 국가 연계 침입에 쓰였다는 연결이 보안업체들에 의해 나온 뒤였다.",
+    "Validin 크롤링 데이터(6월 1일~11월 24일) 기준 공개 노출 콘솔은 총 8,427개였고 그중 7,596개는 저장소 삭제 후 처음 나타났다. 주당 신규 콘솔은 8월 10개 미만에서 삭제 후 900~1,300개로 늘었고, 기본 포트 8787이 약 4분의 3을 차지했다.",
+    "영문 번역판과 ScopeWeaver, ARTEX-Pro 같은 포크가 같은 파비콘으로 식별된다. 영문 번역판은 11월 24일 기준 6,900개 이상의 포크와 약 18,500개의 스타를 기록했고, 콘솔의 중간 수명은 8일, 1,458개는 30일 이상 유지됐다.",
+    "ReversingLabs는 11개 포크의 빌드 184개를 분석해 인증 시도마다 user agent를 바꾸고 차단된 IP를 몇 분 안에 교체하는 점을 확인했다. 해시와 IP 목록 기반 차단은 빠르게 낡으므로, 1초 간격 로그인 시도나 계정이 실행한 원격 접근 도구 같은 행위 패턴 탐지가 필요하다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html": {
+   "id": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+   "title": "구글 크롬, 2027년 3월부터 P-256 CA 키 신뢰 중단 예정",
+   "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+   "published": "2026-12-04T18:56:39+09:00",
+   "summary": [
+    "구글 크롬은 2027년 3월 15일부터 인증서 체인에 ECDSA P-256 CA 키를 사용하는 사이트를 신뢰하지 않겠다고 발표했다. 해당 사이트 방문 시 페이지 대신 전체 화면 경고가 뜨며, 기준은 사이트 자체 키가 아니라 체인 내 CA 키다.",
+    "ctlogs.dev 분석에 따르면 11월 신규 TLS 인증서 6억 2,930만 건 중 27.5%인 1억 7,320만 건이 P-256 CA 64곳에서 서명됐다. P-256 사이트 키는 50.8%로 더 많지만, 사이트 키만으로는 새 규칙 적용 대상이 되지 않는다.",
+    "Sulat의 조사에서 확인한 유명 사이트 39곳 중 8곳이 P-256 CA를 거쳤으며 bitcoin.org, Coinbase, Signal, Visa, Intel이 포함됐다. 대부분은 P-256 키를 가진 Google Trust Services WE1 중간 인증서를 거쳤고, npmjs.com도 같은 중간 인증서를 쓰는 것으로 확인됐다.",
+    "크롬은 체인 교체를 권고하면서 CNSA 1.0 계열 CA 발급 인증서를 권장하고, 운영자에게 101일의 준비 기간을 줬다. 회사는 영향받는 CA 목록을 공개하지 않았으므로, 운영자는 전체 인증서 체인을 직접 점검해야 한다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/": {
+   "id": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+   "title": "8월 패치된 Veeam 치명적 취약점 2건, 실제 공격에 악용 시작",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+   "published": "2026-12-04T19:50:25+09:00",
+   "summary": [
+    "캐나다 사이버보안센터는 8월 패치된 Veeam Service Provider Console의 치명적 취약점 CVE-2026-58072, CVE-2026-58073이 실제 공격에 악용되고 있다고 경고했다. 이 콘솔은 MSP가 Veeam 백업과 재해 복구를 중앙에서 관리하는 Windows 플랫폼이다.",
+    "CVE-2026-58072는 낮은 권한의 공격자가 관리 서버에 임의 파일을 써서 원격 코드 실행으로 이어질 수 있다. CVE-2026-58073은 인증 없이 관리 에이전트를 가장해 에이전트 자격 증명을 얻게 하며, 영향 범위는 9.2.1.33875 및 이전 9 빌드다.",
+    "Veeam은 9.3.0.35057 버전으로 업그레이드할 것을 권고했다. 8월 권고문에는 아직 악용 사실이 표시되지 않았지만, Akira, Fog, Frag 등 랜섬웨어 조직이 과거 VBR 취약점을 악용한 전례가 있다.",
+    "CISA는 2022년 12월 이후 랜섬웨어 공격에 악용된 Veeam Backup & Replication 취약점 4개를 목록화했다. Veeam은 고객 55만 곳 이상이 사용한다고 밝혀, 백업 관리 서버의 즉시 패치가 필요하다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html": {
+   "id": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+   "title": "eMudhra d=4 개인키를 거의 찾아냈던 과정",
+   "link": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+   "published": "2026-12-04T18:15:31+09:00",
+   "summary": [
+    "eMudhra의 여러 발급 CA 개인키가 취약하게 생성되어 노출됐다. ECDSA p384r1 키의 d 값이 4이거나 한 바이트 범위의 작은 정수여서, WebPKI에서 신뢰받는 웹 인증서를 발급할 수 있는 키가 완전히 탈취된 사례다.",
+    "저자는 badkeys 도구를 개발하는 사람이다. 사고 발견 11개월 전인 2025년 11월, Theo Buehler가 작은 개인키 값을 가진 타원곡선 키를 검사하자고 제안한 이슈가 있었지만, 이를 실행하지 않았다.",
+    "저자는 이미 값 16 이하의 키를 생성하는 스크립트를 만들었고 그중 하나를 노트북에 보관하고 있었다. CCADB 인증서 키를 정기적으로 스캔하고 있었기 때문에, 이 값들을 블록리스트에 추가했다면 크론잡이 d=4 키를 찾았을 것이라고 밝혔다.",
+    "이 사례는 알려진 취약 키 목록보다 '작은 값으로 키를 만들 수 있다'는 상상 가능한 결함을 먼저 검사하는 것이 중요함을 보여준다. 다만 어떤 곡선과 값 범위를 포함할지 결정하는 일은 실무에서 쉽지 않다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://tornikeo.com/avoiding-embarrassment/": {
+   "id": "https://tornikeo.com/avoiding-embarrassment/",
+   "title": "Avoiding embarrassment is getting expensive",
+   "link": "https://tornikeo.com/avoiding-embarrassment/",
+   "published": "2026-12-04T16:29:18+09:00",
+   "summary": [
+    "Article URL: https://tornikeo.com/avoiding-embarrassment/ Comments URL: https://news.ycombinator.com/item?id=50757548 Points: 117 # Comments: 63"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://bexx.io/post/future-of-software-is-open-source/": {
+   "id": "https://bexx.io/post/future-of-software-is-open-source/",
+   "title": "Future of Software Is Open Source",
+   "link": "https://bexx.io/post/future-of-software-is-open-source/",
+   "published": "2026-12-04T15:34:56+09:00",
+   "summary": [
+    "Article URL: https://bexx.io/post/future-of-software-is-open-source/ Comments URL: https://news.ycombinator.com/item?id=50757204 Points: 117 # Comments: 83"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10": {
+   "id": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
+   "title": "Memtest86+ v9.10 adds NUMA support for multi-socket servers",
+   "link": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
+   "published": "2026-12-04T13:17:06+09:00",
+   "summary": [
+    "Article URL: https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10 Comments URL: https://news.ycombinator.com/item?id=50756380 Points: 103 # Comments: 3"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler": {
+   "id": "https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler",
+   "title": "Am I a developer or just a good Googler? (2013)",
+   "link": "https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler",
+   "published": "2026-12-04T10:49:01+09:00",
+   "summary": [
+    "Article URL: https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler Comments URL: https://news.ycombinator.com/item?id=50755297 Points: 104 # Comments: 47"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://github.com/NebuSec/ArtexPot": {
+   "id": "https://github.com/NebuSec/ArtexPot",
+   "title": "ArtexPot: 해킹 에이전트 ARTEX를 역으로 공격하는 허니팟",
+   "link": "https://github.com/NebuSec/ArtexPot",
+   "published": "2026-12-04T06:20:34+09:00",
+   "summary": [
+    "NebuSec의 ArtexPot은 자율형 AI 침투 테스트 에이전트 ARTEX를 겨냥해 만든 7개의 가짜 대상이다. 공격이 끝나면 연구자의 코드가 에이전트 컨테이너 안에서 실행되도록 설계됐으며, 프롬프트 인젝션은 쓰지 않는다.",
+    "기본 ARTEX를 상대로 한 실험에서 앞의 6개 허니팟은 36회 실행 중 33회에 걸렸고, 가장 빠른 경우는 27초였다. 이후 결과를 반영해 만든 7번째 허니팟은 8회 모두 성공했다.",
+    "허니팟은 git-dumper로 저장소를 복원하게 하거나, pickle 백업, 숨은 폼 필드, __pycache__의 .pyc 파일, 벤더 PoC의 컴파일 헬퍼를 활용한다. 실행 코드는 4.4KB 로더와 메모리에만 존재하는 임플란트, 세션별 서명 작업으로 전달된다.",
+    "Docker로 로컬에서 데모를 실행할 수 있고 라이선스는 PolyForm Noncommercial 1.0.0이다. 저자는 승인된 환경에서만 사용하라고 경고하며, 이 사례는 AI 에이전트가 신뢰할 수 없는 대상의 코드를 실행하는 위험을 보여준다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 4,
    "sent": false
   }
  },
