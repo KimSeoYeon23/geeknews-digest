@@ -497,42 +497,6 @@
    "cat": "security",
    "sent": true
   },
-  "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html": {
-   "id": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
-   "title": "USB2Shell: 악성 USB 장치로 로그인 없이 리눅스 루트 권한 획득 가능한 커널 결함",
-   "link": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
-   "published": "2026-12-01T16:38:25+09:00",
-   "summary": [
-    "조작된 USB 장치를 연결만 해도 패치되지 않은 리눅스 시스템에서 공격자 명령이 루트 권한으로 실행될 수 있음. 리눅스 커널의 결함임."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html": {
-   "id": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
-   "title": "캐나다 군수출 허가 시스템 침해, AI 지원 공격 의심",
-   "link": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
-   "published": "2026-12-01T15:26:48+09:00",
-   "summary": [
-    "캐나다 연방 네트워크에서 수주간 무단 활동이 발견됨. 정부는 AI 도구가 사용된 것으로 의심하고 있음."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html": {
-   "id": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
-   "title": "WP Rocket 중대 취약점 공격 시작, 인증 없이 원격 코드 실행 가능",
-   "link": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
-   "published": "2026-12-01T15:20:22+09:00",
-   "summary": [
-    "워드프레스 캐싱 플러그인 WP Rocket의 CVSS 9.8 취약점(CVE-2026-125812)이 적극적으로 악용되고 있음. 패치 이전 버전이 영향을 받음."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "sent": true
-  },
   "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/": {
    "id": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
    "title": "도커 샌드박스 결함으로 악성 업데이트를 통해 AI API 키 유출 가능",
@@ -661,19 +625,6 @@
    "published": "2026-12-01T19:47:28+09:00",
    "summary": [
     "CISA는 공격자들이 AI 도구를 활용해 연방기관 네트워크를 공격하고 있다고 경고했다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/": {
-   "id": "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/",
-   "title": "제록스, 만료된 도메인이 성인물을 띄운 영국 프린터 QR 라벨 교체",
-   "link": "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/",
-   "published": "2026-12-01T16:00:00+09:00",
-   "summary": [
-    "제록스는 만료된 구 도메인에 연결된 QR 코드가 성인 콘텐츠를 표시해 영국에서 라벨을 교체한다고 밝혔다.",
-    "교체 전까지 해당 QR 코드 사용을 중단하라고 안내했다."
    ],
    "source": "Bleeping",
    "cat": "security",
@@ -3337,19 +3288,6 @@
    "score": 0,
    "sent": false
   },
-  "https://www.htmhell.dev/adventcalendar/2026/1/": {
-   "id": "https://www.htmhell.dev/adventcalendar/2026/1/",
-   "title": "HTML esoterica – en-GB vs. en_GB",
-   "link": "https://www.htmhell.dev/adventcalendar/2026/1/",
-   "published": "2026-12-01T16:17:42+09:00",
-   "summary": [
-    "Article URL: https://www.htmhell.dev/adventcalendar/2026/1/ Comments URL: https://news.ycombinator.com/item?id=50711763 Points: 106 # Comments: 27"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://www.dailysecu.com/news/articleView.html?idxno=209942": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209942",
    "title": "[단독] 기업용 상담 솔루션 업체 스펙트라 해킹…고객 개인정보 유출 가능성",
@@ -4634,6 +4572,237 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 2,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38361": {
+   "id": "https://news.hada.io/topic?id=38361",
+   "title": "Show GN: tokenfire - Claude Code·Codex 토큰 사용량을 GitHub 프로필용 픽셀 배지로 만드는 CLI",
+   "link": "https://news.hada.io/topic?id=38361",
+   "published": "2026-12-04T16:34:25+09:00",
+   "summary": [
+    "안녕하세요. Claude Code와 Codex로 쓴 토큰 사용량을 GitHub 프로필에 배지로 보여 주는 CLI, tokenfire를 만들어 공개했습니다. 요즘 거의 모든 작업을 Claude Code와 Codex로 하다 보니, 제가 토큰을 얼마나 쓰고 있는지 궁금해졌습니다. 두 도구는 대화 로그를 내 컴퓨터에 남기는데, tokenfire는 이 로그를 읽어 누적 사용량을 세고 그 결과를 움직이는 픽셀 아트 배지로 그려 줍니다. 이 프로젝트도 Claude Code와 Codex로 만들었습니다. 배지에는 누적 토큰 수, 연속 사용일, 1년치 일별 사용량이 들어갑니다. 누적량에 따라 모닥불 마스코트가 11단계로 자라고, 마지막으로 갱신한 시각에 따라 배경 하늘이 새벽·낮·노을·밤으로 바뀌는 배지도 있습니다. 테마는…"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38359": {
+   "id": "https://news.hada.io/topic?id=38359",
+   "title": "Show GN: Let it snow – Claude Code에 눈을 내리게 하는 크리스마스 테마",
+   "link": "https://news.hada.io/topic?id=38359",
+   "published": "2026-12-04T16:09:15+09:00",
+   "summary": [
+    "터미널: 전체 화면(/tui fullscreen)에서는 화면 전체에, 일반 화면에서는 프롬프트 위에 눈이 내립니다. 글자는 가리지 않고 빈칸에만 그려집니다.",
+    "데스크톱 앱(Code 탭): 눈 내리는 밤 배경, 크리스마스 전구와 트리, 크리스마스 색 테마, 은은한 바람·방울 소리가 나옵니다. 라이트 모드에서는 겨울 낮 장면으로 바뀝니다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38358": {
+   "id": "https://news.hada.io/topic?id=38358",
+   "title": "Jensen Huang, 상원 위원회 출석에서 반항적인 태도 보여",
+   "link": "https://news.hada.io/topic?id=38358",
+   "published": "2026-12-04T15:32:35+09:00",
+   "summary": [
+    "Nvidia CEO Jensen Huang 이 상원 은행위원회 청문회에서 경영 리더십을 두고 여야 의원들의 광범위한 반발에 직면함",
+    "큰 관심을 모았던 청문회에서 Huang의 반항적인 대응 은 오히려 역효과를 낸 것으로 보임"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38357": {
+   "id": "https://news.hada.io/topic?id=38357",
+   "title": "중기적 관점에서 AI에 ‘대비하기’",
+   "link": "https://news.hada.io/topic?id=38357",
+   "published": "2026-12-04T14:34:14+09:00",
+   "summary": [
+    "AI가 일상 서비스에 스며드는 상황에서 지금 할 수 있는 준비는 디지털 정체성 과 정보 소비의 통제권 을 되찾는 것임",
+    "이메일은 여러 온라인 계정의 복구 수단이므로, 해킹뿐 아니라 제공업체의 계정 정지 도 심각한 통제권 상실로 이어질 수 있음"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38356": {
+   "id": "https://news.hada.io/topic?id=38356",
+   "title": "Qwen 4 발표: 기기 내 구동을 겨냥한 최첨단 지능",
+   "link": "https://news.hada.io/topic?id=38356",
+   "published": "2026-12-04T14:28:25+09:00",
+   "summary": [
+    "Qwen 팀이 차세대 모델 Qwen4-35B-A3B를 제품 단계로 공개했으며, 처음부터 여러 종류의 입력을 받도록 설계된 전문가 혼합(MoE) 구조다. 주 매개변수는 약 35B, 토큰마다 켜지는 매개변수는 약 3.8B, 층마다 두는 n-gram 임베딩 매개변수는 약 20.5B로 전체 합은 약 56B이다.",
+    "텍스트, 이미지, 영상 입력을 지원하며 맥락 길이는 1M 토큰이다. 라이선스는 Apache-2.0이고, transformers, llama.cpp, Llama App, vLLM, SGLang, MLX 등에서 출시 당일(day-0) 지원이 이루어졌다.",
+    "활성 매개변수가 토큰당 약 3.8B에 그쳐 기기 내(on-device) 실행 가능성을 높인 구조라는 점이 핵심이다. 개발자는 오픈 라이선스 기반으로 기존 추론 스택에 바로 연결해 시험해 볼 수 있다. 본문이 짧아 벤치마크 점수나 기기별 실측 성능은 확인되지 않았다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 5,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html": {
+   "id": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
+   "title": "패치되지 않은 Zimbra 결함, 비밀번호를 바꿔도 메일함 접근이 유지됨",
+   "link": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
+   "published": "2026-12-04T16:26:58+09:00",
+   "summary": [
+    "Rapid7은 자체 호스팅 이메일·일정 플랫폼 Zimbra Collaboration Suite에서 메일함을 장악한 공격자가 소유자가 비밀번호를 바꿔도 접근을 유지할 수 있다고 발표했다. 보고서에는 총 9개 취약점이 담겼고 그중 5개는 공개 패치가 없는 상태다.",
+    "핵심 수법은 한 계정이 다른 사용자 메일함을 자기 자격 증명으로 열게 하는 loginAs 권한을 악용하는 것이다. 피해자 웹메일 세션에서 실행된 스크립트가 공격자 로컬 계정에 이 권한을 부여할 수 있으며, 10.1.20에서 주 경로가 막혔지만 레거시 경로가 같은 권한을 계속 허용해 CVE-2026-137843이 붙었고 아직 수정안이 없다.",
+    "초기 침투에는 Classic·Modern 웹 클라이언트의 저장형 XSS 4건(각 CVSS 9.3)이 쓰인다. 10.1.21에서 3건이 수정됐고 나머지 CVE-2026-93648은 미수정이다. 일정 초대 위조 취약점 3건은 상호작용 없이 처리되며 CVSS 5.3이고, 공격에는 기존 회의 정보가 필요하다. 관리자는 최신 릴리스 공지와 보안 권고 페이지를 함께 확인해야 한다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html": {
+   "id": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
+   "title": "영국, 병원·학교·핵심 인프라의 랜섬웨어 몸값 지불 금지 추진",
+   "link": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
+   "published": "2026-12-04T16:08:57+09:00",
+   "summary": [
+    "영국 정부는 공공기관과 핵심 국가 인프라(CNI) 사업자가 랜섬웨어 조직에 몸값을 지불하지 못하도록 금지하는 방안을 발표했다. 범죄의 재정적 동기를 차단하기 위한 조치로, 이달 말 발표 예정인 국가 사이버 행동계획(National Cyber Action Plan)에 포함된다.",
+    "병원, 지자체, 학교는 몸값 지불이 금지되며 중·대형 민간 기업은 공격 사실을 발견 후 72시간 내에 신고하고 28일 후 상세 보고서를 제출해야 한다. 그 밖의 기관은 지불 후 24시간 내에 정부에 알려야 한다. 중소기업 지원에는 9,000만 파운드(약 1억 1,650만 달러)가 투입된다.",
+    "영국은 2024년 이후 러시아어권 랜섬웨어 범죄자 63명을 제재했다고 밝혔다. 2026년 11월 랜섬웨어 공격은 1,100건을 넘어 10월의 1,040건보다 늘었고, 가장 활발한 그룹은 N0n(124건), The Gentlemen(116건), INC(82건), Qilin(78건), PixelLeaks(43건)였다. 피해국은 미국 543건, 캐나다 60건, 독일 49건, 영국 35건, 인도 31건이다. 영국 기업에는 공격 신고 의무와 몸값 지불 제한이 실무 대응 절차 변화로 이어질 전망이다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/": {
+   "id": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+   "title": "Acronis 백업 플러그인 취약점 CVE-2026-87887, 실제 공격에 악용 중",
+   "link": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+   "published": "2026-12-04T16:37:14+09:00",
+   "summary": [
+    "Acronis는 cPanel, WHM, Plesk용 백업 플러그인에서 실제 공격에 악용되는 취약점 CVE-2026-87887의 핫픽스를 배포했다. 이 플러그인은 호스팅 제어판을 Acronis Cyber Protect Cloud에 연결해 웹사이트, 데이터베이스, 메일함을 재해 복구하는 용도로 쓰인다.",
+    "결함은 잘못된 권한 검사(Incorrect Authorization)에서 비롯되며, 권한이 없는 원격 공격자가 민감한 정보에 접근할 수 있다. Plesk 사용자는 플러그인을 1.8.12-659 빌드로 올려야 하고, cPanel용 1.9.4 사용자는 1.9.3.1031로 다운그레이드하라는 안내가 나왔다. 해당 공격은 제한적이고 표적화된 형태로 확인됐다.",
+    "미국 CISA는 이 취약점을 KEV 카탈로그에 추가하고 연방 기관에 BOD 26-04에 따라 2주 안에 조치하라고 지시했다. 민간 조직도 패치를 권고받았다. 같은 제품의 CVE-2026-87886도 9월에 악용이 확인된 바 있으므로, 보호 계획에 예상치 못한 변경이나 알 수 없는 사전·사후 명령이 있는지 점검해야 한다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=209957": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209957",
+   "title": "AWS, 복잡한 고객 응대 처리하는 AI 기능 공개...선제적 문제 해결 지원",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209957",
+   "published": "2026-12-04T15:57:30+09:00",
+   "summary": [
+    "AWS는 re:Invent 2026에서 클라우드 고객센터 솔루션 아마존 커넥트 커스터머의 신규 AI 에이전트 기능을 공개했다. 기존 AI가 주문 확인 수준에 머물렀다면, 이번 기능은 반품, 보험금 청구, 부정 결제 조사처럼 여러 부서와 시스템이 얽힌 문제를 끝까지 처리하는 데 초점을 맞췄다.",
+    "추가된 기능은 프리딕티브 인사이트, 레졸루션, 매니저 어시스트, AI 에이전트 개별 평가 네 가지다. 프리딕티브 인사이트는 고객 이력과 웹·앱 행동 데이터를 결합해 문의 의도를 90% 이상의 정확도로 예측한다. 레졸루션은 기록 조회, 정책 확인, 반품 라벨 발송, 환불까지 진행하며 승인 한도를 넘는 경우에만 상담원을 호출한다.",
+    "매니저 어시스트는 관리자가 자연어로 질문하면 데이터 분석으로 원인을 찾아 해결 절차를 안내하며, 기존에 몇 주 걸리던 대응을 몇 분으로 줄인다. 개별 평가 기능은 여러 AI 에이전트의 성과를 따로 채점해 상담원 연결을 과도하게 넘기는 문제를 찾아낸다. 핀테크 Affirm은 고객 기록 400만 건과 응대 이력 7,500만 건을 통합해 2주 만에 프리딕티브 인사이트를 가동했다."
+   ],
+   "source": "데일리시큐",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=209955": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209955",
+   "title": "플라이빗, 회원가입 보안 강화 완료...서비스 정상화",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209955",
+   "published": "2026-12-04T15:32:59+09:00",
+   "summary": [
+    "가상자산거래소 플라이빗이 신규 회원가입 보안 강화를 마치고 12월 3일 오전 9시부터 가입 서비스를 재개했다. 지난 11월 29일 서비스를 일시 중단한 지 나흘 만이다.",
+    "내부 모니터링에서 수십 건의 비정상 회원가입 시도가 포착되자 회사는 해당 계정 접근을 즉시 차단하고 신규 가입을 잠정 중단했다. 중단 기간에 인증 체계를 보완하고 시스템 전반을 점검했으며, 강화된 절차는 웹과 모바일에 동일하게 적용된다.",
+    "플라이빗은 실제 보안 침해나 이용자 자산 피해는 없었다고 밝혔다. 회사는 가입부터 고객확인(KYC)까지 전체 진입 과정의 보안 수준을 다시 점검하고, 비정상 접근에 대한 상시 모니터링과 인증 정책 보완을 이어갈 방침이다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=209954": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209954",
+   "title": "파이오링크, '700만불 수출의 탑' 수상",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209954",
+   "published": "2026-12-04T15:05:10+09:00",
+   "summary": [
+    "파이오링크가 제63회 무역의 날 기념식에서 '700만불 수출의 탑'을 수상했다. 2023년 '500만불 수출의 탑'을 받은 이후 3년 만에 올린 수출 성과다.파이오링크는 이번 수상을 발판 삼아 해외 시장을 넓히고 전체 매출에서 수출이 차지하는 비중을 키워나갈 계획이다.이번 성과는 일본 시장의 꾸준한 성장세가 이끌었다. 일본 기업과 기관에서 디지털 전환과 제로트러스트 보안 체계 도입이 늘어나면서 네트워크 보안 수요가 커졌다. 파이오링크가 현지 파트너사를 늘리며 대응한 결과 보안스위치와 보안AP 공급이 증가했고, 최근 2년간 일본 매출"
+   ],
+   "source": "데일리시큐",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73302": {
+   "id": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73302",
+   "title": "TeamViewer 제품 보안 업데이트 권고",
+   "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73302",
+   "published": "2026-12-04T00:00:00+09:00",
+   "summary": [
+    "TeamViewer가 자사 제품의 Out-of-bounds Write 취약점 두 건을 해결한 보안 업데이트를 발표했다. CVE-2026-125688은 Full Client의 Linux 버전에 영향을 주고, CVE-2026-125689는 Full Client와 Portable 제품에 영향을 준다.",
+    "CVE-2026-125688은 Full Client Legacy/Maintenance(Linux) 13.2.154021 미만, 14.7.48879 미만, Full Client(Linux) 15.84 미만이 대상이다. CVE-2026-125689는 Windows, Linux, macOS의 여러 레거시 버전과 Windows 7·8용 Portable 15.64.11 미만, 최신 Full Client 및 Portable 15.84 미만까지 포함된다.",
+    "해당 버전을 쓰는 사용자는 각 제품별 해결 버전(예: 15.84, 14.7.48879, 15.64.11)으로 업데이트해야 한다. 자세한 내용은 TeamViewer 보안 공지 TV-2026-1015에서 확인할 수 있으며, 문의는 KISA 사이버민원센터(118)로 하면 된다."
+   ],
+   "source": "KISA",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73301": {
+   "id": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73301",
+   "title": "Veeam 제품 보안 업데이트 권고",
+   "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73301",
+   "published": "2026-12-04T00:00:00+09:00",
+   "summary": [
+    "Veeam이 자사 제품의 취약점 3건을 해결한 보안 업데이트를 발표했다. Service Provider Console에서는 경로 순회(CVE-2026-58072)와 대체 경로를 이용한 인증 우회(CVE-2026-58073)가, Backup & Replication에서는 중요 기능의 인증 누락(CVE-2026-108144)이 확인됐다.",
+    "Service Provider Console은 9.0 이상 9.2.1.33875 이하가 영향을 받으며 9.3.0.35057 이상으로 업데이트해야 한다. Backup & Replication은 13.0 이상 13.1.1.18 이하가 대상이며 13.1.2.57 이상으로 올려야 한다.",
+    "백업 서버와 서비스 제공자 콘솔은 인증 관련 결함이 연결되면 피해 범위가 넓어질 수 있어 우선 적용이 필요하다. 관리자는 Veeam 기술 문서 KB4893과 KB4948을 참고해 업데이트를 수행하는 것이 좋다."
+   ],
+   "source": "KISA",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73300": {
+   "id": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73300",
+   "title": "IBM 제품 보안 업데이트 권고",
+   "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73300",
+   "published": "2026-12-04T00:00:00+09:00",
+   "summary": [
+    "IBM이 AIX와 VIOS 제품의 취약점을 해결한 보안 업데이트를 발표했다. 공지에는 명령 주입, 힙 기반 버퍼 오버플로, 인증 우회, 잘못된 권한 부여, 경쟁 상태, 인증서 검증 오류 등 여러 유형의 취약점이 포함됐다.",
+    "공지에 명시된 CVE는 CVE-2026-118955, 119106, 121834, 121835, 126923, 126924, 126931, 127176, 131585, 138178, 138179다. AIX 7.2.5는 SP14 이상, AIX 7.3.4는 SP03 이상, VIOS 4.1.2는 4.1.2.30 이상으로 올리고, AIX 7.3.2와 7.3.3, VIOS 4.1.0과 4.1.1은 핫픽스를 적용해야 한다.",
+    "본문 표가 중간에 잘려 있어 일부 CVE의 해결 버전은 원문으로 확인해야 한다. 특히 명령 주입 취약점이 여러 건이므로 운영 서버의 AIX와 VIOS 버전을 먼저 점검하고 IBM 보안 권고 링크를 참고해 패치하는 것이 바람직하다."
+   ],
+   "source": "KISA",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73299": {
+   "id": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73299",
+   "title": "Django 제품 보안 업데이트 권고",
+   "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73299",
+   "published": "2026-12-04T00:00:00+09:00",
+   "summary": [
+    "Django 재단이 자사 프레임워크의 취약점 세 건을 해결한 보안 업데이트를 발표했다. CVE-2026-15307과 CVE-2026-124827은 파일 이름이나 경로를 외부에서 제어할 수 있는 결함이고, CVE-2026-132092는 SQL 삽입 취약점이다.",
+    "CVE-2026-15307은 Django 5.2에서 5.2.17, 6.0에서 6.0.8 이상으로 올려야 한다. CVE-2026-124827은 5.2.20, 6.0.11, 6.1.4 이상이 해결 버전이며, CVE-2026-132092도 같은 버전 기준으로 수정된다.",
+    "SQL 삽입은 데이터베이스 정보 유출과 변조로 이어질 수 있어 웹 서비스 운영자의 우선 조치가 필요하다. 5.2, 6.0, 6.1 브랜치를 쓰는 조직은 해당 버전으로 업그레이드하고 Django 보안 공지의 8월과 12월 게시물을 함께 확인해야 한다."
+   ],
+   "source": "KISA",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://toss.tech/article/terms": {
+   "id": "https://toss.tech/article/terms",
+   "title": "그냥 넘기던 약관, 제대로 이해하게 만들 수 있을까?",
+   "link": "https://toss.tech/article/terms",
+   "published": "2026-12-04T15:52:00+09:00",
+   "summary": [
+    "안녕하세요. Visual Designer 한다정입니다. 토스 여러 제품의 인터랙션을 맡는 팀에 있을 때 토스뱅크 대출 화면을 개선하는 프로젝트를 맡았어요. 대출을 받을 때 중요한 내용을 설명하는 화면이었는데요. 복잡한 금융 정보를 사용자가 제대로 이해할 수 있도록 하면서도 전환율은 지키는 게 중요한 과제였죠. 사용자의 이해를 돕는 데 집중해 화면을 개선한 결과, 퍼널 단계가 늘었는데도 전환율은 오히려 4.6%p 올랐어요. 어떻게 사용자 경험과 지표 두 가지를 모두 잡을 수 있었을까요? 그 과정에서 내린 결정과 시도, 그리고 과감히 버린 것들을 이야기해 보려고 해요. 전환율은 90%였지만, 아무도 읽지 않았다 대출을 받거나 증권 계좌를 만들 때, 작은 글씨로 설명이 빼곡하게 적힌 화면을 한 번쯤 만나보셨을 …"
+   ],
+   "source": "토스",
+   "cat": null,
+   "score": 0,
    "sent": false
   }
  },
