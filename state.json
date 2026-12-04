@@ -78,101 +78,6 @@
    "cat": "ai",
    "sent": true
   },
-  "https://news.hada.io/topic?id=38168": {
-   "id": "https://news.hada.io/topic?id=38168",
-   "title": "DevRel은 마케팅보다 저널리즘에 가깝다, 채용도 그에 맞춰야 한다",
-   "link": "https://news.hada.io/topic?id=38168",
-   "published": "2026-12-01T11:00:02+09:00",
-   "summary": [
-    "DevRel(Developer Relations)은 개발자가 제품을 쓰면서 어디서 막히는지 직접 확인하고, 외부 개발자의 피드백을 제품팀과 엔지니어링팀에 전달해 개선으로 이어지게 하는 역할임",
-    "마케팅의 하위 조직이 아닌 협력 파트너여야 하며, Developer Advocate는 제품을 평가하고 개선을 촉발하는 역할을 맡아야 함"
-   ],
-   "cat": null,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38167": {
-   "id": "https://news.hada.io/topic?id=38167",
-   "title": "Show GN: 비밀 산타 - 이모지 3개와 힌트 한 줄로 남기는 익명 크리스마스 편지",
-   "link": "https://news.hada.io/topic?id=38167",
-   "published": "2026-12-01T10:24:04+09:00",
-   "summary": [
-    "스택: Vite, React, TypeScript, Tailwind CSS, Supabase, Cloudflare Pages"
-   ],
-   "cat": null,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38166": {
-   "id": "https://news.hada.io/topic?id=38166",
-   "title": "사려 깊은 사람들이 빠지는 커리어의 함정 10가지",
-   "link": "https://news.hada.io/topic?id=38166",
-   "published": "2026-12-01T10:10:02+09:00",
-   "summary": [
-    "호기심, 공감, 도움을 주려는 마음 같은 강점도 조직 안에서는 커리어의 함정으로 이어질 수 있으며, 강점이 약점으로 바뀌는 순간은 그때그때 알아차리기 어려움",
-    "아무도 맡지 않는 문제를 돕다 보면 정작 자신이 무슨 일을 하는지 설명하기 어려워질 수 있음. 동료들의 우려를 대신 꺼냈다가, 당사자들이 물러서면서 혼자 그 문제를 떠안을 수도 있음"
-   ],
-   "cat": null,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38165": {
-   "id": "https://news.hada.io/topic?id=38165",
-   "title": "실제로 학습에 도움이 되는 노트 필기법",
-   "link": "https://news.hada.io/topic?id=38165",
-   "published": "2026-12-01T10:00:03+09:00",
-   "summary": [
-    "나중에 참고할 기록이 필요하다면 빠짐없이 적는 게 좋음. 내용을 이해하고 기억하려면 핵심을 골라 자기 말로 정리하고, 이미 아는 내용과 연결하는 과정이 도움이 됨",
-    "종이 필기는 타이핑보다 느리기 때문에 중요한 정보를 먼저 골라야 하며, 이 과정이 학습을 지원함. 디지털 기기를 쓰더라도 그대로 옮겨 적기보다 핵심을 선별하고 재구성해야 함"
-   ],
-   "cat": null,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38164": {
-   "id": "https://news.hada.io/topic?id=38164",
-   "title": "Windows는 지금까지 삭제한 모든 사진의 썸네일을 보관함",
-   "link": "https://news.hada.io/topic?id=38164",
-   "published": "2026-12-01T09:50:02+09:00",
-   "summary": [
-    "윈도우의 파일 탐색기가 미리보기를 만든 사진은 원본을 삭제한 뒤에도 썸네일이 캐시에 남을 수 있음",
-    "디지털 포렌식에서는 썸네일 캐시를 단서로 활용할 수 있음. Windows에는 앱 실행 기록, USB 저장장치 연결 이력, 최근에 연 파일도 각각 남을 수 있음"
-   ],
-   "cat": "security",
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38163": {
-   "id": "https://news.hada.io/topic?id=38163",
-   "title": "Show GN: 고팡 HWP→HWPX - 공공문서 1,061건을 한글 저장본과 같게 바꾸는 웹 변환기",
-   "link": "https://news.hada.io/topic?id=38163",
-   "published": "2026-12-01T09:48:31+09:00",
-   "summary": [
-    "11월 초 정부 문서의 HWPX 전환이 화제가 되면서, 예전 HWP를 HWPX로 바꾸는 도구가 부족하다는 이야기가 나왔습니다.",
-    "한컴이 내놓은 변환기는 한글이 깔린 윈도 PC가 있어야 합니다. 웹 변환 사이트들은 문서를 서버로 올립니다. 공문서를 올리기는 꺼려졌습니다."
-   ],
-   "cat": null,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38162": {
-   "id": "https://news.hada.io/topic?id=38162",
-   "title": "에이전트 하네스 비쥬얼 가이드",
-   "link": "https://news.hada.io/topic?id=38162",
-   "published": "2026-12-01T09:38:33+09:00",
-   "summary": [
-    "에이전트 하네스는 모델이 요청한 도구를 실행하고, 그 결과를 모델에 돌려주며, 작업 기록을 저장하는 실행 환경임. 같은 모델도 하네스에 따라 쓸 수 있는 도구와 작업을 이어가는 방식이 달라짐",
-    "TinyAgent와 Pi는 공통 기반인 추론/행동/관찰 반복 구조를 보여주며, Pi는 여기에 대화 압축, 세션 분기, 정밀 편집, 실행 중 지시 변경을 더함"
-   ],
-   "cat": "ai",
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38161": {
-   "id": "https://news.hada.io/topic?id=38161",
-   "title": "미래에 대한 통제권은 인간에게 남아 있어야 한다",
-   "link": "https://news.hada.io/topic?id=38161",
-   "published": "2026-12-01T09:34:32+09:00",
-   "summary": [
-    "OpenAI는 인간의 역량과 통제권을 보장하기 위해 더 똑똑한 AI 개발을 계속하되, 초지능이 인간보다 얼마나 뛰어나질 수 있는지에는 한계를 두어야 한다고 밝힘",
-    "AI 개발사들이 경쟁을 이어가면서도 초지능 개발에 적용할 공통 안전 기준을 마련하자고 제안함. 안전 검증에 시간을 쓰는 기업이 경쟁에서 불리해지지 않도록 하려는 취지임"
-   ],
-   "cat": "ai",
-   "sent": true
-  },
   "https://news.hada.io/topic?id=38216": {
    "id": "https://news.hada.io/topic?id=38216",
    "title": "워런 버핏 별세",
@@ -4534,6 +4439,82 @@
    "cat": "ai",
    "score": 4,
    "sent": true
+  },
+  "https://news.hada.io/topic?id=38337": {
+   "id": "https://news.hada.io/topic?id=38337",
+   "title": "macOS 27.3의 새로운 ‘손쉬운 사용’ 권한 경고는 지나치게 과도함",
+   "link": "https://news.hada.io/topic?id=38337",
+   "published": "2026-12-04T09:32:43+09:00",
+   "summary": [
+    "macOS 27.3은 기존 '손쉬운 사용' 권한을 'System & App Protection Override'로 바꾸고, 권한을 부여하려면 9번의 클릭이 필요한 새 절차를 도입했다. 기존 방식보다 승인 과정이 크게 복잡해진 셈이다.",
+    "이 권한은 키보드와 마우스 제어, 다른 앱과의 상호작용 같은 시스템 통합 기능에 쓰인다. 그러나 화면 녹화나 보호된 파일 접근까지 직접 허용하는 전체 접근 권한은 아니다.",
+    "새 경고 문구는 권한의 실제 기능과 악용 시 가능성을 한데 섞어, 사용자가 앱에 모든 파일 접근을 허용하는 것처럼 느끼게 만든다는 지적이 나온다. 과도한 공포 유도로 정상 앱의 사용자 경험까지 해칠 수 있다.",
+    "개발자는 요청하는 권한 범위를 줄일 수 없고, 다른 앱과의 상호작용에 제약이 있는 App Store 샌드박스 앱은 이 방식의 영향을 더 크게 받을 수 있다. 자동화·접근성 도구를 만드는 개발자는 변경된 절차를 미리 점검해야 한다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38335": {
+   "id": "https://news.hada.io/topic?id=38335",
+   "title": "Declare - 사람과 AI 에이전트를 위한 선언형 UI 언어",
+   "link": "https://news.hada.io/topic?id=38335",
+   "published": "2026-12-04T09:30:02+09:00",
+   "summary": [
+    "화면 구조, 상태, 레이아웃, 애니메이션을 한 파일에 선언 하는 UI 전용 언어. 버튼을 눌렀을 때의 처리나 데이터 계산은 TypeScript로 작성",
+    "화면 요소가 어떤 값에 따라 바뀌는지 적어두면 런타임이 알아서 갱신 . 예를 들어 값 하나를 바꾸면 숫자, 막대 길이, 색상이 함께 바뀜"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38334": {
+   "id": "https://news.hada.io/topic?id=38334",
+   "title": "1.1.1.1은 회문이다",
+   "link": "https://news.hada.io/topic?id=38334",
+   "published": "2026-12-04T09:02:23+09:00",
+   "summary": [
+    "Rust 네트워크 라이브러리 nmrs 의 바이트 순서 버그로, COSMIC Settings에서 WireGuard 설정을 가져오면 터널 연결과 핸드셰이크는 성공하지만 DNS 조회가 실패 하는 문제가 발생함",
+    "NetworkManager가 요구하는 네트워크 바이트 순서와 u32::from(Ipv4Addr) 의 변환 방식이 달라, 리틀 엔디언 환경에서 10.2.0.1이 1.0.2.10으로 뒤집힘"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/": {
+   "id": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+   "title": "DoorDash, AI 기반 사이버 공격으로 인한 데이터 유출 공개",
+   "link": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+   "published": "2026-12-04T10:08:48+09:00",
+   "summary": [
+    "DoorDash는 위협 행위자가 자동화된 AI 도구를 사용해 회사 시스템에 침투하고 고객 정보를 탈취했다며 이용자에게 유출 사실을 알리고 있다. 회사는 11월에 비정상 활동을 발견했다고 밝혔다.",
+    "공격자는 2026년 10월 22일부터 11월 25일 사이 사용자 정보에 접근해 가져갔으며, 회사는 AI 도구로 시스템 취약점을 악용했다고 확인했다. 유출 정보는 이름, 이메일, 전화번호, 배송지, 드롭오프 위치 등 연락처가 대부분이다.",
+    "일부 배달원(Dasher)은 완료·배정된 배달 건수, 첫 배달 날짜, 추천 보너스 금액이 노출될 수 있다. 회사는 비밀번호, 은행 계좌 전체 정보, 결제카드 정보, 운전면허 등 신분증 번호는 접근되지 않았다고 밝혔다.",
+    "DoorDash는 공격자 신원과 동기, 영향받은 사용자 수, 취약점 기술 세부사항을 공개하지 않았다. 이용자는 표적 피싱이나 이상한 연락에 주의해야 하며, AI를 활용한 취약점 탐지와 조치를 확대하고 있다고 밝혔다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=209952": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209952",
+   "title": "웰컴페이먼츠 해킹, 카드번호 일부도 유출됐다…고객 35명 추가 통지",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209952",
+   "published": "2026-12-04T10:36:32+09:00",
+   "summary": [
+    "전자결제대행(PG) 업체 웰컴페이먼츠 해킹 사고에서 고객 개인정보와 결제 정보에 더해 일부 마스킹된 카드번호까지 유출된 것으로 확인됐다. 당초 공지에는 카드번호 유출이 없었으나 추가 조사에서 새로운 유출 항목이 드러났다.",
+    "회사는 12월 3일 4차 안내문을 통해 전체 피해자 1327명 중 35명의 카드번호 일부가 유출됐다고 밝혔고, 해당 고객에게는 문자로 따로 통지했다. 11월 4일부터 6일까지 가맹점 관리자 페이지에서 비정상 접근이 있었고, 11월 17일 유출을 확인했다.",
+    "유출 항목은 이름, 휴대전화번호, 이메일, 가맹점명, 주문번호, 거래식별번호(TID), 빌링키, 결제금액, 상품명, 거래일시, 취소사유 등이다. 빌링키는 카드번호 없이 자동결제를 처리하는 식별값이라 다른 인증정보와 결합하면 위험할 수 있다.",
+    "회사는 카드 비밀번호와 CVC는 저장되지 않아 유출되지 않았다고 설명했다. 그러나 구매내역과 연락처가 노출돼 보이스피싱이나 환불 사칭 사기에 악용될 수 있어 이용자 주의가 필요하며, 피해 규모와 금융당국 신고 경위 등 추가 공개가 요구된다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
+   "sent": false
   }
  },
  "last_sent": "2026-12-04"
