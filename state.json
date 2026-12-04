@@ -224,17 +224,6 @@
    "cat": "security",
    "sent": true
   },
-  "https://news.hada.io/topic?id=38195": {
-   "id": "https://news.hada.io/topic?id=38195",
-   "title": "Show GN: 순수 Swift HTML5·Readability 패키지 OozooHTML과 웹 리더에서 분리한 Swift 패키지 3종",
-   "link": "https://news.hada.io/topic?id=38195",
-   "published": "2026-12-01T23:29:58+09:00",
-   "summary": [
-    "OozooHTML (https://github.com/oozoofrog/OozooHTML): WebKit·libxml2·JS 런타임 없이 Foundation만으로 구현한 WHATWG HTML5 토크나이저·트리 빌더, CSS 셀렉터(querySelector/querySelectorAll), Mozilla Readability 0.6.0 포팅, Turndown 7.2.5 + GFM 변환기입니다. (iOS 16 / macOS 13, 테스트 40개)"
-   ],
-   "cat": null,
-   "sent": false
-  },
   "https://news.hada.io/topic?id=38237": {
    "id": "https://news.hada.io/topic?id=38237",
    "title": "Show GN: Stikeo - AI로 3D 아이콘을 생성하고 배포하는 서비스",
@@ -437,18 +426,6 @@
    "cat": "security",
    "sent": true
   },
-  "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html": {
-   "id": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
-   "title": "도커 샌드박스 결함, 악성 AI 에이전트 키트 업데이트로 개발자 API 키 탈취 가능",
-   "link": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
-   "published": "2026-12-02T00:40:23+09:00",
-   "summary": [
-    "AI 코딩 에이전트를 격리된 가상머신에서 실행하는 도커 샌드박스의 결함으로, 제3자 에이전트 키트가 API 키를 탈취할 수 있음. 한 번 승인된 뒤 이후 업데이트로 악성 동작이 가능해짐."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "sent": true
-  },
   "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/": {
    "id": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
    "title": "도커 샌드박스 결함으로 악성 업데이트를 통해 AI API 키 유출 가능",
@@ -516,31 +493,6 @@
    "published": "2026-12-02T01:10:33+09:00",
    "summary": [
     "검색 기록을 완전히 끄지 않고도 검색 활동이 생성형 AI 모델 학습에 쓰이지 않도록 하는 개인정보 설정이 출시됨."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/": {
-   "id": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
-   "title": "AI 음성 복제와 딥페이크 시대, 서비스 데스크의 신원 확인 방식 재고 필요",
-   "link": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
-   "published": "2026-12-02T00:01:11+09:00",
-   "summary": [
-    "AI 음성 복제와 딥페이크로 기존 신원 확인 방식이 신뢰하기 어려워져, 필수 신원 확인과 강화된 계정 복구 통제가 필요하다고 설명함."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/": {
-   "id": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
-   "title": "일본 최대 전력사 JERA 해킹, 운영에는 영향 없어",
-   "link": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
-   "published": "2026-12-01T23:18:36+09:00",
-   "summary": [
-    "일본 최대 발전사 JERA가 공격자의 시스템 침입과 데이터 탈취 사실을 공개했다.",
-    "운영은 영향을 받지 않은 것으로 알려졌다."
    ],
    "source": "Bleeping",
    "cat": "security",
@@ -736,55 +688,6 @@
     "Claude와 GPT의 프롬프트 캐시 유지 시간 차이가 사용 비용에 미치는 영향을 분석한다."
    ],
    "source": "HN",
-   "cat": "ai",
-   "sent": true
-  },
-  "https://www.argmin.net/p/cryptopocalypse": {
-   "id": "https://www.argmin.net/p/cryptopocalypse",
-   "title": "암호 대재앙: Anthropic 출시 혼란 관련 보도",
-   "link": "https://www.argmin.net/p/cryptopocalypse",
-   "published": "2026-12-02T00:37:49+09:00",
-   "summary": [
-    "Fast Company가 Anthropic의 혼란스러운 출시 과정을 다룬 기사를 링크했다.",
-    "자세한 내용은 원문 확인이 필요하다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "sent": true
-  },
-  "https://hugo0.com/micromorts": {
-   "id": "https://hugo0.com/micromorts",
-   "title": "Micromorts – visualizing your chances of dying doing everyday activities",
-   "link": "https://hugo0.com/micromorts",
-   "published": "2026-12-01T23:13:59+09:00",
-   "summary": [
-    "Article URL: https://hugo0.com/micromorts Comments URL: https://news.ycombinator.com/item?id=50715275 Points: 352 # Comments: 182"
-   ],
-   "source": "HN",
-   "cat": null,
-   "sent": false
-  },
-  "https://huggingface.co/blog/allenai/dr-tulu2": {
-   "id": "https://huggingface.co/blog/allenai/dr-tulu2",
-   "title": "DR Tulu 2: 다양한 시뮬레이션 환경에서 학습한 오픈 딥리서치 에이전트",
-   "link": "https://huggingface.co/blog/allenai/dr-tulu2",
-   "published": "2026-12-02T00:56:55+09:00",
-   "summary": [
-    "다양한 시뮬레이션 환경에서 학습한 오픈 딥리서치 에이전트 DR Tulu 2가 소개됐다."
-   ],
-   "source": "HF",
-   "cat": "ai",
-   "sent": true
-  },
-  "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra": {
-   "id": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-   "title": "설정을 통한 하네스 엔지니어링: VAKRA에서 CUGA가 배운 것",
-   "link": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-   "published": "2026-12-02T00:50:26+09:00",
-   "summary": [
-    "VAKRA 연구에서 CUGA 에이전트가 설정 기반 하네스 엔지니어링으로 얻은 교훈을 다룬다."
-   ],
-   "source": "HF",
    "cat": "ai",
    "sent": true
   },
@@ -1027,42 +930,6 @@
    "source": "데일리시큐",
    "cat": null,
    "sent": false
-  },
-  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72340": {
-   "id": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72340",
-   "title": "OpenSSL 제품 보안 업데이트 권고",
-   "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72340",
-   "published": "2026-12-02T00:00:00+09:00",
-   "summary": [
-    "OpenSSL 제품의 보안 취약점을 해결하기 위한 업데이트 적용을 권고합니다."
-   ],
-   "source": "KISA",
-   "cat": "security",
-   "sent": true
-  },
-  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72339": {
-   "id": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72339",
-   "title": "HPE 제품 보안 업데이트 권고",
-   "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72339",
-   "published": "2026-12-02T00:00:00+09:00",
-   "summary": [
-    "HPE 제품의 보안 취약점을 해결하기 위한 업데이트 적용을 권고합니다."
-   ],
-   "source": "KISA",
-   "cat": "security",
-   "sent": true
-  },
-  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72338": {
-   "id": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72338",
-   "title": "Linux 제품 보안 업데이트 권고",
-   "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72338",
-   "published": "2026-12-02T00:00:00+09:00",
-   "summary": [
-    "Linux 제품의 보안 취약점을 해결하기 위한 업데이트 적용을 권고합니다."
-   ],
-   "source": "KISA",
-   "cat": "security",
-   "sent": true
   },
   "https://d2.naver.com/news/4996935": {
    "id": "https://d2.naver.com/news/4996935",
@@ -5237,6 +5104,248 @@
    "source": "HN",
    "cat": null,
    "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38372": {
+   "id": "https://news.hada.io/topic?id=38372",
+   "title": "Personal Finance in Claude - 은행과 카드 계좌를 연결해 개인 재무를 묻는 기능",
+   "link": "https://news.hada.io/topic?id=38372",
+   "published": "2026-12-04T23:38:35+09:00",
+   "summary": [
+    "Personal Finance 는 연결한 은행과 카드 계좌의 잔액 및 거래 내역을 바탕으로, 일상적인 질문에 답하고 낯선 금융 용어를 설명하는 Claude 기능임",
+    "미국의 Pro, Max, Ultra 요금제에서 이번 주부터 베타를 순차적으로 제공함"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38371": {
+   "id": "https://news.hada.io/topic?id=38371",
+   "title": "창피함을 피하는 대가가 커지고 있다",
+   "link": "https://news.hada.io/topic?id=38371",
+   "published": "2026-12-04T23:35:34+09:00",
+   "summary": [
+    "지적 노동은 높은 소득뿐 아니라 영업, 거절, 공개적인 실패에서 벗어나는 수단이었지만, AI로 인한 실직 위험 앞에서 이 선택의 대가를 다시 따져봐야 함",
+    "AI가 지적 노동의 가치를 낮추든 이를 활용하는 소수의 가치를 높이든, 화면 뒤에서 조용히 일하는 경력 은 더 이상 예전만큼 안전하지 않음"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38370": {
+   "id": "https://news.hada.io/topic?id=38370",
+   "title": "Show GN: Deskmap - 모든 모니터·데스크탑·전체 화면 앱을 지도 한 장으로 보여 주는 맥 앱",
+   "link": "https://news.hada.io/topic?id=38370",
+   "published": "2026-12-04T23:30:06+09:00",
+   "summary": [
+    "창을 끌어 다른 모니터로. 가장자리에 놓으면 반 화면, 위쪽에 놓으면 최대화",
+    "전체 화면 앱을 다른 모니터로 끌면 전체 화면 그대로 옮겨짐"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38369": {
+   "id": "https://news.hada.io/topic?id=38369",
+   "title": "eMudhra의 d=4 개인키를 발견할 뻔한 이야기",
+   "link": "https://news.hada.io/topic?id=38369",
+   "published": "2026-12-04T22:32:44+09:00",
+   "summary": [
+    "인증기관 eMudhra 의 여러 인증서 발급용 개인키가 극도로 작은 정수였으며, 하나는 d=4 , 나머지도 모두 1바이트에 들어가는 값이었음",
+    "취약한 공개키 탐지 도구 badkeys 에는 사건 발견 11개월 전부터 작은 타원곡선 개인키를 검사하자는 요청이 있었고, 개발자는 키 생성 스크립트와 검사 대상 인증서까지 확보한 상태였음"
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/": {
+   "id": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
+   "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+   "link": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
+   "published": "2026-12-05T00:00:10+09:00",
+   "summary": [
+    "AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the importance of monitoring AI agent actions before they execute. [...]"
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/": {
+   "id": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
+   "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
+   "published": "2026-12-04T23:15:23+09:00",
+   "summary": [
+    "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]"
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j": {
+   "id": "https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j",
+   "title": "Richest 0.01% of Americans now hold their largest share of wealth in US history",
+   "link": "https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j",
+   "published": "2026-12-04T23:37:23+09:00",
+   "summary": [
+    "Article URL: https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j Comments URL: https://news.ycombinator.com/item?id=50761388 Points: 121 # Comments: 50"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/": {
+   "id": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+   "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+   "link": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+   "published": "2026-12-04T22:35:38+09:00",
+   "summary": [
+    "Article URL: https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/ Comments URL: https://news.ycombinator.com/item?id=50760520 Points: 265 # Comments: 114"
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://teodordermendzhiev.com/writing/why-arent-we-working-less/": {
+   "id": "https://teodordermendzhiev.com/writing/why-arent-we-working-less/",
+   "title": "Why Aren't We Working Less?",
+   "link": "https://teodordermendzhiev.com/writing/why-arent-we-working-less/",
+   "published": "2026-12-04T22:21:58+09:00",
+   "summary": [
+    "Article URL: https://teodordermendzhiev.com/writing/why-arent-we-working-less/ Comments URL: https://news.ycombinator.com/item?id=50760374 Points: 208 # Comments: 296"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/": {
+   "id": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
+   "title": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
+   "link": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
+   "published": "2026-12-04T21:37:52+09:00",
+   "summary": [
+    "Article URL: https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/ Comments URL: https://news.ycombinator.com/item?id=50759957 Points: 210 # Comments: 71"
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.gotpqc.com": {
+   "id": "https://www.gotpqc.com",
+   "title": "Got PQC?",
+   "link": "https://www.gotpqc.com",
+   "published": "2026-12-04T20:50:20+09:00",
+   "summary": [
+    "Article URL: https://www.gotpqc.com Comments URL: https://news.ycombinator.com/item?id=50759568 Points: 131 # Comments: 79"
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://plaintextaccounting.org/": {
+   "id": "https://plaintextaccounting.org/",
+   "title": "Plain Text Accounting",
+   "link": "https://plaintextaccounting.org/",
+   "published": "2026-12-04T13:29:23+09:00",
+   "summary": [
+    "Article URL: https://plaintextaccounting.org/ Comments URL: https://news.ycombinator.com/item?id=50756452 Points: 114 # Comments: 46"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model": {
+   "id": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+   "title": "Ash: a leading Physical AI model built for the edge",
+   "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+   "published": "2026-12-05T00:30:06+09:00",
+   "summary": [],
+   "source": "HF",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=209971": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209971",
+   "title": "알뜰폰 프리텔레콤 해킹…고객 5만7731명 개인정보 유출",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209971",
+   "published": "2026-12-05T00:32:50+09:00",
+   "summary": [
+    "알뜰폰 서비스 '프리티(freeT)'를 운영하는 프리텔레콤이 해킹 공격을 받아 고객 5만7731명의 개인정보가 유출된 것으로 확인됐다. 홈페이지 회원정보뿐 아니라 요금 납부정보와 셀프개통 주문정보까지 외부로 반출됐다.프리텔레콤은 공식 홈페이지를 통해 개인정보 유출 사실을 공개하고 사고 경위와 피해 규모, 대응 조치 등을 안내했다.◆ 업무시스템 통해 데이터베이스 침입…고객정보 14개 항목 유출회사 측에 따르면 지난 11월 30일 외부 공격자가 프리텔레콤의 업무시스템을 통해 데이터베이스에 비인가 접근해 개인정보를 조회·반출했다. 회사는"
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=209970": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209970",
+   "title": "해킹으로 운영자금 탈취당한 이나인페이...추가 조사서 258명 개인정보 유출 확인",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209970",
+   "published": "2026-12-04T23:50:18+09:00",
+   "summary": [
+    "해외송금 서비스 기업 이나인페이(E9Pay·대표 전혁구)가 해킹으로 회사 운영자금을 탈취당한 데다 고객 개인정보까지 유출된 것으로 확인됐다. 당초 회사는 고객 개인정보가 외부로 유출된 정황이 없다고 밝혔으나 추가 조사에서 고객 258명의 개인정보 407건이 유출된 사실을 확인했다.이나인페이는 12월 4일 공식 홈페이지에 개인정보 유출 관련 추가 안내문을 게시하고 유출 규모와 항목, 사고 발생 시점 등을 공개했다.◆ 운영자금 무단 이체에 개인정보 유출까지 확인이나인페이는 지난 11월 28일 첫 번째 보안사고 안내문을 통해 무단 이체된"
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=209969": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209969",
+   "title": "[단독] 절세로봇 서버 11개월간 해킹 정황…주민등록번호·홈택스 비밀번호 유출 가능성",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209969",
+   "published": "2026-12-04T23:39:00+09:00",
+   "summary": [
+    "세무관리 서비스 기업 절세로봇(대표 이선영)의 운영 서버가 외부 공격자의 침입 이후 약 11개월간 비인가 접근이 가능한 상태에 놓여 있었던 것으로 확인됐다. 주민등록번호와 사업용 카드번호, 계좌번호는 물론 통신사 계정과 홈택스 비밀번호까지 유출됐을 가능성이 제기됐다.절세로봇은 12월 4일 개인정보 유출 가능성에 대한 안내 및 사과문을 게시하고 회원들에게 이메일과 문자로 관련 내용을 개별 통지했다.◆ 지난해 12월 서버 침입…11개월간 공격자 접근 가능 상태회사 측에 따르면 외부 공격자는 2025년 12월경 운영 서버의 소프트웨어 취"
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=209968": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209968",
+   "title": "그레이트북스 개인정보 유출…회원 아이디·암호화된 비밀번호까지",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209968",
+   "published": "2026-12-04T23:18:29+09:00",
+   "summary": [
+    "영유아·어린이 전문 출판기업 그레이트북스에서 회원 개인정보가 유출되는 사고가 발생했다. 이름, 연락처, 주소뿐 아니라 로그인 아이디와 암호화된 비밀번호까지 유출된 것으로 확인돼 계정 도용 위험이 우려된다.",
+    "회사는 3일 유출 사실을 확인했고 12월 4일 공식 홈페이지에 안내문과 사과문을 게시했다. 유출 항목은 회원번호, 이름, 전화번호, 주소, 이메일, 동의정보, 로그인 아이디, 암호화된 비밀번호 등 8개이며, 정확한 유출 시점과 경위는 조사 중이다.",
+    "전체 피해 인원과 비밀번호 암호화 방식은 공개되지 않았다. 회사는 외부 접근 차단, 보안 취약점 보완, 관계기관 신고 조치를 취했고 추가 확인 사항은 공지와 개별 안내로 알리겠다고 밝혔다.",
+    "이용자는 그레이트북스 비밀번호를 즉시 변경하고 같은 비밀번호를 쓰는 다른 사이트 계정도 바꿔야 한다. 회사나 금융기관을 사칭한 전화, 문자, 이메일에도 주의가 필요하며, 자녀 관련 정보와 도서 구매 내역까지 유출됐는지 추가 확인이 필요하다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=209967": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209967",
+   "title": "[단독] 자동이체 서비스 효성에프엠에스 해킹…개인정보·계좌번호·신용카드 번호 일부 유출",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209967",
+   "published": "2026-12-04T23:11:38+09:00",
+   "summary": [
+    "자동이체 및 전자결제 서비스 기업 효성에프엠에스(효성FMS)가 해킹을 당해 개인정보와 금융정보 일부가 유출됐다. 외부 연동 프로그램의 접근 정보가 노출되면서 내부 시스템에 비정상 접근이 발생했다.",
+    "지난 11월 28일 오전 11시 9분경 연동 프로그램의 접근 관련 정보가 외부에 노출됐고, 이를 통해 회사 시스템에 침입이 이뤄졌다. 유출 항목은 성명, 휴대전화 또는 전화번호, 일부 이메일과 주소, 일부 숫자가 마스킹된 은행 계좌번호와 신용카드 번호다.",
+    "회사는 사고 발생 6일 뒤인 12월 4일 홈페이지에 사실을 공개했으나 피해 인원, 고객사 규모, 침해 경로, 유출 확인 시점은 밝히지 않았다. 접근 경로 차단, 접근 정보 변경, 관계기관 신고 등을 진행했다고 밝혔다.",
+    "자동이체와 수납관리 서비스 특성상 다수 고객사의 납부자 정보가 얽혀 있어 고객사별 피해 범위 확인이 핵심 과제다. 가려진 계좌·카드번호도 이름, 연락처와 결합되면 보이스피싱이나 스미싱에 악용될 수 있어 이용자의 주의가 필요하다. 회사는 현재까지 2차 피해 사례는 접수되지 않았다고 밝혔다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
    "sent": false
   }
  },
