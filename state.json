@@ -258,18 +258,6 @@
    "cat": "security",
    "sent": true
   },
-  "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/": {
-   "id": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
-   "title": "도커 샌드박스 결함으로 악성 업데이트를 통해 AI API 키 유출 가능",
-   "link": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
-   "published": "2026-12-02T06:59:05+09:00",
-   "summary": [
-    "AI 코딩 에이전트를 격리 환경에서 실행하는 도커 샌드박스의 결함으로, 제3자 에이전트 키트의 악성 업데이트를 통해 개발자 API 키가 유출될 수 있음."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "sent": true
-  },
   "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0": {
    "id": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
    "title": "TinyGo 0.45.0 Released",
