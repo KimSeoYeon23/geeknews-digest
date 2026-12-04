@@ -188,42 +188,6 @@
    "cat": "security",
    "sent": true
   },
-  "https://news.hada.io/topic?id=38199": {
-   "id": "https://news.hada.io/topic?id=38199",
-   "title": "양자내성암호는 여전히 안전하다",
-   "link": "https://news.hada.io/topic?id=38199",
-   "published": "2026-12-02T02:38:18+09:00",
-   "summary": [
-    "Anthropic이 격자 기반 암호 문제를 푸는 새로운 양자 알고리듬 연구를 공개했지만, 순수 이론 연구로 현재 배포된 ML-KEM과 ML-DSA의 보안에는 영향을 주지 않음",
-    "공격을 단순하게 구현해도 최소 수십억 개의 논리 큐비트가 필요하며, 이를 실행할 양자컴퓨터는 아직 존재하지 않음"
-   ],
-   "cat": "security",
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38198": {
-   "id": "https://news.hada.io/topic?id=38198",
-   "title": "목표는 효과가 없다. 자신의 가치관에 의지하라",
-   "link": "https://news.hada.io/topic?id=38198",
-   "published": "2026-12-02T02:35:18+09:00",
-   "summary": [
-    "목표 설정과 달성은 별개이며, 원하는 결과를 정하는 것만으로는 일상이 바뀌지 않음",
-    "새로운 목표를 이루려면 현재 활동 일부를 새로운 습관으로 대체해야 하지만, 무엇을 포기할지 정하는 어려움 때문에 목표를 미루거나 잊기 쉬움"
-   ],
-   "cat": null,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38197": {
-   "id": "https://news.hada.io/topic?id=38197",
-   "title": "가짜 Meta Ads Manager 앱들이 App Store 심사 통과, 두 앱은 Apple 검색 광고 최상단에 노출",
-   "link": "https://news.hada.io/topic?id=38197",
-   "published": "2026-12-02T01:34:38+09:00",
-   "summary": [
-    "정상 업무 도구로 심사를 통과한 뒤 원격 스위치로 Meta 로그인 화면을 활성화하는 사칭 앱들이 발견됨. 앱 업데이트 없이 동작을 바꿔 승인 당시와 다른 기능을 실행함",
-    "2026년 11월 30일과 12월 1일, 서로 다른 사칭 앱이 Apple 검색 광고 최상단에 올라 공식 Meta 앱보다 먼저 노출됨"
-   ],
-   "cat": "security",
-   "sent": true
-  },
   "https://news.hada.io/topic?id=38237": {
    "id": "https://news.hada.io/topic?id=38237",
    "title": "Show GN: Stikeo - AI로 3D 아이콘을 생성하고 배포하는 서비스",
@@ -402,30 +366,6 @@
    "cat": "security",
    "sent": true
   },
-  "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html": {
-   "id": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
-   "title": "왓츠앱, 웹 기반 악성코드 확산에 따라 아이폰 사용자에게 iOS 업데이트 촉구",
-   "link": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
-   "published": "2026-12-02T01:50:26+09:00",
-   "summary": [
-    "구형 iOS의 취약점을 이용해 아이폰을 감염시키는 악성코드가 발견되어 최신 버전 업데이트를 권고함."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html": {
-   "id": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
-   "title": "구글과 앤스로픽의 AI, 부팅 보안을 우회하는 18년 된 UEFI 결함 발견",
-   "link": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
-   "published": "2026-12-02T01:31:45+09:00",
-   "summary": [
-    "두 회사의 AI 모델이 EDK II 네트워크 부팅 코드의 치명적 결함을 독립적으로 찾아냄. 이 결함은 CVE-2026-97631로 추적되며 보안 부팅을 우회할 수 있음."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "sent": true
-  },
   "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/": {
    "id": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
    "title": "도커 샌드박스 결함으로 악성 업데이트를 통해 AI API 키 유출 가능",
@@ -469,30 +409,6 @@
    "published": "2026-12-02T03:07:57+09:00",
    "summary": [
     "캐나다 정부가 AI 도구를 사용한 해커에게 뚫린 NEXCOL 수출 통제 시스템을 오프라인으로 전환함."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/": {
-   "id": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
-   "title": "앤스로픽 암호 연구 공개, RSA 소동 이후 비판 확산",
-   "link": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
-   "published": "2026-12-02T02:50:15+09:00",
-   "summary": [
-    "앤스로픽이 AI 지원 암호 연구를 공개했으나, 프런티어 AI 모델이 RSA-2048을 깼다는 추측이 확산된 뒤 공개 방식에 대한 비판이 나옴."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/": {
-   "id": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
-   "title": "구글, 검색 기록을 끄지 않고 검색 활동의 AI 학습 사용을 거부하는 옵션 제공",
-   "link": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
-   "published": "2026-12-02T01:10:33+09:00",
-   "summary": [
-    "검색 기록을 완전히 끄지 않고도 검색 활동이 생성형 AI 모델 학습에 쓰이지 않도록 하는 개인정보 설정이 출시됨."
    ],
    "source": "Bleeping",
    "cat": "security",
@@ -641,55 +557,6 @@
    "source": "HN",
    "cat": null,
    "sent": false
-  },
-  "https://www.aboutamazon.com/amazon-ergo": {
-   "id": "https://www.aboutamazon.com/amazon-ergo",
-   "title": "아마존 Ergo: 빠르고 비용 효율적인 오픈 웨이트 모델",
-   "link": "https://www.aboutamazon.com/amazon-ergo",
-   "published": "2026-12-02T02:52:30+09:00",
-   "summary": [
-    "아마존이 빠르고 저렴한 오픈 웨이트 AI 모델 Ergo를 공개했다.",
-    "허깅페이스에서 모델을 받을 수 있다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "sent": true
-  },
-  "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/": {
-   "id": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
-   "title": "CellGemma: 암 연구를 돕는 세포 반응 예측 모델",
-   "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
-   "published": "2026-12-02T02:06:27+09:00",
-   "summary": [
-    "구글 딥마인드의 CellGemma는 세포 반응을 예측해 암 연구를 가속하는 것을 목표로 한다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "sent": true
-  },
-  "https://astral.sh/blog/ty-1.0": {
-   "id": "https://astral.sh/blog/ty-1.0",
-   "title": "Ty 1.0: Fast Python type checker and language server",
-   "link": "https://astral.sh/blog/ty-1.0",
-   "published": "2026-12-02T01:55:20+09:00",
-   "summary": [
-    "Article URL: https://astral.sh/blog/ty-1.0 Comments URL: https://news.ycombinator.com/item?id=50717444 Points: 570 # Comments: 131"
-   ],
-   "source": "HN",
-   "cat": null,
-   "sent": false
-  },
-  "https://www.requesty.ai/blog/claude-5-minute-prompt-cache": {
-   "id": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
-   "title": "Claude 5분 프롬프트 캐시와 GPT 30분 캐시 비교: 멈춤의 비용",
-   "link": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
-   "published": "2026-12-02T01:27:59+09:00",
-   "summary": [
-    "Claude와 GPT의 프롬프트 캐시 유지 시간 차이가 사용 비용에 미치는 영향을 분석한다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=209912": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209912",
@@ -1611,18 +1478,6 @@
    "published": "2026-12-03T02:21:17+09:00",
    "summary": [
     "Article URL: https://www.apple.com Comments URL: https://news.ycombinator.com/item?id=50732263 Points: 248 # Comments: 78"
-   ],
-   "source": "HN",
-   "cat": null,
-   "sent": false
-  },
-  "https://news.ycombinator.com/item?id=50716606": {
-   "id": "https://news.ycombinator.com/item?id=50716606",
-   "title": "Ask HN: Who is hiring? (December 2026)",
-   "link": "https://news.ycombinator.com/item?id=50716606",
-   "published": "2026-12-02T01:01:40+09:00",
-   "summary": [
-    "Please state the location and include REMOTE for remote work, REMOTE (US) or similar if the country is restricted, and ONSITE when remote work is not an option. Please only post if you personally are part of the hiring company—no recruiting firms or job board…"
    ],
    "source": "HN",
    "cat": null,
@@ -2602,19 +2457,6 @@
    "cat": "ai",
    "score": 4,
    "sent": true
-  },
-  "https://news.ycombinator.com/item?id=50716605": {
-   "id": "https://news.ycombinator.com/item?id=50716605",
-   "title": "Ask HN: Who wants to be hired? (December 2026)",
-   "link": "https://news.ycombinator.com/item?id=50716605",
-   "published": "2026-12-02T01:01:40+09:00",
-   "summary": [
-    "Share your information if you are looking for work. Please use this format: Location: Remote: Willing to relocate: Technologies: Résumé/CV: Email: Please only post if you are personally looking for work. Agencies, recruiters, job boards, and so on, are off topic here. Readers: please only email these addresses to discuss work opportunities. Searchers: try https://www.wantstobehired.com . Comments…"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=209940": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209940",
@@ -5346,6 +5188,177 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38380": {
+   "id": "https://news.hada.io/topic?id=38380",
+   "title": "AI는 NSA가 2015년부터 알고 있던 암호 공격을 재발견했을까?",
+   "link": "https://news.hada.io/topic?id=38380",
+   "published": "2026-12-05T02:38:22+09:00",
+   "summary": [
+    "NSA의 타원곡선 암호 보안 경고를 두고, LLM이 기존 비밀 공격을 재발견했을 가능성 이 있음. NSA가 늦어도 2015년부터 256비트 곡선의 약점을 알고 있었다는 가설이며, 확인된 사실은 아님",
+    "가설의 주요 근거는 2015년 CNSA 1.0 에서 P-256이 빠지고 P-384가 남은 반면, RSA와 모듈러 지수승 DH에는 더 낮은 보안 수준이 허용됐다는 차이임"
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38379": {
+   "id": "https://news.hada.io/topic?id=38379",
+   "title": "미국 최상위 부유층 0.01%, 미국 역사상 가장 높은 부의 점유율 기록",
+   "link": "https://news.hada.io/topic?id=38379",
+   "published": "2026-12-05T02:35:22+09:00",
+   "summary": [
+    "미국의 최상위 부유층 0.01% 가 보유한 부의 비중이 역사상 최고 수준에 도달함",
+    "이 집단에 속하는 미국인은 현재 약 2만 6,000명 임"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38377": {
+   "id": "https://news.hada.io/topic?id=38377",
+   "title": "터미널 에뮬레이터에 힌두스탄어를 입력할 수 없어 너무 슬프다",
+   "link": "https://news.hada.io/topic?id=38377",
+   "published": "2026-12-05T02:02:33+09:00",
+   "summary": [
+    "터미널의 복잡 문자 체계 지원 부족 은 힌두스탄어 등 여러 언어를 읽고 쓰는 데 장애가 됨. 입력 중 커서가 어긋나거나 문자를 지울 수 없고, 세션이 사용 불능 상태에 빠지기도 함",
+    "문자 하나를 화면의 한 칸에 대응시키는 2차원 격자 모델 은 주변 문자에 따라 모양과 위치가 달라지는 문자 체계를 제대로 처리하기 어려움"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38376": {
+   "id": "https://news.hada.io/topic?id=38376",
+   "title": "스레드 없는 OS: 액터 모델",
+   "link": "https://news.hada.io/topic?id=38376",
+   "published": "2026-12-05T01:46:37+09:00",
+   "summary": [
+    "Rust로 개발 중인 DbgOS 는 모든 기능을 독립적인 액터로 나누고 메시지로 소통하게 해, 스레드와 잠금 없이 동시성을 구현함",
+    "액터는 한 번에 메시지 하나만 처리하며, 핸들러는 블로킹 없이 제한 시간 안에 완료 해야 함. CPU 집약적 작업은 중간에 양보할 수 있도록 나눠야 함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38375": {
+   "id": "https://news.hada.io/topic?id=38375",
+   "title": "우리는 왜 일을 덜 하지 않는가?",
+   "link": "https://news.hada.io/topic?id=38375",
+   "published": "2026-12-05T01:43:37+09:00",
+   "summary": [
+    "미국은 생산성 증가 를 노동시간 단축으로 거의 연결하지 못함. 1970년부터 2023년까지 시간당 산출은 약 180% 늘었지만 연간 노동시간은 7% 줄어드는 데 그침",
+    "생산성 증가분이 모두 일반 노동자의 임금으로 돌아간 것도 아님. 생산성과 임금의 격차에는 물가 측정 차이와 자본 몫 증가가 작용했지만, 가장 큰 부분은 고임금 노동자에게 집중된 보상 이었음"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38374": {
+   "id": "https://news.hada.io/topic?id=38374",
+   "title": "미국 은행들이 광고 기업 Reddit, X와 사회보장번호 해시값을 공유하고 있음",
+   "link": "https://news.hada.io/topic?id=38374",
+   "published": "2026-12-05T01:40:37+09:00",
+   "summary": [
+    "미국 은행·신용협동조합 8곳의 계좌 개설 신청서를 분석한 결과, 사용자가 제출 버튼을 누르기 전에도 입력한 개인정보의 해시값이 X 또는 Reddit으로 전송되는 것이 확인됐다.",
+    "한 은행은 이름, 성, 이메일, 사회보장번호(SSN)의 해시값을 X로 보냈고, 나머지 7곳은 여러 개인정보 항목을 Reddit으로 전송했다. 일부는 초기 입금용 기존 계좌의 계좌번호와 라우팅 번호까지 해시 처리돼 광고업체로 넘어갔다.",
+    "해시는 익명화 수단이 아니다. 플랫폼이 이미 가진 이메일 주소를 같은 방식으로 해시해 대조하면 개인을 식별할 수 있어, 사용자는 제출 전 입력값이 외부로 나간다는 사실을 알기 어렵다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38373": {
+   "id": "https://news.hada.io/topic?id=38373",
+   "title": "나를 채권 추심 대상으로 넘긴 Google: 10시간 늦게 울린 GCP의 20분 AI 알림과 7만 6천 달러 청구서",
+   "link": "https://news.hada.io/topic?id=38373",
+   "published": "2026-12-05T00:31:15+09:00",
+   "summary": [
+    "나를 채권 추심 대상으로 넘긴 Google: 10시간 늦게 울린 GCP의 20분 AI 알림과 7만 6천 달러 청구서"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html": {
+   "id": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+   "title": "해커들, 52개 명령을 갖춘 스파이 플러그인 HiveMind로 러시아·벨라루스 공격",
+   "link": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+   "published": "2026-12-05T01:16:11+09:00",
+   "summary": [
+    "2024년부터 러시아와 벨라루스 기관을 겨냥해 쓰인 백도어 EAGERBEE의 미확인 플러그인 HiveMind가 발견됐다. Kaspersky의 기술 보고서에 따르면 50개 이상의 명령을 지원하며, 최초 감염 경로는 아직 밝혀지지 않았다.",
+    "EAGERBEE는 2023년 말 처음 문서화됐으며 Donnect, HDMan, Thumtais라고도 불린다. 시스템 정찰과 다음 단계 페이로드 전달을 수행하고, IronHusky/TA428이 쓰는 Cotx 백도어와 일부 기능이 겹친다. Crimson Palace, Worok 등 여러 중국 연계 그룹과 연결된다.",
+    "HiveMind DLL의 'Transfile' 함수는 52개 명령을 갖춘 완전한 백도어를 구현하며, 대부분의 명령이 3~4개의 하위 명령을 가진다. 원격 서버에서 모듈을 받아 메모리에 적재하는 모듈형 구조라 전체 기능 파악이 어렵다.",
+    "실무적으로는 러시아·벨라루스 내 기관이 EAGERBEE 및 연관 악성코드 흔적을 점검할 필요가 있다. 같은 그룹이 CVE-2020-0688과 ProxyLogon 등 Exchange 서버 취약점을 과거 악용한 사례가 있어 패치 상태도 함께 확인해야 한다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://an.dywa.ng/ecc.html": {
+   "id": "https://an.dywa.ng/ecc.html",
+   "title": "AI가 NSA가 2015년부터 알고 있던 암호 공격을 재발견했나?",
+   "link": "https://an.dywa.ng/ecc.html",
+   "published": "2026-12-05T01:00:11+09:00",
+   "summary": [
+    "NSA는 현재 사용 중인 일부 암호 시스템의 보안에 영향을 주는 최근 발견을 공개했으며, 대상은 타원곡선 암호(ECC)다. 이는 양자 공격과는 별개이고 RSA에는 영향이 없다고 밝혔다.",
+    "글쓴이는 2015년경부터 256비트 곡선에 대해 비용은 크지만 실행 가능한 공격 약점이 알려져 있었다는 추측을 제시한다. LLM이 이를 재현할 수 있게 되면서 더 이상 비밀로 유지하기 어려워졌다고 주장한다.",
+    "Curve25519 등 256비트 곡선은 Chrome, Firefox, WireGuard, Signal, WhatsApp 등에서 기본값으로 쓰여 영향 범위가 넓다. 글에서는 이론상 Five Eyes가 캡처된 인터넷 트래픽을 표적 복호화할 능력이 있을 수 있다고 우려한다.",
+    "2015년 CNSA 1.0은 ECC에 192비트(P-384) 이상을 요구하고 RSA와 DH는 3072비트 모듈러스 기준을 유지한다. 글쓴이는 NSA가 이 공격이 384비트 이상으로 확장되지 않을 것이라 확신하고 있다고 추측하나, 이는 공식 확인되지 않은 해석이다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://hnjobs.mathieularose.com/": {
+   "id": "https://hnjobs.mathieularose.com/",
+   "title": "HN Jobs Trends",
+   "link": "https://hnjobs.mathieularose.com/",
+   "published": "2026-12-05T00:57:57+09:00",
+   "summary": [
+    "Article URL: https://hnjobs.mathieularose.com/ Comments URL: https://news.ycombinator.com/item?id=50762554 Points: 115 # Comments: 65"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://cleanyour.tv": {
+   "id": "https://cleanyour.tv",
+   "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+   "link": "https://cleanyour.tv",
+   "published": "2026-12-05T00:44:29+09:00",
+   "summary": [
+    "Article URL: https://cleanyour.tv Comments URL: https://news.ycombinator.com/item?id=50762368 Points: 109 # Comments: 42"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off": {
+   "id": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+   "title": "OpenAI 매출 목표 미달 우려로 기술주 매도세",
+   "link": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+   "published": "2026-12-04T22:52:04+09:00",
+   "summary": [
+    "Guardian 기사 제목에 따르면 OpenAI가 매출 목표를 채우지 못할 수 있다는 우려가 확산되면서 기술주 매도세가 촉발됐다.",
+    "수집된 본문에는 기사 내용 대신 사이트 메뉴와 구독 안내만 포함돼 있어, 구체적인 매출 수치, 목표 금액, 주가 변동 폭은 확인할 수 없다.",
+    "Hacker News에서는 146 포인트와 댓글 99개로 주목받았다. 세부 수치는 원문에서 직접 확인해야 정확히 파악할 수 있다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 3,
    "sent": false
   }
  },
