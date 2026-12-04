@@ -9,75 +9,6 @@
    "cat": "security",
    "sent": true
   },
-  "https://news.hada.io/topic?id=38174": {
-   "id": "https://news.hada.io/topic?id=38174",
-   "title": "정수 격자와 모듈 격자를 위한 은하급 준다항 시간 Quantum Algorithms [pdf]",
-   "link": "https://news.hada.io/topic?id=38174",
-   "published": "2026-12-01T11:36:49+09:00",
-   "summary": [],
-   "cat": null,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38173": {
-   "id": "https://news.hada.io/topic?id=38173",
-   "title": "Best Buy, 오프라인 매장에서 실물 미디어 판매 공식 재개",
-   "link": "https://news.hada.io/topic?id=38173",
-   "published": "2026-12-01T11:33:49+09:00",
-   "summary": [
-    "Best Buy가 2024년 초 DVD와 Blu-ray 판매를 중단한 뒤, 수집가 수요에 힘입어 대부분의 매장에서 4K UHD 신작 영화 판매를 재개함",
-    "판매 재개는 11월 17일 The Odyssey 4K UHD 디스크 입고로 시작됐으며, CEO Jason Bonfig가 실적 발표에서 이를 확인함"
-   ],
-   "cat": null,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38172": {
-   "id": "https://news.hada.io/topic?id=38172",
-   "title": "The Last Boring Slide - 스스로 고쳐 쓰는 AI 발표 자료",
-   "link": "https://news.hada.io/topic?id=38172",
-   "published": "2026-12-01T11:20:02+09:00",
-   "summary": [
-    "평범한 슬라이드로 시작해, 화면 속 커서가 ‘이 슬라이드는 별로다’ 라고 쓰고 디자인을 고치기 시작하는 인터랙티브 3D 발표 자료",
-    "AI가 다음 세대 AI를 만드는 데 기여하면 개발 속도가 얼마나 빨라질 수 있는지를 점점 커지는 도미노와 날짜마다 크기가 달라지는 2027년 달력으로 보여줌"
-   ],
-   "cat": "ai",
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38171": {
-   "id": "https://news.hada.io/topic?id=38171",
-   "title": "Show GN: SUNO 가사 다운로더 - Suno 곡 가사를 SRT·LRC 자막으로 한 번에 저장하는 크롬 확장",
-   "link": "https://news.hada.io/topic?id=38171",
-   "published": "2026-12-01T11:17:57+09:00",
-   "summary": [
-    "Suno 곡 커버 위에 LRC · SRT · TXT 버튼이 생기고, 누르면 싱크된 가사 파일이 저장됩니다.",
-    "플레이리스트에서는 가사가 있는 곡만 ZIP 하나로 모아 줍니다."
-   ],
-   "cat": null,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38170": {
-   "id": "https://news.hada.io/topic?id=38170",
-   "title": "Show GN: 데이북스 - 읽은 날 달력에 스탬프를 찍는 독서 습관 앱",
-   "link": "https://news.hada.io/topic?id=38170",
-   "published": "2026-12-01T11:15:56+09:00",
-   "summary": [
-    "책을 읽은 날 달력에 스탬프를 찍습니다. 몇 쪽까지 읽었는지는 10초면 적어요.",
-    "연속으로 읽은 날, 최고 기록, 하루하루 칸이 채워지는 독서 잔디를 보여 줍니다."
-   ],
-   "cat": null,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38169": {
-   "id": "https://news.hada.io/topic?id=38169",
-   "title": "2027년 AI 엔지니어가 되는 가장 빠른 방법 - 전 Codex 개발자의 조언 [영상]",
-   "link": "https://news.hada.io/topic?id=38169",
-   "published": "2026-12-01T11:10:01+09:00",
-   "summary": [
-    "응용 AI 엔지니어 채용에서는 실제 사용자 문제를 풀고, 서비스 규모에 맞게 시스템을 설계하는 능력을 중요하게 봄. 기존 소프트웨어 개발 경험도 여기에 활용할 수 있음",
-    "포트폴리오는 실제 사용자가 있는 문제 하나를 깊게 파고들어 만들 것. 작은 프로젝트라도 직접 써 본 사람의 피드백을 받아 개선한 과정이 있으면 설계 판단을 보여줄 수 있음"
-   ],
-   "cat": "ai",
-   "sent": true
-  },
   "https://news.hada.io/topic?id=38216": {
    "id": "https://news.hada.io/topic?id=38216",
    "title": "워런 버핏 별세",
@@ -630,18 +561,6 @@
    "published": "2026-12-01T14:10:24+09:00",
    "summary": [
     "CISA가 Rejetto HFS와 TYPO3 취약점을 실제 악용 목록(KEV)에 추가함. 공격자들이 Rejetto HFS를 이용해 Check Point 서버를 노리고 있음."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html": {
-   "id": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
-   "title": "Claude AI, ML-KEM·ML-DSA 수학 문제에 대한 양자 공격 발견하지만 실용성은 낮아",
-   "link": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
-   "published": "2026-12-01T11:29:47+09:00",
-   "summary": [
-    "앤스로픽의 미공개 Claude 모델이 찾은 양자 알고리즘이 키 크기가 커질수록 기존보다 빠르게 일부 수학 문제를 푼다고 이론상 제시됨. 실제 공격 가능성은 매우 낮음."
    ],
    "source": "THN",
    "cat": "security",
@@ -4514,6 +4433,78 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38342": {
+   "id": "https://news.hada.io/topic?id=38342",
+   "title": "수정하지 않은 7,480억 파라미터 DeepSeek-V4.1-Flash를 RTX 4090 한 장에서 실행",
+   "link": "https://news.hada.io/topic?id=38342",
+   "published": "2026-12-04T10:32:58+09:00",
+   "summary": [
+    "Axel Engine이 DeepSeek-V4.1-Flash 전체 모델 을 재양자화 없이 출시 정밀도로 실행함. 활성 RTX 4090 24GB 한 장과 AMD EPYC 9534 CPU 소켓 하나를 사용했으며, 호스트 메모리 사용량은 468.1GiB 였음",
+    "애니메이션 SVG 생성 시 6,862토큰을 91.61초 에 출력함. 디코딩 평균 속도는 초당 78.76토큰, 첫 토큰 대기 시간을 포함한 전체 평균은 초당 74.91토큰이었음"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://drawsolve.com/blog/building-with-ai": {
+   "id": "https://drawsolve.com/blog/building-with-ai",
+   "title": "I quit big tech to build with AI",
+   "link": "https://drawsolve.com/blog/building-with-ai",
+   "published": "2026-12-04T09:55:48+09:00",
+   "summary": [
+    "Author here. I’m a career mechanical/product-design engineer (23 years in hardware, first real software build) who left Big Tech in April to build a first-principles engineering physics engine solo with coding agents (LLMs formulate symbolic residual equations R(x) = 0), and an independent deterministic solver handles all the math and goal-seeking. Across 1,000+ sessions, ~300k LOC, and a test su…"
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031": {
+   "id": "https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031",
+   "title": "젠슨 황, 상원 위원회 출석에서 보인 도전적 태도",
+   "link": "https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031",
+   "published": "2026-12-04T08:09:47+09:00",
+   "summary": [
+    "엔비디아 CEO 젠슨 황이 미국 상원 위원회에 출석한 사실이 Reuters와 NYT 보도 링크로 공유되었다. 제공된 본문에는 구체적인 발언 내용이나 질의 세부 사항이 없어 정확한 쟁점은 확인되지 않는다.",
+    "해커뉴스 게시물은 108 포인트와 댓글 305개를 기록했으며, 제목의 '도전적 태도'는 커뮤니티 관심을 끈 요지로 보인다. 원문 기사와 아카이브 링크가 함께 올라와 있다.",
+    "AI 칩 시장에서 엔비디아의 위상을 고려하면 의회 청문 과정의 발언은 규제와 수출 통제 논의에 영향을 줄 수 있다. 다만 본문만으로는 구체적 정책 결과를 판단하기 어렵다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://bfl.ai/blog/flux-3-1": {
+   "id": "https://bfl.ai/blog/flux-3-1",
+   "title": "플럭스 3.1 이미지 출시: 3초 생성과 마스크 기반 편집",
+   "link": "https://bfl.ai/blog/flux-3-1",
+   "published": "2026-12-04T03:30:20+09:00",
+   "summary": [
+    "Black Forest Labs가 2026년 12월 3일 이미지 생성·편집 모델 FLUX 3.1 Image를 공개했다. 1MP 이미지를 약 3초에, 16MP 이미지를 15초 미만에 생성하는 것을 강조하며, 자사는 이를 세계에서 가장 빠른 최상위 이미지 모델이라고 소개한다.",
+    "모드는 두 가지로 나뉜다. 대량 생산용 fast 모드는 1MP 기준 이미지당 0.015달러, 타이포그래피와 세부 묘사, 다중 참조 일관성이 중요한 quality 모드는 0.030달러이며 입력 이미지 비용은 두 가격에 포함된다. 제3자 Elo 순위에서는 FLUX 3 Image보다 14단계 상승했고 Nano Banana 2.1보다 높은 점수를 받았다고 밝혔다.",
+    "신규 기능으로 브러시로 칠한 영역만 바꾸는 마스크 기반 편집과, 헥스 코드로 의류 색상을 지정하거나 바운딩 박스로 객체 위치를 정하는 정밀 편집이 추가됐다. 커머스 카탈로그 작업이나 스튜디오의 콘셉트 아트 수정처럼 대량 편집이 필요한 현장에서 활용도가 높다. 기업은 가중치를 라이선스해 자체 데이터로 파인튜닝할 수도 있다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 5,
+   "sent": false
+  },
+  "https://huggingface.co/blog/qwen4": {
+   "id": "https://huggingface.co/blog/qwen4",
+   "title": "Qwen 4 온디바이스 시대 개막: Qwen4-35B-A3B 공개",
+   "link": "https://huggingface.co/blog/qwen4",
+   "published": "2026-12-04T09:00:00+09:00",
+   "summary": [
+    "Alibaba Qwen 팀이 Qwen4-35B-A3B를 Hugging Face에 공개했다. 텍스트, 이미지, 비디오를 네이티브로 입력받는 멀티모달 MoE 모델로, 약 35B 메인 파라미터 중 토큰당 약 3.8B만 활성화되며 1M 토큰 컨텍스트 창을 지원하고 Apache-2.0 라이선스로 배포된다.",
+    "아키텍처는 4개 층 패턴을 10번 반복하는 구조다. 앞의 3개 층은 Gated DeltaNet으로 고정 크기 메모리를 갱신하고, 4번째 층은 Qwen Sparse Attention으로 4토큰 단위 그룹 중 최대 512개 그룹을 골라 최대 2,048개 토큰과 마지막 미완성 그룹 토큰을 참조한다. 256개 라우팅 전문가와 약 20.5B 규모의 PLE 임베딩이 포함된다.",
+    "체크포인트는 BF16, FP8, GGUF 등으로 제공되며 MTP 드래프터와 reasoning_effort 단계 조절을 지원한다. transformers, llama.cpp, vLLM, SGLang, MLX, TRL 등 주요 생태계에서 출시 당일부터 지원되어 로컬 배포와 파인튜닝을 바로 시작할 수 있다."
+   ],
+   "source": "HF",
+   "cat": "ai",
+   "score": 5,
    "sent": false
   }
  },
