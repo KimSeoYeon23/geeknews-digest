@@ -1,54 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=38246": {
-   "id": "https://news.hada.io/topic?id=38246",
-   "title": "코드 기반 AI 일러스트레이션은 이미지 모델이 만든 이미지보다 더 유용함",
-   "link": "https://news.hada.io/topic?id=38246",
-   "published": "2026-12-02T20:33:57+09:00",
-   "summary": [
-    "2026년 하반기 프런티어 LLM은 시각적 추론과 디자인 능력이 향상되어 텍스트 출력만으로도 코드를 작성해 유용한 이미지를 만들고 수정할 수 있음",
-    "Gemini 4 Neon으로 만든 카카포 보호 포스터는 SVG 결과물이라 텍스트와 개별 요소를 직접 편집할 수 있었음"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html": {
-   "id": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
-   "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
-   "link": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
-   "published": "2026-12-02T20:30:00+09:00",
-   "summary": [
-    "Almost every time I talk with people about AI, it's being pushed from the top down. Leadership decides the company needs it, and people in HR, finance, legal, and business development are expected to start using new tools. It rarely starts from the bottom up,…"
-   ],
-   "source": "THN",
-   "cat": "ai",
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/": {
-   "id": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
-   "title": "HPE warns of hardcoded credentials in Networking COP platform",
-   "link": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
-   "published": "2026-12-02T20:31:04+09:00",
-   "summary": [
-    "Hewlett Packard Enterprise (HPE) released security updates to patch 21 vulnerabilities in its Networking Central On-Premises (COP) management platform, including two maximum-severity hardcoded credentials flaws. [...]"
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/": {
-   "id": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
-   "title": "FBI warns of scammers impersonating European venture capitalists",
-   "link": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
-   "published": "2026-12-02T19:16:28+09:00",
-   "summary": [
-    "The FBI warned technology startups across the United States that criminals are targeting them by posing as European venture capitalists. [...]"
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "sent": true
-  },
   "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/": {
    "id": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/",
    "title": "WhatsApp, 구형 iOS 기기의 로그인 차단",
@@ -136,19 +87,6 @@
    "source": "HN",
    "cat": null,
    "sent": false
-  },
-  "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/": {
-   "id": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
-   "title": "'쓴 교훈'이 AI 공장을 삼켰다",
-   "link": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
-   "published": "2026-12-02T20:52:13+09:00",
-   "summary": [
-    "사람이 설계한 세부 공정 중심의 AI 구축 방식이, 연산과 데이터를 키우는 범용 방식을 강조하는 '쓴 교훈(Bitter Lesson)'에 밀린다는 주장으로 보임.",
-    "HN 221점, 댓글 196개를 받은 글."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "sent": true
   },
   "https://huggingface.co/blog/allenai/molmoweb2": {
    "id": "https://huggingface.co/blog/allenai/molmoweb2",
@@ -5520,6 +5458,138 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38414": {
+   "id": "https://news.hada.io/topic?id=38414",
+   "title": "OpenAI: 매끄러운 4차원 푸앵카레 추측의 반증 [pdf]",
+   "link": "https://news.hada.io/topic?id=38414",
+   "published": "2026-12-05T19:37:05+09:00",
+   "summary": [
+    "GeekNews에 올라온 OpenAI의 PDF 문서 링크로, 제목에 따르면 매끄러운(smooth) 4차원 푸앵카레 추측을 반증했다는 내용이다.",
+    "본문에는 제목 외에 증명 방법, 세부 논증, 발표 날짜, 검증 여부 같은 구체적 정보가 없어 이 이상은 확인되지 않는다.",
+    "수학 난제를 AI 개발사가 직접 다룬 사례로, AI가 연구 수학의 미해결 문제에 기여하는 흐름을 보여주는 소식으로 볼 수 있다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38413": {
+   "id": "https://news.hada.io/topic?id=38413",
+   "title": "Google Play Integrity, 대체 운영체제의 앱 이용을 차단",
+   "link": "https://news.hada.io/topic?id=38413",
+   "published": "2026-12-05T19:34:05+09:00",
+   "summary": [
+    "Play Integrity API로 기기 무결성을 확인하는 앱은 Google이 인증한 운영체제에서만 동작하므로, GrapheneOS와 LineageOS 같은 대체 운영체제가 사실상 배제되고 있다.",
+    "Volkswagen 공식 앱에서는 대체 운영체제 사용자가 차량 제어 기능을 쓰지 못하고, EU 디지털 신원 지갑에서는 디지털 정부 문서에 접근하지 못한 사례가 보고되었다.",
+    "Google은 Play Integrity를 정식 앱과 인증된 기기를 식별하고 변조 앱, 자동화 봇, 위험한 환경의 접근을 막는 도구라고 설명한다.",
+    "GrapheneOS는 이 배제가 보안 목적이 아니라 사업적 결정에 따른 것이라고 반박하며, 표준 Android 하드웨어 보안 기능으로도 같은 수준의 보호가 가능하다고 주장한다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38412": {
+   "id": "https://news.hada.io/topic?id=38412",
+   "title": "Show GN: EyeChase - Mac과 Windows에서 쓸 수 있는 눈 운동 앱",
+   "link": "https://news.hada.io/topic?id=38412",
+   "published": "2026-12-05T18:42:25+09:00",
+   "summary": [
+    "안녕하세요. 지난번에 Mac용 눈 운동 앱 EyeGym을 소개했던 개발자입니다. EyeGym을 처음 출시했을 때는 Mac에서만 쓸 수 있었습니다. Windows를 사용하는 분들도 작업 중에 잠깐씩 눈을 쉬어갈 수 있으면 좋겠다고 생각해서, 이번에는 EyeChase라는 이름으로 앱을 처음부터 다시 만들었습니다. 운동을 시작하면 지금 쓰고 있는 화면 위에 움직이는 점이 나타납니다. 잠깐 그 점을 눈으로 따라가면 됩니다. Mac과 Windows를 오가며 쓰시는 분은 같은 계정으로 운동 기록을 이어서 볼 수 있습니다. 두 버전 모두 홈페이지에서 받으실 수 …"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38411": {
+   "id": "https://news.hada.io/topic?id=38411",
+   "title": "Nvidia, 내부통제의 중대한 취약점으로 분기 보고서 제출 지연",
+   "link": "https://news.hada.io/topic?id=38411",
+   "published": "2026-12-05T18:39:18+09:00",
+   "summary": [
+    "Nvidia 가 내부통제의 중대한 취약점으로 미국 증권거래위원회(SEC)에 분기 보고서를 기한 내 제출하지 못했다고 밝힘",
+    "Jensen Huang CEO 와 또 다른 고위 임원의 행위로 내부통제 취약점이 드러남"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38410": {
+   "id": "https://news.hada.io/topic?id=38410",
+   "title": "코딩과 바이브 코딩 사이의 스펙트럼",
+   "link": "https://news.hada.io/topic?id=38410",
+   "published": "2026-12-05T18:36:18+09:00",
+   "summary": [
+    "LLM 활용은 사용 여부로 나뉘는 이분법이 아니라, 사람이 설계와 코드를 얼마나 이해하고 책임지는지에 따라 달라지는 연속적인 스펙트럼으로 보아야 한다는 관점이다.",
+    "기본 작업 방식으로는 LLM이 코드를 작성하고 사람이 모든 코드를 검토하며 설계와 구현 책임을 지는 vibetyping을 권장한다.",
+    "LLM은 코드 생성에는 뛰어나지만 잘못된 추상화와 과잉 설계를 고를 수 있어, 장기적으로 발전할 프로덕션 아키텍처를 감독 없이 맡기면 기술 부채가 빠르게 쌓인다.",
+    "이를 줄이기 위해 사람과 LLM이 설계를 각자 구상해 비교하는 방식을 제안하며, 프로젝트 내에서도 작업마다 적절한 수준의 관여를 선택하라고 조언한다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html": {
+   "id": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+   "title": "The State of Cybersecurity in the Age of AI",
+   "link": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+   "published": "2026-12-05T20:16:48+09:00",
+   "summary": [
+    "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while attackers are using more sophisticated methods to exploit identities, vulnerabilities, and gaps in visibility. At the same time, organizations"
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 2,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html": {
+   "id": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+   "title": "Veeam·OpenEMR 취약점 10개, 실제 공격에 악용돼",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+   "published": "2026-12-05T20:04:59+09:00",
+   "summary": [
+    "캐나다 사이버보안센터는 Veeam Service Provider Console의 패치된 취약점 2건이 실제 공격에 악용되고 있다고 경고했으며, 이 취약점은 9.3.0.35057 버전에서 수정되었다.",
+    "CVE-2026-58072(CVSS 9.0)는 관리 서버에 임의 파일 쓰기를 허용해 원격 코드 실행으로 이어질 수 있고, CVE-2026-58073(CVSS 9.5)은 인증 없이 관리 대상 에이전트를 사칭해 자격 증명을 탈취할 수 있다. 두 취약점은 2026년 11월 23일 EU KEV 카탈로그에 추가되었다.",
+    "OpenEMR에서는 8개 취약점이 악용되고 있으며, VulnCheck에 따르면 11월 9일 이후 12개 IP 주소에서 허니팟 네트워크에 1,000건 이상의 공격이 기록되었다. 임의 파일 읽기·쓰기, 명령 주입, SQL injection 등이 포함된다.",
+    "공격자들은 데이터베이스 자격 증명을 탈취하고 웹셸을 설치한 뒤 SSH 백도어를 심었으며, 일부는 4분 이내에 파일 읽기·쓰기까지 수행했다. 대응으로 OpenEMR 8.5.0 이상으로 업데이트하고, 즉시 패치가 어렵다면 인터넷 직접 접근을 차단하며, 노출된 시스템은 웹셸과 SSH 키를 점검해야 한다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://blog.cr.yp.to/20220805-nsa.html": {
+   "id": "https://blog.cr.yp.to/20220805-nsa.html",
+   "title": "NSA, NIST, 그리고 양자내성 암호",
+   "link": "https://blog.cr.yp.to/20220805-nsa.html",
+   "published": "2026-12-05T15:29:36+09:00",
+   "summary": [
+    "이 글은 Daniel J. Bernstein의 cr.yp.to 블로그에 2022년 8월 5일 게시된 글로, NSA와 NIST가 양자내성 암호(PQC) 표준화에 미친 영향을 다룬다.",
+    "블로그 목차에는 2025년부터 2026년까지 이어진 NSA and IETF 시리즈(1~9부)가 있으며, IETF 표준화 과정에서 NSA의 영향력, 하이브리드 방식, 반대 의견 처리 등을 다룬다.",
+    "같은 블로그에는 Kyber-512 보안 수준에 대한 NIST 계산 반박(2023년)과 McEliece 표준화 분석(2025년) 등 PQC 표준 선택의 기술적 근거를 검토한 글이 함께 실려 있다.",
+    "Hacker News에서 108 포인트와 댓글 14개를 받았으며, 실무자에게는 PQC 표준과 하이브리드 도입 결정의 근거를 직접 검토할 필요가 있음을 시사한다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://bspicesim.com/": {
+   "id": "https://bspicesim.com/",
+   "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
+   "link": "https://bspicesim.com/",
+   "published": "2026-12-05T13:52:49+09:00",
+   "summary": [
+    "Article URL: https://bspicesim.com/ Comments URL: https://news.ycombinator.com/item?id=50770393 Points: 129 # Comments: 37"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
    "sent": false
   }
  },
