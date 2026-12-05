@@ -13,19 +13,6 @@
    "cat": null,
    "sent": false
   },
-  "https://news.hada.io/topic?id=38249": {
-   "id": "https://news.hada.io/topic?id=38249",
-   "title": "OpenMono: 오픈 소스 고정폭 글꼴",
-   "link": "https://news.hada.io/topic?id=38249",
-   "published": "2026-12-02T22:38:07+09:00",
-   "summary": [
-    "OpenMono 는 터미널과 편집기부터 앱, 웹, 그래픽까지 사용할 수 있는 무료 고정폭 글꼴로, Anomaly가 OpenCode를 위해 제작함",
-    "Iosevka의 맞춤 빌드 이며, 기존 글자 형태 중 92가지 선택을 고정하고 글자 폭과 간격 등을 조정한 구성임"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "sent": false
-  },
   "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html": {
    "id": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
    "title": "HPE, 최고 심각도 취약점 2건 패치",
@@ -34,19 +21,6 @@
    "summary": [
     "HPE가 Networking Central On-Premises(COP)의 최고 심각도(10.0) 보안 취약점 2건에 대한 업데이트를 배포함.",
     "악용되면 공격자가 장비를 장악하고 민감한 데이터에 접근할 수 있음."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html": {
-   "id": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
-   "title": "Django 원격 코드 실행 취약점 Django4Shell 발견",
-   "link": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
-   "published": "2026-12-02T22:30:23+09:00",
-   "summary": [
-    "Django 6.1.4, 6.0.11, 5.2.20 버전이 취약점 7건을 해결하며 출시됨.",
-    "GeoDjango 폼 검증에서 원격 코드 실행(RCE)이 가능한 심각한 취약점(CVE-2026-124827)이 포함됨."
    ],
    "source": "THN",
    "cat": "security",
@@ -294,18 +268,6 @@
    "source": "HN",
    "cat": "ai",
    "sent": true
-  },
-  "https://cepr.harvard.edu/news/2026/11/strict-cell-phone-bans-seem-plug-about-half-leak-harvard-economist-finds-locking": {
-   "id": "https://cepr.harvard.edu/news/2026/11/strict-cell-phone-bans-seem-plug-about-half-leak-harvard-economist-finds-locking",
-   "title": "Economist finds locking up students' phones adds 1–2 weeks of learning a year",
-   "link": "https://cepr.harvard.edu/news/2026/11/strict-cell-phone-bans-seem-plug-about-half-leak-harvard-economist-finds-locking",
-   "published": "2026-12-02T22:30:34+09:00",
-   "summary": [
-    "Article URL: https://cepr.harvard.edu/news/2026/11/strict-cell-phone-bans-seem-plug-about-half-leak-harvard-economist-finds-locking Comments URL: https://news.ycombinator.com/item?id=50728799 Points: 146 # Comments: 82"
-   ],
-   "source": "HN",
-   "cat": null,
-   "sent": false
   },
   "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/": {
    "id": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
@@ -5651,6 +5613,34 @@
     "Article URL: https://microsoft.github.io/FreeHand/ Comments URL: https://news.ycombinator.com/item?id=50770612 Points: 116 # Comments: 54"
    ],
    "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38419": {
+   "id": "https://news.hada.io/topic?id=38419",
+   "title": "AI 제품이 X에서 입소문을 타는 데 드는 비용, 10만 달러",
+   "link": "https://news.hada.io/topic?id=38419",
+   "published": "2026-12-05T22:32:01+09:00",
+   "summary": [
+    "X에서 입소문을 탄 Jev, Griffin, Tacit, Truffle 의 출시에는 유료 마케팅 대행사 Doomers AI 가 참여했음. 잠재 고객이 이미 팔로우하는 크리에이터를 통해 출시 소식을 퍼뜨리는 방식",
+    "Doomers AI의 공개 출시 대행 시작가 는 10만 달러에서 현재 20만 달러 로 올랐으며, 개별 발표에 맞춰 업무 범위를 정함"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38418": {
+   "id": "https://news.hada.io/topic?id=38418",
+   "title": "Deno의 몰락",
+   "link": "https://news.hada.io/topic?id=38418",
+   "published": "2026-12-05T22:02:39+09:00",
+   "summary": [
+    "Deno의 초기 기여자이자 세 번째 직원인 Kitson Kelly 가 팀의 Cloudflare 합류를 계기로, 웹 표준과 내장 개발 도구를 앞세운 Deno가 왜 독립 런타임으로 자리 잡기 어려웠는지 돌아봄",
+    "Node.js 호환성 은 기존 패키지 생태계와 함께 쓰이려면 필요했지만, 호환성을 높이는 데 쓸 인력과 시간이 늘수록 Deno만의 기능을 발전시키기 어려워지는 딜레마가 있었음"
+   ],
+   "source": "GeekNews",
    "cat": null,
    "score": 0,
    "sent": false
