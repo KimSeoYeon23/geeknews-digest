@@ -139,19 +139,6 @@
    "cat": null,
    "sent": false
   },
-  "https://news.hada.io/topic?id=38223": {
-   "id": "https://news.hada.io/topic?id=38223",
-   "title": "Show GN: lmux - 가볍고 한글 입력이 안 깨지는 Claude Code·Codex용 macOS 터미널",
-   "link": "https://news.hada.io/topic?id=38223",
-   "published": "2026-12-02T11:15:10+09:00",
-   "summary": [
-    "그전에는 cmux를 썼음. 좋은 앱인데 가만히 둬도 CPU를 7~8% 씀 (M4 Pro 기준)",
-    "내장 브라우저나 SSH 워크스페이스는 쓸 일이 없었음"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "sent": false
-  },
   "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html": {
    "id": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
    "title": "마이크로소프트, AI 지원 ISP 공격으로 피어 서버 3대가 13분 만에 침해된 사건 상세 공개",
@@ -172,30 +159,6 @@
    "published": "2026-12-02T12:49:59+09:00",
    "summary": [
     "Article URL: https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0 Comments URL: https://news.ycombinator.com/item?id=50724771 Points: 120 # Comments: 14"
-   ],
-   "source": "HN",
-   "cat": null,
-   "sent": false
-  },
-  "https://openmono.com/": {
-   "id": "https://openmono.com/",
-   "title": "OpenMono: The open-source mono font",
-   "link": "https://openmono.com/",
-   "published": "2026-12-02T11:50:06+09:00",
-   "summary": [
-    "Article URL: https://openmono.com/ Comments URL: https://news.ycombinator.com/item?id=50724381 Points: 132 # Comments: 40"
-   ],
-   "source": "HN",
-   "cat": null,
-   "sent": false
-  },
-  "https://github.com/Vinay-Umrethe/heretic": {
-   "id": "https://github.com/Vinay-Umrethe/heretic",
-   "title": "Repository Is Maintained by the New Official Heretic Community",
-   "link": "https://github.com/Vinay-Umrethe/heretic",
-   "published": "2026-12-02T11:30:49+09:00",
-   "summary": [
-    "Article URL: https://github.com/Vinay-Umrethe/heretic Comments URL: https://news.ycombinator.com/item?id=50724245 Points: 138 # Comments: 13"
    ],
    "source": "HN",
    "cat": null,
@@ -5453,6 +5416,100 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 5,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38400": {
+   "id": "https://news.hada.io/topic?id=38400",
+   "title": "Thunderbird의 다음 장: 운영 법인을 Thunderbird Technologies Corporation으로 개명",
+   "link": "https://news.hada.io/topic?id=38400",
+   "published": "2026-12-05T11:33:09+09:00",
+   "summary": [
+    "Thunderbird 운영 법인 MZLA Technologies Corporation 이 Thunderbird Technologies Corporation 으로 이름을 변경함",
+    "새 이름은 데스크톱 이메일 앱을 넘어 개인정보 보호와 개방성, 사용자 선택권 을 중심으로 도구 제품군을 만드는 활동을 반영함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=209977": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209977",
+   "title": "프랑스 BRED 은행 해킹…고객 계좌정보 유출로 온라인뱅킹 일시 중단",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209977",
+   "published": "2026-12-05T12:08:39+09:00",
+   "summary": [
+    "프랑스 BRED 은행이 사이버 공격으로 고객정보가 유출되자 온라인뱅킹 접근을 제한했다. 은행은 12월 1일 저녁 공격을 받았으며, 현재까지 파악된 피해 고객은 전체 고객의 3% 미만이라고 밝혔다.",
+    "유출된 자료에는 고객 개인정보와 국제은행계좌번호(IBAN)가 포함됐다. 은행은 개인정보 감독기관인 국가정보자유위원회(CNIL) 등 관계 당국에 사고를 알리고 형사 고소장을 제출했다.",
+    "웹과 모바일 앱 접속은 12월 3일 재개됐고 나머지 서비스는 순차적으로 복구 중이다. 이날까지 금전 피해나 부정거래는 확인되지 않았다.",
+    "유출된 정보를 아는 사람이 은행 직원을 사칭할 수 있어 고객 피해 우려가 크다. BRED는 전화나 메시지로 로그인 정보, 비밀번호, 보안코드를 요구하면 응하지 말라고 안내했다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=209976": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209976",
+   "title": "독일 의료기관 랜섬웨어 공격…환자 최대 22만5,000명 정보 영향 가능성",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209976",
+   "published": "2026-12-05T11:43:08+09:00",
+   "summary": [
+    "독일 뮌헨과 바이에른 남부 의료기관 네트워크가 랜섬웨어 공격을 받아 환자 최대 22만5,000명의 정보가 영향을 받았을 가능성이 제기됐다. 바이에른 사이버범죄 수사당국이 12월 3~4일 현지 언론을 통해 이 추산을 밝혔다.",
+    "피해 의료기관 조넨 게준트하이츠첸트룸(Sonnen-Gesundheitszentrum)은 공격자가 일부 IT 시스템과 환자정보에 접근했다고 밝혔다. 전체 환자의 진료기록이 외부로 반출됐는지와 공격자 신원, 최초 침입일은 확인되지 않았다.",
+    "의료기관은 추가 피해를 막기 위해 시스템을 중단하고 경찰과 관계 당국에 신고했다. 11월 18일 진료 재개를 안내했지만 12월 1일 공지에서도 일부 업무 제약이 남아 있었다.",
+    "환자들은 전자처방전 대신 종이 처방전을 받았고 전화와 온라인 신규 예약이 막혔다. 국내 병원도 전산 복구 기간의 처방, 예약, 환자 연락 체계를 미리 마련해야 한다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=209975": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209975",
+   "title": "일본 다이소, 매장 특별주문 정보 26만6,080건 유출…상품명과 수령 점포까지",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209975",
+   "published": "2026-12-05T11:36:25+09:00",
+   "summary": [
+    "일본 다이소 운영사 다이소산업은 매장 특별주문 시스템이 해킹돼 고객 주문정보 26만6,080건이 유출됐다고 12월 4일 밝혔다. 대상은 2021년 2월 18일부터 2026년 11월 30일까지 접수된 특별주문 가운데 일부다.",
+    "유출 정보에는 고객 이름, 전화번호, 주문 상품명·수량, 수령 점포명이 포함됐고 이메일을 등록한 고객은 이메일 주소도 노출됐다. 회사는 신용카드, 은행계좌, 집 주소, 생년월일, 비밀번호는 이 시스템에 보관하지 않았다고 설명했다.",
+    "회사는 11월 30일 접속 장애를 발견해 조사에 착수했고 12월 1일 오후 6시 시스템을 폐쇄해 신규 주문 접수를 중단했다. 12월 3일 일본 개인정보보호위원회와 경찰에 신고했다.",
+    "실제 주문 상품과 수령 점포를 언급하며 접근하는 사칭 연락이 나올 수 있다. 문자나 전화로 카드번호나 비밀번호를 요구하면 응하지 않아야 한다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=209974": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209974",
+   "title": "아크로니스 백업 플러그인 취약점 실제 해킹에 악용…버전 1.9.4도 점검 대상",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209974",
+   "published": "2026-12-05T11:24:15+09:00",
+   "summary": [
+    "웹호스팅 서버에 설치하는 아크로니스(Acronis) 백업 플러그인의 취약점이 실제 공격에 악용되고 있다. 미국 CISA는 12월 3일 이를 실제 악용 취약점 목록에 올렸고, 캐나다 사이버보안센터도 4일 영향 제품과 버전을 공개했다.",
+    "취약점 번호는 CVE-2026-87887이며 CVSS 점수는 7.5점이다. 백업 기능이 요청자의 접근 권한을 제대로 확인하지 않아 로그인하지 않은 공격자가 민감정보에 접근할 수 있다. 최초 악용 시점과 피해 규모는 공개되지 않았다.",
+    "영향을 받는 제품은 리눅스 호스팅 관리 도구인 cPanel·WHM과 플레스크(Plesk)에 설치하는 백업 확장 기능이다. cPanel·WHM용은 1.9.3.1031 미만뿐 아니라 1.9.4 버전도 취약해 1.9.3 계열로 전환해야 한다.",
+    "플레스크용 수정 기준은 1.8.12.659다. 국내 호스팅 사업자는 관리 패널 본체와 별도로 백업 플러그인의 실제 빌드 번호를 점검해야 한다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=209973": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209973",
+   "title": "라쿠텐증권 고객정보 약 441만 건 유출…시험 서버에 실명 데이터 보관",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209973",
+   "published": "2026-12-05T11:12:25+09:00",
+   "summary": [
+    "일본 라쿠텐증권에서 고객 개인정보 약 441만 건이 유출됐다. 회사는 12월 4일 3차 공지에서 핵심 데이터베이스 성능 시험을 위해 가리지 않은 실제 고객정보를 시험 서버에 복사했고, 공격자가 이곳에 침입해 자료를 빼냈다고 밝혔다.",
+    "공격은 10월 27일 시험 환경에 설치된 외부업체 API를 겨냥해 시작됐다. 일부 서버에는 웹방화벽을 거치지 않는 접속을 막는 설정이 빠져 있었고, 공격자는 11월 8일 시험 환경 내부에 침입해 11일과 15~16일 고객정보를 반출했다.",
+    "회사는 이상을 발견한 뒤 시험 환경의 모든 서버를 중단했다. 사내 규정상 실데이터 사용에는 별도 승인과 보호조치가 필요했지만 이번 시험은 일반 신청만으로 진행됐다.",
+    "운영 중인 핵심 데이터베이스 침입이나 고객 계좌의 부정거래는 확인되지 않았다. 국내 금융사도 실데이터가 어느 시험 서버에 복사됐는지, 반입 승인과 접근 통제가 실제 작동하는지 점검할 필요가 있다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
    "sent": false
   }
  },
