@@ -1,120 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=38237": {
-   "id": "https://news.hada.io/topic?id=38237",
-   "title": "Show GN: Stikeo - AI로 3D 아이콘을 생성하고 배포하는 서비스",
-   "link": "https://news.hada.io/topic?id=38237",
-   "published": "2026-12-02T16:40:06+09:00",
-   "summary": [
-    "관리와 수정이 불편함: 채팅 방식이라 예전에 만든 이미지를 다시 찾기 어렵고 대화가 길어지면"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38236": {
-   "id": "https://news.hada.io/topic?id=38236",
-   "title": "취약점에 대한 공포, 불확실성, 의심 조장을 이제 그만할 수 없을까",
-   "link": "https://news.hada.io/topic?id=38236",
-   "published": "2026-12-02T16:38:36+09:00",
-   "summary": [
-    "AI는 매우 찾기 어렵고 복잡한 취약점을 발견할 수 있지만, 대규모 침해로 이어지기 어려운 취약점 까지 매번 대대적으로 홍보하는 행태에는 절제가 필요함",
-    "과도한 취약점 홍보는 방어 담당자의 피로 를 키우며, 실제로 인터넷 전반에 큰 피해를 줄 취약점이 등장했을 때 대응이 느려질 수 있다는 우려가 있음"
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38234": {
-   "id": "https://news.hada.io/topic?id=38234",
-   "title": "게이머들의 도움으로 염증성 장 질환과 연관된 세균 확인",
-   "link": "https://news.hada.io/topic?id=38234",
-   "published": "2026-12-02T16:35:36+09:00",
-   "summary": [
-    "UC San Diego와 McGill University 연구진이 게이머가 만든 데이터로 학습한 AI를 활용해 장내 Alistipes , Pseudoruminococcus 의 양과 염증성 장 질환 사이의 연관성을 확인함",
-    "Borderlands Science 는 장내 미생물의 유전 서열 정렬을 개선하는 퍼즐 게임으로, 이번 연구는 약 2만 명의 플레이어 데이터 를 분석에 활용함"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38233": {
-   "id": "https://news.hada.io/topic?id=38233",
-   "title": "CellGemma - 암 치료 연구를 위한 세포 반응 예측 모델",
-   "link": "https://news.hada.io/topic?id=38233",
-   "published": "2026-12-02T15:49:24+09:00",
-   "summary": [
-    "Google DeepMind가 후보 치료에 대한 인간 세포의 반응을 예측하는 오픈 기반 모델 CellGemma 를 공개함. 수천 가지 약물과 유전자 표적을 가상으로 선별해 유망한 치료 전략의 실험 우선순위를 정하도록 지원함",
-    "Gemma 4 E4B 기반의 경량 모델로, 단일 최신 워크스테이션 GPU에서 대규모 가상 스크리닝을 실행할 수 있음. 5억 6,400만 개 이상 세포 상태 로 학습해 네 가지 주요 생물학적 개입에 대한 반응을 예측함"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38232": {
-   "id": "https://news.hada.io/topic?id=38232",
-   "title": "Show GN: 마티네 앱 — 서울 극장 영화 상영 회차를 가격순으로 비교",
-   "link": "https://news.hada.io/topic?id=38232",
-   "published": "2026-12-02T15:25:28+09:00",
-   "summary": [
-    "서울 극장의 영화 상영 회차를 시간과 가격으로 비교하는 앱 마티네(matinee)를 만들었습니다. 영화관입장권통합전산망(KOBIS)에 극장이 올린 상영시간표를 매일 모으고, 각 극장 공식 요금표로 회차마다 정가를 계산합니다. CGV·메가박스·롯데시네마와 독립·예술영화관을 한 화면에서 싼 순서대로 볼 수 있습니다. 통신사 멤버십 할인을 고르면 그 조건으로 다시 계산하고, 보고 싶은 영화에 재개봉 알림을 걸 수 있습니다. 낮 공연을 뜻하는 마티네와 이름이 같아서,…"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38231": {
-   "id": "https://news.hada.io/topic?id=38231",
-   "title": "Show GN: HIMI – 기구 없이 집에서 하는 맨몸 운동, 체력을 재서 8주 계획을 짜 주는 iOS 앱",
-   "link": "https://news.hada.io/topic?id=38231",
-   "published": "2026-12-02T15:16:22+09:00",
-   "summary": [
-    "처음에 턱걸이, 2분 푸시업, 플랭크, 스쿼트를 재면 그 결과로 동작 난이도와 횟수를 정해 8주 계획을 짭니다. 철봉이 없으면 턱걸이는 빼고 짭니다.",
-    "목표를 두 번 연속 채우면 한 단계 올라가고, 힘든 날 일부만 기록해도 다음 계획이 맞춰집니다. 4주마다 다시 잽니다."
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38230": {
-   "id": "https://news.hada.io/topic?id=38230",
-   "title": "Voxtral Transcribe 3: 내부 구조 살펴보기",
-   "link": "https://news.hada.io/topic?id=38230",
-   "published": "2026-12-02T15:08:06+09:00",
-   "summary": [
-    "Mistral에서 2026년 12월 1일에 mistral.ai 에 올린 글임.",
-    "Voxtral Transcribe 3 와 Voxtral Transcribe Realtime 3 의 구조와 학습 방법을 설명하고 받아쓰기와 화자 구분에서 최고 수준 점수를 낸다고 함."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38229": {
-   "id": "https://news.hada.io/topic?id=38229",
-   "title": "Show GN: Equalang - 수식·표 레이아웃을 유지하는 PDF 번역과 웹·영상·통화 대조 번역기",
-   "link": "https://news.hada.io/topic?id=38229",
-   "published": "2026-12-02T15:07:27+09:00",
-   "summary": [
-    "레이아웃 보존 문서 번역: PDF(2단 논문·도표·캡션 연결 포함), Word, PPT, Excel(수식 참조 시트명 보존), EPUB의 레이아웃과 LaTeX 수식·표를 원래 자리에 유지한 채 번역하며, 원문+번역문 나란히 보기 PDF도 출력합니다.",
-    "Zotero 7/8 오픈소스 플러그인: 논문 열람 중 클릭 한 번으로 원문 레이아웃을 살린 대조 번역과 문맥 사전 조회를 지원합니"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "sent": false
-  },
-  "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html": {
-   "id": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
-   "title": "마이크로소프트, AI 지원 ISP 공격으로 피어 서버 3대가 13분 만에 침해된 사건 상세 공개",
-   "link": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
-   "published": "2026-12-02T15:22:12+09:00",
-   "summary": [
-    "마이크로소프트가 미확인 인터넷 서비스 제공업체(ISP)에서 발생한 AI 기반 보안 테스트 플랫폼 CyberStrikeAI를 활용한 빠르고 적응적인 침입 사건을 공개함.",
-    "공격 기법은 대체로 익숙한 것이었으나 AI 도구로 공격 속도와 적응력이 크게 높아졌음."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "sent": true
-  },
   "https://www.dailysecu.com/news/articleView.html?idxno=209912": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209912",
    "title": "메타엠 해킹에 금융·항공·교육·유통업계 피해 확산…콜센터 위탁 보안관리 도마 위",
@@ -127,30 +12,6 @@
    "cat": "security",
    "sent": true
   },
-  "https://www.dailysecu.com/news/articleView.html?idxno=209911": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209911",
-   "title": "클라우드 관리기업 옵스나우 해킹…고객정보와 AWS·Azure·GCP 연동 정보 유출",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209911",
-   "published": "2026-12-02T16:57:01+09:00",
-   "summary": [
-    "클라우드 관리 전문기업 옵스나우(OpsNow)가 외부 해킹 공격을 받아 고객 개인정보와 클라우드 연동에 필요한 정보가 유출된 사실이 확인됐다. 아마존웹서비스(AWS), 마이크로소프트 애저(Azure), 구글 클라우드 플랫폼(GCP) 연동 관련 정보까지 유출되면서 고객사 클라우드 환경의 추가 침해 가능성에 대한 조사가 필요해 보인다.외부 공격자 관리자 권한 가장해 시스템 접근옵스나우는 공식 홈페이지에 게시한 개인정보 유출 안내 및 사과문을 통해 지난 11월 25…"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=209910": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209910",
-   "title": "더존비즈온, ‘AI x 소프트웨이브 2026’서 실무 처리하는 AI 에이전트 공개",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209910",
-   "published": "2026-12-02T16:24:32+09:00",
-   "summary": [
-    "더존비즈온(공동대표 이강수·지용구)이 12월 2일부터 4일까지 서울 코엑스에서 열리는 ‘제11회 대한민국 소프트웨어대전, AI x 소프트웨이브 2026’에 참가해 업무를 직접 실행하는 인공지능(AI) 에이전트를 선보인다.올해 행사는 ‘인공지능 전환(AX) 시대의 중심, 소프트웨어!’를 주제로 350여 개 기업이 550여 개 부스를 운영한다.더존비즈온은 전시관 내 옴니이솔(OmniEsol), 아마란스 10(Amaranth 10), 위하고(WEHAGO) 등 자사 …"
-   ],
-   "source": "데일리시큐",
-   "cat": "ai",
-   "sent": true
-  },
   "https://news.hada.io/topic?id=38242": {
    "id": "https://news.hada.io/topic?id=38242",
    "title": "Show GN: Blyck - AI가 열려 있는 터미널·SSH·DB 화면을 직접 보고 명령을 실행하는 데스크톱 작업대",
@@ -158,18 +19,6 @@
    "published": "2026-12-02T18:07:33+09:00",
    "summary": [
     "Blyck은 터미널·SSH·DB·편집기를 한 창에 두고, AI 채팅(Claude 또는 Codex)이 지금 열려 있는 칸을 직접 읽고 필요한 명령이나 SQL을 실행하는 Windows·macOS 앱입니다. blyck.dev에서 받아 설치하면 카드 등록 없이 14일 체험이 시작되고, 앱 안의 예시 DB(작은 가게 주문 장부)에 \"지난달 가장 많이 팔린 상품 5개\"처럼 물어보면 흐름을 바로 볼 수 있습니다. Blyck을 만들고 있는 이종민입니다. AI에게 서버 문제를…"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38239": {
-   "id": "https://news.hada.io/topic?id=38239",
-   "title": "Show GN: Kubeast - 내 권한 안에서만 읽고 바꾸는 AI가 들어간 쿠버네티스 멀티 클러스터 웹 콘솔(Opensource)",
-   "link": "https://news.hada.io/topic?id=38239",
-   "published": "2026-12-02T16:50:09+09:00",
-   "summary": [
-    "Kubeast는 쿠버네티스 클러스터 여러 개를 웹 콘솔 하나에서 보고 관리하는 오픈소스예요. 콘솔 안의 AI 어시스턴트에게 클러스터 상황을 물어볼 수도 있어요. 위 링크의 체험판에서 설치나 가입, 메일 입력 없이 콘솔 화면 여덟 개를 바로 눌러 볼 수 있습니다. 화면은 예시 데이터로 채웠고, 체험판에는 모델이 없어서 AI 채팅엔 미리 준비한 대화가 나와요. 컴퓨터에서 보시면 편해요. 제가 혼자 만들고 있는 개인 프로젝트이고, MIT 라이선스로 공개했어요. 왜 …"
    ],
    "source": "GeekNews",
    "cat": null,
@@ -5410,6 +5259,95 @@
    "source": "HN",
    "cat": null,
    "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38408": {
+   "id": "https://news.hada.io/topic?id=38408",
+   "title": "Plain Text Accounting - 일반 텍스트 파일과 명령줄 도구로 하는 회계",
+   "link": "https://news.hada.io/topic?id=38408",
+   "published": "2026-12-05T16:35:20+09:00",
+   "summary": [
+    "Plain Text Accounting(PTA) 은 일반 텍스트 파일에 장부를 기록하고 Ledger, hledger, Beancount 같은 명령줄 친화적 소프트웨어로 회계 작업을 수행하는 방식임",
+    "plaintextaccounting.org 는 PTA 커뮤니티의 도구, 문서, 활용 방법을 모은 포털로, 회계 기초부터 앱 비교와 실무 예제까지 연결함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38406": {
+   "id": "https://news.hada.io/topic?id=38406",
+   "title": "Show GN: Lyrimuse - 지금 듣는 노래 가사를 메뉴바·노치·화면 위에 띄워 주는 맥 앱",
+   "link": "https://news.hada.io/topic?id=38406",
+   "published": "2026-12-05T15:11:41+09:00",
+   "summary": [
+    "플로팅 가사, 메뉴바, 노치 아래 캡슐(다이내믹 아일랜드 스타일), Touch Bar, 가사 창 중에서 골라서 표시, 단어 단위 싱크"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38405": {
+   "id": "https://news.hada.io/topic?id=38405",
+   "title": "P-256, ED25519, Curve25519를 사용하는 SSH 및 PGP 키를 찾아 교체하는 방법",
+   "link": "https://news.hada.io/topic?id=38405",
+   "published": "2026-12-05T14:32:33+09:00",
+   "summary": [
+    "장기 사용 SSH 및 PGP 키 가운데 256비트 타원곡선을 사용하는 키를 점검하고 교체할 것을 권고함. 즉시 모든 일을 중단하기보다는 향후 3개월 안에 대응하는 것이 신중함",
+    "Google은 2027년 3월 17일 이후 ECDSA P-256 루트 및 중간 CA 인증서 수용을 중단 함. 고비용의 256비트 타원곡선 공격이 존재할 가능성을 뒷받침하는 정황이지만, 공격의 존재가 확인된 것은 아님"
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html": {
+   "id": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+   "title": "상용 아이폰 스파이웨어 'UltraMob', 애플 앱스토어에서 6개월간 탐지되지 않아",
+   "link": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+   "published": "2026-12-05T14:55:22+09:00",
+   "summary": [
+    "이탈리아 스파이웨어 업체 Robco SpA가 만든 'UltraMob'이 애플 앱스토어에 'MySupport'라는 이름으로 올라와 약 6개월간 탐지되지 않았다. 이탈리아 디지털 권리 단체 Osservatorio Nessuno가 이를 밝혀냈으며, 주요 타깃은 이탈리아의 iPhone 사용자였다.",
+    "앱은 2026년 3월 31일 MKV Srls 명의로 게시됐고 Sensor Tower 기준 다운로드는 5,000회 미만이었다. 앱은 네트워크와 통화 문제를 진단한다며 주변 기지국 정보와 기술 정보에 접근했고, 현재는 앱스토어에서 삭제된 상태다.",
+    "공격 방식은 iOS 단축어(Shortcuts)를 감염 활성화 장치로 사용하는 것이다. 단축어에서 MySupport 앱(com.mkv.MobAssistance)을 호출해 C2 주소와 기기 식별자를 가져오며, 'Pro' 코드를 입력하면 WebSocket으로 C2 연결을 맺고 APNs 기기 토큰도 서버로 전송한다.",
+    "피싱 인프라는 Very Mobile, TIM, Vodafone, WindTre, Lyca Mobile, Kena Mobile 등 이탈리아 통신사를 사칭한 사이트와 로토 이탈리아 사칭 사이트로 구성됐다. 안드로이드 사용자에게는 'Smart Scan' APK를 설치하게 하고 Google Play 프로텍트를 끄도록 유도했으며, 기업 소유 기기나 통신 이용자는 특히 주의해야 한다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=209980": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209980",
+   "title": "[단독] 사이먼글로벌보험중개 해킹…주민번호·질병 진단명 유출 위험, 지난해 해킹 올해 확인",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209980",
+   "published": "2026-12-05T16:35:05+09:00",
+   "summary": [
+    "국내외 보험·재보험 중개사 사이먼글로벌보험중개(SGIS)가 해킹을 당해 고객 개인정보가 유출됐거나 유출 가능성이 제기됐다. 주민등록번호, 연락처, 보험 가입 내역, 사고일자, 손해유형, 질병 진단명 등 20여 개 항목이 피해 대상에 포함됐다.",
+    "공격은 2025년에 발생했지만 회사는 2026년 11월 말에야 유출 정황을 파악했다. 공격자는 단체상해보험 앱의 인증 절차 취약점을 악용했으며, 회사는 엑셀 파일 다운로드 경로 차단, 앱 서버 중지, 접근키 교체, 접속 IP 제한 등의 조치를 했다고 밝혔다.",
+    "질병 진단명은 개인정보보호법상 민감정보에 해당하며, 주민번호와 보험 정보가 결합되면 명의도용이나 보험금 사칭 보이스피싱에 악용될 수 있다. 단체보험 특성상 고객사 임직원의 가족 정보까지 피해 범위에 포함됐을 가능성이 있다.",
+    "회사는 글로벌 매출 224억원, 재보험료 취급액 3000억원 이상의 규모를 가진 업체다. 이번 사고는 보험사로부터 개인정보 처리를 위탁받은 업체에서 발생했기에, 개인정보보호법 제26조에 따른 위탁사의 수탁사 관리·감독 책임도 함께 점검해야 한다. 피해 인원과 접속기록 보관 여부 등은 아직 공개되지 않았다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=209979": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209979",
+   "title": "[단독] 다날엔터 음원 플랫폼 ‘오로라’ 해킹으로 회원 2,625명 개인정보 유출…주민번호·계좌번호 포함",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209979",
+   "published": "2026-12-05T15:44:18+09:00",
+   "summary": [
+    "다날엔터테인먼트가 운영하는 글로벌 음원 유통 플랫폼 '오로라(AURORA)'에서 회원 2,625명의 개인정보가 유출됐다. 유출 항목에는 이름, 연락처, 이메일, 주소 등과 함께 주민등록번호, 예금주, 계좌번호, 사업자 정보가 포함됐다.",
+    "외부 공격자는 11월 29일 오로라 회원 로그인 처리 과정의 보안 취약점을 악용해 회원 정보에 접근했고, 운영사는 다음 날인 30일 유출을 확인했다. 회사는 외부 접속을 전면 차단하고 취약점을 보완했으며 관계기관에 신고했다고 밝혔다.",
+    "음원 정산을 위해 개인회원은 주민번호와 계좌정보를 필수로 받는 구조였다. 연락처와 계좌가 함께 유출됐다면 정산 담당자를 사칭한 피싱이나 금전 사기에 악용될 우려가 크다.",
+    "운영사는 회원별로 유출 항목이 다를 수 있다고 밝혔으며, 주민번호가 유출된 인원과 주민번호·계좌번호가 함께 노출된 인원은 공개하지 않았다. 같은 비밀번호를 쓰는 다른 사이트의 비밀번호 변경과 문자 링크 및 인증번호 요구에 응하지 말 것을 권고했으며, 피해 보상 기준은 제시되지 않았다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 5,
    "sent": false
   }
  },
