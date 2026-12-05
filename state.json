@@ -1,61 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=38216": {
-   "id": "https://news.hada.io/topic?id=38216",
-   "title": "워런 버핏 별세",
-   "link": "https://news.hada.io/topic?id=38216",
-   "published": "2026-12-02T09:37:37+09:00",
-   "summary": [
-    "Warren Buffett이 96세로 별세했으며 Berkshire Hathaway가 사망 소식을 발표함. 약 1,600억 달러의 개인 재산을 일군 투자자이자 자선사업가였음",
-    "Berkshire를 이끈 60년 동안 연복리 수익률 약 20% 를 기록해 S&P 500의 거의 두 배에 달하는 성과를 냄"
-   ],
-   "cat": null,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38215": {
-   "id": "https://news.hada.io/topic?id=38215",
-   "title": "Cursor가 이제 Grok Build가 됩니다",
-   "link": "https://news.hada.io/topic?id=38215",
-   "published": "2026-12-02T09:30:02+09:00",
-   "summary": [
-    "AI 개발 시대를 열었던 Cursor가 SpaceX에 인수된 뒤, 이제 Grok Build로 이름을 바꿈",
-    "기존 IDE 기능, 에이전트 세션, 타사 모델 지원은 그대로 이용할 수 있음"
-   ],
-   "cat": "ai",
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38214": {
-   "id": "https://news.hada.io/topic?id=38214",
-   "title": "Show GN: 지역별 용달 요금 – 실제 화물 운송 5년 데이터 기반 요금 통계",
-   "link": "https://news.hada.io/topic?id=38214",
-   "published": "2026-12-02T09:20:44+09:00",
-   "summary": [
-    "전국 17개"
-   ],
-   "cat": null,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38213": {
-   "id": "https://news.hada.io/topic?id=38213",
-   "title": "Ask GN: Flutter/RN 앱을 iOS 로 처음 내보낼 때 제일 오래 걸린 단계가 뭐였나요?",
-   "link": "https://news.hada.io/topic?id=38213",
-   "published": "2026-12-02T09:17:40+09:00",
-   "summary": [],
-   "cat": null,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38212": {
-   "id": "https://news.hada.io/topic?id=38212",
-   "title": "슬롭 코드 패턴 총정리",
-   "link": "https://news.hada.io/topic?id=38212",
-   "published": "2026-12-02T09:03:52+09:00",
-   "summary": [
-    "슬롭(slop) 은 겉보기엔 멀쩡하지만 코드만 늘리고 유지보수를 어렵게 만드는 코드를 뜻함. AI가 작성한 코드에서 발견한 패턴을 위험도와 수정 방법까지 함께 정리함",
-    "불필요한 추상화는 목적이 불분명한 저수준 클래스, 사라진 의존성을 붙잡는 파사드, 한 번만 쓰는 재사용 구조 등으로 나타남"
-   ],
-   "cat": "ai",
-   "sent": true
-  },
   "https://news.hada.io/topic?id=38237": {
    "id": "https://news.hada.io/topic?id=38237",
    "title": "Show GN: Stikeo - AI로 3D 아이콘을 생성하고 배포하는 서비스",
@@ -208,19 +152,6 @@
    "cat": null,
    "sent": false
   },
-  "https://news.hada.io/topic?id=38222": {
-   "id": "https://news.hada.io/topic?id=38222",
-   "title": "ATProto의 비공개 데이터 프로토콜, 베타 출시",
-   "link": "https://news.hada.io/topic?id=38222",
-   "published": "2026-12-02T10:33:09+09:00",
-   "summary": [
-    "atproto spaces 공개 베타가 출시되어, 인터넷 전체가 아닌 특정 사람이나 그룹에 데이터를 공유하는 소셜 앱을 개발할 수 있게 됨",
-    "Space 는 개인의 PDS에 데이터를 저장하는 기존 구조를 유지하면서 접근 경계를 설정하며, 권한을 받은 사람이나 앱은 해당 Space 안의 모든 데이터 에 접근할 수 있음"
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "sent": true
-  },
   "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html": {
    "id": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
    "title": "마이크로소프트, AI 지원 ISP 공격으로 피어 서버 3대가 13분 만에 침해된 사건 상세 공개",
@@ -269,30 +200,6 @@
    "source": "HN",
    "cat": null,
    "sent": false
-  },
-  "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/": {
-   "id": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-   "title": "AI 일러스트는 이미지 모델보다 코드 기반이 더 유용하다",
-   "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-   "published": "2026-12-02T10:56:11+09:00",
-   "summary": [
-    "코드로 생성하는 AI 일러스트가 이미지 모델 결과물보다 실용적이라는 주장을 다룬다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "sent": true
-  },
-  "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/": {
-   "id": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
-   "title": "취약점 공포와 불확실성을 그만하자",
-   "link": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
-   "published": "2026-12-02T09:52:21+09:00",
-   "summary": [
-    "과장된 취약점 보도와 불필요한 우려를 비판하는 글이다."
-   ],
-   "source": "HN",
-   "cat": "security",
-   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=209912": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209912",
@@ -545,19 +452,6 @@
     "Google has announced new Android security and privacy improvements to protect users against online scams, suspicious calls, and social engineering attacks."
    ],
    "source": "Bleeping",
-   "cat": "security",
-   "sent": true
-  },
-  "https://xetera.dev/article/finding-your-isp-routers-credentials": {
-   "id": "https://xetera.dev/article/finding-your-isp-routers-credentials",
-   "title": "ISP 공유기의 기본 관리자 계정 정보를 찾는 방법",
-   "link": "https://xetera.dev/article/finding-your-isp-routers-credentials",
-   "published": "2026-12-02T09:08:29+09:00",
-   "summary": [
-    "인터넷 제공업체(ISP) 공유기의 로그인 자격 증명을 찾는 방법을 다룬 글이다.",
-    "Finding your ISP router's credentials"
-   ],
-   "source": "HN",
    "cat": "security",
    "sent": true
   },
@@ -5425,6 +5319,141 @@
    "cat": "ai",
    "score": 3,
    "sent": true
+  },
+  "https://news.hada.io/topic?id=38399": {
+   "id": "https://news.hada.io/topic?id=38399",
+   "title": "secp256k1(Bitcoin의 타원곡선)을 펜 플로터로 그려봤다",
+   "link": "https://news.hada.io/topic?id=38399",
+   "published": "2026-12-05T10:31:51+09:00",
+   "summary": [
+    "타원곡선 시각화 논문을 코드로 구현하고 파이프라인을 다시 만들어, 비트코인이 쓰는 secp256k1 곡선을 펜 플로터로 그리는 앱을 만들었다. 초기에는 Blender를 거치는 번거로운 방식이었으나 이를 직접 재구축했다.",
+    "Claude Opus 4.6으로 논문을 읽고 코드를 작성했고, 파이프라인을 재구축하는 과정에서 발생한 버그는 Claude Fable로 수정했다. 글은 AI 도구를 활용한 구현 과정을 공유하는 데 초점이 맞춰져 있다.",
+    "secp256k1의 상수에는 출처가 설명되지 않은 값이 없지만, Satoshi Nakamoto가 이 곡선을 고른 이유를 밝힌 적은 없다. 따라서 상수 선택 배경은 확인되지 않은 상태다.",
+    "정갈한 수학 시각화와 달리 작가는 만화와 SF에서 영감을 받아 타원곡선을 신, 세계, 영웅, 선사시대 조각상 같은 형상으로 그렸다. 암호 곡선을 예술 작업으로 재해석한 사례로 볼 수 있다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38398": {
+   "id": "https://news.hada.io/topic?id=38398",
+   "title": "AEON-crypto: Claude의 구조화 격자 공격까지 막는다고 주장하는 양자내성 2-adic 암호 스위트 (Rust)",
+   "link": "https://news.hada.io/topic?id=38398",
+   "published": "2026-12-05T10:04:22+09:00",
+   "summary": [
+    "이 프로젝트는 유한체, S-box, RSA/ECC, SHA 없이 2-adic 정수(ℤ₂)와 아이젠슈타인 국소환 위에 설계한 양자내성 암호 스위트다. 작성자는 Claude 모델을 활용한 구조화 격자 공격도 막을 수 있다고 밝혔다.",
+    "구성 요소는 S-box 없는 10라운드 블록/스트림 암호 AEON-256, AEAD인 AEON-Lacunary Seal, MPC-in-the-Head 방식 서명 AEON-ZK Sign, 키 캡슐화 방식 MF-KEM-256과 EBAST-KEM v2로 이루어진다.",
+    "구현은 순수 Rust이며 부동소수점을 쓰지 않고 상수 시간으로 동작하도록 만들었다. 명세 문서, 회귀 테스트, 전체 데모 예제가 함께 제공된다.",
+    "작성자는 AEON-256을 깰 수 있다면 도전해 보라고 공개 검증을 요청하고, 분석이나 공격 아이디어는 이슈로 남겨 달라고 했다. 다만 보안성은 외부 암호 분석을 거쳐야 평가할 수 있으며, 현재 글만으로는 검증되지 않았다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38396": {
+   "id": "https://news.hada.io/topic?id=38396",
+   "title": "신뢰할 만한 소식통에게 ECC P-256이 깨졌다는 소식을 들었다",
+   "link": "https://news.hada.io/topic?id=38396",
+   "published": "2026-12-05T09:32:50+09:00",
+   "summary": [
+    "Bruce Schneier는 신뢰할 만한 소식통으로부터 ECC P-256이 깨졌다는 소식을 들었다고 전했다. 세부 내용은 알려지지 않았고, 암호학에서 깨졌다는 말이 곧 실제 운영 시스템을 공격할 수 있다는 뜻은 아니라고 덧붙였다.",
+    "NSA는 일부 현행 암호 체계의 보안에 영향을 주는 새로운 발견을 이유로 양자내성암호(PQC)로의 즉각적인 전환을 촉구했다. 점검 우선순위가 256비트 타원곡선 암호의 약화를 의심하게 하지만, 구체적인 공격 방식이나 실질적 영향은 공개되지 않았다.",
+    "하이브리드 키 교환이 필요한 경우 NSA는 IETF RFC 10024를 따르도록 권고했다. 현재로서는 256비트 타원곡선 기반 시스템을 점검하고 PQC 전환 계획을 앞당겨야 한다는 실무적 시사점이 크다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38395": {
+   "id": "https://news.hada.io/topic?id=38395",
+   "title": "libkrun - 프로그램에 microVM 기반 프로세스 격리를 추가하는 라이브러리",
+   "link": "https://news.hada.io/topic?id=38395",
+   "published": "2026-12-05T09:30:02+09:00",
+   "summary": [
+    "애플리케이션에서 가벼운 가상 머신(microVM)을 띄워 프로세스를 별도 커널에서 실행 할 수 있게 하는 동적 라이브러리",
+    "가상 머신 모니터(VMM)와 가상 디스크, 파일 공유, 네트워크 등 필요한 장치를 묶어 Rust와 C API로 VM을 구성하고 실행 할 수 있게 함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://echo.ls/dots-cwc/": {
+   "id": "https://echo.ls/dots-cwc/",
+   "title": "My OpenAI Dot made a discovery without me asking",
+   "link": "https://echo.ls/dots-cwc/",
+   "published": "2026-12-05T09:32:42+09:00",
+   "summary": [
+    "Article URL: https://echo.ls/dots-cwc/ Comments URL: https://news.ycombinator.com/item?id=50768834 Points: 107 # Comments: 24"
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys": {
+   "id": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+   "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+   "link": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+   "published": "2026-12-05T07:28:51+09:00",
+   "summary": [
+    "Google은 ECDSA P-256 곡선을 쓰는 루트 및 중간 CA 인증서를 2027년 3월 17일 이후 받아들이지 않겠다고 발표했다. 약 100일이라는 짧은 기간과 웹 트래픽의 약 25%에 영향을 준다는 점에서 256비트 타원곡선이 값비싼 방식으로 깨졌을 가능성의 강한 근거로 보인다.",
+    "장기간 쓰는 SSH와 PGP 키도 같은 위험에 놓여 있으므로 다음 석 달 안에 점검하는 것이 합리적이라고 저자는 본다. 시스템에서 ssh-add -L 명령으로 nistp256 또는 25519 키를 찾고, gpg -k 명령으로 PGP 키를 찾을 수 있다.",
+    "양자내성 SSH 키(mldsa44-ed25519)는 OpenSSH 10.6p2에서 지원되며, Ubuntu 26.04.1의 10.2p1에는 없다. GitHub는 아직 ML-DSA SSH 키를 지원하지 않아, 대안으로 ssh-keygen -t ecdsa -b 384 명령으로 P-384 키를 만들거나 RSA-4096을 쓰라고 권했다.",
+    "하드웨어 키(-sk)는 -b 옵션이 무시되므로 생성된 키가 실제로 P-384인지 확인해야 한다. Bitwarden은 ED25519와 RSA SSH 키만 지원한다는 점도 짚었으며, 새 키 검증 후 이전 키는 서비스와 에이전트에서 등록 해제해야 한다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645": {
+   "id": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
+   "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+   "link": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
+   "published": "2026-12-05T07:12:40+09:00",
+   "summary": [
+    "Article URL: https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645 Comments URL: https://news.ycombinator.com/item?id=50767641 Points: 102 # Comments: 49"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://github.com/needlestack/lest-c64": {
+   "id": "https://github.com/needlestack/lest-c64",
+   "title": "C64 3D first person game written in assembly by an LLM",
+   "link": "https://github.com/needlestack/lest-c64",
+   "published": "2026-12-05T04:33:25+09:00",
+   "summary": [
+    "이 프로젝트는 수정하지 않은 Commodore 64에서 부드럽고 선명한 1인칭 3D 게임 Lest를 구현하는 것이 목표였다. 기존 C64 3D 게임은 보통 10fps 미만이었고 그래픽이 매우 거칠었다.",
+    "화면을 비트맵 대신 문자 모드로 그리고, 수많은 렌더링 프레임을 샘플링해 문자 맵을 만들었다. 장면을 수직으로 뒤집어 상단 레이캐스트만 계산하고, 이전 프레임 힌트와 모서리 이진 탐색, 벽 이음새 투영, 변경 영역만 갱신하는 캐싱 기법을 썼다.",
+    "모든 개체는 하드웨어 스프라이트로 처리하며, 미리 계산한 영역으로 컬링하고 프레임별 가림 스탬프로 가림을 처리한다. 게임 형식의 단순화 규칙을 활용하고 6502 기법과 테이블 메모리 정렬을 적용했다.",
+    "플레이는 브라우저 카트리지 이미지, 1541 디스크 이미지, VICE 에뮬레이터, EasyFlash 카트리지로 가능하다. 디스크는 패스트 로더 때문에 실제 또는 정확히 에뮬레이션된 드라이브가 필요하며, 빌드에는 Node.js 26, ImageMagick 7, GoatTracker 2 v2.76 패치가 필요하다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=209972": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209972",
+   "title": "[이슈 진단] 더존비즈온·메타엠 이어 누적 고객사 400곳 이상 스펙트라 해킹...네이트 유출 정황, 추가 피해 기업 확산 우려",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209972",
+   "published": "2026-12-05T10:48:52+09:00",
+   "summary": [
+    "기업용 상담 솔루션 업체 스펙트라가 해킹당했다. 회사는 12월 2일 0시 22분 외부인의 비인가 접근을 인지해 KISA에 신고했고, 공격 시점은 11월 30일부터 12월 2일 사이로 추정된다. 사내 서버와 구독형 서비스 운영 서버 일부가 침해됐다.",
+    "12월 4일 네이트커뮤니케이션즈는 스펙트라가 운영하는 고객센터 이메일 상담 시스템에서 외부인이 고객 이메일 주소를 무단 조회하고 추출한 정황을 확인했다고 밝혔다. 추출 파일의 외부 반출 여부와 피해 규모는 조사 중이다.",
+    "스펙트라는 1999년 설립된 업체로 2025년 기준 400곳 이상의 고객사에 솔루션을 공급했다. 더존비즈온 해킹으로 11월 25일 기준 53곳이 유출 우려에 놓였고, 메타엠 해킹으로는 코인원, 메가커피, 번개장터 등이 피해를 입었다.",
+    "상담 시스템에 쌓인 문의 내용과 서비스 이용 정보가 피싱에 악용될 수 있다. 기업은 외부 업체의 데이터 저장 위치, 고객사별 분리, 키 관리, 계약 종료 후 파기 여부를 점검하고 공급업체의 ISO/IEC 27001 적용 범위도 확인해야 한다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 5,
+   "sent": false
   }
  },
  "last_sent": "2026-12-05"
