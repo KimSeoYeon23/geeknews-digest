@@ -126,19 +126,6 @@
    "cat": "ai",
    "sent": true
   },
-  "https://news.hada.io/topic?id=38226": {
-   "id": "https://news.hada.io/topic?id=38226",
-   "title": "GTA 6와 저작권의 무기화",
-   "link": "https://news.hada.io/topic?id=38226",
-   "published": "2026-12-02T12:34:19+09:00",
-   "summary": [
-    "Take-Two가 유출된 GTA 6 콘솔 빌드를 PC에서 실행하려는 프로젝트 에 DMCA 통지 4건을 보냈고, GitHub는 원본과 포크를 합쳐 약 1만 100개 저장소를 비활성화 함. 저작권 집행이 별도로 작성된 재컴파일 도구에까지 미칠 수 있는지가 쟁점임",
-    "Take-Two는 VIctory 포크에 Rockstar의 코드나 게임 자산이 들어 있는 구체적인 파일을 특정하지 않았음 . GitHub는 기술적 보호조치 우회 여부를 판단할 정보가 부족했지만, 통지에 담긴 다른 저작권 주장을 근거로 저장소를 비활성화함"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "sent": false
-  },
   "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html": {
    "id": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
    "title": "마이크로소프트, AI 지원 ISP 공격으로 피어 서버 3대가 13분 만에 침해된 사건 상세 공개",
@@ -151,18 +138,6 @@
    "source": "THN",
    "cat": "security",
    "sent": true
-  },
-  "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0": {
-   "id": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
-   "title": "TinyGo 0.45.0 Released",
-   "link": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
-   "published": "2026-12-02T12:49:59+09:00",
-   "summary": [
-    "Article URL: https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0 Comments URL: https://news.ycombinator.com/item?id=50724771 Points: 120 # Comments: 14"
-   ],
-   "source": "HN",
-   "cat": null,
-   "sent": false
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=209912": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209912",
@@ -342,18 +317,6 @@
    ],
    "source": "데일리시큐",
    "cat": "security",
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=209897": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209897",
-   "title": "기업 AI 성패 가르는 1순위는 ‘보안·거버넌스’, 2순위는 ‘데이터 정비’",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209897",
-   "published": "2026-12-02T12:57:52+09:00",
-   "summary": [
-    "인공지능(AI) 도입 성과를 결정짓는 핵심 요소는 AI 모델의 성능이나 예산 규모가 아닌 보안·거버넌스 체계와 정비된 데이터라는 조사 결과가 나왔다.파수 AI(대표 조규곤)는 국내 주요 기업과 기관의 AI·IT·보안 담당자 134명을 대상으로 진행한 설문조사 보고서 를 2일 공개했다.파수 AI 산하 연구조직인 FDI 리서치는 지난 10월 국내 조직의 AI 활용 데이터 관리 현황을 파악하기 위해 이번 조사를 실시했다.조사 결과 응답자들은 A"
-   ],
-   "source": "데일리시큐",
-   "cat": "ai",
    "sent": true
   },
   "https://d2.naver.com/news/4996935": {
@@ -5506,6 +5469,22 @@
     "공격은 10월 27일 시험 환경에 설치된 외부업체 API를 겨냥해 시작됐다. 일부 서버에는 웹방화벽을 거치지 않는 접속을 막는 설정이 빠져 있었고, 공격자는 11월 8일 시험 환경 내부에 침입해 11일과 15~16일 고객정보를 반출했다.",
     "회사는 이상을 발견한 뒤 시험 환경의 모든 서버를 중단했다. 사내 규정상 실데이터 사용에는 별도 승인과 보호조치가 필요했지만 이번 시험은 일반 신청만으로 진행됐다.",
     "운영 중인 핵심 데이터베이스 침입이나 고객 계좌의 부정거래는 확인되지 않았다. 국내 금융사도 실데이터가 어느 시험 서버에 복사됐는지, 반입 승인과 접근 통제가 실제 작동하는지 점검할 필요가 있다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=209978": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209978",
+   "title": "F5, 제니티 7억 달러 인수 추진…AI 에이전트가 실행하는 작업까지 통제",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209978",
+   "published": "2026-12-05T12:48:29+09:00",
+   "summary": [
+    "애플리케이션·API 보안 기업 F5가 AI 에이전트 보안 전문기업 제니티(Zenity)를 약 7억 달러(한화 약 9,260억 원)에 인수하는 계획을 12월 3일 발표했다. AI 에이전트는 사용자의 지시를 받아 업무용 앱에 접속해 데이터를 조회하거나 변경하는 프로그램으로, 보안의 관심 대상이 사용자의 입력에서 에이전트가 실제로 실행하는 작업까지 넓어지고 있다는 점이 인수의 배경이다.",
+    "F5는 제니티의 에이전트 행동 분석 기술을 자사 제품과 결합해 기업용 AI가 업무 시스템에서 수행하는 작업을 실시간으로 통제할 계획이다. 통합 구상은 제니티가 파악한 에이전트의 권한과 행동을 F5가 관찰하는 앱·API 통신과 연결하는 방식이며, 예를 들어 에이전트가 고객정보를 조회할 때 어떤 권한으로 어느 앱에 접근했는지, 요청한 업무 범위에 맞는지 확인하는 것이 목표다. 위험한 요청은 실행 단계에서 차단하는 것을 지향하며, 퍼블릭 클라우드와 기업 자체 데이터센터 환경을 모두 지원할 예정이다.",
+    "거래는 통상적인 거래 조정 조건이 붙은 약 7억 달러 기준이며, 제니티 직원의 근속을 위한 주식 보상은 별도로 책정된다. 거래 종결에는 규제당국 승인 등이 필요하고, F5는 2027회계연도 2분기에 절차를 마칠 것으로 예상했다.",
+    "실무적으로는 AI 에이전트를 도입한 기업이 에이전트의 권한 범위와 실행 행동을 함께 점검하고, 요청 의도와 실제 작업이 일치하는지 실시간으로 감시하는 체계가 필요해지고 있다는 신호로 볼 수 있다."
    ],
    "source": "데일리시큐",
    "cat": "security",
