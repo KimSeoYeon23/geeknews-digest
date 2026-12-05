@@ -1,17 +1,5 @@
 {
  "items": {
-  "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/": {
-   "id": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/",
-   "title": "WhatsApp, 구형 iOS 기기의 로그인 차단",
-   "link": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/",
-   "published": "2026-12-02T22:05:42+09:00",
-   "summary": [
-    "WhatsApp이 악성코드 공격으로부터 기기를 보호하기 위해 오래된 iOS 버전을 사용하는 iPhone 사용자들을 모두 로그아웃시키고 로그인을 막고 있다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "sent": true
-  },
   "https://news.hada.io/topic?id=38250": {
    "id": "https://news.hada.io/topic?id=38250",
    "title": "Tecolot - macOS 네이티브 터미널",
@@ -75,18 +63,6 @@
    "source": "HN",
    "cat": "ai",
    "sent": true
-  },
-  "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this": {
-   "id": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
-   "title": "Don't Trust People Who Talk Like This",
-   "link": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
-   "published": "2026-12-02T21:37:23+09:00",
-   "summary": [
-    "Article URL: https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this Comments URL: https://news.ycombinator.com/item?id=50728302 Points: 436 # Comments: 186"
-   ],
-   "source": "HN",
-   "cat": null,
-   "sent": false
   },
   "https://huggingface.co/blog/allenai/molmoweb2": {
    "id": "https://huggingface.co/blog/allenai/molmoweb2",
@@ -5586,6 +5562,93 @@
    "published": "2026-12-05T13:52:49+09:00",
    "summary": [
     "Article URL: https://bspicesim.com/ Comments URL: https://news.ycombinator.com/item?id=50770393 Points: 129 # Comments: 37"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38417": {
+   "id": "https://news.hada.io/topic?id=38417",
+   "title": "허니토큰으로 AI 에이전트를 작업 범위 안에 가두기",
+   "link": "https://news.hada.io/topic?id=38417",
+   "published": "2026-12-05T22:00:20+09:00",
+   "summary": [
+    "배경: 기존 허니토큰(가짜 API 키, 비밀번호 등)은 공격자가 실제로 사용했을 때만 알림이 울려, 에이전트가 샌드박스를 벗어나거나 맡은 범위를 넘어서는 상황을 막지 못하고 사후 탐지에 그친다는 한계가 있다.",
+    "제안: Anthropic Frontier Red Team은 허니토큰을 거절 문자열로 만들어, 이 문자열이 모델 컨텍스트에 들어오는 순간 서빙 계층이 오류를 내고 응답을 중단하도록 했다. 사용하지 않고 읽기만 해도 멈추므로 기존 방식보다 즉각적이다.",
+    "구현: Claude Enterprise의 inference hooks(추론 직전에 모든 프롬프트를 가로채는 공개 사양 기반 장치)를 활용하는 방향이 소개됐다.",
+    "시사점: 에이전트 운영에서 범위 이탈을 행위 이후의 알림이 아니라 컨텍스트 유입 시점에 차단하는 사전 통제 수단으로 볼 수 있다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38416": {
+   "id": "https://news.hada.io/topic?id=38416",
+   "title": "OpenAI의 행렬 곱셈 논문, 컴퓨터 과학의 더 어려운 문제를 해결함",
+   "link": "https://news.hada.io/topic?id=38416",
+   "published": "2026-12-05T21:32:21+09:00",
+   "summary": [
+    "배경: 행렬 곱셈 복잡도는 오래된 난제이며, 이번 결과는 OpenAI의 미공개 AI 모델이 이 문제를 풀어가는 과정에서 나왔고 독립 연구자들이 뒤늦게 이를 발견했다.",
+    "핵심: 모델은 목록의 모든 원소가 서로 다른지 확인하는 원소 구별 문제(element distinctness)의 하한을 증명했고, 이를 행렬 곱셈 결과에 활용했다. 중간 증명으로 불 회로의 초선형 하한에 도달해, 입력 크기에 비례하는 선형 하한을 넘어선 비자명한 불 회로 문제의 첫 사례가 됐다.",
+    "검증: 행렬 곱셈 결과는 Lean으로 증명됐으나, 논문이 길고 불명확하다는 점이 지적됐다.",
+    "시사점: AI가 수십 년간 풀리지 않던 복잡도 이론 문제에 기여한 사례로, AI가 산출한 증명을 형식 검증 도구로 확인하는 것의 중요성을 보여준다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38415": {
+   "id": "https://news.hada.io/topic?id=38415",
+   "title": "Show GN: 로컬 Qwen4 한국어 답의 한자 섞임, logit_bias 로 60건 중 0건까지 줄인 측정",
+   "link": "https://news.hada.io/topic?id=38415",
+   "published": "2026-12-05T21:17:47+09:00",
+   "summary": [
+    "배경: 로컬에서 Qwen4 35B-A3B(Q4_K_M)를 한국어로 사용할 때 답변 중간에 한자가 섞이는 문제가 있어, 질문 60개로 발생 빈도를 측정했다.",
+    "기본 측정: 기본 설정에서 llama.cpp는 60건 중 8건, Ollama는 60건 중 7건의 답에 한자가 섞였다.",
+    "해결 시도: 어휘 24만 8천 개 중 한자가 포함된 토큰 55,328개에 logit_bias -100을 적용하자 60건 모두 한자가 나타나지 않았다(0/60).",
+    "한계: 한자가 꼭 필요한 요청은 깨지고, 바이트 조각 토큰으로 만들어지는 한자는 logit_bias로 막지 못해 정규식 검사를 추가했다. 조건당 1회 측정이라 참고용이며, 토큰 목록과 스크립트는 저장소에 공개됐다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://tornikeo.com/your-attention-costs-100k/": {
+   "id": "https://tornikeo.com/your-attention-costs-100k/",
+   "title": "Attention Costs $100k",
+   "link": "https://tornikeo.com/your-attention-costs-100k/",
+   "published": "2026-12-05T19:41:53+09:00",
+   "summary": [
+    "Article URL: https://tornikeo.com/your-attention-costs-100k/ Comments URL: https://news.ycombinator.com/item?id=50772169 Points: 289 # Comments: 124"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://calmatters.digitaldemocracy.org/bills/b-29278": {
+   "id": "https://calmatters.digitaldemocracy.org/bills/b-29278",
+   "title": "California to require businesses to provide customers with human support",
+   "link": "https://calmatters.digitaldemocracy.org/bills/b-29278",
+   "published": "2026-12-05T17:00:58+09:00",
+   "summary": [
+    "Article URL: https://calmatters.digitaldemocracy.org/bills/b-29278 Comments URL: https://news.ycombinator.com/item?id=50771319 Points: 166 # Comments: 84"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://microsoft.github.io/FreeHand/": {
+   "id": "https://microsoft.github.io/FreeHand/",
+   "title": "FreeHand",
+   "link": "https://microsoft.github.io/FreeHand/",
+   "published": "2026-12-05T14:29:40+09:00",
+   "summary": [
+    "Article URL: https://microsoft.github.io/FreeHand/ Comments URL: https://news.ycombinator.com/item?id=50770612 Points: 116 # Comments: 54"
    ],
    "source": "HN",
    "cat": null,
