@@ -102,30 +102,6 @@
    "cat": null,
    "sent": false
   },
-  "https://news.hada.io/topic?id=38228": {
-   "id": "https://news.hada.io/topic?id=38228",
-   "title": "AI Slop : 리뷰에서 같은 질문이 돌아올 때",
-   "link": "https://news.hada.io/topic?id=38228",
-   "published": "2026-12-02T14:51:38+09:00",
-   "summary": [
-    "Codex 팀에서 일한 Kiriti의 인터뷰를 보고, 리뷰에서 반복되는 질문을 제품 동작과 테스트로 어떻게 남길지 정리했습니다. 특히 제가 지금 기여하고있는 트레이스라는 제품에 빗대어 생각해보았는데 글을 오랜만에 쓰는것도 있지만 글을 쓸때마다 시대에대한 불안과 기대, 회의감이 공존하는것 같습니다 ㅎㅎ"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38227": {
-   "id": "https://news.hada.io/topic?id=38227",
-   "title": "Show GN: vibe-check: 내 2026년 Claude Code / Codex 사용패턴 결산을 영수증 한 장으로 뽑아드립니다!",
-   "link": "https://news.hada.io/topic?id=38227",
-   "published": "2026-12-02T14:48:21+09:00",
-   "summary": [
-    "사이트의 프롬프트를 붙여 넣으면 에이전트가 내 로컬에 있는 Claude Code와 Codex 사용 기록을 집계해 영수증으로 만들어 줍니다. 영수증에는 지금까지 보낸 프롬프트 개수, 잔디밭, 사용 패턴, '아니'나 욕이 포함된 프롬프트 비율, 칭호 등등이 포함되며, 사이트에서 실제로 제가 올해 사용한 기록으로 만든 예시 영수증을 보실 수 있습니다. 저는 올해 약 2만개의 프롬프트를 보냈고 욕설이 포함된 프롬프트 비율이 6.4%입니다.. 에이전트가 집계한 통계를 …"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "sent": true
-  },
   "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html": {
    "id": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
    "title": "마이크로소프트, AI 지원 ISP 공격으로 피어 서버 3대가 13분 만에 침해된 사건 상세 공개",
@@ -174,162 +150,6 @@
    "source": "데일리시큐",
    "cat": "ai",
    "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=209909": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209909",
-   "title": "기업 79%가 AI 에이전트 실무 도입...전용 보안 솔루션 구축은 2%에 그쳐",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209909",
-   "published": "2026-12-02T14:40:42+09:00",
-   "summary": [
-    "전 세계 기업의 79%가 실제 업무 환경에 인공지능(AI) 에이전트를 도입했지만, 이를 관리하고 통제하기 위한 전용 아이덴티티 보안 도구를 갖춘 곳은 2%에 불과한 것으로 나타났다.엔터프라이즈 아이덴티티 보안 기업 세일포인트 테크놀로지 홀딩스는 연례 ‘네비게이트’ 컨퍼런스에서 이 같은 내용을 담은 ‘제5차 연례 아이덴티티 보안의 핵심 트렌드와 전략 보고서’를 2일 공개했다.이번 조사는 아이덴티티, IT, 사이버 보안, 리스크 분야의 글로벌 고위급 리더 340명…"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=209908": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209908",
-   "title": "델 테크놀로지스, 엔비디아 협력 강화...델 AI 데이터 플랫폼 고도화",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209908",
-   "published": "2026-12-02T14:35:25+09:00",
-   "summary": [
-    "델 테크놀로지스가 엔비디아와 협력해 ‘엔비디아 기반 델 AI 팩토리’의 핵심 구성요소인 ‘델 AI 데이터 플랫폼’을 고도화한다고 2일 밝혔다.이번 업그레이드는 스스로 판단하고 작업을 수행하는 인공지능(AI) 에이전트 확산에 맞춰 데이터 처리 속도를 높이고 보안 통제를 강화하는 데 초점을 맞췄다. 기업 현장에서 AI 에이전트가 시스템 전반의 데이터를 읽고 도구를 호출하려면 신뢰할 수 있는 데이터에 대한 신속한 접근과 엄격한 권한 통제가 필수적이다.델 테크놀로지스…"
-   ],
-   "source": "데일리시큐",
-   "cat": "ai",
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=209907": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209907",
-   "title": "가비아, 무료 ‘AI 도메인 가치평가’ 서비스 공개",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209907",
-   "published": "2026-12-02T14:23:43+09:00",
-   "summary": [
-    "가비아(공동대표 김홍국·원종홍)가 약 540만 건의 실거래 데이터를 기반으로 도메인의 잠재 가치를 산출하는 ‘AI 도메인 가치평가’ 서비스를 출시했다고 2일 밝혔다.도메인은 인터넷 주소를 넘어 이름의 희소성과 의미, 브랜드 활용 가능성에 따라 가치가 달라지는 디지털 자산이지만 일반 이용자가 객관적인 기준을 세우기는 어려웠다. 가비아는 이용자가 보유했거나 관심을 둔 도메인의 가치를 손쉽게 파악하도록 이번 서비스를 마련했다.이용자가 가비아 홈페이지 내 서비스 페이…"
-   ],
-   "source": "데일리시큐",
-   "cat": "ai",
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=209906": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209906",
-   "title": "인텔리빅스, ‘K-DEX 2026’서 AI 기술 선보여",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209906",
-   "published": "2026-12-02T14:14:43+09:00",
-   "summary": [
-    "인텔리빅스가 오는 8일부터 11일까지 경기도 고양시 킨텍스 제2전시장에서 열리는 ‘K-DEX 2026(대한민국 국제지상군방위산업전)’에 참가한다고 2일 밝혔다.인텔리빅스는 이번 전시에서 26년간 축적한 영상분석 AI 기술을 국방 분야에 적용한 주요 솔루션을 공개한다. 주력 전시 제품은 전천후 비전 AI 카메라 ‘빅스올캠(VIXallcam)’이다. 근적외선 기반 게이티드 이미징 광학 기술과 온디바이스 비전 AI를 결합한 센서로, 눈·비·안개·야간 등 시야 확보가…"
-   ],
-   "source": "데일리시큐",
-   "cat": "ai",
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=209905": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209905",
-   "title": "민병철유폰 해킹…수강 회원 개인정보·결제 내역·강사 평가정보까지 유출",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209905",
-   "published": "2026-12-02T14:09:59+09:00",
-   "summary": [
-    "전화·화상 영어교육 서비스를 제공하는 민병철유폰이 외부 해킹 공격으로 수강 회원과 무료수업 신청자의 개인정보가 유출된 사실을 확인했다. 회원 기본정보뿐 아니라 소속 회사명, 결제·환불 금액, 수강 이력, 강사 평가정보 등 교육 서비스 이용 과정에서 축적된 정보가 외부로 유출됐다.민병철유폰이 11월 30일 홈페이지에 게시한 개인정보 유출 사고 안내에 따르면, 지난 11월 20일 새벽 외부의 비정상적인 접근으로 수강 회원 정보가 유출됐다. 회사는 사고 발생 8일 …"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=209904": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209904",
-   "title": "AWS-오픈AI, 기업용 AI 보안과 현장 구축 지원 협력 확대",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209904",
-   "published": "2026-12-02T14:08:34+09:00",
-   "summary": [
-    "아마존웹서비스(AWS)와 오픈AI가 미국 라스베이거스에서 열린 ‘AWS 리인벤트 2026’에서 기업 고객의 인공지능(AI) 보안 강화와 실제 운영 환경 구축을 돕기 위한 파트너십 확대를 2일 발표했다.양사는 올해 초 체결한 협력을 바탕으로 고객이 기존 클라우드 인프라에서 오픈AI의 주요 모델을 활용하도록 지원해 왔다. 지난 6월 아마존 베드록에서 오픈AI 모델과 코딩 에이전트 ‘코덱스’가 제공된 이후 알파센스, 암젠, 오토데스크, 박스, JP모건 체이스 등 주…"
-   ],
-   "source": "데일리시큐",
-   "cat": "ai",
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=209903": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209903",
-   "title": "레드햇-IBM, AWS 마켓플레이스에 오픈소스 보안 솔루션 ‘라이트웰 네트워크’ 출시",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209903",
-   "published": "2026-12-02T14:05:37+09:00",
-   "summary": [
-    "레드햇과 IBM이 오픈소스 보안 솔루션 ‘라이트웰 네트워크’를 아마존웹서비스(AWS) 마켓플레이스를 통해 기업 고객에게 직접 제공한다고 2일 밝혔다.라이트웰 네트워크는 레드햇과 IBM이 공동으로 추진하는 프로젝트로, 기업이 기존에 사용하던 취약점 스캐너, 아티팩트 관리 시스템, CI/CD 워크플로와 그대로 연동된다. 개발팀은 이미 구축한 개발 프로세스를 바꾸지 않고도 취약점이 해결된 구성 요소를 바로 적용할 수 있다.기업 고객은 AWS 마켓플레이스를 통해 복잡…"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=209902": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209902",
-   "title": "크립토랩-서울대, 암호화 상태로 지형 분석하는 동형암호 기술 ‘HEarth’ 개발",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209902",
-   "published": "2026-12-02T13:51:40+09:00",
-   "summary": [
-    "크립토랩(대표 천정희)이 서울대학교 산학협력단과 함께 지형 데이터를 암호화한 상태에서 공간정보를 분석할 수 있는 동형암호 기반 소프트웨어 라이브러리 ‘HEarth(히어스) v1.0’을 공동 개발했다고 2일 밝혔다.고정밀 공간정보는 국토 개발과 디지털 트윈 구축에 필수적인 데이터지만 보안 문제로 외부 공개와 산업적 활용에 제약이 뒤따랐다. 양 기관은 암호를 풀지 않고도 데이터를 연산할 수 있는 동형암호 기술을 공간정보의 좌표와 구조적 특성에 맞게 적용해 원본 지…"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=209901": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209901",
-   "title": "HPE, 양자내성 암호화·실시간 데이터 분석 강화한 ‘논스톱 서버’ 3종 공개",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209901",
-   "published": "2026-12-02T13:44:50+09:00",
-   "summary": [
-    "휴렛팩커드 엔터프라이즈(HPE)가 인텔 제온 6 프로세서를 탑재한 내결함성 서버 신제품 ‘HPE 논스톱 서버’ 3종을 2일 공개했다.신제품은 엔트리급 모델인 T40 X6와 T50 X6, 하이엔드 모델인 T90 X6로 구성됐다. 기업의 핵심 업무를 상시 중단 없이 처리하도록 설계됐으며, 기존 운영 방식과 애플리케이션을 그대로 유지한 채 컴퓨팅과 네트워킹, 스토리지, 데이터 보호 기능을 현대화하는 데 초점을 맞췄다.HPE는 이번 신제품에 데이터 보안과 규제 준수 …"
-   ],
-   "source": "데일리시큐",
-   "cat": null,
-   "sent": false
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=209900": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209900",
-   "title": "코헤시티 데이터 보호 기술, AWS 백업에 통합...온프레미스 워크로드 보호 확대",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209900",
-   "published": "2026-12-02T13:36:01+09:00",
-   "summary": [
-    "코헤시티가 자사의 데이터 보호 기술을 AWS의 완전 관리형 백업 서비스인 ‘AWS 백업’에 통합해 온프레미스 및 자체 관리 워크로드까지 보호 범위를 넓혔다고 2일 밝혔다.AWS 백업은 AWS 서비스와 하이브리드 환경의 데이터 보호를 중앙에서 자동화해 관리하는 서비스다. 이번 기술 통합으로 기업 고객은 자체 데이터센터에서 구동되는 워크로드와 아마존 엘라스틱 컴퓨트 클라우드(Amazon EC2)의 자체 관리형 워크로드까지 보호할 수 있게 됐다. 별도의 관리 도구를…"
-   ],
-   "source": "데일리시큐",
-   "cat": null,
-   "sent": false
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=209899": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209899",
-   "title": "누적 회원 700만 소개팅 앱 ‘아만다’ 해킹…익명 게시글·위치정보까지 유출",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209899",
-   "published": "2026-12-02T13:17:53+09:00",
-   "summary": [
-    "누적 회원 700만명 이상을 보유한 국내 유명 소개팅 애플리케이션 ‘아만다’가 외부 해커의 공격을 받아 회원들의 개인정보가 유출됐다. 휴대전화번호와 이메일 등 기본적인 계정 정보뿐만 아니라 익명 게시판 작성자 식별 정보, 비밀 타임라인 게시글과 댓글, 위치 기반 활동 기록 등 개인의 내밀한 사생활과 관련된 정보까지 유출된 것으로 확인됐다.특히 아만다는 과거에도 회원정보 관리에 문제가 불거졌던 서비스다. 2024년에는 당시 운영사가 회원들의 프로필 사진을 무단으…"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=209898": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209898",
-   "title": "마에스트로 포렌식, 다중 사건 디지털 증거 통합 분석 플랫폼 출시",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209898",
-   "published": "2026-12-02T13:14:18+09:00",
-   "summary": [
-    "디지털 포렌식 및 침해사고 분석 전문기업 마에스트로 포렌식(대표 김종광)이 여러 사건의 디지털 증거를 한곳에서 검색하고 교차 분석하는 통합 분석 플랫폼 ‘마에스트로 위즈덤 인피니티 원’을 2일 출시했다.기존 디지털 포렌식 조사는 사건별로 확보한 증거를 개별 분석하는 방식이 주를 이뤘다. 이 때문에 여러 사건에 걸쳐 동일한 인물이나 기기, 파일, 사용자 행위가 얽혀 있는지 확인하려면 각각의 분석 결과를 일일이 대조해야 했다. 최근 디지털 증거가 PC와 서버를 넘…"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "sent": true
-  },
-  "https://d2.naver.com/news/4996935": {
-   "id": "https://d2.naver.com/news/4996935",
-   "title": "FE News 26년 12월 소식을 전해드립니다.",
-   "link": "https://d2.naver.com/news/4996935",
-   "published": "2026-12-02T14:47:55+09:00",
-   "summary": [
-    "26년 12월 소식에서는 다음과 같은 유용한 정보들을 만나보실 수 있습니다. 주요소식 ​ critical-script, 배달의민족 웹뷰 로딩 성능을 30% 개선한 인라인 스크립트 로딩 전략 이야기 서버 렌더링 없이 정적 파일로 배포하는 React 웹뷰는 번들을 받아 실행하고 렌더링한 뒤에야 API를 요청하므로, LCP가 모든 단계의 시간을 합친 만큼 길어진다. 저자는 HTML에 넣은 인라인 스크립트로 번들보다 먼저 API를 요청하고 메인 앱이 그 응답을 쓰게 …"
-   ],
-   "source": "네이버D2",
-   "cat": null,
-   "sent": false
   },
   "https://news.hada.io/topic?id=38242": {
    "id": "https://news.hada.io/topic?id=38242",
@@ -5489,6 +5309,107 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38403": {
+   "id": "https://news.hada.io/topic?id=38403",
+   "title": "Show GN: ByteUnpack - macOS용 오프라인 JSON 포맷·텍스트 비교 도구",
+   "link": "https://news.hada.io/topic?id=38403",
+   "published": "2026-12-05T13:44:05+09:00",
+   "summary": [
+    "ByteUnpack은 JSON 포맷, YAML·CSV 변환, 텍스트 비교를 기기에서 처리하는 macOS 앱입니다. 입력과 결과를 나란히 볼 수 있습니다. DevUtils의 유료 라이선스를 보면서, 제가 자주 쓰는 개발 도구를 모아 오픈소스로 만들어 보고 싶었습니다. 데스크톱 앱과 CLI가 같은 Rust 엔진을 사용합니다. 소스는 MIT 라이선스로 공개했고, 첫 릴리스는 macOS 14 이상 Apple Silicon용입니다. 앱은 Developer ID로 서명했으며 Apple 공증은 미제출 상태입니다. 써보시고 자주 쓰는 작업에서 불편한 점이 있으면 알려주시면 좋겠습니다. macOS 다운 …"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38402": {
+   "id": "https://news.hada.io/topic?id=38402",
+   "title": "GitHub SSH의 포스트 양자 암호 대응",
+   "link": "https://news.hada.io/topic?id=38402",
+   "published": "2026-12-05T13:01:31+09:00",
+   "summary": [
+    "GitHub SSH 연결은 키 교환과 인증을 나눠 점검해야 한다. 키 교환은 하이브리드 포스트 양자 방식으로 전환할 수 있으며, 인증 키도 함께 교체 대상이다.",
+    "GitHub은 mlkem768x25519-sha256 키 교환을 지원하지만, OpenSSH 10.6과 GitHub 모두 순수 포스트 양자 키 교환 옵션은 제공하지 않는다. SSH 인증에는 아직 PQC 옵션이 없어 대안으로 RSA-3072 또는 P-384 키 사용이 권고된다.",
+    "시스템 기본 설정 때문에 원하는 키 교환을 쓰지 못할 수 있으므로 ~/.ssh/config에 GitHub용 키 교환 알고리듬과 사용할 인증 키를 명시한다. 인증 키 교체 후에는 커밋 서명 설정도 함께 갱신해야 한다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38401": {
+   "id": "https://news.hada.io/topic?id=38401",
+   "title": "내 OpenAI Dot이 요청하지도 않은 발견을 했다",
+   "link": "https://news.hada.io/topic?id=38401",
+   "published": "2026-12-05T12:32:41+09:00",
+   "summary": [
+    "수학 문제 소식을 모니터링하도록 맡겨 둔 OpenAI Dot이 별도 탐색 요청 없이 기존 정중량 부호의 기록을 개선한 결과를 보내왔다.",
+    "Dot은 A(32,12,15)에 대해 기존 630개보다 3개 많은 633개 코드워드로 구성된 부호를 찾았다. Drake Stapleton의 공개 부호를 출발점으로 후보를 탐색하고 코드워드를 교체했으며, 호스팅된 JavaScript 런타임의 CPU를 사용했다고 답했다.",
+    "사용자가 결과를 재구성해 독립적으로 검증했다. 다만 633이 최적임을 증명한 것은 아니며, 기존 표의 기록을 넘어서는 검증된 하한이라는 점이 핵심이다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html": {
+   "id": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+   "title": "CISA, PingIDM과 Azure API Management 치명적 취약점 3건 실제 악용 확인",
+   "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+   "published": "2026-12-05T14:51:09+09:00",
+   "summary": [
+    "미국 CISA가 Ping Identity PingIDM(구 ForgeRock Identity Management)과 Microsoft Azure API Management의 취약점 3건을 실제 악용 취약점 목록(KEV)에 추가했다. 연방 기관은 2026년 12월 7일까지 패치를 적용해야 한다.",
+    "PingIDM의 CVE-2026-80325(CVSS 9.3)는 인증된 사용자가 정책 객체 검증을 악용해 서버에서 임의 스크립트를 실행할 수 있는 결함이다. CVE-2026-80326(CVSS 9.3)은 하위 권한 사용자가 관리 객체 복사를 통해 필드 수준 접근 통제를 우회해 권한을 상승시킬 수 있다.",
+    "Azure APIM의 CVE-2026-139934(CVSS 9.8)는 미인증 원격 공격자가 APIM Classic 인스턴스에 조작된 요청을 보내 비밀 값 관리를 포함한 관리 작업을 수행하게 한다. APIM v2와 Consumption 티어는 영향이 없으며, 노르웨이 NSM은 이 결함이 에너지 기업을 겨냥해 쓰였다고 밝혔다. Microsoft는 2026년 11월 19일 플랫폼 문제를 수정했지만 이미 노출된 자격 증명은 무효화되지 않으므로 APIM과 연결된 Key Vault 비밀까지 교체하고 이상 활동을 조사해야 한다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf": {
+   "id": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+   "title": "OpenAI, 매끄러운 4차원 푸앵카레 추측 반증 주장 프리프린트 공개",
+   "link": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+   "published": "2026-12-05T10:56:13+09:00",
+   "summary": [
+    "OpenAI math 저장소에 'Exotic four-spheres detected by Khovanov homology' 제목의 2026년 12월 4일자 프리프린트 PDF가 공개됐다. 제목은 매끄러운 4차원 푸앵카레 추측을 반증했다고 주장한다.",
+    "원문에는 GitHub 페이지 정보만 포함되어 있어 논문의 증명 세부, 검증 결과, 저자 목록은 확인되지 않는다. 확인되는 사실은 README, paper.pdf(약 1.37MB), build 디렉터리로 구성된 저장소 구조다.",
+    "Hacker News 게시글은 139 포인트와 댓글 79개를 기록했다. 외부 수학자들의 검토 결과가 나오기 전까지는 이 주장을 독립적으로 확인된 결론으로 보기 어렵다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/": {
+   "id": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+   "title": "OpenAI 행렬곱 논문, 컴퓨터과학의 더 어려운 문제까지 해결",
+   "link": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+   "published": "2026-12-05T07:01:24+09:00",
+   "summary": [
+    "행렬 곱셈에 필요한 최소 연산 단계 수는 컴퓨터과학의 오래된 난제다. OpenAI는 미공개 모델로 이 문제의 답을 찾았다고 'The matrix multiplication exponent is nine fourths' 논문을 공개했으나 발표는 조용히 이뤄졌다.",
+    "논문에서 AI는 산술 연산 모델의 빠른 행렬 곱셈이 element distinctness 문제의 해법으로 이어진다는 점을 보였고, Boolean circuit에서 이 문제의 하한이 n(log n)^a에 비례함을 도출했다. 기존 Boolean circuit 하한은 모두 입력 크기 n에 비례하는 선형이었으므로, 이는 최초의 초선형(superlinear) 하한이다.",
+    "MIT의 Ryan Williams와 텔아비브대의 Or Zamir는 이 영역이 1970년대 이후 연구가 정체된 난제였다고 설명하며 P vs NP 연구에도 중요한 결과라고 평가했다. 기사에 따르면 OpenAI는 이 결과의 의미를 발표 시점에 인지하지 못했던 것으로 보인다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://rust.facepunch.com/news/skin-deep": {
+   "id": "https://rust.facepunch.com/news/skin-deep",
+   "title": "Rust (game) is being rewritten in C#",
+   "link": "https://rust.facepunch.com/news/skin-deep",
+   "published": "2026-12-05T03:57:46+09:00",
+   "summary": [
+    "Article URL: https://rust.facepunch.com/news/skin-deep#RustEngine Comments URL: https://news.ycombinator.com/item?id=50765213 Points: 101 # Comments: 122"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
    "sent": false
   }
  },
