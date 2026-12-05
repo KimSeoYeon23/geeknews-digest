@@ -1,68 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=38250": {
-   "id": "https://news.hada.io/topic?id=38250",
-   "title": "Tecolot - macOS 네이티브 터미널",
-   "link": "https://news.hada.io/topic?id=38250",
-   "published": "2026-12-02T23:01:39+09:00",
-   "summary": [
-    "Tecolot 은 SwiftTerm 기반 터미널 에뮬레이션에 네이티브 macOS 앱을 결합한 오픈 소스 터미널로, 별도 플러그인 계층 없이 현대적인 텍스트, 입력, 그래픽, 셸 프로토콜을 처리함",
-    "CoreText 로 텍스트를 배치하고 선택적으로 Metal로 그리며, 전용 렌더링 루프가 터미널 업데이트를 모아서 처리함"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "sent": false
-  },
-  "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html": {
-   "id": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
-   "title": "HPE, 최고 심각도 취약점 2건 패치",
-   "link": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
-   "published": "2026-12-02T23:57:04+09:00",
-   "summary": [
-    "HPE가 Networking Central On-Premises(COP)의 최고 심각도(10.0) 보안 취약점 2건에 대한 업데이트를 배포함.",
-    "악용되면 공격자가 장비를 장악하고 민감한 데이터에 접근할 수 있음."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "sent": true
-  },
-  "https://eugenrochko.com/robots": {
-   "id": "https://eugenrochko.com/robots",
-   "title": "\"AI\"에 대한 반론",
-   "link": "https://eugenrochko.com/robots",
-   "published": "2026-12-02T23:34:39+09:00",
-   "summary": [
-    "AI라는 용어와 AI 기술에 제기되는 여러 비판과 반대 논거를 다룬 글(HN 252점)."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "sent": true
-  },
-  "https://huggingface.co/blog/allenai/molmoweb2": {
-   "id": "https://huggingface.co/blog/allenai/molmoweb2",
-   "title": "MolmoWeb 2: 강화학습 기반 오픈 시각 웹 에이전트 발전",
-   "link": "https://huggingface.co/blog/allenai/molmoweb2",
-   "published": "2026-12-03T00:59:23+09:00",
-   "summary": [
-    "강화학습으로 웹 화면을 보고 조작하는 오픈 비주얼 웹 에이전트 MolmoWeb 2를 소개함."
-   ],
-   "source": "HF",
-   "cat": "ai",
-   "sent": true
-  },
-  "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual": {
-   "id": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-   "title": "EVA-Bench 다국어 확장: 영어 점수가 알려주지 않는 것",
-   "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-   "published": "2026-12-03T00:06:47+09:00",
-   "summary": [
-    "AI 평가 벤치마크 EVA-Bench를 다국어로 확장한 글.",
-    "영어 중심 점수만으로는 드러나지 않는 언어별 성능 차이를 짚음."
-   ],
-   "source": "HF",
-   "cat": "ai",
-   "sent": true
-  },
   "https://news.hada.io/topic?id=38261": {
    "id": "https://news.hada.io/topic?id=38261",
    "title": "경쟁 우위의 해자가 가라앉고 있다",
@@ -127,96 +64,6 @@
    "cat": "ai",
    "sent": true
   },
-  "https://news.hada.io/topic?id=38256": {
-   "id": "https://news.hada.io/topic?id=38256",
-   "title": "ISP 공유기의 인증 정보 찾기",
-   "link": "https://news.hada.io/topic?id=38256",
-   "published": "2026-12-03T00:40:41+09:00",
-   "summary": [
-    "ISP 공유기를 직접 제어하는 PPPoE 서버 에 연결하고 PAP 인증을 요청하면, 공유기가 보내는 사용자 이름과 비밀번호를 캡처해 개인 공유기로 교체하는 데 사용할 수 있음",
-    "단순히 패킷을 수집하는 것만으로는 부족하며, PPPoE 연결 수립과 인증 협상 까지 진행해야 인증 정보가 전송됨"
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38255": {
-   "id": "https://news.hada.io/topic?id=38255",
-   "title": "이런 식으로 말하는 사람들을 믿지 말라",
-   "link": "https://news.hada.io/topic?id=38255",
-   "published": "2026-12-03T00:37:41+09:00",
-   "summary": [
-    "예술을 ‘ 콘텐츠 엔진 ’과 ‘ 가치사슬 ’로만 다루는 경영 언어는 창작자와 창작 과정에 대한 존중을 밀어내고 있음",
-    "Warner Bros를 인수한 David Ellison 의 CNBC 발언은 좋은 영화나 관객보다 사업 영역별 승리, 스트리밍 규모, 수익성에 집중됨"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38254": {
-   "id": "https://news.hada.io/topic?id=38254",
-   "title": "Show GN: quiry - 바이브코딩으로 만든 서비스를 위한 고객 문의 채팅",
-   "link": "https://news.hada.io/topic?id=38254",
-   "published": "2026-12-03T00:00:27+09:00",
-   "summary": [
-    "채널톡에서 실제로 쓰는 기능, 몇 개나 되시나요? 저희는 적어 보고 나서야 알았습니다. 지난주에 채널톡을 해지했습니다. 메뉴에 070 번호를 만드는 칸이 있길래 별생각 없이 하나 만들어 뒀는데 한 통도 걸지 않은 그 번호 값으로 13,266원이 결제됐고 환불은 안 된다는 답이 돌아왔거든요. 규정이 그렇다니 어쩔 수 없었지만 괜히 기분이 상해서 저희가 채널톡에서 실제로 무슨 일을 하고 있었는지 적어 봤더니 목록이 생각보다 짧았습니다. 고객이 사이트에서 문의를 남…"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38253": {
-   "id": "https://news.hada.io/topic?id=38253",
-   "title": "Squashfs: 다수의 AI 관련 문제와 AI 스타일 문제 수정",
-   "link": "https://news.hada.io/topic?id=38253",
-   "published": "2026-12-02T23:50:18+09:00",
-   "summary": [
-    "Squashfs의 23개 패치 시리즈 를 둘러싸고, Andrew Morton의 AI 보조 검토와 유지보수자 Phillip Lougher의 반발이 충돌함",
-    "Morton은 Claude Fable 검토에서 발견한 08/23 의 디버그 출력 오류에 대해 수정 패치를 대기열에 올렸으며, Lougher도 해당 오류는 인정함"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38252": {
-   "id": "https://news.hada.io/topic?id=38252",
-   "title": "Michael Levin의 ‘플라톤적 공간 가설’, 창발적 행동의 설명을 목표로 함",
-   "link": "https://news.hada.io/topic?id=38252",
-   "published": "2026-12-02T23:47:17+09:00",
-   "summary": [
-    "Tufts University의 생물학자 Michael Levin 은 세포, 생물, AI 에이전트의 형태와 행동이 비물리적 ‘플라톤적 공간’ 에 존재하는 패턴에서 비롯된다는 가설을 제안함",
-    "인간 세포로 만든 anthrobot 의 신경 조직 복구, 개구리 배아 세포로 만든 xenobot 의 새로운 자기복제 방식처럼 직접 설계하거나 훈련하지 않은 행동이 가설의 출발점임"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38251": {
-   "id": "https://news.hada.io/topic?id=38251",
-   "title": "TinyGo 0.45.0 - reflect 런타임 타입 생성과 함수 호출 지원 확대",
-   "link": "https://news.hada.io/topic?id=38251",
-   "published": "2026-12-02T23:44:17+09:00",
-   "summary": [
-    "reflect 지원이 대폭 확대 되어 런타임에 타입을 생성하고 함수와 메서드를 호출하며 채널을 조작할 수 있음",
-    "이번 버전부터 Go 1.26 이상이 필수 이며, 0.44.0 이후 메인 저장소에 560개 넘는 커밋이 반영된 역대 최대 규모 릴리스임"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "sent": false
-  },
-  "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html": {
-   "id": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
-   "title": "구글, 안드로이드 비디오 디코더와 IMS 결함 수정… 사용자 조작 없이 원격 코드 실행 가능",
-   "link": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
-   "published": "2026-12-03T00:30:43+09:00",
-   "summary": [
-    "Android 17 QPR2에서 수정된 보안 결함 3건으로, 공격자가 사용자 조작 없이 기기에서 코드를 실행할 수 있다고 구글이 CVE 설명에서 밝힘.",
-    "이 결함들은 구글이 분기 릴리스에서 공개한 85개 결함에 포함됨."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "sent": true
-  },
   "https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/": {
    "id": "https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/",
    "title": "AI 에이전트가 열린 웹을 검문소 웹으로 바꾸고 있다",
@@ -241,32 +88,6 @@
    ],
    "source": "Bleeping",
    "cat": "security",
-   "sent": true
-  },
-  "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/": {
-   "id": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
-   "title": "NSA, 포스트 양자 암호로의 즉시 전환 권고",
-   "link": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
-   "published": "2026-12-03T00:52:27+09:00",
-   "summary": [
-    "NSA가 국가안보시스템 소유자, 운영자, 공급업체에 포스트 양자 암호 전환을 즉시 가속하라고 권고함.",
-    "양자컴퓨터 위협에 대비해 민감한 정보를 보호하는 암호 체계를 서둘러 바꿔야 한다는 내용임."
-   ],
-   "source": "HN",
-   "cat": "security",
-   "sent": true
-  },
-  "https://gamemaker.io/en/blog/gamemaker-ai-contributions": {
-   "id": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
-   "title": "GameMaker, 일관성 확보를 위해 Godot의 AI 정책 채택",
-   "link": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
-   "published": "2026-12-02T23:48:05+09:00",
-   "summary": [
-    "GameMaker가 Godot의 AI 기여 정책을 채택하고 AI 생성물 기여에 관한 기준을 정리함.",
-    "해당 글은 Hacker News에서 149점, 댓글 124개를 받음."
-   ],
-   "source": "HN",
-   "cat": "ai",
    "sent": true
   },
   "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/": {
@@ -325,18 +146,6 @@
    "published": "2026-12-03T01:04:33+09:00",
    "summary": [
     "AI 발전에 중장기적으로 대비하는 방법을 개인적 관점에서 논한 글이다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "sent": true
-  },
-  "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880": {
-   "id": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
-   "title": "엔비디아, 스페이스X와 협력해 우주 데이터센터 구축 추진",
-   "link": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
-   "published": "2026-12-03T00:41:51+09:00",
-   "summary": [
-    "엔비디아가 스페이스X와 협력하여 데이터센터를 우주에 배치하는 계획을 발표했다."
    ],
    "source": "HN",
    "cat": "ai",
@@ -820,19 +629,6 @@
    "cat": "ai",
    "score": 4,
    "sent": true
-  },
-  "https://pryzmera.com/": {
-   "id": "https://pryzmera.com/",
-   "title": "Show HN: Pryzmera – Fast PDF viewer, over 1200x faster rendering than Acrobat",
-   "link": "https://pryzmera.com/",
-   "published": "2026-12-03T00:27:15+09:00",
-   "summary": [
-    "In September of 2021, my father told me he was struggling to open PDFs. As part of his job, he had to view many PDFs with millions of vector paths that were generated by CAD software, and we could not find any PDF viewer that would render them at more than a few frames per second. I thought that if we simply converted those paths into triangles the GPU could just blast through them. Today, after …"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=209921": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209921",
@@ -1536,21 +1332,6 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 2,
-   "sent": true
-  },
-  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72341": {
-   "id": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72341",
-   "title": "Spring 제품 보안 업데이트 권고",
-   "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72341",
-   "published": "2026-12-03T00:00:00+09:00",
-   "summary": [
-    "KISA 알림마당은 Spring 제품의 취약점 3건에 대해 보안 업데이트를 권고했습니다. 대상은 Spring Boot의 경로 탐색(Path Traversal) 취약점 CVE-2026-59414, 중요 기능의 인증 누락 취약점 CVE-2026-59411, Spring LDAP의 하드코딩된 자격증명 취약점 CVE-2026-59367입니다.",
-    "영향 버전은 Spring Boot 2.7.35 이하, 3.0.0~3.4.18, 3.5.0~3.5.17, 4.0.0~4.0.9, 4.1.0~4.1.2이며, Spring LDAP 2.4.6 이하, 3.2.0~3.2.19, 3.3.0~3.3.9, 4.0.0~4.0.6, 4.1.0~4.1.2가 포함됩니다. 각 버전별 해결 버전은 Spring Boot 3.5.18, 4.0.10, 4.1.3 등이며 Enterprise 버전도 별도로 제공됩니다.",
-    "사용 중인 Spring 제품이 해당 범위에 속하면 spring.io 보안 공지와 NVD 상세 정보를 확인해 즉시 최신 버전으로 업데이트해야 합니다. 문의는 한국인터넷진흥원 사이버민원센터(118)를 통해 가능합니다."
-   ],
-   "source": "KISA",
-   "cat": "security",
-   "score": 3,
    "sent": true
   },
   "https://d2.naver.com/helloworld/9583491": {
@@ -5643,6 +5424,95 @@
    "source": "GeekNews",
    "cat": null,
    "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38422": {
+   "id": "https://news.hada.io/topic?id=38422",
+   "title": "Show GN: Astra 6.2와 함께 하루 동안 《진격의 거인》 웹 게임을 만들어봤습니다",
+   "link": "https://news.hada.io/topic?id=38422",
+   "published": "2026-12-06T00:00:11+09:00",
+   "summary": [
+    "개발자가 OpenAI 모델 Astra 6.2만으로 하루 만에 《진격의 거인》 테마 웹 게임을 만든 사례를 공유했습니다.",
+    "직접 제작하면서 OpenAI 모델이 3D 모델링을 얼마나 잘 수행하는지, 게임이라는 주제를 얼마나 잘 이해하는지 체감했다고 밝혔습니다.",
+    "관심 있는 독자에게 직접 플레이해 볼 것을 권했고, 작성자 본인도 아직 클리어하지 못했다고 덧붙였습니다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38421": {
+   "id": "https://news.hada.io/topic?id=38421",
+   "title": "Icewind Dale - 전술 전투와 던전 탐험에 집중한 Infinity Engine CRPG",
+   "link": "https://news.hada.io/topic?id=38421",
+   "published": "2026-12-05T23:39:14+09:00",
+   "summary": [
+    "Icewind Dale 은 동료와의 관계나 방대한 분기 대신, 처음부터 직접 구성한 최대 6명의 파티로 던전을 공략하는 데 집중한 CRPG임",
+    "Black Isle 은 전투 중심이라는 명확한 목표 아래 공식 개발 기간 10개월 만에 게임을 완성했으며, 각 디자이너가 담당 구역을 맡는 수평적 조직에서도 일관된 분위기를 유지함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38420": {
+   "id": "https://news.hada.io/topic?id=38420",
+   "title": "캘리포니아, 기업의 고객 대상 상담원 지원 의무화 예정",
+   "link": "https://news.hada.io/topic?id=38420",
+   "published": "2026-12-05T23:36:14+09:00",
+   "summary": [
+    "캘리포니아, 기업의 고객 대상 상담원 지원 의무화 예정"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/": {
+   "id": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+   "title": "GL.iNet, 침해 대응 중 공유기에 리버스 셸 연결 시인",
+   "link": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+   "published": "2026-12-06T00:05:15+09:00",
+   "summary": [
+    "GL.iNet은 11월 보안 침해에 대응하는 과정에서 고객 라우터에 리버스 셸(reverse shell) 연결을 시도했다고 공식 인정했습니다. 연결 대상은 보안 연구자들이 이전에 의심스럽다고 표시한 IP 주소 170.39.226.219였습니다.",
+    "공격자는 GoodCloud 원격 관리 플랫폼의 취약점을 악용해 고객의 라우터와 KVM 장비에 악성코드를 심었습니다. RemoteToHome Consulting은 조사한 183대 중 152대에서 의심 활동을 확인했고, 그중 24대에는 root 권한 리버스 셸이 있었습니다.",
+    "GL.iNet은 11월 20일 19:13 UTC부터 11월 21일 12:57 UTC까지의 연결이 자사 조사·복구 활동이었다고 밝히고, 포트 5088은 장비 복구에 썼다고 설명했습니다. 클라우드 측 권한 설정 오류는 11월 20일 05:44 UTC에 수정했다고 덧붙였습니다.",
+    "그러나 RemoteToHome은 GL.iNet이 같은 AstroWarp/SD-WAN 명령 주입 취약점으로 고객 라우터에 root 리버스 셸을 만들었다고 반박했습니다. 이 연결은 암호화되지 않아 트래픽 도청이나 장비 장악 위험이 있으므로, 사용자는 기기 로그의 아웃바운드 연결을 점검해야 합니다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/": {
+   "id": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+   "title": "CTM360, 유명인 사칭 가짜 앱스토어로 카지노 사기 대규모 확인",
+   "link": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+   "published": "2026-12-05T23:10:19+09:00",
+   "summary": [
+    "CTM360은 'FameBait'로 명명한 글로벌 카지노 사기 캠페인을 발견했으며, 36,000개 이상의 가짜 웹페이지가 운영되고 있다고 밝혔습니다. 유명인 사칭 광고, 구글 플레이·앱스토어 복제 페이지, PWA를 결합한 방식입니다.",
+    "광고에는 MrBeast, Jake Paul, Post Malone 등 유명인의 AI 생성 이미지가 쓰였고, 이들이 온라인 카지노를 막 출시했다며 450달러 환영 보너스를 내걸었습니다. 실제 이들은 해당 카지노와 아무 관련이 없습니다.",
+    "복제 스토어 페이지는 35,000개 이상의 구글 플레이 페이지와 1,100개 이상의 애플 앱스토어 페이지로 확인됐으며, 카지노 사기 페이지의 96.6%가 같은 가짜 구글 플레이 템플릿을 사용했습니다. 사기범은 APK 대신 PWA를 써서 파일 검사를 피하고, 알림을 허용한 사용자에게 앱을 닫은 뒤에도 보너스 알림을 보내 임의의 사이트로 유도합니다.",
+    "PWA 자체는 악성코드를 설치하거나 비밀번호를 훔치지 않지만, 무허가 해외 카지노로 유도해 입금 후에도 출금을 막는 방식입니다. 피해 시 홈 화면 아이콘을 삭제하고 브라우저 설정에서 알림을 끄며, 광고 링크가 아닌 공식 스토어에서만 앱을 설치해야 합니다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8": {
+   "id": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+   "title": "OpenSSH, ssh-keygen 기본 키 타입을 ECDSA NISTP384로 변경",
+   "link": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+   "published": "2026-12-05T21:51:07+09:00",
+   "summary": [
+    "OpenSSH 저장소의 커밋으로, ssh-keygen의 기본 키 타입을 ed25519에서 ecdsa로 바꾸고 ECDSA 기본 키 길이를 256비트에서 384비트로 늘리는 변경입니다.",
+    "변경은 ssh-keygen.c의 DEFAULT_KEY_TYPE_NAME과 DEFAULT_BITS_ECDSA 값을 수정하는 방식이며, 커밋에는 OpenBSD 버전 식별자 갱신도 포함됩니다.",
+    "본문에 변경 배경이나 영향 범위에 대한 설명이 없어 확인할 수 있는 정보는 여기까지입니다. 기본값에 의존해 키를 생성하는 스크립트는 키 타입을 명시적으로 지정하는 편이 안전합니다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 3,
    "sent": false
   }
  },
