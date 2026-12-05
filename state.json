@@ -1,95 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=38261": {
-   "id": "https://news.hada.io/topic?id=38261",
-   "title": "경쟁 우위의 해자가 가라앉고 있다",
-   "link": "https://news.hada.io/topic?id=38261",
-   "published": "2026-12-03T02:37:39+09:00",
-   "summary": [
-    "개발자가 찾아내는 에이전트 조율 기법과 작업 흐름 은 자신의 장기적 경쟁력보다 Anthropic이 모델에 흡수할 아이디어를 제공하는 무급 실험이 될 수 있음",
-    "모델이 래퍼 제품의 경쟁 우위를 잠식한 것처럼, 엔지니어가 구축한 작업 방식 도 같은 위협을 받을 수 있음"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38260": {
-   "id": "https://news.hada.io/topic?id=38260",
-   "title": "벤치마크 점수는 왜 왜곡되기 시작하나 — 지수 개편과 Terminal-Bench 2.1 이후의 급락",
-   "link": "https://news.hada.io/topic?id=38260",
-   "published": "2026-12-03T02:37:26+09:00",
-   "summary": [
-    "Folkbench 팀에서 썼습니다. 2026년 12월 1일까지의 공개 평가 방법 변경 기록과 강화학습 논문을 정리한 글입니다. 핵심은 이겁니다. 모델이 일곱 주 만에 추론 능력을 잃은 게 아니라, 자가 바뀌었습니다. 9월 초 Artificial Analysis Intelligence Index v4.3에서는 선두 오픈 웨이트 모델이 클로즈드 선두와 3점 차이였습니다. 공개 Terminal-Bench 2.1에서는 DeepSeek V4.1 Flash(90.6%),…"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38259": {
-   "id": "https://news.hada.io/topic?id=38259",
-   "title": "NSA, 포스트 양자 암호로 즉각 전환 권고",
-   "link": "https://news.hada.io/topic?id=38259",
-   "published": "2026-12-03T02:34:39+09:00",
-   "summary": [
-    "NSA 가 국가안보시스템(NSS) 소유자, 운영자, 공급업체에 포스트 양자 암호(PQC) 전환을 즉시 가속하라고 권고함",
-    "Frontier SI 기업들의 최근 발견 은 기존 양자컴퓨팅 우려와 함께 민감한 정보를 보호하는 암호 시스템에 중대한 위협이 됨"
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38258": {
-   "id": "https://news.hada.io/topic?id=38258",
-   "title": "쓰라린 교훈이 당신의 AI 팩토리를 집어삼켰다",
-   "link": "https://news.hada.io/topic?id=38258",
-   "published": "2026-12-03T01:40:25+09:00",
-   "summary": [
-    "더 크고 똑똑한 모델이 등장하면 모델 위에 덧붙인 워크플로와 하네스 가 효용을 잃지만, 많은 사용자는 수개월 동안 낡은 방식을 고수함",
-    "복잡한 지시가 항상 성능을 높이지는 않음. Zstd 구현 에이전트 실험 에서는 추가 지시가 없는 조건이 평균을 크게 웃돌았고, 인기 있는 테스트 스킬은 부진했음"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38257": {
-   "id": "https://news.hada.io/topic?id=38257",
-   "title": "\"AI\"에 반대하는 이유",
-   "link": "https://news.hada.io/topic?id=38257",
-   "published": "2026-12-03T01:37:25+09:00",
-   "summary": [
-    "대규모 언어 모델(LLM) 의 사용과 생성물 소비에 대한 개인적 반대 이유를 윤리, 개인, 사회의 세 범주로 나눔",
-    "윤리적 반대의 핵심은 창작물의 무단 이용과 에너지 낭비 , 그리고 경제적 권력과 정보 통제력이 소수의 LLM 소유자에게 집중되는 문제임"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/": {
-   "id": "https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/",
-   "title": "AI 에이전트가 열린 웹을 검문소 웹으로 바꾸고 있다",
-   "link": "https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/",
-   "published": "2026-12-03T02:18:56+09:00",
-   "summary": [
-    "AI 에이전트와 자동화 트래픽이 열린 웹을 바꾸고 있으며, 플랫폼들은 서비스 보호를 위해 신원 증명을 점점 더 요구함.",
-    "Token Security는 '검문소 웹'의 등장과 AI 에이전트에 별도 신원과 권한 관리가 필요한 이유를 살펴봄."
-   ],
-   "source": "Bleeping",
-   "cat": "ai",
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/": {
-   "id": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/",
-   "title": "pCloud, 해커가 암호화된 비밀번호 금고에 접근한 사실 확인",
-   "link": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/",
-   "published": "2026-12-03T01:06:23+09:00",
-   "summary": [
-    "pCloud Pass는 최근 공개된 사이버 공격 중 암호화된 금고 데이터 사본이 노출됐다고 사용자에게 알림.",
-    "암호화되어 있더라도 금고 데이터가 유출되었으므로 사용자의 대응이 필요함."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "sent": true
-  },
   "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/": {
    "id": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
    "title": "AI 침투 테스트 도구가 ISP 리눅스 서버 침해와 고객 정보 탈취에 악용됨",
@@ -113,42 +23,6 @@
    ],
    "source": "Bleeping",
    "cat": "security",
-   "sent": true
-  },
-  "https://marcarea.com/weblog/2026/11/04/ai-and-me": {
-   "id": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
-   "title": "프리랜서 웹 개발의 종말",
-   "link": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
-   "published": "2026-12-03T03:00:41+09:00",
-   "summary": [
-    "AI의 발전으로 프리랜서 웹 개발 시장이 어떻게 변화하는지 다룬 글이다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "sent": true
-  },
-  "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings": {
-   "id": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
-   "title": "의원들, 엔비디아 젠슨 황의 국가안보 관련 '고의적 외면' 지적",
-   "link": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
-   "published": "2026-12-03T01:47:26+09:00",
-   "summary": [
-    "미국 의원들이 엔비디아 CEO 젠슨 황이 국가안보 문제에 대해 고의적으로 외면했다고 청문회에서 지적했다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "sent": true
-  },
-  "https://anil.recoil.org/notes/ai-prepping": {
-   "id": "https://anil.recoil.org/notes/ai-prepping",
-   "title": "중기적 관점에서의 AI '대비'",
-   "link": "https://anil.recoil.org/notes/ai-prepping",
-   "published": "2026-12-03T01:04:33+09:00",
-   "summary": [
-    "AI 발전에 중장기적으로 대비하는 방법을 개인적 관점에서 논한 글이다."
-   ],
-   "source": "HN",
-   "cat": "ai",
    "sent": true
   },
   "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/": {
@@ -218,42 +92,6 @@
    "published": "2026-12-03T03:38:35+09:00",
    "summary": [
     "Article URL: https://8e9f.github.io/amber_eye/ Comments URL: https://news.ycombinator.com/item?id=50733552 Points: 123 # Comments: 64"
-   ],
-   "source": "HN",
-   "cat": null,
-   "sent": false
-  },
-  "https://engineering.moab.com/posts/subminute-ci/": {
-   "id": "https://engineering.moab.com/posts/subminute-ci/",
-   "title": "Subminute CI",
-   "link": "https://engineering.moab.com/posts/subminute-ci/",
-   "published": "2026-12-03T02:54:06+09:00",
-   "summary": [
-    "Article URL: https://engineering.moab.com/posts/subminute-ci/ Comments URL: https://news.ycombinator.com/item?id=50732761 Points: 106 # Comments: 43"
-   ],
-   "source": "HN",
-   "cat": null,
-   "sent": false
-  },
-  "https://twitter.com/FortniteStatus/status/2128130519758234032": {
-   "id": "https://twitter.com/FortniteStatus/status/2128130519758234032",
-   "title": "Fortnite is now available on Linux through Proton",
-   "link": "https://twitter.com/FortniteStatus/status/2128130519758234032",
-   "published": "2026-12-03T02:42:25+09:00",
-   "summary": [
-    "Article URL: https://twitter.com/FortniteStatus/status/2128130519758234032 Comments URL: https://news.ycombinator.com/item?id=50732593 Points: 157 # Comments: 80"
-   ],
-   "source": "HN",
-   "cat": null,
-   "sent": false
-  },
-  "https://www.apple.com": {
-   "id": "https://www.apple.com",
-   "title": "Apple honors Warren Buffett on their homepage",
-   "link": "https://www.apple.com",
-   "published": "2026-12-03T02:21:17+09:00",
-   "summary": [
-    "Article URL: https://www.apple.com Comments URL: https://news.ycombinator.com/item?id=50732263 Points: 248 # Comments: 78"
    ],
    "source": "HN",
    "cat": null,
@@ -344,19 +182,6 @@
    "source": "HN",
    "cat": null,
    "sent": false
-  },
-  "https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396": {
-   "id": "https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396",
-   "title": "북한 연계 '노트북 팜' 의심 주택, 캐나다 RCMP 급습",
-   "link": "https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396",
-   "published": "2026-12-03T01:35:22+09:00",
-   "summary": [
-    "북한 원격 근무자가 미국 등 기업에 위장 취업하는 데 쓰인 것으로 의심되는 B.C. 주택을 RCMP가 압수수색했다.",
-    "원격 취업 사기를 이용한 북한의 사이버 자금 조달 및 침투 활동과 관련된 사건이다."
-   ],
-   "source": "HN",
-   "cat": "security",
-   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=209916": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209916",
@@ -613,22 +438,6 @@
    "cat": null,
    "score": 0,
    "sent": false
-  },
-  "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/": {
-   "id": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-   "title": "에이전트와 형식 검증으로 더 빠른 양자 알고리즘 찾기",
-   "link": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-   "published": "2026-12-03T01:20:23+09:00",
-   "summary": [
-    "구글 딥마인드는 Gemini 4 에이전트 팀과 Lean 형식 증명기를 이용해 기존 양자 알고리즘을 개선하고, 더 효율적인 양자 회로를 만들었다. 실제 양자 하드웨어가 아직 작아 회로를 직접 테스트할 수 없으므로 수학적 증명으로 동작을 보장했다.",
-    "핵핵융합 관련 관성 가둠 핵융합의 중요 물성 계산 회로는 계산 비용이 11.8배 줄었고, 필요한 오류 정정 큐비트 수가 5,650개에서 4,338개로 감소했다. 약물 대사를 담당하는 Cytochrome P450 시뮬레이션은 2.5배 개선되고 큐비트가 481개에서 333개로 줄었다.",
-    "Grover 알고리즘의 특정 구현은 2.57배, 여러 양자 알고리즘에서 숫자를 양자 상태로 적재하는 arcsin 루틴은 290배 빨라졌다. 다만 이런 개선에도 과학 시뮬레이션은 초기 오류 정정 양자컴퓨터의 자원을 넘어설 것으로 보인다.",
-    "연구팀은 Lean 라이브러리, 문제 명세, 검증된 해법을 GitHub에 공개해 커뮤니티가 이를 기반으로 발전시킬 수 있도록 했다. 양자 알고리즘 최적화에 AI 에이전트와 형식 검증을 결합할 수 있다는 점이 실무적으로 의미가 크다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=209921": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209921",
@@ -5513,6 +5322,75 @@
    "source": "HN",
    "cat": "security",
    "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38425": {
+   "id": "https://news.hada.io/topic?id=38425",
+   "title": "FreeHand - 셸과 메모리를 제공하고 작업 판단을 모델에 맡기는 에이전트 하네스",
+   "link": "https://news.hada.io/topic?id=38425",
+   "published": "2026-12-06T01:32:51+09:00",
+   "summary": [
+    "기존 에이전트 하네스는 작업 절차, 도구 구성, 실행 시간 제한, 문맥 정리 시점을 사람이 미리 고정해 두는 경우가 많다. Freehand는 이런 결정을 모델에 맡기는 범용 에이전트 하네스로, 고정된 워크플로나 임계값 기반 문맥 압축을 쓰지 않는 것이 핵심 설계 방향이다.",
+    "구성은 약 200단어 분량의 실행 환경 안내, 단일 bash 인터페이스, 모델이 직접 편집하는 대화 기록의 세 요소로 이루어진다. 5개 영역과 3개 프런티어 모델 계열의 11개 평가 설정에서 각 모델 개발사가 제공하는 하네스와 나란히 재평가했을 때, 모든 설정에서 더 높은 점수와 더 낮은 비용을 기록했다.",
+    "평균 점수는 5.1점 높았고 비용은 49% 낮았다. 원문 요약에는 개별 벤치마크 이름과 세부 점수가 충분히 담겨 있지 않아 어떤 과제에서 차이가 가장 컸는지는 확인되지 않는다.",
+    "실무적으로는 하네스 설계에서 모델의 자율 판단 범위를 넓히는 방식이 비용과 성능 양쪽에 영향을 줄 수 있다는 점을 시사한다. 다만 결과가 특정 평가 조건에 국한될 수 있으므로 자사 업무에 적용하기 전에 동일 조건의 재검증이 필요하다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38424": {
+   "id": "https://news.hada.io/topic?id=38424",
+   "title": "Show GN: Map5ide - 유튜브 재생 시각과 지도 위 장소를 연결하는 크롬 확장",
+   "link": "https://news.hada.io/topic?id=38424",
+   "published": "2026-12-06T00:48:38+09:00",
+   "summary": [
+    "안녕하세요. 유튜브 여행 영상을 보다가 “방금 지나간 곳이 어디지?” 싶을 때가 종종 있어서 Map5ide라는 크롬 확장을 만들었습니다. 영상 ID에 재생 시각과 지도 좌표를 연결해 두는 방식입니다. 지점이 등록된 영상에서는 플레이어 옆에 지도가 열리고, 재생에 맞춰 지도 위 위치가 움직입니다. 지도나 지점 목록에서 장소를 누르면 해당 장면으로 이동하고, 유튜브 재생바에서도 지점이 등록된 시각을 확인할 수 있습니다. 만들면서 해보고 싶었던 건 한 시청자가 알아본 장소를 다음 시청자도 바로 찾을 수 있게 하는 것이었습니다. 동네를 아는 사람이 영상에 나온 역 출구를 표시하거나, 자전거 코스를 달려본 사람이 갈림길을 남길 수 있습니다. 영상에 등록된 지점은 로그인 없이 볼 수 있고, 직접 추가할 때는 5ide…"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38423": {
+   "id": "https://news.hada.io/topic?id=38423",
+   "title": "Make Me a Million-Bench: AI가 현실에서 회사를 만드는 벤치마크",
+   "link": "https://news.hada.io/topic?id=38423",
+   "published": "2026-12-06T00:35:15+09:00",
+   "summary": [
+    "Andon Labs가 AI 모델 3종에 사업체당 1,000달러와 77시간 을 주고 실제 고객에게 판매하도록 실험했지만, 15개 사업체 모두 적자를 기록함 Claude Fable 5.2, GPT-6.2 Astra, Gemini 4 Neon이 각각 5개 사업체를 운영하며 아이디어 선정부터 제품 개발, 마케팅, 판매까지 수행함",
+    "손실이 가장 적었던 Astra가 수익 기준 1위를 차지했지만, 광고비를 적게 쓰고 판매를 한 건도 하지 않은 결과였음"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.catpassword.com": {
+   "id": "https://www.catpassword.com",
+   "title": "Website where an animated cat generates your password",
+   "link": "https://www.catpassword.com",
+   "published": "2026-12-05T22:49:49+09:00",
+   "summary": [
+    "Article URL: https://www.catpassword.com Comments URL: https://news.ycombinator.com/item?id=50773516 Points: 132 # Comments: 45"
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 2,
+   "sent": false
+  },
+  "https://github.com/eslint/eslint/discussions/21626": {
+   "id": "https://github.com/eslint/eslint/discussions/21626",
+   "title": "Why not rewrite ESLint in Rust?",
+   "link": "https://github.com/eslint/eslint/discussions/21626",
+   "published": "2026-12-05T22:19:55+09:00",
+   "summary": [
+    "Article URL: https://github.com/eslint/eslint/discussions/21626 Comments URL: https://news.ycombinator.com/item?id=50773224 Points: 127 # Comments: 119"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
    "sent": false
   }
  },
