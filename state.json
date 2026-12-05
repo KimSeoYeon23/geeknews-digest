@@ -1,17 +1,5 @@
 {
  "items": {
-  "https://www.dailysecu.com/news/articleView.html?idxno=209913": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209913",
-   "title": "[단독] 기업 MRO 전문기업 서브원 해킹…임직원은 물론 고객사·협력사 개인정보까지 유출",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209913",
-   "published": "2026-12-03T06:54:29+09:00",
-   "summary": [
-    "기업 소모성자재(MRO) 구매·유통 전문기업 서브원(SERVEONE)이 외부 해킹 공격을 받아 자사 직원은 물론 일부 고객사와 협력사 임직원의 개인정보까지 유출된 것으로 확인됐다.서브원이 지난 11월 14일 공식 홈페이지에 게시한 개인정보 유출 사고 안내문에 따르면 외부 공격자는 11월 10일경 회사 경영지원 시스템에 비인가 접근했다. 회사는 12일 개인정보 유출 사실을 인지했다.유출된 개인정보는 성명, 아이디, 이메일, 생년월일, 사무실 주소와 전화번호, 암…"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "sent": true
-  },
   "https://news.hada.io/topic?id=38263": {
    "id": "https://news.hada.io/topic?id=38263",
    "title": "최근에 변이체를 죽여 본 적 있나요?",
@@ -428,19 +416,6 @@
     "🪢 내 등에 매달려 같이 날아오르기 — 날린 등을 잡고 하늘까지 따라 올라갑니다"
    ],
    "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://twitter.com/Steve_Yegge/status/2127977854944288923": {
-   "id": "https://twitter.com/Steve_Yegge/status/2127977854944288923",
-   "title": "After a year of tinkering, my factory is finally running smoothly",
-   "link": "https://twitter.com/Steve_Yegge/status/2127977854944288923",
-   "published": "2026-12-03T06:52:43+09:00",
-   "summary": [
-    "Article URL: https://twitter.com/Steve_Yegge/status/2127977854944288923 Comments URL: https://news.ycombinator.com/item?id=50736864 Points: 115 # Comments: 191"
-   ],
-   "source": "HN",
    "cat": null,
    "score": 0,
    "sent": false
