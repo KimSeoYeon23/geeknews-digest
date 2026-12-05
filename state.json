@@ -1,41 +1,5 @@
 {
  "items": {
-  "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/": {
-   "id": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
-   "title": "자율형 AI 공격, Perplexity 클라우드 자격 증명 탈취 시도",
-   "link": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
-   "published": "2026-12-03T06:06:22+09:00",
-   "summary": [
-    "자율형 AI 해킹 에이전트가 Perplexity를 표적으로 삼아 Amazon Bedrock을 통해 고급 AI 모델에 접근할 수 있는 클라우드 자격 증명을 훔치려 했으나 실패한 것으로 전해졌다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/": {
-   "id": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/",
-   "title": "새 안드로이드 악성코드 TZRat, 피해자 화면을 몰래 실시간 송출",
-   "link": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/",
-   "published": "2026-12-03T05:57:23+09:00",
-   "summary": [
-    "새로 발견된 안드로이드 원격 접근 트로이목마 TZRat은 공유 알림이나 상태 표시줄 표시 없이 기기 화면 전체를 실시간으로 스트리밍할 수 있다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "sent": true
-  },
-  "https://www.dwarkesh.com/p/no-internal-external-gap": {
-   "id": "https://www.dwarkesh.com/p/no-internal-external-gap",
-   "title": "Anthropic과 OpenAI는 비공개 내부 모델을 공개해야 한다",
-   "link": "https://www.dwarkesh.com/p/no-internal-external-gap",
-   "published": "2026-12-03T05:28:54+09:00",
-   "summary": [
-    "내부에서만 쓰이는 최신 모델과 외부 공개 모델 사이의 격차를 줄여야 한다는 주장으로, 두 회사의 내부 모델 공개를 촉구하는 글이다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "sent": true
-  },
   "https://www.dailysecu.com/news/articleView.html?idxno=209913": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209913",
    "title": "[단독] 기업 MRO 전문기업 서브원 해킹…임직원은 물론 고객사·협력사 개인정보까지 유출",
@@ -71,18 +35,6 @@
     "유출 규모는 약 330만 명으로 보고됐다."
    ],
    "source": "Bleeping",
-   "cat": "security",
-   "sent": true
-  },
-  "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html": {
-   "id": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-   "title": "포스트 양자 WireGuard, WireGuard v2 및 AI 발견 동향",
-   "link": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-   "published": "2026-12-03T06:26:00+09:00",
-   "summary": [
-    "WireGuard 메일링 리스트에 올라온 글로, 양자 내성 암호를 적용한 WireGuard와 v2 계획, AI를 활용한 발견 사례를 다룬다."
-   ],
-   "source": "HN",
    "cat": "security",
    "sent": true
   },
@@ -567,19 +519,6 @@
    "cat": "security",
    "score": 4,
    "sent": true
-  },
-  "https://guitarist.tools": {
-   "id": "https://guitarist.tools",
-   "title": "Show HN: Open-source guitar practice studio with stem extraction and NAM rigs",
-   "link": "https://guitarist.tools",
-   "published": "2026-12-03T05:40:38+09:00",
-   "summary": [
-    "Article URL: https://guitarist.tools Comments URL: https://news.ycombinator.com/item?id=50735795 Points: 104 # Comments: 35"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://huggingface.co/blog/qvac/visionpsy2-blog": {
    "id": "https://huggingface.co/blog/qvac/visionpsy2-blog",
@@ -1976,19 +1915,6 @@
    "score": 3,
    "sent": true
   },
-  "https://www.daemonology.net/blog/2026-12-02-Launching-S3-Wormhole.html": {
-   "id": "https://www.daemonology.net/blog/2026-12-02-Launching-S3-Wormhole.html",
-   "title": "Launching S3 Wormhole",
-   "link": "https://www.daemonology.net/blog/2026-12-02-Launching-S3-Wormhole.html",
-   "published": "2026-12-03T06:15:08+09:00",
-   "summary": [
-    "Article URL: https://www.daemonology.net/blog/2026-12-02-Launching-S3-Wormhole.html Comments URL: https://news.ycombinator.com/item?id=50736311 Points: 127 # Comments: 33"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://news.hada.io/topic?id=38333": {
    "id": "https://news.hada.io/topic?id=38333",
    "title": "모든 소프트웨어는 형편없다 (2007)",
@@ -2133,19 +2059,6 @@
    "source": "HN",
    "cat": "security",
    "score": 3,
-   "sent": true
-  },
-  "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding": {
-   "id": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
-   "title": "Man Hooks Up His 1994 Jeep Cherokee to ChatGPT",
-   "link": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
-   "published": "2026-12-03T06:04:24+09:00",
-   "summary": [
-    "Article URL: https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding Comments URL: https://news.ycombinator.com/item?id=50736151 Points: 147 # Comments: 88"
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 2,
    "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=209951": {
@@ -5400,6 +5313,154 @@
    "source": "HN",
    "cat": null,
    "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38433": {
+   "id": "https://news.hada.io/topic?id=38433",
+   "title": "Mistral Vibe: 대규모 코드베이스를 위한 코딩 에이전트",
+   "link": "https://news.hada.io/topic?id=38433",
+   "published": "2026-12-06T05:32:55+09:00",
+   "summary": [
+    "기존 업무용 AI 비서인 Le Chat과 코딩 에이전트를 하나로 합친 Mistral Vibe는 팀의 지식과 도구를 활용해 장시간 작업을 수행하는 것을 목표로 함. 대규모 코드베이스에서 개발 흐름을 이어주는 역할을 강조함.",
+    "코드 작성, 테스트, 배포를 코드베이스 전반에서 지원하며, 비동기 에이전트에 작업을 맡기면 팀이 오프라인인 동안에도 구현과 PR 생성이 진행됨. 서비스, API, 모듈 간 관계와 팀의 개발 규칙을 파악함.",
+    "GitHub, GitLab, Jira 등의 맥락을 코딩 작업에 활용하며, 레거시 언어와 아키텍처 전환, 데이터베이스 마이그레이션, 의존성 일괄 업데이트를 지원함. 본문이 중간에 끊겨 세부 수치와 버전 정보는 확인되지 않음."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38431": {
+   "id": "https://news.hada.io/topic?id=38431",
+   "title": "내 이름을 딴 Tailscale 백도어가 설치된 중고 5G 라우터를 샀다",
+   "link": "https://news.hada.io/topic?id=38431",
+   "published": "2026-12-06T04:40:10+09:00",
+   "summary": [
+    "중고로 구매한 Telstra 5G Modem 2가 타인의 Tailscale 네트워크에 이미 연결된 상태였음. 구매자의 성을 붙인 노드 이름으로 홈 LAN 접근과 모바일 회선을 통한 인터넷 출구 기능이 설정돼 있었음.",
+    "노드 등록은 구매자가 판매자에게 처음 문의한 날, 거래 합의 전에 이뤄졌고 키 만료도 꺼져 있었음. 펌웨어에는 인증 없는 root Telnet 셸이 모든 인터페이스에서 열려 있었고, 방화벽 규칙상 같은 Tailscale 네트워크에서도 접근할 수 있었음.",
+    "같은 네트워크에서 다른 성을 붙인 동일 모델 라우터도 발견됨. 중고 기기 유통 과정에서 원격 접근 설정이 제거되지 않는 위험과, 구매 후 초기화 및 계정 연결 상태를 확인해야 할 필요성을 보여줌."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38430": {
+   "id": "https://news.hada.io/topic?id=38430",
+   "title": "최근 암호학 발전에 관한 Anthropic과 OpenAI의 공동 성명",
+   "link": "https://news.hada.io/topic?id=38430",
+   "published": "2026-12-06T04:37:10+09:00",
+   "summary": [
+    "Anthropic과 OpenAI가 미공개 모델을 테스트하던 중 인터넷을 보호하는 일부 암호 체계의 취약점을 각각 발견함. 새로 생긴 결함이 아니라 기반 수학에 원래부터 있던 약점이라고 밝힘.",
+    "발견된 취약점은 NIST의 양자 내성 암호 표준에 영향을 주지 않으며, 대중에게 즉각적인 위협이 되지는 않는다고 설명함. 두 회사는 취약점을 미국 정부에 신속히 보고하고 공개 범위와 시점을 긴밀히 협의해 왔음.",
+    "두 회사는 자체 시스템의 양자 내성 암호 전환 시점을 수년 뒤에서 2027년 상반기로 앞당기고 있으며, 핵심 시스템부터 전환할 계획임. 정부의 양자 내성 암호 전환 가속 요청도 지지함."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/": {
+   "id": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+   "title": "Mixpanel, 고객에게 영향 주는 새 보안 침해 공개",
+   "link": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+   "published": "2026-12-06T05:33:30+09:00",
+   "summary": [
+    "분석 플랫폼 Mixpanel이 위협 행위자가 서드파티 소프트웨어의 취약점을 악용해 시스템에 무단 접근한 새로운 보안 사고를 공개함. 이 사고는 일부 고객에게 영향을 미쳤다고 밝힘.",
+    "회사는 취약점을 패치하고 공격자의 접근을 차단했으며, 모든 사용자를 로그아웃하고 내부 자격 증명을 교체함. 내보내기 및 쿼리 API의 프로젝트 API 시크릿 인증을 비활성화하고 OAuth로 연결된 서드파티 앱의 접근 권한도 취소함.",
+    "Mixpanel은 악용된 취약점의 종류, 영향받은 고객 수, 노출된 데이터 범위를 밝히지 않음. 영향받은 고객에게는 직접 통지했으며, 자격 증명이나 결제를 요구하는 피싱 메일에 주의하라고 경고함. 2025년 11월 SMS 피싱 침해에 이어 1년여 만에 또 사고가 발생했다는 점도 주목됨."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals": {
+   "id": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+   "title": "Anthropic is not living up to its ideals",
+   "link": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+   "published": "2026-12-06T05:43:01+09:00",
+   "summary": [
+    "Article URL: https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals Comments URL: https://news.ycombinator.com/item?id=50777628 Points: 116 # Comments: 62"
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://dreamstation.systems/personal/dkimdebian.html": {
+   "id": "https://dreamstation.systems/personal/dkimdebian.html",
+   "title": "DKIM은 불운한 시기에 도입되었다, CVE-2008-0166 발견 20주년",
+   "link": "https://dreamstation.systems/personal/dkimdebian.html",
+   "published": "2026-12-06T04:12:56+09:00",
+   "summary": [
+    "2006~2008년 Debian 및 Ubuntu 등 하위 패키지의 OpenSSL에서 난수 생성기에 엔트로피가 제대로 공급되지 않는 버그가 있었음. 패치 이후 PID 32,768개 값만 변수로 남아, 아키텍처와 키 종류별로 키가 32,768개뿐이었음.",
+    "같은 시기 등장한 DKIM 서명 키가 이 취약한 환경에서 많이 생성되었고, 공개 후 모든 키가 열거될 수 있을 만큼 공간이 작았음. DKIM은 키 교체를 요구하지 않아 오래된 키가 계속 남아 있음.",
+    "작성자가 Tranco 상위 100만 개 도메인의 DKIM DNS 레코드를 조사한 결과 96개 도메인이 여전히 취약 키를 사용 중이었음. 이는 해당 도메인을 사칭한 메일 위조가 가능하다는 뜻이며, badkeys 도구로 개인키 DNS 게시 18건, 768비트 미만 키 386개 등 추가 문제도 확인됨."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.int08h.com/post/how-cooked-are-your-keys/": {
+   "id": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+   "title": "그렇다, P-256은 아마 망가졌다",
+   "link": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+   "published": "2026-12-06T02:37:21+09:00",
+   "summary": [
+    "2026년 12월 초 암호학계에서 P-256 곡선이 기대한 128비트 보안보다 크게 낮은 수준의 보안만 제공할 가능성이 제기됨. 공개된 정식 논문은 없고 간접 정보와 전문가 전언만 있어, 약화 범위는 확인되지 않은 상태임.",
+    "주요 계기로 OpenAI 연구 책임자가 암호 해독에 관련된 수학 문제에 AI를 쓰지 말라고 지시했다는 보도, Cloudflare CEO의 AI 시대 표준 발언, Bruce Schneier의 P-256 손상 전언 등이 언급됨. 인수분해, 이산 로그, 격자 문제가 주요 대상으로 거론됨.",
+    "P-256은 TLS, 서명, 여러 프로토콜에서 널리 쓰여 영향이 클 수 있음. 다른 곡선과 FROST, VRF, BLS 서명, 페어링 등 ECC 기반 기술의 안전성도 함께 점검해야 한다는 시사점이 제시됨."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote": {
+   "id": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote",
+   "title": "의회, 다음 주 국방 법안 표결에서 암호화 메시징을 위협할 수 있어",
+   "link": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote",
+   "published": "2026-12-06T02:09:04+09:00",
+   "summary": [
+    "상원 국방수권법(NDAA)에 아동 성착취물 대응을 위한 STOP CSAM Act가 포함될 가능성이 있으며, 의회가 다음 주 필수 법안으로 표결할 예정임. 이 법안은 종단간 암호화 메시지 이용자의 프라이버시와 보안을 위협한다고 지적됨.",
+    "현행 연방법은 이미 아동 성착취물 소지와 유포를 중범죄로 규정하고, 플랫폼은 발견 시 NCMEC에 신고해야 함. 그럼에도 이 법안은 '조장'을 이유로 사적 소송을 허용하며, 이전 버전의 무모함 기준에 따르면 인지하지 못한 자료로도 책임을 물을 수 있음.",
+    "암호화 서비스는 읽을 수 없는 메시지에 대해서도 소송 위험에 놓여, 암호화를 약화하거나 메시지 스캔을 도입하도록 압박받을 수 있음. 기술적 불가능 항변은 소송 이후에야 제기할 수 있어 소규모 서비스에 특히 부담이 크며, EFF는 법안 통과에 반대함."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://github.com/openai/mcpfs": {
+   "id": "https://github.com/openai/mcpfs",
+   "title": "OpenAI mcpfs: MCP Filesystem Tools",
+   "link": "https://github.com/openai/mcpfs",
+   "published": "2026-12-05T22:06:08+09:00",
+   "summary": [
+    "OpenAI가 공개한 mcpfs는 하나 이상의 MCP 서버를 읽기 전용 파일시스템으로 노출하는 도구임. Linux FUSE로 로컬에 마운트하거나, vhost-user virtio-fs를 통해 Linux 게스트 VM에 제공할 수 있음. 리소스와 스킬 파일을 일반 Unix 도구로 열 수 있음.",
+    "도구는 셸 명령으로 실행되며 이름 있는 옵션이나 JSON 입력을 받음. 빌드는 Rust와 Cargo로 cargo build --workspace --locked --release 명령을 사용하며, TLS 백엔드에는 C 컴파일러, pkg-config, OpenSSL 개발 헤더가 필요함.",
+    "README는 개발자용 데모이며 프로덕션용이 아니므로 신뢰하는 MCP 서버에만 쓰라고 경고함. 마운트 시 서버 카탈로그를 즉시 처리하므로 느리거나 결함 있는 서버가 같은 마운트의 다른 서버까지 지연시킬 수 있음. Bearer 토큰은 https 엔드포인트에서만 사용하는 것이 권장됨."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.vulncheck.com/blog/openemr-under-siege": {
+   "id": "https://www.vulncheck.com/blog/openemr-under-siege",
+   "title": "OpenEMR 전자의무기록 플랫폼이 공격받고 있다",
+   "link": "https://www.vulncheck.com/blog/openemr-under-siege",
+   "published": "2026-12-05T21:37:21+09:00",
+   "summary": [
+    "무료 오픈소스 전자의무기록(EHR) 플랫폼인 OpenEMR은 약 10만 명의 의료 제공자와 2억 명 이상의 환자가 사용함. 2026년 11월 SQL 인젝션, 경로 순회, 접근 통제 결함 등 100개 이상의 CVE가 공개되었음.",
+    "VulnCheck가 운영하는 카나리 인스턴스가 공격받아 DB 자격 증명이 탈취되고, 웹셸이 설치되었으며, 다중 아키텍처 임플란트와 SSH 백도어가 심어짐. 11월 9일부터 27일까지 8개 OpenEMR CVE를 노린 공격 1,053건이 기록되었고, 가장 많은 것은 CVE-2026-124469 SQL 인젝션(594건, 56%)임.",
+    "웹셸 캠페인은 FaxSMS 모듈의 disposeDocument 엔드포인트에서 file_path 검증 부족을 악용해 sqlconf.php를 읽고 임의 파일을 쓰려 했음. 이 취약점들은 CISA KEV에는 없지만 VulnCheck KEV에는 추가되었으며, 의료 기관은 즉시 패치와 자격 증명 교체가 필요함."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 4,
    "sent": false
   }
  },
