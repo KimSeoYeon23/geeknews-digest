@@ -1,62 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=38304": {
-   "id": "https://news.hada.io/topic?id=38304",
-   "title": "캐나다 RCMP, 북한 ‘노트북 팜’ 운영 의심받는 브리티시컬럼비아주 주택 압수수색",
-   "link": "https://news.hada.io/topic?id=38304",
-   "published": "2026-12-03T19:34:17+09:00",
-   "summary": [
-    "캐나다 연방경찰 RCMP가 북한의 위장 원격근무, 이른바 '노트북 팜' 운영과 연관된 것으로 의심되는 브리티시컬럼비아주 Surrey의 주택을 압수수색했습니다. 노트북 팜은 현지 조력자의 집에 회사 노트북을 설치해 두고 북한 IT 인력이 원격으로 접속해 현지에서 근무하는 것처럼 위장하는 방식입니다.",
-    "보도에 따르면 해당 거주자는 기소되지 않았고, 북한 측과 일한다는 사실을 알았다는 정황도 확인되지 않았습니다. CBC는 이 거주자가 격주로 보낸 암호화폐 송금을 북한과 연결된 암호화폐 주소와 연결해 보도했습니다.",
-    "노트북 중 하나는 캐나다 통신사 Telus의 업무용 장비였으나, Telus는 해당 북한 인력에게 고객 데이터 접근 권한이 없었다고 밝혔습니다. 미 재무부가 북한 IT 인력의 활동을 다룬 내용도 언급되었으나 본문이 여기서 끊겨 세부 내용은 확인되지 않습니다.",
-    "기업 입장에서는 원격 채용과 해외 IT 인력의 신원 확인이 불충분하면 제3자 주소지가 북한 인력의 위장 근무 거점으로 악용될 수 있음을 보여줍니다. 장비 배송지 검증, 현지 거주 여부 확인, 송금 이상 거래 모니터링을 함께 점검할 필요가 있습니다."
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38303": {
-   "id": "https://news.hada.io/topic?id=38303",
-   "title": "Show GN: session-hub - OpenCode·Codex·Claude Code 세션을 한곳에서 찾아 이어서 실행",
-   "link": "https://news.hada.io/topic?id=38303",
-   "published": "2026-12-03T19:24:13+09:00",
-   "summary": [
-    "OpenCode, Codex, Claude Code의 세션을 한 터미널 목록에서 찾아 이어서 실행할 수 있는 도구를 만들었습니다. 제목이나 프로젝트명으로 검색하고 마지막 질문을 미리 본 뒤 Enter를 누르면, 그 세션이 원래 작업하던 디렉터리에서 새 창으로 열립니다. 여러 코딩 에이전트를 번갈아 쓰다 보면 작업 내용은 기억나는데 어느 도구에서 했는지 헷갈릴 때가 있습니다. 그때마다 각 도구의 세션 목록을 뒤지는 대신, 기억나는 단어로 한 번에 찾고 싶었습니다. 파이썬 표준 라이브러리만 사용하는 단일 파일이고, 각 도구의 로컬 세션 기록은 읽기 전용으로 열어 봅니다. Linux에서 테스트했고, tmux 안에서는 새 tmux 창으로, 밖에서는 xdg-terminal-exec로 엽니다. 저장소 README에 …"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/": {
-   "id": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
-   "title": "영국, 공공부문 기관에 랜섬웨어 몸값 지불 금지 발표",
-   "link": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
-   "published": "2026-12-03T20:33:14+09:00",
-   "summary": [
-    "영국 정부는 랜섬웨어 공격을 받은 공공부문 기관과 핵심 국가 기반시설 제공자에게 몸값 지불을 금지하겠다고 발표했습니다. 본문이 짧아 구체적인 시행 시점과 세부 조건은 확인되지 않습니다.",
-    "공공기관과 핵심 인프라 운영자는 랜섬웨어 피해 시 협상과 지불 옵션이 제한될 수 있어, 복구 체계와 백업 대응 계획을 미리 점검할 필요가 있습니다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/": {
-   "id": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/",
-   "title": "마이크로소프트, 11월 Windows 업데이트가 Autodesk 클라우드 동기화 오류 유발",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/",
-   "published": "2026-12-03T19:20:08+09:00",
-   "summary": [
-    "마이크로소프트는 2026년 11월 Windows 11 보안 업데이트(KB5132061) 또는 핫패치(KB5132043) 설치 후 Autodesk 사용자에게 클라우드 동기화 오류가 발생하고 있다고 밝혔습니다. 본문이 짧아 오류의 세부 증상과 해결 시점은 확인되지 않습니다.",
-    "Autodesk 소프트웨어를 쓰는 기업과 개인 사용자는 해당 업데이트 설치 후 동기화 상태를 확인하고, 마이크로소프트와 Autodesk의 후속 안내를 기다리며 업데이트 적용을 신중히 관리할 필요가 있습니다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=38307": {
    "id": "https://news.hada.io/topic?id=38307",
    "title": "Show GN: 내 월급, 어느 정도일까? - 통계청 원자료(17,170명) 기반 월급 통계 웹앱",
@@ -5163,6 +5106,65 @@
    "source": "네이버D2",
    "cat": null,
    "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38459": {
+   "id": "https://news.hada.io/topic?id=38459",
+   "title": "Show GN: HTML Review Bridge – AI 코딩 에이전트에게 브라우저 화면 피드백을 바로 넘기는 로컬 메뉴바 앱",
+   "link": "https://news.hada.io/topic?id=38459",
+   "published": "2026-12-06T19:44:17+09:00",
+   "summary": [
+    "AI 코딩 에이전트로 HTML 프로토타입, 대시보드, 리포트를 만들 때 원치 않는 문장이나 UI를 발견하면, 브라우저에서 미세한 레이아웃 깨짐마다 스크린샷을 붙이고 설명을 적어야 하는 번거로움이 있다. 이 반복 작업을 줄이기 위해 HTML Review Bridge가 만들어졌다.",
+    "HTML Review Bridge는 macOS와 Windows에서 동작하는 오픈소스 메뉴바 유틸리티다. 브라우저를 바꾸지 않고 화면 위에 캡처 오버레이를 띄우는 2-Tier 하이브리드 캡처 방식을 기본 모드로 채택했다.",
+    "이를 통해 화면에서 발견한 피드백을 AI 코딩 에이전트에게 바로 전달할 수 있어, 프로토타입 수정 과정의 왕복 작업을 줄이는 데 실무적 의미가 있다. 원문 요약이 중간에 잘려 있어 세부 동작 방식은 확인된 범위 안에서만 정리했다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38458": {
+   "id": "https://news.hada.io/topic?id=38458",
+   "title": "Claude에게 100달러짜리 드론과 몇 가지 지시를 줘봤다",
+   "link": "https://news.hada.io/topic?id=38458",
+   "published": "2026-12-06T19:33:06+09:00",
+   "summary": [
+    "Claude를 Ryze Tello 드론과 연결해, 참조 이미지로 주어진 벽의 그림을 찾아 카메라 화면 중앙에 맞추는 기초적인 개념 증명(PoC)을 진행했다. 100달러대 소형 드론에 AI 판단을 얹을 수 있는지 확인하는 것이 목적이었다.",
+    "Claude는 드론에 직접 명령을 보내지 않고 도구(tool)를 호출한다. 하네스(harness)가 깊이 추정과 충돌 방지 검사를 거쳐 이동 허용 여부를 판단하는 구조라, 모델의 판단이 물리적 안전 검사를 우회하지 못한다.",
+    "영상 기준 판단까지 6초 남짓 걸렸고, 실제 이동까지 합치면 한 단계에 약 9초가 필요했다. 그중 Claude의 판단 시간 5.6초가 가장 큰 비중을 차지했으며, 드론은 실시간 제어와 크기·무게·전력 제약이 있어 실제 배포에는 지연 시간 개선이 필요하다는 시사점을 준다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38457": {
+   "id": "https://news.hada.io/topic?id=38457",
+   "title": "Show GN: foldmux - 접으면 pane 하나, 펼치면 tmux 분할 그대로 보이는 폴더블용 tmux 클라이언트",
+   "link": "https://news.hada.io/topic?id=38457",
+   "published": "2026-12-06T19:21:45+09:00",
+   "summary": [
+    "접으면: 보고 있는 pane을 tmux에서 확대해 커버 화면 너비를 다 씁니다. 스와이프로 다음 창.",
+    "펼치면: tmux 배치 그대로 모든 pane이 실시간으로 보이고, 경계를 끌어 크기를 바꿉니다."
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m": {
+   "id": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+   "title": "Intel, 여러 CPU 세대의 Hyper-Threading 결함 공식 확인",
+   "link": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+   "published": "2026-12-06T16:53:47+09:00",
+   "summary": [
+    "Intel이 2026년 11월 사양 업데이트 문서에 Hyper-Threading 관련 결함을 공식 기재했다. 대상은 Alder Lake(ADL095), Raptor Lake 및 Refresh(RPL081), Meteor Lake(MTL085), 일부 Core Ultra 200U(ARL080) 프로세서로 여러 세대에 걸친 문제다.",
+    "특정 마이크로아키텍처 조건에서 장시간 지연 명령을 실행할 때, 같은 물리 코어를 공유하는 한 논리 스레드가 다른 스레드의 명령 실행을 지연시킬 수 있다. Intel은 실리콘 수정이 없다는 'No Fix'로 표기했지만, 메인보드와 노트북 제조사를 통한 BIOS·펌웨어 완화 가능성은 언급했다.",
+    "Intel은 어떤 명령이 문제를 일으키는지, 발생 빈도와 실제 성능 영향이 얼마인지 밝히지 않았다. 결함은 Hyper-Threading이 켜진 시스템에만 해당하며, HT를 끄는 방안이 커뮤니티에서 거론되지만 공식 우회책은 아니므로 펌웨어 업데이트 동향을 지켜볼 필요가 있다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 4,
    "sent": false
   }
  },
