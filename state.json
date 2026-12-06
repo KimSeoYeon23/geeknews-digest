@@ -1,67 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=38263": {
-   "id": "https://news.hada.io/topic?id=38263",
-   "title": "최근에 변이체를 죽여 본 적 있나요?",
-   "link": "https://news.hada.io/topic?id=38263",
-   "published": "2026-12-03T08:03:22+09:00",
-   "summary": [
-    "변이 커버리지(mutation coverage) 는 코드에 작은 오류를 의도적으로 넣고 테스트가 이를 잡아내는 비율을 측정해, 단순한 코드 실행 여부보다 테스트의 버그 탐지 능력을 직접 확인함",
-    "구문 커버리지와 분기 커버리지 100% 도 잘못된 동작을 걸러낸다는 보장은 아님. 비용 정산 스크립트 예제에서는 모든 분기를 실행하는 테스트가 실제 오타를 놓침"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "sent": false
-  },
-  "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/": {
-   "id": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
-   "title": "Osaic Wealth 데이터 유출, 330만 명의 개인정보 노출",
-   "link": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
-   "published": "2026-12-03T07:32:39+09:00",
-   "summary": [
-    "독립 브로커딜러이자 투자자문사인 Osaic Wealth가 민감한 개인정보가 노출된 보안 사고를 고객에게 통지하고 있다.",
-    "유출 규모는 약 330만 명으로 보고됐다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=209916": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209916",
-   "title": "티오더 해킹, 가맹점 비밀번호·계좌번호 털리고 고객 방문 기록까지 유출",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209916",
-   "published": "2026-12-03T07:33:57+09:00",
-   "summary": [
-    "테이블오더 서비스 기업 티오더(t’order)가 외부 해킹 공격을 받아 가맹점주와 매장 이용 고객의 개인정보 및 계약정보 등이 유출된 것으로 확인됐다. 가맹점 계정의 아이디와 비밀번호는 물론 일부 매장의 계좌번호까지 유출됐다.티오더는 12월 2일 개인정보 유출 사고 공지를 통해 지난 11월 29일 신원 미상의 외부 공격자가 자사 일부 시스템에 불법 접근해 정보를 조회·반출한 사실을 확인했다고 밝혔다. 회사는 사고 발생 당일 이를 인지하고 침입 경로를 차단했다.…"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=209915": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209915",
-   "title": "프로야구 NC 다이노스 홈페이지 해킹…접속 키 유출로 회원 개인정보 대거 노출",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209915",
-   "published": "2026-12-03T07:21:10+09:00",
-   "summary": [
-    "프로야구 NC 다이노스(엔씨다이노스) 구단 홈페이지가 해킹당해 회원들의 개인정보가 유출됐다. 만 14세 미만 아동의 법정대리인 본인확인 관련 정보까지 유출된 것으로 확인됐다.엔씨다이노스는 12월 2일 공식 홈페이지를 통해 지난 11월 29일 개인정보 유출 사고가 발생했으며, 12월 1일 유출 사실을 확인했다고 밝혔다.외부 공격자는 구단 홈페이지 서비스의 유출된 접속 키를 이용해 시스템에 비인가 접근한 것으로 파악됐다. 접속 키가 외부로 유출된 경위와 구체적인 …"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=209914": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209914",
-   "title": "망고페이, 잇단 해킹에 관리자 시스템 분리…가맹점 관리 시스템 전면 개편",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209914",
-   "published": "2026-12-03T07:08:13+09:00",
-   "summary": [
-    "두 차례 해킹 공격으로 개인정보 유출 사고가 발생한 결제 서비스 망고페이(MangoPay)가 관리자 기능을 별도 시스템으로 분리하고 가맹점 관리 시스템의 전면 개편에 착수했다.망고페이 운영사 엠피솔루션스는 12월 1일 공식 공지를 통해 공격에 이용된 침해 경로를 차단하고 서버의 보안 결함을 수정하는 등 1차 보안 강화 조치를 완료했다고 밝혔다.앞서 망고페이는 지난 11월 16일부터 17일까지 외부 공격자의 서버 무단 접속으로 가맹점 3곳의 결제 고객 개인정보가…"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "sent": true
-  },
   "https://news.hada.io/topic?id=38283": {
    "id": "https://news.hada.io/topic?id=38283",
    "title": "Fortnite, 이제 Proton을 통해 Linux에서 이용 가능",
@@ -192,77 +130,6 @@
     "‘YES’와 ‘NO’ 글자를 넣은 이미지를 압축한 뒤 글자를 가리는 합성 실험에서, 가림 영역 밖의 픽셀 차이만으로 원래 내용을 원리상 추론할 수 있었다. 이는 단순한 마스킹이 충분하지 않다는 것을 보여준다.",
     "JPEG는 민감한 내용 주변에 최소 8px 여유를 두고 가리는 방법으로 격리할 수 있지만, 손실 WebP(VP8)에는 같은 방식의 8×8 픽셀 단위 격리가 없다. 같은 실험을 반복하자 원래 글자의 영향이 이미지 전체에 나타났다.",
     "실무적으로는 WebP에서 확실한 가림 방법이 확인되지 않은 만큼, 민감 정보를 가릴 때는 원본 픽셀을 완전히 지우고 다시 저장하거나 포맷을 바꾸는 방식을 검토해야 한다. 개인정보가 포함된 이미지를 공유하기 전에는 메타데이터와 잔여 정보까지 점검하는 것이 안전하다."
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38268": {
-   "id": "https://news.hada.io/topic?id=38268",
-   "title": "Show GN: 동시에 프로젝트/세션을 한 화면에 띄워놓고 사용할 수 있는 멀티 터미널 워크 플로우",
-   "link": "https://news.hada.io/topic?id=38268",
-   "published": "2026-12-03T08:56:45+09:00",
-   "summary": [
-    "동시에 프로젝트 여러개를 띄워놓고 바이브 코딩을 하곤 합니다. VS CODE와 같은 IDE를 사용하거나, 또는 Claude Code/Chat GPT 앱을 사용하거나, 터미널을 사용하죠. 저는 주로 CLI 기반으로 바이브 코딩을 하기 때문에 터미널을 여러개 띄워놓고 작업하는 방식이었습니다. 계속 반복하다보니 어느새 좀더 효율적으로 여러 세션을 제어하고 싶었습니다. 또다른 이유로는 제가 M1 맥북을 사용중인데, 메모리 부족을 자주 겪게 되더군요. 그래서 최대한 시스템 메모리를 최소화하기 위해서 경량화된 단일 앱 \"Terminal Assistance\"를 …"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38267": {
-   "id": "https://news.hada.io/topic?id=38267",
-   "title": "Apple, 홈페이지에서 워런 버핏을 기림",
-   "link": "https://news.hada.io/topic?id=38267",
-   "published": "2026-12-03T08:50:07+09:00",
-   "summary": [
-    "Apple이 홈페이지에 워런 버핏(Warren Buffett) 의 이름과 인용문을 게시해 그를 기림",
-    "이름 아래에는 1930~2026 이라는 연도가 표시됨"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38266": {
-   "id": "https://news.hada.io/topic?id=38266",
-   "title": "WireGuard, 양자내성암호 도입을 위한 v2 설계 검토",
-   "link": "https://news.hada.io/topic?id=38266",
-   "published": "2026-12-03T08:47:07+09:00",
-   "summary": [
-    "WireGuard 개발자 제이슨 도넨펠드는 AI를 활용한 암호 분석이 발전함에 따라 양자내성암호를 도입하기 위한 WireGuard v2 설계 검토에 착수했다. 기존 공개키 방식의 장기적 안전성에 대한 우려가 배경이다.",
-    "현재 버전에서도 통신 양쪽이 256비트 사전 공유 키(PSK)를 안전한 오프라인 경로로 미리 나누면, 기존 공개키 방식에 별도의 대칭키 보호를 더할 수 있다. 이는 양자 위협에 대비하는 임시 방편으로 활용할 수 있다.",
-    "오프라인 키 공유가 어렵다면 이미 연결된 WireGuard 터널 안에서 양자내성 키 교환을 수행하고, 그 결과를 사전 공유 키로 설정하는 방법을 쓸 수 있다. 다만 v2의 정식 프로토콜 사양은 아직 검토 단계다.",
-    "실무적으로는 장기간 보관되는 통신 데이터가 미래의 양자 컴퓨터로 해독될 수 있다는 점을 고려해야 한다. VPN을 운영하는 조직은 PSK 적용 가능성과 v2 전환 계획을 미리 점검하는 것이 좋다."
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38265": {
-   "id": "https://news.hada.io/topic?id=38265",
-   "title": "Anthropic과 OpenAI는 비밀리에 사용하는 내부 모델을 공개해야 한다",
-   "link": "https://news.hada.io/topic?id=38265",
-   "published": "2026-12-03T08:44:07+09:00",
-   "summary": [
-    "드워케시 파텔은 새 AI 모델을 일반 사용자에게 최소 90일간 제공한 뒤에야 그 모델을 더 강력한 후속 모델 개발에 쓸 수 있도록 법으로 정하자고 제안함",
-    "입법 전에도 Anthropic과 OpenAI가 자발적으로 시작할 수 있음. Anthropic이 발표한 14일 대기 기간 을 참고해, 그 기간을 훈련 완료일 대신 일반 사용자에게 모델을 제공한 날부터 세자는 제안임"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38264": {
-   "id": "https://news.hada.io/topic?id=38264",
-   "title": "NSA의 양자내성암호 전환 권고를 어떻게 해석해야 할까",
-   "link": "https://news.hada.io/topic?id=38264",
-   "published": "2026-12-03T08:41:07+09:00",
-   "summary": [
-    "NSA가 미국 국가안보시스템에 양자내성암호(PQC) 전환을 앞당기라 고 권고함. 암호 엔지니어 필리포 발소르다는 권고문을 바탕으로 키 교환과 인증에서 무엇부터 바꿀지 짚음",
-    "발소르다는 P-256과 Curve25519 계열(X25519, Ed25519) 의 보안이 예상보다 약해졌을 가능성을 제기함. 미국 정부는 영향을 받은 알고리듬이나 공격 방법을 공개하지 않았으며, 공동성명에서는 즉각적이고 광범위한 위협으로 보지 않는다고 밝힘."
    ],
    "source": "GeekNews",
    "cat": "security",
@@ -4083,7 +3950,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38398": {
    "id": "https://news.hada.io/topic?id=38398",
@@ -4099,7 +3966,7 @@
    "source": "GeekNews",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38396": {
    "id": "https://news.hada.io/topic?id=38396",
@@ -4114,7 +3981,7 @@
    "source": "GeekNews",
    "cat": "security",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38395": {
    "id": "https://news.hada.io/topic?id=38395",
@@ -4141,7 +4008,7 @@
    "source": "HN",
    "cat": "ai",
    "score": 2,
-   "sent": false
+   "sent": true
   },
   "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys": {
    "id": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
@@ -4157,7 +4024,7 @@
    "source": "HN",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645": {
    "id": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
@@ -4186,7 +4053,7 @@
    "source": "HN",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=209972": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209972",
@@ -4202,7 +4069,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38400": {
    "id": "https://news.hada.io/topic?id=38400",
@@ -4232,7 +4099,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=209976": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209976",
@@ -4248,7 +4115,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=209975": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209975",
@@ -4264,7 +4131,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=209974": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209974",
@@ -4280,7 +4147,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=209973": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209973",
@@ -4296,7 +4163,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=209978": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209978",
@@ -4312,7 +4179,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38403": {
    "id": "https://news.hada.io/topic?id=38403",
@@ -4340,7 +4207,7 @@
    "source": "GeekNews",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38401": {
    "id": "https://news.hada.io/topic?id=38401",
@@ -4355,7 +4222,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html": {
    "id": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
@@ -4370,7 +4237,7 @@
    "source": "THN",
    "cat": "security",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf": {
    "id": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
@@ -4385,7 +4252,7 @@
    "source": "HN",
    "cat": "ai",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/": {
    "id": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
@@ -4400,7 +4267,7 @@
    "source": "HN",
    "cat": "ai",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://rust.facepunch.com/news/skin-deep": {
    "id": "https://rust.facepunch.com/news/skin-deep",
@@ -4454,7 +4321,7 @@
    "source": "GeekNews",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html": {
    "id": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
@@ -4470,7 +4337,7 @@
    "source": "THN",
    "cat": "security",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=209980": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209980",
@@ -4486,7 +4353,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=209979": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209979",
@@ -4502,7 +4369,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38409": {
    "id": "https://news.hada.io/topic?id=38409",
@@ -4517,7 +4384,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems": {
    "id": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
@@ -4544,7 +4411,7 @@
    "source": "HN",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://tinybrowser.ericc.ch/": {
    "id": "https://tinybrowser.ericc.ch/",
@@ -4572,7 +4439,7 @@
    "source": "HN",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=209992": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209992",
@@ -4588,7 +4455,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=209991": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209991",
@@ -4601,7 +4468,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 2,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=209990": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209990",
@@ -4617,7 +4484,7 @@
    "source": "데일리시큐",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=209989": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209989",
@@ -4630,7 +4497,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 2,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=209988": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209988",
@@ -4646,7 +4513,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=209987": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209987",
@@ -4659,7 +4526,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 2,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=209986": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209986",
@@ -4672,7 +4539,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 2,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=209985": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209985",
@@ -4688,7 +4555,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=209983": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209983",
@@ -4704,7 +4571,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=209982": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209982",
@@ -4720,7 +4587,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=209981": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209981",
@@ -4736,7 +4603,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38414": {
    "id": "https://news.hada.io/topic?id=38414",
@@ -4751,7 +4618,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38413": {
    "id": "https://news.hada.io/topic?id=38413",
@@ -4767,7 +4634,7 @@
    "source": "GeekNews",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38412": {
    "id": "https://news.hada.io/topic?id=38412",
@@ -4810,7 +4677,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html": {
    "id": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
@@ -4823,7 +4690,7 @@
    "source": "THN",
    "cat": "security",
    "score": 2,
-   "sent": false
+   "sent": true
   },
   "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html": {
    "id": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
@@ -4839,7 +4706,7 @@
    "source": "THN",
    "cat": "security",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://blog.cr.yp.to/20220805-nsa.html": {
    "id": "https://blog.cr.yp.to/20220805-nsa.html",
@@ -4855,7 +4722,7 @@
    "source": "HN",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://bspicesim.com/": {
    "id": "https://bspicesim.com/",
@@ -4884,7 +4751,7 @@
    "source": "GeekNews",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38416": {
    "id": "https://news.hada.io/topic?id=38416",
@@ -4900,7 +4767,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38415": {
    "id": "https://news.hada.io/topic?id=38415",
@@ -4916,7 +4783,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://tornikeo.com/your-attention-costs-100k/": {
    "id": "https://tornikeo.com/your-attention-costs-100k/",
@@ -4969,7 +4836,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 2,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38418": {
    "id": "https://news.hada.io/topic?id=38418",
@@ -4998,7 +4865,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38421": {
    "id": "https://news.hada.io/topic?id=38421",
@@ -5041,7 +4908,7 @@
    "source": "Bleeping",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/": {
    "id": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
@@ -5057,7 +4924,7 @@
    "source": "Bleeping",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8": {
    "id": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
@@ -5072,7 +4939,7 @@
    "source": "HN",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38425": {
    "id": "https://news.hada.io/topic?id=38425",
@@ -5088,7 +4955,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38424": {
    "id": "https://news.hada.io/topic?id=38424",
@@ -5115,7 +4982,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://www.catpassword.com": {
    "id": "https://www.catpassword.com",
@@ -5128,7 +4995,7 @@
    "source": "HN",
    "cat": "security",
    "score": 2,
-   "sent": false
+   "sent": true
   },
   "https://github.com/eslint/eslint/discussions/21626": {
    "id": "https://github.com/eslint/eslint/discussions/21626",
@@ -5156,7 +5023,7 @@
    "source": "GeekNews",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38428": {
    "id": "https://news.hada.io/topic?id=38428",
@@ -5171,7 +5038,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38427": {
    "id": "https://news.hada.io/topic?id=38427",
@@ -5200,7 +5067,7 @@
    "source": "GeekNews",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html": {
    "id": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
@@ -5215,7 +5082,7 @@
    "source": "THN",
    "cat": "security",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html": {
    "id": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
@@ -5230,7 +5097,7 @@
    "source": "THN",
    "cat": "security",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/": {
    "id": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
@@ -5245,7 +5112,7 @@
    "source": "Bleeping",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://www.anthropic.com/news/joint-statement-cryptography": {
    "id": "https://www.anthropic.com/news/joint-statement-cryptography",
@@ -5260,7 +5127,7 @@
    "source": "HN",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://mistral.ai/products/vibe/": {
    "id": "https://mistral.ai/products/vibe/",
@@ -5275,7 +5142,7 @@
    "source": "HN",
    "cat": "ai",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1": {
    "id": "https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1",
@@ -5303,7 +5170,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38431": {
    "id": "https://news.hada.io/topic?id=38431",
@@ -5318,7 +5185,7 @@
    "source": "GeekNews",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38430": {
    "id": "https://news.hada.io/topic?id=38430",
@@ -5333,7 +5200,7 @@
    "source": "GeekNews",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/": {
    "id": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
@@ -5348,7 +5215,7 @@
    "source": "Bleeping",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals": {
    "id": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
@@ -5361,7 +5228,7 @@
    "source": "HN",
    "cat": "ai",
    "score": 2,
-   "sent": false
+   "sent": true
   },
   "https://dreamstation.systems/personal/dkimdebian.html": {
    "id": "https://dreamstation.systems/personal/dkimdebian.html",
@@ -5376,7 +5243,7 @@
    "source": "HN",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://www.int08h.com/post/how-cooked-are-your-keys/": {
    "id": "https://www.int08h.com/post/how-cooked-are-your-keys/",
@@ -5391,7 +5258,7 @@
    "source": "HN",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote": {
    "id": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote",
@@ -5406,7 +5273,7 @@
    "source": "HN",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://github.com/openai/mcpfs": {
    "id": "https://github.com/openai/mcpfs",
@@ -5421,7 +5288,7 @@
    "source": "HN",
    "cat": "ai",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://www.vulncheck.com/blog/openemr-under-siege": {
    "id": "https://www.vulncheck.com/blog/openemr-under-siege",
@@ -5436,8 +5303,108 @@
    "source": "HN",
    "cat": "security",
    "score": 4,
+   "sent": true
+  },
+  "https://news.hada.io/topic?id=38435": {
+   "id": "https://news.hada.io/topic?id=38435",
+   "title": "ESLint를 Rust로 다시 작성하지 않는 이유는?",
+   "link": "https://news.hada.io/topic?id=38435",
+   "published": "2026-12-06T07:32:32+09:00",
+   "summary": [
+    "ESLint 유지관리자는 전면 재작성보다 JavaScript 최적화 에 무게를 둠. 전원 자원봉사자인 팀이 기존 유지보수와 대규모 재작성을 병행할 여력이 없고, 언어 전환은 기여자 기반에도 부담을 줌",
+    "JavaScript 기반 확장 생태계 와 자체 코드에 ESLint를 적용하는 검증 과정도 중요한 제약임. Rust로 전환하면서 기존 규칙, 파서, 플러그인, 프로세서를 계속 지원하려면 상당한 추가 작업이 필요함"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 2,
+   "sent": true
+  },
+  "https://news.hada.io/topic?id=38434": {
+   "id": "https://news.hada.io/topic?id=38434",
+   "title": "애니메이션 고양이가 비밀번호를 생성해 주는 웹사이트",
+   "link": "https://news.hada.io/topic?id=38434",
+   "published": "2026-12-06T06:31:23+09:00",
+   "summary": [
+    "Cat Password 는 고양이가 키보드 위를 걷는다는 아이디어를 구현한 비밀번호 생성기로, 생성 버튼을 누르면 고양이 애니메이션이 재생됨",
+    "Web Crypto API 의 암호학적 난수로 브라우저 안에서 비밀번호를 생성하며, API 호출 없이 비밀번호를 서버로 전송하지 않음"
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 2,
+   "sent": true
+  },
+  "https://toolbox.rss.here.now/": {
+   "id": "https://toolbox.rss.here.now/",
+   "title": "RSS Still Works",
+   "link": "https://toolbox.rss.here.now/",
+   "published": "2026-12-06T06:37:19+09:00",
+   "summary": [
+    "Article URL: https://toolbox.rss.here.now/ Comments URL: https://news.ycombinator.com/item?id=50778105 Points: 181 # Comments: 76"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
    "sent": false
+  },
+  "https://www.openbridge.no": {
+   "id": "https://www.openbridge.no",
+   "title": "OpenBridge, a modern standard for industrial UIs",
+   "link": "https://www.openbridge.no",
+   "published": "2026-12-06T06:31:51+09:00",
+   "summary": [
+    "Article URL: https://www.openbridge.no Comments URL: https://news.ycombinator.com/item?id=50778049 Points: 114 # Comments: 15"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/": {
+   "id": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+   "title": "브라질, YouTube의 AI 가짜 의사 콘텐츠 문제로 Google에 책임 청구",
+   "link": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+   "published": "2026-12-06T06:20:56+09:00",
+   "summary": [
+    "기사 원문은 latinamericanpost.com 비즈니스·금융 섹션에 게재되었으며, 제목은 브라질 측이 YouTube의 AI 가짜 의사 콘텐츠와 관련해 Google에 비용을 청구한다는 내용이다.",
+    "Hacker News에서 124포인트와 댓글 36개를 기록했다.",
+    "본문에는 링크와 커뮤니티 지표만 있어 청구 금액, 법적 근거, 구체적 피해 사례는 확인할 수 없다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 3,
+   "sent": true
+  },
+  "https://journals.sagepub.com/doi/10.1177/10949968261487442": {
+   "id": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+   "title": "AI 기반 사기 경제: 설득 지식과 소비자 취약성 강화",
+   "link": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+   "published": "2026-12-05T23:23:49+09:00",
+   "summary": [
+    "원문은 SAGE 저널(journals.sagepub.com)에 게재된 학술 논문으로, 제목은 AI를 활용한 사기 산업에서 설득 지식과 소비자 취약성이 어떻게 연결되는지를 다룬다.",
+    "Hacker News에서 102포인트와 댓글 43개를 기록했다.",
+    "본문에는 링크와 커뮤니티 지표만 있어 연구 방법, 표본, 주요 결론은 확인되지 않는다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 3,
+   "sent": true
+  },
+  "https://rlvrbook.com/": {
+   "id": "https://rlvrbook.com/",
+   "title": "검증 가능한 보상 기반 강화학습(RLVR) 전자책",
+   "link": "https://rlvrbook.com/",
+   "published": "2026-12-05T23:18:04+09:00",
+   "summary": [
+    "배경: 검증 가능한 보상 기반 강화학습(RLVR)은 체크 가능한 작업 결과, 실행 피드백, 형식 검증 같은 신뢰할 수 있는 신호로 모델을 개선하는 방법이다. 이 책은 어떤 보상을 검증 가능하게 만들 수 있는지, 무엇을 학습시키는지, 성공 영역과 한계를 설명한다.",
+    "핵심 내용: 1·2·7장은 입문자, 4·5·10장은 학습 시스템 구축자, 9~11장은 최전선 연구자를 위한 경로로 안내하며 난이도는 장이 갈수록 높아진다. 인용이 많아 특정 주제를 깊이 파고들 때도 활용할 수 있다.",
+    "집필 방식: 저자는 1~7장을 구술로 작성하고 모든 장을 직접 편집했으며, 8·10·11장과 부록 D는 Claude가 만든 초안을 여러 차례 고쳐 쓴 것이라고 밝혔다. 전체 산문의 약 절반이 모델이 처음 작성한 텍스트이고, Codex/Claude는 구조 설계, 뼈대, 다이어그램과 수식 작성에도 쓰였다.",
+    "업데이트: 2026년 4월 v0 공개 후 9월까지 개정이 이어졌다. 9장에 OLMo 3 Think 학습 예시, 10장에 에이전트 하네스와 멀티모달 검증기, 11장에 검증 중심 연구 의제가 추가되거나 재구성되었다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 3,
+   "sent": true
   }
  },
- "last_sent": "2026-12-05"
+ "last_sent": "2026-12-06"
 }
