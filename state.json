@@ -1,21 +1,5 @@
 {
  "items": {
-  "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/": {
-   "id": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
-   "title": "21년 된 치명적 리눅스 결함으로 해커가 방화벽 규칙을 우회할 수 있음",
-   "link": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
-   "published": "2026-12-04T04:21:39+09:00",
-   "summary": [
-    "이번 문제는 리눅스 커널 Netfilter의 연결 추적(conntrack) 하위 시스템에 약 21년 전부터 존재해 온 치명적 취약점이다. 방화벽은 이 연결 추적 정보를 바탕으로 트래픽을 통제하므로, 해당 정보가 잘못되면 방화벽 정책 자체가 무력화될 수 있다. 취약점은 CVE-2026-139281로 식별되며 CVSS 점수는 9.1이다.",
-    "핵심 원인은 조작된 IPv6 패킷 조각(fragment)과 긴 확장 헤더에 있다. 내부 바이트 오프셋 계산이 오버플로되어 잘리면서 재조립 과정에서 패킷 헤더 데이터가 손상되고, 연결 추적이 트래픽을 잘못 분류한다. 커널 개발자가 제시한 예시에서는 UDP 53번(DNS)으로 기록된 패킷의 실제 페이로드가 UDP 9999번으로 전달되는 것으로 나타났다.",
-    "취약점은 2006년 1월 공개된 리눅스 커널 2.6.15 버전에서 도입되었다. 인증되지 않은 원격 공격자가 방화벽 규칙을 우회해 제한된 네트워크 서비스에 접근할 수 있으며, 발견자는 프랑스 ANSSI의 Jérémy Jean이다. 패치는 5.10.275, 5.15.226, 6.1.193, 6.6.163, 6.12.119, 6.18.65, 7.3.6, 7.4-rc1에 반영되었다.",
-    "배포판별 대응은 차이가 있다. Red Hat은 critical(CVSS 9.1)로 평가했고 Debian 12와 13이 영향을 받는 것으로 나타났다. Canonical은 medium(CVSS 6.9)으로 분류했으며 영향받는 Ubuntu 버전은 아직 검토 중이다. 패치 적용 전까지는 IPv6를 필요하지 않은 시스템에서 비활성화하는 것이 권장된다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=38327": {
    "id": "https://news.hada.io/topic?id=38327",
    "title": "인간의 생각을 Qwen으로 전달하기",
@@ -29,150 +13,6 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38326": {
-   "id": "https://news.hada.io/topic?id=38326",
-   "title": "Show HN: 스템 추출과 NAM 리그를 지원하는 오픈소스 기타 연습 스튜디오",
-   "link": "https://news.hada.io/topic?id=38326",
-   "published": "2026-12-04T04:52:42+09:00",
-   "summary": [
-    "guitarist.tools는 곡의 악기별 트랙 분리, 기타 타브 악보 작성, NAM 리그 기반 재생을 결합한 무료 오픈소스 기타 연습 스튜디오임. 웹 버전과 데스크톱 버전을 함께 제공함.",
-    "웹 버전은 브라우저에서 타브 악보, 뉴럴 앰프, 연습 도구를 쓸 수 있고, 데스크톱 버전은 로컬 트랙 추출과 저지연 네이티브 오디오를 지원함. 곡에서 기타, 드럼, 베이스, 보컬을 로컬 AI로 분리할 수 있음.",
-    "실제 템포 변화를 따라가는 Smart Metronome과 구간 반복, 속도 조절로 연습할 수 있음. 멀티트랙 타브 편집기로 주법과 리듬을 기록하고, NAM 캡처와 캐비닛 임펄스 응답, 이펙트를 조합한 사용자 리그를 구성할 수 있음. 음원 분리를 클라우드가 아닌 로컬에서 처리한다는 점이 개인 연습 환경에서 장점임."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38325": {
-   "id": "https://news.hada.io/topic?id=38325",
-   "title": "Adobe Acrobat Pro 2020 영구 라이선스, 더 이상 지원되지 않음",
-   "link": "https://news.hada.io/topic?id=38325",
-   "published": "2026-12-04T04:49:42+09:00",
-   "summary": [
-    "Acrobat Pro 2020 영구 라이선스 사용자들이 12월 2일부터 실행과 정품 인증에 실패한다고 보고함. 계정에 등록된 일련번호를 다시 입력해도 인증되지 않는 사례가 있음",
-    "Adobe 커뮤니티 매니저는 문제를 인지하고 조사 중 이라고 답변했지만, 영구 라이선스 지원 종료를 공식 확인하지는 않음"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38324": {
-   "id": "https://news.hada.io/topic?id=38324",
-   "title": "Superlogical의 터미널 앱 Rex, 초대 없이 무료로 이용 가능",
-   "link": "https://news.hada.io/topic?id=38324",
-   "published": "2026-12-04T04:46:42+09:00",
-   "summary": [
-    "Superlogical이 예고했던 첫 제품 인 터미널 멀티플렉서 Rex가 전면 공개됨 . macOS와 iPhone/iPad 앱, Linux/Windows/FreeBSD용 서버를 초대나 계정 없이 무료로 이용 가능",
-    "앱을 닫거나 연결을 끊어도 Rex 서버에서 작업이 계속 실행 되며, 다른 기기에서 같은 세션에 접속해 이어갈 수 있음"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38323": {
-   "id": "https://news.hada.io/topic?id=38323",
-   "title": "오픈 웨이트 모델은 얼마나 뒤처져 있을까?",
-   "link": "https://news.hada.io/topic?id=38323",
-   "published": "2026-12-04T04:43:42+09:00",
-   "summary": [
-    "주요 오픈 웨이트 모델 여러 개는 가중치가 공개된 시점에 독점 모델이 약 2~6개월 전에 이미 도달한 성능을 기록함. 오픈 모델과 폐쇄형 모델의 성능 격차가 아직 존재한다는 뜻임.",
-    "비교에는 Artificial Analysis Progress Index v1을 사용함. 일반에 공개된 독점 모델이 같은 점수에 처음 도달한 날부터 오픈 웨이트 가중치 공개일까지를 격차로 계산함. 12월 3일 기준 폐쇄형 선두는 Claude Fable 5.2(368점), 오픈 웨이트 선두는 Kimi K3.1 Pro(337점)였음.",
-    "Claude Fable 5.1이 337점에 먼저 도달한 시점은 Kimi의 가중치 공개일보다 64일 앞섰고, 12월 3일 기준으로는 93일 앞섬. 본문이 중간에 끊겨 미국 오픈 웨이트 선두 Amazon Ergo의 수치는 확인되지 않음. 오픈 모델을 평가하는 기업은 이 격차를 도입 시점 판단의 기준으로 참고할 수 있음."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38322": {
-   "id": "https://news.hada.io/topic?id=38322",
-   "title": "Prelude 9B - 유럽의 개방형 모델",
-   "link": "https://news.hada.io/topic?id=38322",
-   "published": "2026-12-04T04:40:42+09:00",
-   "summary": [
-    "OpenEuroLLM이 첫 공식 모델 Prelude 9B를 공개함. 새로운 모델 제품군의 출발점이 되는 밀집형 텍스트 전용 기반 모델임.",
-    "유럽 슈퍼컴퓨터 Leonardo에서 GPU 1,024개로 약 10조 토큰을 학습함. Qwen 3 구조(36개 층, 밀집형 디코더 전용, RoPE, WSD)를 따르며, 자체 학습한 256k SentencePiece BPE 토크나이저를 사용함. 학습 컨텍스트는 4K였고 이후 256k 토큰까지 확장함.",
-    "학습 데이터는 35개 언어를 담고 있으며 전체의 80%가 영어, 수학, 코드임. 다국어 벤치마크(Belebele, Global MMLU, INCLUDE 등)에서 평가된 개방형 모델 중 상위권을 기록함. 다만 지시 학습과 안전 필터링이 되지 않은 기반 모델이라 챗봇으로 바로 배포하기에는 부적합하며, 가중치, 데이터, 코드, 로그가 모두 Apache 2.0으로 공개됨."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38321": {
-   "id": "https://news.hada.io/topic?id=38321",
-   "title": "기사 한 편의 비용, 그리고 페이월을 없앤 뒤의 변화",
-   "link": "https://news.hada.io/topic?id=38321",
-   "published": "2026-12-04T03:47:49+09:00",
-   "summary": [
-    "The Salt Lake Tribune이 2026년 5월 페이월을 폐지하고 자발적 기부로 전환 한 뒤, 기존 구독자의 90%가 10월까지 후원을 유지함",
-    "일반 기사 한 편의 제작비는 약 1,300달러 , Stratos 데이터센터 프로젝트 보도 비용은 약 3만5,000달러 였으며, 후자는 상당수 고정비를 제외한 보수적 추정치임"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38320": {
-   "id": "https://news.hada.io/topic?id=38320",
-   "title": "Meta, IRL 앱 발표",
-   "link": "https://news.hada.io/topic?id=38320",
-   "published": "2026-12-04T03:44:49+09:00",
-   "summary": [
-    "IRL 은 가까운 지역 이벤트와 할 일을 찾아보는 앱임",
-    "주변 이벤트 를 간편하게 둘러볼 수 있음"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38319": {
-   "id": "https://news.hada.io/topic?id=38319",
-   "title": "COBOL을 위한 Laravel",
-   "link": "https://news.hada.io/topic?id=38319",
-   "published": "2026-12-04T03:41:49+09:00",
-   "summary": [
-    "Laravel for COBOL 은 Laravel식 개발 경험을 COBOL로 구현한 AI 우선 풀스택 웹 프레임워크이며, Laravel 공식 프로젝트와 무관한 비공식 풍자 프로젝트 임",
-    "라우팅, 미들웨어, VSAM 드라이버 기반 ORM , 일부 Blade 템플릿 기능이 구현됐으며, DB2 드라이버와 조건문/반복문 템플릿 기능은 아직 개발 대상임"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38318": {
-   "id": "https://news.hada.io/topic?id=38318",
-   "title": "MiniMax M4 발표 - 100만 토큰을 지원하는 멀티모달 MoE 모델",
-   "link": "https://news.hada.io/topic?id=38318",
-   "published": "2026-12-04T03:38:49+09:00",
-   "summary": [
-    "MiniMax M4는 텍스트, 이미지, 동영상을 입력받는 MoE 모델 로, 100만 토큰 컨텍스트를 지원함. 전체 파라미터는 2조 7,400억 개 , 토큰당 활성 파라미터는 660억 개",
-    "API, M Plan, MiniMax Code 에서 이용할 수 있으며, 모델 가중치는 추후 공개 예정. API 가격은 100만 토큰당 입력 0.80달러, 출력 3.10달러, 캐시 입력 0.05달러"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 5,
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html": {
-   "id": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
-   "title": "21년 된 리눅스 커널 치명적 결함, 조작된 IPv6 패킷으로 방화벽 우회 가능",
-   "link": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
-   "published": "2026-12-04T03:23:43+09:00",
-   "summary": [
-    "리눅스 커널 Netfilter 연결 추적 기능에 치명적 결함이 있어, 원격 공격자가 조작된 IPv6 트래픽으로 상태 기반 방화벽 규칙을 우회할 수 있음. 취약점은 CVE-2026-139281로 추적되며 Red Hat은 9.1점(10점 만점)으로 평가함. 인증이나 사용자 상호작용이 필요 없음.",
-    "원인은 단편화된 IPv6 패킷을 재조립하는 코드(net/ipv6/netfilter/nf_conntrack_reasm.c)에서, 위치 값을 255까지만 담을 수 있는 변수에 저장하는 데 있음. 긴 IPv6 확장 헤더 체인이 이 값을 넘기면 값이 되돌아가 재조립 중 잘못된 바이트가 덮어쓰여, 기록된 목적지와 실제 전달 목적지가 달라짐. 예시에서는 DNS 포트 53으로 기록된 패킷이 실제로는 UDP 9999 포트로 전달됨.",
-    "2006년 conntrack 서브시스템 도입(2.6.15) 이후 약 21년간 존재한 결함임. 5.10, 5.15, 6.1, 6.6, 6.12, 6.18, 7.3 브랜치에 수정 버전이 배포되기 시작했으나 Debian 안정 버전과 Ubuntu 커널은 아직 패치 전임. 실무에서는 패치 전까지 필요 없는 시스템의 IPv6 비활성화를 고려하고, 호스트 방화벽만 믿고 있는 민감 서비스를 점검해야 함."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 5,
    "sent": true
   },
   "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/": {
@@ -203,34 +43,6 @@
    "source": "Bleeping",
    "cat": "security",
    "score": 5,
-   "sent": true
-  },
-  "https://nixos.org/blog/announcements/2026/nixos-2611/": {
-   "id": "https://nixos.org/blog/announcements/2026/nixos-2611/",
-   "title": "NixOS 26.11",
-   "link": "https://nixos.org/blog/announcements/2026/nixos-2611/",
-   "published": "2026-12-04T04:24:34+09:00",
-   "summary": [
-    "Article URL: https://nixos.org/blog/announcements/2026/nixos-2611/ Comments URL: https://news.ycombinator.com/item?id=50751083 Points: 197 # Comments: 77"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://tailscale.com/blog/pqc-key-exchange": {
-   "id": "https://tailscale.com/blog/pqc-key-exchange",
-   "title": "Post-quantum key exchange in Tailscale v1.106",
-   "link": "https://tailscale.com/blog/pqc-key-exchange",
-   "published": "2026-12-04T03:29:02+09:00",
-   "summary": [
-    "Tailscale 클라이언트 v1.106에 양자내성 암호(PQC) 키 교환이 도입됨. NSA가 2026년 12월 2일 국가안보 시스템에 PQC 전환을 서두르라고 권고한 직후 나온 첫 단계 조치임. NSA는 AI 연구소가 현재 쓰이는 일부 암호 체계에 영향을 주는 발견을 비공개로 알렸다고 밝혔으나 대상 암호는 특정하지 않음.",
-    "v1.106 이상 기기끼리 터널을 맺을 때 표준 WireGuard 핸드셰이크에 임시 ML-KEM-768 키 합의 단계를 추가한 하이브리드 핸드셰이크를 자동으로 사용함. 두 방식 중 하나라도 안전하면 키는 안전하게 유지되며, 구버전 기기와는 기존 WireGuard 핸드셰이크로 폴백함. 암호학자 Deirdre Connolly가 프로토콜 변경을 검토함.",
-    "목적은 '지금 수집하고 나중에 해독(harvest now, decrypt later)' 공격으로부터 과거 트래픽을 보호하는 것임. 공격자는 업데이트된 클라이언트에서 기록한 트래픽의 키를 얻으려면 WireGuard와 ML-KEM-768을 모두 깨야 함. Tailscale은 PQC 전환을 내년에도 이어갈 계획이라고 밝힘."
-   ],
-   "source": "HN",
-   "cat": "security",
-   "score": 3,
    "sent": true
   },
   "https://news.hada.io/topic?id=38333": {
@@ -587,21 +399,6 @@
    "source": "HN",
    "cat": "ai",
    "score": 3,
-   "sent": true
-  },
-  "https://bfl.ai/blog/flux-3-1": {
-   "id": "https://bfl.ai/blog/flux-3-1",
-   "title": "플럭스 3.1 이미지 출시: 3초 생성과 마스크 기반 편집",
-   "link": "https://bfl.ai/blog/flux-3-1",
-   "published": "2026-12-04T03:30:20+09:00",
-   "summary": [
-    "Black Forest Labs가 2026년 12월 3일 이미지 생성·편집 모델 FLUX 3.1 Image를 공개했다. 1MP 이미지를 약 3초에, 16MP 이미지를 15초 미만에 생성하는 것을 강조하며, 자사는 이를 세계에서 가장 빠른 최상위 이미지 모델이라고 소개한다.",
-    "모드는 두 가지로 나뉜다. 대량 생산용 fast 모드는 1MP 기준 이미지당 0.015달러, 타이포그래피와 세부 묘사, 다중 참조 일관성이 중요한 quality 모드는 0.030달러이며 입력 이미지 비용은 두 가격에 포함된다. 제3자 Elo 순위에서는 FLUX 3 Image보다 14단계 상승했고 Nano Banana 2.1보다 높은 점수를 받았다고 밝혔다.",
-    "신규 기능으로 브러시로 칠한 영역만 바꾸는 마스크 기반 편집과, 헥스 코드로 의류 색상을 지정하거나 바운딩 박스로 객체 위치를 정하는 정밀 편집이 추가됐다. 커머스 카탈로그 작업이나 스튜디오의 콘셉트 아트 수정처럼 대량 편집이 필요한 현장에서 활용도가 높다. 기업은 가중치를 라이선스해 자체 데이터로 파인튜닝할 수도 있다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 5,
    "sent": true
   },
   "https://huggingface.co/blog/qwen4": {
@@ -4875,6 +4672,147 @@
    "source": "HN",
    "cat": "ai",
    "score": 2,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38483": {
+   "id": "https://news.hada.io/topic?id=38483",
+   "title": "Show GN: Idiolect – 쓸수록 내 말귀를 알아듣는 1인용 로컬 macOS 음성 입력기 (Swift 6 + Rust + MLX)",
+   "link": "https://news.hada.io/topic?id=38483",
+   "published": "2026-12-07T03:43:10+09:00",
+   "summary": [
+    "클라우드 전송이나 구독료 없이 Apple Silicon 맥에서 쓸 수 있는 1인용 음성 입력기로, 오른쪽 Option 키를 누른 채 말하면 커서 위치에 텍스트가 바로 입력된다. macOS 15 이상을 지원하며 MIT 라이선스로 공개되었다.",
+    "핵심은 외부 크레이트 없이 Rust로 구현한 1ms 미만의 정제 단계다. 추임새를 제거하고 한영 조사를 보존하며, \"어... 리액트로 풀리퀘스트 올릴게요\"를 \"React로 PR 올릴게요\"로 바꾸고, \"두 시 아니 세 시에 슬랙으로 말고 메일로 보내줘\"처럼 자가 정정이 나오면 마지막 발화만 남긴다.",
+    "\"뭐\" 같은 의문사를 지우지 않고 문장부호를 복원하는 처리도 포함된다. 사용할수록 사용자의 말버릇에 맞춰지는 3층 구조를 내세워, 반복 사용하는 한국어·영어 혼용 업무 환경에서 받아쓰기 후 수정 부담을 줄이는 데 초점을 둔다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38482": {
+   "id": "https://news.hada.io/topic?id=38482",
+   "title": "오픈소스 볼류메트릭 캡처 시스템",
+   "link": "https://news.hada.io/topic?id=38482",
+   "published": "2026-12-07T03:40:58+09:00",
+   "summary": [
+    "OpenVolCap 은 사람의 퍼포먼스를 4차원 데이터로 기록하는 무료 오픈소스 볼류메트릭 캡처 시스템으로, DIY 카메라 기반의 촬영과 데이터 처리 파이프라인을 제공함",
+    "Raspberry Pi 기반 카메라 로 24 또는 30fps 동기화 PoE 캡처 시스템을 구성할 수 있으며, 모노/스테레오/RGB-D 구성을 지원함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38481": {
+   "id": "https://news.hada.io/topic?id=38481",
+   "title": "Minisign 2 출시, 양자내성 SLH-DSA 서명 지원",
+   "link": "https://news.hada.io/topic?id=38481",
+   "published": "2026-12-07T03:37:58+09:00",
+   "summary": [
+    "Minisign 2가 출시되어 양자내성 서명 방식인 SLH-DSA를 지원하기 시작했다. 장기간 유효해야 하는 서명을 위해 기존 Ed25519 이후의 선택지를 추가한 것이다.",
+    "SLH-DSA는 해시 기반의 보수적인 서명 방식이며, 알려진 양자 알고리듬 중 고전 알고리듬보다 효율적으로 이를 깨는 방법은 현재 없다고 설명된다. 128비트 보안 수준에서도 공개키 크기는 Ed25519와 같은 32바이트다.",
+    "속도는 Ed25519보다 느리지만 소프트웨어 업데이트 서명이 주된 용도라서 추가 비용은 실질적으로 작다고 보았다. 기존 구현에 SLH-DSA 구현이 있다면 점진적 업데이트 방식으로 변경량을 줄일 수 있다는 점이 실무적 시사점이다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38480": {
+   "id": "https://news.hada.io/topic?id=38480",
+   "title": "OpenAI CFO, “광고 매출 연환산 30억 달러”는 단 하루 실적을 연간으로 환산한 수치라고 밝혀",
+   "link": "https://news.hada.io/topic?id=38480",
+   "published": "2026-12-07T03:34:57+09:00",
+   "summary": [
+    "게시물에 따르면 OpenAI CFO가 광고 매출 연환산 30억 달러라는 수치가 실제 연간 매출이 아니라 하루 실적을 연간으로 환산한 값이라고 밝혔다. 이 수치는 WSJ에 전달된 것이다.",
+    "환산의 기준이 된 날은 사이버 먼데이로 특정되었다. 하루 실적을 365배 하는 식의 단순 환산이라면 연간 실적으로 오해되기 쉬운 구조라는 점이 문제로 지적된다.",
+    "제공된 본문에는 CFO의 직접 인용문, 별도 근거 링크, 구체적인 환산 계산식이 없다. 따라서 광고 사업의 실제 연간 규모를 판단할 때는 이 수치를 확정된 매출로 받아들이면 안 된다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38478": {
+   "id": "https://news.hada.io/topic?id=38478",
+   "title": "운동은 주로 단백질 분해를 줄여 근육 크기를 키울 수도 있음",
+   "link": "https://news.hada.io/topic?id=38478",
+   "published": "2026-12-07T02:54:14+09:00",
+   "summary": [
+    "생쥐의 mTORC1 신호를 억제 하자 지속적인 기계적 과부하에 따른 근원섬유 수와 굵기 증가가 크게 줄어들어, 근육 성장의 초미세구조 적응에서 이 신호의 역할을 확인함",
+    "mTORC1은 단백질 합성을 촉진하기보다 단백질 분해를 제한해 축적을 허용 할 수 있다는 모델을 제안함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38477": {
+   "id": "https://news.hada.io/topic?id=38477",
+   "title": "기본 하드웨어의 4MB Macintosh Plus에서 실행하는 Linux 7.3",
+   "link": "https://news.hada.io/topic?id=38477",
+   "published": "2026-12-07T02:51:14+09:00",
+   "summary": [
+    "Nugget Linux 는 MMU가 없는 7.83MHz 68000 CPU와 RAM 4MB를 갖춘 Macintosh Plus에서 메인라인 Linux를 실행하며, 800KB 플로피로 부팅함",
+    "단일 플로피 구성 은 네트워크 없는 BusyBox 셸을, 플로피 2장 구성 은 네트워크와 데스크톱을 제공함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/": {
+   "id": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+   "title": "Principal Financial Group, 사이버 공격으로 전체 시스템 오프라인 전환",
+   "link": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+   "published": "2026-12-07T03:36:49+09:00",
+   "summary": [
+    "보험·연금 대기업 Principal Financial Group이 보안 침해를 겪어 전체 시스템을 오프라인으로 전환했고, 이로 인해 여러 날 동안 고객 서비스에 장애가 발생했다. 이 회사는 전 세계 약 8,300만 명의 고객에게 연금, 보험, 투자 관리 서비스를 제공한다.",
+    "장애는 웹사이트, 온라인 고객 포털, 모바일 앱, 콜센터 전반에 영향을 주어 고객들이 온라인 계정에 접속하지 못했다. 회사는 초기에 다중 시스템 장애 안내만 게시했고 보안 사고와의 관련성은 밝히지 않았다.",
+    "회사는 12월 2일 늦은 시각 기술 환경에서 의심스러운 활동을 발견했고 즉시 조사에 착수했다고 확인했다. 현재 활동은 완화되었으며 조사에서 고객 데이터나 계정에 영향이 없다고 밝혔으나, 공격 유형, 침투 경로, 데이터 유출 여부는 공개하지 않았다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://ecdlp.live/": {
+   "id": "https://ecdlp.live/",
+   "title": "How fast can you break an elliptic curve?",
+   "link": "https://ecdlp.live/",
+   "published": "2026-12-07T02:44:04+09:00",
+   "summary": [
+    "Article URL: https://ecdlp.live/ Comments URL: https://news.ycombinator.com/item?id=50785772 Points: 102 # Comments: 26"
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 2,
+   "sent": false
+  },
+  "https://www.dogatekin.com/blog/zurich-cryptogram/": {
+   "id": "https://www.dogatekin.com/blog/zurich-cryptogram/",
+   "title": "Cracking the cryptogram in a Zürich law firm's window",
+   "link": "https://www.dogatekin.com/blog/zurich-cryptogram/",
+   "published": "2026-12-07T01:20:37+09:00",
+   "summary": [
+    "Article URL: https://www.dogatekin.com/blog/zurich-cryptogram/ Comments URL: https://news.ycombinator.com/item?id=50785014 Points: 223 # Comments: 34"
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 2,
+   "sent": false
+  },
+  "https://blog.everstrike.io/mt-gox-repayment-timeline/": {
+   "id": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
+   "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
+   "link": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
+   "published": "2026-12-06T23:28:54+09:00",
+   "summary": [
+    "Article URL: https://blog.everstrike.io/mt-gox-repayment-timeline/ Comments URL: https://news.ycombinator.com/item?id=50784058 Points: 146 # Comments: 75"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
    "sent": false
   }
  },
