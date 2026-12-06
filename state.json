@@ -1,287 +1,5 @@
 {
  "items": {
-  "https://yozm.wishket.com/magazine/detail/4068": {
-   "id": "https://yozm.wishket.com/magazine/detail/4068",
-   "title": "업무 2주를 15분 단위로 쟀더니 AI 지분은 3.4%였다",
-   "link": "https://yozm.wishket.com/magazine/detail/4068",
-   "published": "2026-12-03T15:01:12.882685+09:00",
-   "summary": [
-    "9일 동안 기록한 업무 3,105분 가운데 AI에 맡기거나 내가 만든 도구가 처리한 칸은 105분, 3.4%였다. AI가 일부라도 거든 칸까지 넣으면 210분, 6.8%였다. 기록 전 예상은 60% 이상이었다.",
-    "이 숫자에는 넉 달 동안 만든 도구들이 이미 줄여 놓은 시간이 빠져 있다. 1시간 걸리던 일이 5분이 되면, 15분 기록표에는 그 일이 거의 보이지 않는다. 이번 2주에 돌린 도구만 따져도 249분이 줄었고, 한 달로 보면 7시간 가까이 된다."
-   ],
-   "source": "요즘IT",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
-  "https://yozm.wishket.com/magazine/detail/4065": {
-   "id": "https://yozm.wishket.com/magazine/detail/4065",
-   "title": "AI로 성과를 낸 회사는 무엇이 달랐을까, 앤트로픽이 인터뷰한 58곳",
-   "link": "https://yozm.wishket.com/magazine/detail/4065",
-   "published": "2026-12-03T15:01:12.882685+09:00",
-   "summary": [
-    "요즘 프로덕트 메이커는 바로 쓸 수 있는 소식을 매주 세 가지 골라 전하며, 이번 호는 클로드 아티팩트 앱 설치, 뉴욕타임스의 포토샵 업데이트 제한, 앤트로픽의 기업 58곳 인터뷰를 소개합니다.",
-    "앤트로픽은 11월 24일 클로드 아티팩트를 맥과 윈도 앱으로 설치하는 'Install as app' 베타를 내놨습니다. 설치된 앱은 자체 창과 아이콘을 갖고, 알림과 메뉴 막대 표시, 클로드 호출, 캘린더나 이메일 같은 커넥터 정보 접근이 가능하며 요청은 요금제 사용 한도에 포함됩니다.",
-    "권한은 기본, 앱 권한, 전체 컴퓨터 접근의 세 단계로 나뉘며, 전체 접근은 본인이 만든 앱이나 Team·Enterprise 조직 내 앱에만 줄 수 있습니다. 앤트로픽은 설치 전 앱을 검수하지 않으므로 신뢰할 수 있는 앱에만 전체 접근을 주라고 안내합니다.",
-    "뉴욕타임스는 프리랜서 사진가들에게 포토샵 2027(28.0.0) 이후 버전을 쓰지 말라고 요청했습니다. 새 버전의 AI 기능이 사진에 'AI 생성' 표시 메타데이터를 남길 수 있어, 보정을 최소화하는 언론 사진의 신뢰를 해칠 수 있기 때문입니다. 어도비는 C2PA 기록을 자동으로 붙이고 라이트룸에서도 끌 수 없어 사진가들이 이런 표시를 고려해야 합니다."
-   ],
-   "source": "요즘IT",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://yozm.wishket.com/magazine/detail/4064": {
-   "id": "https://yozm.wishket.com/magazine/detail/4064",
-   "title": "전방 배치 PM? 전방 배치 마케터? FDE의 진화",
-   "link": "https://yozm.wishket.com/magazine/detail/4064",
-   "published": "2026-12-03T15:01:12.882685+09:00",
-   "summary": [
-    "Fin, The role nobody talks about in forward-deployed AI teams (2026.6.24)",
-    "Jasper, Jasper Expands Forward-Deployed Model, Pairing Marketers With Engineers (2026.11.10)"
-   ],
-   "source": "요즘IT",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
-  "https://yozm.wishket.com/magazine/detail/4063": {
-   "id": "https://yozm.wishket.com/magazine/detail/4063",
-   "title": "쿠버네티스 자격증, 이번 사이버 위크에 장바구니에 담을 것은?",
-   "link": "https://yozm.wishket.com/magazine/detail/4063",
-   "published": "2026-12-03T15:01:12.882685+09:00",
-   "summary": [
-    "지난 5년 동안은 사이버 위크가 매번 월요일인 사이버 먼데이에 시작했는데 올해는 그보다 사흘 이른 블랙 프라이데이에 시작합니다. 리눅스 재단은 11월 27일부터 29일까지를 블랙 프라이데이, 11월 30일부터 12월 4일까지를 사이버 위크로 나누어 부르지만 할인 코드는 기간 구분 없이 똑같이 사용할 수 있습니다.",
-    "클라우드 네이티브 컴퓨팅 재단 (CNCF, Cloud Native Computing Foundation) 이 11월 10일에 쿠버네티스 네트워크를 다루는 실기 자격증인 CKNE를 정식으로 출시했고 시험 정가는 CKA와 같은 $445 (한화 약 60만 원) 입니다. 출시에 맞춰 리눅스 재단의 쿠버스트로넛 번들도 기존 5개에 CKNE를 더한 6개 묶음으로 바뀌었고 정가도 $1,645에서 $1,995로 올랐습니다. 같은 재단의 쿠버스트로넛 프로그램 페이지에는 2027년 2월 15일부터 새로 쿠버스트로넛이 되려면 CKNE까지 6개를 모두 따야 한다고 적혀 있습니다. 또 제가 11월 12일에 리눅스 재단 교육팀에서 받은 안내에 따르면 지금 쿠버스트로넛인 분도 그날 이후에 갱신할 때는 CKNE가 있어야 한다고 합니다. 그날 전에 갱신하면 지금과 같다는 것은 KubeCon North America 2026에서 CNCF의 교육과 자격증을 총괄하는 크리스토프 소티에 (Christophe Sauthier) 에게 직접 확인했습니다. 그래서 이번 사이버 위크에 쿠버스트로넛을 준비하거나 갱신을 앞두고 계신다면 CKNE까지 고려하시는 게 좋겠습니다. 다만 CNCF의 쿠버스트로넛 페이지와 FAQ에는 아직 이 변화가 반영되지 않아서 지금의 5개만 적혀 있습니다."
-   ],
-   "source": "요즘IT",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://yozm.wishket.com/magazine/detail/4062": {
-   "id": "https://yozm.wishket.com/magazine/detail/4062",
-   "title": "3일 만에 만든 리센느 팬사이트, 회원 5,000명이 넘었습니다",
-   "link": "https://yozm.wishket.com/magazine/detail/4062",
-   "published": "2026-12-03T15:01:12.882685+09:00",
-   "summary": [
-    "최신 리센느 관련 유튜브 영상 큐레이션",
-    "내가 뭘 봤는지 기록"
-   ],
-   "source": "요즘IT",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38297": {
-   "id": "https://news.hada.io/topic?id=38297",
-   "title": "양자내성암호 전환에 관한 공동 성명",
-   "link": "https://news.hada.io/topic?id=38297",
-   "published": "2026-12-03T15:31:21+09:00",
-   "summary": [
-    "양자내성암호(PQC) 전환의 필요성이 커지면서 Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, Oracle 8개 기업이 공동 성명을 발표해 전환 정책을 지지했습니다.",
-    "참여 기업들은 미국 정부가 제시한 지침을 강력히 지지했으며, 이 지침은 조직들이 NIST의 양자내성암호 표준에 포함된 알고리듬으로 가능한 한 빨리 전환하도록 촉구합니다.",
-    "전환 대상 알고리듬은 NIST PQC 표준에 포함된 것들이며, 참여 기업들은 인터넷 전반에서 전환이 구현되도록 조직과 정부를 지원하는 작업을 진행 중입니다. 실무자는 자사 시스템에서 이 표준 알고리듬을 적용할 범위와 일정을 점검할 필요가 있습니다."
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html": {
-   "id": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
-   "title": "NSA, AI 암호 분석 발견 이후 즉시 양자내성암호 전환 촉구",
-   "link": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
-   "published": "2026-12-03T16:03:36+09:00",
-   "summary": [
-    "미국 국가안보국(NSA)은 국가안보시스템(NSS)의 소유자, 운영자, 공급업체에 양자내성암호(PQC) 전환을 즉시 가속하라고 지시했습니다. 프런티어 AI 기업들이 현재 사용 중인 일부 암호 체계의 안전성에 영향을 주는 발견을 비공개로 알렸다는 배경이 있습니다.",
-    "같은 날 NSA, 국가사이버국장실(ONCD), CISA는 최근 발전이 현재 암호 체계에 즉각적이고 광범위한 위협은 아니라는 별도 입장을 밝혔습니다. 다만 어떤 알고리듬이 영향을 받는지, 어느 기업이 무엇을 발견했는지는 공개되지 않았습니다.",
-    "Anthropic은 ML-KEM과 ML-DSA의 기반인 모듈 격자 문제에 대한 새 양자 알고리듬 논문 4편을 공개했으며, 암호사고검토그룹(CIRG)은 실질적 영향이 현재로서는 작다고 평가했습니다. 실무적으로는 장기 전환 계획을 앞당기고 암호 민첩성 확보를 우선순위에 두어야 합니다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html": {
-   "id": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
-   "title": "JetBrains TeamCity 치명적 결함, 인증 없이 빌드 에이전트 탈취 가능",
-   "link": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
-   "published": "2026-12-03T15:44:42+09:00",
-   "summary": [
-    "JetBrains는 온프레미스 TeamCity에서 인증을 우회해 승인된 빌드 에이전트를 탈취할 수 있는 치명적 취약점을 공개했습니다. 취약점은 CVE-2026-136858로 추적되며 CVSS 점수는 9.1입니다.",
-    "공격자는 TeamCity 사용자 계정 없이 HTTP(S)로 서버에 접근할 수 있으면 기존 빌드 에이전트를 사칭해 빌드를 가로채고, 빌드 비밀정보에 접근하며, 결과물과 아티팩트를 조작할 수 있습니다. 이후 하위 빌드가 공격자 코드를 실행할 위험도 있습니다.",
-    "모든 온프레미스 버전이 영향을 받으며 2026.1.7, 2026.2.3, 2026.3에서 수정되었습니다. 즉시 업그레이드가 어렵다면 보안 패치 플러그인(TeamCity 2021.2 이상)을 적용하고, /app/agents 경로를 신뢰하는 에이전트 IP로만 허용하도록 리버스 프록시를 설정해야 합니다. 현재 악용 증거는 확인되지 않았습니다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/": {
-   "id": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/",
-   "title": "Microsoft: Recent Windows updates cause boot issues on some PCs",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/",
-   "published": "2026-12-03T16:25:58+09:00",
-   "summary": [
-    "Microsoft has confirmed that Windows 11 updates released since October 2026 are causing boot issues on systems with outdated PxHlpa64.sys drivers. [...]"
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 2,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=209940": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209940",
-   "title": "AWS, 개발팀 전용 AI 협업 공간 ‘공유 키로 크루’ 공개",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209940",
-   "published": "2026-12-03T16:59:29+09:00",
-   "summary": [
-    "AWS는 re:Invent 2026에서 개발팀이 함께 쓰는 AI 코딩 작업 공간 ‘공유 키로 크루(Shared Kiro Crew)’를 공개했습니다. 기존 AI 코딩 에이전트는 개인 단위로 작동해 한 개발자가 가르친 수정 사항이 팀원에게 전달되지 않는 한계가 있었습니다.",
-    "공유 크루는 한 개발자가 에이전트의 작업을 바로잡으면 그 내용이 팀 전체가 쓰는 스킬과 메모리로 자동 축적되도록 설계되었습니다. 코드 리뷰, 종속성 업데이트, 알림 원인 조사 같은 반복 업무를 일정이나 풀 리퀘스트 등록 같은 조건에 따라 자동 실행할 수 있습니다.",
-    "보안을 위해 각 공유 크루는 개인 계정이 아닌 전용 ID, 별도 권한, 자체 추론 예산을 부여받으며, GitHub에서 크루 작업에는 크루 ID가 기록됩니다. 코드 승인과 병합의 최종 결정권은 사람에게 남아 있어 기업의 감사와 비용 관리 측면에서 실무 검토가 필요합니다."
-   ],
-   "source": "데일리시큐",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=209939": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209939",
-   "title": "스노우플레이크-마이크로소프트, 기업용 에이전틱 AI 협력 확대",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209939",
-   "published": "2026-12-03T16:55:21+09:00",
-   "summary": [
-    "스노우플레이크(Snowflake)가 기업 고객의 에이전틱 AI 구축과 운영을 지원하기 위해 마이크로소프트(Microsoft)와의 다년 협력을 확대한다고 3일 밝혔다.스노우플레이크는 마이크로소프트 애저(Azure) 기반의 AI 및 데이터 작업량 증가에 맞춰 인프라 투자를 늘린다. 기존 약 10억 달러 규모였던 투자 약정을 상향해 향후 약 5년간 마이크로소프트 애저에 수십억 달러를 투자할 계획이다.양사는 이번 계약으로 에이전틱 AI 기술 통합을 강화하고, 마이크로소프트 마켓플레이스를 통한 공동 시장 전략과 시스템 전환, 산업별 솔루션"
-   ],
-   "source": "데일리시큐",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=209938": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209938",
-   "title": "케이사인-우티마코-SK쉴더스, AI·양자 시대 제로트러스트 보안 세미나 개최",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209938",
-   "published": "2026-12-03T16:40:42+09:00",
-   "summary": [
-    "케이사인이 3일 서울 양재동 엘타워에서 우티마코, SK쉴더스, 코마티넷, 비이랩과 함께 보안 세미나 ‘UTIMACO TrustCore Seoul 2026’을 열었다.우티마코의 국내 총판인 SK쉴더스가 기획과 운영을 맡고 기술 파트너인 케이사인과 리셀러 파트너인 코마티넷, 비이랩이 참여했다. 행사는 AI 확산과 양자컴퓨팅 발전에 따른 기업 보안 과제에 대응하기 위해 양자내성암호(PQC)와 HSM 기반 신뢰점 구축 방안, 실제 적용 사례를 공유하는 자리로 마련됐다.오프닝 세션은 Christian Juettner 우티마코 아시아태평양(A"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 1,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=209937": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209937",
-   "title": "모바일 청첩장 개인정보 대량 유출…바른컴퍼니, 두 달도 안 돼 또 보안사고",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209937",
-   "published": "2026-12-03T16:34:25+09:00",
-   "summary": [
-    "모바일 청첩장 서비스 ‘레터비콤마’를 운영하는 바른컴퍼니에서 11월 26일부터 30일까지 신원 미상의 제3자가 자동화된 수단으로 다수의 청첩장 페이지에 접속해 개인정보를 수집했습니다. 회사는 30일 접속 기록 분석 과정에서 이를 확인하고 12월 2일 공지했습니다.",
-    "유출 항목은 신랑·신부와 혼주의 이름과 연락처, 축의금 계좌번호, 결혼식 일시와 장소, 청첩장 사진이며 주민등록번호 같은 고유식별정보는 포함되지 않았다고 밝혔습니다. 피해 인원과 유출된 청첩장 수는 공개되지 않았습니다.",
-    "일부 고객에게 텔레그램 대화를 유도하는 메시지가 접수되었으나 유출과의 직접 관련성이나 실제 금전 피해는 확인되지 않았습니다. 회사는 2016~2021년 청첩장 정보가 유출 가능성이 있었던 10월 사고 이후 두 달 만에 재발한 점을 고려해 접근 통제와 자동 수집 방지, 개인정보 파기 실태 점검이 필요하다고 봅니다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=209936": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209936",
-   "title": "KISIA, 정보보호 인재 교류 행사 ‘제3회 시큐리티아카데미 밋업데이’ 성료",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209936",
-   "published": "2026-12-03T16:27:00+09:00",
-   "summary": [
-    "과학기술정보통신부(장관 배경훈)와 한국정보보호산업협회(KISIA, 회장 김진수)가 지난달 27일 서울 송파구 소피텔 앰배서더 서울에서 ‘제3회 시큐리티아카데미 밋업데이’를 열었다.시큐리티아카데미는 과기정통부가 주최하고 KISIA가 주관하는 채용연계형 정보보호 전문인력 양성 과정이다. 기업 채용 수요를 바탕으로 인재 선발부터 교육과정 설계, 실무 프로젝트, 현장 인턴십, 채용까지 연계해 운영한다. 2023년 개설 이후 4년간 수료생 511명을 배출했으며, 이 중 422명이 취업해 누적 취업률 약 83%를 기록했다.올해 행사에는 시큐리"
-   ],
-   "source": "데일리시큐",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=209935": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209935",
-   "title": "카스퍼스키, 기업 보안 통합 전환 현황 담은 글로벌 보고서 공개",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209935",
-   "published": "2026-12-03T16:08:31+09:00",
-   "summary": [
-    "카스퍼스키(지사장 이효은)가 기업의 통합 보안 체계 구축 현황을 분석한 글로벌 조사 보고서를 3일 공개했다. 카스퍼스키 내부 연구 센터가 유럽과 아시아태평양, 중동, 중남미 지역의 IT 및 보안 의사결정권자 약 2,000명을 대상으로 조사한 결과, 기업들은 단순 엔드포인트 보호를 넘어 여러 보안 기술을 연결해 탐지와 조사, 대응 역량을 높이고 있다.조사 결과 대기업의 78%가 엔드포인트 탐지 및 대응(EDR) 솔루션을 도입했다. 기업들은 단일 제품에 의존하기보다 EDR과 차세대 방화벽(NGFW), 사고 대응(IR)을 함께 사용하는"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 2,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=209934": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209934",
-   "title": "쿤텍, AI 공격 조기 탐지하는 ‘사이버 유인기만’ 기술 고도화",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209934",
-   "published": "2026-12-03T16:01:20+09:00",
-   "summary": [
-    "쿤텍은 국방·공공 사업과 국가 R&D로 검증한 사이버 유인기만 기술을 바탕으로 AI 공격 조기 탐지 체계를 고도화한다고 밝혔습니다. 유인기만은 실제 시스템과 닮은 가짜 서버, 계정, 데이터를 배치해 정상 사용자는 접근하지 않으므로 오탐이 적고 공격자가 실제 자산에 닿기 전에 침입을 알 수 있습니다.",
-    "AI 에이전트 기반 해킹 도구가 취약점 탐색부터 침투까지 자동 수행하면서 공격 속도와 횟수가 급증해 기존 알려진 공격 중심 방어에 한계가 생겼다는 배경이 있습니다. 숭실대 AI안전성연구센터 최대선 교수 연구팀은 미끼 기반 방어를 적용하자 자율 침투 AI 도구의 공격 성공률이 약 50%에서 0~2% 수준으로 낮아졌다고 발표했습니다.",
-    "쿤텍은 국방, 무인이동체, 의료기기 분야에서 유인기만을 실증했고, 위협 탐지 솔루션 ‘테라그리드(TeraGRID)’로 제품화해 공급 중입니다. 테라그리드는 네트워크 트래픽과 엔드포인트 행위를 분석해 제로데이 공격에 대응하며, 향후 공공, 금융, 제조 분야로 확장할 계획입니다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=209933": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209933",
-   "title": "[기고] AI가 앞당긴 Q-Day, 소프트웨어 보안만으로 버틸 수 있나",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209933",
-   "published": "2026-12-03T16:00:14+09:00",
-   "summary": [
-    "Anthropic이 11월 30일 공개한 논문 4편은 격자 기반 암호의 수학적 토대를 공략하는 양자 알고리듬을 다루며, ML-KEM과 ML-DSA를 깰 수 있다고 주장했습니다. 'AI가 RSA-2048을 풀었다'는 주장은 과장된 것으로 알려졌지만, 암호 취약점 발굴 속도가 예상보다 빠르다는 점이 확인되었습니다.",
-    "암호사고검토그룹(CIRG)은 PQC 전환을 계속하되 수학적 기반이 다른 알고리즘을 섞어 쓰고 교체가 가능한 암호 민첩성을 갖추라고 권고했습니다. 필자는 소프트웨어 중심 구현이 키를 메모리에 노출시키므로, 키를 보안칩과 HSM 안에서 생성, 사용, 보관해야 한다고 주장합니다.",
-    "국내 주요 사고인 SKT 유심(Ki 평문 보관), 쿠팡(소스코드 하드코딩 서명키와 퇴사자 키 방치), 티빙(평문 접속키 노출로 3954만 계정 유출)은 모두 알고리즘이 아니라 키 관리에서 뚫렸습니다. 알고리즘 교체는 결국 키 교체이므로, 평소 키 교체 체계를 갖추고 펌웨어 서명 키의 통제권을 명확히 해야 합니다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=209932": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209932",
-   "title": "엑스게이트 차세대 방화벽, ‘2026 TTA 시험인증대상’ 최우수상 수상",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209932",
-   "published": "2026-12-03T15:54:46+09:00",
-   "summary": [
-    "엑스게이트(대표 주갑수)의 차세대 방화벽(NGFW)이 ‘2026 TTA 시험인증대상’ 최우수상에 선정됐다고 3일 밝혔다.한국정보통신기술협회(TTA)가 주최하는 이 시상식은 올해 16회를 맞았다. TTA 시험인증을 거친 국내 정보통신기술(ICT) 제품을 대상으로 기술력과 활용성, 시장성 등을 종합 평가해 우수 제품을 가린다.수상작인 엑스게이트 차세대 방화벽은 애플리케이션 식별과 제어 기능, 암호화된 트래픽 내부의 위협을 탐지하는 SSL 가시성 기능을 탑재했다. 기업과 공공기관의 복잡한 네트워크 환경에 맞춰 보안 성능과 관리 편의성을"
-   ],
-   "source": "데일리시큐",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=209931": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209931",
-   "title": "엔키화이트햇, ‘2026 AI 해킹방어대회’ 문제 출제와 운영 마쳐",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209931",
-   "published": "2026-12-03T15:33:38+09:00",
-   "summary": [
-    "엔키화이트햇(대표 이성권)이 과학기술정보통신부와 한국인터넷진흥원(KISA), 한국정보보호산업협회(KISIA)가 개최한 ‘2026 AI 해킹방어대회(ACDC)’의 문제 출제와 대회 운영을 마쳤다.엔키화이트햇은 그동안 국제 해킹방어대회인 코드게이트(CODEGATE)와 사이버공격방어대회(CCE), 화이트햇 콘테스트 등 국내외 보안 대회를 운영해 온 경험을 바탕으로 이번 대회를 설계했다.이번 대회 본선에 도입된 히든 미션은 정부의 독자 AI 파운데이션 모델을 활용한 과제로 구성됐다. 참가자가 직접 설계하고 구현한 AI 에이전트가 해당 모델"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 2,
-   "sent": true
-  },
-  "https://d2.naver.com/helloworld/9583491": {
-   "id": "https://d2.naver.com/helloworld/9583491",
-   "title": "JuiceFS P2P 워밍업 - GPU 노드들이 캐시를 서로 나눠 채우게 하기",
-   "link": "https://d2.naver.com/helloworld/9583491",
-   "published": "2026-12-03T16:45:58+09:00",
-   "summary": [
-    "블록이 로컬 디스크 캐시에 원하는 크기 그대로 있으면 그것을 사용합니다.",
-    "없으면 그 블록을 가진 피어에게서 받아 옵니다."
-   ],
-   "source": "네이버D2",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=38300": {
    "id": "https://news.hada.io/topic?id=38300",
    "title": "1년간 시행착오 끝에 내 소프트웨어 공장이 마침내 순조롭게 돌아간다",
@@ -5284,6 +5002,135 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38448": {
+   "id": "https://news.hada.io/topic?id=38448",
+   "title": "에이전트 메모리의 쓰라린 교훈",
+   "link": "https://news.hada.io/topic?id=38448",
+   "published": "2026-12-06T14:34:55+09:00",
+   "summary": [
+    "에이전트가 원본 이벤트 로그를 SQL과 전문 검색으로 직접 탐색 하는 방식이 주요 메모리 벤치마크에서 전용 메모리 시스템과 대등하거나 더 나은 결과를 냄",
+    "DolphinBench에서 동일한 GPT-5.6 Luna를 사용한 원본 로그 방식은 정확도 85.7%, 비용 4.73달러 로, Graphon의 84.0%, 11.84달러보다 높은 정확도와 낮은 비용을 기록함"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://microsoft.ai/news/mai-transcribe-2-5/": {
+   "id": "https://microsoft.ai/news/mai-transcribe-2-5/",
+   "title": "MAI Transcribe 2.5: 음성 인식의 새로운 기준",
+   "link": "https://microsoft.ai/news/mai-transcribe-2-5/",
+   "published": "2026-12-06T13:03:56+09:00",
+   "summary": [
+    "Microsoft AI가 음성 인식 모델 MAI Transcribe 2.5를 공개했다. 이전 버전인 MAI Transcribe 2보다 모든 항목에서 성능이 높아졌다고 밝혔으며, 전사 속도와 정확도, 화자 분리(diarization) 성능이 개선됐다.",
+    "최대 10,000개의 키워드를 지원하고 65개 언어를 커버하며, 가격은 오디오 1시간당 0.10달러다. 업계 용어가 많은 통화나 소음이 있는 회의 녹음도 처리하도록 설계됐고, 1시간 분량의 오디오를 6초 미만에 처리한다고 한다.",
+    "원문 본문은 대부분 사이트 내비게이션 메뉴로 구성돼 있어 벤치마크 수치와 세부 기술 정보는 확인되지 않는다. Hacker News에서 172포인트, 댓글 42개로 주목받았다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond": {
+   "id": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+   "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+   "link": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+   "published": "2026-12-06T11:14:12+09:00",
+   "summary": [
+    "Article URL: https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond Comments URL: https://news.ycombinator.com/item?id=50780204 Points: 115 # Comments: 39"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://viva.pressbooks.pub/openmusictheory/": {
+   "id": "https://viva.pressbooks.pub/openmusictheory/",
+   "title": "Open Music Theory",
+   "link": "https://viva.pressbooks.pub/openmusictheory/",
+   "published": "2026-12-06T11:03:12+09:00",
+   "summary": [
+    "Article URL: https://viva.pressbooks.pub/openmusictheory/ Comments URL: https://news.ycombinator.com/item?id=50780145 Points: 129 # Comments: 22"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://github.com/ActionRetro/nugget-linux": {
+   "id": "https://github.com/ActionRetro/nugget-linux",
+   "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+   "link": "https://github.com/ActionRetro/nugget-linux",
+   "published": "2026-12-06T09:37:45+09:00",
+   "summary": [
+    "Article URL: https://github.com/ActionRetro/nugget-linux Comments URL: https://news.ycombinator.com/item?id=50779630 Points: 112 # Comments: 32"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/": {
+   "id": "https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/",
+   "title": "Science fiction for people who hate science fiction",
+   "link": "https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/",
+   "published": "2026-12-06T06:10:19+09:00",
+   "summary": [
+    "Article URL: https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/ Comments URL: https://news.ycombinator.com/item?id=50777858 Points: 110 # Comments: 173"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210010": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210010",
+   "title": "공소청도 해킹당했다…전·현직 직원 1만3927명 개인정보 유출, 국가기관 보안 책임도 엄격히 물어야",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210010",
+   "published": "2026-12-06T16:12:20+09:00",
+   "summary": [
+    "공소청 직원 전용 사이트 ‘복지징검다리’가 외부의 비정상 접근으로 해킹돼 전·현직 직원 1만3927명의 이름, 소속, 직급, 전·현직 여부가 유출됐다. 공소청은 지난 4일 침해를 확인했고 12월 6일 언론 공지를 통해 이를 알렸다.",
+    "이 사이트는 연수시설과 예식장 등 복지시설 예약에 쓰이며, 형사사법정보시스템(KICS) 등 내부 업무시스템과 분리돼 사건 처리에는 영향이 없다고 공소청은 설명했다. 외부 접속은 즉시 차단됐고 관계기관에 신고가 이뤄졌다.",
+    "최초 침입 시점, 악용된 보안 취약점, 유출 데이터의 외부 유포 여부는 공개되지 않았다. 형사사법기관 직원의 실명과 소속이 노출된 만큼 보이스피싱이나 표적형 피싱 등 2차 피해가 우려된다.",
+    "법원행정처 전산망 해킹과 정부24 개인정보 유출 등 국가기관 사고가 반복되고 있어 민간과 같은 수준의 책임 체계를 적용해야 한다는 지적이 나온다. 2025년 1월 법원행정처에는 개인정보보호위원회가 과징금 2억700만원과 과태료 600만원을 부과한 전례가 있다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210009": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210009",
+   "title": "공소청 직원 전용 사이트 해킹…전·현직 직원 1만3927명 개인정보 유출",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210009",
+   "published": "2026-12-06T16:04:24+09:00",
+   "summary": [
+    "공소청 직원 전용 인터넷 사이트가 해킹돼 전·현직 직원 1만3927명의 개인정보가 외부로 유출됐다. 유출 항목은 이름, 소속, 직급, 전·현직 여부이며, 이를 활용한 공소청 직원 사칭 범죄가 우려된다.",
+    "공소청은 12월 4일 확인된 외부의 비정상 접근 사실을 12월 6일 언론 공지로 밝혔다. 해당 사이트 ‘복지징검다리’는 연수시설과 예식장 예약용이며 형사사법정보시스템(KICS) 등 내부 시스템과 분리돼 있어 사건 처리에는 영향이 없다고 설명했다.",
+    "공소청은 접근 확인 직후 외부 접속을 차단하고 개인정보보호법 등에 따라 관계기관에 신고했다. 피해 직원에게는 홈페이지 공지와 개별 통지로 피해 사실을 안내할 예정이다.",
+    "최초 해킹 시점, 악용된 취약점, 공격자 신원, 데이터 외부 유포 여부는 아직 공개되지 않았다. 공소청은 금전 이체나 특정 사이트 접속을 유도하는 전화와 문자에 주의할 것을 당부했다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210008": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210008",
+   "title": "에프앤가이드 개인정보 유출 사고…금융정보 서비스 4종 영향, 피해 규모 조사 중",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210008",
+   "published": "2026-12-06T15:26:08+09:00",
+   "summary": [
+    "금융정보 제공업체 에프앤가이드(FnGuide)가 11월 29일 일부 웹서비스에서 외부의 비정상 접근을 확인하고, 11월 30일 고객지원 페이지를 통해 일부 회원 개인정보가 유출됐다고 밝혔다. 이 회사는 증권사 분석 보고서, 기업 재무정보, 투자분석 데이터를 제공한다.",
+    "사고 관련 서비스는 와이즈리포트(WiseReport), 리타민(Retamin), 퀀티와이즈(QuantiWise), 에프앤스페이스(FnSpace) 4종이다. 회사는 서비스 이용이나 문의 과정에서 수집한 휴대전화번호가 유출됐고 그 외 개인정보는 유출되지 않았다고 문자로 안내했다.",
+    "전체 피해 인원, 침입 경로, 악용된 보안 취약점은 공개되지 않았다. 회사는 긴급 보안 조치와 취약점 패치를 마쳤고, 외부 보안기관 및 관계기관과 함께 추가 침해 여부를 조사하고 있다.",
+    "고객에게는 계정 비밀번호를 변경하고 다른 서비스와 같은 비밀번호를 쓴 경우 함께 바꿀 것을 권고했다. 휴대전화번호가 노출된 만큼 에프앤가이드를 사칭한 문자, 이메일, 전화에 대한 주의가 필요하다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 3,
    "sent": false
   }
  },
