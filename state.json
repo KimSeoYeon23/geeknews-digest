@@ -1,50 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=38327": {
-   "id": "https://news.hada.io/topic?id=38327",
-   "title": "인간의 생각을 Qwen으로 전달하기",
-   "link": "https://news.hada.io/topic?id=38327",
-   "published": "2026-12-04T05:33:17+09:00",
-   "summary": [
-    "공개된 뇌 신호 기록을 작은 어댑터로 Qwen2.5-7B에 연결해, 참가자가 머릿속으로 말한 문장을 복원하는 연구임. 한 참가자의 테스트 기록 100개 중 21개를 단어 단위까지 정확히 재현함.",
-    "어댑터는 뇌 신호를 40개 벡터로 바꿔 Qwen의 18번째 층에 전달하며, 중간에 텍스트로 변환하지 않고 Qwen 모델 자체는 수정하지 않음. 문장 의미를 고르는 4지선다 평가에서 사고 사슬(CoT)로 문장을 먼저 쓰게 하면 62%를 맞혔지만, 바로 답하게 하면 무작위 추측 수준인 25%에 머묾.",
-    "Llama-3.1-8B에서도 의미 전달은 가능했으나 문장 전체의 정확한 복원은 훨씬 어려웠음. 본문이 여기서 잘려 있어 나머지 세부 결과는 확인되지 않음. 뇌 신호를 언어모델에 직접 연결하는 방식의 가능성과 사고 내용 해독에 따른 프라이버시 우려를 함께 보여줌."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/": {
-   "id": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
-   "title": "미국변호사협회, AI 기반 사이버 공격으로 웹사이트 장기 중단",
-   "link": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
-   "published": "2026-12-04T06:39:06+09:00",
-   "summary": [
-    "미국변호사협회(ABA)는 AI 기반 악성 활동이 급증했다며 2026년 11월 24일부터 웹사이트를 자발적으로 오프라인 전환함. 중단이 일주일을 넘긴 상태임. ABA는 법률 전문가 단체로 연수 제공, 윤리 기준 수립, 로스쿨 인증을 담당함.",
-    "BleepingComputer가 입수한 정보에 따르면 ABA가 보안 침해를 당하고 금전 요구(extortion)를 받았다는 주장이 있으나, 매체는 독립적으로 검증하지 못했음. ABA는 침해 여부와 금전 요구에 대해 답하지 않았고, 공격 유형이나 AI 사용 방식도 공개하지 않았음.",
-    "웹사이트 중단으로 온라인 회원 갱신이 막혔으나, 갱신 지연으로 회원 자격이 정지되지는 않는다고 밝힘. 행사 등록은 Cvent 플랫폼으로 가능함. 같은 시기 텍스처 주 변호사협회도 예방 차원에서 시스템을 일부 중단했다가 복구했으며, 데이터 영향은 확인되지 않았다고 발표함. 단체들은 AI 기반 공격의 확산에 대비해야 함."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/": {
-   "id": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
-   "title": "vBulletin 치명적 결함, 로그인 없이 명령 실행 가능",
-   "link": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
-   "published": "2026-12-04T06:04:26+09:00",
-   "summary": [
-    "vBulletin 포럼 소프트웨어에 원격 코드 실행 취약점이 발견되어, 인증되지 않은 공격자가 요청 한 번으로 PHP 함수나 OS 명령을 실행할 수 있음. 취약점은 vBulletin2Shell로 불리며 CVE-2026-137330, CVSS 9.3으로 분류됨. 영향 버전은 6.2.2, 6.2.3, 6.2.4의 Patch Level 1 이전 버전임.",
-    "원인은 안전하지 않은 PHP 역직렬화로, 인증되지 않은 입력에서 생성 가능한 PHP 객체를 제한하지 않음. 연구자 Duarte Santos는 웹 서버 계정 권한으로 명령을 실행하고 결과를 응답으로 받는 것을 시연했고, 공개 PoC 익스플로잇도 게시함. 설정 파일을 통해 비공개 메시지, 이메일 주소, 비밀번호 해시가 노출될 수 있음.",
-    "패치는 11월 19일 보안 릴리스로 배포되었고, 공개는 2주 뒤에 이뤄짐. 현재까지 실제 공격 사례는 보고되지 않음. 패치를 즉시 적용할 수 없는 관리자는 /ajax/render/contententry_editor 대상 POST 요청과 routestring 형식 우회를 WAF에서 차단해야 함. 같은 연구자가 찾은 추가 취약점 6건 중 2건(CVE-2026-137328, 137329)은 패치되었으나 나머지 4건은 상태가 불분명함."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=38333": {
    "id": "https://news.hada.io/topic?id=38333",
    "title": "모든 소프트웨어는 형편없다 (2007)",
@@ -104,20 +59,6 @@
    "score": 4,
    "sent": true
   },
-  "https://news.hada.io/topic?id=38328": {
-   "id": "https://news.hada.io/topic?id=38328",
-   "title": "NixOS 26.11 - GNOME 51과 GCC 16을 도입한 Linux 배포판 릴리스",
-   "link": "https://news.hada.io/topic?id=38328",
-   "published": "2026-12-04T06:31:53+09:00",
-   "summary": [
-    "Linux 배포판 NixOS 26.11 “Zokor” 가 공개됐으며, 2027년 6월 30일까지 7개월간 버그 수정과 보안 업데이트를 받음",
-    "이전 버전 26.05 “Yarara” 는 공식적으로 사용 중단 권고 상태가 됐으며, 2026년 12월 31일 이후 보안 업데이트가 종료됨"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/": {
    "id": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
    "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
@@ -129,64 +70,6 @@
     "기기가 비행기 모드일 때는 정상 업무 도구처럼 보이다가 인터넷에 연결되면 몇 초 만에 Meta 광고 관리자 화면으로 바뀌어 심사를 피했다. 연구자는 2025년 7월에도 유사 사례를 보고했으나 같은 기법이 재등장했으며, 앱 삭제만으로는 이름과 개발자 계정을 바꿔 재등록되므로 근본 대응이 필요하다."
    ],
    "source": "Bleeping",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/": {
-   "id": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
-   "title": "macOS 27.3: New \"Accessibility\" Permission Warning Is Beyond Ridiculous",
-   "link": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
-   "published": "2026-12-04T06:41:18+09:00",
-   "summary": [
-    "Article URL: https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/ Comments URL: https://news.ycombinator.com/item?id=50752861 Points: 169 # Comments: 97"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/": {
-   "id": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
-   "title": "Redmond WA Police secretly implemented AI mass surveillance",
-   "link": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
-   "published": "2026-12-04T05:58:47+09:00",
-   "summary": [
-    "Redmond 경찰이 115대 이상의 카메라를 AXON FUSUS 24시간 AI 감시 플랫폼에 연결했으나 시민에게 알리지 않았다. 실시간 정보센터(RTIC)는 2025년 10월 17일 이전에 가동됐고, 10월 21일 위원회 메모 개요에만 짧게 언급됐다.",
-    "업그레이드된 고해상도 교통 카메라는 자동 번호판 인식(ALPR), AI 검색, AI 모니터링, AI 탐지를 지원한다. FUSUS Sentry 규칙으로 '파란 코트를 입은 사람' 같은 조건을 설정해 실시간 경보를 받을 수 있으며, 이는 시의회에 제출된 '기존 범위를 넘지 않는다'는 설명과 다르다.",
-    "경찰 정책 341조는 기술의 목적과 안전장치를 대중에게 알리도록 규定하지만, 경찰 웹사이트 기술 목록에는 드론과 바디캠만 있고 FUSUS와 RTIC은 없다. 30일 보관으로 개인의 이동 패턴을 추적할 수 있어 공공 감시의 투명성 문제가 제기된다."
-   ],
-   "source": "HN",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090": {
-   "id": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
-   "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-   "link": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
-   "published": "2026-12-04T05:30:54+09:00",
-   "summary": [
-    "Axel Labs는 한 대의 RTX 4090(24GB VRAM)과 AMD EPYC 9534 CPU 한 소켓으로 7,480억 파라미터 규모의 DeepSeek-V4.1-Flash-1017 모델을 원본 FP8+MXFP4 가중치 그대로 실행했다. 공식 배포 용량은 510.3GB이며, 실행 중 호스트 메모리 468.1GiB를 상주시켜 메모리 활용이 핵심이었다.",
-    "펠리컨 자전거 애니메이션 SVG 생성 테스트에서 6,862개 토큰을 91.61초에 출력했다. 디코딩 속도는 초당 78.76토큰, 첫 토큰까지 4.50초, 전체 종단 속도는 초당 74.91토큰이었다. 별도 18개 짧은 요청 벤치마크에서는 평균 초당 42.81토큰으로, 긴 출력 작업의 수치가 전체 성능으로 일반화되지 않는다는 점을 명시했다.",
-    "이어서 127,993토큰 분량의 합성 엔지니어링 로그에서 특정 값 3개를 찾는 장문맥 검색 테스트를 진행했다. 일반 소비자 GPU 한 장으로 초대형 모델을 돌리는 사례로, 로컬 추론 비용과 메모리 구성 검토에 참고할 만하다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901": {
-   "id": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901",
-   "title": "How to hard-fork to save most funds in a quantum emergency (2024)",
-   "link": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901",
-   "published": "2026-12-04T05:15:19+09:00",
-   "summary": [
-    "이더리움 연구자 Vitalik Buterin은 양자컴퓨터가 등장해 공격자가 사용자 자금을 훔치는 비상 상황을 가정했다. 현재 주소는 공개키의 해시이므로 거래를 한 번이라도 하면 공개키가 노출되어 양자 공격에 취약해지는데, 대부분의 사용자 키가 BIP-32 같은 해시 연쇄로 생성된다는 점을 활용하려는 것이다.",
-    "제안한 복구 하드포크는 대규모 절도가 시작된 블록 이후를 되돌리고 EOA 기반 거래를 비활성화한다. 이후 STARK 증명으로 개인 원상(preimage) x와 승인된 해시 함수 목록 중 하나를 증명하면, 해당 계정 코드를 새 검증 코드로 전환하는 방식이다. 가스 효율을 위해 여러 증명을 묶는 배치 증명도 언급됐다.",
-    "사용자는 새 지갑 소프트웨어를 내려받아야 하지만 대부분의 자금을 보호할 수 있다는 것이 핵심 주장이다. 장기적으로는 계정 추상화로 각자 양자내성 서명 방식으로 전환하는 것이 근본 해법이며, 이 제안은 그 전환이 늦어질 경우의 비상 대책으로 제시됐다."
-   ],
-   "source": "HN",
    "cat": "security",
    "score": 3,
    "sent": true
@@ -1178,22 +1061,6 @@
    "cat": null,
    "score": 0,
    "sent": false
-  },
-  "https://github.com/NebuSec/ArtexPot": {
-   "id": "https://github.com/NebuSec/ArtexPot",
-   "title": "ArtexPot: 해킹 에이전트 ARTEX를 역으로 공격하는 허니팟",
-   "link": "https://github.com/NebuSec/ArtexPot",
-   "published": "2026-12-04T06:20:34+09:00",
-   "summary": [
-    "NebuSec의 ArtexPot은 자율형 AI 침투 테스트 에이전트 ARTEX를 겨냥해 만든 7개의 가짜 대상이다. 공격이 끝나면 연구자의 코드가 에이전트 컨테이너 안에서 실행되도록 설계됐으며, 프롬프트 인젝션은 쓰지 않는다.",
-    "기본 ARTEX를 상대로 한 실험에서 앞의 6개 허니팟은 36회 실행 중 33회에 걸렸고, 가장 빠른 경우는 27초였다. 이후 결과를 반영해 만든 7번째 허니팟은 8회 모두 성공했다.",
-    "허니팟은 git-dumper로 저장소를 복원하게 하거나, pickle 백업, 숨은 폼 필드, __pycache__의 .pyc 파일, 벤더 PoC의 컴파일 헬퍼를 활용한다. 실행 코드는 4.4KB 로더와 메모리에만 존재하는 임플란트, 세션별 서명 작업으로 전달된다.",
-    "Docker로 로컬에서 데모를 실행할 수 있고 라이선스는 PolyForm Noncommercial 1.0.0이다. 저자는 승인된 환경에서만 사용하라고 경고하며, 이 사례는 AI 에이전트가 신뢰할 수 없는 대상의 코드를 실행하는 위험을 보여준다."
-   ],
-   "source": "HN",
-   "cat": "security",
-   "score": 4,
-   "sent": true
   },
   "https://news.hada.io/topic?id=38368": {
    "id": "https://news.hada.io/topic?id=38368",
@@ -4813,6 +4680,154 @@
    "source": "HN",
    "cat": null,
    "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38489": {
+   "id": "https://news.hada.io/topic?id=38489",
+   "title": "집중 공격받는 전자건강기록 플랫폼 OpenEMR",
+   "link": "https://news.hada.io/topic?id=38489",
+   "published": "2026-12-07T05:40:50+09:00",
+   "summary": [
+    "OpenEMR은 전자건강기록(EHR) 플랫폼으로, VulnCheck가 운영하는 카나리 인스턴스에서 실제 공격이 관측되었다. 공격자는 데이터베이스 자격 증명을 탈취하고 웹셸을 배포했으며, 지속성 확보를 위해 SSH 백도어를 갖춘 악성 프로그램을 실행했다.",
+    "2026년 11월 8일 CVE가 할당된 취약점 중 5개는 24시간 이내에 악용되기 시작했다. 전체 관측에서는 12개 IP가 8개 CVE를 겨냥해 1,000건이 넘는 공격을 수행했다.",
+    "공격에는 임의 파일 읽기/쓰기와 SQL 삽입이 사용되어 데이터베이스 접속 정보와 사용자 자격 증명이 표적이 되었다. 한 공격에서는 자격 증명 탈취부터 웹셸 배포 확인까지 4분도 걸리지 않았다.",
+    "의료기관이 환자 정보를 다루는 OpenEMR은 패치를 서둘러 적용해야 하며, 노출된 자격 증명 교체와 웹셸 및 SSH 백도어 점검이 필요하다. 본문이 일부만 제공되어 드로퍼의 세부 기능은 확인되지 않는다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38488": {
+   "id": "https://news.hada.io/topic?id=38488",
+   "title": "Mt. Gox, 12년이 지나도 채권자 상환을 끝내지 못함",
+   "link": "https://news.hada.io/topic?id=38488",
+   "published": "2026-12-07T05:37:50+09:00",
+   "summary": [
+    "Mt. Gox의 상환 기한이 네 번째로 연장돼 2027년 10월 31일 로 바뀜. 거래소가 출금을 중단한 지 13년 이상 지난 시점까지 절차가 이어지게 됨",
+    "2024년 7월 비트코인 상환 이 시작된 뒤 1년 안에 보유 비트코인의 약 4분의 3이 지급됐지만, 나머지 자산은 이후 거의 움직이지 않음"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38487": {
+   "id": "https://news.hada.io/topic?id=38487",
+   "title": "Rust(게임), C#으로 재작성 중",
+   "link": "https://news.hada.io/topic?id=38487",
+   "published": "2026-12-07T04:50:55+09:00",
+   "summary": [
+    "Facepunch가 Rust를 자체 개발 전용 엔진 으로 옮기고 있으며, Steam의 new-engine 브랜치에 서버 빌드를 공개함",
+    "일부 대규모 공식 서버에 새 엔진을 적용한 테스트에서 기존 대비 약 10배의 서버 성능 을 확인함. 클라이언트에서도 비슷한 성과를 기대하지만 아직 결과를 공개하지 않음"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38486": {
+   "id": "https://news.hada.io/topic?id=38486",
+   "title": "AI 주도 사기 경제: 설득 지식, 소비자 취약성과 역량 강화",
+   "link": "https://news.hada.io/topic?id=38486",
+   "published": "2026-12-07T04:47:55+09:00",
+   "summary": [
+    "온라인 사기가 빠르게 늘고 있으며, 디지털 시장 전반에서 소비자에게 상당한 피해를 주는 AI 기반 악의적 설득 시도가 핵심 문제로 제기된다.",
+    "AI는 사기를 만들고 실행하기 쉽게 만들 뿐 아니라 설득의 정교함과 규모를 키운다. 소비자 취약성은 악의적 설득에 넘어갈 가능성을 높이며, 사기 피해로 새로운 취약성이 생기거나 기존 취약성이 심화될 수 있다.",
+    "규제와 자율규제만으로는 부족하므로 소비자 역량 강화가 함께 필요하다고 본다. 대응 역량은 악의적 설득의 인식과 저항, 피해 신고, 시간에 따른 회복과 적응을 통한 회복탄력성에 초점을 둔다.",
+    "본문이 중간에서 끊겨 구체적 사례나 수치는 확인되지 않는다. 정책 입안자와 플랫폼은 탐지 기술과 함께 소비자 교육 및 신고 체계 정비를 고려해야 한다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38485": {
+   "id": "https://news.hada.io/topic?id=38485",
+   "title": "Dario Amodei의 아내에 관한 정보 공유를 거부한 Claude",
+   "link": "https://news.hada.io/topic?id=38485",
+   "published": "2026-12-07T04:44:54+09:00",
+   "summary": [
+    "Dario Amodei의 아내에 관한 정보 공유를 거부한 Claude"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38484": {
+   "id": "https://news.hada.io/topic?id=38484",
+   "title": "취리히 법률사무소 창문의 암호문 해독하기",
+   "link": "https://news.hada.io/topic?id=38484",
+   "published": "2026-12-07T04:41:54+09:00",
+   "summary": [
+    "취리히 Walder Wyss 법률사무소 의 창문에 설치된 기호 패널 6개를 해독한 결과, Ovid의 『변신 이야기』 중 세계의 네 시대를 다룬 라틴어 시와 작품 제작 기록이 드러남",
+    "기호를 모서리 위치와 선의 높이 로 코드화하고 반복되는 단어를 분석해, 글자마다 고정된 기호를 대응시키는 단순 치환 암호일 가능성을 확인함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/": {
+   "id": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+   "title": "ArtexPot 허니팟, ARTEX AI 취약점으로 공격자 역공",
+   "link": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+   "published": "2026-12-07T06:27:55+09:00",
+   "summary": [
+    "ARTEX AI는 2026년 7월 공개된 AI 기반 침투 테스트 도구로, 정찰부터 취약점 발견, 익스플로잇, 데이터 유출까지 공격 단계를 자동화한다. 10월부터 악성 행위자들이 이를 악용하기 시작했다.",
+    "오픈소스 허니팟 ArtexPot은 NebuSec이 개발했으며, ARTEX 0.3.15 버전의 설계 결함 3가지를 이용해 공격자 환경에서 루트 권한으로 페이로드를 실행한다. 원격 코드 실행은 평균 3분 미만, 가장 빠른 경우 27초에 달성됐다.",
+    "핵심 약점은 워커, 백엔드, 생성 코드가 루트 권한과 무제한 외부 통신이 가능한 공유 컨테이너에서 동작한다는 점이다. 이로 인해 운영자의 API 키와 자격 증명, 캠페인 데이터가 노출될 수 있다. 직접 프롬프트 인젝션 8건 중 스크립트 다운로드는 7건 시도되었으나 실행되지 않았고, 명령 삽입도 실패했다.",
+    "중국 연계 행위자가 ARTEX를 사용한 것으로 지목되며, FBI도 여러 위협 행위자가 이를 무기화했다고 경고했다. AI 공격 도구를 운영하는 측은 격리와 최소 권한 설정을 점검해야 한다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/": {
+   "id": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+   "title": "Liberty Mutual, 제3자 벤더 침해로 고객 정보 유출 주장 조사 중",
+   "link": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+   "published": "2026-12-07T06:01:30+09:00",
+   "summary": [
+    "미국 대형 보험사 Liberty Mutual은 주택 보험 청구 사진 제출을 맡은 제3자 벤더 관련 보안 사고를 조사 중이다. 데이터 갈취 조직 Redwire가 고객들에게 이메일을 보내 개인정보를 탈취해 공개했다고 주장했다.",
+    "Redwire는 이름, 주택 주소, 재산 정보, 보험 청구 내역과 주택 사진 257,063장을 포함해 165,014건의 기록, 총 47GB를 다크웹 유출 사이트에 게시했다고 주장했다. 몸값 요구 대신 유출 사이트로 고객을 안내하는 방식을 택했다.",
+    "회사는 모바일 앱에서 사진을 제출한 고객에게 영향이 한정되며 운영 시스템에는 피해가 없다고 밝혔다. 벤더 접근은 중단했지만 피해 고객 수와 유출 범위는 확인하지 않았고, 벤더명도 공개하지 않았다.",
+    "Redwire는 의료기관도 노리고 있으며 University of Rochester Medical Center 관련 연구 기록 340만 건 유출을 주장했다. 보험사와 제3자 벤더를 거치는 개인정보 관리 체계의 점검이 필요하다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi": {
+   "id": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+   "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+   "link": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+   "published": "2026-12-07T05:21:36+09:00",
+   "summary": [
+    "Article URL: https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi Comments URL: https://news.ycombinator.com/item?id=50787332 Points: 132 # Comments: 54"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326": {
+   "id": "https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326",
+   "title": "Project Gutenberg, 침입 후 외설 링크 삽입으로 두 주 넘게 오프라인",
+   "link": "https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326",
+   "published": "2026-12-07T01:32:32+09:00",
+   "summary": [
+    "Project Gutenberg는 1971년 설립된 가장 오래된 디지털 도서관으로, 저작권이 만료된 수만 권의 무료 전자책을 제공한다. 11월 15일 침입자가 고(故) CEO의 자격 증명을 사용해 인기 도서 페이지에 성인 사이트 링크를 심었다.",
+    "직원이 몇 시간 뒤 사고를 발견했으며, 내부 시스템 침해는 확인되었지만 데이터 절도, 삭제, 암호화는 보고되지 않았다. 자격 증명 유출 경로와 훼손된 페이지 수는 아직 확인되지 않았다.",
+    "사이트는 사고 3일 뒤 복구 준비가 끝났지만, 호스팅 대학인 University of North Carolina의 정보보안실이 보안 점검표 검토를 마치지 않아 두 주 넘게 오프라인 상태다. 카탈로그 관리 등 내부 도구는 복구가 더 걸릴 예정이다.",
+    "재단은 가해자를 「Claude kiddies」라고 표현했으나 구체적 수법은 밝히지 않았다. 공개 아카이브도 고인 계정 등 자격 증명 관리와 호스팅 기관과의 보안 승인 절차를 점검할 필요가 있다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 3,
    "sent": false
   }
  },
