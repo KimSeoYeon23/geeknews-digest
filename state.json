@@ -1,77 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=38307": {
-   "id": "https://news.hada.io/topic?id=38307",
-   "title": "Show GN: 내 월급, 어느 정도일까? - 통계청 원자료(17,170명) 기반 월급 통계 웹앱",
-   "link": "https://news.hada.io/topic?id=38307",
-   "published": "2026-12-03T21:47:54+09:00",
-   "summary": [
-    "나이대 · 성별 · 직종 기준으로 내 세전 월급이 상위 몇 %인지 확인 (표본 30명 미만 조합은 한 단계 넓혀서 비교하고 화면에 안내)",
-    "나이대별 회사 규모 · 근속기간에"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38306": {
-   "id": "https://news.hada.io/topic?id=38306",
-   "title": "AI 킬 체인의 해부",
-   "link": "https://news.hada.io/topic?id=38306",
-   "published": "2026-12-03T21:34:59+09:00",
-   "summary": [
-    "군사 AI는 하나의 통합 프로그램이 아니라, 데이터 수집부터 타격 후 평가까지 인간의 업무를 자동화하는 여러 기계학습 알고리듬의 결합 이며, 이 과정에서 인간의 감독과 책임성이 줄어들고 있음",
-    "가상의 공격 시나리오 에서 이상 탐지, 자동 번역, 위험 점수 산정의 오류가 누적되면서 민간 구호 활동이 군사적 위협으로 오인됨. 시나리오는 허구지만 등장하는 기술은 우크라이나, 가자, 이란 등에서 실제 사용 중임"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38305": {
-   "id": "https://news.hada.io/topic?id=38305",
-   "title": "Show GN: SWADE - 스마트폰 카메라로 온몸을 컨트롤러 삼아 즐기는 아케이드 게임",
-   "link": "https://news.hada.io/topic?id=38305",
-   "published": "2026-12-03T21:14:43+09:00",
-   "summary": [
-    "러너: 해적 섬의 나무 부두를 달리는 3레인 러닝 게임입니다. 악어는 점프로 넘고, 바다뱀 밑은 스쿼트로 지나고, 문어는 옆으로 한 걸음 옮겨 피합니다.",
-    "Push Flight: 팔굽혀펴기 자세에서 족제비 스웨이를 하늘로 날립니다. 몸을 내렸다 올렸다 하며 스웨이를 이끕니다. 팔굽"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html": {
-   "id": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
-   "title": "MFA 우회 공격 실태: 실제 공격 6,000건에서 얻은 교훈 웨비나",
-   "link": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
-   "published": "2026-12-03T21:34:55+09:00",
-   "summary": [
-    "MFA를 도입했어도 계정 탈취를 막을 수 없다는 것이 배경이다. 공격자는 AI로 피싱 키트를 만들고 보이스피싱을 수행하며, 사용자를 속여 계정 접근 권한을 넘기게 만들고 있다. 이는 새로운 기법이라기보다 AI가 기존 공격의 속도와 규모를 키우는 것에 가깝다.",
-    "발표자인 Okta Threat Intelligence의 Katie Nickels는 실제 사회공학 공격 6,000건의 분석 결과를 공유할 예정이다. 핵심 위협으로 MFA 다운그레이드 공격이 제시되며, 공격자는 피싱 저항성 인증을 쓰는 조직이라도 더 약한 인증 수단으로 전환하도록 유도해 접근한다.",
-    "실무적으로는 로그인과 계정 복구 전반에 피싱 저항성 인증을 적용하고, 사용자 불편을 최소화하면서 기계가 강제할 수 있는 보안 정책을 구현하는 방안이 제시된다. 인증 정책의 작은 변경이 큰 차이를 만들 수 있다는 점을 강조한다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html": {
-   "id": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
-   "title": "패치는 수 주 걸린다, 그때까지 무엇을 해야 하나",
-   "link": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
-   "published": "2026-12-03T21:03:32+09:00",
-   "summary": [
-    "새 취약점이 공개되면 대부분의 팀은 패치를 기다리지만 패치까지는 보통 수 주가 걸리고, 노출은 그보다 훨씬 먼저 시작된다. Verizon 2026 DBIR에 따르면 취약점 악용은 침해의 31%에서 사용된 가장 흔한 침입 경로다.",
-    "Google 위협 인텔리전스 그룹은 2026년 1월부터 8월까지 야생에서 악용된 취약점을 141개로 집계해 2025년 전체의 127개를 이미 넘어섰다. EdgeScan에 따르면 금융·보험 업계는 고위험·치명 취약점 조치에 평균 62일이 걸리며, Bain은 과거 4주 걸리던 공격이 약 18시간으로 줄었다고 분석했다.",
-    "완화(Mitigation)는 위험을 줄일 뿐 취약점을 제거하지 않으므로 영구 수정인 패치 적용과 구분해야 한다. 완화 조치는 실제 환경에서 검증해야 하며, 방화벽 규칙이 더 넓은 허용 규칙 아래 묻히거나 공격 변종을 놓치는 경우가 있어 검증으로 효과를 확인하는 것이 중요하다. 침투 테스트만으로는 공격 창을 닫을 수 없다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
   "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/": {
    "id": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
    "title": "Microsoft 365 Copilot 제로클릭 공격으로 데이터 유출 가능",
@@ -85,50 +13,6 @@
    "source": "Bleeping",
    "cat": "security",
    "score": 5,
-   "sent": true
-  },
-  "https://www.science.org/content/blog-post/stop-it-just-stop-it": {
-   "id": "https://www.science.org/content/blog-post/stop-it-just-stop-it",
-   "title": "Stop It. Just Stop It",
-   "link": "https://www.science.org/content/blog-post/stop-it-just-stop-it",
-   "published": "2026-12-03T21:40:15+09:00",
-   "summary": [
-    "Article URL: https://www.science.org/content/blog-post/stop-it-just-stop-it Comments URL: https://news.ycombinator.com/item?id=50744748 Points: 304 # Comments: 112"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://blog.cloudflare.com/project-quantum-leap/": {
-   "id": "https://blog.cloudflare.com/project-quantum-leap/",
-   "title": "클라우드플레어, 2027년 완전 양자 내성 전환 추진",
-   "link": "https://blog.cloudflare.com/project-quantum-leap/",
-   "published": "2026-12-03T21:26:38+09:00",
-   "summary": [
-    "Cloudflare는 2016년부터 양자 내성 암호(PQC) 전환을 추진해 왔고, 2017년 오픈소스 코드 공개, 2019년 TLS 전환 시작, 이후 고객 대상 무상 제공으로 확장해 왔다. 현재 Cloudflare로 들어오는 브라우저 연결의 73%가 양자 내성으로 암호화되어 있다.",
-    "기존 목표는 2029년 완전 전환이었지만 AI 가속 연구로 암호 해독 위험이 커졌다는 판단에 따라 2027년으로 앞당겼다. 미국 NSA, CISA, 국가사이버국장실(ONCD)의 공동 성명이 현재 사용 중인 일부 암호에 영향을 준다고 밝힌 것도 계기가 됐다.",
-    "RSA와 타원곡선 암호를 사용하는 모든 시스템을 2년 앞당겨 양자 내성 암호로 옮긴다. 암호화는 먼저 전환했지만 인증서로 신원을 증명하는 부분은 아직 기존 방식을 쓰고 있어 Merkle Tree Certificates 등 WebPKI 인증서 전환이 후속 과제다. 지금 수집해 나중에 해독하는 공격에 대비해 기밀 트래픽부터 우선 보호한다."
-   ],
-   "source": "HN",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=209942": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209942",
-   "title": "[단독] 기업용 상담 솔루션 업체 스펙트라 해킹…고객 개인정보 유출 가능성",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209942",
-   "published": "2026-12-03T21:29:23+09:00",
-   "summary": [
-    "기업용 상담·AI 커뮤니케이션 솔루션 업체 스펙트라가 외부 해킹을 당해 고객 개인정보가 유출됐을 가능성이 제기됐다. 회사는 12월 2일 오전 0시 22분 비인가 접근을 인지해 KISA에 침해사고를 신고했다.",
-    "침해 시점은 11월 30일부터 12월 2일 사이로 추정되며, 사내 서버와 고객사에 제공하는 구독 서비스 운영 서버 일부에서 비인가 접근이 확인됐다. 유출 가능성이 있는 정보는 상담 서비스 이용자의 이메일 등 연락처이며, 피해 인원과 고객사 규모는 확정되지 않았다.",
-    "스펙트라는 접근 경로를 차단하고 시스템을 보존했으며, 서버·DB·계정의 비밀번호와 접속정보를 일괄 변경했다. 누적 400여 곳 고객사에 솔루션을 공급해 왔고, LG전자, EBS, SSF샵 등이 위탁·재위탁 관계로 확인됐으나 이들의 피해 연관은 확인되지 않았다.",
-    "상담 기록과 첨부파일 노출 여부는 아직 확인이 필요하며, 침해 서버가 ISO/IEC 27001 인증 범위에 포함되었는지도 밝혀지지 않았다. 공급망 해킹으로 다수 고객사가 동시에 피해를 입을 수 있어 SaaS 접근권한과 고객사별 데이터 분리 점검이 중요하다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
    "sent": true
   },
   "https://news.hada.io/topic?id=38311": {
@@ -5165,6 +5049,53 @@
    "source": "HN",
    "cat": "security",
    "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38460": {
+   "id": "https://news.hada.io/topic?id=38460",
+   "title": "OpenSSH, ML-DSA 87 / ECDSA p384 복합 서명 지원 추가",
+   "link": "https://news.hada.io/topic?id=38460",
+   "published": "2026-12-06T20:32:12+09:00",
+   "summary": [
+    "OpenSSH에 ML-DSA 87과 ECDSA P-384를 결합한 복합 서명 기능이 추가됐지만 아직 기본값으로는 켜지지 않아 명시적으로 활성화해야 사용할 수 있다. 양자내성 암호(PQC) 전환에 대비하면서 기존 고전 서명 방식과 함께 쓸 수 있도록 한 시도다.",
+    "draft-ietf-sshm-composite-sigs-01 초안을 기반으로 서명 유형 ssh-mldsa87-p384와 인증서 유형 ssh-mldsa87-p384-cert를 지원하며, ssh-keygen과 ssh-keyscan에 새 키 유형이 추가됐다. 에이전트 키 등록과 클라이언트·서버의 호스트 키 처리에도 연결됐다.",
+    "새 키 구현 등록과 호스트 키 일괄 생성은 USE_MLDSA와 WITH_OPENSSL 빌드 조건이 켜진 경우에만 포함된다. 기존 ML-DSA 44/Ed25519 구현의 복합 서명 메시지 구성 함수를 공용화해 입력 처리 로직도 함께 정리했다.",
+    "초안 단계 규격이라 스펙 변경 가능성이 있으므로 운영 환경 적용 전에는 테스트 환경에서 상호운용성과 인증서 호환성을 먼저 검증하는 것이 바람직하다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://00f.net/2026/12/04/minisign2/": {
+   "id": "https://00f.net/2026/12/04/minisign2/",
+   "title": "Minisign 2 출시",
+   "link": "https://00f.net/2026/12/04/minisign2/",
+   "published": "2026-12-06T15:49:14+09:00",
+   "summary": [
+    "Minisign은 2015년 출시된 최소주의 서명 도구로, PGP의 복잡함을 피하려고 설계됐다. Ed25519 서명과 32바이트 공개키를 사용하며, 서명에 묶이는 trusted comments로 다운그레이드 공격을 막는다.",
+    "Ed25519는 아직 실용적인 공격이 알려지지 않았지만, 대규모 양자컴퓨터 위협에 대비해 후양자 서명이 필요해졌다. 그러나 대부분의 PQC 서명 방식은 공개키나 서명 크기가 크거나 속도가 느리고, 일부는 고전 컴퓨터에서도 취약점이 발견됐다.",
+    "저자는 작은 키와 서명 크기, 대칭키 기반 프리미티브를 갖춘 FAEST를 가장 유력한 후보로 꼽았다. 다만 NIST 표준화 전이어서 확정하면 사실상 사용자 정의 서명 방식이 되는 문제가 있어, 당장은 업데이트가 쉬운 내부 시스템에 우선 적용할 것을 권장했다.",
+    "Minisign 서명은 장기간 유효해야 하므로 차기 메이저 버전에서 후양자 서명 지원을 준비 중이다. Zig 릴리스, DNS 서버 목록, Wasmer 애플리케이션 서명 등에 쓰이고 있어 알고리즘 전환의 영향 범위가 넓다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.youtube.com/watch?v=-1AajkwngqM": {
+   "id": "https://www.youtube.com/watch?v=-1AajkwngqM",
+   "title": "스탠퍼드 강연: 도널드 크누스, Claude와 프로그래밍의 예술",
+   "link": "https://www.youtube.com/watch?v=-1AajkwngqM",
+   "published": "2026-12-04T10:36:36+09:00",
+   "summary": [
+    "스탠퍼드에서 열린 도널드 크누스 강연으로, 제목은 Claude와 『컴퓨터 프로그래밍의 예술』을 다룬다고 되어 있다. 제공된 본문에는 유튜브 플레이어 설정 스크립트만 있어 실제 강연 내용은 확인되지 않는다.",
+    "커뮤니티 집계는 Hacker News 기준 점수 111, 댓글 23이며 원문 링크는 유튜브 영상이다. 본문에서 발표 주요 주장이나 예시는 추출되지 않았다.",
+    "강연 내용을 파악하려면 영상 자체를 직접 봐야 하며, 이 요약은 제목과 메타 정보에 근거한다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 3,
    "sent": false
   }
  },
