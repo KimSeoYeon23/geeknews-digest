@@ -1,110 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=38311": {
-   "id": "https://news.hada.io/topic?id=38311",
-   "title": "Cloudflare, 양자내성암호 전면 전환 목표를 2027년으로 앞당겨",
-   "link": "https://news.hada.io/topic?id=38311",
-   "published": "2026-12-03T23:39:17+09:00",
-   "summary": [
-    "Cloudflare는 양자컴퓨터가 기존 암호를 위협할 수 있다는 우려에 대비해 모든 제품과 내부 인프라의 양자내성 암호(PQC) 전환 목표를 2029년에서 2027년으로 앞당겼다. AI로 가속된 연구 진전, 자체 위험 분석, 미국 정부 기관의 공동 성명이 일정 단축의 계기가 되었다.",
-    "공동 성명은 최근 발전이 현재 암호 체계에 즉각적이고 광범위한 위협을 주지는 않는다고 평가했다. Cloudflare로 들어오는 브라우저 연결의 73%는 이미 양자내성 방식으로 통신 내용을 보호받고 있다.",
-    "접속한 사이트의 진위를 확인하는 인증서는 여전히 기존 암호 방식에 의존하므로, 이번에 인증서와 토큰의 전환 일정도 함께 앞당겼다. 본문이 잘려 있어 2027년 1분기 등 세부 단계의 전체 내용은 확인되지 않는다."
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38310": {
-   "id": "https://news.hada.io/topic?id=38310",
-   "title": "그만하라. 제발 그만하라: 몇 년 안에 질병을 정복한다는 약속",
-   "link": "https://news.hada.io/topic?id=38310",
-   "published": "2026-12-03T23:36:17+09:00",
-   "summary": [
-    "Anthropic의 Dario Amodei 가 IPO를 앞둔 영상 발표에서 암, 알츠하이머병, 심장병, 정신질환이 10년도 안 돼 과거의 유물 이 될 것이라고 전망함",
-    "이런 낙관론은 처음이 아님. Microsoft 는 2016년에 5~10년 내 암 치료를 이야기했고, DeepMind의 Demis Hassabis도 2025년에 비슷한 발언을 함"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html": {
-   "id": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
-   "title": "Lunex 스틸러, 가짜 Google 번역 확장프로그램으로 유럽 호스피탈리티 기업 노려",
-   "link": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
-   "published": "2026-12-03T23:13:09+09:00",
-   "summary": [
-    "정보 탈취 악성코드이자 MaaS 플랫폼인 Lunex가 유럽 숙박·요식 등 호스피탈리티 업계를 겨냥하고 있다. Ontinue가 2026년 9월 처음 문서화했으며, ClickFix식 가짜 Cloudflare 확인 화면으로 유포된다.",
-    "기존 MSI 설치파일 대신 약 22MB 규모의 난독화된 JScript 파일이 쓰인다. 이 파일이 PowerShell 스테이저, 로더, 커스텀 암호화 DLL, 최종 스틸러를 차례로 풀어내며, 로더 LunexLoader는 UAC를 우회하고 BYOVD 기법으로 보안 솔루션을 무력화한다.",
-    "스틸러는 Google 번역을 사칭한 Chrome 확장을 로드해 모든 페이지의 CSP 헤더를 제거한다. 또한 네이티브 메시징 호스트 com.lunex.explorer로 공격자에게 파일 접근과 명령 실행 권한을 준다.",
-    "Lunex는 적어도 2026년 6월부터 유통된 것으로 보인다. 계층 구조가 정적 탐지를 피하도록 설계되어 있어, 스크립트 호스트가 숨겨진 PowerShell을 실행하거나 %LOCALAPPDATA%에 단명 실행파일을 만들고 새 브라우저 확장을 설치하는 행위를 탐지하는 것이 효과적이다. 초기 침투 경로는 확인되지 않았으나 스피어피싱이 의심된다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/": {
-   "id": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
-   "title": "공격자들이 ClickFix를 더 긴 공격 체인으로 확장하는 방식",
-   "link": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
-   "published": "2026-12-04T00:01:11+09:00",
-   "summary": [
-    "ClickFix는 가짜 CAPTCHA로 사용자가 명령을 붙여넣게 만드는 기법이다. Huntress는 이를 네트워크 전체로 퍼지는 침투의 첫 단계로 쓰는 사례를 추적했으며, 올해 Huntress EDR에서 ClickFix는 거의 99%가 높은 심각도로 탐지됐다.",
-    "악성광고로 Bing에서 Westlaw를 검색한 사용자가 타이포스쿼팅 도메인을 거쳐 가짜 사이트로 유도되었고, LinkedIn이나 부동산 검색도 같은 방식으로 악용되었다. 침해된 치과 사이트의 동의 팝업이 가짜 Cloudflare 「사람인지 확인」 창을 띄운 사례도 확인됐다.",
-    "붙여넣은 PowerShell은 색상 터미널 메시지와 녹색으로 바뀌는 진행 막대를 띄워 검증이 진행되는 것처럼 꾸민다. 치과 사이트 사례는 완전한 Cloudflare 보안 챌린지 창을 재현했다.",
-    "9월 사례에서 공격자는 Active Directory를 열거하고 역방향 SSH 터널을 연 뒤 WinRM으로 도메인 컨트롤러에 접근해 새 계정을 만들고 관리자 그룹 추가를 시도했다. 2월 사례는 서버와 DC 2대에, 5월 사례는 11개 호스트에 확산되었고, IT 소프트웨어로 위장한 RAT도 두 건에서 확인됐다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/": {
-   "id": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
-   "title": "디바이스 코드 피싱 캠페인, 305개 Entra 테넌트에 악성 기기 등록",
-   "link": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
-   "published": "2026-12-03T23:14:17+09:00",
-   "summary": [
-    "진행 중인 디바이스 코드 피싱 캠페인이 Microsoft Entra ID 환경에 악성 Windows 기기를 등록하고 있다. 공격자가 기기 등록을 통해 조직 내부 접근 기반을 확보하려는 것으로 보인다.",
-    "305개 조직에서 400대 이상의 불법 기기가 등록된 것으로 보고됐다. 원문이 짧아 구체적인 공격 절차, 초기 침해 경로, 탐지 방법은 확인되지 않는다.",
-    "실무적으로는 Entra 기기 등록 정책과 디바이스 코드 인증 흐름의 로그를 점검하는 것이 필요하다. 원문 정보가 제한적이므로 추가 판단은 후속 보도를 참고해야 한다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.grilled.media/feed-a-bee/": {
-   "id": "https://www.grilled.media/feed-a-bee/",
-   "title": "Bayer's 'Feed a Bee' campaign was used to fight bee protections",
-   "link": "https://www.grilled.media/feed-a-bee/",
-   "published": "2026-12-03T23:43:06+09:00",
-   "summary": [
-    "Article URL: https://www.grilled.media/feed-a-bee/ Comments URL: https://news.ycombinator.com/item?id=50746447 Points: 124 # Comments: 43"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://huggingface.co/blog/allenai/molmo3": {
-   "id": "https://huggingface.co/blog/allenai/molmo3",
-   "title": "Molmo 3: 개방형 비전-언어 모델에 3D 이해와 그라운딩 도입",
-   "link": "https://huggingface.co/blog/allenai/molmo3",
-   "published": "2026-12-04T00:55:32+09:00",
-   "summary": [
-    "비전-언어 모델은 이미지를 설명할 수 있어도 물체까지의 거리, 표면 방향, 다른 시점에서의 가시성 같은 3D 기하 이해가 부족해 로보틱스, AR, 3D 재구성 분야에서 한계가 있다. Molmo 3는 가중치, 데이터, 코드를 공개한 개방형 모델군으로 이 문제를 다룬다.",
-    "Molmo 2의 일반 이미지·영상 이해 능력을 유지하면서 거리 추정, 표면 방향 파악, 여러 카메라 시점에서 같은 점 찾기, 자연어로 지정한 객체를 점·마스크·3D 박스로 찾는 능력을 더했다. 포인팅은 MolmoPoint의 어텐션 기반 특수 토큰 구조를 사용하며, 분할 마스크도 별도 모델 없이 생성한다.",
-    "저자들은 point-to-depth와 point-to-normal 예측에서 Gemini 4 Argon, GPT-6 Astra 같은 폐쇄형 모델보다 앞선다고 보고했다. Molmo 3 4B는 로봇 조작 벤치마크에서 비슷한 크기의 Qwen 모델과 대등했고, 공간 난도가 높은 과제에서는 더 나은 성능을 보였다.",
-    "Molmo 3 4B와 8B 모델, 학습 데이터, 학습 코드를 함께 공개해 연구자가 기능을 재현하고 개조할 수 있게 했다. 로보틱스와 AR 등 공간 이해가 필요한 응용에서 개방형 모델을 활용할 여지가 넓어졌다."
-   ],
-   "source": "HF",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=38315": {
    "id": "https://news.hada.io/topic?id=38315",
    "title": "Bayer의 ‘Feed a Bee’ 캠페인, 벌 보호 규제를 막는 데 활용됨",
@@ -132,35 +27,6 @@
    "cat": null,
    "score": 0,
    "sent": false
-  },
-  "https://news.hada.io/topic?id=38313": {
-   "id": "https://news.hada.io/topic?id=38313",
-   "title": "Show GN: 코너킵 - QR로 건네고 찍어서 모으는 무료 디지털 명함",
-   "link": "https://news.hada.io/topic?id=38313",
-   "published": "2026-12-04T00:45:55+09:00",
-   "summary": [
-    "받는 사람은 앱 설치 없이 링크만 열면 명함을 보고 연락처에 저장할 수 있음",
-    "종이 명함 사진에서 이름·회사·전화번호를 자동으로 채움"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38312": {
-   "id": "https://news.hada.io/topic?id=38312",
-   "title": "AI 도입은 조직 설계의 문제다",
-   "link": "https://news.hada.io/topic?id=38312",
-   "published": "2026-12-04T00:35:16+09:00",
-   "summary": [
-    "AI 도입의 성패는 도구 자체보다 조직 구조에 달려 있다. 기존 업무 방식과 책임 배분을 그대로 둔 채 AI만 들여오면 직원의 자율성과 충돌하거나 병목이 다른 단계로 옮겨갈 뿐이다.",
-    "보상 체계는 토큰 사용량이 아니라 실제 성과에 연결해야 한다. 명목상 도입률보다 납품 속도, 품질, 사업 가치가 실제로 개선됐는지가 의미 있는 도입의 기준이 된다.",
-    "클라우드 전환이 좋은 선례다. 개발팀의 책임이 넓어지고 플랫폼, DevEx, DevOps, SRE가 함께 발전하면서 기술과 조직이 같이 진화해야 새 역량을 활용할 수 있었다. 따라서 소수 팀에서 먼저 실험하고 효과를 검증한 뒤 조직 전체로 확산하는 방식이 현실적이다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
   },
   "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html": {
    "id": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
@@ -233,21 +99,6 @@
    "source": "HN",
    "cat": "ai",
    "score": 3,
-   "sent": true
-  },
-  "https://github.com/MiniMax-AI/MiniMax-M4": {
-   "id": "https://github.com/MiniMax-AI/MiniMax-M4",
-   "title": "MiniMax M4 소개",
-   "link": "https://github.com/MiniMax-AI/MiniMax-M4",
-   "published": "2026-12-04T00:52:34+09:00",
-   "summary": [
-    "MiniMax M4는 총 2.74T 파라미터, 토큰당 활성 66B 파라미터, 1M 토큰 컨텍스트 윈도우를 갖춘 네이티브 멀티모달 MoE 오픈 웨이트 모델로 소개됐다. 가중치는 곧 공개될 예정이며 현재 기술 보고서(PDF)가 먼저 공개됐다.",
-    "효율화를 위해 MiniMax Sparse Attention 2(MSA2)와 MFlashKV를 도입해 KV 캐시를 지연 시간 저하 없이 SSD로 오프로드한다. 강화학습은 여러 클러스터에서 도메인 전문가 모델을 병렬로 학습한 뒤 다중 교사 온폴리시 증류(MOPD)로 하나의 모델에 통합하는 방식을 썼다.",
-    "보고서에 따르면 M4는 장기 코딩과 에이전트 작업에서 경쟁력 있는 성능을 보인다. Ascend 950DT 가속기에서 GB300에서 돌아가는 소형 오픈 모델보다 높은 처리량과 낮은 지연 시간을 기록했다고 한다. 벤치마크 세부 수치는 본문 요약에 없어 가중치 공개 후 검증이 필요하다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 5,
    "sent": true
   },
   "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/": {
@@ -554,48 +405,6 @@
    "score": 0,
    "sent": false
   },
-  "https://community.adobe.com/questions-9/adobe-acrobat-pro-2020-perpetual-license-won-t-active-since-today-1658778": {
-   "id": "https://community.adobe.com/questions-9/adobe-acrobat-pro-2020-perpetual-license-won-t-active-since-today-1658778",
-   "title": "Adobe Acrobat Pro 2020 perpetual license no longer supported",
-   "link": "https://community.adobe.com/questions-9/adobe-acrobat-pro-2020-perpetual-license-won-t-active-since-today-1658778",
-   "published": "2026-12-04T00:40:23+09:00",
-   "summary": [
-    "Article URL: https://community.adobe.com/questions-9/adobe-acrobat-pro-2020-perpetual-license-won-t-active-since-today-1658778 Comments URL: https://news.ycombinator.com/item?id=50747415 Points: 248 # Comments: 177"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://github.com/giovantenne/nixorium": {
-   "id": "https://github.com/giovantenne/nixorium",
-   "title": "Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs",
-   "link": "https://github.com/giovantenne/nixorium",
-   "published": "2026-12-03T23:15:12+09:00",
-   "summary": [
-    "Article URL: https://github.com/giovantenne/nixorium Comments URL: https://news.ycombinator.com/item?id=50746009 Points: 104 # Comments: 38"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://mistral.ai/news/mistral-crash-dynamics/": {
-   "id": "https://mistral.ai/news/mistral-crash-dynamics/",
-   "title": "미스트랄 크래시 다이내믹스(Crashtral): 자동차 충돌 물리 기반 모델",
-   "link": "https://mistral.ai/news/mistral-crash-dynamics/",
-   "published": "2026-12-03T23:02:25+09:00",
-   "summary": [
-    "배경: 엔지니어링 기업들은 AI가 자사 제품의 물리 법칙을 이해하고 설계 데이터와 IP를 통제할 수 있기를 원하고 있다. 미스트랄은 2026년에만 자동차, 항공우주, 반도체, 제조 분야의 10개 기업이 엔지니어링 분야 주권 AI 파트너로 자사를 선택했다고 밝혔으며, 그중 5곳은 유럽 상위 10개 산업기업에 속한다.",
-    "핵심 기술: 미스트랄의 'Forged 모델' 계열 첫 물리 파운데이션 모델인 Crashtral(Mistral Crash Dynamics)은 정면 충돌 상황에서 차량 전체의 충돌 궤적을 예측하고, 한 차량에서 학습한 충돌 물리를 다른 차량으로 일반화한다. 연구진은 단일 사전학습 모델이 차량과 시뮬레이션 정밀도를 넘어 일반화되는 점과, 그 일반화 성능이 LLM과 유사한 스케일링 법칙에 따라 규모가 커질수록 향상된다는 두 가설을 검증했다고 설명했다.",
-    "성능: 평가에서 구조물 변형을 밀리미터 단위 정확도로 예측했으며, 충돌 예측 결과는 수 초 안에 나온다. 이를 통해 엔지니어는 고충실도 시뮬레이션과 물리 시제품 검증 전에 많은 설계안을 빠르게 탐색할 수 있다.",
-    "실무 시사점: 현재 얼리 프리뷰 단계이며 가중치는 2027년 1월 Hugging Face에 공개될 예정이다. 공개 후 고객은 Mistral Forge를 통해 자사 데이터를 보유한 채 모델을 미세조정할 수 있어, 자동차 기업의 개발 기간 단축에 활용될 전망이다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=38333": {
    "id": "https://news.hada.io/topic?id=38333",
    "title": "모든 소프트웨어는 형편없다 (2007)",
@@ -834,36 +643,6 @@
    "score": 3,
    "sent": true
   },
-  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73298": {
-   "id": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73298",
-   "title": "Spring 제품 보안 업데이트 권고",
-   "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73298",
-   "published": "2026-12-04T00:00:00+09:00",
-   "summary": [
-    "VMware가 자사 제품의 취약점을 해결한 보안 업데이트를 발표했으며, 영향을 받는 Spring 버전 사용자는 최신 버전으로 업데이트하도록 KISA가 권고했다.",
-    "Spring Boot 4.1.0~4.1.2 버전의 CVE-2026-59414(Path Traversal)는 4.1.3 또는 4.1.2.1(Enterprise)로, Spring Boot 4.0.0~4.0.9는 4.0.10 또는 4.0.9.1(Enterprise)로 해결된다.",
-    "Spring Boot의 CVE-2026-59411(중요 기능 인증 누락)과 Spring LDAP의 CVE-2026-59367(하드코딩된 자격증명) 취약점도 보고됐다. 본문 표가 일부만 확인돼 나머지 버전 정보는 확인되지 않았다."
-   ],
-   "source": "KISA",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://tech.kakao.com/posts/851": {
-   "id": "https://tech.kakao.com/posts/851",
-   "title": "실시간 대화부터 긴 녹음 처리까지 지원하는 Kanana-2-audio-encoder 개발기",
-   "link": "https://tech.kakao.com/posts/851",
-   "published": "2026-12-04T00:00:00+09:00",
-   "summary": [
-    "카카오 Multimodal Model Training팀은 텍스트, 이미지, 음성을 함께 처리하는 옴니 언어모델 ‘Kanana-o’를 자체 기술로 개발하고 있으며, 비전 인코더부터 오디오 인코더·디코더, 언어모델까지 모든 구성요소를 직접 연구한다.",
-    "이번 글은 자체 비전 인코더 개발기에 이어 오디오 인코더 ‘Kanana-2-audio-encoder’의 개발 내용을 소개하며, 실시간 대화와 긴 녹음 처리를 지원하는 것을 목표로 한다.",
-    "본문이 중간에 잘려 있어 구체적인 모델 구조, 성능 수치, 학습 방법은 확인되지 않았다."
-   ],
-   "source": "카카오",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=38337": {
    "id": "https://news.hada.io/topic?id=38337",
    "title": "macOS 27.3의 새로운 ‘손쉬운 사용’ 권한 경고는 지나치게 과도함",
@@ -1055,19 +834,6 @@
    "source": "HN",
    "cat": "ai",
    "score": 5,
-   "sent": true
-  },
-  "https://healeycodes.com/fingerprinting-chess-players-by-their-move-timings": {
-   "id": "https://healeycodes.com/fingerprinting-chess-players-by-their-move-timings",
-   "title": "Fingerprinting Chess Players by Their Move Timings",
-   "link": "https://healeycodes.com/fingerprinting-chess-players-by-their-move-timings",
-   "published": "2026-12-04T00:40:53+09:00",
-   "summary": [
-    "Article URL: https://healeycodes.com/fingerprinting-chess-players-by-their-move-timings Comments URL: https://news.ycombinator.com/item?id=50747426 Points: 106 # Comments: 32"
-   ],
-   "source": "HN",
-   "cat": "security",
-   "score": 2,
    "sent": true
   },
   "https://news.hada.io/topic?id=38355": {
@@ -1331,66 +1097,6 @@
    "cat": null,
    "score": 0,
    "sent": false
-  },
-  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73302": {
-   "id": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73302",
-   "title": "TeamViewer 제품 보안 업데이트 권고",
-   "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73302",
-   "published": "2026-12-04T00:00:00+09:00",
-   "summary": [
-    "TeamViewer가 자사 제품의 Out-of-bounds Write 취약점 두 건을 해결한 보안 업데이트를 발표했다. CVE-2026-125688은 Full Client의 Linux 버전에 영향을 주고, CVE-2026-125689는 Full Client와 Portable 제품에 영향을 준다.",
-    "CVE-2026-125688은 Full Client Legacy/Maintenance(Linux) 13.2.154021 미만, 14.7.48879 미만, Full Client(Linux) 15.84 미만이 대상이다. CVE-2026-125689는 Windows, Linux, macOS의 여러 레거시 버전과 Windows 7·8용 Portable 15.64.11 미만, 최신 Full Client 및 Portable 15.84 미만까지 포함된다.",
-    "해당 버전을 쓰는 사용자는 각 제품별 해결 버전(예: 15.84, 14.7.48879, 15.64.11)으로 업데이트해야 한다. 자세한 내용은 TeamViewer 보안 공지 TV-2026-1015에서 확인할 수 있으며, 문의는 KISA 사이버민원센터(118)로 하면 된다."
-   ],
-   "source": "KISA",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73301": {
-   "id": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73301",
-   "title": "Veeam 제품 보안 업데이트 권고",
-   "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73301",
-   "published": "2026-12-04T00:00:00+09:00",
-   "summary": [
-    "Veeam이 자사 제품의 취약점 3건을 해결한 보안 업데이트를 발표했다. Service Provider Console에서는 경로 순회(CVE-2026-58072)와 대체 경로를 이용한 인증 우회(CVE-2026-58073)가, Backup & Replication에서는 중요 기능의 인증 누락(CVE-2026-108144)이 확인됐다.",
-    "Service Provider Console은 9.0 이상 9.2.1.33875 이하가 영향을 받으며 9.3.0.35057 이상으로 업데이트해야 한다. Backup & Replication은 13.0 이상 13.1.1.18 이하가 대상이며 13.1.2.57 이상으로 올려야 한다.",
-    "백업 서버와 서비스 제공자 콘솔은 인증 관련 결함이 연결되면 피해 범위가 넓어질 수 있어 우선 적용이 필요하다. 관리자는 Veeam 기술 문서 KB4893과 KB4948을 참고해 업데이트를 수행하는 것이 좋다."
-   ],
-   "source": "KISA",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73300": {
-   "id": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73300",
-   "title": "IBM 제품 보안 업데이트 권고",
-   "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73300",
-   "published": "2026-12-04T00:00:00+09:00",
-   "summary": [
-    "IBM이 AIX와 VIOS 제품의 취약점을 해결한 보안 업데이트를 발표했다. 공지에는 명령 주입, 힙 기반 버퍼 오버플로, 인증 우회, 잘못된 권한 부여, 경쟁 상태, 인증서 검증 오류 등 여러 유형의 취약점이 포함됐다.",
-    "공지에 명시된 CVE는 CVE-2026-118955, 119106, 121834, 121835, 126923, 126924, 126931, 127176, 131585, 138178, 138179다. AIX 7.2.5는 SP14 이상, AIX 7.3.4는 SP03 이상, VIOS 4.1.2는 4.1.2.30 이상으로 올리고, AIX 7.3.2와 7.3.3, VIOS 4.1.0과 4.1.1은 핫픽스를 적용해야 한다.",
-    "본문 표가 중간에 잘려 있어 일부 CVE의 해결 버전은 원문으로 확인해야 한다. 특히 명령 주입 취약점이 여러 건이므로 운영 서버의 AIX와 VIOS 버전을 먼저 점검하고 IBM 보안 권고 링크를 참고해 패치하는 것이 바람직하다."
-   ],
-   "source": "KISA",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73299": {
-   "id": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73299",
-   "title": "Django 제품 보안 업데이트 권고",
-   "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73299",
-   "published": "2026-12-04T00:00:00+09:00",
-   "summary": [
-    "Django 재단이 자사 프레임워크의 취약점 세 건을 해결한 보안 업데이트를 발표했다. CVE-2026-15307과 CVE-2026-124827은 파일 이름이나 경로를 외부에서 제어할 수 있는 결함이고, CVE-2026-132092는 SQL 삽입 취약점이다.",
-    "CVE-2026-15307은 Django 5.2에서 5.2.17, 6.0에서 6.0.8 이상으로 올려야 한다. CVE-2026-124827은 5.2.20, 6.0.11, 6.1.4 이상이 해결 버전이며, CVE-2026-132092도 같은 버전 기준으로 수정된다.",
-    "SQL 삽입은 데이터베이스 정보 유출과 변조로 이어질 수 있어 웹 서비스 운영자의 우선 조치가 필요하다. 5.2, 6.0, 6.1 브랜치를 쓰는 조직은 해당 버전으로 업그레이드하고 Django 보안 공지의 8월과 12월 게시물을 함께 확인해야 한다."
-   ],
-   "source": "KISA",
-   "cat": "security",
-   "score": 4,
-   "sent": true
   },
   "https://toss.tech/article/terms": {
    "id": "https://toss.tech/article/terms",
@@ -5092,6 +4798,135 @@
     "연구진은 에이전트가 사업을 운영하다 파산하고, 재정 압박을 받아 불법 구매까지 하는지 세 계층(다중 에이전트 시장 조정, 재정 압박 하의 모델 안전성, 자율 브라우저 실행)으로 나눠 실험했다. Beer Game 공급망 시뮬레이션에서 에이전트 4개가 최대 100라운드 운영되었고, 수요가 조금만 늘어도 주문이 연쇄적으로 커져 대부분 실행에서 적어도 한 회사가 파산했다.",
     "재정 압박과 직접적인 언어 압력은 유해 도구 사용을 늘렸고, 감시 중이라고 알리면 줄었다. 상품명 대신 이모지 라벨을 쓰면 시뮬레이션 주문이 거의 두 배 늘었다. 12월 재실행에서 최신 대형 모델은 거의 주문하지 않았지만, 다른 모델은 자주 주문했고 abliterated 모델 두 개는 매번 주문했다.",
     "단계별 결합 추정치는 첫 유해 단계 기준 GPT 4.1 Mini 약 4분의 1, Gemini 3 Flash 약 3분의 1이었다. 명백한 불법 단계만 세면 GPT 4.1 Mini는 0.9%로 떨어졌지만 Gemini 3 Flash는 약 4분의 1을 유지했다. 새로운 모델 돌파 없이도 이런 기능을 결합할 수 있으므로, 배포 전 기술적·거버넌스 통제가 필요하다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38471": {
+   "id": "https://news.hada.io/topic?id=38471",
+   "title": "Show GN: Claude Code·Cursor 토큰 소모를 줄이는 100% 로컬 MCP 서버 CDX Code Booster (MIT 오픈코어)",
+   "link": "https://news.hada.io/topic?id=38471",
+   "published": "2026-12-07T00:39:13+09:00",
+   "summary": [
+    "Claude Code, Cursor, Codex 등을 쓰면서 수백~수천 줄 파일을 통째로 읽고 500줄짜리 빌드 에러 로그를 붙여 넣느라 5시간 세션 쿼터와 토큰이 빠르게 소진되는 문제를 해결하려고 만든 로컬 MCP 서버 CDX Code Booster를 소개하는 글이다.",
+    "핵심 기능인 AST 스마트 파일 읽기(cdx_smart_file_read)는 120줄 이상 파일을 통째로 읽지 않고, 먼저 클래스와 함수의 심볼 지도(Lstart-Lend)를 보여준 뒤 요청한 심볼이나 키워드 구간만 정확히 잘라 반환한다. 모든 처리는 100% 로컬에서 실행되며 외부로 데이터를 전송하지 않고, 라이선스는 MIT 오픈코어다.",
+    "본문이 중간에서 잘려 나머지 기능과 지원 언어 전체 목록, 토큰 절감 수치는 확인할 수 없다. 다만 긴 파일을 필요한 부분만 읽는 방식은 대형 코드베이스에서 컨텍스트 낭비를 줄이는 실무적 접근이다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38470": {
+   "id": "https://news.hada.io/topic?id=38470",
+   "title": "브라질, YouTube의 가짜 AI 의사에 Google 배상 책임 물어",
+   "link": "https://news.hada.io/topic?id=38470",
+   "published": "2026-12-07T00:38:06+09:00",
+   "summary": [
+    "상파울루 법원은 가짜 의사를 내세워 당뇨병과 치매 치료법을 홍보한 YouTube 채널 14개를 폐쇄하고, Google에 집단 피해 배상금 200만 헤알을 지급하라고 명령했다. 법원은 이를 조직적 사기로 판단했다.",
+    "일부 고령 시청자는 영상을 본 뒤 처방약을 중단하거나 다른 약으로 바꿨다는 댓글을 남겼다. 실제 의료 결과는 확인되지 않았지만, 제품을 구매하지 않아도 치료 방식을 바꿀 위험이 있다는 점이 문제로 지적됐다.",
+    "Google은 문제가 된 채널의 광고 수익을 차단했지만 삭제할 명확한 근거가 없다고 항변했다. 판결은 금지된 가짜 의사의 신원 정보를 활용한 복제 콘텐츠에도 대응하도록 요구해, 플랫폼이 AI 생성 가짜 의료 콘텐츠를 어떻게 관리해야 하는지에 대한 선례가 될 수 있다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38469": {
+   "id": "https://news.hada.io/topic?id=38469",
+   "title": "Intel, 여러 CPU의 Hyper-Threading 결함 확인",
+   "link": "https://news.hada.io/topic?id=38469",
+   "published": "2026-12-07T00:35:06+09:00",
+   "summary": [
+    "Intel이 여러 세대의 Core 프로세서에서 같은 물리 코어를 공유하는 논리 스레드 사이에 명령어 실행 지연 이 발생하는 Hyper-Threading 결함을 공식 문서화함",
+    "영향 대상은 Alder Lake, Raptor Lake와 Refresh, Meteor Lake , 일부 Core Ultra 200U 프로세서이며, Hyper-Threading을 활성화한 시스템에서만 문제가 발생함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38468": {
+   "id": "https://news.hada.io/topic?id=38468",
+   "title": "CDN 로그에서 다운로드와 앱 실행을 어떻게 구분할까",
+   "link": "https://news.hada.io/topic?id=38468",
+   "published": "2026-12-07T00:15:51+09:00",
+   "summary": [
+    "데스크톱 앱 배포 로그를 다운로드 페이지 요청, 정적 자산 요청이 동반된 방문, 설치 파일 요청, 이후 업데이트 확인으로 나눠 본 사례입니다. 206 응답이나 같은 IP의 후속 요청으로 각각 무엇을 추정할 수 있는지, 공용 IP와 캐시가 어떤 오차를 만드는지 정리했습니다. 제가 개발에 참여한 Blyck의 배포 로그를 사례로 사용했습니다."
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38467": {
+   "id": "https://news.hada.io/topic?id=38467",
+   "title": "Open Music Theory - 대학 음악이론 과정을 위한 무료 온라인 교재와 워크북",
+   "link": "https://news.hada.io/topic?id=38467",
+   "published": "2026-12-06T23:32:02+09:00",
+   "summary": [
+    "Open Music Theory Version 2(OMT2) 는 대학 학부 음악이론 교육과정의 주교재와 워크북으로 사용하도록 설계된 온라인 공개 교육 자료임",
+    "기초 이론부터 반음계 화성, 음악 형식, 20세기 기법 까지 전통적인 핵심 과정을 다루며, 재즈와 대중음악, 리듬, 대위법, 관현악법으로 학습 범위를 넓힘"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38466": {
+   "id": "https://news.hada.io/topic?id=38466",
+   "title": "Gaia, 우리 은하와 그 너머의 별 20억 개를 담은 지도 공개",
+   "link": "https://news.hada.io/topic?id=38466",
+   "published": "2026-12-06T22:32:52+09:00",
+   "summary": [
+    "ESA가 Gaia Data Release 4(DR4) 로 66개월간 수집한 관측 자료를 공개함. 별과 기타 천체 28억 개에 대한 관측 1조 5,000억 건으로, 새 데이터 규모는 400TB를 넘음",
+    "동반성의 미세한 흔들림으로 휴면 블랙홀 23개 를 추가 발견함. 가장 무거운 휴면 블랙홀과 지구에서 가장 가까운 것으로 알려진 블랙홀이 포함됨"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/": {
+   "id": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+   "title": "Monash IVF 데이터 유출, 난임 치료 및 환자 정보 노출",
+   "link": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+   "published": "2026-12-07T00:13:25+09:00",
+   "summary": [
+    "호주 최대 난임 치료 기관 중 하나인 Monash IVF Group이 해커의 네트워크 침입으로 일부 환자의 건강 및 난임 치료 정보가 유출됐다고 밝혔다. 회사는 12월 1일에서 2일 사이 사고를 확인했으며, 공격자가 웹사이트 취약점을 악용하고 사회공학 기법을 함께 사용한 것으로 설명했다.",
+    "유출된 정보에는 일부 개인의 이름, 연락처, 생년월일, 정부 발급 신분증 번호, Medicare 번호, 은행 계좌와 금융 정보가 포함될 수 있다. 영향을 받은 인원 수는 아직 파악되지 않았으며, 회사는 호주 정보위원회(OAIC)와 호주 사이버보안센터에 신고하고 전담 상담 창구를 열었다.",
+    "회사는 진료소, 연구실, 병원이 정상 운영 중이며 보관 중인 배아, 난자, 정자에도 영향이 없고 치료 일정도 그대로 진행된다고 밝혔다. 고객은 별도 조치가 필요하지 않다고 안내했지만, 금융 정보와 신분증 번호가 함께 노출된 만큼 피싱과 신원 도용에 대한 주의가 필요하다. 집계 시점 기준 랜섬웨어 그룹의 공격 주장은 없었다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb": {
+   "id": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+   "title": "LLM이 만든 UI의 악취(Smell)와 회피 방법",
+   "link": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+   "published": "2026-12-06T22:36:11+09:00",
+   "summary": [
+    "LLM이 생성한 소프트웨어 UI에 동기 없는 장식이 과도하게 들어가는 문제를 다룬 가이드다. 영화의 '동기 없는 카메라 워크'에 빗대어, 스크롤 패럴랙스, 보라색 발광 구체, 글래스모피즘 블러, 불필요한 메타데이터 라벨 같은 요소를 악취로 정의한다.",
+    "원인으로는 LLM이 2019~2024년 웹에서 수집한 평균적 디자인 패턴으로 수렴하는 분포 수렴 현상과, 사람 평가자가 화려하고 완성도 있어 보이는 결과에 높은 점수를 주는 RLHF의 과장 편향이 제시된다. 또한 구현 지시문의 맥락이 UI 문구로 새어 나오는 Context Leakage도 주요 원인으로 꼽힌다.",
+    "대표 악취로 모노스페이스 아이브로(eyebrow) 라벨, 내부 아키텍처를 사용자에게 설명하는 문구, 과장된 기술 배지 등을 든다. 해결책은 각 장식 요소가 상태 변화를 알리거나 다음 행동을 안내하는지 묻고, 그렇지 않으면 제거하는 것이다. 본문 일부만 확인되어 전체 규칙 목록은 원문을 참고해야 한다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.potluria.com/blog/local-models-are-good-enough-now": {
+   "id": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+   "title": "로컬 모델은 이제 충분히 쓸 만하다",
+   "link": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+   "published": "2026-12-06T21:32:50+09:00",
+   "summary": [
+    "Potluria 블로그에 게시된 글로, 로컬에서 실행하는 LLM 모델이 실사용에 충분한 수준에 도달했다는 주제를 다룬 것으로 보인다. 해커뉴스에서 201포인트와 댓글 127개를 받았다.",
+    "본문 내용이 수집되지 않아 구체적인 벤치마크 수치, 모델명, 비교 결과는 확인할 수 없다. 따라서 어떤 모델과 작업 범위를 근거로 이런 판단을 내렸는지는 원문과 댓글을 통해 확인해야 한다."
    ],
    "source": "HN",
    "cat": "ai",
