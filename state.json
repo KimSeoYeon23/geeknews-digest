@@ -1,62 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=38290": {
-   "id": "https://news.hada.io/topic?id=38290",
-   "title": "Zig, 개선된 부동소수점 파서와 포매터 도입",
-   "link": "https://news.hada.io/topic?id=38290",
-   "published": "2026-12-03T12:32:36+09:00",
-   "summary": [
-    "Zig의 std.fmt.float 에 새로운 부동소수점 변환 구현 fp 가 병합됨. 기존 API 호환을 목표로 하면서 f64뿐 아니라 다양한 부동소수점 타입을 지원함",
-    "구현자가 수행한 벤치마크에서 포매팅은 ryu 대비 약 2배 , 파싱은 eisel-lemire 대비 10~20% 빨랐으며, 포매팅 속도는 zmij의 Zig 구현과 대체로 비슷했음"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38289": {
-   "id": "https://news.hada.io/topic?id=38289",
-   "title": "Laravel, Rust와 Go 기반 풀스택 웹 프레임워크 공개",
-   "link": "https://news.hada.io/topic?id=38289",
-   "published": "2026-12-03T12:16:01+09:00",
-   "summary": [
-    "Laravel의 창시자 Taylor Otwell이 Laravel Rust(12/1)와 Laravel Go(12/2)의 첫 베타 버전을 공개",
-    "기존 PHP 버전의 개발 생산성과 설계 철학을 유지하면서 각 언어의 타입 시스템과 실행 모델을 활용하도록 재설계"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=209923": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209923",
-   "title": "[CISO 조찬세미나] 세일포인트 “인간과 AI 에이전트 보안, 하나의 통제체계로 관리해야”",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209923",
-   "published": "2026-12-03T12:48:31+09:00",
-   "summary": [
-    "인공지능(AI) 에이전트가 기업의 핵심 업무를 수행하는 시대가 도래하면서 보안의 중심축도 변화하고 있다. 사람뿐만 아니라 스스로 판단하고 데이터를 조회하며 업무를 수행하는 AI 에이전트의 접근 권한까지 통제해야 하는 시대가 된 것이다.천유 보이(CHERN-YUE BOEY) 세일포인트(SailPoint) 아태 지역 총괄 수석부사장은 12월 2일 서울 여의도 콘래드서울호텔에서 열린 데일리시큐 CISO 조찬세미나에서 ‘다가오는 AGI 시대, AI 에이전트와 인간의 공존을 지휘하다’를 주제로 강연했다.보이 수석부사장은 AI 에이전트가 기업"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 2,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=209922": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209922",
-   "title": "[CISO 조찬] 배승권 KISA 센터장 “AI는 24시간 내 취약점 무기화, 기업 조치는 43일...상시점검 체계 구축해야”",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209922",
-   "published": "2026-12-03T12:36:07+09:00",
-   "summary": [
-    "AI가 사이버 공격의 속도와 규모를 바꾸면서 기업의 취약점 관리체계가 한계에 놓였다. 공격자가 취약점을 무기화하는 데 걸리는 시간은 24시간 미만으로 줄었지만, 실제 악용된 취약점을 조치하는 중앙값은 43일이다.",
-    "CVE 등록 취약점은 2023년 2만 8,818건, 2024년 3만 9,962건, 2025년 4만 8,185건으로 늘었고 2026년 9월 말까지 7만 2,812건이 공개됐다. 2025년 악용이 확인된 884건 중 29%는 공개 당일 이전에 이미 공격에 쓰였다.",
-    "KEV 완전 조치율은 38%에서 26%로 떨어졌고 조치 기간 중앙값은 32일에서 43일로 늘었다. 앤트로픽 미토스, 허깅페이스 침해, 아르텍스 사례처럼 AI 에이전트의 권한 통제와 검증 역량이 중요해졌다.",
-    "KISA는 GPT-5.5-Cyber를 활용해 6월 2일부터 9월 25일까지 523건의 취약점을 찾았고, 전문가 검증과 동의 범위 내 점검 원칙을 지켰다. 기업은 AI 탐지 결과를 검증하고 상시 점검과 신속한 패치 체계를 갖춰야 한다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=38292": {
    "id": "https://news.hada.io/topic?id=38292",
    "title": "Laravel Go - Go용 풀스택 웹 프레임워크",
@@ -83,22 +26,6 @@
     "2026년 10월에는 프랑스의 수백 개 슈퍼마켓에서 허술하게 보호된 냉장 제어기를 조작해 냉각 온도를 바꾸고 지속적인 가열과 제상 주기를 강제해 식품 재고를 망가뜨린 사건이 있었다. 수도와 에너지 등 공공 인프라를 운영하는 기관은 노출된 PLC와 원격 접속 설정을 즉시 점검해야 한다."
    ],
    "source": "THN",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://openai.com/index/joint-statement-post-quantum-cryptography/": {
-   "id": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
-   "title": "주요 AI·클라우드 기업, 양자내성암호 전환 지지 공동성명 발표",
-   "link": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
-   "published": "2026-12-03T12:58:00+09:00",
-   "summary": [
-    "아마존, 앤트로픽, 애플, 클라우드플레어, 구글, 마이크로소프트, OpenAI, 오라클이 공동 성명을 내고 미국 정부의 양자내성암호(PQC) 전환 지침을 지지한다고 밝혔다. 2026년 12월 2일자 발표다.",
-    "성명은 조직들이 NIST의 PQC 표준 알고리즘으로 옮겨가고 가능한 한 빨리 전환 속도를 높이라는 지침을 강조한다. 참여 기업들은 인터넷 전반에서 조직과 정부가 이 전환을 시행하도록 지원하겠다고 밝혔다.",
-    "이 발표는 공개 웹 서비스를 운영하는 기업들이 함께 전환 일정을 맞추겠다는 신호로 볼 수 있다. 실무에서는 인증서와 TLS 구성, 서드파티 라이브러리의 PQC 지원 여부를 함께 점검할 필요가 있다.",
-    "다만 제공된 본문은 짧아 구체적인 알고리즘 적용 일정이나 기술 세부 사항은 확인되지 않는다."
-   ],
-   "source": "HN",
    "cat": "security",
    "score": 4,
    "sent": true
@@ -372,21 +299,6 @@
    "source": "Bleeping",
    "cat": "security",
    "score": 2,
-   "sent": true
-  },
-  "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/": {
-   "id": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
-   "title": "에이전트 하네스에도 eBPF가 필요하다",
-   "link": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
-   "published": "2026-12-03T12:55:54+09:00",
-   "summary": [
-    "코딩 에이전트로 시스템 전체를 합성하는 일은 저렴해졌지만, 샌드박싱, 권한, 도구 연동, 실행 루프로 이루어진 에이전트 하네스 자체는 감사와 유지보수가 어렵습니다. 이 글은 에이전트가 하네스 코드를 스스로 수정하는 구조에서 안전성을 어떻게 확보할지 다룹니다.",
-    "저자들은 Exo가 따른 exokernel 모델이 에이전트 하네스에는 맞지 않는다고 봅니다. 잘못된 정책은 에이전트뿐 아니라 운영자의 예산과 프로젝트 규칙을 해치기 때문입니다. 그래서 하네스가 메커니즘과 불변식을 소유하고, 에이전트는 제한된 언어로 타입이 있는 훅을 통해서만 정책을 작성하는 eBPF식 모델을 제안합니다.",
-    "제안 시스템 ext는 로드 전에 Z3 기반 SMT 검증기가 모든 유효한 훅 입력에 대해 규칙 준수를 증명합니다. Claude Code 소스를 수정하지 않고 적용되며, 550회 이상 실행에서 규칙 위반이 0건이었고 120만 토큰 장애 로그 QA에서 0.30달러 예산을 6회 모두 지켰습니다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 4,
    "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=209940": {
