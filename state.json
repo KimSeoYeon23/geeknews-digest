@@ -28,51 +28,6 @@
    "score": 0,
    "sent": false
   },
-  "https://news.hada.io/topic?id=38288": {
-   "id": "https://news.hada.io/topic?id=38288",
-   "title": "Amazon, 첫 오픈 웨이트 모델 Ergo 공개",
-   "link": "https://news.hada.io/topic?id=38288",
-   "published": "2026-12-03T11:46:37+09:00",
-   "summary": [
-    "Amazon이 자체 개발한 첫 오픈 웨이트 모델 Ergo를 공개했다. 매개변수가 1조 1,000억 개이며 장기 작업에 맞춰 설계되어 AI 에이전트 활용에 적합하다고 소개됐다.",
-    "기업 자체 인프라에서 실행하거나 SGLang, vLLM으로 서비스할 수 있다. AWS는 Amazon Bedrock과 Trainium3에서 초당 400개 이상의 출력 토큰을 생성하고, 터보 모드에서는 초당 2,200개에 도달한다고 밝혔다.",
-    "Amazon 자체 칩과 AI 시스템에 최적화되어 있어, 다른 환경에서의 초기 배포가 얼마나 수월할지는 아직 불분명하다. 에이전트 작업의 처리 시간과 작업당 비용을 줄이는 것이 목표로 제시됐다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 5,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38287": {
-   "id": "https://news.hada.io/topic?id=38287",
-   "title": "Amber Eye: 최상위 수준의 플레이에 다가가는 Slay the Spire 엔진",
-   "link": "https://news.hada.io/topic?id=38287",
-   "published": "2026-12-03T11:43:37+09:00",
-   "summary": [
-    "Amber Eye는 Slay the Spire의 Ironclad A20H를 플레이하는 엔진이다. 실제 게임 100판 평가에서 90승을 거두었고 최장 19연승을 기록했다.",
-    "게임 규칙에 대한 사전 지식이 거의 없는 신경망을 AlphaZero 방식으로 학습했으며, 데스크톱 한 대에서 약 한 달 동안 약 1,380만 판을 플레이했다. 평가 때는 시드와 RNG 상태를 모르는 조건에서 행동당 약 26만 2,000개 상태를 탐색했다.",
-    "후반에는 카드를 소진해 덱을 줄이고 카드를 반복 사용하는 루프 덱을 강하게 선호한다. 다만 전투 중 체력, 피해량, 포션을 낭비하는 실수가 잦아 높은 승률과 대조를 이룬다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38286": {
-   "id": "https://news.hada.io/topic?id=38286",
-   "title": "OpenSSH의 양자내성 암호화",
-   "link": "https://news.hada.io/topic?id=38286",
-   "published": "2026-12-03T11:40:37+09:00",
-   "summary": [
-    "OpenSSH는 양자 컴퓨터 공격에 안전하다고 여겨지는 키 합의 알고리듬을 지원하며, 모든 SSH 연결에서 이를 사용하도록 권장한다. 현재 양자 컴퓨터가 암호를 해독할 수준은 아니지만, 지금 수집한 트래픽을 나중에 해독하는 공격에 대비해야 한다.",
-    "양자내성 키 합의는 OpenSSH 9.0부터 기본으로 사용됐으며, 10.0에서는 mlkem768x25519-sha256이 새 기본값이 됐다.",
-    "OpenSSH 10.1은 양자내성이 없는 키 합의를 선택한 연결에 경고를 표시한다. 서버를 업그레이드하고 KexAlgorithms 설정을 확인하는 것이 권장된다."
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
   "https://www.dailysecu.com/news/articleView.html?idxno=209923": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209923",
    "title": "[CISO 조찬세미나] 세일포인트 “인간과 AI 에이전트 보안, 하나의 통제체계로 관리해야”",
@@ -5358,6 +5313,92 @@
    "published": "2026-12-06T10:06:24+09:00",
    "summary": [
     "심리검사 서비스 마인드게이즈(MindGaze)를 운영하는 주식회사 옴니커넥트가 해킹 공격을 받아 일부 이용자의 개인정보가 유출됐다. 회원 아이디와 비밀번호, 주문·결제 관련 정보뿐 아니라 검사 참여자의 성격검사 결과와 시선추적 검사 기록까지 유출된 것으로 확인됐다.옴니커넥트는 12월 4일 개인정보 유출 안내 및 사과문을 통해 지난 1일 오후부터 2일 오전 사이 외부 공격자가 회사 시스템에 불법적으로 접근해 보관 중이던 일부 개인정보가 유출됐다고 밝혔다.회사는 2일 오전 외부의 불법 접근 사실을 확인한 직후 서비스 운영을 중단했다.■"
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38443": {
+   "id": "https://news.hada.io/topic?id=38443",
+   "title": "OpenBridge, 산업용 UI를 위한 현대적 표준",
+   "link": "https://news.hada.io/topic?id=38443",
+   "published": "2026-12-06T11:31:28+09:00",
+   "summary": [
+    "OpenBridge 는 해양 및 산업 현장에서 안전하고 효율적이며 확장 가능한 인터페이스를 구축하기 위한 오픈소스 디자인 시스템이자 가이드라인임",
+    "디자이너용 디자인 툴킷 과 개발자용 코드 라이브러리, 산업용 HMI에 최적화한 아이콘을 함께 제공함"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 1,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38442": {
+   "id": "https://news.hada.io/topic?id=38442",
+   "title": "P-256은 아마도 안전하지 않을 것이다",
+   "link": "https://news.hada.io/topic?id=38442",
+   "published": "2026-12-06T10:33:31+09:00",
+   "summary": [
+    "P-256의 실제 보안 강도가 기대했던 128비트보다 크게 낮을 수 있다는 주장이 제기됐지만, 이를 뒷받침하는 공개 논문은 없고 근거는 암시와 간접 전언에 머물러 있다. 암호학적 '해독'은 실제 키 탈취와 같지 않아 공격 연산량이 줄어도 실행 가능성은 별개의 문제다.",
+    "OpenAI가 암호 해독 관련 연구를 자제하라는 지시를 받았다는 보도와 주요 기업의 공동 성명이 이어지면서, 양자컴퓨터뿐 아니라 AI를 활용한 고전적 공격에 대한 우려가 커졌다. 실제 공격 비용과 필요한 조건은 공개되지 않았다. 실무적으로는 P-256 의존 시스템의 암호 전환 계획을 점검할 필요가 있으며, Curve25519와 다른 ECC 기법까지 영향을 받는지는 아직 불분명하다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38441": {
+   "id": "https://news.hada.io/topic?id=38441",
+   "title": "기업을 위한 코딩 에이전트 보안 가이드",
+   "link": "https://news.hada.io/topic?id=38441",
+   "published": "2026-12-06T10:10:02+09:00",
+   "summary": [
+    "코딩 에이전트 보안은 모델의 위험 판단에만 맡기지 않고, 실행 전 검사, 격리 환경, 중앙 정책을 겹쳐 잘못된 행동의 가능성과 피해 범위를 함께 줄여야 한다는 점을 가이드가 강조한다. 프롬프트 인젝션에 속은 에이전트도 정상 권한으로 행동하기 때문에 방어의 전제는 모델이 항상 옳게 판단한다는 가정이 될 수 없다.",
+    "개발자 전체 권한 대신 작업별 최소 권한과 짧은 수명의 자격 증명을 쓰는 것이 핵심 방법으로 제시된다. 예시로 Claude Code의 판단 계층은 의심스러운 입력과 행동을 검사하고, 권한 규칙, 훅, 샌드박스, 외부 통신 허용 목록이 실행 가능한 행동의 경계를 제한하는 구조가 설명된다.",
+    "기본 설정을 배포하는 것과 개발자가 바꿀 수 없도록 잠그는 것은 다르다는 점도 짚는다. 기업은 클라우드 자격 증명과 네트워크 접근을 중앙에서 관리하고, 에이전트의 권한 설정을 정책으로 고정해야 실효성이 생긴다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory": {
+   "id": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+   "title": "The bitter lesson for agent memory",
+   "link": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+   "published": "2026-12-06T09:06:28+09:00",
+   "summary": [
+    "기존 에이전트 메모리 시스템은 세션 간 기억을 위해 정보를 인코딩하고 압축해 저장하지만, 이 과정에서 과제에 중요한 정보가 손실된다. 저자는 메모리를 미래의 불확실성을 줄이는 과거 정보로 정의하며 이 관점에서 설계를 논한다.",
+    "글은 Sutton의 '쓰라린 교훈'을 메모리에 적용해, 에이전트가 자신의 이벤트 로그에 대해 SQL 질의와 검색을 수행하게 하면 주요 메모리 벤치마크에서 특화된 메모리 시스템과 대등하거나 더 나은 성능을 보인다고 주장한다. 또한 이 방식은 모델 성능이 올라갈수록 함께 확장된다고 설명한다.",
+    "제안되는 설계는 변경 불가능한 이벤트 로그 위에 파생 뷰의 계층을 두고, 압축을 질의 시점까지 미루는 방식이다. Mem0처럼 입력 턴을 원자적 사실로 추출해 벡터 저장소에 넣는 방식과 대비되며, 실무적으로는 원본 로그 보존과 질의 기반 검색 설계가 중요하다는 시사점을 준다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://owlsintowels.org/": {
+   "id": "https://owlsintowels.org/",
+   "title": "Owls in Towels",
+   "link": "https://owlsintowels.org/",
+   "published": "2026-12-04T23:55:21+09:00",
+   "summary": [
+    "Article URL: https://owlsintowels.org/ Comments URL: https://news.ycombinator.com/item?id=50761662 Points: 144 # Comments: 15"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210001": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210001",
+   "title": "지엘아이넷, 공유기 해킹 조사 중 고객 장비에 원격 접속…시간대와 목적지 공개",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210001",
+   "published": "2026-12-06T11:03:52+09:00",
+   "summary": [
+    "네트워크 장비 제조사 지엘아이넷(GL.iNet)은 원격 관리 서비스 굿클라우드(GoodCloud)의 침해 사고를 조사하는 과정에서 고객 공유기에 원격 명령을 내릴 수 있는 연결을 직접 사용했다고 밝혔다. 공격자는 굿클라우드의 결함을 악용해 연결된 일부 공유기와 원격 KVM 장비에 무단 명령을 보냈고, 일부 장비에서는 악성코드도 발견됐다.",
+    "회사는 11월 20일 이상 활동을 탐지했고, 11월 23일 공유기 18개 모델에 보안 펌웨어를 배포해 공격 경로를 차단했다. 제조사가 조사 활동이라고 밝힌 연결은 11월 20일 19시 13분부터 21일 12시 57분까지(UTC) 공지된 목적지로 향한 것이다.",
+    "국내 운영사는 장비 로그의 시간과 목적지를 제조사 공지와 대조해 공격자의 활동과 제조사의 접속을 구분해야 한다. 굿클라우드 연결 이력이 있는 장비는 모델별 보안 펌웨어를 적용하고 복구 절차를 확인해야 하며, 확인되지 않은 외부 연결은 침해 여부를 따로 점검해야 한다."
    ],
    "source": "데일리시큐",
    "cat": "security",
