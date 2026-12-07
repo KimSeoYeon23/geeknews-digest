@@ -27,38 +27,6 @@
    "score": 0,
    "sent": false
   },
-  "https://news.hada.io/topic?id=38350": {
-   "id": "https://news.hada.io/topic?id=38350",
-   "title": "Qwen4-35B-A3B - 100만 토큰 컨텍스트를 지원하는 멀티모달 MoE 모델",
-   "link": "https://news.hada.io/topic?id=38350",
-   "published": "2026-12-04T12:40:01+09:00",
-   "summary": [
-    "Qwen4-35B-A3B는 Hugging Face Transformers 형식의 후학습 가중치와 설정 파일이 공개된 멀티모달 모델로, 비전 인코더를 갖춘 언어 모델이다. 언어 모델 파라미터 350억 개 중 30억 개만 활성화하는 MoE 구조로 추론 비용을 낮춘다.",
-    "선형 어텐션과 희소 어텐션을 결합해 긴 시퀀스의 추론 속도와 캐시 효율을 높였고, 기본 컨텍스트 길이는 1,048,576토큰(약 100만 토큰)이다. 추론 강도는 4단계를 지원하며 기본값은 high다.",
-    "개선 초점은 장기 에이전트 작업과 지식 업무 수행 능력이며, 프런트엔드 개발, 3D 모델링, 게임 개발처럼 시각적 결과물을 만드는 코딩 작업도 주요 개선 영역으로 제시됐다.",
-    "100만 토큰급 긴 문맥을 적은 활성 파라미터로 처리할 수 있어 자체 배포 환경에서 긴 문서 분석과 에이전트 워크플로 활용 가능성이 넓어진다. 본문이 잘려 있어 세부 벤치마크 수치는 확인되지 않는다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 5,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38349": {
-   "id": "https://news.hada.io/topic?id=38349",
-   "title": "AI로 제품을 만들기 위해 빅테크를 그만두다",
-   "link": "https://news.hada.io/topic?id=38349",
-   "published": "2026-12-04T12:37:01+09:00",
-   "summary": [
-    "소프트웨어 개발 경험이 거의 없던 경력 23년 이상의 제품 설계 엔지니어가 AI 코딩 도구로 DrawSolve를 직접 만들었다. 이 도구는 손그림이나 화이트보드 사진과 자연어 문제를 입력받아 공학 계산을 수행한다.",
-    "AI는 웹사이트, 로그인, 결제처럼 반복적인 구현 작업에는 강했지만, 새로운 핵심 로직에서는 불필요한 복잡성을 더하거나 필요한 정보의 존재 여부를 놓쳤다. 에이전트는 어려운 일을 쉽게 만들기보다 쉬운 일을 없애 어려운 판단만 남기는 방식으로 활용됐다.",
-    "1,000회가 넘는 세션에서 설계 결정을 일관되게 유지하려면 명확한 제약 조건을 정하고, 이를 기록하고 강제하는 체계가 필요했다.",
-    "에이전트 코딩의 생산성은 모델 성능보다 제약과 결정 기록을 관리하는 체계 설계에 달려 있음을 보여준다. 도메인 전문가가 직접 제품을 만든 사례로서 실무적 시사점이 크다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
   "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html": {
    "id": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
    "title": "해커, cPanel·WHM용 Acronis 백업 플러그인 공격에 악용",
@@ -4906,6 +4874,51 @@
     "LG CNS는 이상 징후를 인지한 직후 KISA 등 관계기관에 신고했고, 비상 대응체계를 가동해 침해 원인과 영향을 받은 시스템 범위를 조사하고 있다. 발표 시점까지 개인정보와 고객 정보 유출은 확인되지 않았다고 밝혔다.",
     "현재 LG CNS를 포함한 일부 계열사의 시스템은 복구되어 운영 중이다. 다만 접속 중단의 영향을 받은 계열사 명단과 전체 서비스 정상화 시점은 공개되지 않았다.",
     "클라우드PC는 여러 계열사가 공유하는 중앙 가상화 환경이라 한 곳의 침해가 다른 계열사 업무로 번질 수 있다. 공동 인프라의 접근통제와 로그 점검 상황을 확인할 필요가 있다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.math.ias.edu/~bhatt/resolutions/index.html": {
+   "id": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+   "title": "익명 Lean 증명으로 특이점 해소 정리 검증 공개",
+   "link": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+   "published": "2026-12-07T10:58:58+09:00",
+   "summary": [
+    "특이점 해소(resolution of singularities)는 대수기하에서 오래된 난제로, 다양체의 특이점을 매끄러운 다양체로 바꾸는 정리다. 이 정리의 증명은 복잡하여 검증이 어려운 것으로 알려져 있다.",
+    "원문은 Hacker News에 올라온 링크로, 정리의 증명을 Lean 정리증명기로 형식화한 익명 증명을 공개한 페이지다. 페이지는 IAS의 bhatt 연구 페이지 하위에 있으며 제출 시점 기준 146포인트와 댓글 47개를 기록했다.",
+    "본문에는 증명의 세부 단계나 적용 범위, 사용된 Lean 버전에 대한 정보가 포함되어 있지 않아 확인된 내용은 제한적이다. 독자는 원 페이지에서 증명 구조와 검증 상태를 직접 확인할 필요가 있다.",
+    "형식 검증된 증명이 공개되면 수학 연구에서 자동 검증의 활용 가능성을 보여주는 사례가 된다. 다만 본문 정보가 부족하여 실제 검증 완료 범위는 원문으로 확인해야 한다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://maddo.xxx/thoughts/arr-stands-for-fraud.html": {
+   "id": "https://maddo.xxx/thoughts/arr-stands-for-fraud.html",
+   "title": "\"ARR\" Stands for \"Fraud\"",
+   "link": "https://maddo.xxx/thoughts/arr-stands-for-fraud.html",
+   "published": "2026-12-07T08:45:32+09:00",
+   "summary": [
+    "Article URL: https://maddo.xxx/thoughts/arr-stands-for-fraud.html Comments URL: https://news.ycombinator.com/item?id=50789142 Points: 103 # Comments: 49"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210019": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210019",
+   "title": "LG그룹 해킹 비상…LG엔솔 생산 중단, LG CNS·LG전자·LG디스플레이까지 침해사고 긴급 대응",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210019",
+   "published": "2026-12-07T12:20:02+09:00",
+   "summary": [
+    "LG에너지솔루션이 외부 사이버 공격을 확인한 뒤 국내외 전체 생산시설의 가동을 중단했다. 2026년 12월 6일 새벽 네트워크 시스템을 차단했고 충북 오창 1·2공장을 포함한 생산 라인이 멈췄다. 랜섬웨어 공격 가능성이 제기되었으나 공격 유형, 최초 침투 경로, 데이터 암호화 및 외부 반출 여부는 확인되지 않았다.",
+    "같은 날 LG CNS는 일부 LG 계열사의 클라우드PC(VDI) 환경에서 사이버 침해 의심 정황을 발견했고 해당 시스템을 차단한 뒤 KISA 등 관계기관에 신고했다. LG전자는 클라우드PC 접속을 중단하고 개별 PC 업무 환경으로 전환했으며, LG디스플레이는 비정상 외부 접속 시도를 확인해 외부 접속을 차단했다. 침해 의심 계열사 명단과 피해 범위는 공개되지 않았다.",
+    "LG에너지솔루션은 11월 27일에도 임직원 이름, 소속 부서, 회사 이메일, 내선번호 등 개인정보가 외부 비인가 접근으로 유출된 사고를 겪었다. 9일 만에 생산 중단으로 이어진 공격이어서 두 사고의 연관성 조사가 필요하다. 해당 정보는 표적형 피싱이나 계정 탈취에 악용될 수 있다.",
+    "그룹 공통 인프라인 클라우드PC, 인증체계, 관리자 계정 등이 공격 경로였는지 확인해야 한다. 배터리 배합 정보와 차세대 배터리 연구개발 자료 같은 산업기술 유출 여부도 점검 대상이며, 생산 중단이 길어지면 완성차와 협력사 공급망에 영향을 줄 수 있다. 다만 LG 계열사 침해가 동일 공격자의 소행이라는 증거는 아직 공개되지 않았다."
    ],
    "source": "데일리시큐",
    "cat": "security",
