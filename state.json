@@ -1,86 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=38372": {
-   "id": "https://news.hada.io/topic?id=38372",
-   "title": "Personal Finance in Claude - 은행과 카드 계좌를 연결해 개인 재무를 묻는 기능",
-   "link": "https://news.hada.io/topic?id=38372",
-   "published": "2026-12-04T23:38:35+09:00",
-   "summary": [
-    "Personal Finance 는 연결한 은행과 카드 계좌의 잔액 및 거래 내역을 바탕으로, 일상적인 질문에 답하고 낯선 금융 용어를 설명하는 Claude 기능임",
-    "미국의 Pro, Max, Ultra 요금제에서 이번 주부터 베타를 순차적으로 제공함"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38371": {
-   "id": "https://news.hada.io/topic?id=38371",
-   "title": "창피함을 피하는 대가가 커지고 있다",
-   "link": "https://news.hada.io/topic?id=38371",
-   "published": "2026-12-04T23:35:34+09:00",
-   "summary": [
-    "지적 노동은 높은 소득뿐 아니라 영업, 거절, 공개적인 실패에서 벗어나는 수단이었지만, AI로 인한 실직 위험 앞에서 이 선택의 대가를 다시 따져봐야 함",
-    "AI가 지적 노동의 가치를 낮추든 이를 활용하는 소수의 가치를 높이든, 화면 뒤에서 조용히 일하는 경력 은 더 이상 예전만큼 안전하지 않음"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38370": {
-   "id": "https://news.hada.io/topic?id=38370",
-   "title": "Show GN: Deskmap - 모든 모니터·데스크탑·전체 화면 앱을 지도 한 장으로 보여 주는 맥 앱",
-   "link": "https://news.hada.io/topic?id=38370",
-   "published": "2026-12-04T23:30:06+09:00",
-   "summary": [
-    "창을 끌어 다른 모니터로. 가장자리에 놓으면 반 화면, 위쪽에 놓으면 최대화",
-    "전체 화면 앱을 다른 모니터로 끌면 전체 화면 그대로 옮겨짐"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/": {
-   "id": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
-   "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
-   "link": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
-   "published": "2026-12-05T00:00:10+09:00",
-   "summary": [
-    "AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the importance of monitoring AI agent actions before they execute. [...]"
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/": {
-   "id": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
-   "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
-   "published": "2026-12-04T23:15:23+09:00",
-   "summary": [
-    "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]"
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j": {
-   "id": "https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j",
-   "title": "Richest 0.01% of Americans now hold their largest share of wealth in US history",
-   "link": "https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j",
-   "published": "2026-12-04T23:37:23+09:00",
-   "summary": [
-    "Article URL: https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j Comments URL: https://news.ycombinator.com/item?id=50761388 Points: 121 # Comments: 50"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model": {
    "id": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
    "title": "Ash: a leading Physical AI model built for the edge",
@@ -99,64 +18,6 @@
    "published": "2026-12-05T00:32:50+09:00",
    "summary": [
     "알뜰폰 서비스 '프리티(freeT)'를 운영하는 프리텔레콤이 해킹 공격을 받아 고객 5만7731명의 개인정보가 유출된 것으로 확인됐다. 홈페이지 회원정보뿐 아니라 요금 납부정보와 셀프개통 주문정보까지 외부로 반출됐다.프리텔레콤은 공식 홈페이지를 통해 개인정보 유출 사실을 공개하고 사고 경위와 피해 규모, 대응 조치 등을 안내했다.◆ 업무시스템 통해 데이터베이스 침입…고객정보 14개 항목 유출회사 측에 따르면 지난 11월 30일 외부 공격자가 프리텔레콤의 업무시스템을 통해 데이터베이스에 비인가 접근해 개인정보를 조회·반출했다. 회사는"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=209970": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209970",
-   "title": "해킹으로 운영자금 탈취당한 이나인페이...추가 조사서 258명 개인정보 유출 확인",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209970",
-   "published": "2026-12-04T23:50:18+09:00",
-   "summary": [
-    "해외송금 서비스 기업 이나인페이(E9Pay·대표 전혁구)가 해킹으로 회사 운영자금을 탈취당한 데다 고객 개인정보까지 유출된 것으로 확인됐다. 당초 회사는 고객 개인정보가 외부로 유출된 정황이 없다고 밝혔으나 추가 조사에서 고객 258명의 개인정보 407건이 유출된 사실을 확인했다.이나인페이는 12월 4일 공식 홈페이지에 개인정보 유출 관련 추가 안내문을 게시하고 유출 규모와 항목, 사고 발생 시점 등을 공개했다.◆ 운영자금 무단 이체에 개인정보 유출까지 확인이나인페이는 지난 11월 28일 첫 번째 보안사고 안내문을 통해 무단 이체된"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=209969": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209969",
-   "title": "[단독] 절세로봇 서버 11개월간 해킹 정황…주민등록번호·홈택스 비밀번호 유출 가능성",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209969",
-   "published": "2026-12-04T23:39:00+09:00",
-   "summary": [
-    "세무관리 서비스 기업 절세로봇(대표 이선영)의 운영 서버가 외부 공격자의 침입 이후 약 11개월간 비인가 접근이 가능한 상태에 놓여 있었던 것으로 확인됐다. 주민등록번호와 사업용 카드번호, 계좌번호는 물론 통신사 계정과 홈택스 비밀번호까지 유출됐을 가능성이 제기됐다.절세로봇은 12월 4일 개인정보 유출 가능성에 대한 안내 및 사과문을 게시하고 회원들에게 이메일과 문자로 관련 내용을 개별 통지했다.◆ 지난해 12월 서버 침입…11개월간 공격자 접근 가능 상태회사 측에 따르면 외부 공격자는 2025년 12월경 운영 서버의 소프트웨어 취"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=209968": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209968",
-   "title": "그레이트북스 개인정보 유출…회원 아이디·암호화된 비밀번호까지",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209968",
-   "published": "2026-12-04T23:18:29+09:00",
-   "summary": [
-    "영유아·어린이 전문 출판기업 그레이트북스에서 회원 개인정보가 유출되는 사고가 발생했다. 이름, 연락처, 주소뿐 아니라 로그인 아이디와 암호화된 비밀번호까지 유출된 것으로 확인돼 계정 도용 위험이 우려된다.",
-    "회사는 3일 유출 사실을 확인했고 12월 4일 공식 홈페이지에 안내문과 사과문을 게시했다. 유출 항목은 회원번호, 이름, 전화번호, 주소, 이메일, 동의정보, 로그인 아이디, 암호화된 비밀번호 등 8개이며, 정확한 유출 시점과 경위는 조사 중이다.",
-    "전체 피해 인원과 비밀번호 암호화 방식은 공개되지 않았다. 회사는 외부 접근 차단, 보안 취약점 보완, 관계기관 신고 조치를 취했고 추가 확인 사항은 공지와 개별 안내로 알리겠다고 밝혔다.",
-    "이용자는 그레이트북스 비밀번호를 즉시 변경하고 같은 비밀번호를 쓰는 다른 사이트 계정도 바꿔야 한다. 회사나 금융기관을 사칭한 전화, 문자, 이메일에도 주의가 필요하며, 자녀 관련 정보와 도서 구매 내역까지 유출됐는지 추가 확인이 필요하다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=209967": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209967",
-   "title": "[단독] 자동이체 서비스 효성에프엠에스 해킹…개인정보·계좌번호·신용카드 번호 일부 유출",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209967",
-   "published": "2026-12-04T23:11:38+09:00",
-   "summary": [
-    "자동이체 및 전자결제 서비스 기업 효성에프엠에스(효성FMS)가 해킹을 당해 개인정보와 금융정보 일부가 유출됐다. 외부 연동 프로그램의 접근 정보가 노출되면서 내부 시스템에 비정상 접근이 발생했다.",
-    "지난 11월 28일 오전 11시 9분경 연동 프로그램의 접근 관련 정보가 외부에 노출됐고, 이를 통해 회사 시스템에 침입이 이뤄졌다. 유출 항목은 성명, 휴대전화 또는 전화번호, 일부 이메일과 주소, 일부 숫자가 마스킹된 은행 계좌번호와 신용카드 번호다.",
-    "회사는 사고 발생 6일 뒤인 12월 4일 홈페이지에 사실을 공개했으나 피해 인원, 고객사 규모, 침해 경로, 유출 확인 시점은 밝히지 않았다. 접근 경로 차단, 접근 정보 변경, 관계기관 신고 등을 진행했다고 밝혔다.",
-    "자동이체와 수납관리 서비스 특성상 다수 고객사의 납부자 정보가 얽혀 있어 고객사별 피해 범위 확인이 핵심 과제다. 가려진 계좌·카드번호도 이름, 연락처와 결합되면 보이스피싱이나 스미싱에 악용될 수 있어 이용자의 주의가 필요하다. 회사는 현재까지 2차 피해 사례는 접수되지 않았다고 밝혔다."
    ],
    "source": "데일리시큐",
    "cat": "security",
@@ -2457,19 +2318,6 @@
    "cat": "ai",
    "score": 3,
    "sent": true
-  },
-  "https://owlsintowels.org/": {
-   "id": "https://owlsintowels.org/",
-   "title": "Owls in Towels",
-   "link": "https://owlsintowels.org/",
-   "published": "2026-12-04T23:55:21+09:00",
-   "summary": [
-    "Article URL: https://owlsintowels.org/ Comments URL: https://news.ycombinator.com/item?id=50761662 Points: 144 # Comments: 15"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210001": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210001",
@@ -5056,6 +4904,179 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 4,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/": {
+   "id": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
+   "title": "GTA VI 출시를 미끼로 한 사이버범죄: 가짜 클라우드 게임과 카드 탈취 실태",
+   "link": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
+   "published": "2026-12-08T00:00:10+09:00",
+   "summary": [
+    "GTA VI 출시(11월 19일) 직후 Flare가 10분 검색으로 관련 악성·의심 도메인 36개를 찾았으며, 가짜 클라우드 게임, 암호화폐 프리세일 사기, 가짜 설치파일, 자격증명 피싱 등 유형이 다양했다.",
+    "goyexa[.]com은 등록 12일 된 가짜 클라우드 게임 사이트로, 가짜 Android APK가 카드번호·만료일·CVC를 결제 처리 없이 백엔드로 전송하는 카드 정보 탈취 앱임이 역분석으로 확인됐다. giocagta[.]cloud는 사전 녹화 영상 4개를 라이브처럼 보여주는 가짜 서비스였다.",
+    "악성 설치파일 하나로 업무용 비밀번호와 Microsoft 365 세션 쿠키가 탈취되어 MFA를 우회할 수 있어, 직원의 게이밍 PC 감염이 곧 기업 침해로 이어질 수 있다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/": {
+   "id": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
+   "title": "DoorDash 해킹으로 2억 7,390만 개 이메일 주소 유출 주장",
+   "link": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
+   "published": "2026-12-07T23:51:42+09:00",
+   "summary": [
+    "DoorDash는 12월 3일 AI 도구를 쓴 공격자가 취약점을 악용해 무단 접근했다고 공개했으며, 이름·이메일·전화번호·배송지 정보가 유출됐지만 비밀번호·카드정보·계좌정보·운전면허 번호는 빠졌다고 밝혔다.",
+    "신생 랜섬웨어 그룹 The Cabal이 12월 4일 690만 행 샘플을 공개하며 3억 건 이상을 주장했다. HIBP는 데이터가 실제 DoorDash 유출에서 온 것으로 검증했고, 고유 이메일 2억 7,390만 개 중 56%는 기존 유출에 있던 주소이며 약 1억 2,050만 개가 새로 노출됐다.",
+    "DoorDash는 고객 5,600만 명 규모로 알려졌지만 피해 인원은 공개하지 않았고, 사용자 통지도 파트너에게만 확인된다. 유출 이메일을 이용한 피싱과 사칭 공격에 대비할 필요가 있다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/tesla-spacex-call-off-merger-talks-ZLBQIjMhclrcAMynQJPV": {
+   "id": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/tesla-spacex-call-off-merger-talks-ZLBQIjMhclrcAMynQJPV",
+   "title": "Tesla, SpaceX Call Off Merger Talks",
+   "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/tesla-spacex-call-off-merger-talks-ZLBQIjMhclrcAMynQJPV",
+   "published": "2026-12-07T21:18:03+09:00",
+   "summary": [
+    "Article URL: https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/tesla-spacex-call-off-merger-talks-ZLBQIjMhclrcAMynQJPV Comments URL: https://news.ycombinator.com/item?id=50794338 Points: 112 # Comments: 67"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210050": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210050",
+   "title": "NHN클라우드 해킹에 악용된 GPU 드라이버 취약점…KISA, 엔비디아 취약점 3건 보안 업데이트 권고",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210050",
+   "published": "2026-12-07T23:44:49+09:00",
+   "summary": [
+    "NHN클라우드 광주 리전에서 엔비디아 GPU 드라이버 취약점을 악용한 침해가 발생했다. 최초 침입 시도는 11월 29일이고 12월 5일 인지됐으며, 컨테이너 환경이 침해되고 일부 고객 가상서버의 외부 통신 흔적이 확인됐다.",
+    "KISA는 12월 7일 CVE-2026-47561, CVE-2026-47511(Out-of-Bounds Write), CVE-2026-47500(Use-After-Free) 3건의 보안 업데이트를 권고했다. 모두 CVSS 7.8 고위험이며 코드 실행, 권한 상승, 정보유출이 가능하다.",
+    "영향 제품은 GeForce, RTX, Quadro, Tesla, vGPU 등이며 리눅스 드라이버는 580.178.04, 595.91.07, 610.57.04, 615.71.09 이상으로 올려야 한다. 다만 실제 사고에 쓰인 CVE는 공개되지 않아 권고 취약점과의 연관성은 추가 확인이 필요하다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210049": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210049",
+   "title": "개인정보위, 내년 2월부터 개인정보 본인전송요구권 전 산업 분야로 확대",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210049",
+   "published": "2026-12-07T23:39:05+09:00",
+   "summary": [
+    "개인정보보호위원회는 2027년 2월 20일부터 본인전송요구권을 보건의료·통신·에너지 분야에서 민간 전 분야로 확대한다고 12월 7일 발표했다.",
+    "평균 매출액 1,800억 원을 초과하면서 100만 명 이상의 개인정보를 처리하거나 5만 명 이상의 민감정보·고유식별정보를 처리하는 개인정보처리자가 의무 대상이다. 스크래핑 방식의 서비스 사업자는 정보전송자와 전송 목적, 항목, 방법을 사전에 협의해야 한다.",
+    "12월 10일 서울 세텍에서 설명회가 열리고 12월 11~31일에는 수요조사가 진행된다. 명의도용에 의한 부정 전송, 인증정보 탈취, 대량 수집에 대비해 본인확인 강화, 전송 구간 암호화, 이상 요청 탐지 체계를 갖춰야 한다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210048": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210048",
+   "title": "DHL코리아, 두 차례 해킹 피해…임직원 최소 1,031명 개인정보 유출",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210048",
+   "published": "2026-12-07T23:29:43+09:00",
+   "summary": [
+    "DHL코리아는 임직원 만족도 조사 외부 위탁업체(8월 29일~10월 8일)와 교육관리 시스템 CIS 포털(11월 6일, 9~10일) 두 차례 침해 사고를 겪었다.",
+    "두 번째 사고로 임직원 1,031명의 성명, 사번, 사용자 ID, 업무용 이메일, 직급, 소속 및 근무지 정보가 유출됐으며, 회사는 11월 7일과 25일 개인정보보호위원회에 신고했다.",
+    "조직 구조와 업무 이메일 정보는 스피어피싱, 기업 이메일 침해(BEC), 사내 관계자 사칭 공격에 악용될 수 있다. 외부 위탁업체와 업무지원 시스템에 대한 체계적인 보안 관리가 필요하다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210047": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210047",
+   "title": "레고랜드 코리아, 추가 해킹 피해 확인…입장권 바코드 노출에 무단 사용 우려",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210047",
+   "published": "2026-12-07T23:02:11+09:00",
+   "summary": [
+    "레고랜드 코리아는 11월 예약 시스템 운영사 액세소(Accesso)의 침해로 연간이용권 고객의 성명, 암호화된 생년월일, 주소, 이메일, 전화번호, 바코드 번호 6개 항목이 노출됐다고 11월 16일 공지했다.",
+    "12월 3일 운영사로부터 11월 22일 추가 비인가 접근이 있었다는 통보를 받았다. 이번에는 성명, 주소 관련 정보, 입장권 바코드 번호가 노출됐고 이메일과 전화번호는 일부 가려진 상태로 조회됐으며, 결제정보 노출 증거는 아직 발견되지 않았다.",
+    "바코드가 제3자에게 무단 사용될 우려가 있다. 기존 취약점 차단 이후에도 추가 침해가 발생해 보안조치의 실효성 점검이 필요하며, 실제 피해 고객 수와 공격 경로는 공개되지 않았다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://yozm.wishket.com/magazine/detail/4076": {
+   "id": "https://yozm.wishket.com/magazine/detail/4076",
+   "title": "초보 AX 담당자가 AI보다 먼저 봐야 할 것",
+   "link": "https://yozm.wishket.com/magazine/detail/4076",
+   "published": "2026-12-08T00:02:57.773466+09:00",
+   "summary": [
+    "ERP 등 전사 시스템이 아니라 엑셀로 돌아간다 : 일이 기록되는 시스템이 업무와 맞지 않습니다.",
+    "손으로 옮겨 입력한다 : 흩어진 데이터와 제각각인 기준을 사람이 손으로 맞추고 있습니다."
+   ],
+   "source": "요즘IT",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://yozm.wishket.com/magazine/detail/4074": {
+   "id": "https://yozm.wishket.com/magazine/detail/4074",
+   "title": "AI 덕분에 독자들이 너무 부지런해지자, 도널드 커누스가 내린 결정",
+   "link": "https://yozm.wishket.com/magazine/detail/4074",
+   "published": "2026-12-08T00:02:57.773466+09:00",
+   "summary": [
+    "AI 코딩 에이전트에 버그를 설명할 때 스크린샷과 글 작성이 번거로운 문제를 겨냥해, Clipy는 화면을 말로 설명하며 녹화하면 공유 링크와 AI용 기록 파일(AREC)을 만든다. 11월 22일 오픈소스로 공개되어 열흘 남짓 만에 스타 약 1,900개를 받았다.",
+    "로컬 버전은 무료이고 공유 호스팅은 7일 무료 후 Pro가 월 9달러 또는 연 72달러다(12월 3일 기준). 호스팅으로 녹화하면 영상이 Clipy 서버에 올라가므로 회사 화면 녹화 전 사내 보안 기준 확인이 필요하다.",
+    "도널드 커누스는 AI로 오류 제보가 쏟아지자 11월 25일 이후 제보를 확인하지 않겠다는 모라토리엄을 공지했다. 최근 제보 대부분이 중복이었고, 12월 3일 현재 제보를 받는 책은 없으며, 공개 이슈 트래커나 AI 중복 필터링 제안이 나왔다."
+   ],
+   "source": "요즘IT",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://yozm.wishket.com/magazine/detail/4072": {
+   "id": "https://yozm.wishket.com/magazine/detail/4072",
+   "title": "앤트로픽·AWS·OpenAI는 FDE에게 무엇을 가르치나",
+   "link": "https://yozm.wishket.com/magazine/detail/4072",
+   "published": "2026-12-08T00:02:57.773466+09:00",
+   "summary": [
+    "AWS는 10억 달러 규모의 FDE 조직을 출범했고, OpenAI는 파트너 지원에 1억 5천만 달러를 투입해 인증 컨설턴트 30만 명 양성을 목표로 했다. 앤트로픽은 1억 달러를 들여 2027년 말까지 FDE 1만 명을 기르겠다고 발표했으며, 교육 대상은 주로 컨설팅·IT 서비스 파트너사 인력이다.",
+    "앤트로픽 Claude FDE 학습 경로는 강의 11개, 약 9.5시간 분량이며 고객 사용 사례의 파일럿 계획 작성을 목표로 한다. 레지던시 과정은 12주 실배포와 실기 평가를 거쳐 2027년 초 배지를 주며, 앤트로픽은 기술 배포가 더 쉬운 부분이라고 강조했다.",
+    "AWS는 FDE 역량을 Ground(데이터와 업무 맥락), Orchestrate(에이전트와 장애 복구), Prove(평가·보안·사람의 통제) 세 경로로 나누고 실습 검증으로 자격을 준다. 도구 사용법보다 고객 현장에서 프로젝트를 설계하고 증명하는 능력이 핵심 요구 역량이다."
+   ],
+   "source": "요즘IT",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://yozm.wishket.com/magazine/detail/4071": {
+   "id": "https://yozm.wishket.com/magazine/detail/4071",
+   "title": "AI 광고를 만들면서 직접 체험한 것들",
+   "link": "https://yozm.wishket.com/magazine/detail/4071",
+   "published": "2026-12-08T00:02:57.773466+09:00",
+   "summary": [
+    "제약이 결과물의 형태를 결정한다 <출처: 작가 ChatGPT로 생성> 브랜드 IP 영상을 하나 만들었습니다. 27초짜리입니다. 기획부터 캐릭터 설계, 영상 생성, 편집, 저작권 등록 신청까지 혼자 했습니다. 이 글은 그 과정에서 부딪힌 제약들과, 그 제약이 어떻게 결과물의 형태를 결정했는지에 대한 기록입니다. 왜 영상이었나 옵티스랩에는 네 개의 자회사가 있습니다. 법률, 탈모, 피부, 성형. 각각 다른 도메인이고 다른 검색어를 다룹니다. 문제는 본사까지 다섯 사이트가 겉으로는 로고 색만 다른 똑같은 사이트처럼 보인다는 것이었습니다. 다섯을 하나의 이야기로 묶을 방법이 필요했고, 블랙 코미디 광고가 그 답이 될 수 있다고 봤습니다. 콘티는 이렇게 잡았습니다. 안개 낀 늪지대에서 5인방이 정체불명의 무리와 싸…"
+   ],
+   "source": "요즘IT",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://yozm.wishket.com/magazine/detail/4070": {
+   "id": "https://yozm.wishket.com/magazine/detail/4070",
+   "title": "세컨드브레인 5개월 운용기: 잘 쌓일수록 방향을 잃다",
+   "link": "https://yozm.wishket.com/magazine/detail/4070",
+   "published": "2026-12-08T00:02:57.773466+09:00",
+   "summary": [
+    "<출처: ChatGPT> 2026년 8월 3일, 클로드 코드 (Claude Code) 로 굴리던 세컨드브레인의 기록을 한꺼번에 들여다봤습니다. 7월 한 달 동안 링크드인 (LinkedIn) 과 스레드 (Threads) 에 올린 글은 43편이었는데, 같은 기간 실제로 팔리고 있던 강의 두 개는 제자리였습니다. 7월 15일에 저는 할 일 목록에 강의 판매 메일 발송을 ‘지금 유일하게 할 일’이라고 썼어요. 7월 11일 첫 발송에서는 판매 흐름에 들어온 사람이 몇 명뿐이라 결제가 없다는 것만으로는 아무것도 알 수 없었어요. 받을 사람을 늘려 다시 보내는 게 다음 차례였거든요. 메일을 받겠다고 동의한 사람들의 명단도, 보낼 메일도 이미 준비돼 있었어요. 그런데 저는 그 메일을 19일 동안 보내지 않았습니다. 그사…"
+   ],
+   "source": "요즘IT",
+   "cat": "ai",
+   "score": 2,
    "sent": false
   }
  },
