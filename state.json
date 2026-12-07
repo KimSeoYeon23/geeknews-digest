@@ -1,191 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=38364": {
-   "id": "https://news.hada.io/topic?id=38364",
-   "title": "OpenAI, 약 26조원 규모 자금 조달에 난항: “거품에서 바람이 빠졌다”",
-   "link": "https://news.hada.io/topic?id=38364",
-   "published": "2026-12-04T18:38:16+09:00",
-   "summary": [
-    "OpenAI가 투자 유치 목표를 낮추고도 200억 달러 규모 펀딩 라운드를 마무리하지 못해 어려움을 겪고 있다는 소식이다. Financial Times 보도에 따르면 투자자들은 불투명한 재무 정보와 빠른 현금 소진을 우려하고 있다.",
-    "OpenAI의 지난 분기 영업손실은 135억 달러에 달하며, 경쟁사 Anthropic은 기업공개 후 기록적인 810억 달러를 조달해 OpenAI에 압박을 더하고 있다. OpenAI는 소비자 중심 전략으로 비용 효율성이 떨어졌고, 현재 기업 대상 매출이 전체의 과반을 차지한다.",
-    "AI 업계 전반의 지출 우려와 침체가 겹치면서 대형 AI 기업의 자금 조달 환경이 불확실해졌다. 투자 시장에서는 AI 기업의 재무 투명성과 수익성 검증이 더 중요한 평가 기준이 될 것으로 보인다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38363": {
-   "id": "https://news.hada.io/topic?id=38363",
-   "title": "Chrome에서 HTTPS 연결을 안전하게 유지하기",
-   "link": "https://news.hada.io/topic?id=38363",
-   "published": "2026-12-04T18:35:16+09:00",
-   "summary": [
-    "Chrome은 2027년 3월 15일부터 ECDSA P-256 키를 사용하는 인증기관(CA)에 대한 신뢰를 중단할 계획이다. 이 CA의 인증서 체인을 쓰는 웹사이트는 기한 전에 인증서를 교체해야 한다.",
-    "기한 이후에도 해당 TLS 인증서를 사용하면 Chrome에서 전체 페이지 경고 화면이 표시되어 접속이 크게 제한된다. 운영자는 인증서 체인 전체의 CA 키를 점검하고 CA나 호스팅 제공업체와 협력해 대체 인증서를 설치해야 한다.",
-    "Chrome은 서버 자체 키도 ECDSA P-256에서 전환하도록 권고하며, 이는 새로운 공격으로부터 트래픽을 보호하기 위한 조치다. 운영자는 인증서 관리 현황을 미리 점검해 서비스 중단을 막아야 한다."
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38362": {
-   "id": "https://news.hada.io/topic?id=38362",
-   "title": "Show GN: 고냐 스톱이냐 - 화투 짝을 맞추면 패가 일어나 도깨비를 막는 고스톱 디펜스 게임",
-   "link": "https://news.hada.io/topic?id=38362",
-   "published": "2026-12-04T17:22:43+09:00",
-   "summary": [
-    "고스톱처럼 손패와 바닥패 짝을 맞추면, 먹은 패가 길 위에 일어나 몰려오는 도깨비를 막습니다.",
-    "족보가 눈에 보이는 효과로 나옵니다. 고도리를 하면 새 세 마리가 날아와 싸우고, 광 다섯 장은 각각 주인공 인물로 합류합니다."
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/": {
-   "id": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
-   "title": "메타, 페이스북·인스타그램 사기 광고 방치로 EU 대규모 과징금 위기",
-   "link": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
-   "published": "2026-12-04T18:44:22+09:00",
-   "summary": [
-    "유럽연합 집행위원회는 메타가 페이스북과 인스타그램에서 수백만 건, 수십억 노출에 달하는 사기 광고로부터 이용자를 보호하지 못했다며 전 세계 연간 매출의 최대 6%에 달하는 과징금을 부과할 수 있다고 경고했다. 이는 디지털서비스법(DSA)에 따른 예비 판정이다.",
-    "집행위원회는 메타가 사기 광고를 식별한 뒤에도 차단하지 않았고, 대량으로 광고를 게재하는 자동화 계정을 탐지해 비활성화하지 않았으며, 신고 도구도 부족했다고 지적했다. AI로 생성되거나 조작된 공인 이미지를 이용한 투자 사기 광고도 충분히 평가하지 않았다.",
-    "메타는 2025년에 1억 5900만 건 이상의 사기 광고를 삭제했고 그중 92%는 신고 전에 제거했다며 판정에 반박했다. 다만 로이터의 2025년 11월 보도에 따르면 메타는 2024년 매출의 10%가 사기 및 금지 상품 광고에서 나올 것으로 예측한 것으로 알려져 있어, 규제 압박이 이어질 가능성이 크다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/": {
-   "id": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
-   "title": "우울웍스, 호주 1400만 명 개인정보 유출 공개",
-   "link": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
-   "published": "2026-12-04T17:38:40+09:00",
-   "summary": [
-    "호주 최대 슈퍼마켓 체인 Woolworths Group은 공격자가 고객 데이터베이스에 접근해 호주인 최대 1400만 명의 개인정보가 유출됐다고 발표했다. 유출 항목에는 이름, 생년월일, 주소, 이메일, 전화번호, Everyday Rewards 카드 번호가 포함된다.",
-    "회사는 신용카드 정보, 은행 계좌, 비밀번호는 영향을 받지 않았으며 뉴질랜드 고객은 피해가 없다고 설명했다. 해당 시스템은 격리돼 오프라인 상태이고, 웹사이트와 Everyday Rewards 앱 접근도 임시로 제한됐다.",
-    "회사는 호주 사이버보안센터와 정보커미셔너 사무소에 신고했으며, 침해 발견 시점과 랜섬 요구 여부는 공개하지 않았다. 최근 호주 2위 유통업체 Coles의 보안 사고와 연관성이 있는지는 확인되지 않았으므로, 이용자는 비정상적인 메시지와 링크를 주의해야 한다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=209966": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209966",
-   "title": "캐시워크 관리자 계정 해킹…회원 17명 개인정보 유출, 인증 토큰까지 노출",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209966",
-   "published": "2026-12-04T18:07:28+09:00",
-   "summary": [
-    "건강관리 앱 캐시워크를 운영하는 넛지헬스케어가 관리자 계정에 대한 무차별 로그인 공격을 받아 회원 17명의 개인정보가 유출됐다. 공격자는 11월 1일 관리자 페이지에 접속해 회원 정보를 조회했으며, 회사는 29일 뒤인 11월 30일에야 침해 사실을 확인했다.",
-    "유출 항목에는 아이디, 회원코드, 성별, 생년월일, 키·몸무게 등 신체정보가 포함되며, 피해 회원 17명 중 16명의 인증 토큰과 14명의 푸시 토큰이 노출됐다. 인증 토큰이 악용되면 계정 도용이 가능하므로 회사는 해당 토큰을 무효화하고 관리자 접근을 차단했다.",
-    "비밀번호, 주민등록번호, 금융정보는 유출 항목에서 제외됐다고 밝혔다. 다만 관리자 계정의 다중인증(MFA) 적용 여부와 로그인 시도 차단 기능, 관계기관 신고 여부는 확인되지 않았으므로 관리자 계정 보안과 침해사고 탐지 체계를 점검할 필요가 있다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=209965": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209965",
-   "title": "심리상담 플랫폼 트로스트 해킹…정신과 진료 경험·상담사 메모·감정일기까지 유출",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209965",
-   "published": "2026-12-04T18:01:27+09:00",
-   "summary": [
-    "심리상담 플랫폼 트로스트를 운영하는 다인이 외부 공격으로 이용자와 상담사의 개인정보가 유출됐다고 12월 4일 공지했다. 공격자는 11월 26일부터 30일까지 닷새간 시스템에 불법 접근해 정보를 조회·반출했으며, 회사는 12월 1일 침해 사실을 인지했다.",
-    "유출된 정보에는 정신과 진료 경험, 심리상담 고민 내용, 상담사 메모, 감정일기 본문 등 정신건강 관련 민감정보가 포함됐다. 일부 상담사의 주민등록번호와 계좌번호, 신분증 파일 경로도 노출되었으며, 기업 고객 임직원의 사번과 개인 인증키도 유출 항목에 들어갔다.",
-    "회사는 서비스 전체 접속을 차단하고 토큰을 무효화했으며 12월 2일 KISA, 4일 개인정보보호위원회에 신고했다. 전체 피해 인원과 침입 경로, 악용된 취약점은 공개되지 않았으므로, 민감정보 암호화와 탈퇴 회원 데이터 보관 실태에 대한 점검이 필요하다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=209964": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209964",
-   "title": "윌로그, 국방혁신기술보안협회-한국해군과학기술학회와 국방 물류 보안 협력",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209964",
-   "published": "2026-12-04T17:55:51+09:00",
-   "summary": [
-    "AIoT(지능형 사물인터넷) 기반 공급망 인텔리전스 기업 윌로그가 지난 3일 제주신협연수원에서 국방혁신기술보안협회, 한국해군과학기술학회와 국방 스마트 물류 체계 고도화 및 보안 강화를 위한 업무협약(MOU)을 체결했다.협약식에는 정경두 국방혁신기술보안협회 이사장, 신승민 한국해군과학기술학회 학회장, 배성훈 윌로그 대표이사 등 주요 관계자가 참석했다.이번 협약은 세 기관이 보유한 전문 역량과 인프라를 결합해 함정, 탄약, 군수물자의 상태 모니터링 과정에 보안 기술을 적용하고 국방 정보통신기술(ICT)과 공급망 보안 체계를 강화하기 위"
-   ],
-   "source": "데일리시큐",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=209963": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209963",
-   "title": "NH투자증권·삼성증권 해킹 피해 확대…각각 2859명·1727명 개인정보 유출 추가 확인",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209963",
-   "published": "2026-12-04T17:50:40+09:00",
-   "summary": [
-    "국내 증권사를 겨냥한 해킹으로 개인정보 유출 피해가 확대되고 있다. NH투자증권은 MTS 보안점검 중 고객 2859명의 성명, 계좌번호, 계좌 종류가 유출된 사실을 추가로 확인했다.",
-    "NH투자증권은 앞서 1일 발표한 5102명에 더해 피해 규모가 늘었으며, 2일 이상 징후를 발견한 뒤 관련 IP를 차단했다. 삼성증권은 홈페이지 고객의 소리(VOC) 시스템 해킹과 관련해 1727명을 추가 확인해 최종 피해자가 1만 3895명으로 집계됐다.",
-    "삼성증권은 피해 고객에게 1인당 3만원의 지원금을 지급하고, 보이스피싱 피해 보상보험을 1년간 지원하며 2027년 1월 국내주식 온라인 거래수수료를 면제한다. 유출된 금융정보를 이용한 2차 피해 방지를 위해 이상거래 탐지와 본인확인 절차 강화가 중요해졌다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=209962": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209962",
-   "title": "한국해킹보안협회, 11일 '제17회 SecureKorea 2026 컨퍼런스' 개최",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209962",
-   "published": "2026-12-04T17:48:19+09:00",
-   "summary": [
-    "한국해킹보안협회가 윤재옥 국회의원실과 공동으로 오는 11일 오후 1시 30분 서울 여의도 국회의원회관 제1소회의실에서 '제17회 SecureKorea 2026 컨퍼런스'를 개최한다. 올해 행사는 '대한민국을 방어하라'를 주제로 열린다.행사에서는 정보보호 발전에 기여한 유공자 시상이 진행된다. 부총리 겸 과학기술정보통신부 장관 표창과 SecureKorea 대상, 기업·개인·교육·공공 4개 부문 시상을 비롯해 한국인터넷진흥원장 표창과 한국전자통신연구원장 표창이 수여된다.주요 강연 프로그램으로는 과학기술정보통신부가 'AI 확산에 따른 사"
-   ],
-   "source": "데일리시큐",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=209961": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209961",
-   "title": "AI스페라, AI·위협 인텔리전스 결합한 '크리미널 IP SBOM' 개발 방향 발표",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209961",
-   "published": "2026-12-04T17:24:40+09:00",
-   "summary": [
-    "AI스페라가 지난 3일 서울 종로구 KT 광화문빌딩에서 열린 'AIDC 사이버회복력 강화 기술 워크숍'에서 AI와 위협 인텔리전스를 결합한 '크리미널 IP SBOM(Criminal IP SBOM)'의 개발 방향을 발표했다.한국사이버안보학회가 주최한 이번 행사는 국가 AI 데이터센터(AIDC)의 사이버회복력을 높이기 위한 방어 기술을 논의하는 자리다.강병탁 AI스페라 대표는 'SBOM이 찾아낸 수만 개의 취약점, AI는 무엇부터 패치할까'를 주제로 자사 보안 제품에 소프트웨어 자재명세서(SBOM)를 적용하며 겪은 현장의 과제와 개선"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 2,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=209960": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209960",
-   "title": "엔피코어, 일본 보안 기업 사쿠사와 손잡고 '랜섬마루' 현지 보급",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209960",
-   "published": "2026-12-04T17:19:01+09:00",
-   "summary": [
-    "엔피코어가 12월부터 파이오링크의 일본 현지 법인 파이오플랫폼을 통해 랜섬웨어 대응 솔루션 '랜섬마루(RansomMARU)'를 일본 시장에 공급한다. 일본 통신·네트워크 장비 기업 SaXa 역시 11월 27일 공식 발표를 통해 12월부터 자사 보안 장비의 선택 사양으로 랜섬마루를 제공한다고 밝혔다.최근 일본에서는 중소기업을 중심으로 랜섬웨어 피해가 잇따르고 있다. 일본 경찰청 집계에 따르면 2026년 상반기 접수된 랜섬웨어 피해 신고 123건 가운데 79건(약 64%)이 중소기업에서 발생했다. 이는 2020년 하반기 관련 통계를 집"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 2,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=209959": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209959",
-   "title": "코헤시티, 오픈AI 사이버 모델로 제품 보안 취약점 사전 점검",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209959",
-   "published": "2026-12-04T17:12:38+09:00",
-   "summary": [
-    "데이터 보안 기업 코헤시티가 자사 제품의 잠재 보안 취약점을 찾기 위해 OpenAI의 GPT 사이버 모델을 도입한다. 테스트는 ITDR 소프트웨어부터 시작되며, 개발 초기 단계에서 취약점을 식별하고 검증하는 것이 목적이다.",
-    "코헤시티는 OpenAI의 '신뢰 기반 사이버 접근' 프로그램을 통해 '데이브레이크 레드'와 '데이브레이크 블루' 모델 접근 권한을 받았다. 엔지니어들은 이 모델로 악용 가능한 취약점을 조사하고 위험도를 판단한 뒤 수정 작업을 지시하며, 기존 정적 분석과 침투 테스트를 보완한다.",
-    "검증된 결과는 기존 제품 개발 프로세스를 거쳐 우선순위에 따라 향후 제품 업데이트에 반영된다. 코헤시티는 140개국 이상에 솔루션을 제공하며, 적용 범위를 아이덴티티 보안에서 플랫폼 복원력 전반으로 넓힐 계획이다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
   "https://yozm.wishket.com/magazine/detail/4076": {
    "id": "https://yozm.wishket.com/magazine/detail/4076",
    "title": "초보 AX 담당자가 AI보다 먼저 봐야 할 것",
@@ -301,22 +115,6 @@
    "score": 5,
    "sent": true
   },
-  "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html": {
-   "id": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
-   "title": "구글 크롬, 2027년 3월부터 P-256 CA 키 신뢰 중단 예정",
-   "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
-   "published": "2026-12-04T18:56:39+09:00",
-   "summary": [
-    "구글 크롬은 2027년 3월 15일부터 인증서 체인에 ECDSA P-256 CA 키를 사용하는 사이트를 신뢰하지 않겠다고 발표했다. 해당 사이트 방문 시 페이지 대신 전체 화면 경고가 뜨며, 기준은 사이트 자체 키가 아니라 체인 내 CA 키다.",
-    "ctlogs.dev 분석에 따르면 11월 신규 TLS 인증서 6억 2,930만 건 중 27.5%인 1억 7,320만 건이 P-256 CA 64곳에서 서명됐다. P-256 사이트 키는 50.8%로 더 많지만, 사이트 키만으로는 새 규칙 적용 대상이 되지 않는다.",
-    "Sulat의 조사에서 확인한 유명 사이트 39곳 중 8곳이 P-256 CA를 거쳤으며 bitcoin.org, Coinbase, Signal, Visa, Intel이 포함됐다. 대부분은 P-256 키를 가진 Google Trust Services WE1 중간 인증서를 거쳤고, npmjs.com도 같은 중간 인증서를 쓰는 것으로 확인됐다.",
-    "크롬은 체인 교체를 권고하면서 CNSA 1.0 계열 CA 발급 인증서를 권장하고, 운영자에게 101일의 준비 기간을 줬다. 회사는 영향받는 CA 목록을 공개하지 않았으므로, 운영자는 전체 인증서 체인을 직접 점검해야 한다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
   "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/": {
    "id": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
    "title": "8월 패치된 Veeam 치명적 취약점 2건, 실제 공격에 악용 시작",
@@ -331,22 +129,6 @@
    "source": "Bleeping",
    "cat": "security",
    "score": 5,
-   "sent": true
-  },
-  "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html": {
-   "id": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
-   "title": "eMudhra d=4 개인키를 거의 찾아냈던 과정",
-   "link": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
-   "published": "2026-12-04T18:15:31+09:00",
-   "summary": [
-    "eMudhra의 여러 발급 CA 개인키가 취약하게 생성되어 노출됐다. ECDSA p384r1 키의 d 값이 4이거나 한 바이트 범위의 작은 정수여서, WebPKI에서 신뢰받는 웹 인증서를 발급할 수 있는 키가 완전히 탈취된 사례다.",
-    "저자는 badkeys 도구를 개발하는 사람이다. 사고 발견 11개월 전인 2025년 11월, Theo Buehler가 작은 개인키 값을 가진 타원곡선 키를 검사하자고 제안한 이슈가 있었지만, 이를 실행하지 않았다.",
-    "저자는 이미 값 16 이하의 키를 생성하는 스크립트를 만들었고 그중 하나를 노트북에 보관하고 있었다. CCADB 인증서 키를 정기적으로 스캔하고 있었기 때문에, 이 값들을 블록리스트에 추가했다면 크론잡이 d=4 키를 찾았을 것이라고 밝혔다.",
-    "이 사례는 알려진 취약 키 목록보다 '작은 값으로 키를 만들 수 있다'는 상상 가능한 결함을 먼저 검사하는 것이 중요함을 보여준다. 다만 어떤 곡선과 값 범위를 포함할지 결정하는 일은 실무에서 쉽지 않다."
-   ],
-   "source": "HN",
-   "cat": "security",
-   "score": 4,
    "sent": true
   },
   "https://news.hada.io/topic?id=38368": {
@@ -407,19 +189,6 @@
    "cat": "security",
    "score": 5,
    "sent": true
-  },
-  "https://www.timdbg.com/posts/dbgos-actor-model/": {
-   "id": "https://www.timdbg.com/posts/dbgos-actor-model/",
-   "title": "An OS with no threads: The Actor Model",
-   "link": "https://www.timdbg.com/posts/dbgos-actor-model/",
-   "published": "2026-12-04T18:34:13+09:00",
-   "summary": [
-    "Article URL: https://www.timdbg.com/posts/dbgos-actor-model/ Comments URL: https://news.ycombinator.com/item?id=50758542 Points: 124 # Comments: 55"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://news.hada.io/topic?id=38372": {
    "id": "https://news.hada.io/topic?id=38372",
@@ -5131,6 +4900,141 @@
    "source": "데일리시큐",
    "cat": "ai",
    "score": 1,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38532": {
+   "id": "https://news.hada.io/topic?id=38532",
+   "title": "Google MedGemma 2로 Mac에서 100% 로컬 가족 의료 도우미 만들기",
+   "link": "https://news.hada.io/topic?id=38532",
+   "published": "2026-12-07T17:33:00+09:00",
+   "summary": [
+    "가족의 의료 기록과 검사 결과를 클라우드 없이 한 대의 Mac에서 관리하려는 수요를 겨냥한 오프라인 앱 KinDesk가 소개되었다. 가족별로 기록을 분리 보관하고 검사 수치 추적과 진료 준비를 돕는 것이 목적이다.",
+    "Google MedGemma 2 모델을 Ollama로 Apple Silicon에서 구동하며, FastAPI와 SQLite 백엔드, React UI를 2MB 미만의 Swift 앱으로 감싸는 구조다. 암호화된 검사 PDF는 메모리에서만 복호화하고, 88개 검사 지표의 코드와 단위를 정규화해 HL7 FHIR R4 번들과 한 페이지 진료 요약을 내보낸다.",
+    "보안 측면에서는 루프백 통신과 서버 측 가족 구성원 격리를 적용했고, 모델 호출 전에 응급 증상 키워드를 검사한다. 또한 네트워크와 파일 접근이 제한된 Python 계산 환경을 사용해 민감한 건강 데이터가 외부로 전송될 위험을 줄였다.",
+    "의료 데이터를 다루는 로컬 AI 앱의 설계 사례로서, 개인 건강정보를 외부 서비스 없이 처리하려는 이들에게 참고가 된다. 다만 의료 판단을 대체하지 않도록 응급 경고 로직과 진료 보조 역할로 한정하는 설계가 필요하다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38531": {
+   "id": "https://news.hada.io/topic?id=38531",
+   "title": "Show GN: Brello - 유저·기능별 AI API 비용 추적",
+   "link": "https://news.hada.io/topic?id=38531",
+   "published": "2026-12-07T17:20:51+09:00",
+   "summary": [
+    "AI API 비용을 유저별·기능별로 나눠 보여주는 도구 Brello를 만들었습니다. 가입 없이 샘플 데이터로 채워진 샌드박스(https://sandbox.brello.app)에서 대시보드부터 바로 눌러볼 수 있습니다. 만든 계기는 지난 10월 말~11월 초에 API 키가 유출된 개발자 세 분의 환불을 도와준 일이었습니다. 세 분 모두 청구서를 보고 나서야 사고를 알았고, 키를 폐기하고 증거를 모아 제공사에 문의하는 절차를 처음부터 혼자 해야 했습니다. 그때 알게 된 게, 유출 사고보다 훨씬 흔한 문제가 따로 있다는 점이었습니다. 청구서는 \"이번 달 얼마\"라는 한 덩어리 숫자로 오고, 그 안에서 어떤 유저와 어떤 기능이 비용을 만들었는지는 알 수 없습니다. 정액제 플랜을 쓰면 유저 한 명이 내는 금액보다 그…"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html": {
+   "id": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+   "title": "Patchwork 해커, BADNEWS 백도어로 123개 기관 대상 간첩 공격",
+   "link": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+   "published": "2026-12-07T17:28:10+09:00",
+   "summary": [
+    "인도와 연관된 것으로 추정되는 위협 행위자 Patchwork(Dropping Elephant, Operation Hangover 등 별칭 다수)가 파키스탄, 중국, 스리랑카의 여러 기관을 겨냥한 사이버 간첩 캠페인을 벌인 사실이 Group-IB 보고서로 공개되었다. 주요 표적은 파키스탄의 정부기관, 통신사, 인터넷 서비스 제공업체다.",
+    "공격은 침해된 정상 메일함에서 발송한 스피어피싱 메일로 시작하며, 암호가 걸린 RAR 압축파일 안의 악성 LNK 파일이 난독화된 PowerShell을 실행한다. 이후 미끼 문서를 열고 정상 실행파일과 악성 DLL을 내려받아 1분마다 실행되는 예약 작업을 만들며, 최종적으로 DLL 사이드로딩으로 BADNEWS 백도어가 구동된다.",
+    "BADNEWS는 2015년부터 Patchwork가 독점적으로 사용해 온 백도어로, 임의 명령 실행, 스크린샷, 자체 업데이트, 파일 다운로드 및 실행, 디렉터리 조회 기능을 갖춘다. C2 인프라로 RSS, 포럼, 블로그, 동적 DNS를 활용하는 점이 특징이다.",
+    "한 공격에서는 파키스탄 이동통신사 Zong(중국 모바일의 자회사)의 실제 내부 광케이블 장애 보고서를 미끼로 사용했다. 정상 조직의 메일함과 문서를 악용하므로 기관 간 신뢰를 이용한 공격으로, 실무에서는 암호 첨부 압축파일과 예약 작업 생성 여부를 점검하는 것이 필요하다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/": {
+   "id": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
+   "title": "CISA, 실제 악용 중인 Microsoft Azure 취약점 경고",
+   "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
+   "published": "2026-12-07T18:34:17+09:00",
+   "summary": [
+    "미국 CISA는 Microsoft Azure API Management(APIM)의 취약점 CVE-2026-139934가 API 자격증명 탈취에 악용되고 있다며 연방 기관에 조치를 명령했다. APIM은 API를 게시·보호·관리하는 클라우드 서비스이다.",
+    "Microsoft는 11월 말 이 취약점을 완화했다고 밝혔으며, 악용 시 Named Values에 저장된 비밀값, ID 공급자와 OpenID Connect의 클라이언트 비밀키, 구독 키, 관리 API 토큰이 노출될 수 있다. 원문에 따르면 Developer, Basic, Standard, Premium 등급의 APIM Classic 인스턴스가 대상이며, v2 및 Consumption 등급은 영향을 받지 않는다.",
+    "노르웨이 국가보안청은 이 취약점이 에너지 기업 Equinor와 Skagerak Energi를 겨냥한 공격에 쓰였다고 밝혔다. CISA는 이를 실제 악용 목록에 추가하고 연방 민간 기관에 12월 7일까지 조치를 요구했다.",
+    "취취약점 자체는 이미 수정되었지만, APIM에 저장된 자격증명과 Key Vault에서 참조되는 비밀값을 교체하고 의심스러운 활동을 점검해야 한다. Microsoft는 첫 또는 두 번째 Azure 서비스 상태 알림 이후 교체한 자격증명은 다시 교체할 필요가 없다고 안내했다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/": {
+   "id": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+   "title": "Microsoft, 실제 공격에 쓰인 Exchange Server 제로데이 경고",
+   "link": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+   "published": "2026-12-07T17:30:41+09:00",
+   "summary": [
+    "Microsoft는 Outlook Web Access(OWA) 사용자를 겨냥한 크로스사이트 스크립팅(XSS) 공격에 악용된 Exchange Server 제로데이 취약점 CVE-2026-145693에 대한 긴급 완화책을 공개했다. 스푸핑 취약점으로 분류되며 심각도는 높음이다.",
+    "영향 범위는 Exchange Server Subscription Edition(SE)이며, Exchange 2016과 2019도 취약하지만 지원이 종료되어 보안 패치가 제공되지 않는다. 악성 이메일을 열고 특정 상호작용 조건이 충족되면 브라우저에서 임의의 자바스크립트가 실행될 수 있으며, 이미 공격이 탐지되었다.",
+    "Shadowserver는 CVE-2026-42897 공격에 취약하고 인터넷에 노출된 Exchange 서버를 약 5,000대로 집계했으며, 유럽에 2,148대, 북미에 1,553대가 있다. Microsoft는 정식 보안 업데이트 전까지 EEMS가 SE 서버에서 자동 완화하도록 하며, 관리자는 EOMT 스크립트로 직접 적용할 수 있다.",
+    "이 완화책은 임시 조치이며 Internet Explorer나 IE 모드의 Edge에서 접근하는 OWA 세션은 보호되지 않는다. 또한 OWA 일정 인쇄 기능 장애, 인라인 이미지 표시 문제, OWACalendar.Proxy 상태 경고가 발생할 수 있어 운영팀은 이를 미리 공지하고 모니터링 알림을 조정해야 한다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3": {
+   "id": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
+   "title": "FreeCAD 26.3 released, moving to three releases a year",
+   "link": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
+   "published": "2026-12-07T12:31:52+09:00",
+   "summary": [
+    "Article URL: https://github.com/FreeCAD/FreeCAD/releases/tag/26.3 Comments URL: https://news.ycombinator.com/item?id=50790663 Points: 125 # Comments: 57"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.techpowerup.com/355512/intel-confirms-hyper-threading-flaw-across-multiple-cpu-generations-no-fix-planned": {
+   "id": "https://www.techpowerup.com/355512/intel-confirms-hyper-threading-flaw-across-multiple-cpu-generations-no-fix-planned",
+   "title": "Intel confirms hyper-threading flaw across multiple CPU generations",
+   "link": "https://www.techpowerup.com/355512/intel-confirms-hyper-threading-flaw-across-multiple-cpu-generations-no-fix-planned",
+   "published": "2026-12-06T16:53:47+09:00",
+   "summary": [
+    "Intel은 11월 말 문서를 통해 하이퍼스레딩(HT)을 켰을 때 한 논리 스레드의 명령 실행이 지연될 수 있는 결함을 확인했다. 영향 대상은 12세대부터 14세대 Core 일부, Core Series 1·2 일부, Xeon E-2400, Xeon 6300으로, Alder Lake와 Raptor Lake 제품 대부분이 포함된다.",
+    "Intel은 모든 영향 제품을 'No Fix'로 분류해 실리콘 수정은 계획하지 않았다. 다만 BIOS 완화책 가능성을 언급해 마이크로코드 업데이트로 대응할 여지를 남겼으며, 구체적으로 어떤 워크로드가 영향을 받는지와 발생 빈도는 밝히지 않았다.",
+    "결함은 HT가 켜졌을 때만 나타나므로 HT를 끄면 영향을 피할 수 있을 것으로 보인다. Intel이 공식 우회책으로 명시한 것은 아니지만 실무에서는 HT 비활성화가 현실적 대안이다. 이 결함은 RPL081로 등록되었으며, 앞서 RPL063 전압 요청 결함과 함께 Raptor Lake errata 목록에 추가되었다.",
+    "Arrow Lake와 Lunar Lake의 Lion Cove P코어는 애초에 하이퍼스레딩을 제거했으며, Intel은 2028년 Coral Rapids Xeon에서 HT를 되살릴 계획이다. 보안과 성능을 모두 고려하는 서버 운영자는 마이크로코드 업데이트 일정과 HT 설정 영향을 함께 검토할 필요가 있다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210042": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210042",
+   "title": "서울행정법원, 이상중 KISA 원장 집행정지 신청 인용…해임 효력 멈췄다",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210042",
+   "published": "2026-12-07T17:38:55+09:00",
+   "summary": [
+    "법원이 이상중 전 한국인터넷진흥원(KISA) 원장에 대한 해임처분의 효력을 정지했다. 지난 10월 28일 해임된 지 40일 만이다. 당초 임기 만료일까지 38일을 남겨둔 상황에서 원장직 복귀 가능성이 열리면서 KISA의 기관 운영과 사이버 침해사고 대응 지휘체계에도 변화가 예상된다.서울행정법원 행정13부(재판장 진현섭)는 7일 이상중 전 원장이 제기한 해임처분 집행정지 신청을 인용했다. 이 전 원장의 법률대리인에 따르면 해임처분의 효력은 본안소송 판결 선고일로부터 30일이 되는 날까지 정지된다.재판부는 해임처분의 집행으로 회복하기"
+   ],
+   "source": "데일리시큐",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210041": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210041",
+   "title": "메타엠 해킹 추가 공지, 임직원 로그인 ID·비밀번호까지 유출…고객사 추가 침해 우려",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210041",
+   "published": "2026-12-07T17:13:48+09:00",
+   "summary": [
+    "고객상담 위탁 기업 메타엠(MetaM)의 해킹 사고에서 고객 개인정보뿐 아니라 메타엠 임직원의 로그인 ID와 비밀번호가 유출된 사실이 추가 공지로 확인되었다. 금융, 항공, 교육, 유통 등 여러 산업의 상담 시스템을 운영하는 기업이어서 고객사 연계 시스템으로의 추가 침해 우려가 크다.",
+    "공지에 따르면 공격자의 최초 침입은 11월 4일경이며, 메타엠은 약 8일 뒤인 11월 12일 상담 서비스 장애를 계기로 이상 징후를 인지했다. 11월 13일 KISA에 침해사고를 신고했고 14일 개인정보보호위원회에 유출을 신고했다. 유출 항목은 고객 전화번호와 최근 통화 시각, 상담 직원 및 임직원의 성명, 이메일, 로그인 ID, 서버 제출 비밀번호 등이다.",
+    "메타엠은 임직원 전체 정보가 유출된 것은 아니라고 설명했으나, 유출 인원 수와 비밀번호 암호화 여부, 공격자가 실제 로그인에 쓸 수 있었는지는 공개하지 않았다. 고객사 접근 계정과 내부 계정의 비밀번호 재사용, 관리자 및 퇴사자 계정 권한 회수 여부를 점검해야 한다.",
+    "코인원, 번개장터, 삼성화재, 에어프레미아 등 여러 고객사가 유출 또는 유출 가능성을 안내했으며, 삼성화재는 휴대전화번호 18건의 유출을 12월 2일 확인했다. 사고 인지 후 25일이 지났지만 전체 고객사 명단과 유출 규모가 공개되지 않아, 위탁 업무 환경의 보안 점검과 피해 현황 공개가 요구된다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
    "sent": false
   }
  },
