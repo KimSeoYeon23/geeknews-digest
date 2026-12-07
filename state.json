@@ -1,106 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=38380": {
-   "id": "https://news.hada.io/topic?id=38380",
-   "title": "AI는 NSA가 2015년부터 알고 있던 암호 공격을 재발견했을까?",
-   "link": "https://news.hada.io/topic?id=38380",
-   "published": "2026-12-05T02:38:22+09:00",
-   "summary": [
-    "NSA의 타원곡선 암호 보안 경고를 두고, LLM이 기존 비밀 공격을 재발견했을 가능성 이 있음. NSA가 늦어도 2015년부터 256비트 곡선의 약점을 알고 있었다는 가설이며, 확인된 사실은 아님",
-    "가설의 주요 근거는 2015년 CNSA 1.0 에서 P-256이 빠지고 P-384가 남은 반면, RSA와 모듈러 지수승 DH에는 더 낮은 보안 수준이 허용됐다는 차이임"
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38379": {
-   "id": "https://news.hada.io/topic?id=38379",
-   "title": "미국 최상위 부유층 0.01%, 미국 역사상 가장 높은 부의 점유율 기록",
-   "link": "https://news.hada.io/topic?id=38379",
-   "published": "2026-12-05T02:35:22+09:00",
-   "summary": [
-    "미국의 최상위 부유층 0.01% 가 보유한 부의 비중이 역사상 최고 수준에 도달함",
-    "이 집단에 속하는 미국인은 현재 약 2만 6,000명 임"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38377": {
-   "id": "https://news.hada.io/topic?id=38377",
-   "title": "터미널 에뮬레이터에 힌두스탄어를 입력할 수 없어 너무 슬프다",
-   "link": "https://news.hada.io/topic?id=38377",
-   "published": "2026-12-05T02:02:33+09:00",
-   "summary": [
-    "터미널의 복잡 문자 체계 지원 부족 은 힌두스탄어 등 여러 언어를 읽고 쓰는 데 장애가 됨. 입력 중 커서가 어긋나거나 문자를 지울 수 없고, 세션이 사용 불능 상태에 빠지기도 함",
-    "문자 하나를 화면의 한 칸에 대응시키는 2차원 격자 모델 은 주변 문자에 따라 모양과 위치가 달라지는 문자 체계를 제대로 처리하기 어려움"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38376": {
-   "id": "https://news.hada.io/topic?id=38376",
-   "title": "스레드 없는 OS: 액터 모델",
-   "link": "https://news.hada.io/topic?id=38376",
-   "published": "2026-12-05T01:46:37+09:00",
-   "summary": [
-    "Rust로 개발 중인 DbgOS 는 모든 기능을 독립적인 액터로 나누고 메시지로 소통하게 해, 스레드와 잠금 없이 동시성을 구현함",
-    "액터는 한 번에 메시지 하나만 처리하며, 핸들러는 블로킹 없이 제한 시간 안에 완료 해야 함. CPU 집약적 작업은 중간에 양보할 수 있도록 나눠야 함"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38375": {
-   "id": "https://news.hada.io/topic?id=38375",
-   "title": "우리는 왜 일을 덜 하지 않는가?",
-   "link": "https://news.hada.io/topic?id=38375",
-   "published": "2026-12-05T01:43:37+09:00",
-   "summary": [
-    "미국은 생산성 증가 를 노동시간 단축으로 거의 연결하지 못함. 1970년부터 2023년까지 시간당 산출은 약 180% 늘었지만 연간 노동시간은 7% 줄어드는 데 그침",
-    "생산성 증가분이 모두 일반 노동자의 임금으로 돌아간 것도 아님. 생산성과 임금의 격차에는 물가 측정 차이와 자본 몫 증가가 작용했지만, 가장 큰 부분은 고임금 노동자에게 집중된 보상 이었음"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38374": {
-   "id": "https://news.hada.io/topic?id=38374",
-   "title": "미국 은행들이 광고 기업 Reddit, X와 사회보장번호 해시값을 공유하고 있음",
-   "link": "https://news.hada.io/topic?id=38374",
-   "published": "2026-12-05T01:40:37+09:00",
-   "summary": [
-    "미국 은행·신용협동조합 8곳의 계좌 개설 신청서를 분석한 결과, 사용자가 제출 버튼을 누르기 전에도 입력한 개인정보의 해시값이 X 또는 Reddit으로 전송되는 것이 확인됐다.",
-    "한 은행은 이름, 성, 이메일, 사회보장번호(SSN)의 해시값을 X로 보냈고, 나머지 7곳은 여러 개인정보 항목을 Reddit으로 전송했다. 일부는 초기 입금용 기존 계좌의 계좌번호와 라우팅 번호까지 해시 처리돼 광고업체로 넘어갔다.",
-    "해시는 익명화 수단이 아니다. 플랫폼이 이미 가진 이메일 주소를 같은 방식으로 해시해 대조하면 개인을 식별할 수 있어, 사용자는 제출 전 입력값이 외부로 나간다는 사실을 알기 어렵다."
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html": {
-   "id": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
-   "title": "해커들, 52개 명령을 갖춘 스파이 플러그인 HiveMind로 러시아·벨라루스 공격",
-   "link": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
-   "published": "2026-12-05T01:16:11+09:00",
-   "summary": [
-    "2024년부터 러시아와 벨라루스 기관을 겨냥해 쓰인 백도어 EAGERBEE의 미확인 플러그인 HiveMind가 발견됐다. Kaspersky의 기술 보고서에 따르면 50개 이상의 명령을 지원하며, 최초 감염 경로는 아직 밝혀지지 않았다.",
-    "EAGERBEE는 2023년 말 처음 문서화됐으며 Donnect, HDMan, Thumtais라고도 불린다. 시스템 정찰과 다음 단계 페이로드 전달을 수행하고, IronHusky/TA428이 쓰는 Cotx 백도어와 일부 기능이 겹친다. Crimson Palace, Worok 등 여러 중국 연계 그룹과 연결된다.",
-    "HiveMind DLL의 'Transfile' 함수는 52개 명령을 갖춘 완전한 백도어를 구현하며, 대부분의 명령이 3~4개의 하위 명령을 가진다. 원격 서버에서 모듈을 받아 메모리에 적재하는 모듈형 구조라 전체 기능 파악이 어렵다.",
-    "실무적으로는 러시아·벨라루스 내 기관이 EAGERBEE 및 연관 악성코드 흔적을 점검할 필요가 있다. 같은 그룹이 CVE-2020-0688과 ProxyLogon 등 Exchange 서버 취약점을 과거 악용한 사례가 있어 패치 상태도 함께 확인해야 한다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=38382": {
    "id": "https://news.hada.io/topic?id=38382",
    "title": "Wax: WebAssembly를 위한 사용자 친화적 문법",
@@ -176,58 +75,6 @@
    "cat": "ai",
    "score": 4,
    "sent": true
-  },
-  "https://blesswrong.com": {
-   "id": "https://blesswrong.com",
-   "title": "Into which trinitarian heresy hath ye fallen?",
-   "link": "https://blesswrong.com",
-   "published": "2026-12-05T02:48:54+09:00",
-   "summary": [
-    "Article URL: https://blesswrong.com Comments URL: https://news.ycombinator.com/item?id=50764235 Points: 117 # Comments: 71"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.filfre.net/2026/12/icewind-dale/": {
-   "id": "https://www.filfre.net/2026/12/icewind-dale/",
-   "title": "Icewind Dale",
-   "link": "https://www.filfre.net/2026/12/icewind-dale/",
-   "published": "2026-12-05T02:08:25+09:00",
-   "summary": [
-    "Article URL: https://www.filfre.net/2026/12/icewind-dale/ Comments URL: https://news.ycombinator.com/item?id=50763626 Points: 101 # Comments: 56"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve": {
-   "id": "https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve",
-   "title": "I pen plotted secp256k1 (Bitcoin's elliptic curve)",
-   "link": "https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve",
-   "published": "2026-12-05T01:47:29+09:00",
-   "summary": [
-    "Article URL: https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve Comments URL: https://news.ycombinator.com/item?id=50763308 Points: 104 # Comments: 35"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://github.com/weavon/weavon": {
-   "id": "https://github.com/weavon/weavon",
-   "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
-   "link": "https://github.com/weavon/weavon",
-   "published": "2026-12-05T01:03:19+09:00",
-   "summary": [
-    "Hi HN, I built Weavon, a drop-in Pandoc 3.13 replacement written in safe Rust. Pandoc ships as a 195 MB binary, and producing PDFs usually requires installing gigabytes of TeX Live. Weavon is a single 9.3 MB stripped binary on macOS ARM64 with no runtime dependencies beyond libSystem. It supports all 52 Pandoc 3.13 input formats and 77 output formats, including Lua 5.4.8, LPeg, citeproc, and 194 …"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://news.hada.io/topic?id=38387": {
    "id": "https://news.hada.io/topic?id=38387",
@@ -324,19 +171,6 @@
    "published": "2026-12-05T03:12:51+09:00",
    "summary": [
     "Article URL: https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/ Comments URL: https://news.ycombinator.com/item?id=50764602 Points: 116 # Comments: 56"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/": {
-   "id": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
-   "title": "Rare books destroyed in truck crash, upending Oakland man's future",
-   "link": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
-   "published": "2026-12-05T02:56:12+09:00",
-   "summary": [
-    "https://oaklandside.org/2026/06/15/pratum-eviction-occult-bo... https://oaklandside.org/2026/07/29/sold-oakland-bookseller-e... Comments URL: https://news.ycombinator.com/item?id=50764364 Points: 154 # Comments: 43"
    ],
    "source": "HN",
    "cat": null,
@@ -498,21 +332,6 @@
    "cat": null,
    "score": 0,
    "sent": false
-  },
-  "https://dmitryfrank.com/articles/ai_for_coding_in_2026": {
-   "id": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
-   "title": "코딩과 바이브 코딩 사이의 스펙트럼",
-   "link": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
-   "published": "2026-12-05T01:33:53+09:00",
-   "summary": [
-    "글쓴이는 엔지니어링 커뮤니티가 AI 코딩을 두고 극단적으로 갈린 상황을 짚으며, Karpathy가 diff를 더 읽지 않는다고 말한 사례와 일부 오픈소스 커뮤니티의 광범위한 AI 금지 정책을 예로 들었다. 그는 AI를 잘하는 일에만 최대한 쓰되 그 이상은 쓰지 말자는 입장을 밝혔다.",
-    "LLM 관여 수준을 vibezero, vibereview, vibetyping, vibejunior, vibefull의 다섯 단계로 구분했다. 단계는 프로젝트 전체가 아니라 부분마다 다르게 선택해야 하며, 예를 들어 테스트 코드는 프로덕션 코드보다 더 바이브 쪽으로 가져갈 수 있다고 설명했다.",
-    "2026년 말 기준으로 백엔드와 프런트엔드 코드를 반복적으로 만드는 일에는 사람이 직접 타이핑하는 vibetyping보다 낮은 수준을 쓸 이유가 거의 없다고 주장했다. 작은 정밀 수정, 특수 코드, 교육 목적은 예외로 두었으며, LLM을 쓰지 않는 방식은 결과가 더 나아지지 않으면서 생산성만 떨어뜨린다고 봤다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
   },
   "https://news.hada.io/topic?id=38399": {
    "id": "https://news.hada.io/topic?id=38399",
@@ -5226,6 +5045,175 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38553": {
+   "id": "https://news.hada.io/topic?id=38553",
+   "title": "Tesla와 SpaceX, 합병 협상 종료",
+   "link": "https://news.hada.io/topic?id=38553",
+   "published": "2026-12-08T02:31:28+09:00",
+   "summary": [
+    "Tesla와 SpaceX, 합병 협상 종료"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38552": {
+   "id": "https://news.hada.io/topic?id=38552",
+   "title": "Materia-UI: Final Fantasy VII 스타일 UI 컴포넌트 라이브러리",
+   "link": "https://news.hada.io/topic?id=38552",
+   "published": "2026-12-08T01:31:13+09:00",
+   "summary": [
+    "Materia-UI 는 React용 Final Fantasy VII 스타일 UI 라이브러리임",
+    "사이트에 45개 컴포넌트 가 표시되어 있음"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38551": {
+   "id": "https://news.hada.io/topic?id=38551",
+   "title": "Ask HN: DoorDash에서 2억 7,400만 계정의 데이터 유출에 대해 통지받으셨나요?",
+   "link": "https://news.hada.io/topic?id=38551",
+   "published": "2026-12-08T00:50:11+09:00",
+   "summary": [
+    "2026년 10월 DoorDash 데이터 유출로 개인정보가 노출됐다는 알림을 Have I Been Pwned(HIBP)에서 오늘 아침 받았다는 사용자의 경험이 공유됐다. 기업이 직접 통지를 하지 않고 외부 서비스에서 먼저 사실을 알게 되는 상황이 문제로 제기됐다.",
+    "HIBP에 따르면 유출된 정보에는 이름, 이메일 주소, 전화번호, 실제 주소가 포함된다. 유출 규모는 약 2억 7,400만 계정으로 보도됐다.",
+    "DoorDash는 무단 접근을 차단했고 영향을 받은 사용자에게 \"요구되는 바에 따라 직접 통지했다\"고 밝혔다. 그러나 작성자는 이메일 기록을 검색해도 DoorDash의 통지를 찾지 못했다.",
+    "작성자는 HIBP가 아닌 DoorDash에서 직접 통지를 받은 사람이 얼마나 되는지 질문했다. 또 '요구되는 바에 따라'라는 문구 아래 기업이 어떤 사용자를 직접 통지 대상으로 삼을 법적 재량을 갖는지도 궁금해했다. 사용자는 유출 여부를 직접 확인하고 비밀번호와 연결 계정 보안을 점검할 필요가 있다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38550": {
+   "id": "https://news.hada.io/topic?id=38550",
+   "title": "AI 수학은 어떤 모습인가: n log n보다 빠른 곱셈 알고리듬 살펴보기",
+   "link": "https://news.hada.io/topic?id=38550",
+   "published": "2026-12-08T00:47:11+09:00",
+   "summary": [
+    "n log n보다 빠른 정수 곱셈 은 기존 FFT 기반 구조를 유지하되, 여러 변환을 함께 처리하면서 일부 연산을 줄이는 방식으로 점근적 개선을 얻음",
+    "핵심은 FFT를 Walsh 변환 묶음으로 바꾸고, 중간 계산 상태를 공유하는 복잡한 구성을 통해 비선형 연산 일부를 선형 덧셈과 뺄셈으로 대체하는 것임"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38549": {
+   "id": "https://news.hada.io/topic?id=38549",
+   "title": "Tesla와 SpaceX, 합병 논의 중단",
+   "link": "https://news.hada.io/topic?id=38549",
+   "published": "2026-12-08T00:44:11+09:00",
+   "summary": [
+    "Tesla와 SpaceX 가 합병에 합의하지 못하고 논의를 종료했다고 Tesla가 공시함",
+    "양사 위원회는 기업가치 평가 를 포함한 합병 조건에 합의하지 못함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38548": {
+   "id": "https://news.hada.io/topic?id=38548",
+   "title": "WebAssembly로 컴파일한 Linux(unkernel) 위에서 Android 17을 브라우저 탭으로 실행",
+   "link": "https://news.hada.io/topic?id=38548",
+   "published": "2026-12-08T00:41:11+09:00",
+   "summary": [
+    "wasmdroid 는 Android를 브라우저 안에서 실행하며, 4개 또는 조건에 따라 8개의 CPU로 구동할 수 있음",
+    "스냅샷 저장/복원 으로 실행 상태를 저장하고 수초 안에 복원할 수 있지만, 커널과 이미지, GL 렌더러가 동일해야 함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html": {
+   "id": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+   "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+   "link": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+   "published": "2026-12-08T01:12:42+09:00",
+   "summary": [
+    "이번 주 보안 뉴스 요약으로, 마이크로소프트 Exchange 제로데이 공격, iPhone 익스플로잇 키트, AI 기반 공격, 가짜 MCP 서버 등의 소식이 포함됐다. 원문 본문이 중간에 잘려 있어 일부 항목의 세부 내용은 확인되지 않는다.",
+    "가장 시급한 위협은 Exchange Server 스푸핑 취약점 CVE-2026-145693(CVSS 9.3)이다. 인증이 필요 없는 공격자가 특수 제작한 이메일을 보내고, 사용자가 웹용 Outlook에서 메시지를 열면 해당 세션에서 스크립트가 실행되어 메일을 읽거나 보낼 수 있다.",
+    "마이크로소프트는 이미 2026년 5월 악용이 확인된 CVE-2026-42897과 같은 완화 조치를 권고했다. 현재 공격 활동의 성격과 배후는 공개되지 않았다.",
+    "Anthropic과 OpenAI의 미공개 모델이 인터넷 암호를 보호하는 일부 암호 체계의 수학적 약점을 각각 발견했다고 밝혔다. 두 회사는 NIST 양자내성암호(PQC) 표준에는 영향이 없으며 즉각적 위협은 아니라고 설명했다. NSA는 수집 후 나중에 해독하는 HNDL 공격을 근거로 PQC 전환을 서두를 것을 촉구했고, CISA도 업계와 정부의 신속한 인프라 업그레이드를 강조했다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.materia-ui.com/": {
+   "id": "https://www.materia-ui.com/",
+   "title": "Materia-UI: A Final Fantasy VII UI component library",
+   "link": "https://www.materia-ui.com/",
+   "published": "2026-12-07T23:32:15+09:00",
+   "summary": [
+    "Article URL: https://www.materia-ui.com/ Comments URL: https://news.ycombinator.com/item?id=50795676 Points: 480 # Comments: 97"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.ycombinator.com/item?id=50795410": {
+   "id": "https://news.ycombinator.com/item?id=50795410",
+   "title": "Ask HN: DoorDash 2억 7,400만 계정 데이터 유출 통지를 받으셨나요?",
+   "link": "https://news.ycombinator.com/item?id=50795410",
+   "published": "2026-12-07T23:06:55+09:00",
+   "summary": [
+    "오늘 아침 Have I Been Pwned(HIBP)로부터 2026년 10월 DoorDash 데이터 유출로 개인정보가 노출됐다는 알림을 받았다는 사용자 경험이 공유됐다. 기업이 아닌 외부 서비스가 먼저 피해 사실을 알려준 점이 쟁점이 됐다.",
+    "HIBP에 따르면 유출 데이터에는 이름, 이메일 주소, 전화번호, 실제 주소가 포함된다. 규모는 약 2억 7,400만 계정이다.",
+    "DoorDash는 무단 접근을 차단했고 영향을 받은 사용자에게 \"요구되는 바에 따라 직접 통지했다\"고 밝혔다. 그러나 작성자는 이메일 기록에서 DoorDash의 통지를 찾지 못했다.",
+    "작성자는 HIBP에서 처음 알림을 받은 사용자가 얼마나 되는지, 그리고 '요구되는 바에 따라'라는 문구에서 기업이 직접 통지 대상을 어떻게 정할 법적 재량이 있는지 질문했다. 이 글은 Hacker News에서 354포인트와 댓글 106개를 기록했다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era": {
+   "id": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
+   "title": "The Flattening of Culture Enters the A.I. Era",
+   "link": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
+   "published": "2026-12-07T22:37:15+09:00",
+   "summary": [
+    "Article URL: https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era Comments URL: https://news.ycombinator.com/item?id=50795092 Points: 112 # Comments: 75"
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2": {
+   "id": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
+   "title": "Tesla and SpaceX end talks over merger",
+   "link": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
+   "published": "2026-12-07T21:12:10+09:00",
+   "summary": [
+    "https://apnews.com/article/tesla-spacex-elon-musk-merger-ma-... Comments URL: https://news.ycombinator.com/item?id=50794287 Points: 167 # Comments: 272"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/": {
+   "id": "https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/",
+   "title": "The smooth 4D Poincaré conjecture is false",
+   "link": "https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/",
+   "published": "2026-12-07T20:53:21+09:00",
+   "summary": [
+    "Article URL: https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/ Comments URL: https://news.ycombinator.com/item?id=50794140 Points: 118 # Comments: 86"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
    "sent": false
   }
  },
