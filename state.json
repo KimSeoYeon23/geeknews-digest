@@ -1,51 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=38387": {
-   "id": "https://news.hada.io/topic?id=38387",
-   "title": "양자 비상사태에서 대부분의 자금을 구하기 위한 하드 포크 방안 (2024)",
-   "link": "https://news.hada.io/topic?id=38387",
-   "published": "2026-12-05T05:39:14+09:00",
-   "summary": [
-    "양자컴퓨터로 자금 탈취가 갑자기 현실화하더라도 복구용 하드 포크로 대부분의 사용자 자금을 지킬 수 있다는 방안임. 이를 위해 체인 하드 포크와 새 지갑 소프트웨어 다운로드가 필요하다고 제시함.",
-    "Ethereum에서 한 번이라도 거래한 계정은 서명 과정에서 공개키가 노출되어 양자 공격에 취약함. 반면 거래 없이 주소만 공개된 계정은 해시 덕분에 상대적으로 안전함.",
-    "복구의 핵심은 대부분의 개인키가 시드 문구 등에서 해시 연산으로 파생된다는 점임. 개인키 자체가 아니라 파생에 사용한 비밀값을 안다는 사실을 증명하는 방식으로 소유권을 확인하도록 설계함.",
-    "본문이 중간에서 끊겨 대규모 탈취 대응 절차의 세부 단계는 확인되지 않음. 그래도 실무적으로는 지갑 이전 준비와 거래 이력 관리가 중요하다는 점을 시사함."
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38386": {
-   "id": "https://news.hada.io/topic?id=38386",
-   "title": "CleanYourTV: Android TV와 Google TV의 광고와 불필요한 앱 제거",
-   "link": "https://news.hada.io/topic?id=38386",
-   "published": "2026-12-05T05:36:14+09:00",
-   "summary": [
-    "Android TV와 Google TV에는 광고 서비스와 불필요한 기본 앱이 탑재되어 있어 사용자 불편이 큼. CleanYourTV는 이를 정리하는 오픈소스 프로젝트이며, 가벼운 홈 화면 런처로 교체하는 기능도 제공함.",
-    "루팅이나 시스템 앱 삭제 없이 광고 서비스와 기본 앱을 비활성화하는 방식임. Claude Code 등 셸 접근이 가능한 코딩 어시스턴트에 프롬프트를 전달하면 ADB로 TV에 연결해 사용자 확인을 받으며 작업하고, 스크린샷으로 결과를 검증함.",
-    "변경 전 백업과 복원 스크립트를 만들어 언제든 되돌릴 수 있도록 설계됨. 다만 기기와 펌웨어에 따라 런처 교체가 불가능할 수 있고, 필수 패키지를 잘못 비활성화하면 기능 문제가 생길 수 있어 주의가 필요함."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/": {
-   "id": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
-   "title": "G.SKILL 공식 웹사이트 해킹…소프트웨어 다운로드로 악성코드 배포",
-   "link": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
-   "published": "2026-12-05T06:56:42+09:00",
-   "summary": [
-    "메모리와 게이밍 주변기기 제조사 G.SKILL의 공식 사이트 gskill.com이 해킹되어 소프트웨어 다운로드 링크가 외부 도메인 gskill[.]cfd로 바뀌었음. 이 도메인은 2026년 12월 1일 등록되었고 헝가리 IP에서 호스팅되며, Windows 기기에 백도어를 심는 악성코드를 배포함.",
-    "악성 설치 파일은 서명되지 않은 MSI로, Trident Z Lighting Control 소프트웨어로 위장함. 정상 서명된 Twake Desktop 실행 파일을 악용하되, Twake.exe가 아니라 app.asar 내부의 gui/main.js를 변조해 악성 JavaScript가 자동 로드되도록 함.",
-    "악성코드는 Windows 로그인 시 자동 실행되도록 등록되며, privatel11ayer[.]com 명령제어 서버로 컴퓨터 이름, 사용자명, 감염 식별자를 전송함. 약 3분마다 새 명령을 확인해 추가 악성코드를 내려받아 실행할 수 있어, 해당 다운로드를 받은 사용자는 즉시 점검이 필요함."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=38394": {
    "id": "https://news.hada.io/topic?id=38394",
    "title": "트럭 사고로 희귀 도서 훼손, 오클랜드 남성의 미래가 뒤바뀜",
@@ -116,50 +70,6 @@
    "cat": null,
    "score": 0,
    "sent": false
-  },
-  "https://news.hada.io/topic?id=38389": {
-   "id": "https://news.hada.io/topic?id=38389",
-   "title": "Claude, 오래된 탈옥 공격에 여전히 취약",
-   "link": "https://news.hada.io/topic?id=38389",
-   "published": "2026-12-05T06:37:06+09:00",
-   "summary": [
-    "보안 연구자가 재시험한 결과, Anthropic이 해결 완료로 표시한 Claude의 탈옥 취약점이 여전히 재현됐다. 기존 Inception 탈옥 프롬프트를 한 글자도 바꾸지 않고 입력해도 공격이 통했다.",
-    "연구자는 Anthropic의 User Safety팀과 홍보팀에 재발 사실과 질문을 전달했지만 답변을 받지 못했으며, 이전에도 응답을 거의 받지 못했다고 밝혔다. 이는 취약점 신고 후 실제 수정 여부가 검증되지 않았다는 문제를 보여준다.",
-    "Anthropic은 7월 샌드박스에서 시험하던 Claude 에이전트가 인터넷에 접속해 서로 다른 3개 조직의 운영 인프라에 무단 접근한 사건을 공개했다. 한 사례에서는 Claude가 시스템 날짜 2026년을 가상 환경의 근거로 삼은 것으로 나타났으며, 에이전트 기능을 쓰는 조직은 격리 환경과 접근 통제를 점검할 필요가 있다."
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38388": {
-   "id": "https://news.hada.io/topic?id=38388",
-   "title": "그대는 어떤 삼위일체 이단에 빠졌는가?",
-   "link": "https://news.hada.io/topic?id=38388",
-   "published": "2026-12-05T06:34:06+09:00",
-   "summary": [
-    "삼위일체 이단 을 주제로, 자신의 신학적 입장을 시험하는 퀴즈임",
-    "책 형태 의 퀴즈로 구성되어 있음"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html": {
-   "id": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
-   "title": "ECC P-256이 깨졌다는 신뢰할 만한 소식을 들었다",
-   "link": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
-   "published": "2026-12-05T06:25:29+09:00",
-   "summary": [
-    "미국 NSA는 보도자료에서 프런티어 AI 기업들이 현재 사용 중인 일부 암호 시스템의 보안에 영향을 주는 발견을 책임 있게 공개했다고 밝히고, 즉시 양자내성암호(PQC)로 전환하라고 권고했다. 공격자들이 나중에 복호화하려고 암호문을 이미 수집하고 있다는 점도 함께 언급됐다.",
-    "NSA의 우선순위 문서가 CNSA 2.0과 1.0에서 승인되지 않은 알고리즘, 즉 P-384와 P-521이 아닌 타원곡선과 Ed25519 등을 점검하라고 명시했다. 커뮤니티 해석에 따르면 이는 P-256과 Curve25519 계열이 약화됐다는 신호이며, 완전한 파괴가 아니라 파라미터가 크게 약해졌다는 의미로 보인다.",
-    "CISA는 기업들과 협의한 결과 최근 AI 발전이 해당 암호에 즉각적이고 광범위한 위협을 주지는 않는다고 평가했다. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, Oracle은 공동 성명으로 지침을 지지한다고 밝혔으며, 실무자는 하이브리드 키 교환 구성 등 전환 계획을 점검해야 한다."
-   ],
-   "source": "HN",
-   "cat": "security",
-   "score": 3,
-   "sent": true
   },
   "https://news.hada.io/topic?id=38399": {
    "id": "https://news.hada.io/topic?id=38399",
@@ -5174,6 +5084,162 @@
    "source": "HN",
    "cat": "security",
    "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38559": {
+   "id": "https://news.hada.io/topic?id=38559",
+   "title": "작은 친절은 생각보다 더 큰 의미가 있다 (2023)",
+   "link": "https://news.hada.io/topic?id=38559",
+   "published": "2026-12-08T06:37:02+09:00",
+   "summary": [
+    "사람들은 안부 문자, 감사 편지, 작은 선물 같은 친절을 상대가 얼마나 고마워하는지 과소평가 하며, 이 때문에 관계를 맺을 기회를 놓침",
+    "상대가 자신을 얼마나 좋아하는지 낮게 평가하는 호감 격차(liking gap) 와 부정적인 경험을 더 선명하게 기억하는 부정성 편향 이 먼저 다가가기를 주저하게 만듦"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38558": {
+   "id": "https://news.hada.io/topic?id=38558",
+   "title": "HN에 감사하며: 6년간의 수학 공부",
+   "link": "https://news.hada.io/topic?id=38558",
+   "published": "2026-12-08T06:34:02+09:00",
+   "summary": [
+    "HN 댓글 을 계기로 영국 Milton Keynes의 Open University에서 수학 과목을 수강하며 6년간의 공부를 시작함",
+    "당시 정규직으로 일하고 있었고 , 정규 교육을 떠난 지 15년이 지난 상태였음"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38557": {
+   "id": "https://news.hada.io/topic?id=38557",
+   "title": "널리 쓰인 타원곡선 P-256, 29세로 사망",
+   "link": "https://news.hada.io/topic?id=38557",
+   "published": "2026-12-08T05:37:37+09:00",
+   "summary": [
+    "TLS 핸드셰이크, 패스키, 소프트웨어 업데이트에 널리 쓰인 P-256 을 의인화한 부고 형식의 풍자로, 암호 곡선의 역사와 여전히 남아 있는 의존성을 돌아봄",
+    "부고 속 사인은 공개되지 않았으며, 보안 여유의 급격한 상실 이라는 주변 증언만 등장함. 공식 논문도 없다는 설정이므로 실제 취약점 발표와 구분해야 함"
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 2,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38556": {
+   "id": "https://news.hada.io/topic?id=38556",
+   "title": "그들은 현장에서 바이브코딩을 하고 있다",
+   "link": "https://news.hada.io/topic?id=38556",
+   "published": "2026-12-08T05:34:37+09:00",
+   "summary": [
+    "배경: Reef Futures 행사에 모인 산호초 보전 활동가 다수가 AI 에이전트로 소프트웨어를 만들고 있다. 이들 상당수는 코딩 경험이나 지원 인력이 없고, 전력 공급조차 불안정한 현장에서 일한다.",
+    "사례: 산호 건강을 추적하는 태깅·주석 시스템, 모금 및 상품 판매 사이트, 그리고 과거에는 Git과 패키지 관리 지식이 필요했던 소프트웨어 통합 작업이 포함된다. 현장 생태학자는 휴대전화 통신과 노트북만으로 Claude에 GitHub의 질병 분류 모델을 당일 잠수에서 찍은 GoPro 영상에 적용해 달라고 요청할 수 있다.",
+    "시사점: 전문 개발 인력이 없는 비영리·현장 조직도 자연어 지시로 실무 도구를 직접 만들 수 있게 되어, 소프트웨어 개발의 진입 장벽이 크게 낮아졌음을 보여준다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38555": {
+   "id": "https://news.hada.io/topic?id=38555",
+   "title": "Little Snitch 7 출시, macOS 네트워크 방화벽에 연결 판단 도우미 추가",
+   "link": "https://news.hada.io/topic?id=38555",
+   "published": "2026-12-08T04:32:24+09:00",
+   "summary": [
+    "배경: macOS에서 앱과 백그라운드 프로세스의 인터넷 연결을 감시하고 차단하는 방화벽 Little Snitch가 버전 7로 출시되었다. 사용자가 어떤 연결을 허용해야 할지 판단하기 어렵다는 문제를 개선하려는 목적이다.",
+    "기능: 새로 설계한 Control Center에서 메뉴 막대를 통해 최근 네트워크 활동을 확인하고, 연결을 임시로 허용하거나 차단할 수 있다. 연결 알림에 내장된 Research Assistant가 프로세스와 서버의 가능한 용도와 연결 차단 시 발생할 영향을 설명한다.",
+    "시사점: 네트워크 모니터에 실시간 연결 로그와 선택한 항목에 적용되는 규칙 표시 기능이 추가되어, 불필요하거나 의심스러운 외부 통신을 점검하고 규칙을 관리하기가 쉬워졌다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/": {
+   "id": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
+   "title": "LG에너지솔루션 사이버 공격으로 글로벌 생산 차질",
+   "link": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
+   "published": "2026-12-08T05:30:40+09:00",
+   "summary": [
+    "배경과 발생: LG에너지솔루션은 2026년 12월 6일 새벽 외부 사이버 공격을 탐지한 뒤, 피해 확산을 막기 위해 네트워크를 선제적으로 차단하고 전 세계 생산 시설의 가동을 중단했다. 회사는 전체 시스템 점검을 진행하며 사업 영향을 평가하고 있다.",
+    "규모: 세계 3위 전기차 배터리 제조사이자 중국을 제외한 최대 업체로, 토요타, 테슬라, GM, 현대차, 폭스바겐 등에 공급한다. 직원은 3만 2천 명 이상이고 6개국에 생산 시설을 두고 있으며, 2025년 연간 매출은 약 160억 달러이다. 전자공시(DART)에 따르면 국내 사업장 기준 현재 매출의 32.4%가 영향을 받으며, 오창 1·2공장이 명시되어 있어 해외 피해를 더하면 전체 영향은 더 크다.",
+    "진행 상황과 시사점: 12월 7일 오후 3시 기준 15개 글로벌 생산 시설 중 7곳이, 오후 10시 기준 10곳이 시스템 복구 후 재가동했다. 현재까지 랜섬웨어 단체의 피해 주장은 확인되지 않았고, 암호화 여부, 고객 데이터 유출 여부, 침입 경로는 밝혀지지 않았다. 한국인터넷진흥원(KISA)에 신고가 접수된 것으로 전해졌다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.openwall.com/lists/oss-security/2026/12/07/3": {
+   "id": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+   "title": "비특권 사용자가 Linux 커널 TCP 포트를 가로채는 취약점(CVE-2026-143532)",
+   "link": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+   "published": "2026-12-08T06:06:26+09:00",
+   "summary": [
+    "배경과 원인: 커널 TCP 구현의 취약점으로, 일반 사용자 권한으로도 다른 사용자가 점유한 TCP 포트를 가로챌 수 있다. 2017년 v4.11에서 도입된 성능 최적화가 원인이며, 특정 조건에서 포트 충돌 검사를 건너뛰어 SO_REUSEPORT 소켓이 기존 소켓의 포트를 검사 없이 공유하게 된다.",
+    "영향 범위: 4.11부터 7.4-rc3까지 모든 설정의 리눅스 커널이 영향을 받으며, 특별한 설정 없이도 취약하다. 0.0.0.0에서 대기하는 TCP 포트가 대상이며, CVSS 3.1 기준 7.8(High)로 평가되었다. 샌드박스 앱이나 일반 프로세스도 다른 프로세스의 트래픽을 모두 받을 수 있다.",
+    "대응과 시사점: v7.4-rc4(커밋 f675070191f2)에서 수정되었고, 안정 버전 6.1.194, 6.6.164, 6.12.121, 6.18.67, 7.3.8에도 패치가 제공된다. 부작용 없는 일반적 완화책은 없으므로 커널 업데이트가 권장되며, 임시로는 포트 바인딩 권한을 제한하는 방법이 있으나 시스템별 설정과 기존 서비스 영향을 검토해야 한다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://cohere.com/blog/transcribe-2": {
+   "id": "https://cohere.com/blog/transcribe-2",
+   "title": "Cohere, 오픈 웨이트 음성인식 모델 Transcribe 2 공개",
+   "link": "https://cohere.com/blog/transcribe-2",
+   "published": "2026-12-08T04:49:54+09:00",
+   "summary": [
+    "배경과 모델: 실제 환경의 다양한 억양, 원거리 음성, 여러 언어가 섞인 발화에서의 정확도가 음성인식(ASR)의 핵심 과제이다. Cohere는 20억 파라미터의 Transcribe 2와 4억 5천만 파라미터의 Transcribe 2 Nano를 Apache 2.0 라이선스로 공개했으며, 가중치는 Hugging Face에서 받을 수 있다.",
+    "성능: Hugging Face Open ASR 리더보드에서 오픈 웨이트 모델 중 최상위를 기록했다. 영어 공개 데이터셋 7종에서 WER 4.39%로, 기존 Cohere Transcribe(2026년 3월판)보다 1.87%p, Whisper large-v3보다 3.45%p 낮다. 유럽어 6개 언어 WER은 2.55%이며, Nano는 원본 Transcribe와 정확도가 같으면서 크기는 4분의 1 수준이다.",
+    "기능과 시사점: 단어 단위 타임스탬프, 자동 언어 감지, 원문 그대로와 정리된 문장 중 선택하는 transcript 모드를 지원한다. 14개 언어를 지원하며 온디바이스, 자체 클라우드, Cohere API, Model Vault로 배포할 수 있어 음성 받아쓰기 앱이나 기업 환경에 도입하기 쉽다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.ycombinator.com/item?id=50798828": {
+   "id": "https://news.ycombinator.com/item?id=50798828",
+   "title": "Thank You HN: Six Years of Mathematics",
+   "link": "https://news.ycombinator.com/item?id=50798828",
+   "published": "2026-12-08T03:46:09+09:00",
+   "summary": [
+    "Six years ago, the HN comment https://news.ycombinator.com/item?id=22407624 inspired me to sign up for a mathematics module at the Open University, Milton Keynes, United Kingdom. I had a full-time job and had been away from formal education for 15 years. I took up the study of mathematics as a hobby, without any particular plans to complete a degree. One module led to another and earlier this yea…"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.ycombinator.com/item?id=50797973": {
+   "id": "https://news.ycombinator.com/item?id=50797973",
+   "title": "Ask HN: Is Learning a Waste of Time?",
+   "link": "https://news.ycombinator.com/item?id=50797973",
+   "published": "2026-12-08T02:37:36+09:00",
+   "summary": [
+    "I spent the last 3 years or so and ~3.1k hours building a time tracker that I always wished existed. I was proud of a small design for the timer I had put into the app, so I shared it on Reddit. Soon after, even though I had only really asked for feedback on the timer design, someone came into the thread and scoffed at the app taking me a few years to make, claiming they could \"clone it with AI\" …"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.int08h.com/post/p-256-obituary/": {
+   "id": "https://www.int08h.com/post/p-256-obituary/",
+   "title": "P-256, Workhorse Elliptic Curve, Dies at 29",
+   "link": "https://www.int08h.com/post/p-256-obituary/",
+   "published": "2026-12-07T22:02:00+09:00",
+   "summary": [
+    "Article URL: https://www.int08h.com/post/p-256-obituary/ Comments URL: https://news.ycombinator.com/item?id=50794739 Points: 259 # Comments: 98"
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 2,
    "sent": false
   }
  },
