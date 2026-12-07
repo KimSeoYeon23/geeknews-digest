@@ -1,37 +1,5 @@
 {
  "items": {
-  "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html": {
-   "id": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
-   "title": "GitHub 커밋 기록에서 중국어권 해커의 스파이 명령 80,409건 노출",
-   "link": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
-   "published": "2026-12-04T21:02:04+09:00",
-   "summary": [
-    "GitHub를 C2(명령제어) 서버로 사용한 침해 세트가 공개된 뒤, 커밋 기록 분석을 통해 약 2년간 이어진 더 넓은 사이버 스파이 캠페인이 드러났다. 'Operation ShadowCloud'로 명명된 이 클러스터는 아시아와 아프리카의 정부 기관을 겨냥해 GitDoor, GraphDoor 같은 백도어를 사용해 왔다.",
-    "Apiiro는 12월 2일 후속 보고서에서 GitDoor 백도어를 통해 GitHub로 전송된 스파이 명령 80,409건과 23개국 피해자를 확인했으며, 연결된 운영자 저장소는 104개라고 밝혔다. 가장 이른 명령은 2024년 11월로 거슬러 올라가며, 피해자로부터 요청된 파일은 2,902개에 달한다. 주로 정부·외교, 군사·국방, 자격증명, 메일 데이터, LINE·Signal·Telegram·WhatsApp 메신저 정보가 대상이었다.",
-    "표적 국가는 미국, 페루, 브라질, 이탈리아, 우간다, 인도, 태국, 베트남, 대만, 필리핀 등 5개 대륙에 걸쳐 있다. 공개 이후에도 활동은 계속되었고, 2026년 11월 23일 필리핀 국가영양위원회를 공격한 사례도 확인되었다. 운영자들은 Windows 프로그램 494개를 업로드했으며 그중 347개는 VirusTotal에 기록이 없었다.",
-    "확인된 도구 중에는 CVE-2026-42980 Windows 커널 익스플로잇이 포함된다. 이 취약점은 2026년 6월 Microsoft가 패치한 것으로, 대만 국민당(KMT) 관련 저장소를 통해 Exchange 2010 서버에 한 차례 업로드되었다. 연구원은 이것이 7월 공개된 PoC를 백도어 실행에 맞게 수정한 것으로 보며, 실제 성공 여부는 확인되지 않았다고 밝혔다. 실무적으로는 패치 미적용 환경에서 n-day 공격이 실제 배치되고 있다는 점에 유의해야 한다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/": {
-   "id": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
-   "title": "OpenEMR 의료 소프트웨어 취약점, 자격증명 탈취에 악용",
-   "link": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
-   "published": "2026-12-04T22:05:24+09:00",
-   "summary": [
-    "오픈소스 전자의무기록(EHR) 시스템 OpenEMR의 여러 취약점이 공개 후 24시간 이내에 공격자들에게 악용되기 시작했다. OpenEMR은 전 세계 10만 곳 이상의 의료기관에서 약 2억 명의 환자 정보를 관리하는 데 쓰이는 시스템이다.",
-    "VulnCheck 허니팟에서 7개국 14개 IP 주소로부터 1,000건이 넘는 공격이 기록되었으며, 11월 9일부터 27일까지 OpenEMR 전용 공격 1,053건이 포착되었다. 악용된 취약점은 8개로, 수술비 시트 SQL 인젝션(CVE-2026-124469, 594건)이 가장 많았고, 임의 파일 읽기/쓰기, 환자 검색 인증 우회, OS 명령 주입 등이 포함되었다.",
-    "공격 후 활동은 주로 자격증명 탈취와 PHP 웹셸 배포였으며 4분 이내에 이루어졌다. 한 IP는 여러 아키텍처용 임플란트를 배포해 권한이 허용되면 SSH 백도어까지 설치했다. 이 취약점들은 장기간 악용되었음에도 아직 CISA KEV 카탈로그에 등재되지 않았다.",
-    "대응을 위해 8.5.0 버전으로 즉시 업그레이드해야 하며, 즉시 패치가 어렵다면 해당 시스템의 직접 인터넷 접근을 차단해야 한다. 외부에 노출된 취약 인스턴스는 VulnCheck 보고서의 침해지표(IoC), 특히 웹셸과 SSH 키를 점검해야 한다. 의료 데이터 특성상 침해 시 피해 영향이 크다는 점에서 우선순위를 높게 두어야 한다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=38372": {
    "id": "https://news.hada.io/topic?id=38372",
    "title": "Personal Finance in Claude - 은행과 카드 계좌를 연결해 개인 재무를 묻는 기능",
@@ -74,20 +42,6 @@
    "score": 0,
    "sent": false
   },
-  "https://news.hada.io/topic?id=38369": {
-   "id": "https://news.hada.io/topic?id=38369",
-   "title": "eMudhra의 d=4 개인키를 발견할 뻔한 이야기",
-   "link": "https://news.hada.io/topic?id=38369",
-   "published": "2026-12-04T22:32:44+09:00",
-   "summary": [
-    "인증기관 eMudhra 의 여러 인증서 발급용 개인키가 극도로 작은 정수였으며, 하나는 d=4 , 나머지도 모두 1바이트에 들어가는 값이었음",
-    "취약한 공개키 탐지 도구 badkeys 에는 사건 발견 11개월 전부터 작은 타원곡선 개인키를 검사하자는 요청이 있었고, 개발자는 키 생성 스크립트와 검사 대상 인증서까지 확보한 상태였음"
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
   "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/": {
    "id": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
    "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
@@ -126,45 +80,6 @@
    "cat": null,
    "score": 0,
    "sent": false
-  },
-  "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/": {
-   "id": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
-   "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-   "link": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
-   "published": "2026-12-04T22:35:38+09:00",
-   "summary": [
-    "Article URL: https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/ Comments URL: https://news.ycombinator.com/item?id=50760520 Points: 265 # Comments: 114"
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
-  "https://teodordermendzhiev.com/writing/why-arent-we-working-less/": {
-   "id": "https://teodordermendzhiev.com/writing/why-arent-we-working-less/",
-   "title": "Why Aren't We Working Less?",
-   "link": "https://teodordermendzhiev.com/writing/why-arent-we-working-less/",
-   "published": "2026-12-04T22:21:58+09:00",
-   "summary": [
-    "Article URL: https://teodordermendzhiev.com/writing/why-arent-we-working-less/ Comments URL: https://news.ycombinator.com/item?id=50760374 Points: 208 # Comments: 296"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/": {
-   "id": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
-   "title": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
-   "link": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
-   "published": "2026-12-04T21:37:52+09:00",
-   "summary": [
-    "Article URL: https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/ Comments URL: https://news.ycombinator.com/item?id=50759957 Points: 210 # Comments: 71"
-   ],
-   "source": "HN",
-   "cat": "security",
-   "score": 4,
-   "sent": true
   },
   "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model": {
    "id": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
@@ -403,21 +318,6 @@
    "cat": null,
    "score": 0,
    "sent": false
-  },
-  "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off": {
-   "id": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
-   "title": "OpenAI 매출 목표 미달 우려로 기술주 매도세",
-   "link": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
-   "published": "2026-12-04T22:52:04+09:00",
-   "summary": [
-    "Guardian 기사 제목에 따르면 OpenAI가 매출 목표를 채우지 못할 수 있다는 우려가 확산되면서 기술주 매도세가 촉발됐다.",
-    "수집된 본문에는 기사 내용 대신 사이트 메뉴와 구독 안내만 포함돼 있어, 구체적인 매출 수치, 목표 금액, 주가 변동 폭은 확인할 수 없다.",
-    "Hacker News에서는 146 포인트와 댓글 99개로 주목받았다. 세부 수치는 원문에서 직접 확인해야 정확히 파악할 수 있다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
   },
   "https://news.hada.io/topic?id=38382": {
    "id": "https://news.hada.io/topic?id=38382",
@@ -4958,19 +4858,6 @@
    "score": 4,
    "sent": false
   },
-  "https://dbushell.com/2026/11/16/visited-links/": {
-   "id": "https://dbushell.com/2026/11/16/visited-links/",
-   "title": "Visited Links Are Purple",
-   "link": "https://dbushell.com/2026/11/16/visited-links/",
-   "published": "2026-12-04T22:40:08+09:00",
-   "summary": [
-    "Article URL: https://dbushell.com/2026/11/16/visited-links/ Comments URL: https://news.ycombinator.com/item?id=50760568 Points: 129 # Comments: 56"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73303": {
    "id": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73303",
    "title": "NVIDIA 제품 보안 업데이트 권고",
@@ -4984,6 +4871,191 @@
    "source": "KISA",
    "cat": "security",
    "score": 5,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38539": {
+   "id": "https://news.hada.io/topic?id=38539",
+   "title": "Show HN: 독일 Enigma 암호 기계의 작동 원리를 단계별로 살펴보기",
+   "link": "https://news.hada.io/topic?id=38539",
+   "published": "2026-12-07T21:36:32+09:00",
+   "summary": [
+    "배터리와 전구로 이루어진 단순 회로부터 로터, 반사판, 회전 기구, 플러그보드 까지 직접 조작하며 Enigma의 암호화 원리를 살펴볼 수 있는 대화형 해설임",
+    "키를 누를 때마다 로터가 회전 해 문자 치환 규칙이 바뀌며, 고정된 치환 암호의 문자 빈도 분석 취약점을 보완함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38537": {
+   "id": "https://news.hada.io/topic?id=38537",
+   "title": "소프트웨어 산업을 탄생시킨 역량 격차는 이제 사라졌다",
+   "link": "https://news.hada.io/topic?id=38537",
+   "published": "2026-12-07T21:01:02+09:00",
+   "summary": [
+    "소프트웨어 산업은 대부분의 사람이 직접 소프트웨어를 만들지 못한다는 제약 위에서 성장했지만, AI로 개발 고정비가 급감 하면서 한 사람만을 위한 소프트웨어도 만들 수 있게 됨",
+    "로드맵, 티켓 대기열, 구매 우선 원칙은 개발 시간이 희소하던 시대의 규칙 임. 제약이 줄어도 이 규칙을 그대로 유지하면 AI 도입의 이익을 충분히 얻기 어려움"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html": {
+   "id": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
+   "title": "폴란드 총리",
+   "link": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
+   "published": "2026-12-07T20:39:40+09:00",
+   "summary": [
+    "Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to private data the former governing party of the country gathered from spying on political opponents, including himself and his family. \"Poland was ruled for years by an organized criminal group,\" Tusk wrote in an X post, referring to the Law and Justice ("
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/": {
+   "id": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
+   "title": "TeamViewer, 최고 심각도 원격코드실행 취약점 체인 긴급 패치 촉구",
+   "link": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
+   "published": "2026-12-07T21:21:42+09:00",
+   "summary": [
+    "원격 접속 소프트웨어 업체 TeamViewer는 공격자가 미패치 시스템에서 원격으로 코드를 실행할 수 있는 취약점 체인을 수정했다고 밝히고 고객에게 즉시 업데이트를 권고했다. 취약점은 CVE-2026-125690으로 최고 심각도이며, TeamViewer Remote, Tensor, ONE에 영향을 준다.",
+    "인증 없이 공격할 수 있고 공격 복잡도가 낮으며 사용자 상호작용도 필요하지 않다. 회사는 PoC 공개나 실제 악용 흔적은 확인되지 않았다고 밝혔고, 기술 세부 정보는 고객이 업데이트할 시간을 주기 위해 공개하지 않았다.",
+    "회사는 서버 측 보호 조치로 영향받는 버전 기기가 기존에 연결된 파트너의 접속만 허용하도록 했다. 패치를 즉시 적용할 수 없는 고객에게는 모든 TeamViewer 앱과 서비스를 중지하라고 안내했으며, DEX, Frontline, Engage는 영향이 없다고 밝혔다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/": {
+   "id": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+   "title": "TeamViewer 원격 코드 실행 취약점(RCE) 관련 해커뉴스 게시물",
+   "link": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+   "published": "2026-12-07T20:35:17+09:00",
+   "summary": [
+    "Hacker News에 TeamViewer 원격 코드 실행 취약점을 다룬 게시물이 올라왔으며, 원문 링크는 TeamViewer 보안 공지 TV-2026-1017을 가리킨다. 게시 시점 기준 점수는 217점, 댓글은 50개다.",
+    "수집된 본문은 웹 페이지 스타일시트 코드뿐이라 취약점의 구체적 기술 내용, 영향 범위, 악용 여부는 확인되지 않는다.",
+    "따라서 이 항목만으로는 세부 공격 방식을 판단하기 어렵고, TeamViewer 사용자는 공식 보안 공지와 최신 버전 업데이트 여부를 직접 확인하는 것이 필요하다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/": {
+   "id": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+   "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+   "link": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+   "published": "2026-12-07T19:46:20+09:00",
+   "summary": [
+    "Article URL: https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/ Comments URL: https://news.ycombinator.com/item?id=50793627 Points: 181 # Comments: 46"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://wasmdroid.dev/": {
+   "id": "https://wasmdroid.dev/",
+   "title": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
+   "link": "https://wasmdroid.dev/",
+   "published": "2026-12-07T18:06:27+09:00",
+   "summary": [
+    "Article URL: https://wasmdroid.dev/ Comments URL: https://news.ycombinator.com/item?id=50792971 Points: 101 # Comments: 25"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://matduggan.com/so-all-software-is-free-as-in-money-now/": {
+   "id": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
+   "title": "So all software is free as in money now?",
+   "link": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
+   "published": "2026-12-07T17:43:46+09:00",
+   "summary": [
+    "Article URL: https://matduggan.com/so-all-software-is-free-as-in-money-now/ Comments URL: https://news.ycombinator.com/item?id=50792816 Points: 145 # Comments: 127"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html": {
+   "id": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+   "title": "AI 수학의 실제 모습: 서브 n log n 곱셈 알고리즘 살펴보기",
+   "link": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+   "published": "2026-12-07T16:08:03+09:00",
+   "summary": [
+    "최근 AI가 정수 곱셈의 서브 n log n 알고리즘, O(n^{9/4}) 행렬 곱셈, 지수 시간 가설 반증, 격자에 대한 양자 준다항시간 공격 등 여러 알고리즘 성과를 냈다고 소개된다. 일부 보고서에는 타원곡선을 O(n^{1/3})에 공격하는 결과가 있다는 소문도 있으나 확인된 내용은 아니다.",
+    "대부분의 결과는 점근적 실행시간은 뛰어나지만 상수 인자가 너무 커서 실용적 크기에서는 의미가 없는 이른바 은하급(galactic) 알고리즘이라는 점이 지적된다. 글은 이를 설명하기 위해 기존 O(n log^{1+ε} n) 곱셈 알고리즘의 FFT 구조부터 정리한다.",
+    "새 알고리즘은 FFT 크기를 2의 거듭제곱이 아니라 서로 다른 소수들의 곱으로 잡고, 인덱스를 k차원 직사각형에 재배열해 각 축마다 작은 FFT를 수행하는 방식이다. 이 글은 AI가 만든 알고리즘의 구조와 한계, 향후 AI 수학 발전의 상한선에 대한 질문을 함께 던진다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210046": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210046",
+   "title": "부산시설공단 해킹…공영주차장 이용객 차량번호·신용카드 번호 유출 우려",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210046",
+   "published": "2026-12-07T22:51:06+09:00",
+   "summary": [
+    "부산시설공단이 운영하는 공영주차장의 구형 주차정보시스템에서 악성코드에 의한 개인정보 유출 의심 정황이 12월 4일경 확인됐다. 유출 가능성이 있는 항목은 이름, 차량번호, 휴대전화번호, 일부 신용카드 번호로, 공단은 12월 7일 홈페이지에 안내문을 공개하고 사과했다.",
+    "공단은 사고를 인지한 즉시 해당 시스템에 긴급 보안점검과 네트워크 격리 조치를 실시했다. 사고 원인, 실제 유출 여부, 피해 인원, 데이터 반출 규모, 악성코드 종류와 최초 침투 경로는 아직 공개되지 않았다.",
+    "이번 사고는 현재 사용 중인 신규 시스템이 아니라 구형 시스템에서 발생했고 과거 이용객의 카드번호가 남아 있었다는 점이 문제다. 명의도용, 보이스피싱, 파밍 등 2차 피해가 우려되며, 구형 시스템의 개인정보 파기와 암호화 적용 여부를 점검할 필요가 있다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210045": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210045",
+   "title": "[단독] 부산디자인진흥원 아시아디자인플랫폼 해킹…개인정보 유출 확인, 서비스 전면 중단",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210045",
+   "published": "2026-12-07T22:40:12+09:00",
+   "summary": [
+    "부산디자인진흥원이 운영하는 아시아디자인플랫폼(ADP)이 외부 해킹을 받아 일부 개인정보가 유출된 사실이 확인됐다. 진흥원은 12월 3일 사고를 최초 인지했고, 12월 4일 개인정보 유출 가능성 통지 및 피해 예방 안내문(공고 제2026-191호)을 공개했다.",
+    "외부 공격자가 시스템에 불법 접근해 일부 첨부파일을 무단 다운로드했으며, DB와 서버에 대한 비인가 접근 정황도 발견됐다. 조사 대상 침해 기간은 10월 3일부터 12월 4일까지 약 두 달이다.",
+    "유출 가능 항목은 회원 아이디, 성명, 생년월일, 연락처, 이메일, 주소, 소속, 비밀번호 관련 정보와 계정 인증정보다. 증빙자료에 포함된 주민등록번호와 금융정보도 유출됐을 가능성이 있어 명의도용과 금융사기 위험이 크며, 진흥원은 12월 3일 서비스를 전면 중단하고 12월 4일 피해 서버의 외부 통신을 차단했다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210044": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210044",
+   "title": "[단독] 행복ICT 해킹, 2022년 서비스 종료한 김포로컬푸드 개인정보까지 유출 정황",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210044",
+   "published": "2026-12-07T22:30:49+09:00",
+   "summary": [
+    "스마트로컬푸드 시스템을 운영하는 재단법인 행복ICT가 해킹을 당해 세종로컬푸드와 김포로컬푸드의 회원, 생산자, 관리자 개인정보가 유출될 가능성이 확인됐다. 특히 2022년 서비스를 종료한 김포로컬푸드의 개인정보까지 남아 있어 위험에 노출됐다.",
+    "행복ICT는 12월 4일 오후 8시 35분경 외부 보안관제로부터 비정상 접근 시도를 통보받았고, 일부 개인정보가 담긴 DB 덤프 파일이 서버 내부에 생성된 것을 확인했다. 같은 날 오후 11시 58분 KISA에 침해사고를 신고했으며, 비인가 접근 차단과 시스템 계정 비밀번호 전면 교체를 진행하고 있다.",
+    "유출 가능 항목은 회원의 이름, 전화번호, 주소, 생년월일, 생산자의 정산계좌 정보, 관리자의 아이디와 암호화된 비밀번호 등이다. 행복ICT는 신용카드 정보, 주민등록번호, 암호화되지 않은 비밀번호는 포함되지 않았다고 밝혔다. 개인정보보호법 제21조에 따라 불필요해진 정보는 지체 없이 파기해야 하므로 위탁업체의 보관·파기 실태와 다른 지역 시스템 피해 여부를 점검할 필요가 있다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210043": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210043",
+   "title": "행복ICT 서버 해킹…세종로컬푸드 회원·생산자 개인정보 유출 우려",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210043",
+   "published": "2026-12-07T22:16:42+09:00",
+   "summary": [
+    "세종로컬푸드 직매장 싱싱장터의 스마트로컬푸드 시스템을 운영·관리하는 행복ICT의 서버가 침해를 당해 회원과 생산자의 개인정보가 유출될 가능성이 제기됐다. 세종로컬푸드는 12월 7일 홈페이지에 개인정보 유출 가능성과 피해 예방 안내문을 공개했다.",
+    "행복ICT는 12월 4일 오후 8시 35분경 DB 서버에 대한 외부 비인가 접근 정황을 인지하고 KISA에 침해사고를 신고했다. 긴급 점검 과정에서 회원, 생산자, 관리자 개인정보가 담긴 DB 덤프 파일이 서버 내부에 생성된 것이 확인됐다.",
+    "행복ICT는 사고 인지 사흘 뒤인 12월 7일 오후 2시 31분경 세종로컬푸드에 사고 사실을 통보했다. 회원은 이름, 전화번호, 주소, 생년월일이, 생산자는 정산계좌 정보가 유출 가능성이 있으며, 실제 외부 반출 여부와 피해 규모는 아직 확인되지 않았다. 생산자 계좌를 노린 보이스피싱과 허위 정산 안내에 대한 주의가 필요하다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
    "sent": false
   }
  },
