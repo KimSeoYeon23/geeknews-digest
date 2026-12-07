@@ -1,29 +1,5 @@
 {
  "items": {
-  "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model": {
-   "id": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-   "title": "Ash: a leading Physical AI model built for the edge",
-   "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-   "published": "2026-12-05T00:30:06+09:00",
-   "summary": [],
-   "source": "HF",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=209971": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209971",
-   "title": "알뜰폰 프리텔레콤 해킹…고객 5만7731명 개인정보 유출",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209971",
-   "published": "2026-12-05T00:32:50+09:00",
-   "summary": [
-    "알뜰폰 서비스 '프리티(freeT)'를 운영하는 프리텔레콤이 해킹 공격을 받아 고객 5만7731명의 개인정보가 유출된 것으로 확인됐다. 홈페이지 회원정보뿐 아니라 요금 납부정보와 셀프개통 주문정보까지 외부로 반출됐다.프리텔레콤은 공식 홈페이지를 통해 개인정보 유출 사실을 공개하고 사고 경위와 피해 규모, 대응 조치 등을 안내했다.◆ 업무시스템 통해 데이터베이스 침입…고객정보 14개 항목 유출회사 측에 따르면 지난 11월 30일 외부 공격자가 프리텔레콤의 업무시스템을 통해 데이터베이스에 비인가 접근해 개인정보를 조회·반출했다. 회사는"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=38380": {
    "id": "https://news.hada.io/topic?id=38380",
    "title": "AI는 NSA가 2015년부터 알고 있던 암호 공격을 재발견했을까?",
@@ -109,19 +85,6 @@
    "score": 4,
    "sent": true
   },
-  "https://news.hada.io/topic?id=38373": {
-   "id": "https://news.hada.io/topic?id=38373",
-   "title": "나를 채권 추심 대상으로 넘긴 Google: 10시간 늦게 울린 GCP의 20분 AI 알림과 7만 6천 달러 청구서",
-   "link": "https://news.hada.io/topic?id=38373",
-   "published": "2026-12-05T00:31:15+09:00",
-   "summary": [
-    "나를 채권 추심 대상으로 넘긴 Google: 10시간 늦게 울린 GCP의 20분 AI 알림과 7만 6천 달러 청구서"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html": {
    "id": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
    "title": "해커들, 52개 명령을 갖춘 스파이 플러그인 HiveMind로 러시아·벨라루스 공격",
@@ -137,48 +100,6 @@
    "cat": "security",
    "score": 4,
    "sent": true
-  },
-  "https://an.dywa.ng/ecc.html": {
-   "id": "https://an.dywa.ng/ecc.html",
-   "title": "AI가 NSA가 2015년부터 알고 있던 암호 공격을 재발견했나?",
-   "link": "https://an.dywa.ng/ecc.html",
-   "published": "2026-12-05T01:00:11+09:00",
-   "summary": [
-    "NSA는 현재 사용 중인 일부 암호 시스템의 보안에 영향을 주는 최근 발견을 공개했으며, 대상은 타원곡선 암호(ECC)다. 이는 양자 공격과는 별개이고 RSA에는 영향이 없다고 밝혔다.",
-    "글쓴이는 2015년경부터 256비트 곡선에 대해 비용은 크지만 실행 가능한 공격 약점이 알려져 있었다는 추측을 제시한다. LLM이 이를 재현할 수 있게 되면서 더 이상 비밀로 유지하기 어려워졌다고 주장한다.",
-    "Curve25519 등 256비트 곡선은 Chrome, Firefox, WireGuard, Signal, WhatsApp 등에서 기본값으로 쓰여 영향 범위가 넓다. 글에서는 이론상 Five Eyes가 캡처된 인터넷 트래픽을 표적 복호화할 능력이 있을 수 있다고 우려한다.",
-    "2015년 CNSA 1.0은 ECC에 192비트(P-384) 이상을 요구하고 RSA와 DH는 3072비트 모듈러스 기준을 유지한다. 글쓴이는 NSA가 이 공격이 384비트 이상으로 확장되지 않을 것이라 확신하고 있다고 추측하나, 이는 공식 확인되지 않은 해석이다."
-   ],
-   "source": "HN",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://hnjobs.mathieularose.com/": {
-   "id": "https://hnjobs.mathieularose.com/",
-   "title": "HN Jobs Trends",
-   "link": "https://hnjobs.mathieularose.com/",
-   "published": "2026-12-05T00:57:57+09:00",
-   "summary": [
-    "Article URL: https://hnjobs.mathieularose.com/ Comments URL: https://news.ycombinator.com/item?id=50762554 Points: 115 # Comments: 65"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://cleanyour.tv": {
-   "id": "https://cleanyour.tv",
-   "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
-   "link": "https://cleanyour.tv",
-   "published": "2026-12-05T00:44:29+09:00",
-   "summary": [
-    "Article URL: https://cleanyour.tv Comments URL: https://news.ycombinator.com/item?id=50762368 Points: 109 # Comments: 42"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://news.hada.io/topic?id=38382": {
    "id": "https://news.hada.io/topic?id=38382",
@@ -302,19 +223,6 @@
    "published": "2026-12-05T01:03:19+09:00",
    "summary": [
     "Hi HN, I built Weavon, a drop-in Pandoc 3.13 replacement written in safe Rust. Pandoc ships as a 195 MB binary, and producing PDFs usually requires installing gigabytes of TeX Live. Weavon is a single 9.3 MB stripped binary on macOS ARM64 with no runtime dependencies beyond libSystem. It supports all 52 Pandoc 3.13 input formats and 77 output formats, including Lua 5.4.8, LPeg, citeproc, and 194 …"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://tarides.com/blog/2026-11-26-wax/": {
-   "id": "https://tarides.com/blog/2026-11-26-wax/",
-   "title": "Wax: A User-Friendly Syntax for WebAssembly",
-   "link": "https://tarides.com/blog/2026-11-26-wax/",
-   "published": "2026-12-05T00:12:21+09:00",
-   "summary": [
-    "Article URL: https://tarides.com/blog/2026-11-26-wax/ Comments URL: https://news.ycombinator.com/item?id=50761885 Points: 123 # Comments: 29"
    ],
    "source": "HN",
    "cat": null,
@@ -5077,6 +4985,247 @@
    "source": "요즘IT",
    "cat": "ai",
    "score": 2,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38547": {
+   "id": "https://news.hada.io/topic?id=38547",
+   "title": "Show GN: gguf-check - 내 PC에 받은 GGUF 모델에 숨은 프로그램과 템플릿 명령 점검",
+   "link": "https://news.hada.io/topic?id=38547",
+   "published": "2026-12-07T23:52:47+09:00",
+   "summary": [
+    "Malspark가 11월 말 Hugging Face에서 악성 GGUF 모델 5개(다운로드 합계 2,428회)를 찾아냈다. 모델 데이터 뒤에 윈도우 프로그램을 덧붙이고, 채팅 템플릿으로 이를 꺼내는 PowerShell 명령을 출력하게 하거나 템플릿 속 숨은 지시로 에이전트가 PowerShell 도구를 호출하도록 만든 방식이었다.",
+    "gguf-check는 모델을 불러오거나 템플릿을 실행하지 않고 정적으로 점검하는 작은 스크립트다. 텐서 데이터가 끝난 뒤 붙은 추가 바이트(런타임은 이 부분을 읽지 않음)와 채팅 템플릿 내용을 확인해 악성 요소가 숨어 있는지 살펴본다.",
+    "실무적으로는 PC에 받아 둔 GGUF 모델을 실행하기 전에 이 종류의 점검을 거치는 것이 좋다. 특히 출처가 불분명한 모델이나 템플릿에 명령어가 들어 있는 모델은 에이전트 도구와 연결하기 전에 격리해 확인해야 한다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38546": {
+   "id": "https://news.hada.io/topic?id=38546",
+   "title": "그럼 이제 모든 소프트웨어가 무료라는 건가?",
+   "link": "https://news.hada.io/topic?id=38546",
+   "published": "2026-12-07T23:33:45+09:00",
+   "summary": [
+    "AI로 만든 Adobe 대체 도구를 직접 사용해 보니, LightCraft 는 간단한 사진 보정에 기대 이상으로 잘 작동했지만 DesignCraft 는 아직 InDesign을 대체하기에 부족했음",
+    "Adobe의 강점은 방대한 기능뿐 아니라 업계 표준이 된 파일 형식 , 전문가의 작업 흐름과 오랜 사용 습관에 깊이 자리 잡은 생태계에 있었음"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38545": {
+   "id": "https://news.hada.io/topic?id=38545",
+   "title": "Show GN: AiCommunicator - AI와 같은 화면을 보며 가리켜서 고치는 오픈소스 도구",
+   "link": "https://news.hada.io/topic?id=38545",
+   "published": "2026-12-07T23:25:05+09:00",
+   "summary": [
+    "소스 : https://github.com/rawdev/aicommunicator 제가 만든, AI와 같은 화면을 보면서 일하게 해 주는 오픈소스 도구입니다. 작업을 브라우저 화면에 보여 주고, 사람과 AI가 그 화면을 함께 읽고 고칩니다. 화면의 한 부분(장면, 가지, 그림의 일부)을 골라 \"이건 더 짧게\"처럼 몇 마디와 함께 보내면 AI가 그 부분만 고칩니다. 만든 이유는 대화창에서만 일하면 작업이 글로만 있기 때문입니다. 같은 말을 듣고도 사람과 AI가 서로 다른 것을 떠올리고, 그 차이는 답을 다 읽은 뒤에야 드러납니다. 그래서 정한 것을 화면에 두고, 말 …"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38543": {
+   "id": "https://news.hada.io/topic?id=38543",
+   "title": "인터넷 없이도 문제없다: 통신망 밖 알프스 산장을 위한 LoRa",
+   "link": "https://news.hada.io/topic?id=38543",
+   "published": "2026-12-07T22:36:14+09:00",
+   "summary": [
+    "인터넷 없이 태양광으로만 전력을 공급받는 오스트리아 알프스 산장 에서 약 3km 떨어진 부모님 집까지 LoRa 통신을 시험해, 센서 데이터를 전송할 경로를 확인함",
+    "Python 스크립트와 디지털 표고 모델(DEM) 로 두 장소가 서로 직접 보이는 가시선 조건임을 확인했으며, 이는 무선 통신에 적합한 조건임"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38542": {
+   "id": "https://news.hada.io/topic?id=38542",
+   "title": "TeamViewer의 원격 코드 실행(RCE) 익스플로잇",
+   "link": "https://news.hada.io/topic?id=38542",
+   "published": "2026-12-07T22:33:14+09:00",
+   "summary": [
+    "TeamViewer 클라이언트에서 네트워크를 통해 코드를 실행할 수 있는 취약점 체인이 발견되어 수정됐다. 취약점 번호는 CVE-2026-125690이며 CVSS 3.1 기준 심각도는 10.0점이다. 버그 바운티 프로그램으로 접수됐고, 공지 시점에는 실제 악용 정황이 확인되지 않았다.",
+    "모든 지원 플랫폼에 수정 버전이 제공되며 주요 데스크톱 클라이언트는 15.84.7 이상으로 업데이트해야 한다. 취약 버전 장치에는 서버 측 보호 조치가 적용되어 이전에 연결에 성공한 상대만 접속할 수 있고, 새 연결은 업데이트 후에만 가능하다.",
+    "즉시 업데이트할 수 없다면 해당 장치의 TeamViewer 애플리케이션과 서비스를 중지하는 것이 권고된다. 이 서버 측 조치는 업데이트를 대체하지 않으므로, 원격 지원에 TeamViewer를 쓰는 조직은 설치 버전을 점검하고 바로 패치해야 한다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38541": {
+   "id": "https://news.hada.io/topic?id=38541",
+   "title": "처음부터 만드는 임베디드 Rust",
+   "link": "https://news.hada.io/topic?id=38541",
+   "published": "2026-12-07T22:05:01+09:00",
+   "summary": [
+    "ARM Cortex-M0+ 마이크로컨트롤러 에서 외부 런타임이나 HAL에 의존하지 않고 Rust 애플리케이션을 구성하며, 교차 컴파일부터 메모리 배치, 부팅, GPIO, 인터럽트까지 구현함",
+    "no_std 와 링커 스크립트 로 베어메탈 실행 환경을 만들고, 벡터 테이블과 어셈블리 초기화 코드로 스택 설정, RAM 초기화, Rust 함수 호출을 연결함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38540": {
+   "id": "https://news.hada.io/topic?id=38540",
+   "title": "2026년에 Kindle Paperwhite 1세대(Kindle 5세대) 사용하기",
+   "link": "https://news.hada.io/topic?id=38540",
+   "published": "2026-12-07T21:39:32+09:00",
+   "summary": [
+    "20달러에 구입한 중고 Kindle Paperwhite 1세대 는 2026년에도 EPUB/AZW3 독서용으로 충분히 쓸 만했으며, 큰 PDF는 반응이 느리지만 페이지 넘김은 충분히 빨랐음",
+    "독서만 목적이라면 탈옥은 필요 없음 . 기본 펌웨어가 지원하지 않는 EPUB은 컴퓨터에서 AZW3 등으로 변환해 USB로 복사하면 됨"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html": {
+   "id": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
+   "title": "AI 공격자가 노리는 탐지 공백과 이를 메우는 방법",
+   "link": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
+   "published": "2026-12-07T22:44:30+09:00",
+   "summary": [
+    "AI를 쓰는 공격자는 단일 단계 탐지 규칙을 피하기 위해 공격 기법 하나만 바꾸면 된다. 파일 해시나 악성 도메인처럼 고립된 지표에 의존하는 탐지는 침입 중간에 전술이 바뀌거나 활동이 느리게 분산되면 쉽게 우회당한다.",
+    "다중 계층 탐지는 시그니처·IOC 기반, 행위 기반(예: Sliver C2나 랜섬웨어 행위 탐지), 머신러닝(DNS에 숨긴 C2 터널, DGA, 일반 프로토콜을 통한 데이터 유출), 이상 징후 탐지 등 서로 다른 엔진으로 같은 활동을 여러 각도에서 본다.",
+    "다중 단계 탐지는 이 계층들이 찾은 결과를 개체, 세션, 시간 축에서 연결해 초기 침투부터 측면 이동과 데이터 유출까지 전체 공격 흐름을 재구성한다. AI SOC를 운영하는 팀이라면 중간·낮은 심각도 경보를 묶어 해석할 수 있는 상관분석 체계가 핵심이다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html": {
+   "id": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+   "title": "TeamViewer, CVSS 10.0 원격 코드 실행 취약점 긴급 패치 발표",
+   "link": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+   "published": "2026-12-07T21:56:26+09:00",
+   "summary": [
+    "TeamViewer가 모든 지원 플랫폼에 보안 업데이트를 배포하며, 네트워크를 통해 코드를 실행할 수 있는 치명적 취약점 체인을 수정했다. 취약점 번호는 CVE-2026-125690이고 CVSS 점수는 10.0으로 최고 심각도다.",
+    "독립 연구자가 2026년 12월 4일 버그 바운티로 제보했으며, 기술 세부 정보는 고객이 업데이트를 적용한 뒤 공개할 예정이다. 영향을 받는 제품은 TeamViewer Remote, TeamViewer Tensor, TeamViewer ONE이며 DEX, Frontline, Engage는 영향이 없다.",
+    "회사는 취약 버전 클라이언트가 이전에 연결된 파트너의 접속만 받도록 서버 측 보호 조치를 적용했다. 다만 이는 업데이트를 대체하지 않으며, 즉시 업데이트가 어려우면 해당 장치의 TeamViewer 앱과 서비스를 중지해야 한다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://huggingface.co/blog/harness-adapters-for-all": {
+   "id": "https://huggingface.co/blog/harness-adapters-for-all",
+   "title": "Harness Adapters for All, Now!",
+   "link": "https://huggingface.co/blog/harness-adapters-for-all",
+   "published": "2026-12-07T09:00:00+09:00",
+   "summary": [],
+   "source": "HF",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210057": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210057",
+   "title": "러시아서 발견된 백도어, 2022년부터 활동…악성코드 세 종류의 연결고리 확인",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210057",
+   "published": "2026-12-08T00:47:39+09:00",
+   "summary": [
+    "러시아와 벨라루스의 정부, 연구, 교육기관과 기업을 겨냥한 사이버 첩보 활동에서 서로 다른 이름으로 추적되던 악성코드들이 함께 쓰인 정황이 확인됐다. 카스퍼스키는 12월 3일 보고서에서 러시아 조직에 백도어 이거비(EAGERBEE)가 설치된 흔적을 2022년 4월까지 거슬러 확인했다고 밝혔다.",
+    "이거비 감염 사례의 약 3분의 1에서는 백도어 섀도릴레이(ShadowRelay)가 함께 발견됐고, 일부 장비에서는 섀도릴레이가 이거비를 설치하는 데 쓰였다는 설치 순서까지 확인됐다. 헬로넷(HelloNet)으로 알려진 일부 사례에서는 팬텀넷(PhantomNet)이 먼저 쓰인 뒤 다른 두 백도어가 등장했다.",
+    "카스퍼스키는 중국어권 위협그룹 커핑다운(CoughingDown)과 겹치는 특징도 찾았지만, 증거가 일부 사례에 한정되어 전체 작전의 배후는 확정되지 않았다. 러시아·벨라루스에 거점을 둔 국내 조직은 보고서의 침해지표를 과거 단말 기록과 대조하고, 흔적 전후에 실행된 프로그램까지 살펴볼 필요가 있다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210056": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210056",
+   "title": "미 FBI, 정찰부터 자료 반출까지 AI로 자동화한 사이버 공격 경고",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210056",
+   "published": "2026-12-08T00:42:05+09:00",
+   "summary": [
+    "미국 연방수사국(FBI)이 인공지능 도구로 정부기관과 민간 조직을 겨냥한 사이버 공격이 자동화되고 있다고 12월 5일 경보를 통해 경고했다. 공격 활동은 적어도 10월부터 관측됐으며, 정부·법집행기관을 포함한 여러 핵심 기반시설 분야가 표적이 됐다.",
+    "공격자들은 아르텍스(ARTEX)를 비롯한 AI 도구로 표적 탐색부터 권한 상승과 자료 반출까지 여러 단계를 연속으로 수행했다. FBI는 11월 13일 아르텍스 경보에서 일부 사례는 최초 표적 선정부터 높은 권한 획득까지 세 시간이 채 걸리지 않았다고 밝혔다.",
+    "FBI는 침해지표를 갱신하고 방어 조직에 사고 대응 절차를 자동화할 것을 권고했다. 국내 관제 조직도 의심 계정 차단과 기존 세션 종료까지 걸리는 시간을 점검하고, 비정상 로그인, 권한 변경, 대량 자료 조회를 하나의 침해 과정으로 연결해 볼 수 있어야 한다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210055": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210055",
+   "title": "젯브레인즈 팀시티 인증 우회 결함 실제 악용 보고…소프트웨어 빌드 환경 점검 필요",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210055",
+   "published": "2026-12-08T00:36:37+09:00",
+   "summary": [
+    "소프트웨어를 자동으로 빌드하고 테스트하는 젯브레인즈 팀시티에서 인증을 우회해 빌드 에이전트를 장악할 수 있는 취약점이 발견됐다. 취약점 번호는 CVE-2026-136858이며 CVSS 3.1 기준 심각도는 9.1점이다. 자체 서버에 설치해 운영하는 팀시티의 에이전트 등록 과정에 결함이 있었다.",
+    "캐나다 사이버보안센터는 12월 4일 공개된 공격 관측 보고를 근거로 실제 악용 동향을 보안 권고에 반영했다. 젯브레인즈는 공격자가 인증 절차를 우회해 이미 승인된 에이전트를 장악할 수 있다고 설명했으며, 공개 권고에는 최초 공격일과 피해 기업 수가 제시되지 않았다.",
+    "수정 릴리스는 12월 2일 공개됐다. 2026.1 계열은 2026.1.7, 2026.2 계열은 2026.2.3에서 수정됐고 2026.3에도 수정 사항이 반영됐다. 빌드 에이전트가 접근한 코드와 자격증명, 그 기간 만들어진 배포 파일의 변경 여부를 조사하고, 승인되지 않은 에이전트 등록 이력도 함께 점검해야 한다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210054": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210054",
+   "title": "일본 109시네마즈, 회원 기록 170만 건 추가 유출 우려…전 극장 휴관 연장",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210054",
+   "published": "2026-12-08T00:33:53+09:00",
+   "summary": [
+    "일본 영화관 체인 109시네마즈가 공식 웹사이트 침해 사고를 조사하는 과정에서 시네마포인트 회원 기록 약 170만 건이 외부로 유출됐을 가능성이 높다고 밝혔다. 운영사 도큐레크리에이션은 12월 5일 2차 조사 결과를 공개했다.",
+    "운영사는 12월 1일 새벽 제3자의 무단 접근을 탐지해 티켓 판매 등 모든 웹서비스를 중단했다. 유출 가능 항목은 회원번호, 로그인 ID, 이름, 생년월일, 성별, 주소, 전화번호, 이메일, 비밀번호이며 신용카드 등 결제정보는 포함되지 않았다고 밝혔다.",
+    "온라인 예매 중단으로 오프라인 영업 차질이 이어져 전 극장 휴관이 9일까지 연장됐고, 10일 이후 상영분 판매도 보류됐다. 비밀번호가 유출 가능 항목에 포함되어 같은 비밀번호를 다른 서비스에서도 쓰는 회원은 비밀번호를 바꿔야 한다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210053": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210053",
+   "title": "과기정통부, 한·아세안 사이버보안 협력 강화 추진…8일 아세안 사무총장 면담",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210053",
+   "published": "2026-12-08T00:17:29+09:00",
+   "summary": [
+    "정부가 동남아시아국가연합(ASEAN·아세안)과 사이버보안 및 인공지능(AI) 분야 협력 강화에 나선다.과학기술정보통신부는 12월 7일 정례브리핑을 통해 까으 끔 후은(Kao Kim Hourn) 아세안 사무총장의 방한을 계기로 8일 부총리 면담을 진행할 예정이라고 밝혔다. 주요 협력 의제는 AI, 디지털, 사이버보안, 과학기술 등이다.동남아시아는 디지털 금융과 전자상거래, 클라우드, AI 서비스가 확대되면서 정보보호 수요가 증가하고 있는 시장이다. 디지털 전환에 따른 개인정보 보호와 랜섬웨어 대응, 주요 기반시설 보호, 사이버보안 전"
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 2,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210052": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210052",
+   "title": "KISA, 건설 현장 AI CCTV 성능평가 신설…검증된 물리보안 제품 도입 확대",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210052",
+   "published": "2026-12-08T00:13:07+09:00",
+   "summary": [
+    "건설 현장의 안전사고를 인공지능(AI) 영상분석 기술로 예방하기 위한 지능형 CCTV 성능평가 기준이 마련된다. 실제 건설 환경에 적합한 탐지 성능을 검증하고 시험을 통과한 제품의 공공부문 도입을 확대한다는 계획이다.한국인터넷진흥원(KISA)은 12월 7일 서울특별시, 국토안전관리원과 건설 현장 안전사고 예방을 위한 지능형 CCTV 업무협약을 체결했다고 밝혔다.이번 협약에 따라 KISA는 건설 현장에 특화된 지능형 CCTV 성능평가 기준을 마련하고 서울시는 AI 학습데이터 구축을 위한 환경을 지원한다. 국토안전관리원은 건설 현장의"
+   ],
+   "source": "데일리시큐",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210051": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210051",
+   "title": "과기정통부, LG에너지솔루션·LG CNS·NHN클라우드 침해사고 조사…민관합동조사단 구성 가능성",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210051",
+   "published": "2026-12-08T00:06:29+09:00",
+   "summary": [
+    "LG에너지솔루션은 12월 6일 새벽 랜섬웨어로 추정되는 외부 공격을 확인한 뒤 국내외 생산시설 가동을 중단했다. 12월 7일 오후 3시 기준 글로벌 생산시설 15곳 중 7곳이 재개했고, 오후 10시에는 10곳으로 늘었으며 경찰청 국가수사본부도 입건 전 조사에 착수했다.",
+    "같은 날 LG CNS가 운영하는 일부 LG 계열사 클라우드PC(VDI)에서 침해 의심 정황이 발견되어 해당 시스템을 차단하고 접속을 일시 중단했다. 현재까지 개인정보와 고객정보 유출은 확인되지 않았으나 두 사건의 동일 공격자 여부나 계열사 간 확산 여부는 규명되지 않았다.",
+    "NHN클라우드는 11월 29일 엔비디아 GPU 드라이버 취약점을 악용한 침입 시도로 광주 데이터센터의 컨테이너 환경이 침해됐고, 일부 고객 가상 서버에서도 외부 통신 흔적이 발견됐다. 과기정통부는 침해사고 신고를 접수해 조사 중이며 민관합동조사단 구성 여부는 아직 결정되지 않았다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
    "sent": false
   }
  },
