@@ -1,79 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=38333": {
-   "id": "https://news.hada.io/topic?id=38333",
-   "title": "모든 소프트웨어는 형편없다 (2007)",
-   "link": "https://news.hada.io/topic?id=38333",
-   "published": "2026-12-04T08:38:28+09:00",
-   "summary": [
-    "복잡성은 소프트웨어의 적이며 단순성이 가장 중요한 품질 이라는 기준으로, 여러 기술을 ‘해로운 것’과 ‘덜 해로운 대안’으로 분류함",
-    "신뢰성은 돈이 아니라 극도의 단순성으로 얻을 수 있다 는 C.A.R. Hoare의 말과, 코드 1,000줄을 버린 날이 가장 생산적인 날 중 하나였다는 Ken Thompson의 경험을 함께 담음"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38332": {
-   "id": "https://news.hada.io/topic?id=38332",
-   "title": "워싱턴주 Redmond 경찰, AI 대규모 감시를 비밀리에 도입",
-   "link": "https://news.hada.io/topic?id=38332",
-   "published": "2026-12-04T08:35:28+09:00",
-   "summary": [
-    "Redmond 경찰은 115대 이상의 카메라를 AXON FUSUS의 24시간 AI 감시 플랫폼에 연결했다. 공청회와 시의회 보고에서 실시간 정보센터(RTIC) 가동과 감시 기능 확대를 충분히 밝히지 않았고, 경찰 자체 투명성 정책(341조)에서 요구한 공개와 주민 홍보도 이뤄지지 않았다.",
-    "고해상도 실시간 영상으로 업그레이드된 교통 카메라를 통해 자동 번호판 인식(ALPR), AI 검색, AI 모니터링, AI 탐지가 가능해졌다. FUSUS Sentry는 사람이나 차량의 종류와 옷 색깔, 크기 같은 시각적 특징을 기준으로 상시 감시하며 실시간 경보를 보낼 수 있다.",
-    "보관 기간 30일 동안 특정인의 이동 경로와 생활 패턴을 추적할 수 있어, 일상에서 벗어난 행동만으로 용의자가 될 위험이 있다. 실제로 번호판 인식 오류로 무고한 사람이 체포된 사례가 언급됐으며, Redmond 시의회는 프라이버시 우려로 Flock 카메라를 제거한 바 있다.",
-    "NPR 보도에 따르면 실시간 정보센터(RTIC)는 Flock ALPR보다 프라이버시에 더 위협적일 수 있다. 이 사안은 공공 AI 감시 도입 시 사전 공개와 시민 통제 절차가 필수라는 점을 보여준다."
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38331": {
-   "id": "https://news.hada.io/topic?id=38331",
-   "title": "1분 미만의 CI",
-   "link": "https://news.hada.io/topic?id=38331",
-   "published": "2026-12-04T07:37:25+09:00",
-   "summary": [
-    "Moab은 전체 코드베이스를 모노레포로 전환 하면서 CI 소요 시간 중앙값을 1분 미만으로 줄였으며, 테스트 수가 크게 늘어난 뒤에도 이를 유지함",
-    "최적화는 병렬화, 캐싱, 하드웨어, 불필요한 작업 제거 의 네 축으로 진행했으며, 스택의 모든 계층에서 낭비되는 시간을 줄임"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38330": {
-   "id": "https://news.hada.io/topic?id=38330",
-   "title": "Tailscale v1.106의 양자내성 키 교환",
-   "link": "https://news.hada.io/topic?id=38330",
-   "published": "2026-12-04T07:34:25+09:00",
-   "summary": [
-    "Tailscale v1.106은 기존 WireGuard 키 교환에 양자내성 알고리즘 ML-KEM-768을 추가했다. 지금 수집한 암호화 트래픽을 나중에 양자컴퓨터로 복호화하는 '수확 후 해독(harvest now, decrypt later)' 공격에 대비하기 위한 조치다.",
-    "양쪽 기기가 모두 v1.106 이상이면 새 방식이 자동 적용되며, 한쪽이라도 구버전이면 기존 WireGuard 방식으로 연결된다. 두 키 교환 중 하나라도 안전하면 기록된 트래픽의 암호 키를 알아낼 수 없도록 설계됐다.",
-    "이번 변경은 통신 내용의 기밀성 보호에 초점을 두며, 기기 신원 인증에는 기존 방식이 그대로 쓰인다. 장기 보관 데이터를 다루는 조직이라면 기기 버전을 올려 하이브리드 키 교환 적용 범위를 점검할 필요가 있다."
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/": {
-   "id": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
-   "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
-   "link": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
-   "published": "2026-12-04T07:14:03+09:00",
-   "summary": [
-    "Apple은 Meta 광고 관리자(Ads Manager)를 사칭해 페이스북 계정 접근 권한을 빼앗은 가짜 앱 19개를 App Store에서 삭제했다. 문제 앱 중 AdCampaign Analytics와 Ads Manager Marketing Suite는 11월 18일부터 30일까지 공식 Meta 앱보다 위에 유료 검색 결과로 노출됐다.",
-    "앱은 설치 후 업데이트 없이도 악성 동작이 내장되어 있었다. 앱 내부 브라우저에서 실제 facebook.com 로그인 페이지를 열어 세션 쿠키(c_user, xs, datr 등)를 읽을 수 있었고, 2단계 인증도 이 방식은 막지 못했다. 연구자 테스트 계정은 수 시간 만에 탈취되어 위험한 링크 홍보에 쓰였다.",
-    "기기가 비행기 모드일 때는 정상 업무 도구처럼 보이다가 인터넷에 연결되면 몇 초 만에 Meta 광고 관리자 화면으로 바뀌어 심사를 피했다. 연구자는 2025년 7월에도 유사 사례를 보고했으나 같은 기법이 재등장했으며, 앱 삭제만으로는 이름과 개발자 계정을 바꿔 재등록되므로 근본 대응이 필요하다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
   "https://www.dailysecu.com/news/articleView.html?idxno=209951": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209951",
    "title": "손기욱 교수 “AI 데이터센터, 완벽한 방어보다 공격에도 살아남는 사이버회복력 확보해야”",
@@ -83,83 +9,6 @@
     "손기욱 서울과학기술대 교수는 12월 3일 KT 온마당 'AIDC 사이버회복력 강화 기술 워크숍'에서 AI 에이전트가 공격 전략을 스스로 세우고 실패 원인을 분석해 재시도하는 환경에 대응해야 한다고 강조했다. 공격 속도와 지속성이 높아진 만큼 AI 데이터센터(AIDC)는 예방만이 아니라 공격을 견디는 사이버회복력 중심으로 설계해야 한다고 말했다.",
     "AI 에이전트 보안의 핵심으로 메모리 오염 방지와 모델 컨텍스트 프로토콜(MCP) 신뢰성 확보를 꼽았다. 간접 프롬프트 인젝션으로 정상 에이전트의 권한이 악용될 수 있어 에이전트별 신원관리, 최소권한, 단기 인증정보, 도구별 접근통제가 필요하다고 설명했다. GPU 1,024개를 시간당 3달러로 운영할 때 하루 중단 시 약 7만3천 달러의 손실이 발생할 수 있다고 추산했다.",
     "NIST 사이버회복력 개념을 바탕으로 예측, 견디기, 회복, 적응의 네 가지 목표를 제시했다. 또 국가 AI 핵심 인프라 보호, AIDC 보안 아키텍처, AI 공급망 검증, 국가 AI 사이버레인지 구축, 서비스 회복력 확보의 5대 과제를 제안했다. SBOM·HBOM·AIBOM 작성만으로는 공급망 안전을 보장할 수 없으므로 모델과 데이터의 출처 추적과 실행 환경 무결성 검증이 필요하다고 덧붙였다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=209950": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209950",
-   "title": "아발론교육 해킹, 운영 종료 10~22년 된 캠퍼스 회원정보까지 유출",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209950",
-   "published": "2026-12-04T08:13:25+09:00",
-   "summary": [
-    "영어교육 기업 아발론교육은 11월 24일 홈페이지 일부에서 외부 해킹 흔적을 발견했고, 12월 3일 사과문을 통해 개인정보 유출 사실을 공개했다. 유출 대상은 2004년부터 2016년 사이 운영을 종료한 캠퍼스의 미사용 회원 계정과 퇴사자 등 과거 계정 일부다.",
-    "유출 항목은 회원 아이디, 회원등급, 일부 회원의 성명과 일방향 암호화된 비밀번호, 채용 지원번호, 부서코드, 첨부서류 파일명이다. 현재 수강생과 학부모 개인정보와 주민등록번호 원문은 포함되지 않았다고 밝혔다. 공격 경로 차단, 취약점 보완, 서버 교체를 마쳤고 KISA에 침해사고를 신고했으나 피해 규모와 공격 경로는 공개되지 않았다.",
-    "개인정보취급방침상 목적 달성 시 파기가 원칙이며 보존 기간은 1년, 계약·결제 기록은 5년, 분쟁 기록은 3년으로 명시돼 있다. 개인정보 보호법 제21조에 따라 불필요한 정보는 지체 없이 파기해야 하므로 10년 이상 남아 있던 이유와 보관 근거를 점검할 필요가 있다. 교육기업은 운영 종료 서비스와 과거 DB까지 정기 점검하는 체계가 필요하다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=209949": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209949",
-   "title": "가락시장 중앙청과 업무시스템 해킹…고객 개인정보 4000여 건 유출",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209949",
-   "published": "2026-12-04T08:05:34+09:00",
-   "summary": [
-    "서울 가락농수산물도매시장의 도매시장법인 중앙청과가 외부 비인가 접근으로 고객 개인정보 4,000여 건이 유출된 사실을 12월 3일 홈페이지 사과문으로 공개했다. 회사는 지난 1일 업무시스템 침해를 확인했다고 밝혔다.",
-    "유출 항목은 관리번호, 성명, 회원 아이디, 가입일 4,187건과 여기에 휴대전화번호를 더한 183건이다. 두 항목군을 합치면 4,370건이지만 중복 여부가 공개되지 않아 실제 피해 인원은 확정되지 않았다. 비밀번호와 거래·정산 계좌 등 금융정보는 현재 공개된 유출 목록에 포함되지 않았다.",
-    "회사는 침해 시스템을 격리하고 침입 경로를 차단했으며 공격에 쓰인 계정을 비활성화했다. 다만 최초 침입 시점, 공격 수법, 계정 탈취 경위, 개별 통지 여부는 공개되지 않았다. 농산물 경매와 전자거래를 처리하는 업무시스템이라 거래·정산 정보 접근 여부도 추가 조사가 필요하다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=209947": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209947",
-   "title": "나노기술연구협의회, 해킹으로 관리자 계정 탈취·회원정보 유출",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209947",
-   "published": "2026-12-04T07:58:57+09:00",
-   "summary": [
-    "국내 나노기술 연구자들의 교류를 지원하는 나노기술연구협의회가 해킹으로 회원 개인정보를 유출당했다. 이름과 연락처뿐 아니라 소속기관, 학력, 전공, 연구 분야까지 노출되어 연구자 대상 표적 공격의 위험이 커졌다.",
-    "협의회는 12월 3일 홈페이지에서 파일 다운로드 기능의 보안 취약점을 악용해 관리자 계정이 탈취됐다고 밝혔다. 공격은 12월 2일 오후 8시 52분부터 11시 33분까지 약 2시간 41분간 이어졌고, 협의회는 다음 날 오전 8시에 사고를 인지했다. 유출 항목은 기본정보, 소속정보, 학력·경력정보, 관리자 메모 등 총 19개다.",
-    "협의회는 침입 경로를 차단하고 취약점을 보완했으며 전체 회원의 비밀번호를 초기화했다. 개인정보보호위원회와 KISA에 신고했고, 회원들은 새 비밀번호를 설정해야 한다. 공동연구나 학술대회를 사칭한 피싱 메일과 문자에 특히 주의가 필요하며, 다른 사이트에서 같은 비밀번호를 쓴 경우 함께 변경해야 한다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=209945": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209945",
-   "title": "[단독] 골프존카운티 해킹…고객 이름·연락처·골프장 예약정보 유출 가능성",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209945",
-   "published": "2026-12-04T07:53:55+09:00",
-   "summary": [
-    "골프장 운영기업 골프존카운티가 외부 해킹으로 고객 개인정보와 예약정보가 유출됐을 가능성이 있다고 3일 공지했다. 회사는 지난 1일 비정상 접근을 인지해 즉시 차단했고, 긴급 점검에서 일부 고객 정보 유출 가능성을 확인했다.",
-    "신원 미상의 공격자가 비정상 경로로 서버에 접근해 일부 예약정보를 조회한 것으로 추정되며, 유출 가능 항목은 라운드 일자, 티타임, 코스정보, 내장자명, 연락처, 성별, 프로필 이미지, 그린피 등 8개다. 비밀번호와 결제정보는 포함되지 않았다고 밝혔다.",
-    "침해 시점, 피해 고객 수, 실제 반출 여부는 아직 공개되지 않았다. 회사는 공격에 쓰인 IP와 접근 경로를 차단하고 취약점 조치를 마쳤으며 개인정보보호위원회와 KISA에 신고했다.",
-    "이름·연락처와 예약 일정이 함께 노출될 수 있어 예약 확인이나 취소·환불을 사칭한 문자 사기에 주의해야 한다. 고객은 비밀번호를 변경하고 의심스러운 문자와 이메일 접속을 경계할 필요가 있다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=209944": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209944",
-   "title": "법무부 개인정보 보호 허점…가석방심사 회의록서 수형자 507명 민감정보 노출",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209944",
-   "published": "2026-12-04T07:41:56+09:00",
-   "summary": [
-    "법무부가 가석방심사위원회 회의록을 홈페이지에 공개하면서 개인정보 가림 처리를 제대로 하지 않아 수형자 507명의 민감정보가 노출됐다. 2020년 3월 정기 회의록이 2025년 3월 25일부터 2026년 11월 30일까지 약 1년 8개월간 공개 상태였다.",
-    "노출 항목은 성명, 형명·형기, 죄명, 나이, 직업, 범죄내용, 범죄경력, 재범예측지표, 건강상태, 취업예정업체, 치료예정병원 등 14개다. 특정 편집 작업이나 AI 활용 시 가림 처리가 제거되는 문제가 확인됐으며, 외부 해킹이 아닌 공개 문서 관리 실수로 발생했다.",
-    "법무부는 12월 2일 안내문을 게시하고 사과했으며, 해당 게시물을 삭제한 뒤 복원이 불가능한 방식으로 다시 올렸다. 다운로드 이용자 수와 실제 악용 여부, 최초 인지 시점은 공개되지 않았다.",
-    "화면에서 가려져도 문서 내부에 원본 데이터가 남아 있으면 노출될 수 있다. 공공기관 회의록과 행정자료의 삭제 방식 및 공개 전 사전 검증 절차를 전반적으로 점검할 필요가 있다."
    ],
    "source": "데일리시큐",
    "cat": "security",
@@ -267,36 +116,6 @@
    "source": "HN",
    "cat": "ai",
    "score": 2,
-   "sent": true
-  },
-  "https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031": {
-   "id": "https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031",
-   "title": "젠슨 황, 상원 위원회 출석에서 보인 도전적 태도",
-   "link": "https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031",
-   "published": "2026-12-04T08:09:47+09:00",
-   "summary": [
-    "엔비디아 CEO 젠슨 황이 미국 상원 위원회에 출석한 사실이 Reuters와 NYT 보도 링크로 공유되었다. 제공된 본문에는 구체적인 발언 내용이나 질의 세부 사항이 없어 정확한 쟁점은 확인되지 않는다.",
-    "해커뉴스 게시물은 108 포인트와 댓글 305개를 기록했으며, 제목의 '도전적 태도'는 커뮤니티 관심을 끈 요지로 보인다. 원문 기사와 아카이브 링크가 함께 올라와 있다.",
-    "AI 칩 시장에서 엔비디아의 위상을 고려하면 의회 청문 과정의 발언은 규제와 수출 통제 논의에 영향을 줄 수 있다. 다만 본문만으로는 구체적 정책 결과를 판단하기 어렵다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://huggingface.co/blog/qwen4": {
-   "id": "https://huggingface.co/blog/qwen4",
-   "title": "Qwen 4 온디바이스 시대 개막: Qwen4-35B-A3B 공개",
-   "link": "https://huggingface.co/blog/qwen4",
-   "published": "2026-12-04T09:00:00+09:00",
-   "summary": [
-    "Alibaba Qwen 팀이 Qwen4-35B-A3B를 Hugging Face에 공개했다. 텍스트, 이미지, 비디오를 네이티브로 입력받는 멀티모달 MoE 모델로, 약 35B 메인 파라미터 중 토큰당 약 3.8B만 활성화되며 1M 토큰 컨텍스트 창을 지원하고 Apache-2.0 라이선스로 배포된다.",
-    "아키텍처는 4개 층 패턴을 10번 반복하는 구조다. 앞의 3개 층은 Gated DeltaNet으로 고정 크기 메모리를 갱신하고, 4번째 층은 Qwen Sparse Attention으로 4토큰 단위 그룹 중 최대 512개 그룹을 골라 최대 2,048개 토큰과 마지막 미완성 그룹 토큰을 참조한다. 256개 라우팅 전문가와 약 20.5B 규모의 PLE 임베딩이 포함된다.",
-    "체크포인트는 BF16, FP8, GGUF 등으로 제공되며 MTP 드래프터와 reasoning_effort 단계 조절을 지원한다. transformers, llama.cpp, vLLM, SGLang, MLX, TRL 등 주요 생태계에서 출시 당일부터 지원되어 로컬 배포와 파인튜닝을 바로 시작할 수 있다."
-   ],
-   "source": "HF",
-   "cat": "ai",
-   "score": 5,
    "sent": true
   },
   "https://news.hada.io/topic?id=38346": {
@@ -3482,7 +3301,7 @@
    "source": "GeekNews",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38436": {
    "id": "https://news.hada.io/topic?id=38436",
@@ -3496,7 +3315,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 2,
-   "sent": false
+   "sent": true
   },
   "https://www.johndcook.com/blog/2026/12/05/dlp-attack/": {
    "id": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
@@ -3509,7 +3328,7 @@
    "source": "HN",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://blog.ovalerio.net/archives/3359": {
    "id": "https://blog.ovalerio.net/archives/3359",
@@ -3535,7 +3354,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=209999": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209999",
@@ -3548,7 +3367,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=209998": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209998",
@@ -3561,7 +3380,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=209997": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209997",
@@ -3574,7 +3393,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=209996": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209996",
@@ -3587,7 +3406,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=209995": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209995",
@@ -3600,7 +3419,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=209994": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209994",
@@ -3613,7 +3432,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=209993": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209993",
@@ -3626,7 +3445,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38443": {
    "id": "https://news.hada.io/topic?id=38443",
@@ -3640,7 +3459,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 1,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38442": {
    "id": "https://news.hada.io/topic?id=38442",
@@ -3654,7 +3473,7 @@
    "source": "GeekNews",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38441": {
    "id": "https://news.hada.io/topic?id=38441",
@@ -3669,7 +3488,7 @@
    "source": "GeekNews",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory": {
    "id": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
@@ -3684,7 +3503,7 @@
    "source": "HN",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://owlsintowels.org/": {
    "id": "https://owlsintowels.org/",
@@ -3712,7 +3531,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38447": {
    "id": "https://news.hada.io/topic?id=38447",
@@ -3726,7 +3545,7 @@
    "source": "GeekNews",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38444": {
    "id": "https://news.hada.io/topic?id=38444",
@@ -3756,7 +3575,7 @@
    "source": "HN",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210007": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210007",
@@ -3772,7 +3591,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210006": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210006",
@@ -3788,7 +3607,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210005": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210005",
@@ -3804,7 +3623,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210004": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210004",
@@ -3820,7 +3639,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210003": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210003",
@@ -3836,7 +3655,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210002": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210002",
@@ -3852,7 +3671,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38448": {
    "id": "https://news.hada.io/topic?id=38448",
@@ -3866,7 +3685,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://microsoft.ai/news/mai-transcribe-2-5/": {
    "id": "https://microsoft.ai/news/mai-transcribe-2-5/",
@@ -3881,7 +3700,7 @@
    "source": "HN",
    "cat": "ai",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond": {
    "id": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
@@ -3949,7 +3768,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210009": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210009",
@@ -3965,7 +3784,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210008": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210008",
@@ -3981,7 +3800,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38456": {
    "id": "https://news.hada.io/topic?id=38456",
@@ -4011,7 +3830,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38454": {
    "id": "https://news.hada.io/topic?id=38454",
@@ -4027,7 +3846,7 @@
    "source": "GeekNews",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38453": {
    "id": "https://news.hada.io/topic?id=38453",
@@ -4043,7 +3862,7 @@
    "source": "GeekNews",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38452": {
    "id": "https://news.hada.io/topic?id=38452",
@@ -4059,7 +3878,7 @@
    "source": "GeekNews",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38451": {
    "id": "https://news.hada.io/topic?id=38451",
@@ -4072,7 +3891,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38450": {
    "id": "https://news.hada.io/topic?id=38450",
@@ -4102,7 +3921,7 @@
    "source": "HN",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://d2.naver.com/helloworld/9583491": {
    "id": "https://d2.naver.com/helloworld/9583491",
@@ -4131,7 +3950,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38458": {
    "id": "https://news.hada.io/topic?id=38458",
@@ -4146,7 +3965,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38457": {
    "id": "https://news.hada.io/topic?id=38457",
@@ -4175,7 +3994,7 @@
    "source": "HN",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38460": {
    "id": "https://news.hada.io/topic?id=38460",
@@ -4191,7 +4010,7 @@
    "source": "GeekNews",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://00f.net/2026/12/04/minisign2/": {
    "id": "https://00f.net/2026/12/04/minisign2/",
@@ -4207,7 +4026,7 @@
    "source": "HN",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://www.youtube.com/watch?v=-1AajkwngqM": {
    "id": "https://www.youtube.com/watch?v=-1AajkwngqM",
@@ -4222,7 +4041,7 @@
    "source": "HN",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38464": {
    "id": "https://news.hada.io/topic?id=38464",
@@ -4279,7 +4098,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://ghollbeck.github.io/claude-coke-blog/": {
    "id": "https://ghollbeck.github.io/claude-coke-blog/",
@@ -4294,7 +4113,7 @@
    "source": "HN",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38471": {
    "id": "https://news.hada.io/topic?id=38471",
@@ -4309,7 +4128,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38470": {
    "id": "https://news.hada.io/topic?id=38470",
@@ -4324,7 +4143,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38469": {
    "id": "https://news.hada.io/topic?id=38469",
@@ -4394,7 +4213,7 @@
    "source": "Bleeping",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb": {
    "id": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
@@ -4409,7 +4228,7 @@
    "source": "HN",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://www.potluria.com/blog/local-models-are-good-enough-now": {
    "id": "https://www.potluria.com/blog/local-models-are-good-enough-now",
@@ -4423,7 +4242,7 @@
    "source": "HN",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38476": {
    "id": "https://news.hada.io/topic?id=38476",
@@ -4437,7 +4256,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38475": {
    "id": "https://news.hada.io/topic?id=38475",
@@ -4452,7 +4271,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38474": {
    "id": "https://news.hada.io/topic?id=38474",
@@ -4467,7 +4286,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38473": {
    "id": "https://news.hada.io/topic?id=38473",
@@ -4481,7 +4300,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 2,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38472": {
    "id": "https://news.hada.io/topic?id=38472",
@@ -4496,7 +4315,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/": {
    "id": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
@@ -4512,7 +4331,7 @@
    "source": "Bleeping",
    "cat": "security",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://hy.tencent.ai/research/hymath?langVersion=en": {
    "id": "https://hy.tencent.ai/research/hymath?langVersion=en",
@@ -4526,7 +4345,7 @@
    "source": "HN",
    "cat": "ai",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://twitter.com/ns123abc/status/2128911006709457268": {
    "id": "https://twitter.com/ns123abc/status/2128911006709457268",
@@ -4539,7 +4358,7 @@
    "source": "HN",
    "cat": "ai",
    "score": 2,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38483": {
    "id": "https://news.hada.io/topic?id=38483",
@@ -4554,7 +4373,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38482": {
    "id": "https://news.hada.io/topic?id=38482",
@@ -4583,7 +4402,7 @@
    "source": "GeekNews",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38480": {
    "id": "https://news.hada.io/topic?id=38480",
@@ -4598,7 +4417,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38478": {
    "id": "https://news.hada.io/topic?id=38478",
@@ -4641,7 +4460,7 @@
    "source": "Bleeping",
    "cat": "security",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://ecdlp.live/": {
    "id": "https://ecdlp.live/",
@@ -4654,7 +4473,7 @@
    "source": "HN",
    "cat": "security",
    "score": 2,
-   "sent": false
+   "sent": true
   },
   "https://www.dogatekin.com/blog/zurich-cryptogram/": {
    "id": "https://www.dogatekin.com/blog/zurich-cryptogram/",
@@ -4667,7 +4486,7 @@
    "source": "HN",
    "cat": "security",
    "score": 2,
-   "sent": false
+   "sent": true
   },
   "https://blog.everstrike.io/mt-gox-repayment-timeline/": {
    "id": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
@@ -4696,7 +4515,7 @@
    "source": "GeekNews",
    "cat": "security",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38488": {
    "id": "https://news.hada.io/topic?id=38488",
@@ -4740,7 +4559,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38485": {
    "id": "https://news.hada.io/topic?id=38485",
@@ -4753,7 +4572,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 2,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38484": {
    "id": "https://news.hada.io/topic?id=38484",
@@ -4783,7 +4602,7 @@
    "source": "Bleeping",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/": {
    "id": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
@@ -4799,7 +4618,7 @@
    "source": "Bleeping",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi": {
    "id": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
@@ -4828,8 +4647,175 @@
    "source": "HN",
    "cat": "security",
    "score": 3,
+   "sent": true
+  },
+  "https://news.hada.io/topic?id=38495": {
+   "id": "https://news.hada.io/topic?id=38495",
+   "title": "OpenAI mcpfs: MCP 파일시스템 도구",
+   "link": "https://news.hada.io/topic?id=38495",
+   "published": "2026-12-07T08:37:11+09:00",
+   "summary": [
+    "mcpfs는 하나 이상의 MCP 서버를 읽기 전용 파일시스템으로 노출해, 일반 Unix 도구로 리소스와 스킬을 읽고 MCP 도구를 셸 명령으로 실행할 수 있게 한다. AI 에이전트 도구를 익숙한 파일 작업 방식으로 다루려는 시도다.",
+    "로컬 Linux에서는 FUSE로 마운트하고, Linux 게스트에는 vhost-user virtio-fs로 제공한다. 두 방식은 같은 가상 파일시스템과 도구 호출 모델을 공유한다.",
+    "여러 서버의 tools, resources, skills를 통합 디렉터리로 묶고, 이름이 충돌하면 서버 이름으로 구분한다. 로컬 카탈로그 검색도 지원한다.",
+    "파일시스템은 읽기 전용이지만 도구 호출은 원격 상태를 바꿀 수 있다. 실행 권한이 있는 도구를 셸에서 호출할 때 권한 통제와 감사가 필요하다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": true
+  },
+  "https://news.hada.io/topic?id=38494": {
+   "id": "https://news.hada.io/topic?id=38494",
+   "title": "트럼프가 오염 규제 적용을 면제한 텍사스 공장, 발암물질 대량 배출",
+   "link": "https://news.hada.io/topic?id=38494",
+   "published": "2026-12-07T08:34:11+09:00",
+   "summary": [
+    "트럼프가 오염 규제 적용을 면제한 텍사스 공장, 발암물질 대량 배출"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
    "sent": false
+  },
+  "https://news.hada.io/topic?id=38493": {
+   "id": "https://news.hada.io/topic?id=38493",
+   "title": "Show GN: 난 수묵화(묵란도)를 그리는 프로그램을 만들었습니다",
+   "link": "https://news.hada.io/topic?id=38493",
+   "published": "2026-12-07T08:27:24+09:00",
+   "summary": [
+    "공간이 비지 않는 화면 구성과 바위 기둥의 과감함에 공을 많이 들였습니다.",
+    "난은 바람에"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38492": {
+   "id": "https://news.hada.io/topic?id=38492",
+   "title": "Lutnick의 Nvidia 조사 개입에 부하 직원들이 FBI까지 찾아감",
+   "link": "https://news.hada.io/topic?id=38492",
+   "published": "2026-12-07T07:32:43+09:00",
+   "summary": [
+    "Howard Lutnick 미국 상무장관과 고위 당국자들이 Nvidia 칩의 중국 수출 조사를 반복적으로 방해했다는 의혹이 제기됐다. 이에 조사관들이 자료를 FBI에 넘긴 것으로 전해졌다.",
+    "CBS News 취재원에 따르면 상무부 산업안보국의 Jeffrey Kessler와 Lutnick이 중국에 칩을 판매한 혐의가 있는 해외 업체 조사를 지연시켰다고 한다. 한 취재원은 Nvidia 칩의 다른 기업 유입과 관련한 50~60건의 조사가 있었다고 말했다.",
+    "FBI에 전달된 일부 단서는 수십억 달러 규모의 Nvidia 칩 해외 밀수 의혹 사건으로 이어졌다. 수출 통제 집행이 정치적 개입으로 흔들릴 수 있다는 점에서 반도체 규제의 실효성에 대한 우려가 커진다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": true
+  },
+  "https://news.hada.io/topic?id=38491": {
+   "id": "https://news.hada.io/topic?id=38491",
+   "title": "SF를 싫어하는 사람들을 위한 SF",
+   "link": "https://news.hada.io/topic?id=38491",
+   "published": "2026-12-07T06:38:00+09:00",
+   "summary": [
+    "Flowers for Algernon 은 SF를 읽지 않는 사람에게도 다가가는 사례로, 지능을 높이는 실험적 수술이라는 설정 외에는 현실에 밀착한 이야기를 펼침",
+    "현재를 배경으로 평범한 사람에게 비범한 일이 벌어지는 이야기 가 일반 독자에게 더 잘 다가갈 수 있다는 가설을 탐색함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38490": {
+   "id": "https://news.hada.io/topic?id=38490",
+   "title": "타원곡선을 얼마나 빨리 깰 수 있을까?",
+   "link": "https://news.hada.io/topic?id=38490",
+   "published": "2026-12-07T06:35:00+09:00",
+   "summary": [
+    "ecdlp.live는 타원곡선 이산로그 문제가 실제로 얼마나 빨리 풀리는지 추적하는 일일 스피드런과 실시간 카나리 서비스다. 암호 곡선의 실질적 안전 마진을 측정하려는 목적이다.",
+    "36비트 브라우저 풀이부터 TLS, Bitcoin, Ethereum, BLS12-381까지 범위를 넓혔다. 소수체 곡선은 Pollard's rho 연산량을 기준으로 브라우저 준비 운동, 일일 단거리, 단일과 다중 GPU 마라톤, 레거시 단계, 실서비스 카나리로 나뉜다.",
+    "페어링 친화적 곡선은 준비 운동부터 실서비스 카나리까지 포함하며, 일부 곡선에는 NFS, exTNFS, SexTNFS 기준 작업량이 함께 표시된다. 실서비스 곡선의 풀이 진행 상황을 보면 해당 곡선의 현실적 보안 수준을 가늠할 수 있다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 3,
+   "sent": true
+  },
+  "https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html": {
+   "id": "https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html",
+   "title": "Trump Waived the Pollution Rules at a Texas Plant. It's Spewing Carcinogens",
+   "link": "https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html",
+   "published": "2026-12-07T05:48:15+09:00",
+   "summary": [
+    "Article URL: https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html Comments URL: https://news.ycombinator.com/item?id=50787563 Points: 163 # Comments: 70"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210015": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210015",
+   "title": "KISIA, 전국 5개 권역서 보안교육…보안기업 16개사 참여해 현장 상담 686건",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210015",
+   "published": "2026-12-07T08:48:35+09:00",
+   "summary": [
+    "한국정보보호산업협회(KISIA, 회장 김진수)는 지난 5월부터 9월까지 전국 5개 권역에서 진행한 ‘2026년 지역 전략기업 및 CISO 대상 순회 보안교육’에 560개 기업이 참여해 정보보호최고책임자(CISO)와 정보보호 담당자 700명이 교육을 수료했다고 밝혔다. 교육과 함께 열린 ‘보안 솔루션 밋업’에는 국내 보안기업 16개사가 참여해 현장 상담 686건을 진행했다.과학기술정보통신부와 한국인터넷진흥원(KISA)이 주최하고 KISIA가 주관한 이번 사업은 지역 기업의 보안 대응 역량을 높이고, 기업 담당자가 수도권에 집중된 보안"
+   ],
+   "source": "데일리시큐",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210014": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210014",
+   "title": "체크멀, ‘700만불 수출의 탑’ 수상…일본 유통망 넓히며 3년 연속 수상",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210014",
+   "published": "2026-12-07T08:32:16+09:00",
+   "summary": [
+    "랜섬웨어 보안기업 체크멀(CheckMAL·대표 김소정)은 제63회 무역의 날을 맞아 ‘700만불 수출의 탑’을 받았다고 7일 밝혔다. 2024년 200만불, 2025년 300만불에 이은 3년 연속 수상이다.체크멀에 따르면 2025년 전체 매출 146억원 가운데 해외 매출은 약 112억원으로 77%를 차지했다. 회사는 올해 11월 말까지 해외 매출을 약 750만달러로 추산했으며, 연말까지 910만달러에 이를 것으로 전망했다.체크멀은 2017년 랜섬웨어 방어 솔루션 ‘앱체크(AppCheck)’로 일본 시장에 진출했다. 현지 총판인 제이"
+   ],
+   "source": "데일리시큐",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210013": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210013",
+   "title": "[이혁중 CISO 칼럼] 클라우드와 CDN으로 이동하는 AI시대의 보안전선",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210013",
+   "published": "2026-12-07T08:12:49+09:00",
+   "summary": [
+    "AI 시대가 본격화되면서 클라우드는 다시 한번 기업 IT의 심장으로 부상했다. 대규모 AI 모델의 학습과 추론을 위해서는 막대한 GPU 자원과 데이터 파이프라인, 그리고 이를 연결하는 API 인프라가 필수적이기 때문이다. 동시에 글로벌 사용자의 실시간 응답 요구가 높아지면서 CDN(Content Delivery Network)의 역할도 크게 달라졌다. 과거 CDN이 정적 콘텐츠 캐싱과 지연시간 단축을 위한 성능 인프라에 가까웠다면, 이제는 DDoS 방어, WAF, Bot Management, Origin Protection, Edg"
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 2,
+   "sent": true
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210012": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210012",
+   "title": "[부고] 장지웅 전력거래소 정보보안실장 부친상",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210012",
+   "published": "2026-12-07T08:04:26+09:00",
+   "summary": [
+    "장지웅 전력거래소 정보보안실장 부친상◆온라인 부고링크: 부고링크-고인: 장영기(야고보)(81세 / 남)-상주: 장웅, 장지면, 장지웅-며느리: 인현숙, 김남형 -손자: 장진욱, 장진혁 -손녀: 장윤아 -빈소: 대전성모병원장례식장 특2호실 -선종: 2026년 12월 06일 (일) -입관: 2026년 12월 07일 (월) 13시 30분 -발인: 2026년 12월 08일 (화) 09시 00분 -장지: 성환공원묘원"
+   ],
+   "source": "데일리시큐",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210011": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210011",
+   "title": "NHN클라우드 보안 비상…광주 리전 해킹·평촌 공공기관용 클라우드 디도스 공격",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210011",
+   "published": "2026-12-07T07:43:24+09:00",
+   "summary": [
+    "NHN클라우드는 엔비디아 GPU 드라이버 취약점을 악용한 공격으로 클라우드 인프라가 침해되고 악성코드가 설치된 사실을 공식 확인했다. 최초 침입 시도는 11월 29일 오전 5시 25분경이며, 공격자는 광주 리전의 컨테이너를 침해했다.",
+    "침해된 하이퍼바이저에 속한 일부 고객 인스턴스에서 외부 통신 흔적이 발견돼 고객사 피해 가능성이 제기됐다. 회사는 공격에 쓰인 외부 IP를 차단하고 운영 관리 도구 API를 중지했으며, 공격 경유 노드를 격리하고 유출 권한을 삭제했다.",
+    "12월 5일에는 공공기관용 클라우드의 평촌(KR2) 리전에 디도스 공격이 이어져 관리 콘솔과 API 통신이 일시 끊겼다. 광주 침해와의 연관성은 확인되지 않았으며, 고객사는 지정된 IP와의 통신 이력을 점검해야 한다. 광주 리전은 국가 AI 데이터센터 사업과 관련돼 파장이 클 수 있다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 5,
+   "sent": true
   }
  },
- "last_sent": "2026-12-06"
+ "last_sent": "2026-12-07"
 }
