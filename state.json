@@ -1,33 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=38403": {
-   "id": "https://news.hada.io/topic?id=38403",
-   "title": "Show GN: ByteUnpack - macOS용 오프라인 JSON 포맷·텍스트 비교 도구",
-   "link": "https://news.hada.io/topic?id=38403",
-   "published": "2026-12-05T13:44:05+09:00",
-   "summary": [
-    "ByteUnpack은 JSON 포맷, YAML·CSV 변환, 텍스트 비교를 기기에서 처리하는 macOS 앱입니다. 입력과 결과를 나란히 볼 수 있습니다. DevUtils의 유료 라이선스를 보면서, 제가 자주 쓰는 개발 도구를 모아 오픈소스로 만들어 보고 싶었습니다. 데스크톱 앱과 CLI가 같은 Rust 엔진을 사용합니다. 소스는 MIT 라이선스로 공개했고, 첫 릴리스는 macOS 14 이상 Apple Silicon용입니다. 앱은 Developer ID로 서명했으며 Apple 공증은 미제출 상태입니다. 써보시고 자주 쓰는 작업에서 불편한 점이 있으면 알려주시면 좋겠습니다. macOS 다운 …"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38402": {
-   "id": "https://news.hada.io/topic?id=38402",
-   "title": "GitHub SSH의 포스트 양자 암호 대응",
-   "link": "https://news.hada.io/topic?id=38402",
-   "published": "2026-12-05T13:01:31+09:00",
-   "summary": [
-    "GitHub SSH 연결은 키 교환과 인증을 나눠 점검해야 한다. 키 교환은 하이브리드 포스트 양자 방식으로 전환할 수 있으며, 인증 키도 함께 교체 대상이다.",
-    "GitHub은 mlkem768x25519-sha256 키 교환을 지원하지만, OpenSSH 10.6과 GitHub 모두 순수 포스트 양자 키 교환 옵션은 제공하지 않는다. SSH 인증에는 아직 PQC 옵션이 없어 대안으로 RSA-3072 또는 P-384 키 사용이 권고된다.",
-    "시스템 기본 설정 때문에 원하는 키 교환을 쓰지 못할 수 있으므로 ~/.ssh/config에 GitHub용 키 교환 알고리듬과 사용할 인증 키를 명시한다. 인증 키 교체 후에는 커밋 서명 설정도 함께 갱신해야 한다."
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
   "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html": {
    "id": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
    "title": "CISA, PingIDM과 Azure API Management 치명적 취약점 3건 실제 악용 확인",
@@ -159,20 +131,6 @@
    "cat": null,
    "score": 0,
    "sent": false
-  },
-  "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f": {
-   "id": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
-   "title": "PQC를 Git과 SSH에 적용했을 때 무엇이 깨졌나",
-   "link": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
-   "published": "2026-12-05T13:34:53+09:00",
-   "summary": [
-    "원문은 Hacker News 게시물이며, 본문에는 원문 링크(개인 노트 페이지), HN 댓글 링크, 점수 106점, 댓글 42개 정보만 확인됩니다.",
-    "제목으로 미루어 양자내성암호(PQC)를 Git과 SSH에 활성화한 뒤 발생한 문제를 다룬 글로 보입니다. 다만 구체적인 장애 내용, 사용된 알고리즘과 버전은 본문에서 확인되지 않습니다."
-   ],
-   "source": "HN",
-   "cat": "security",
-   "score": 3,
-   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=209992": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209992",
@@ -456,19 +414,6 @@
    "cat": "security",
    "score": 3,
    "sent": true
-  },
-  "https://bspicesim.com/": {
-   "id": "https://bspicesim.com/",
-   "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
-   "link": "https://bspicesim.com/",
-   "published": "2026-12-05T13:52:49+09:00",
-   "summary": [
-    "Article URL: https://bspicesim.com/ Comments URL: https://news.ycombinator.com/item?id=50770393 Points: 129 # Comments: 37"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://news.hada.io/topic?id=38417": {
    "id": "https://news.hada.io/topic?id=38417",
@@ -5303,6 +5248,120 @@
    "source": "KISA",
    "cat": "security",
    "score": 5,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38585": {
+   "id": "https://news.hada.io/topic?id=38585",
+   "title": "Show HN: 3달러짜리 티셔츠에서 접속되지 않는 Microsoft URL을 발견하고 도메인을 등록함",
+   "link": "https://news.hada.io/topic?id=38585",
+   "published": "2026-12-08T12:31:18+09:00",
+   "summary": [
+    "중고 매장에서 산 3달러짜리 Microsoft 티셔츠 뒷면의 주소가 열리지 않아 확인한 결과, 소유자가 없는 도메인이어서 직접 등록함",
+    "defyallchallenges.com 은 Microsoft가 2007년 시작한 Visual Studio 광고 캠페인에 사용했던 주소임"
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 2,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38584": {
+   "id": "https://news.hada.io/topic?id=38584",
+   "title": "Show GN: LivePulse – 강연·세미나 당일을 한 화면으로 진행하는 도구 (질문·투표·수료증)",
+   "link": "https://news.hada.io/topic?id=38584",
+   "published": "2026-12-08T12:30:57+09:00",
+   "summary": [
+    "큐시트를 따라가며 발표 자료·청중 질문·투표 결과를 프로젝터 화면에 한 번에 띄웁니다",
+    "청중은 코드로 들어옵니다(앱 설치 없음). 질문과 투표를 올리고, 진행자는 질문을 승인·숨김·고정합니다"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/": {
+   "id": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+   "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+   "link": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+   "published": "2026-12-08T10:43:08+09:00",
+   "summary": [
+    "Article URL: https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/ Comments URL: https://news.ycombinator.com/item?id=50803268 Points: 113 # Comments: 52"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210063": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210063",
+   "title": "인스피언, SAP 암호화 솔루션에 PQC 기술 적용 완료",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210063",
+   "published": "2026-12-08T13:39:33+09:00",
+   "summary": [
+    "인스피언이 자사 SAP 데이터 암호화 솔루션에 양자내성암호(PQC) 기술 적용을 마쳤다고 8일 밝혔다. 양자컴퓨터가 발전하면 기존 공개키 암호가 무력화될 수 있다는 우려가 커지고, 탈취한 암호화 데이터를 저장했다가 나중에 해독하는 '선수집 후해독(Harvest Now, Decrypt Later)' 공격 위협이 현실화하면서 도입 필요성이 높아진 상황이다.",
+    "이번에 적용된 기술은 미국 NIST가 2024년 8월 발표한 PQC 표준 중 키 캡슐화 알고리즘 ML-KEM과 전자서명 알고리즘 ML-DSA다. 신규 고객사에는 PQC가 적용된 'BizInsider EnDB V5.0'을 내년 1월부터 공급하며, 새 제품은 기존 암호화 데이터를 한꺼번에 다시 암호화하지 않고도 단계적으로 새 암호 체계로 전환할 수 있도록 설계됐다.",
+    "인스피언은 SAP·WEB 통합 개인정보 접속기록 관리 솔루션 'BizInsider xCon'에도 PQC가 적용된 보안 통신 환경에서 접속기록을 수집하는 대응 Proxy 모듈 개발을 완료했다. 또한 향후 암호 표준 변화에 쉽게 대응할 수 있는 크립토 애자일리티(Crypto Agility) 구조를 적용했다.",
+    "기존 고객사에는 유상 업그레이드와 암호 체계 전환을 지원해 기업과 공공기관의 양자보안 수요에 대응할 계획이다. 인스피언은 최근 모의해킹 기업 라온시큐리티를 인수해 오펜시브 시큐리티 분야로도 사업을 넓히고 있다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210062": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210062",
+   "title": "글로벌 물리보안 리더 80%, 3년 내 AI 영상보안 투자 확대할 것",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210062",
+   "published": "2026-12-08T13:26:16+09:00",
+   "summary": [
+    "한화비전이 글로벌 조사 보고서 'AI 도입을 넘어 운영 성과로(The Readiness Gap)'를 8일 공개했다.이번 보고서는 한화비전이 시장조사기관 드라이브 리서치와 함께 6월 23일부터 7월 20일까지 북미, 유럽, 아시아태평양, 라틴아메리카 지역 물리보안 리더 500명을 대상으로 진행한 설문조사 결과를 담았다.조사 결과 응답자의 95%가 현재 AI 기반 영상보안 시스템에 투자하고 있으며, 10명 중 8명은 향후 3년 안에 관련 투자를 늘릴 계획이라고 답했다. 영상보안 시스템 구축이 현장 안정성을 높여 궁극적으로 기업 수익 창"
+   ],
+   "source": "데일리시큐",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210061": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210061",
+   "title": "2027년 AI 악용한 금융·공급망 해킹 확산...예측 보안으로 전환해야",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210061",
+   "published": "2026-12-08T13:14:50+09:00",
+   "summary": [
+    "그룹아이비가 2027년 사이버보안 전망을 발표하며, AI가 공격자와 방어자 모두의 핵심 도구가 되면서 공격 자동화와 신원 위장 위협이 고도화될 것이라고 분석했다. 11개국 이상에 거점을 둔 디지털 범죄 대응 센터(DCRC)의 위협 인텔리전스와 실제 수사 사례를 토대로 6대 위협과 5대 방어 전략을 도출했다.",
+    "주요 위협으로 AI가 과거 전문가가 수개월 걸리던 금융 시스템 취약점을 몇 시간 만에 찾아내 패치 전 공격이 가능해지는 점이 꼽혔다. 공격자가 카드 처리나 고객 관리 시스템에 침투해 OTP를 재설정하고 수취인을 추가하면 은행이 정상 거래로 승인할 수 있다. 또 AI API 키와 토큰을 탈취해 암시장에서 거래하는 범죄도 확인되며, 공격 대상이 AI 에이전트 플랫폼과 하이퍼스케일러 클라우드로 넓어지고 있다.",
+    "채용 과정을 속이는 가짜 직원 위협도 국가 지원 해킹 조직에서 일반 범죄 조직으로 번지고 있다. AI 답변과 탈취한 신원 정보를 결합하고 실제 인물을 고용해 화상 면접을 통과한 뒤 내부망에 접근하는 방식이다. 오픈소스 구성 요소에 백도어를 심는 공급망 공격과, 보안 점검용 무료 AI 공격 프레임워크를 악용해 침투부터 탈취까지 몇 시간 만에 자동화하는 사례도 늘고 있다.",
+    "방어 전략으로는 사후 대응에서 준비 단계 징후를 포착하는 예측 기반 보안으로의 전환이 첫손에 꼽혔다. 에이전트에도 최소 권한을 부여하고 모든 활동을 기록해야 하며, 단순 조치는 자동화하고 결제 중단 같은 고영향 조치는 담당자 승인을 거치도록 대응을 이원화할 필요가 있다. 사이버보안팀과 사기 대응팀의 통합도 과제로 제시됐다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://yozm.wishket.com/magazine/detail/4075": {
+   "id": "https://yozm.wishket.com/magazine/detail/4075",
+   "title": "올리브영 장바구니에 상품 하나 담으면 벌어지는 일",
+   "link": "https://yozm.wishket.com/magazine/detail/4075",
+   "published": "2026-12-08T13:57:14.005731+09:00",
+   "summary": [
+    "관리 복잡성: 같은 상품인데도 채널마다 상품명이 다르고 데이터를 저장하는 테이블 규칙도 달라, 정보가 쌓일수록 관리가 점점 복잡해졌다.",
+    "실시간 반영의 어려움: 가격 같은 핵심 데이터가 바뀌어도 사용자에게 실시간으로 반영하기 어려웠다."
+   ],
+   "source": "요즘IT",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://yozm.wishket.com/magazine/detail/4073": {
+   "id": "https://yozm.wishket.com/magazine/detail/4073",
+   "title": "FDE 일 95개를 AI에 맡겼더니 15개만 해결했다",
+   "link": "https://yozm.wishket.com/magazine/detail/4073",
+   "published": "2026-12-08T13:57:14.005731+09:00",
+   "summary": [
+    "첫째, 우리 회사의 문서에 없는 규칙을 누가, 어떤 방법으로 찾아낼 것인가",
+    "둘째, 찾아낸 사실을 시스템에 옮긴 결과를 누가 검토하고, 애매한 경우는 어디서 사람에게 넘기는가"
+   ],
+   "source": "요즘IT",
+   "cat": "ai",
+   "score": 2,
    "sent": false
   }
  },
