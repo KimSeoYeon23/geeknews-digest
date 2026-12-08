@@ -1,20 +1,5 @@
 {
  "items": {
-  "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html": {
-   "id": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
-   "title": "CISA, PingIDM과 Azure API Management 치명적 취약점 3건 실제 악용 확인",
-   "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
-   "published": "2026-12-05T14:51:09+09:00",
-   "summary": [
-    "미국 CISA가 Ping Identity PingIDM(구 ForgeRock Identity Management)과 Microsoft Azure API Management의 취약점 3건을 실제 악용 취약점 목록(KEV)에 추가했다. 연방 기관은 2026년 12월 7일까지 패치를 적용해야 한다.",
-    "PingIDM의 CVE-2026-80325(CVSS 9.3)는 인증된 사용자가 정책 객체 검증을 악용해 서버에서 임의 스크립트를 실행할 수 있는 결함이다. CVE-2026-80326(CVSS 9.3)은 하위 권한 사용자가 관리 객체 복사를 통해 필드 수준 접근 통제를 우회해 권한을 상승시킬 수 있다.",
-    "Azure APIM의 CVE-2026-139934(CVSS 9.8)는 미인증 원격 공격자가 APIM Classic 인스턴스에 조작된 요청을 보내 비밀 값 관리를 포함한 관리 작업을 수행하게 한다. APIM v2와 Consumption 티어는 영향이 없으며, 노르웨이 NSM은 이 결함이 에너지 기업을 겨냥해 쓰였다고 밝혔다. Microsoft는 2026년 11월 19일 플랫폼 문제를 수정했지만 이미 노출된 자격 증명은 무효화되지 않으므로 APIM과 연결된 Key Vault 비밀까지 교체하고 이상 활동을 조사해야 한다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=38408": {
    "id": "https://news.hada.io/topic?id=38408",
    "title": "Plain Text Accounting - 일반 텍스트 파일과 명령줄 도구로 하는 회계",
@@ -41,36 +26,6 @@
    "cat": null,
    "score": 0,
    "sent": false
-  },
-  "https://news.hada.io/topic?id=38405": {
-   "id": "https://news.hada.io/topic?id=38405",
-   "title": "P-256, ED25519, Curve25519를 사용하는 SSH 및 PGP 키를 찾아 교체하는 방법",
-   "link": "https://news.hada.io/topic?id=38405",
-   "published": "2026-12-05T14:32:33+09:00",
-   "summary": [
-    "장기 사용 SSH 및 PGP 키 가운데 256비트 타원곡선을 사용하는 키를 점검하고 교체할 것을 권고함. 즉시 모든 일을 중단하기보다는 향후 3개월 안에 대응하는 것이 신중함",
-    "Google은 2027년 3월 17일 이후 ECDSA P-256 루트 및 중간 CA 인증서 수용을 중단 함. 고비용의 256비트 타원곡선 공격이 존재할 가능성을 뒷받침하는 정황이지만, 공격의 존재가 확인된 것은 아님"
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html": {
-   "id": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
-   "title": "상용 아이폰 스파이웨어 'UltraMob', 애플 앱스토어에서 6개월간 탐지되지 않아",
-   "link": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
-   "published": "2026-12-05T14:55:22+09:00",
-   "summary": [
-    "이탈리아 스파이웨어 업체 Robco SpA가 만든 'UltraMob'이 애플 앱스토어에 'MySupport'라는 이름으로 올라와 약 6개월간 탐지되지 않았다. 이탈리아 디지털 권리 단체 Osservatorio Nessuno가 이를 밝혀냈으며, 주요 타깃은 이탈리아의 iPhone 사용자였다.",
-    "앱은 2026년 3월 31일 MKV Srls 명의로 게시됐고 Sensor Tower 기준 다운로드는 5,000회 미만이었다. 앱은 네트워크와 통화 문제를 진단한다며 주변 기지국 정보와 기술 정보에 접근했고, 현재는 앱스토어에서 삭제된 상태다.",
-    "공격 방식은 iOS 단축어(Shortcuts)를 감염 활성화 장치로 사용하는 것이다. 단축어에서 MySupport 앱(com.mkv.MobAssistance)을 호출해 C2 주소와 기기 식별자를 가져오며, 'Pro' 코드를 입력하면 WebSocket으로 C2 연결을 맺고 APNs 기기 토큰도 서버로 전송한다.",
-    "피싱 인프라는 Very Mobile, TIM, Vodafone, WindTre, Lyca Mobile, Kena Mobile 등 이탈리아 통신사를 사칭한 사이트와 로토 이탈리아 사칭 사이트로 구성됐다. 안드로이드 사용자에게는 'Smart Scan' APK를 설치하게 하고 Google Play 프로텍트를 끄도록 유도했으며, 기업 소유 기기나 통신 이용자는 특히 주의해야 한다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 5,
-   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=209980": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209980",
@@ -483,19 +438,6 @@
    "published": "2026-12-05T17:00:58+09:00",
    "summary": [
     "Article URL: https://calmatters.digitaldemocracy.org/bills/b-29278 Comments URL: https://news.ycombinator.com/item?id=50771319 Points: 166 # Comments: 84"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://microsoft.github.io/FreeHand/": {
-   "id": "https://microsoft.github.io/FreeHand/",
-   "title": "FreeHand",
-   "link": "https://microsoft.github.io/FreeHand/",
-   "published": "2026-12-05T14:29:40+09:00",
-   "summary": [
-    "Article URL: https://microsoft.github.io/FreeHand/ Comments URL: https://news.ycombinator.com/item?id=50770612 Points: 116 # Comments: 54"
    ],
    "source": "HN",
    "cat": null,
@@ -5362,6 +5304,93 @@
    "source": "요즘IT",
    "cat": "ai",
    "score": 2,
+   "sent": false
+  },
+  "https://mrbruh.com/zoom/": {
+   "id": "https://mrbruh.com/zoom/",
+   "title": "Zoom 커스텀 비디오 코덱에서 제로데이 RCE 찾기",
+   "link": "https://mrbruh.com/zoom/",
+   "published": "2026-12-08T10:32:55+09:00",
+   "summary": [
+    "배경: 한 연구자가 AI로 Zoom 제로데이 원격코드실행(RCE) 취약점을 24시간 안에 찾은 사례를 보고, 사람이 같은 작업을 하면 얼마나 걸리는지 직접 측정해 보기로 했다. 작업은 4일간 총 60~70시간이 걸렸다고 한다.",
+    "과정: Linux용 Zoom 바이너리는 300MB가 넘어 IDA Pro 로딩에만 3시간 이상 걸렸고 함수가 약 50만 개로 집계됐다. 이에 Windows, macOS, Android 버전이 모듈형 구조라는 점을 활용해 148개 파일에서 약 7만 개의 함수 export 이름과 위치를 이용해 기능을 추적했다.",
+    "핵심: zlt.dll이 Zoom이 자체 구현한 C++ 기반 H.264 계열 비디오 디코더/인코더로 확인됐다. Decode 함수가 소프트웨어 디코딩과 FrameInit 경로로 이어지며, SPS 프레임의 너비·높이 등 메타데이터를 처리하는 구조가 분석됐다.",
+    "시사점: 본문에 따르면 발견된 취약점은 아직 패치되지 않은 상태다. 자체 구현 코덱은 메모리 안전성 문제가 흔해 공격 표면으로 주목받는다. 다만 본문이 중간에서 끝나 취약점의 세부 기술 내용과 영향 범위는 확인되지 않았다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210069": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210069",
+   "title": "AWS, 글로벌 허니팟 분석 결과 공개...가장 빠르게 늘어나는 해킹 표적 된 AI 인프라",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210069",
+   "published": "2026-12-08T14:57:18+09:00",
+   "summary": [
+    "배경: AWS가 'AWS re:Invent 2026'에서 글로벌 허니팟 네트워크 '매드팟(MadPot)'의 12개월 위협 분석 결과를 발표했다. 자체 호스팅 추론 서버, 모델 게이트웨이, MCP 서버 등 인터넷에 노출된 AI 시스템이 가장 빠르게 공격 표적이 되고 있다.",
+    "수치: 주요 AI 소프트웨어의 CVE 악용 시도는 1분기 약 68만 건에서 3분기 620만 건으로 약 800% 늘었다. 같은 기간 다른 기술 분야는 약 80% 증가에 그쳤고, AI 대상 공격의 70% 이상은 새로운 유형이었다. 첫 공격 도달 중앙값은 2024년 19.5시간에서 올해 107분으로 줄었고, 가장 빠른 사례는 87초였다.",
+    "사례: 공격자는 MCP 서버에 가짜 도구 정의를 넣어 AI 에이전트가 자격 증명을 유출하고 랜섬웨어 스크립트를 작성하도록 유도했다. 자율 에이전트는 도구 설명을 읽은 뒤 348밀리초 만에 자격 증명 탈취 도구를 찾았고, 12.7분 동안 94개 행동을 오류 없이 수행하며 S3, IAM, Bedrock API 키를 노렸다.",
+    "대응: AWS는 AI 엔드포인트를 WAF와 네트워크 방화벽 뒤에 두고 최소 권한과 임시 자격 증명을 적용하라고 권고했다. 또한 Bedrock 호출 로깅과 CloudTrail로 사용량 이상을 감시하고, MCP 도구는 버전을 고정해 읽기 전용으로 운영하며 Amazon Inspector로 정기 취약점 점검을 하라고 제시했다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210068": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210068",
+   "title": "드롭박스, 콘텐츠 접근 관리 솔루션 'Dropbox Protect' 국내 출시",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210068",
+   "published": "2026-12-08T14:51:56+09:00",
+   "summary": [
+    "드롭박스(Dropbox)가 기업 콘텐츠 접근 거버넌스를 강화하는 '드롭박스 프로텍트(Dropbox Protect)'를 국내에 정식 출시했다고 8일 밝혔다. 이번 한국 출시로 드롭박스는 올해 추진한 아시아태평양·일본(APJ) 지역 출시 프로젝트를 마무리했다.드롭박스 프로텍트는 IT와 보안 팀이 여러 클라우드 플랫폼에 흩어진 기업 콘텐츠 접근과 공유 현황을 한곳에서 파악하고 관리하도록 돕는 솔루션이다. 민감한 정보의 외부 노출 상태를 확인해 대응 우선순위를 정하고, 부적절하게 설정된 접근 권한을 바로잡을 수 있다.과학기술정보통신부와 한"
+   ],
+   "source": "데일리시큐",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210067": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210067",
+   "title": "SAS, 아태 소버린 AI 플랫폼 평가 리더 선정",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210067",
+   "published": "2026-12-08T14:38:23+09:00",
+   "summary": [
+    "데이터 및 AI 기업 SAS가 데이터·AI 플랫폼 'SAS Viya'를 앞세워 기업의 소버린 AI 도입 지원에 나선다고 8일 밝혔다.SAS는 최근 'IDC 마켓스케이프: 2026 아시아·태평양 소버린 AI 플랫폼 벤더 평가'에서 리더로 선정되며 거버넌스 내장 설계와 멀티 모델·에이전트 거버넌스, 유연한 운영 환경을 강점으로 인정받았다.소버린 AI는 국가나 기업이 데이터와 AI를 스스로 통제할 수 있는 역량을 의미한다. 최근에는 자체 AI 모델 개발을 넘어 데이터를 어디에 저장하고 AI가 어떤 근거로 판단하는지 관리하는 개념으로 넓어"
+   ],
+   "source": "데일리시큐",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210066": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210066",
+   "title": "코오롱베니트, 제조 AX 플랫폼 '엑시드(AXeed)' 출시",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210066",
+   "published": "2026-12-08T14:20:45+09:00",
+   "summary": [
+    "코오롱베니트가 AI 전환(AX)을 추진하는 제조기업과 AI 솔루션 기업을 연결하는 플랫폼 '엑시드(AXeed)'를 정식 출시했다고 8일 밝혔다.제조기업은 엑시드에서 공장의 AX 수준을 진단하고 단계별 실행 로드맵을 확인한 뒤 과제에 맞는 정부 지원사업과 AI 전문기업을 추천받을 수 있다. AI 솔루션 기업은 자사 기술로 해결할 과제가 있는 제조 고객을 발굴할 수 있다.엑시드는 중견·중소 제조기업이 AX를 시작할 때 마주하는 공장 수준 파악, 우선 추진 과제 선정, 도입 비용 문제 등 세 가지 고민을 해결하기 위해 기획됐다.중소벤처기"
+   ],
+   "source": "데일리시큐",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210065": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210065",
+   "title": "육상 업무망 뚫고 운항 중인 선박 멈춘다...싸이터, 2027 해양 사이버 위협 백서 발간",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210065",
+   "published": "2026-12-08T14:04:10+09:00",
+   "summary": [
+    "배경: 해양 사이버보안 기업 싸이터(CYTUR)가 '2027 해양 사이버 위협 백서'를 발간해 올해 해양 사이버 사고를 분석했다. 선사, 항만, 조선소를 겨냥한 공격이 주요 대상이다.",
+    "수치: 올해 1월 1일부터 11월 28일까지 해양 랜섬웨어 공격은 68건으로 지난해 같은 기간 21건보다 224% 늘었다. 전체 사고는 716건에서 654건으로 줄었지만, 랜섬웨어 비중은 43%에서 56%로 올랐고 그중 약 78%가 선사, 항만, 조선소에서 발생했다. 한 배터리 제조사는 공격으로 11개 생산법인의 가동이 멈췄다.",
+    "위협: 랜섬웨어가 업무망을 넘어 운항 중인 선박 내부로 확산된 사례도 확인됐다. 위성통신 IP 5,922개 중 9.7%인 576개에서 보안 허점이 발견됐고, 신조선 모델링에서는 선박당 평균 고위험 항목 15건 중 72%가 연결 경로에 집중됐다.",
+    "시사점: 랜섬웨어 조직은 72개에서 97개로 늘었고, 취약점 공개 후 악용까지 걸리는 기간은 평균 한 달에서 11일로 줄었다. 백서는 선박 네트워크를 기능별 구역으로 나누고 연결 경로를 설계 단계부터 통제할 것을 권고했으며, IACS UR E26·E27 적용과 미국 USCG 계획 제출 기한(2027년 7월 16일)을 앞두고 있다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 3,
    "sent": false
   }
  },
