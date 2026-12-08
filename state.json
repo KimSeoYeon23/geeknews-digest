@@ -1,48 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=38433": {
-   "id": "https://news.hada.io/topic?id=38433",
-   "title": "Mistral Vibe: 대규모 코드베이스를 위한 코딩 에이전트",
-   "link": "https://news.hada.io/topic?id=38433",
-   "published": "2026-12-06T05:32:55+09:00",
-   "summary": [
-    "기존 업무용 AI 비서인 Le Chat과 코딩 에이전트를 하나로 합친 Mistral Vibe는 팀의 지식과 도구를 활용해 장시간 작업을 수행하는 것을 목표로 함. 대규모 코드베이스에서 개발 흐름을 이어주는 역할을 강조함.",
-    "코드 작성, 테스트, 배포를 코드베이스 전반에서 지원하며, 비동기 에이전트에 작업을 맡기면 팀이 오프라인인 동안에도 구현과 PR 생성이 진행됨. 서비스, API, 모듈 간 관계와 팀의 개발 규칙을 파악함.",
-    "GitHub, GitLab, Jira 등의 맥락을 코딩 작업에 활용하며, 레거시 언어와 아키텍처 전환, 데이터베이스 마이그레이션, 의존성 일괄 업데이트를 지원함. 본문이 중간에 끊겨 세부 수치와 버전 정보는 확인되지 않음."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/": {
-   "id": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
-   "title": "Mixpanel, 고객에게 영향 주는 새 보안 침해 공개",
-   "link": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
-   "published": "2026-12-06T05:33:30+09:00",
-   "summary": [
-    "분석 플랫폼 Mixpanel이 위협 행위자가 서드파티 소프트웨어의 취약점을 악용해 시스템에 무단 접근한 새로운 보안 사고를 공개함. 이 사고는 일부 고객에게 영향을 미쳤다고 밝힘.",
-    "회사는 취약점을 패치하고 공격자의 접근을 차단했으며, 모든 사용자를 로그아웃하고 내부 자격 증명을 교체함. 내보내기 및 쿼리 API의 프로젝트 API 시크릿 인증을 비활성화하고 OAuth로 연결된 서드파티 앱의 접근 권한도 취소함.",
-    "Mixpanel은 악용된 취약점의 종류, 영향받은 고객 수, 노출된 데이터 범위를 밝히지 않음. 영향받은 고객에게는 직접 통지했으며, 자격 증명이나 결제를 요구하는 피싱 메일에 주의하라고 경고함. 2025년 11월 SMS 피싱 침해에 이어 1년여 만에 또 사고가 발생했다는 점도 주목됨."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals": {
-   "id": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
-   "title": "Anthropic is not living up to its ideals",
-   "link": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
-   "published": "2026-12-06T05:43:01+09:00",
-   "summary": [
-    "Article URL: https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals Comments URL: https://news.ycombinator.com/item?id=50777628 Points: 116 # Comments: 62"
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=38435": {
    "id": "https://news.hada.io/topic?id=38435",
    "title": "ESLint를 Rust로 다시 작성하지 않는 이유는?",
@@ -55,61 +12,6 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 2,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38434": {
-   "id": "https://news.hada.io/topic?id=38434",
-   "title": "애니메이션 고양이가 비밀번호를 생성해 주는 웹사이트",
-   "link": "https://news.hada.io/topic?id=38434",
-   "published": "2026-12-06T06:31:23+09:00",
-   "summary": [
-    "Cat Password 는 고양이가 키보드 위를 걷는다는 아이디어를 구현한 비밀번호 생성기로, 생성 버튼을 누르면 고양이 애니메이션이 재생됨",
-    "Web Crypto API 의 암호학적 난수로 브라우저 안에서 비밀번호를 생성하며, API 호출 없이 비밀번호를 서버로 전송하지 않음"
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 2,
-   "sent": true
-  },
-  "https://toolbox.rss.here.now/": {
-   "id": "https://toolbox.rss.here.now/",
-   "title": "RSS Still Works",
-   "link": "https://toolbox.rss.here.now/",
-   "published": "2026-12-06T06:37:19+09:00",
-   "summary": [
-    "Article URL: https://toolbox.rss.here.now/ Comments URL: https://news.ycombinator.com/item?id=50778105 Points: 181 # Comments: 76"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.openbridge.no": {
-   "id": "https://www.openbridge.no",
-   "title": "OpenBridge, a modern standard for industrial UIs",
-   "link": "https://www.openbridge.no",
-   "published": "2026-12-06T06:31:51+09:00",
-   "summary": [
-    "Article URL: https://www.openbridge.no Comments URL: https://news.ycombinator.com/item?id=50778049 Points: 114 # Comments: 15"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/": {
-   "id": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
-   "title": "브라질, YouTube의 AI 가짜 의사 콘텐츠 문제로 Google에 책임 청구",
-   "link": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
-   "published": "2026-12-06T06:20:56+09:00",
-   "summary": [
-    "기사 원문은 latinamericanpost.com 비즈니스·금융 섹션에 게재되었으며, 제목은 브라질 측이 YouTube의 AI 가짜 의사 콘텐츠와 관련해 Google에 비용을 청구한다는 내용이다.",
-    "Hacker News에서 124포인트와 댓글 36개를 기록했다.",
-    "본문에는 링크와 커뮤니티 지표만 있어 청구 금액, 법적 근거, 구체적 피해 사례는 확인할 수 없다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 3,
    "sent": true
   },
   "https://news.hada.io/topic?id=38440": {
@@ -166,19 +68,6 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 2,
-   "sent": true
-  },
-  "https://www.johndcook.com/blog/2026/12/05/dlp-attack/": {
-   "id": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
-   "title": "Cryptography rumors are getting more specific",
-   "link": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
-   "published": "2026-12-06T05:59:58+09:00",
-   "summary": [
-    "Article URL: https://www.johndcook.com/blog/2026/12/05/dlp-attack/ Comments URL: https://news.ycombinator.com/item?id=50777765 Points: 119 # Comments: 86"
-   ],
-   "source": "HN",
-   "cat": "security",
-   "score": 3,
    "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210000": {
@@ -560,19 +449,6 @@
    "published": "2026-12-06T09:37:45+09:00",
    "summary": [
     "Article URL: https://github.com/ActionRetro/nugget-linux Comments URL: https://news.ycombinator.com/item?id=50779630 Points: 112 # Comments: 32"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/": {
-   "id": "https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/",
-   "title": "Science fiction for people who hate science fiction",
-   "link": "https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/",
-   "published": "2026-12-06T06:10:19+09:00",
-   "summary": [
-    "Article URL: https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/ Comments URL: https://news.ycombinator.com/item?id=50777858 Points: 110 # Comments: 173"
    ],
    "source": "HN",
    "cat": null,
@@ -5505,6 +5381,210 @@
     "음성과 입 모양의 차이는 0.47초에서 0.1초 안으로 줄였고, 남은 차이는 소리가 살짝 늦게 나오도록 조정했다. 얼굴은 도입과 마무리에만 노출해 무료 한도 안에서 완성했으며, 목소리는 전체 시간 동안 유지했다."
    ],
    "source": "요즘IT",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38625": {
+   "id": "https://news.hada.io/topic?id=38625",
+   "title": "Vega - 영상으로 3D 공간을 재구성하고 카메라 위치를 찾는 물리 AI 기반 모델",
+   "link": "https://news.hada.io/topic?id=38625",
+   "published": "2026-12-09T06:29:18+09:00",
+   "summary": [
+    "Niantic Spatial이 Vega 를 공개함. 실제 현장을 실측 규모의 3D 공간으로 재구성하고, 같은 공간에서 기계의 위치와 방향을 정밀하게 추정하는 물리 AI 기반 모델임",
+    "일반 영상에서 공간을 재구성하는 속도는 기존 방식보다 평균 15배 빠름 . 공간이 크고 세밀할수록 속도 향상 폭이 커져 360도 영상 1분 분량을 약 1분에 처리하며, 도시 규모에서는 500배 이상 속도가 향상됨"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 5,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38624": {
+   "id": "https://news.hada.io/topic?id=38624",
+   "title": "OpenRouter가 3,130조 토큰으로 본 2026년 AI 사용 현황",
+   "link": "https://news.hada.io/topic?id=38624",
+   "published": "2026-12-09T06:26:02+09:00",
+   "summary": [
+    "OpenRouter의 지난 1년간 처리량은 3,130조 토큰으로 전년 대비 약 25배 늘었고 지출은 약 9배 증가함. 요청 수 증가와 요청당 문맥 길이 확대가 함께 성장을 이끎",
+    "11월에 에이전트형 API 키 는 요청의 21%였지만 토큰의 79%, 지출의 54% 를 차지함. 10월 기준 요청당 토큰은 인간형 키의 약 24배로, 이전 지시와 도구 결과를 반복해서 입력하는 사용 패턴이 두드러짐"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38623": {
+   "id": "https://news.hada.io/topic?id=38623",
+   "title": "Copilot Fusion - 매 턴 모델과 작업 흐름을 선택하는 코딩 에이전트",
+   "link": "https://news.hada.io/topic?id=38623",
+   "published": "2026-12-09T06:18:59+09:00",
+   "summary": [
+    "Copilot Fusion이 모든 Copilot 요금제에 정식 출시 됨. 사용자는 Standard, High, Max 중 작업에 맞는 추론 수준을 고르고, Fusion은 매 턴 어떤 모델을 쓸지, 여러 모델을 함께 쓸지 결정함",
+    "독립 평가인 Artificial Analysis Coding Agent Index v2.1 에서 Fusion Max가 17개 에이전트 중 1위를 기록함. 작업당 비용은 4.13달러로, Claude Opus 5.5 (max)를 쓰는 Claude Code보다 67% 낮음"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 5,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38622": {
+   "id": "https://news.hada.io/topic?id=38622",
+   "title": "2027년 R2 요금 변경",
+   "link": "https://news.hada.io/topic?id=38622",
+   "published": "2026-12-09T05:31:46+09:00",
+   "summary": [
+    "R2 Standard 저장 요금 이 GB-month당 0.015달러에서 0.0185달러로 인상됨",
+    "신규 종량제 구독과 재구독 에는 2027년 1월 1일부터 새 요금이 적용되며, 기존 종량제 구독에는 3월 15일부터 적용됨"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38620": {
+   "id": "https://news.hada.io/topic?id=38620",
+   "title": "EU, Chat Control 대규모 감시를 우회적으로 도입하려 한다",
+   "link": "https://news.hada.io/topic?id=38620",
+   "published": "2026-12-09T04:37:57+09:00",
+   "summary": [
+    "EU 집행위원회와 이사회가 시민의 사적 통신을 대규모로 검사할 수 있는 Chat Control의 영구 법제화 를 추진하고 있음. 기존 제도는 아동 성착취물 탐지를 명목으로 일부 통신의 자발적 검사를 허용한 임시 예외였음",
+    "유출된 합의 초안은 서비스 일부가 아동 성착취에 이용된 경우, 독립 행정기관이 법원 명령 없이 전체 이용자의 메시지 검사를 명령 할 수 있도록 하는 방안을 담고 있음"
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38619": {
+   "id": "https://news.hada.io/topic?id=38619",
+   "title": "Jensen Huang 청문회 참석 상원의원들, Anthropic 관련 기부금 120만 달러 받아",
+   "link": "https://news.hada.io/topic?id=38619",
+   "published": "2026-12-09T04:34:57+09:00",
+   "summary": [
+    "독립 연구자 Kevin Bass는 FEC 선거자금 기록과 연방 로비 공시를 대조해, 12월 3일 Jensen Huang 청문회에서 발언한 상원 은행위원회 위원 23명 중 19명과 연관된 Anthropic 관련 정치 기부금 120만 5,740달러를 집계했다.",
+    "집계 대상은 Anthropic을 고용주로 기재한 개인, 회사 정치활동위원회 AnthroPAC, 회사 연방 로비 공시에 이름이 오른 로비스트의 기부금이며, 대부분 직전 12개월 사이에 이뤄졌다.",
+    "이번 집계는 공개 기록에 근거한 이해관계 점검 자료로, AI 기업의 정치 자금 흐름과 입법 과정의 투명성을 살펴볼 때 참고가 된다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/": {
+   "id": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
+   "title": "AGCO, 사이버공격으로 제조 중단과 고객 주문 지연",
+   "link": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
+   "published": "2026-12-09T06:55:55+09:00",
+   "summary": [
+    "AGCO는 정밀농업 기술 사업부 PTx에서 11월 15일 제3자의 무단 접근을 탐지했고, 이로 인해 일부 시설 가동이 중단되고 주문 이행이 차질을 빚었다고 SEC 제출 문서에서 밝혔다.",
+    "회사는 사고 대응 및 사업 연속성 절차를 가동했으며, 현재까지 PTx 제품의 품질과 안전에는 영향이 없고 위협은 PTx 내부에 국한된 것으로 판단한다고 설명했다.",
+    "AGCO는 2026년 실적, 특히 4분기에 중대한 영향을 줄 가능성이 높다고 밝혔고, 복구 후 일부 매출을 회수할 것으로 기대하지만 시점은 제시하지 못했다.",
+    "직원, 대리점, 고객 개인정보 영향은 현재까지 확인되지 않았고 랜섬웨어 단체의 공개 주장도 없으나 조사는 진행 중이다. 2022년 BlackBasta 랜섬웨어 피해 전례가 있어 농기계 제조사의 공급망과 운영 보안 점검이 필요하다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/": {
+   "id": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
+   "title": "ExtendThemes 공급망 공격, 워드프레스 관리자 계정 무단 생성",
+   "link": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
+   "published": "2026-12-09T05:55:48+09:00",
+   "summary": [
+    "공격자는 ExtendThemes 플러그인 8종의 프로모션 알림 피드를 변조해, 이스케이프되지 않은 콘텐츠로 관리자 브라우저에서 임의 자바스크립트를 실행하게 했다. 영향을 받는 설치 수는 합계 22만 5,000건이다.",
+    "Wordfence는 알림 메시지 필드의 출력 이스케이프 누락에 따른 XSS로 분석했으며, 실제 악용은 Kubio AI Page Builder 2.9.5 이하에서만 확인됐다. 악성 코드는 무작위 자격증명의 관리자 계정을 만들고 WP Object Cache Extension 1.1.3 악성 플러그인을 설치했다.",
+    "탐지는 12월 6일 연구자 Théophile Bellintani의 제보로 이뤄졌고, WordPress.org는 같은 날 8종을 카탈로그에서 제거했으며 벤더는 2.9.5.1에서 알림 보안 수정을 배포했다. 다만 엔드포인트의 악성 알림 제거는 아직 확인되지 않았다.",
+    "관리자 접속 로그에 /wp-admin/x 대상 404 요청이 남으므로, 해당 플러그인을 사용하는 사이트는 관리자 계정 목록과 설치 플러그인을 점검하고 로그를 확인해야 한다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.nianticspatial.com/blog/vega": {
+   "id": "https://www.nianticspatial.com/blog/vega",
+   "title": "Niantic Spatial, 물리 AI 파운데이션 모델 Vega 공개",
+   "link": "https://www.nianticspatial.com/blog/vega",
+   "published": "2026-12-09T04:19:10+09:00",
+   "summary": [
+    "Niantic Spatial은 기계가 물리 세계를 이해하도록 돕는 파운데이션 모델 Vega를 발표했다. 현장을 미터 단위 정확도로 재구성하고 기계의 위치를 정밀하게 파악하는 것이 목표다.",
+    "표준 입력 기준 기존 최고 성능 파이프라인보다 평균 15배 빠르며, 360도 영상 1분 분량을 1분에 재구성하고 25에이커 드론 측량을 2분 이내에 처리한다. 도시 규모는 500배 이상 빠르며, 샌프란시스코 150억 가우시안 스플랫을 한 주말에 만들었다.",
+    "휴대폰 영상, 드론, LiDAR, 위성, 역사 지도 등 다양한 공간 데이터를 하나의 신경 지도로 통합하며, 거리 한 블록을 수 메가바이트로 표현한다고 밝혔다.",
+    "GPS가 불안정한 환경의 위치 추정, 점검 로봇 위치 파악, 로봇 학습용 실제-시뮬레이션 전환에 활용될 수 있으며 현재 얼리 액세스를 받는다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/": {
+   "id": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+   "title": "Copilot Fusion: 코딩 에이전트 1위, 비용은 3분의 1 수준",
+   "link": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+   "published": "2026-12-09T02:50:55+09:00",
+   "summary": [
+    "GitHub Copilot Fusion은 에이전트형 코딩 작업의 매 턴마다 모델, 워크플로, 추론 강도를 선택해 긴 작업에서 발생하는 비용과 성공률의 균형을 맞추도록 설계됐다.",
+    "독립 평가 Artificial Analysis Coding Agent Index에서 Fusion Max가 1위를 차지했고, 작업당 비용은 Claude Code(Opus 5.5 max)의 약 3분의 1이다. Terminal-Bench 4.1에서는 해결률 71.2%로 프런티어 모델보다 5.4%p 높았다.",
+    "워크플로는 단일, 캐스케이드(판정 점수 3 이상이면 채택), 비평(다른 모델 계열 비평가 최대 3명) 중에서 선택되며, Max 단계는 150개 이상의 계획을 허용한다.",
+    "모델을 바꾸면 프롬프트 캐시가 다시 계산되어 비용이 커지므로 이 점이 핵심 제약이다. 일상 편집은 Standard, 기능 개발과 디버깅은 High, 대규모 리팩터링과 마이그레이션은 Max를 권장한다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can": {
+   "id": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
+   "title": "Life has seven secrets but I can only remember one at a time",
+   "link": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
+   "published": "2026-12-09T01:36:12+09:00",
+   "summary": [
+    "Article URL: https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can Comments URL: https://news.ycombinator.com/item?id=50810573 Points: 127 # Comments: 32"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.math.columbia.edu/~woit/wordpress/?p=16037": {
+   "id": "https://www.math.columbia.edu/~woit/wordpress/?p=16037",
+   "title": "The Singularity",
+   "link": "https://www.math.columbia.edu/~woit/wordpress/?p=16037",
+   "published": "2026-12-09T01:16:49+09:00",
+   "summary": [
+    "Article URL: https://www.math.columbia.edu/~woit/wordpress/?p=16037 Comments URL: https://news.ycombinator.com/item?id=50810265 Points: 100 # Comments: 207"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://forum.warthunder.com/t/the-war-thunder-forum-closure/370315": {
+   "id": "https://forum.warthunder.com/t/the-war-thunder-forum-closure/370315",
+   "title": "The War Thunder Forum Closure",
+   "link": "https://forum.warthunder.com/t/the-war-thunder-forum-closure/370315",
+   "published": "2026-12-08T06:11:10+09:00",
+   "summary": [
+    "Article URL: https://forum.warthunder.com/t/the-war-thunder-forum-closure/370315 Comments URL: https://news.ycombinator.com/item?id=50800730 Points: 103 # Comments: 204"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://huggingface.co/blog/allenai/specter3": {
+   "id": "https://huggingface.co/blog/allenai/specter3",
+   "title": "SPECTER3: 과학 검색과 특허 검색을 위한 임베딩 모델",
+   "link": "https://huggingface.co/blog/allenai/specter3",
+   "published": "2026-12-09T05:06:21+09:00",
+   "summary": [
+    "Ai2는 과학 논문과 특허용 임베딩 모델 패밀리 SPECTER3와 학습 및 평가용 데이터셋 모음 SPECTER-Bench를 공개했다. 임베딩은 문서를 벡터로 바꿔 벡터 간 거리로 관련도를 판단하게 한다.",
+    "SPECTER3는 파라미터 2억 7천만에서 40억 개까지 네 가지 크기로 제공되며, 기존 SPECTER2는 허깅페이스에서 1,200만 회 넘게 다운로드됐다.",
+    "SPECTER는 SciBERT 기반으로 Semantic Scholar 인용 그래프에 맞춰 학습됐고, SPECTER2는 태스크별 어댑터를 더했다. SPECTER3는 LLM 기반 임베더의 학습 방식을 적용해 연구 에이전트의 근거 검색 성능을 높이는 것을 목표로 한다.",
+    "OpenReview의 리뷰어 매칭과 Ai2의 Paper Finder, Theorizer 같은 연구 도구에 쓰이며, 연구 에이전트가 올바른 논문과 구절을 찾는 능력이 중요해진 상황에 대응한다."
+   ],
+   "source": "HF",
    "cat": "ai",
    "score": 3,
    "sent": false
