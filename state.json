@@ -1,64 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=38408": {
-   "id": "https://news.hada.io/topic?id=38408",
-   "title": "Plain Text Accounting - 일반 텍스트 파일과 명령줄 도구로 하는 회계",
-   "link": "https://news.hada.io/topic?id=38408",
-   "published": "2026-12-05T16:35:20+09:00",
-   "summary": [
-    "Plain Text Accounting(PTA) 은 일반 텍스트 파일에 장부를 기록하고 Ledger, hledger, Beancount 같은 명령줄 친화적 소프트웨어로 회계 작업을 수행하는 방식임",
-    "plaintextaccounting.org 는 PTA 커뮤니티의 도구, 문서, 활용 방법을 모은 포털로, 회계 기초부터 앱 비교와 실무 예제까지 연결함"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38406": {
-   "id": "https://news.hada.io/topic?id=38406",
-   "title": "Show GN: Lyrimuse - 지금 듣는 노래 가사를 메뉴바·노치·화면 위에 띄워 주는 맥 앱",
-   "link": "https://news.hada.io/topic?id=38406",
-   "published": "2026-12-05T15:11:41+09:00",
-   "summary": [
-    "플로팅 가사, 메뉴바, 노치 아래 캡슐(다이내믹 아일랜드 스타일), Touch Bar, 가사 창 중에서 골라서 표시, 단어 단위 싱크"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=209980": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209980",
-   "title": "[단독] 사이먼글로벌보험중개 해킹…주민번호·질병 진단명 유출 위험, 지난해 해킹 올해 확인",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209980",
-   "published": "2026-12-05T16:35:05+09:00",
-   "summary": [
-    "국내외 보험·재보험 중개사 사이먼글로벌보험중개(SGIS)가 해킹을 당해 고객 개인정보가 유출됐거나 유출 가능성이 제기됐다. 주민등록번호, 연락처, 보험 가입 내역, 사고일자, 손해유형, 질병 진단명 등 20여 개 항목이 피해 대상에 포함됐다.",
-    "공격은 2025년에 발생했지만 회사는 2026년 11월 말에야 유출 정황을 파악했다. 공격자는 단체상해보험 앱의 인증 절차 취약점을 악용했으며, 회사는 엑셀 파일 다운로드 경로 차단, 앱 서버 중지, 접근키 교체, 접속 IP 제한 등의 조치를 했다고 밝혔다.",
-    "질병 진단명은 개인정보보호법상 민감정보에 해당하며, 주민번호와 보험 정보가 결합되면 명의도용이나 보험금 사칭 보이스피싱에 악용될 수 있다. 단체보험 특성상 고객사 임직원의 가족 정보까지 피해 범위에 포함됐을 가능성이 있다.",
-    "회사는 글로벌 매출 224억원, 재보험료 취급액 3000억원 이상의 규모를 가진 업체다. 이번 사고는 보험사로부터 개인정보 처리를 위탁받은 업체에서 발생했기에, 개인정보보호법 제26조에 따른 위탁사의 수탁사 관리·감독 책임도 함께 점검해야 한다. 피해 인원과 접속기록 보관 여부 등은 아직 공개되지 않았다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=209979": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209979",
-   "title": "[단독] 다날엔터 음원 플랫폼 ‘오로라’ 해킹으로 회원 2,625명 개인정보 유출…주민번호·계좌번호 포함",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209979",
-   "published": "2026-12-05T15:44:18+09:00",
-   "summary": [
-    "다날엔터테인먼트가 운영하는 글로벌 음원 유통 플랫폼 '오로라(AURORA)'에서 회원 2,625명의 개인정보가 유출됐다. 유출 항목에는 이름, 연락처, 이메일, 주소 등과 함께 주민등록번호, 예금주, 계좌번호, 사업자 정보가 포함됐다.",
-    "외부 공격자는 11월 29일 오로라 회원 로그인 처리 과정의 보안 취약점을 악용해 회원 정보에 접근했고, 운영사는 다음 날인 30일 유출을 확인했다. 회사는 외부 접속을 전면 차단하고 취약점을 보완했으며 관계기관에 신고했다고 밝혔다.",
-    "음원 정산을 위해 개인회원은 주민번호와 계좌정보를 필수로 받는 구조였다. 연락처와 계좌가 함께 유출됐다면 정산 담당자를 사칭한 피싱이나 금전 사기에 악용될 우려가 크다.",
-    "운영사는 회원별로 유출 항목이 다를 수 있다고 밝혔으며, 주민번호가 유출된 인원과 주민번호·계좌번호가 함께 노출된 인원은 공개하지 않았다. 같은 비밀번호를 쓰는 다른 사이트의 비밀번호 변경과 문자 링크 및 인증번호 요구에 응하지 말 것을 권고했으며, 피해 보상 기준은 제시되지 않았다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=38409": {
    "id": "https://news.hada.io/topic?id=38409",
    "title": "Show GN: awesome-pickle — 비서 AI(피클) 실전 레시피를 함께 모으는 오픈소스 저장소",
@@ -73,19 +14,6 @@
    "cat": "ai",
    "score": 4,
    "sent": true
-  },
-  "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems": {
-   "id": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
-   "title": "Google Play Integrity locks out alternative operating systems",
-   "link": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
-   "published": "2026-12-05T15:44:19+09:00",
-   "summary": [
-    "Article URL: https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems Comments URL: https://news.ycombinator.com/item?id=50770970 Points: 160 # Comments: 29"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=209992": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=209992",
@@ -354,22 +282,6 @@
    "score": 5,
    "sent": true
   },
-  "https://blog.cr.yp.to/20220805-nsa.html": {
-   "id": "https://blog.cr.yp.to/20220805-nsa.html",
-   "title": "NSA, NIST, 그리고 양자내성 암호",
-   "link": "https://blog.cr.yp.to/20220805-nsa.html",
-   "published": "2026-12-05T15:29:36+09:00",
-   "summary": [
-    "이 글은 Daniel J. Bernstein의 cr.yp.to 블로그에 2022년 8월 5일 게시된 글로, NSA와 NIST가 양자내성 암호(PQC) 표준화에 미친 영향을 다룬다.",
-    "블로그 목차에는 2025년부터 2026년까지 이어진 NSA and IETF 시리즈(1~9부)가 있으며, IETF 표준화 과정에서 NSA의 영향력, 하이브리드 방식, 반대 의견 처리 등을 다룬다.",
-    "같은 블로그에는 Kyber-512 보안 수준에 대한 NIST 계산 반박(2023년)과 McEliece 표준화 분석(2025년) 등 PQC 표준 선택의 기술적 근거를 검토한 글이 함께 실려 있다.",
-    "Hacker News에서 108 포인트와 댓글 14개를 받았으며, 실무자에게는 PQC 표준과 하이브리드 도입 결정의 근거를 직접 검토할 필요가 있음을 시사한다."
-   ],
-   "source": "HN",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=38417": {
    "id": "https://news.hada.io/topic?id=38417",
    "title": "허니토큰으로 AI 에이전트를 작업 범위 안에 가두기",
@@ -425,19 +337,6 @@
    "published": "2026-12-05T19:41:53+09:00",
    "summary": [
     "Article URL: https://tornikeo.com/your-attention-costs-100k/ Comments URL: https://news.ycombinator.com/item?id=50772169 Points: 289 # Comments: 124"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://calmatters.digitaldemocracy.org/bills/b-29278": {
-   "id": "https://calmatters.digitaldemocracy.org/bills/b-29278",
-   "title": "California to require businesses to provide customers with human support",
-   "link": "https://calmatters.digitaldemocracy.org/bills/b-29278",
-   "published": "2026-12-05T17:00:58+09:00",
-   "summary": [
-    "Article URL: https://calmatters.digitaldemocracy.org/bills/b-29278 Comments URL: https://news.ycombinator.com/item?id=50771319 Points: 166 # Comments: 84"
    ],
    "source": "HN",
    "cat": null,
@@ -5387,6 +5286,192 @@
     "수치: 올해 1월 1일부터 11월 28일까지 해양 랜섬웨어 공격은 68건으로 지난해 같은 기간 21건보다 224% 늘었다. 전체 사고는 716건에서 654건으로 줄었지만, 랜섬웨어 비중은 43%에서 56%로 올랐고 그중 약 78%가 선사, 항만, 조선소에서 발생했다. 한 배터리 제조사는 공격으로 11개 생산법인의 가동이 멈췄다.",
     "위협: 랜섬웨어가 업무망을 넘어 운항 중인 선박 내부로 확산된 사례도 확인됐다. 위성통신 IP 5,922개 중 9.7%인 576개에서 보안 허점이 발견됐고, 신조선 모델링에서는 선박당 평균 고위험 항목 15건 중 72%가 연결 경로에 집중됐다.",
     "시사점: 랜섬웨어 조직은 72개에서 97개로 늘었고, 취약점 공개 후 악용까지 걸리는 기간은 평균 한 달에서 11일로 줄었다. 백서는 선박 네트워크를 기능별 구역으로 나누고 연결 경로를 설계 단계부터 통제할 것을 권고했으며, IACS UR E26·E27 적용과 미국 USCG 계획 제출 기한(2027년 7월 16일)을 앞두고 있다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38594": {
+   "id": "https://news.hada.io/topic?id=38594",
+   "title": "Allstate CEO “광범위한 기술 장애는 필요했고 의도적으로 실행했다”",
+   "link": "https://news.hada.io/topic?id=38594",
+   "published": "2026-12-08T15:31:56+09:00",
+   "summary": [
+    "Allstate는 일주일 넘게 이어진 업무 차질이 실수가 아니라 의도적인 시스템 중단 때문이었다고 CEO Tom Wilson이 밝혔다. 다만 중단 사유와 사이버공격 여부는 공개하지 않았고, 일부 정보 공개가 보안 조치 우회에 악용될 수 있다고 설명했다.",
+    "회사는 보험금 청구 업무 복구를 대리점 시스템보다 우선했으며, 12월 7일에도 eAgent 등 일부 내부 시스템의 중단과 간헐적 장애가 이어졌다.",
+    "대리점은 견적 산출, 보험 계약 체결, 고객 응대에 차질을 겪었다. 제공된 지원금은 평균 약 2,000달러 수준이다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38593": {
+   "id": "https://news.hada.io/topic?id=38593",
+   "title": "2026 AI Music Index: 국내 신보 속 AI 생성 음악 비중 분석",
+   "link": "https://news.hada.io/topic?id=38593",
+   "published": "2026-12-08T15:24:36+09:00",
+   "summary": [
+    "멜론 국내 신보 6,652곡을 대상으로 ArtifactNet 포렌식 분석을 진행해, 실제 시장에 유입된 AI 생성 음악의 비중을 정량적으로 측정했습니다.단순한 AI 판정을 넘어, 포렌식 잔차 물리(Forensic Residual Physics) 기반의 분석과 오탐률(FPR) 보정 추정치 및 95% 신뢰구간을 적용해 통계적 신뢰도를 확보했습니다. 실제 음악 산업 현장에서 AI 생성 콘텐츠가 어느 정도의 비중으로 확산되고 있는지 수치로 확인할 수 있는 리서치입니다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38592": {
+   "id": "https://news.hada.io/topic?id=38592",
+   "title": "Show GN: ZUZ - AI가 잘 맞는 사람을 찾아 연결하는 앱",
+   "link": "https://news.hada.io/topic?id=38592",
+   "published": "2026-12-08T14:55:39+09:00",
+   "summary": [
+    "안녕하세요, 콕탈의 옥창훈입니다. AI가 세상에 나온 때부터, AI가 사람과 사람을 이어 줄 수 있을지 고민해 왔습니다. 그 고민 끝에 ZUZ를 드디어 출시했습니다. ZUZ는 AI가 사람을 평가하고, 잘 맞는 상대를 판단해 연결합니다. 시간 되실 때 한번 봐 주신다면 더 바랄 것이 없겠습니다. App Store: https://apps.apple.com/app/id6832963317 소개: https://zuz.kr"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38589": {
+   "id": "https://news.hada.io/topic?id=38589",
+   "title": "Alpöge, ABC와 Vojta 등 주요 정수론 추측을 증명했다고 주장",
+   "link": "https://news.hada.io/topic?id=38589",
+   "published": "2026-12-08T14:32:19+09:00",
+   "summary": [
+    "Alpöge는 익명을 유지하는 동료와 Claude를 대량으로 활용해 ABC 추측, Vojta 추측 등 여러 정수론 추측의 증명을 얻었다고 주장했다.",
+    "주장한 결과에는 유효한 Roth 정리와 Mordell 추측, 모든 혼합 Shimura 다양체에 대한 유효한 Zilber-Pink 추측이 포함된다. 핵심 돌파구는 적절한 정의를 찾은 것이며, 이를 확보하자 나머지 증명이 준비됐다고 한다.",
+    "ERH, Artin, Dedekind의 새 증명도 얻었다고 하지만, 모티브 관점의 RH 접근과 보형성은 믿음과 기대 수준에 머물러 있다. 전체 결과는 곧 공개될 예정이므로 독립 검증 전까지는 신중한 평가가 필요하다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38588": {
+   "id": "https://news.hada.io/topic?id=38588",
+   "title": "AI 건강 에이전트 평가를 위한 종단 시뮬레이션",
+   "link": "https://news.hada.io/topic?id=38588",
+   "published": "2026-12-08T14:18:19+09:00",
+   "summary": [
+    "본문이 제목 한 줄뿐이라 연구의 구체적 방법, 데이터, 결과는 확인할 수 없다.",
+    "제목으로 보아 AI 건강 에이전트를 시간 흐름에 따라 시뮬레이션해 평가하는 연구임을 알 수 있을 뿐이다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38587": {
+   "id": "https://news.hada.io/topic?id=38587",
+   "title": "Show GN: nfd2nfc 3.0 - macOS 파일명 자소분리(NFD)를 백그라운드에서 자동으로 NFC로 바꿔 주는 도구",
+   "link": "https://news.hada.io/topic?id=38587",
+   "published": "2026-12-08T14:08:44+09:00",
+   "summary": [
+    "놓치는 파일 없애기: 폴더째 복사·이동·압축 해제된"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/": {
+   "id": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
+   "title": "Fortra, 사이버공격 후 Cobalt Strike 라이선스 키 전량 폐기",
+   "link": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
+   "published": "2026-12-08T16:36:09+09:00",
+   "summary": [
+    "Fortra는 Cobalt Strike 다운로드 서버를 11월 30일 15:38 UTC에 오프라인으로 전환하고 모든 라이선스 키를 폐기했다. 이를 'AI 기반 사이버보안 사건'이라고 설명했다.",
+    "회사는 다운로드 패키지와 고객 데이터는 영향받지 않았고 고객 정보 유출 증거는 없다고 밝혔다. 외부 사고 대응 업체와 조사를 진행 중이며, Brand Protection, SEA, CEP 등 외부 서비스도 비활성화했다.",
+    "Cobalt Strike 4.13.1을 출시해 4.13 라이선스를 거부하도록 하고, 이번 주 내 신규 라이선스를 발급할 계획이다. 4.13 사용자는 라이선스 만료 시까지 사용할 수 있으나 4.13.1 이전이 권고된다. 공격 경로와 데이터 탈취 여부는 아직 확인되지 않았다. CISA는 한 주 전 ARTEX 등 AI 기반 공격 프레임워크 악용을 경고한 바 있다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://huggingface.co/blog/ssh-post-quantum": {
+   "id": "https://huggingface.co/blog/ssh-post-quantum",
+   "title": "Hub의 포스트 양자 SSH 도입",
+   "link": "https://huggingface.co/blog/ssh-post-quantum",
+   "published": "2026-12-08T09:00:00+09:00",
+   "summary": [
+    "Hugging Face는 2026년 12월 9일 09:00 UTC에 hf.co, ssh.hf.space, ssh.hf.jobs의 SSH 호스트 키를 교체하며, 새 세트에는 포스트 양자 호스트 키가 포함된다.",
+    "SHA-1 기반 ssh-rsa 서명과 DSA(ssh-dss) 키는 더 이상 허용되지 않는다. RSA(SHA-2 서명), Ed25519, ECDSA 키는 계속 동작한다. 하이브리드 키 교환 mlkem768x25519-sha256은 12월 3일부터 제공 중이다.",
+    "교체 후에는 known_hosts 불일치 경고가 뜨므로 공식 키를 미리 등록해야 한다. CI에서는 교체 전에 새 키 줄을 함께 넣고 StrictHostKeyChecking=yes를 유지하며, ssh-keyscan은 인증되지 않으므로 사용하지 않는 것이 좋다."
+   ],
+   "source": "HF",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210076": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210076",
+   "title": "한국개인정보보호책임자협의회, 제9차 브릿지 포럼 열고 개인정보 유출 대응 논의",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210076",
+   "published": "2026-12-08T16:32:23+09:00",
+   "summary": [
+    "한국개인정보보호책임자협의회(회장 염흥열, 이하 협의회)는 3일 서울 중구 프레지던트호텔에서 제9차 브릿지 포럼을 열고 올해의 우수 개인정보 보호책임자(CPO)와 우수 서포터즈를 시상했다.브릿지 포럼은 개인정보 보호 정책당국과 공공·민간 부문 CPO가 소통하고자 협의회가 운영하는 정례 행사다. 개인정보보호위원회(이하 개인정보위)가 정책 추진 방향과 제도 개선 사항을 직접 설명하고, 회원사 CPO들이 현장 의견을 전달하며 대응 방안을 찾는다.이번 행사에서는 고낙준 개인정보위 예방조정심의관이 최근 개인정보 유출 동향과 정책 대응 방향을"
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 2,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210075": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210075",
+   "title": "[보안 기고] 발행 키는 누가 쥐는가...원화 스테이블코인 시대, 진짜 보안 과제는 '키 거버넌스'",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210075",
+   "published": "2026-12-08T15:53:49+09:00",
+   "summary": [
+    "원화 스테이블코인 논의가 운영 안전성 단계로 넘어갔다. 금융위원회는 11월 24일 제정안 추진 방안을 발표했고, 스테이블코인을 '디지털지급토큰'으로 규정해 발행업 인가제를 도입한다. 발행업자는 자기자본 50억 원 이상이 필요하다.",
+    "정부안은 해킹·전산장애로 인한 이용자 손해를 사업자가 과실이 없어도 원칙적으로 배상하도록 했다. 안전성 의무 위반 시 매출액 최대 10% 징벌적 과징금이 부과될 수 있으며, 발행잔액 100% 이상을 준비자산으로 예치해야 한다.",
+    "스테이블코인의 발행, 소각, 동결은 개인키 서명으로 실행되므로 키 거버넌스가 핵심이다. 홍콩 HKMA 가이드라인처럼 에어갭 생성, 단독 수행 금지, 전 주기 관리, 제3자 감사가 참고 기준이 된다. 국내의 세부 키 관리 기준은 아직 정부안에 드러나 있지 않다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210074": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210074",
+   "title": "AWS, 자율 보안 서비스 'AWS Continuum' 기능 3종 추가",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210074",
+   "published": "2026-12-08T15:39:11+09:00",
+   "summary": [
+    "AWS는 re:Invent 2026에서 자율 보안 서비스 AWS Continuum의 신규 기능 3종을 공개했다. AI로 취약점 발견부터 실제 악용까지 걸리는 시간이 몇 분 단위로 줄어든 상황에 대응하기 위한 것이다.",
+    "공급망 보호 기능은 악성 오픈소스 패키지, 에이전트 스킬, MCP 서버를 개발 단계에서 차단한다. 위협 탐지·대응 기능은 공격 중인 리소스와 자격 증명을 격리하며, 운영 경험이 쌓이면 사람 승인 없이 자동 조치할 수 있다.",
+    "에이전트용 기능은 AWS, Azure, Google Cloud에서 실행되는 섀도 에이전트를 찾아 목록화하고 과도한 권한을 점검한다. Anthropic의 Mythos와 OpenAI의 GPT-6 Cyber 등 프런티어 모델을 결합했으며 현재 프리뷰로 제공된다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210072": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210072",
+   "title": "노드VPN, \"가짜 택배 업체 54곳 적발...하루 4,000건 허위 배송 기록 생성\"",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210072",
+   "published": "2026-12-08T15:30:58+09:00",
+   "summary": [
+    "노드VPN은 온라인 사기 쇼핑몰에 가짜 운송장과 허위 배송 기록을 판매하는 택배 업체 54곳의 네트워크를 발견했다고 밝혔다. 주로 중국에서 운영되며 주요 플랫폼에서 하루 약 3,000~4,000건의 허위 배송 기록이 생성되고 있다.",
+    "가짜 업체는 실제 배송 조회 통합 플랫폼에 등록돼 소비자와 은행, 결제 대행업체를 속인다. 홍콩 단일 서버 기반 플랫폼의 누적 주문은 5월 말 52만 9,075건에서 9월 86만 7,172건으로 늘었다.",
+    "사기 쇼핑몰은 허위 배송 완료 기록을 증거로 제출해 보류된 판매 대금을 받아낸다. 중국 업계 자료에 따르면 전체 주문의 약 85%가 배송 완료로 표시되면 대금이 지급되기도 하므로, 소비자는 공식 사이트 구매와 신용카드 등 구매자 보호 수단 이용이 권장된다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210070": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210070",
+   "title": "BTQ 테크놀로지 \"양자 보안, 전환만큼 알고리즘 교체 가능한 구조가 핵심\"",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210070",
+   "published": "2026-12-08T15:05:10+09:00",
+   "summary": [
+    "앤트로픽은 지난달 말 AI 모델로 PQC 표준의 기반이 되는 수학 문제 일부를 기존보다 빠르게 푸는 이론적 알고리즘을 발견했다고 밝혔다. CIRG는 현행 표준을 위협하는 수준은 아니라며 암호 방식 다변화와 신속한 교체 설계를 제언했고, NSA도 2일 PQC 전환을 서두를 것을 권고했다.",
+    "암호 민첩성은 알고리즘만 교체할 수 있는 역량이다. 위성이나 전력망의 보안칩은 암호 연산이 회로에 고정돼 교체 시 재설계가 필요하므로, BTQ는 펌웨어 업데이트로 알고리즘을 바꿀 수 있는 보안 하드웨어 QCIM을 개발하고 ICTK와 1500만 달러 규모 계약을 맺었다.",
+    "블록체인 영역에서는 계정 계층에 양자내성 서명을 적용하는 결제 인프라 QSSN과 서명 방식을 섞는 Bitcoin Quantum 설계를 검토하고 있다. 기업은 PQC 전환과 함께 알고리즘을 바꿀 수 있는 구조를 갖춰야 한다는 것이 BTQ의 입장이다."
    ],
    "source": "데일리시큐",
    "cat": "security",
