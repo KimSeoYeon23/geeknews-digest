@@ -1,79 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=38422": {
-   "id": "https://news.hada.io/topic?id=38422",
-   "title": "Show GN: Astra 6.2와 함께 하루 동안 《진격의 거인》 웹 게임을 만들어봤습니다",
-   "link": "https://news.hada.io/topic?id=38422",
-   "published": "2026-12-06T00:00:11+09:00",
-   "summary": [
-    "개발자가 OpenAI 모델 Astra 6.2만으로 하루 만에 《진격의 거인》 테마 웹 게임을 만든 사례를 공유했습니다.",
-    "직접 제작하면서 OpenAI 모델이 3D 모델링을 얼마나 잘 수행하는지, 게임이라는 주제를 얼마나 잘 이해하는지 체감했다고 밝혔습니다.",
-    "관심 있는 독자에게 직접 플레이해 볼 것을 권했고, 작성자 본인도 아직 클리어하지 못했다고 덧붙였습니다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38421": {
-   "id": "https://news.hada.io/topic?id=38421",
-   "title": "Icewind Dale - 전술 전투와 던전 탐험에 집중한 Infinity Engine CRPG",
-   "link": "https://news.hada.io/topic?id=38421",
-   "published": "2026-12-05T23:39:14+09:00",
-   "summary": [
-    "Icewind Dale 은 동료와의 관계나 방대한 분기 대신, 처음부터 직접 구성한 최대 6명의 파티로 던전을 공략하는 데 집중한 CRPG임",
-    "Black Isle 은 전투 중심이라는 명확한 목표 아래 공식 개발 기간 10개월 만에 게임을 완성했으며, 각 디자이너가 담당 구역을 맡는 수평적 조직에서도 일관된 분위기를 유지함"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38420": {
-   "id": "https://news.hada.io/topic?id=38420",
-   "title": "캘리포니아, 기업의 고객 대상 상담원 지원 의무화 예정",
-   "link": "https://news.hada.io/topic?id=38420",
-   "published": "2026-12-05T23:36:14+09:00",
-   "summary": [
-    "캘리포니아, 기업의 고객 대상 상담원 지원 의무화 예정"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/": {
-   "id": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
-   "title": "GL.iNet, 침해 대응 중 공유기에 리버스 셸 연결 시인",
-   "link": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
-   "published": "2026-12-06T00:05:15+09:00",
-   "summary": [
-    "GL.iNet은 11월 보안 침해에 대응하는 과정에서 고객 라우터에 리버스 셸(reverse shell) 연결을 시도했다고 공식 인정했습니다. 연결 대상은 보안 연구자들이 이전에 의심스럽다고 표시한 IP 주소 170.39.226.219였습니다.",
-    "공격자는 GoodCloud 원격 관리 플랫폼의 취약점을 악용해 고객의 라우터와 KVM 장비에 악성코드를 심었습니다. RemoteToHome Consulting은 조사한 183대 중 152대에서 의심 활동을 확인했고, 그중 24대에는 root 권한 리버스 셸이 있었습니다.",
-    "GL.iNet은 11월 20일 19:13 UTC부터 11월 21일 12:57 UTC까지의 연결이 자사 조사·복구 활동이었다고 밝히고, 포트 5088은 장비 복구에 썼다고 설명했습니다. 클라우드 측 권한 설정 오류는 11월 20일 05:44 UTC에 수정했다고 덧붙였습니다.",
-    "그러나 RemoteToHome은 GL.iNet이 같은 AstroWarp/SD-WAN 명령 주입 취약점으로 고객 라우터에 root 리버스 셸을 만들었다고 반박했습니다. 이 연결은 암호화되지 않아 트래픽 도청이나 장비 장악 위험이 있으므로, 사용자는 기기 로그의 아웃바운드 연결을 점검해야 합니다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/": {
-   "id": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
-   "title": "CTM360, 유명인 사칭 가짜 앱스토어로 카지노 사기 대규모 확인",
-   "link": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
-   "published": "2026-12-05T23:10:19+09:00",
-   "summary": [
-    "CTM360은 'FameBait'로 명명한 글로벌 카지노 사기 캠페인을 발견했으며, 36,000개 이상의 가짜 웹페이지가 운영되고 있다고 밝혔습니다. 유명인 사칭 광고, 구글 플레이·앱스토어 복제 페이지, PWA를 결합한 방식입니다.",
-    "광고에는 MrBeast, Jake Paul, Post Malone 등 유명인의 AI 생성 이미지가 쓰였고, 이들이 온라인 카지노를 막 출시했다며 450달러 환영 보너스를 내걸었습니다. 실제 이들은 해당 카지노와 아무 관련이 없습니다.",
-    "복제 스토어 페이지는 35,000개 이상의 구글 플레이 페이지와 1,100개 이상의 애플 앱스토어 페이지로 확인됐으며, 카지노 사기 페이지의 96.6%가 같은 가짜 구글 플레이 템플릿을 사용했습니다. 사기범은 APK 대신 PWA를 써서 파일 검사를 피하고, 알림을 허용한 사용자에게 앱을 닫은 뒤에도 보너스 알림을 보내 임의의 사이트로 유도합니다.",
-    "PWA 자체는 악성코드를 설치하거나 비밀번호를 훔치지 않지만, 무허가 해외 카지노로 유도해 입금 후에도 출금을 막는 방식입니다. 피해 시 홈 화면 아이콘을 삭제하고 브라우저 설정에서 알림을 끄며, 광고 링크가 아닌 공식 스토어에서만 앱을 설치해야 합니다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=38425": {
    "id": "https://news.hada.io/topic?id=38425",
    "title": "FreeHand - 셸과 메모리를 제공하고 작업 판단을 모델에 맡기는 에이전트 하네스",
@@ -88,33 +14,6 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38424": {
-   "id": "https://news.hada.io/topic?id=38424",
-   "title": "Show GN: Map5ide - 유튜브 재생 시각과 지도 위 장소를 연결하는 크롬 확장",
-   "link": "https://news.hada.io/topic?id=38424",
-   "published": "2026-12-06T00:48:38+09:00",
-   "summary": [
-    "안녕하세요. 유튜브 여행 영상을 보다가 “방금 지나간 곳이 어디지?” 싶을 때가 종종 있어서 Map5ide라는 크롬 확장을 만들었습니다. 영상 ID에 재생 시각과 지도 좌표를 연결해 두는 방식입니다. 지점이 등록된 영상에서는 플레이어 옆에 지도가 열리고, 재생에 맞춰 지도 위 위치가 움직입니다. 지도나 지점 목록에서 장소를 누르면 해당 장면으로 이동하고, 유튜브 재생바에서도 지점이 등록된 시각을 확인할 수 있습니다. 만들면서 해보고 싶었던 건 한 시청자가 알아본 장소를 다음 시청자도 바로 찾을 수 있게 하는 것이었습니다. 동네를 아는 사람이 영상에 나온 역 출구를 표시하거나, 자전거 코스를 달려본 사람이 갈림길을 남길 수 있습니다. 영상에 등록된 지점은 로그인 없이 볼 수 있고, 직접 추가할 때는 5ide…"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38423": {
-   "id": "https://news.hada.io/topic?id=38423",
-   "title": "Make Me a Million-Bench: AI가 현실에서 회사를 만드는 벤치마크",
-   "link": "https://news.hada.io/topic?id=38423",
-   "published": "2026-12-06T00:35:15+09:00",
-   "summary": [
-    "Andon Labs가 AI 모델 3종에 사업체당 1,000달러와 77시간 을 주고 실제 고객에게 판매하도록 실험했지만, 15개 사업체 모두 적자를 기록함 Claude Fable 5.2, GPT-6.2 Astra, Gemini 4 Neon이 각각 5개 사업체를 운영하며 아이디어 선정부터 제품 개발, 마케팅, 판매까지 수행함",
-    "손실이 가장 적었던 Astra가 수익 기준 1위를 차지했지만, 광고비를 적게 쓰고 판매를 한 건도 하지 않은 결과였음"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
    "sent": true
   },
   "https://news.hada.io/topic?id=38429": {
@@ -235,34 +134,6 @@
    "cat": "security",
    "score": 4,
    "sent": true
-  },
-  "https://mistral.ai/products/vibe/": {
-   "id": "https://mistral.ai/products/vibe/",
-   "title": "Mistral Vibe: 거대 코드베이스를 위한 코딩 에이전트",
-   "link": "https://mistral.ai/products/vibe/",
-   "published": "2026-12-06T00:38:36+09:00",
-   "summary": [
-    "Mistral Vibe(구 Le Chat)는 거대 코드베이스용 코딩 에이전트로 소개되며, 장기 작업을 맡는 AI 에이전트를 표방합니다. 본문은 제품 소개와 macOS, Windows, iOS, Android 다운로드 안내가 중심입니다.",
-    "본문에 포함된 대화 예시는 EC2에서 사용자 URL을 가져와 썸네일을 만드는 문서 미리보기 서비스에서 IAM 역할 자격 증명이 유출된 상황을 다룹니다. 가능성이 높은 공격 경로로 URL 가져오기를 통한 SSRF, 169.254.169.254 메타데이터 접근, 링크로컬 트래픽이라 이그레스 허용 목록을 우회하는 방식, DNS 리바인딩을 제시합니다.",
-    "IMDSv1이 허용된 인스턴스라면 인증 없이 역할 자격 증명을 조회할 수 있어 IMDSv2 강제가 핵심 차단책입니다. 대화 예시는 CloudTrail에서 2026년 11월 2일부터 15일 사이 외부 IP에서 역할 세션이 쓰인 기록을 찾는 쿼리를 제시하며, 탐지 공백이 있는지 GuardDuty도 함께 점검하라고 권합니다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1": {
-   "id": "https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1",
-   "title": "Exercise may increase muscle size primarily by reducing protein breakdown",
-   "link": "https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1",
-   "published": "2026-12-05T23:34:08+09:00",
-   "summary": [
-    "Article URL: https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1 Comments URL: https://news.ycombinator.com/item?id=50773964 Points: 123 # Comments: 33"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://news.hada.io/topic?id=38433": {
    "id": "https://news.hada.io/topic?id=38433",
@@ -445,37 +316,6 @@
     "기사 원문은 latinamericanpost.com 비즈니스·금융 섹션에 게재되었으며, 제목은 브라질 측이 YouTube의 AI 가짜 의사 콘텐츠와 관련해 Google에 비용을 청구한다는 내용이다.",
     "Hacker News에서 124포인트와 댓글 36개를 기록했다.",
     "본문에는 링크와 커뮤니티 지표만 있어 청구 금액, 법적 근거, 구체적 피해 사례는 확인할 수 없다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://journals.sagepub.com/doi/10.1177/10949968261487442": {
-   "id": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
-   "title": "AI 기반 사기 경제: 설득 지식과 소비자 취약성 강화",
-   "link": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
-   "published": "2026-12-05T23:23:49+09:00",
-   "summary": [
-    "원문은 SAGE 저널(journals.sagepub.com)에 게재된 학술 논문으로, 제목은 AI를 활용한 사기 산업에서 설득 지식과 소비자 취약성이 어떻게 연결되는지를 다룬다.",
-    "Hacker News에서 102포인트와 댓글 43개를 기록했다.",
-    "본문에는 링크와 커뮤니티 지표만 있어 연구 방법, 표본, 주요 결론은 확인되지 않는다."
-   ],
-   "source": "HN",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://rlvrbook.com/": {
-   "id": "https://rlvrbook.com/",
-   "title": "검증 가능한 보상 기반 강화학습(RLVR) 전자책",
-   "link": "https://rlvrbook.com/",
-   "published": "2026-12-05T23:18:04+09:00",
-   "summary": [
-    "배경: 검증 가능한 보상 기반 강화학습(RLVR)은 체크 가능한 작업 결과, 실행 피드백, 형식 검증 같은 신뢰할 수 있는 신호로 모델을 개선하는 방법이다. 이 책은 어떤 보상을 검증 가능하게 만들 수 있는지, 무엇을 학습시키는지, 성공 영역과 한계를 설명한다.",
-    "핵심 내용: 1·2·7장은 입문자, 4·5·10장은 학습 시스템 구축자, 9~11장은 최전선 연구자를 위한 경로로 안내하며 난이도는 장이 갈수록 높아진다. 인용이 많아 특정 주제를 깊이 파고들 때도 활용할 수 있다.",
-    "집필 방식: 저자는 1~7장을 구술로 작성하고 모든 장을 직접 편집했으며, 8·10·11장과 부록 D는 Claude가 만든 초안을 여러 차례 고쳐 쓴 것이라고 밝혔다. 전체 산문의 약 절반이 모델이 처음 작성한 텍스트이고, Codex/Claude는 구조 설계, 뼈대, 다이어그램과 수식 작성에도 쓰였다.",
-    "업데이트: 2026년 4월 v0 공개 후 9월까지 개정이 이어졌다. 9장에 OLMo 3 Think 학습 예시, 10장에 에이전트 하네스와 멀티모달 검증기, 11장에 검증 중심 연구 의제가 추가되거나 재구성되었다."
    ],
    "source": "HN",
    "cat": "ai",
@@ -5397,6 +5237,62 @@
    "source": "HN",
    "cat": "security",
    "score": 5,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/": {
+   "id": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
+   "title": "패치가 없을 때: MSP가 제로데이 공격에 대비해야 할 다섯 가지 계층",
+   "link": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
+   "published": "2026-12-09T00:01:11+09:00",
+   "summary": [
+    "제로데이 공격에 벤더 패치가 아직 없으면 MSP는 고객 환경을 지킬 시간을 벌기 어렵다. 따라서 패치 공백기에 작동할 통제 수단은 공격이 시작되기 전에 이미 배포, 설정, 검증되어 있어야 한다. 원문은 행위 기반 탐지, 신속 대응, 취약점 평가와 패치 관리, 강화된 관리 권한, 깨끗한 복구의 다섯 계층을 제시한다.",
+    "2025년 7월 온프레미스 Microsoft SharePoint Server의 두 가지 치명적 제로데이 취약점이 악용되었고, 이는 당월 앞서 배포된 보호 조치를 우회한 공격이었다. SharePoint Online은 영향을 받지 않았으며, 긴급 업데이트가 나오기 전부터 공격이 진행 중이었다. 보안 연구자들은 전 세계에서 최소 85대의 서버가 침해된 것을 확인했다.",
+    "Microsoft는 AMSI(Antimalware Scan Interface) 연동 활성화, Microsoft Defender Antivirus 또는 동등한 위협 방어 솔루션 배포, ASP.NET 머신 키 교체를 권고했고, 완화 조치를 적용할 수 없으면 보안 업데이트 전까지 해당 서버를 인터넷에서 분리하라고 안내했다. 실무적으로는 시그니처나 패치만으로는 패치 공백기를 막을 수 없으므로, 의심 행위를 식별하고 시스템을 격리하며 깨끗한 복구 경로를 확보하는 통제가 필수적이라는 점이 핵심 교훈이다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end": {
+   "id": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+   "title": "Donald Knuth, Near the End",
+   "link": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+   "published": "2026-12-08T23:48:53+09:00",
+   "summary": [
+    "Article URL: https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end Comments URL: https://news.ycombinator.com/item?id=50809071 Points: 100 # Comments: 37"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en": {
+   "id": "https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en",
+   "title": "'War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down",
+   "link": "https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en",
+   "published": "2026-12-08T21:29:24+09:00",
+   "summary": [
+    "Article URL: https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en Comments URL: https://news.ycombinator.com/item?id=50807349 Points: 169 # Comments: 126"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://carol-lyh.github.io/Jeveration/": {
+   "id": "https://carol-lyh.github.io/Jeveration/",
+   "title": "Jeveration: 고정된 시각-언어 모델로 512px 이미지를 한 번의 결정으로 생성",
+   "link": "https://carol-lyh.github.io/Jeveration/",
+   "published": "2026-12-08T16:54:20+09:00",
+   "summary": [
+    "기존 자기회귀 모델은 이미지를 토큰 단위로, 확산 모델은 반복적 노이즈 제거로 생성하여 계산량이 많다. Jeveration은 이러한 순차적 샘플링을 없애고, 동결된 시각-언어 모델에 하나의 '타이핑된 결정'을 요청해 이미지의 128개 코드를 병렬로 한꺼번에 선택하는 방식을 제안한다.",
+    "핵심 과제는 병렬 예측 간의 전역적 일관성이다. 이를 위해 이미지마다 하나의 무작위 상태를 뽑아 모든 위치를 그 상태에 조건화하며, 먼저 마스크된 이미지 코드를 채우는 분포를 학습한 뒤 그 1단계 모델을 학습 시에만 판단기로 사용해 결정 모델을 학습한다. 추론은 여전히 단일 순전파로 끝난다.",
+    "백본은 동결된 Qwen3.5-4B에 공유 LoRA 어댑터를 얹은 구조이며, 하나의 체크포인트로 텍스트-이미지 생성, 이미지-이미지 변환, 분할·깊이·표면 법선 같은 밀집 예측을 모두 수행한다. H200 한 장에서 512×512 이미지를 78ms에 생성해 Janus-Pro-7B보다 최대 122배 빠르고 GenEval 0.74를 기록했다. 다만 이미지 품질은 경쟁력 있는 수준이라는 보고이므로, 지연 시간 중심의 실시간 응용에 특히 의미가 크다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 3,
    "sent": false
   }
  },
