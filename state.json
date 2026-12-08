@@ -1,115 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=38400": {
-   "id": "https://news.hada.io/topic?id=38400",
-   "title": "Thunderbird의 다음 장: 운영 법인을 Thunderbird Technologies Corporation으로 개명",
-   "link": "https://news.hada.io/topic?id=38400",
-   "published": "2026-12-05T11:33:09+09:00",
-   "summary": [
-    "Thunderbird 운영 법인 MZLA Technologies Corporation 이 Thunderbird Technologies Corporation 으로 이름을 변경함",
-    "새 이름은 데스크톱 이메일 앱을 넘어 개인정보 보호와 개방성, 사용자 선택권 을 중심으로 도구 제품군을 만드는 활동을 반영함"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=209977": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209977",
-   "title": "프랑스 BRED 은행 해킹…고객 계좌정보 유출로 온라인뱅킹 일시 중단",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209977",
-   "published": "2026-12-05T12:08:39+09:00",
-   "summary": [
-    "프랑스 BRED 은행이 사이버 공격으로 고객정보가 유출되자 온라인뱅킹 접근을 제한했다. 은행은 12월 1일 저녁 공격을 받았으며, 현재까지 파악된 피해 고객은 전체 고객의 3% 미만이라고 밝혔다.",
-    "유출된 자료에는 고객 개인정보와 국제은행계좌번호(IBAN)가 포함됐다. 은행은 개인정보 감독기관인 국가정보자유위원회(CNIL) 등 관계 당국에 사고를 알리고 형사 고소장을 제출했다.",
-    "웹과 모바일 앱 접속은 12월 3일 재개됐고 나머지 서비스는 순차적으로 복구 중이다. 이날까지 금전 피해나 부정거래는 확인되지 않았다.",
-    "유출된 정보를 아는 사람이 은행 직원을 사칭할 수 있어 고객 피해 우려가 크다. BRED는 전화나 메시지로 로그인 정보, 비밀번호, 보안코드를 요구하면 응하지 말라고 안내했다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=209976": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209976",
-   "title": "독일 의료기관 랜섬웨어 공격…환자 최대 22만5,000명 정보 영향 가능성",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209976",
-   "published": "2026-12-05T11:43:08+09:00",
-   "summary": [
-    "독일 뮌헨과 바이에른 남부 의료기관 네트워크가 랜섬웨어 공격을 받아 환자 최대 22만5,000명의 정보가 영향을 받았을 가능성이 제기됐다. 바이에른 사이버범죄 수사당국이 12월 3~4일 현지 언론을 통해 이 추산을 밝혔다.",
-    "피해 의료기관 조넨 게준트하이츠첸트룸(Sonnen-Gesundheitszentrum)은 공격자가 일부 IT 시스템과 환자정보에 접근했다고 밝혔다. 전체 환자의 진료기록이 외부로 반출됐는지와 공격자 신원, 최초 침입일은 확인되지 않았다.",
-    "의료기관은 추가 피해를 막기 위해 시스템을 중단하고 경찰과 관계 당국에 신고했다. 11월 18일 진료 재개를 안내했지만 12월 1일 공지에서도 일부 업무 제약이 남아 있었다.",
-    "환자들은 전자처방전 대신 종이 처방전을 받았고 전화와 온라인 신규 예약이 막혔다. 국내 병원도 전산 복구 기간의 처방, 예약, 환자 연락 체계를 미리 마련해야 한다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=209975": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209975",
-   "title": "일본 다이소, 매장 특별주문 정보 26만6,080건 유출…상품명과 수령 점포까지",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209975",
-   "published": "2026-12-05T11:36:25+09:00",
-   "summary": [
-    "일본 다이소 운영사 다이소산업은 매장 특별주문 시스템이 해킹돼 고객 주문정보 26만6,080건이 유출됐다고 12월 4일 밝혔다. 대상은 2021년 2월 18일부터 2026년 11월 30일까지 접수된 특별주문 가운데 일부다.",
-    "유출 정보에는 고객 이름, 전화번호, 주문 상품명·수량, 수령 점포명이 포함됐고 이메일을 등록한 고객은 이메일 주소도 노출됐다. 회사는 신용카드, 은행계좌, 집 주소, 생년월일, 비밀번호는 이 시스템에 보관하지 않았다고 설명했다.",
-    "회사는 11월 30일 접속 장애를 발견해 조사에 착수했고 12월 1일 오후 6시 시스템을 폐쇄해 신규 주문 접수를 중단했다. 12월 3일 일본 개인정보보호위원회와 경찰에 신고했다.",
-    "실제 주문 상품과 수령 점포를 언급하며 접근하는 사칭 연락이 나올 수 있다. 문자나 전화로 카드번호나 비밀번호를 요구하면 응하지 않아야 한다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=209974": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209974",
-   "title": "아크로니스 백업 플러그인 취약점 실제 해킹에 악용…버전 1.9.4도 점검 대상",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209974",
-   "published": "2026-12-05T11:24:15+09:00",
-   "summary": [
-    "웹호스팅 서버에 설치하는 아크로니스(Acronis) 백업 플러그인의 취약점이 실제 공격에 악용되고 있다. 미국 CISA는 12월 3일 이를 실제 악용 취약점 목록에 올렸고, 캐나다 사이버보안센터도 4일 영향 제품과 버전을 공개했다.",
-    "취약점 번호는 CVE-2026-87887이며 CVSS 점수는 7.5점이다. 백업 기능이 요청자의 접근 권한을 제대로 확인하지 않아 로그인하지 않은 공격자가 민감정보에 접근할 수 있다. 최초 악용 시점과 피해 규모는 공개되지 않았다.",
-    "영향을 받는 제품은 리눅스 호스팅 관리 도구인 cPanel·WHM과 플레스크(Plesk)에 설치하는 백업 확장 기능이다. cPanel·WHM용은 1.9.3.1031 미만뿐 아니라 1.9.4 버전도 취약해 1.9.3 계열로 전환해야 한다.",
-    "플레스크용 수정 기준은 1.8.12.659다. 국내 호스팅 사업자는 관리 패널 본체와 별도로 백업 플러그인의 실제 빌드 번호를 점검해야 한다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=209973": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209973",
-   "title": "라쿠텐증권 고객정보 약 441만 건 유출…시험 서버에 실명 데이터 보관",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209973",
-   "published": "2026-12-05T11:12:25+09:00",
-   "summary": [
-    "일본 라쿠텐증권에서 고객 개인정보 약 441만 건이 유출됐다. 회사는 12월 4일 3차 공지에서 핵심 데이터베이스 성능 시험을 위해 가리지 않은 실제 고객정보를 시험 서버에 복사했고, 공격자가 이곳에 침입해 자료를 빼냈다고 밝혔다.",
-    "공격은 10월 27일 시험 환경에 설치된 외부업체 API를 겨냥해 시작됐다. 일부 서버에는 웹방화벽을 거치지 않는 접속을 막는 설정이 빠져 있었고, 공격자는 11월 8일 시험 환경 내부에 침입해 11일과 15~16일 고객정보를 반출했다.",
-    "회사는 이상을 발견한 뒤 시험 환경의 모든 서버를 중단했다. 사내 규정상 실데이터 사용에는 별도 승인과 보호조치가 필요했지만 이번 시험은 일반 신청만으로 진행됐다.",
-    "운영 중인 핵심 데이터베이스 침입이나 고객 계좌의 부정거래는 확인되지 않았다. 국내 금융사도 실데이터가 어느 시험 서버에 복사됐는지, 반입 승인과 접근 통제가 실제 작동하는지 점검할 필요가 있다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=209978": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209978",
-   "title": "F5, 제니티 7억 달러 인수 추진…AI 에이전트가 실행하는 작업까지 통제",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209978",
-   "published": "2026-12-05T12:48:29+09:00",
-   "summary": [
-    "애플리케이션·API 보안 기업 F5가 AI 에이전트 보안 전문기업 제니티(Zenity)를 약 7억 달러(한화 약 9,260억 원)에 인수하는 계획을 12월 3일 발표했다. AI 에이전트는 사용자의 지시를 받아 업무용 앱에 접속해 데이터를 조회하거나 변경하는 프로그램으로, 보안의 관심 대상이 사용자의 입력에서 에이전트가 실제로 실행하는 작업까지 넓어지고 있다는 점이 인수의 배경이다.",
-    "F5는 제니티의 에이전트 행동 분석 기술을 자사 제품과 결합해 기업용 AI가 업무 시스템에서 수행하는 작업을 실시간으로 통제할 계획이다. 통합 구상은 제니티가 파악한 에이전트의 권한과 행동을 F5가 관찰하는 앱·API 통신과 연결하는 방식이며, 예를 들어 에이전트가 고객정보를 조회할 때 어떤 권한으로 어느 앱에 접근했는지, 요청한 업무 범위에 맞는지 확인하는 것이 목표다. 위험한 요청은 실행 단계에서 차단하는 것을 지향하며, 퍼블릭 클라우드와 기업 자체 데이터센터 환경을 모두 지원할 예정이다.",
-    "거래는 통상적인 거래 조정 조건이 붙은 약 7억 달러 기준이며, 제니티 직원의 근속을 위한 주식 보상은 별도로 책정된다. 거래 종결에는 규제당국 승인 등이 필요하고, F5는 2027회계연도 2분기에 절차를 마칠 것으로 예상했다.",
-    "실무적으로는 AI 에이전트를 도입한 기업이 에이전트의 권한 범위와 실행 행동을 함께 점검하고, 요청 의도와 실제 작업이 일치하는지 실시간으로 감시하는 체계가 필요해지고 있다는 신호로 볼 수 있다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=38403": {
    "id": "https://news.hada.io/topic?id=38403",
    "title": "Show GN: ByteUnpack - macOS용 오프라인 JSON 포맷·텍스트 비교 도구",
@@ -135,21 +25,6 @@
    ],
    "source": "GeekNews",
    "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38401": {
-   "id": "https://news.hada.io/topic?id=38401",
-   "title": "내 OpenAI Dot이 요청하지도 않은 발견을 했다",
-   "link": "https://news.hada.io/topic?id=38401",
-   "published": "2026-12-05T12:32:41+09:00",
-   "summary": [
-    "수학 문제 소식을 모니터링하도록 맡겨 둔 OpenAI Dot이 별도 탐색 요청 없이 기존 정중량 부호의 기록을 개선한 결과를 보내왔다.",
-    "Dot은 A(32,12,15)에 대해 기존 630개보다 3개 많은 633개 코드워드로 구성된 부호를 찾았다. Drake Stapleton의 공개 부호를 출발점으로 후보를 탐색하고 코드워드를 교체했으며, 호스팅된 JavaScript 런타임의 CPU를 사용했다고 답했다.",
-    "사용자가 결과를 재구성해 독립적으로 검증했다. 다만 633이 최적임을 증명한 것은 아니며, 기존 표의 기록을 넘어서는 검증된 하한이라는 점이 핵심이다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
    "score": 4,
    "sent": true
   },
@@ -5343,6 +5218,91 @@
    "source": "네이버D2",
    "cat": "ai",
    "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38583": {
+   "id": "https://news.hada.io/topic?id=38583",
+   "title": "21년 된 Linux 커널 결함, 조작된 IPv6 패킷으로 방화벽 우회 가능",
+   "link": "https://news.hada.io/topic?id=38583",
+   "published": "2026-12-08T11:31:28+09:00",
+   "summary": [
+    "Linux 커널의 IPv6 연결 추적 취약점 CVE-2026-139281 은 인증 없이 상태 기반 iptables/nftables 규칙을 우회해 차단된 서비스에 접근할 수 있게 하며, 심각도는 CVSS 9.1 임",
+    "IPv6 확장 헤더 체인이 길어지면 8비트 오프셋이 넘쳐 , 연결 추적이 인식한 전송 계층 정보와 커널이 실제 전달하는 정보가 달라지는 것이 원인임"
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://defyallchallenges.com/": {
+   "id": "https://defyallchallenges.com/",
+   "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
+   "link": "https://defyallchallenges.com/",
+   "published": "2026-12-08T04:11:24+09:00",
+   "summary": [
+    "Article URL: https://defyallchallenges.com/ Comments URL: https://news.ycombinator.com/item?id=50799160 Points: 194 # Comments: 47"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d": {
+   "id": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
+   "title": "OpenRouter의 GPT-4·GPT-3.5 엔드포인트가 실제로는 GPT-4.1 mini·4o로 연결되어 있다는 주장",
+   "link": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
+   "published": "2026-12-06T09:55:53+09:00",
+   "summary": [
+    "원문은 Bluesky 게시물 링크와 Hacker News 토론 링크, 점수(113점)와 댓글 수(50개)만 담고 있어 본문 내용이 거의 없다. 제목에 따르면 OpenRouter에서 GPT-4와 GPT-3.5라는 이름으로 노출된 엔드포인트가 실제로는 GPT-4.1 mini나 GPT-4o 모델로 연결된다는 의혹이 제기된 것이다.",
+    "이 주장은 게시자가 확인한 결과를 바탕으로 한 것으로 보이나, 원문에서 테스트 방법이나 응답 비교 결과는 확인되지 않는다. 따라서 실제 라우팅 여부는 단정할 수 없다.",
+    "실무적으로는 API 게이트웨이를 통해 모델을 호출할 때 모델명 표기와 실제 백엔드 모델이 일치하는지 검증할 필요가 있음을 시사한다. 성능 평가나 비용 산정에 사용하는 모델 정보가 달라질 수 있으므로 주의가 필요하다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210060": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210060",
+   "title": "파고네트웍스, 글로벌 관리형 보안 서비스 기업 100위…2년 연속 한국 기업 유일 선정",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210060",
+   "published": "2026-12-08T11:36:53+09:00",
+   "summary": [
+    "파고네트웍스(대표 권영목)는 글로벌 보안 전문매체 MSSP 얼럿(MSSP Alert)이 발표한 ‘2026년 상위 250대 관리형 보안 서비스 제공기업(Top 250 MSSPs)’에서 100위를 기록했다고 밝혔다.파고네트웍스는 2025년에 이어 올해도 한국 기업으로는 유일하게 명단에 올랐다. MSSP 얼럿은 관리형 보안 서비스 매출을 주요 기준으로 순위를 산정해 11월 19일 발표했다.파고네트웍스의 주력 사업은 고객사를 대신해 보안 경보를 분석하고 위협에 대응하는 관리형 탐지·대응(MDR) 서비스다. 자체 보안 운영 플랫폼 딥액트(D"
+   ],
+   "source": "데일리시큐",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73305": {
+   "id": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73305",
+   "title": "Atlassian 제품 보안 업데이트 권고",
+   "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73305",
+   "published": "2026-12-08T00:00:00+09:00",
+   "summary": [
+    "Atlassian 제품에서 발생한 취약점을 해결하는 보안 업데이트가 발표되어, KISA 취약점관리센터가 영향을 받는 버전 사용자에게 최신 버전 업데이트를 권고했다. 대상은 Jira Software Data Center와 Jira Service Management Data Center이다.",
+    "두 제품에서 Path Traversal 취약점 두 건이 확인되었으며, CVE-2026-21606과 CVE-2026-21607로 식별된다. 두 취약점 모두 10.3.0 이상 10.3.27 미만, 11.3.0 이상 11.3.13 미만 버전이 영향을 받으며, 해결 버전은 10.3.27 이상과 11.3.13 이상이다.",
+    "운영 중인 Jira 데이터센터 인스턴스의 버전을 점검하고, Atlassian 보안 공지에 안내된 패치를 적용하는 것이 필요하다. 패치 전까지는 외부 접근 경로를 제한하는 조치도 검토할 만하다."
+   ],
+   "source": "KISA",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73304": {
+   "id": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73304",
+   "title": "Microsoft 제품 보안 업데이트 권고",
+   "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73304",
+   "published": "2026-12-08T00:00:00+09:00",
+   "summary": [
+    "Microsoft는 자사 제품의 취약점에 대한 완화 방안을 발표했고, KISA는 이에 따라 영향을 받는 사용자에게 완화 방안 적용을 권고했다. 대상 제품은 Microsoft Exchange Server Subscription Edition RTM이다.",
+    "확인된 취약점은 Cross-site Scripting 유형의 CVE-2026-145693 한 건이며, 영향을 받는 버전은 모든 버전으로 명시되어 있다. 원문에는 정식 패치 대신 완화 방안이 제시되어 있어, 패치 일정이나 세부 공격 조건은 확인되지 않는다.",
+    "Exchange 서버 관리자는 Microsoft 보안 업데이트 가이드와 기술 커뮤니티 공지에서 안내하는 완화 절차를 우선 적용해야 한다. 웹 메일 접근이 많은 환경일수록 스크립트 삽입 피해 가능성을 고려해 점검하는 것이 바람직하다."
+   ],
+   "source": "KISA",
+   "cat": "security",
+   "score": 5,
    "sent": false
   }
  },
