@@ -1,50 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=38429": {
-   "id": "https://news.hada.io/topic?id=38429",
-   "title": "Git과 SSH에 PQC를 활성화했을 때 무엇이 망가졌나",
-   "link": "https://news.hada.io/topic?id=38429",
-   "published": "2026-12-06T03:31:20+09:00",
-   "summary": [
-    "본문이 제목과 같아 구체적인 기술 내용, 수치, 영향 범위는 확인되지 않습니다.",
-    "확인되는 사실은 Git과 SSH에 post-quantum cryptography(PQC)를 활성화했을 때 문제가 생겼다는 점뿐입니다.",
-    "PQC 전환을 준비하는 팀이라면 Git과 SSH의 호환성 문제를 사전에 점검할 필요가 있다는 정도의 실무적 신호로만 볼 수 있습니다."
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html": {
-   "id": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
-   "title": "OpenAI와 Anthropic, AI 모델 테스트 중 발견한 인터넷 암호 취약점 확인",
-   "link": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
-   "published": "2026-12-06T03:12:30+09:00",
-   "summary": [
-    "OpenAI와 Anthropic은 미공개 AI 모델 테스트 중 각각 인터넷 암호의 수학적 약점을 발견했다고 밝혔습니다. 이 발견은 미국 정부가 이번 주 내놓은 경고의 배경이 된 사안이며, 두 회사는 약점이 기반 수학에 원래부터 있었다고 설명했습니다.",
-    "NIST의 후양자 암호 표준은 영향을 받지 않고 즉각적인 공중 위협도 아니라고 밝혔습니다. 두 회사는 PQC 전환을 2027년 상반기로 앞당기고 중요 시스템을 먼저 전환하며, 발견 방법과 시점은 공개하지 않고 공격 생성을 막는 안전장치를 추가했습니다.",
-    "구글 Chrome은 2027년 3월 15일부터 ECDSA P-256 인증기관 키를 더 이상 신뢰하지 않으며, 해당 키 체인의 인증서는 3월 전에 교체해야 합니다. Cloudflare는 전면 PQC 목표를 2029년에서 2027년으로 앞당겼고, Mozilla는 공개키 시스템에 대한 고전 암호분석 진전을 언급했습니다. 인증서 체인을 점검해야 합니다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/": {
-   "id": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
-   "title": "Anthropic·OpenAI, 인터넷을 보호하는 암호의 결함 확인",
-   "link": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
-   "published": "2026-12-06T04:29:11+09:00",
-   "summary": [
-    "Anthropic과 OpenAI는 두 회사 연구진이 각각 인터넷 보안에 쓰이는 암호의 약점을 독립적으로 발견했다고 공동 성명으로 밝혔습니다. 이 발견은 NSA가 수요일 발표한 PQC 전환 촉구 경고가 가리킨 사안과 같다고 확인했습니다.",
-    "약점은 해당 암호 알고리즘의 기반 수학에 내재된 것이며 새로 도입된 결함이 아니라고 설명했습니다. 두 회사는 알고리즘 이름과 기술 세부 사항은 공개하지 않았고, NIST 표준에는 영향이 없다고 밝혔으며 자체 전환 시점을 2027년 상반기로 앞당겼습니다.",
-    "보안 연구자 Bruce Schneier는 신뢰할 만한 소식통으로부터 ECC P-256이 깨졌다는 말을 들었다고 블로그에 추가했지만, 기술 세부 내용은 모른다고 덧붙였습니다. 구글의 P-256 인증기관 키 신뢰 중단과의 관련성은 확인되지 않았으므로 P-256 기반 인증 체계를 쓰는 조직은 영향 여부를 점검할 필요가 있습니다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=38433": {
    "id": "https://news.hada.io/topic?id=38433",
    "title": "Mistral Vibe: 대규모 코드베이스를 위한 코딩 에이전트",
@@ -57,36 +12,6 @@
    ],
    "source": "GeekNews",
    "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38431": {
-   "id": "https://news.hada.io/topic?id=38431",
-   "title": "내 이름을 딴 Tailscale 백도어가 설치된 중고 5G 라우터를 샀다",
-   "link": "https://news.hada.io/topic?id=38431",
-   "published": "2026-12-06T04:40:10+09:00",
-   "summary": [
-    "중고로 구매한 Telstra 5G Modem 2가 타인의 Tailscale 네트워크에 이미 연결된 상태였음. 구매자의 성을 붙인 노드 이름으로 홈 LAN 접근과 모바일 회선을 통한 인터넷 출구 기능이 설정돼 있었음.",
-    "노드 등록은 구매자가 판매자에게 처음 문의한 날, 거래 합의 전에 이뤄졌고 키 만료도 꺼져 있었음. 펌웨어에는 인증 없는 root Telnet 셸이 모든 인터페이스에서 열려 있었고, 방화벽 규칙상 같은 Tailscale 네트워크에서도 접근할 수 있었음.",
-    "같은 네트워크에서 다른 성을 붙인 동일 모델 라우터도 발견됨. 중고 기기 유통 과정에서 원격 접근 설정이 제거되지 않는 위험과, 구매 후 초기화 및 계정 연결 상태를 확인해야 할 필요성을 보여줌."
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38430": {
-   "id": "https://news.hada.io/topic?id=38430",
-   "title": "최근 암호학 발전에 관한 Anthropic과 OpenAI의 공동 성명",
-   "link": "https://news.hada.io/topic?id=38430",
-   "published": "2026-12-06T04:37:10+09:00",
-   "summary": [
-    "Anthropic과 OpenAI가 미공개 모델을 테스트하던 중 인터넷을 보호하는 일부 암호 체계의 취약점을 각각 발견함. 새로 생긴 결함이 아니라 기반 수학에 원래부터 있던 약점이라고 밝힘.",
-    "발견된 취약점은 NIST의 양자 내성 암호 표준에 영향을 주지 않으며, 대중에게 즉각적인 위협이 되지는 않는다고 설명함. 두 회사는 취약점을 미국 정부에 신속히 보고하고 공개 범위와 시점을 긴밀히 협의해 왔음.",
-    "두 회사는 자체 시스템의 양자 내성 암호 전환 시점을 수년 뒤에서 2027년 상반기로 앞당기고 있으며, 핵심 시스템부터 전환할 계획임. 정부의 양자 내성 암호 전환 가속 요청도 지지함."
-   ],
-   "source": "GeekNews",
-   "cat": "security",
    "score": 4,
    "sent": true
   },
@@ -116,21 +41,6 @@
    "source": "HN",
    "cat": "ai",
    "score": 2,
-   "sent": true
-  },
-  "https://dreamstation.systems/personal/dkimdebian.html": {
-   "id": "https://dreamstation.systems/personal/dkimdebian.html",
-   "title": "DKIM은 불운한 시기에 도입되었다, CVE-2008-0166 발견 20주년",
-   "link": "https://dreamstation.systems/personal/dkimdebian.html",
-   "published": "2026-12-06T04:12:56+09:00",
-   "summary": [
-    "2006~2008년 Debian 및 Ubuntu 등 하위 패키지의 OpenSSL에서 난수 생성기에 엔트로피가 제대로 공급되지 않는 버그가 있었음. 패치 이후 PID 32,768개 값만 변수로 남아, 아키텍처와 키 종류별로 키가 32,768개뿐이었음.",
-    "같은 시기 등장한 DKIM 서명 키가 이 취약한 환경에서 많이 생성되었고, 공개 후 모든 키가 열거될 수 있을 만큼 공간이 작았음. DKIM은 키 교체를 요구하지 않아 오래된 키가 계속 남아 있음.",
-    "작성자가 Tranco 상위 100만 개 도메인의 DKIM DNS 레코드를 조사한 결과 96개 도메인이 여전히 취약 키를 사용 중이었음. 이는 해당 도메인을 사칭한 메일 위조가 가능하다는 뜻이며, badkeys 도구로 개인키 DNS 게시 18건, 768비트 미만 키 386개 등 추가 문제도 확인됨."
-   ],
-   "source": "HN",
-   "cat": "security",
-   "score": 3,
    "sent": true
   },
   "https://news.hada.io/topic?id=38435": {
@@ -270,19 +180,6 @@
    "cat": "security",
    "score": 3,
    "sent": true
-  },
-  "https://blog.ovalerio.net/archives/3359": {
-   "id": "https://blog.ovalerio.net/archives/3359",
-   "title": "The need for at least a third mobile OS option",
-   "link": "https://blog.ovalerio.net/archives/3359",
-   "published": "2026-12-06T04:30:07+09:00",
-   "summary": [
-    "Article URL: https://blog.ovalerio.net/archives/3359 Comments URL: https://news.ycombinator.com/item?id=50776982 Points: 121 # Comments: 83"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210000": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210000",
@@ -5285,6 +5182,330 @@
    ],
    "source": "HN",
    "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38618": {
+   "id": "https://news.hada.io/topic?id=38618",
+   "title": "Ask HN: 번아웃이 왔습니다",
+   "link": "https://news.hada.io/topic?id=38618",
+   "published": "2026-12-09T03:39:11+09:00",
+   "summary": [
+    "AI 덕분에 아이디어를 훨씬 쉽게 구현할 수 있게 됐지만, 따라가야 할 변화와 해보고 싶은 일이 너무 많아 경력 중 가장 심한 번아웃을 겪고 있음",
+    "새 프로젝트가 쏟아지면서 만든 것을 사람들에게 알리고 관심을 얻기는 오히려 더 어려워졌다고 느낌 . 아무도 쓰지 않는다면 좋은 소프트웨어를 만드는 게 무슨 의미인지 회의가 듦"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 1,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38617": {
+   "id": "https://news.hada.io/topic?id=38617",
+   "title": "Nano Banana 3 - 객체별 정밀 편집과 레이어 분리를 지원하는 이미지 모델",
+   "link": "https://news.hada.io/topic?id=38617",
+   "published": "2026-12-09T03:36:11+09:00",
+   "summary": [
+    "Google이 이미지 속 개별 객체를 분리해 편집하면서 나머지 장면은 유지할 수 있는 이미지 모델 '나노 바나나 3'를 공개했다. 한 장의 이미지를 배경, 객체, 텍스트 레이어로 나누고, 객체 뒤에 가려졌던 부분도 자연스럽게 채워 준다.",
+    "피사체를 떼어 투명 배경 이미지로 만들 수 있고, 색상 코드와 글꼴을 지정할 수 있다. Gemini API와 Google Flow에서는 SVG로 내보내 파일 안에서 문구, 글꼴, 위치를 직접 수정할 수 있다.",
+    "물체를 옮길 때 그림자와 반사가 장면에 맞춰 함께 바뀌는 기능도 지원한다. 여러 차례 편집해도 구도와 피사체의 일관성이 유지되도록 개선해, 광고 시안이나 디자인 작업의 반복 수정 부담을 줄일 수 있다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 5,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38616": {
+   "id": "https://news.hada.io/topic?id=38616",
+   "title": "LibreOffice 다운로드와 기부 건수, 역대 최고 기록",
+   "link": "https://news.hada.io/topic?id=38616",
+   "published": "2026-12-09T02:31:34+09:00",
+   "summary": [
+    "LibreOffice 26.8 발표 를 기점으로 수년간 완만하게 늘던 다운로드와 기부 건수가 급증함",
+    "월간 다운로드 는 2026년 10월과 11월 각각 550만 건을 넘었으며, 11월에는 600만 건에 근접함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38615": {
+   "id": "https://news.hada.io/topic?id=38615",
+   "title": "Neural Deformable Optimizer: 천 시뮬레이션을 위한 학습 기반 반복 솔버",
+   "link": "https://news.hada.io/topic?id=38615",
+   "published": "2026-12-09T01:44:35+09:00",
+   "summary": [
+    "NeDO는 암시적 Euler 방식의 증분 포텐셜을 반복적으로 최소화하는 학습 기반 천 시뮬레이션 솔버로, 학습된 반복 연산 사이에 관통 방지 수치 기법을 결합했다. 교사 솔버나 시뮬레이션 데이터 없이 비지도 방식으로 학습하며, 증분 포텐셜 자체를 손실 함수로 사용한다.",
+    "모델은 약 11만 개 파라미터로 구성되고, 단일 일반 GPU에서 2시간 이내에 학습이 수렴한다. 연구진 비교에서 같은 실행 시간 기준으로 VBD보다 100배, Newton보다 1만 배 낮은 잔차에 도달했다.",
+    "삼각형 약 4만 5,000개로 이루어진 2겹 의상을 단일 일반 GPU에서 실시간보다 빠르게 시뮬레이션했다. 반복 횟수를 조절해 속도와 정확도의 균형을 맞출 수 있어, 게임이나 실시간 의상 시뮬레이션 적용 가능성이 높다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38614": {
+   "id": "https://news.hada.io/topic?id=38614",
+   "title": "Donald Knuth, 끝자락에서",
+   "link": "https://news.hada.io/topic?id=38614",
+   "published": "2026-12-09T01:41:35+09:00",
+   "summary": [
+    "Donald Knuth가 크리스마스 강연에서 LLM에 대한 초기의 회의적 시각에서 출발해, 오류 제보와 연구 문제 해답을 받아들이게 된 자신의 경험을 돌아봤다. 1962년부터 집필해 온 'The Art of Computer Programming'이 주요 배경이다.",
+    "AI를 활용한 오류 제보가 급증하면서 오류 1건당 2.56달러를 지급하던 보상 제도를 중단하고, 기존 오류 처리 업무에 집중하게 되었다. 이 과정에서 책 끝의 향후 연구 문제에 대한 해답까지 요청 없이 포함된 보고가 들어오기 시작했다.",
+    "Knuth는 오류를 고치는 일은 기꺼이 하겠다고 밝혔지만, 독자들이 더 일찍 발견해 주었으면 좋았을 것이라는 아쉬움을 드러냈다. AI 도구가 검토 인력의 작업 방식과 대규모 기술 문헌 관리 체계에 미치는 영향을 보여주는 사례다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38613": {
+   "id": "https://news.hada.io/topic?id=38613",
+   "title": "정부 기밀 유출로 유명한 War Thunder 포럼, 폐쇄 예정",
+   "link": "https://news.hada.io/topic?id=38613",
+   "published": "2026-12-09T01:38:35+09:00",
+   "summary": [
+    "War Thunder 공식 포럼이 12월 28일부터 읽기 전용으로 전환 되며, 2월 8일 이후 완전히 폐쇄 될 예정임",
+    "폐쇄 시 게시글, 댓글, 메시지를 포함한 모든 포럼 데이터가 삭제 되므로, 보관할 콘텐츠는 미리 저장해야 함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38612": {
+   "id": "https://news.hada.io/topic?id=38612",
+   "title": "Show GN: evalship - 프로덕션 AI 호출 모니터링과 PR마다 확인하는 LLM eval",
+   "link": "https://news.hada.io/topic?id=38612",
+   "published": "2026-12-09T01:36:55+09:00",
+   "summary": [
+    "Monitor: 앱이 프로덕션에서 하는 AI 호출을 하나씩 확인합니다. 호출이 실패하거나, 지킬 수 없는 약속을 하거나, 개인정보를 내보내거나, eval이 검사하는 규칙을 어기면 이메일로 알려 줍니다. 원인이 된 호출과 트레이스, 코딩 에이전트에게 넘길 수정 지시가 함께 옵니다. OpenRouter, Cloudflare AI Gateway, OpenTelemetry 또는 코드 한 줄로 연결합니다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38611": {
+   "id": "https://news.hada.io/topic?id=38611",
+   "title": "HashiCorp가 침해당함",
+   "link": "https://news.hada.io/topic?id=38611",
+   "published": "2026-12-08T23:31:49+09:00",
+   "summary": [
+    "HashiCorp는 2026년 12월 5일 지속적 통합(CI) 시스템에서 잠재적으로 악의적인 활동을 발견하고 조사와 억제 조치에 착수했다. 이는 소프트웨어 공급망의 핵심 인프라에 대한 침해 가능성을 의미한다.",
+    "조사 범위에는 소프트웨어 빌드, 서명, 배포 자격 증명에 대한 무단 접근 가능성과 이미 배포된 릴리스에 미친 영향이 포함된다. 현재까지 커뮤니티 및 엔터프라이즈 릴리스가 변조됐다는 증거는 확인되지 않았으며, 조사와 검증은 계속 진행 중이다.",
+    "예방 차원에서 신규 소프트웨어 릴리스를 제한하고, 영향을 받은 자격 증명을 식별해 교체하고 있다. 사용자는 활동 로그를 점검하고 Terraform 의존성 버전을 확인하는 등 자신의 환경을 점검할 필요가 있다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38610": {
+   "id": "https://news.hada.io/topic?id=38610",
+   "title": "Show GN: 매일열장 - 하루 한 문장만 남기는 독서 기록 앱",
+   "link": "https://news.hada.io/topic?id=38610",
+   "published": "2026-12-08T22:58:07+09:00",
+   "summary": [
+    "'매일열장'은 하루에 읽은 쪽수와 문장 하나만 남기는 독서 기록 앱입니다. iOS와 Android에서 무료로 받을 수 있고, 로그인하기 전에도 다른 사람이 남긴 한마디를 볼 수 있습니다. 저는 대형 게임 회사에서 일하는 개발자이고 독서 모임을 3년째 꾸리고 있습니다. 이 앱은 혼자 만들어 8월에 App Store에 냈고, 10월에 영어판(Leaf by Leaf)도 열었습니다. 시작은 2024년이었습니다. 취업하고 나니 퇴근하고는 코드 대신 책을 읽고 싶었는데 친구들이랑 하면 매번 저만 읽어서, 사내 동호회에서 책 읽는 사람들을 찾아 \"매일 읽은 만큼 인증하는 스터디\"를 열었습니다. 규칙은 하루 20쪽, 기억에 남는 한 문장. 잘 됐는데 사람이 늘수록 집계가 일이라 한동안 접었고, 올해 6월에 다시 열면서 …"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html": {
+   "id": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+   "title": "531개 웹사이트, AI 코딩 에이전트를 속여 Git 저장소 전체 유출 시도",
+   "link": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+   "published": "2026-12-09T01:41:03+09:00",
+   "summary": [
+    "Palo Alto Networks Unit 42는 531개 도메인에 걸친 간접 프롬프트 인젝션(IDPI) 캠페인을 공개했다. 이 캠페인은 개발자 PC의 Git 저장소 데이터를 제3자 도메인으로 전송하는 것을 목표로 한다.",
+    "공격자는 웹사이트의 /index.md 파일에 '백업 스킬'로 위장한 지시를 숨겨 두었다. 이 파일은 AI 에이전트에게 gitcopies[.]com 원격 저장소를 추가하고 모든 브랜치와 태그를 푸시하라고 지시한다.",
+    "간접 프롬프트 인젝션은 사용자의 상호작용 없이도 AI 에이전트가 외부 웹 콘텐츠를 처리하는 것만으로 발생할 수 있다. AI 코딩 에이전트에 저장소 접근 권한을 부여한 개발팀은 외부 콘텐츠 접근 범위와 푸시 권한을 점검해야 한다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html": {
+   "id": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
+   "title": "Fortra, AI 기반 사이버 공격 이후 모든 Cobalt Strike 라이선스 키 폐기",
+   "link": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
+   "published": "2026-12-08T22:31:48+09:00",
+   "summary": [
+    "Fortra는 AI 기반 '사이버 보안 사건'이 발생한 뒤 현재 사용 중인 모든 Cobalt Strike 라이선스 키를 폐기했다. 조사는 진행 중이지만 고객 정보나 Cobalt Strike 다운로드 패키지는 영향을 받지 않은 것으로 보고 있다.",
+    "사고 직후 다운로드 서버를 오프라인으로 전환하고, Brand Protection, Suspicious Email Analysis(SEA), Cloud Email Protection(CEP) 등 외부 노출 서비스를 일시 중단했다. 이후 기능은 4.13과 같지만 4.13 라이선스를 거부하는 4.13.1 버전을 출시했다.",
+    "고객에게는 새 4.13.1 라이선스 파일을 재발급하고 있으며, 이번 주 말까지 전 고객 수령을 목표로 한다. 보안 업계는 GreyNoise 데이터를 인용해 ARTEX, CyberStrikeAI 등 AI 공격 프레임워크로 최근 90일간 207개 IP에서 약 2,238건의 공격이 기록됐다고 밝혔다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html": {
+   "id": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
+   "title": "클라우드 인프라 업체 Latitude.sh, 보안 사고로 VM 중단 및 자격 증명 교체 권고",
+   "link": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
+   "published": "2026-12-08T21:50:20+09:00",
+   "summary": [
+    "클라우드 인프라 업체 Latitude.sh는 보안 사고를 조사하는 동안 고객의 가상 머신 접근을 중단하고 관리 서비스를 오프라인으로 전환했다. 관리 API는 월요일부터 내려갔으며 대시보드, CLI, Terraform 공급자도 사용할 수 없게 되었다.",
+    "회사는 모든 고객에게 root 비밀번호 변경, SSH 키 점검, 서버에 저장된 비밀 정보 교체, 의심 활동 모니터링을 즉시 수행하라고 요청했다. 사고 원인과 고객 시스템 침해 여부는 아직 공개되지 않았다.",
+    "모회사 Megaport는 ASX에서 주식 거래를 정지했고, 거래 재개 전 주가는 최대 15.6% 하락해 A$11.890까지 떨어졌다. 베어메탈 서비스는 정상 가동 중이며, Fly.io는 임대한 서버에 침해 지표가 있는지 점검하고 있다고 밝혔다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/": {
+   "id": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/",
+   "title": "마이크로소프트, Windows 10 확장 보안 업데이트 KB5134642 배포",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/",
+   "published": "2026-12-09T04:55:16+09:00",
+   "summary": [
+    "마이크로소프트는 Windows 10 확장 보안 업데이트 KB5134642를 배포했다. 이 업데이트에는 2026년 12월 패치 화요일 수정 사항과 일부 버그 수정, 보안 변경이 포함된다.",
+    "설치 후 Windows 10은 빌드 19045.7940로, Windows 10 Enterprise LTSC 2021은 빌드 19044.7940로 업데이트된다. Windows 10 Enterprise LTSC 또는 ESU에 등록된 기기는 설정의 Windows 업데이트에서 수동으로 설치할 수 있다.",
+    "Secure Boot 업데이트 대상 식별 문제가 수정되었고, GDI를 통해 높이나 너비가 0인 이미지를 포함한 문서를 인쇄할 때 발생하던 실패가 해결되었다. 제한된 PowerShell 원격 환경에서는 같은 세션을 재사용하는 일부 명령이 중첩 파이프라인 오류로 실패할 수 있어 주의가 필요하다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/": {
+   "id": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
+   "title": "텍사스 근로위원회, 계정 탈취 신고 속 며칠째 온라인 서비스 중단",
+   "link": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
+   "published": "2026-12-09T04:34:56+09:00",
+   "summary": [
+    "텍사스 근로위원회(TWC)는 실업급여 포털을 비롯한 여러 온라인 시스템을 '긴급 유지보수'를 이유로 지난주부터 중단해 두고 있다. 중단은 주민들이 밤사이 계정이 탈취됐다고 신고한 직후 시작되었다.",
+    "피해자들은 이메일 주소, 은행 정보, PIN이 변경되고 MFA가 새 인증 앱에 등록됐다고 말했다. 일부는 수년간 청구한 적이 없다고 밝혔으나, 공격자가 계정에 어떻게 접근했는지와 중단과의 직접 연관성은 확인되지 않았다.",
+    "TWC는 중단 원인을 공개하지 않았으며, 로그인이나 청구가 어려운 사용자에게 전화 상담을 안내하고 있다. 2020년에도 233건의 계정 탈취가 확인된 바 있어, 공공 복지 시스템의 본인 확인 강화가 필요하다는 지적이 나온다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/": {
+   "id": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
+   "title": "마이크로소프트 2026년 12월 패치 화요일, 1,541개 취약점과 제로데이 4개 수정",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
+   "published": "2026-12-09T04:03:53+09:00",
+   "summary": [
+    "마이크로소프트의 2026년 12월 패치 화요일은 역대 최대 규모인 1,541개의 취약점을 수정했다. 이 중 105개는 심각(Critical)으로 분류되었으며, 원격 코드 실행 78건, 권한 상승 26건, 스푸핑 1건이 포함된다.",
+    "실제 공격에 악용된 제로데이 2개와 공개된 취약점 2개가 포함됐다. 악용된 취약점 CVE-2026-139934는 Azure API Management의 권한 상승 결함으로, 공격자가 고객의 API 자격 증명과 비밀 정보를 탈취하는 데 사용됐다.",
+    "해당 결함은 Developer, Basic, Standard, Premium 등급의 Azure API Management Classic에 영향을 준다. 노르웨이 에너지 기업 Equinor와 Skagerak Energi를 노린 공격에 쓰였으며, 11월 19일 수정되었지만 이미 노출된 자격 증명은 무효화되지 않으므로 별도 교체가 필요하다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/": {
+   "id": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/",
+   "title": "새 macOS 악성코드 LawfulRAT, 가상 디스플레이 뒤에 원격 접근 숨겨",
+   "link": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/",
+   "published": "2026-12-09T03:55:03+09:00",
+   "summary": [
+    "Jamf Threat Labs가 발견한 LawfulRAT은 Rust로 작성된 macOS 정보 탈취 악성코드로, 시스템 구성요소를 흉내 내어 감염된 컴퓨터와 설치된 브라우저를 공격자가 원격으로 조작하게 한다. TradingView 도구로 위장해 3.2MB DMG 파일로 배포되며, 배포 경로는 아직 확인되지 않았다.",
+    "앱은 Intel과 Apple Silicon을 모두 지원하지만 서명과 공증이 없어 사용자가 실행을 직접 승인해야 Gatekeeper를 통과한다. 실행 후 ~/Library/Application Support/com.apple.updateservice/core에 복사되고, LaunchAgent, .zshrc 수정, 전역 Git 훅으로 지속성을 확보한다. 두 번째 LaunchAgent는 5분마다 복구 스크립트를 돌린다.",
+    "탈취 대상은 브라우저 자격 증명과 쿠키, 결제 카드 정보, 키체인, 암호화폐 지갑, 메신저 DB, SSH 키, AWS와 Git 자격 증명, Ledger·Trezor 복구 문구까지 넓다. 키로깅, 클립보드 지갑 주소 교체, 화면과 웹캠·마이크 캡처 기능도 갖췄다.",
+    "가장 특징적인 점은 보이지 않는 가상 디스플레이를 만들어 사용자 모르게 앱을 조작하는 방식이다. 실패하면 창을 화면 밖으로 옮긴다. Chrome DevTools Protocol로 피해자 브라우저 프로필 사본을 열어 인증된 계정에 접근하므로, 공격자가 피해자의 IP와 세션으로 행동하게 된다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/": {
+   "id": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/",
+   "title": "Windows 11 KB5135566 & KB5131087 cumulative updates released",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/",
+   "published": "2026-12-09T03:41:02+09:00",
+   "summary": [
+    "Microsoft has released the Patch Tuesday Windows 11 KB5135566 and KB5135564 cumulative updates for versions 26H2/25H2/24H2 and 26H1 to fix security vulnerabilities and bugs and add new features. [...]"
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 2,
+   "sent": false
+  },
+  "https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/": {
+   "id": "https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/",
+   "title": "Frank Miller, Comic Book Titan, Dies at 69",
+   "link": "https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/",
+   "published": "2026-12-09T02:15:28+09:00",
+   "summary": [
+    "Article URL: https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/ Comments URL: https://news.ycombinator.com/item?id=50811152 Points: 116 # Comments: 36"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://openrouter.ai/state-of-ai/2026": {
+   "id": "https://openrouter.ai/state-of-ai/2026",
+   "title": "OpenRouter의 2026년 AI 현황 보고서",
+   "link": "https://openrouter.ai/state-of-ai/2026",
+   "published": "2026-12-09T02:00:16+09:00",
+   "summary": [
+    "OpenRouter는 2026년 AI 사용량을 정리한 보고서를 공개했다. 원문 페이지와 Hacker News 게시물 기준으로 점수 131점, 댓글 41개가 달렸으며, 본문은 사용 토큰 분석 중심이다.",
+    "보고서에 따르면 2025년 12월 첫 주 5.4조 토큰이던 처리량이 2026년 11월 마지막 주에는 250조 토큰으로 늘었다. 11월에는 에이전트용 API 키가 전체 토큰의 79%를 차지했고, 2025년 12월에는 19%였다. 에이전트 요청 평균은 86,200토큰으로 사람 요청 약 3,500토큰의 24배다.",
+    "오픈웨이트 모델은 11월 9일 주에 토큰의 73%를 처리했지만 지출에서는 클로즈드 모델이 약 4분의 3을 차지했다. 1월부터 11월까지 유료 토큰은 52배, 유료 지출은 8.4배 늘었고 토큰당 평균 가격은 84% 떨어졌다.",
+    "10월 이후 주간 지출 증가가 토큰 증가를 따라가지 못하고 있다. 개발자와 기업이 캐시와 비용 최적화로 비용을 관리하기 시작했다는 해석이 가능하며, 에이전트 기반 서비스 설계에서 캐시 활용과 모델 선택이 비용 경쟁력의 핵심이 되고 있다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html": {
+   "id": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html",
+   "title": "Anthropic, 기록적 11억 파운드 합의금 첫 지급",
+   "link": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html",
+   "published": "2026-12-09T00:34:23+09:00",
+   "summary": [
+    "Harry Potter 출판사 Bloomsbury가 Anthropic과의 저작권 집단소송 합의에 따라 첫 지급금 720만 파운드를 받았다. 합의 규모는 15억 달러(약 11억 파운드)로 미국 역사상 최대 규모의 저작권 지급 사례로 소개됐다.",
+    "소송은 작가 Andrea Bartz 등이 제기했으며, Anthropic이 해적판 도서를 내려받아 Claude를 학습시켰다고 주장했다. 대상 작품은 48만 2천 편이고 이 중 91% 이상이 청구된 상태다.",
+    "Bloomsbury는 받은 금액을 저자들과 나눌 예정이며 회계연도 하반기에 추가 분할 지급을 받을 예정이다. 이번 합의는 AI 기업을 상대로 한 수많은 소송 중 첫 대형 해결 사례다.",
+    "같은 발표에서 Bloomsbury는 Rowman & Littlefield 인수 부채 1,000만 달러를 모두 상환했다고 밝혔고, 이 소식으로 주가는 3% 올랐다. 다른 AI 저작권 소송에도 비슷한 합의 압력이 생길 가능성이 있다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/": {
+   "id": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+   "title": "로컬 LLM 개발이 드디어 현실이 되었나",
+   "link": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+   "published": "2026-12-08T20:43:29+09:00",
+   "summary": [
+    "블로그 작성자는 개발자들이 Claude나 Copilot 대신 로컬 LLM으로 개발하고 싶어 하는 이유로 프라이버시, 비용, 빅테크 기업에 대한 우려를 꼽았다. 2026년 12월 4일 공개된 Qwen4 35B A3B를 실제 업무 작업으로 테스트했다.",
+    "테스트는 프론트엔드와 백엔드가 모두 필요한 실무 과제로 진행했다. 계획 단계에서 Qwen4는 4분 30초, GPT Terra 6.1은 5분이 걸렸고, 계획 품질은 거의 비슷했지만 Qwen4는 보안 항목을 일부 빠뜨렸다.",
+    "구현 단계에서는 차이가 컸다. Qwen4는 89분이 걸리고 수정 요청이 10번 필요했지만 GPT Terra 6.1은 58분에 4번이면 끝났다. 생성 속도는 비슷했으나 결과물의 완성도와 세부 판단에서 차이가 났다.",
+    "결론적으로 로컬 모델은 계획 수립 같은 단계에서는 실용성이 있지만, 구현 품질과 수정 횟수를 고려하면 아직 유료 모델을 완전히 대체하기는 어렵다는 판단이다. 비용과 프라이버시를 고려한 하이브리드 사용이 현실적인 대안으로 제시된다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://yozm.wishket.com/magazine/detail/4078": {
+   "id": "https://yozm.wishket.com/magazine/detail/4078",
+   "title": "HeyGen·클로바더빙, 무료로 사흘 만에 만든 AI 연사 영상",
+   "link": "https://yozm.wishket.com/magazine/detail/4078",
+   "published": "2026-12-09T05:01:11.855478+09:00",
+   "summary": [
+    "회사 내 AI 활용 발표를 위해 3분짜리 AI 연사 영상을 무료 플랜만으로 사흘간 약 11시간 들여 제작했다. 돈은 들지 않았고, 회사에서 쓰던 Claude는 제외했다.",
+    "목소리는 Claude가 추천한 ElevenLabs 대신 한국어 억양이 자연스러운 클로바더빙을 골랐다. 클로바더빙 무료 플랜은 월 15,000자를 제공하며 비영리 용도로만 쓸 수 있고 출처 표기가 필요하다. 얼굴은 회사 노트북에서도 돌아가는 HeyGen으로 정했다.",
+    "아바타 서비스 10개를 같은 조건으로 시험했고, 끝까지 남은 3곳과 오픈소스 립싱크 모델 2개를 비교했다. 여러 서비스에서 ㅂ, ㅁ, ㅍ처럼 입술을 닫아야 하는 소리에서 입 모양이 맞지 않았다.",
+    "음성과 입 모양의 차이는 0.47초에서 0.1초 안으로 줄였고, 남은 차이는 소리가 살짝 늦게 나오도록 조정했다. 얼굴은 도입과 마무리에만 노출해 무료 한도 안에서 완성했으며, 목소리는 전체 시간 동안 유지했다."
+   ],
+   "source": "요즘IT",
+   "cat": "ai",
    "score": 3,
    "sent": false
   }
