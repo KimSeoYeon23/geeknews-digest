@@ -1,65 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=38414": {
-   "id": "https://news.hada.io/topic?id=38414",
-   "title": "OpenAI: 매끄러운 4차원 푸앵카레 추측의 반증 [pdf]",
-   "link": "https://news.hada.io/topic?id=38414",
-   "published": "2026-12-05T19:37:05+09:00",
-   "summary": [
-    "GeekNews에 올라온 OpenAI의 PDF 문서 링크로, 제목에 따르면 매끄러운(smooth) 4차원 푸앵카레 추측을 반증했다는 내용이다.",
-    "본문에는 제목 외에 증명 방법, 세부 논증, 발표 날짜, 검증 여부 같은 구체적 정보가 없어 이 이상은 확인되지 않는다.",
-    "수학 난제를 AI 개발사가 직접 다룬 사례로, AI가 연구 수학의 미해결 문제에 기여하는 흐름을 보여주는 소식으로 볼 수 있다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38413": {
-   "id": "https://news.hada.io/topic?id=38413",
-   "title": "Google Play Integrity, 대체 운영체제의 앱 이용을 차단",
-   "link": "https://news.hada.io/topic?id=38413",
-   "published": "2026-12-05T19:34:05+09:00",
-   "summary": [
-    "Play Integrity API로 기기 무결성을 확인하는 앱은 Google이 인증한 운영체제에서만 동작하므로, GrapheneOS와 LineageOS 같은 대체 운영체제가 사실상 배제되고 있다.",
-    "Volkswagen 공식 앱에서는 대체 운영체제 사용자가 차량 제어 기능을 쓰지 못하고, EU 디지털 신원 지갑에서는 디지털 정부 문서에 접근하지 못한 사례가 보고되었다.",
-    "Google은 Play Integrity를 정식 앱과 인증된 기기를 식별하고 변조 앱, 자동화 봇, 위험한 환경의 접근을 막는 도구라고 설명한다.",
-    "GrapheneOS는 이 배제가 보안 목적이 아니라 사업적 결정에 따른 것이라고 반박하며, 표준 Android 하드웨어 보안 기능으로도 같은 수준의 보호가 가능하다고 주장한다."
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html": {
-   "id": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
-   "title": "The State of Cybersecurity in the Age of AI",
-   "link": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
-   "published": "2026-12-05T20:16:48+09:00",
-   "summary": [
-    "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while attackers are using more sophisticated methods to exploit identities, vulnerabilities, and gaps in visibility. At the same time, organizations"
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 2,
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html": {
-   "id": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
-   "title": "Veeam·OpenEMR 취약점 10개, 실제 공격에 악용돼",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
-   "published": "2026-12-05T20:04:59+09:00",
-   "summary": [
-    "캐나다 사이버보안센터는 Veeam Service Provider Console의 패치된 취약점 2건이 실제 공격에 악용되고 있다고 경고했으며, 이 취약점은 9.3.0.35057 버전에서 수정되었다.",
-    "CVE-2026-58072(CVSS 9.0)는 관리 서버에 임의 파일 쓰기를 허용해 원격 코드 실행으로 이어질 수 있고, CVE-2026-58073(CVSS 9.5)은 인증 없이 관리 대상 에이전트를 사칭해 자격 증명을 탈취할 수 있다. 두 취약점은 2026년 11월 23일 EU KEV 카탈로그에 추가되었다.",
-    "OpenEMR에서는 8개 취약점이 악용되고 있으며, VulnCheck에 따르면 11월 9일 이후 12개 IP 주소에서 허니팟 네트워크에 1,000건 이상의 공격이 기록되었다. 임의 파일 읽기·쓰기, 명령 주입, SQL injection 등이 포함된다.",
-    "공격자들은 데이터베이스 자격 증명을 탈취하고 웹셸을 설치한 뒤 SSH 백도어를 심었으며, 일부는 4분 이내에 파일 읽기·쓰기까지 수행했다. 대응으로 OpenEMR 8.5.0 이상으로 업데이트하고, 즉시 패치가 어렵다면 인터넷 직접 접근을 차단하며, 노출된 시스템은 웹셸과 SSH 키를 점검해야 한다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=38417": {
    "id": "https://news.hada.io/topic?id=38417",
    "title": "허니토큰으로 AI 에이전트를 작업 범위 안에 가두기",
@@ -107,19 +47,6 @@
    "cat": "ai",
    "score": 3,
    "sent": true
-  },
-  "https://tornikeo.com/your-attention-costs-100k/": {
-   "id": "https://tornikeo.com/your-attention-costs-100k/",
-   "title": "Attention Costs $100k",
-   "link": "https://tornikeo.com/your-attention-costs-100k/",
-   "published": "2026-12-05T19:41:53+09:00",
-   "summary": [
-    "Article URL: https://tornikeo.com/your-attention-costs-100k/ Comments URL: https://news.ycombinator.com/item?id=50772169 Points: 289 # Comments: 124"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://news.hada.io/topic?id=38419": {
    "id": "https://news.hada.io/topic?id=38419",
@@ -3285,22 +3212,6 @@
    "score": 3,
    "sent": true
   },
-  "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html": {
-   "id": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
-   "title": "구글 크롬, 2027년 3월부터 P-256 CA 키 신뢰 중단 예정… 양자내성 전환 가속",
-   "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
-   "published": "2026-12-05T20:17:01+09:00",
-   "summary": [
-    "구글 크롬은 2027년 3월 15일부터 인증서 체인에 ECDSA P-256 기반 인증기관(CA) 키가 포함된 웹사이트를 더 이상 신뢰하지 않겠다고 발표했다. 해당 사이트에 접속하면 페이지 대신 전체 화면 경고가 뜨며, 기준은 사이트 자체의 P-256 키가 아니라 체인 상위의 CA 키다. 발표 시점으로부터 약 101일의 전환 기간이 주어졌다.",
-    "ctlogs.dev 분석에 따르면 11월 발급된 신규 TLS 인증서 6億2930만 건 중 27.5%인 1억 7320만 건이 P-256 키를 쓰는 64개 발급 CA가 서명한 것이다. 사이트 키로서의 P-256 사용률은 50.8%에 달했으며, 구글 자체 CA인 Google Trust Services와 ZeroSSL, SSL.com, Sectigo가 주요 영향 대상으로 지목됐다.",
-    "Sulat의 점검에서는 유명 39개 사이트 중 8곳이 P-256 CA 키를 거쳐 체인이 구성되어 있었고, bitcoin.org, Coinbase, Signal, Visa, Intel 등이 포함됐다. 대부분은 P-256 키를 가진 WE1 중간인증서를 거쳤으며, 루트가 P-384를 쓰더라도 중간 키가 P-256이면 영향을 받으므로 전체 체인을 점검해야 한다.",
-    "Google Trust Services는 GTSR4 루트 등에 연결된 중간인증서 사용을 자제하도록 권고하고 RSA 기반 GTS R1 발급으로 전환했다. 운영자는 P-256 CA 키가 없는 체인으로 인증서를 교체하고, 가능하면 CNSA 1.0 알고리즘 조합을 따르는 CA를 고려해야 한다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
   "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/": {
    "id": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
    "title": "NRG Energy discloses data breach exposing customer information",
@@ -5428,6 +5339,134 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 5,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38603": {
+   "id": "https://news.hada.io/topic?id=38603",
+   "title": "어쩌면 병목은 암기가 될 수도 (Anki와 AI Agent)",
+   "link": "https://news.hada.io/topic?id=38603",
+   "published": "2026-12-08T19:42:01+09:00",
+   "summary": [
+    "Anki는 Active recall과 Spaced repetition 두 원리로 암기를 돕는 도구로, 생산성 도구 중에서도 역사가 긴 편임",
+    "AI가 있으니 암기가 덜 중요해질 것 같지만, 그 논리라면 검색이 가능해진 인터넷 등장 때 이미 줄었어야 함"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38601": {
+   "id": "https://news.hada.io/topic?id=38601",
+   "title": "10년 전, HN에 도움을 요청했다",
+   "link": "https://news.hada.io/topic?id=38601",
+   "published": "2026-12-08T19:31:58+09:00",
+   "summary": [
+    "소프트웨어공학 학위 취득 후 취업난을 겪으며 HN에 도움을 요청했던 개발자가, 10년 뒤 Staff Engineer 로 일하며 당시의 조언과 대화가 자신의 삶에 미친 영향을 돌아봄",
+    "당시 받은 조언은 일단 취업하고 의사를 만나라 는 것이었음. 250건 넘게 지원한 끝에 취업하고 생활을 회복했지만, 우울증까지 해소되지는 않았음"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38600": {
+   "id": "https://news.hada.io/topic?id=38600",
+   "title": "첫 책을 만드는 데 사용한 기술 스택",
+   "link": "https://news.hada.io/topic?id=38600",
+   "published": "2026-12-08T19:03:53+09:00",
+   "summary": [
+    "첫 책 Refactoring English 는 기성 도구만으로 집필하려던 계획과 달리, 맞춤형 Markdown 컴파일러와 린터, 시각적 비교 도구, 폰트 생성 빌드 시스템까지 개발하며 완성함",
+    "Markdown → AsciiDoc → Asciidoctor 변환으로 익숙한 문법을 유지하면서 PDF, EPUB, HTML을 생성하고, 예시 상자와 페이지 나눔 처리를 자동화함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38598": {
+   "id": "https://news.hada.io/topic?id=38598",
+   "title": "Zoom 자체 비디오 코덱에서 제로데이 RCE 찾기",
+   "link": "https://news.hada.io/topic?id=38598",
+   "published": "2026-12-08T17:32:34+09:00",
+   "summary": [
+    "Zoom 자체 H.264 코덱의 디코더에서 버퍼 오버플로가 발견되었고, 연구자가 악성 프레임을 디코더에 직접 주입해 로컬에서 명령을 실행하는 데 성공했다. 다만 실제 회의를 통한 원격 실행은 재현하지 못했다고 밝혔다.",
+    "기술적으로는 SPS 프레임에는 고정 크기 버퍼가, 다른 프레임에는 앞선 SPS의 영상 해상도를 기준으로 버퍼가 할당되어, 입력 크기가 이 버퍼를 넘어설 수 있는 구조다. 이 취약점은 로컬 디코더 경로에서 확인되었다.",
+    "실제 회의에서 시도한 공격 경로에는 Scalable Video Coding(SVC) 활성화가 필요했지만, 서버가 이 기능을 켜는 조건은 연구자가 파악하지 못했다. 따라서 원격 공격 가능성은 아직 입증되지 않은 상태다.",
+    "Zoom은 PoC가 훅을 통해 인터페이스를 직접 호출해 인코딩 이전 단계를 우회했다는 점을 지적하며 재현 조건의 현실성을 문제 삼았다. 실무에서는 Zoom 클라이언트를 최신 버전으로 유지하고, 비디오 디코더 관련 패치를 주시할 필요가 있다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38597": {
+   "id": "https://news.hada.io/topic?id=38597",
+   "title": "Show GN: MacMan Warp – 드래그하거나 단축키로 맥 창을 정리하는 화면 정리/분할 무료 앱",
+   "link": "https://news.hada.io/topic?id=38597",
+   "published": "2026-12-08T17:08:55+09:00",
+   "summary": [
+    "창을 왼쪽·오른쪽 끝으로 드래그하면 절반, 위쪽 끝은 화면 가득, 네 모서리는 4분의 1 크기로 붙습니다.",
+    "놓기 전에 창이 갈 자리가 주황색 테두리로 먼저 보입니다."
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38596": {
+   "id": "https://news.hada.io/topic?id=38596",
+   "title": "MCP \"코드 모드\" 4,459회 실측과 코딩 에이전트 10종 비교: 첫 턴 토큰은 거의 안 줄었다",
+   "link": "https://news.hada.io/topic?id=38596",
+   "published": "2026-12-08T16:54:36+09:00",
+   "summary": [
+    "보통 코드 모드는 \"MCP 도구 수백 개의 스키마가 첫 턴 컨텍스트를 채우는 문제\"를 푼다고 알려져 있지만, Claude Code·Codex·OpenCode 등 CLI 10종을 뜯어보니 10종 중 8종은 이미 지연 로딩이나 자체 코드 모드로 동작하고 있었음",
+    "실제로 도구 338개 환경에서 tools/list 크기를 89.9% 줄였는데도 첫 턴 입력 토큰은 Claude Code -2.2%, Codex 0%로 거의 변화가 없었음"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/": {
+   "id": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
+   "title": "CISA, 연방 기관에 목요일까지 악용 중인 Exchange 취약점 완화 지시",
+   "link": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
+   "published": "2026-12-08T20:35:20+09:00",
+   "summary": [
+    "미국 CISA는 월요일 악용이 확인된 Exchange Server 취약점 CVE-2026-145693에 대해 연방 기관에 완화 조치를 명령했다. 이 취약점은 Microsoft가 스푸핑 취약점으로 분류했으며, Exchange Server Subscription Edition(SE)과 Exchange 2016, 2019 등 이전 버전에 영향을 준다.",
+    "Microsoft는 아직 보안 업데이트를 내놓지 않았고, 비상 완화 서비스(EEMS)가 SE 서버에서 자동으로 완화를 적용한다고 밝혔다. 이 완화 조치는 6월에 패치된 제로데이 XSS 취약점 CVE-2026-42897에 쓰인 것과 동일하며, 임시 조치이므로 영구적인 보안 업데이트가 아니다.",
+    "조작된 이메일을 사용자가 Outlook Web Access로 열면 브라우저에서 임의의 자바스크립트가 실행될 수 있다. 완화 조치는 CSP를 사용하므로 Internet Explorer 모드의 Edge나 Internet Explorer로 접속한 OWA 세션은 보호되지 않는다.",
+    "EEMS를 쓸 수 없거나 망분리 환경의 관리자는 최신 EOMT 도구를 관리자 권한 Exchange 관리 셸에서 실행해 완화할 수 있다. CISA는 KEV 등재와 함께 연방 기관에 12월 10일까지 조치를 요구했으며, 민간 조직에도 즉시 적용을 권고했다. 지난 5년간 Exchange 취약점 21개가 악용이 확인됐고 그중 14개는 랜섬웨어 조직에도 쓰였다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://news.ycombinator.com/item?id=50805617": {
+   "id": "https://news.ycombinator.com/item?id=50805617",
+   "title": "Ten years ago I asked HN for help",
+   "link": "https://news.ycombinator.com/item?id=50805617",
+   "published": "2026-12-08T17:17:34+09:00",
+   "summary": [
+    "2016: https://news.ycombinator.com/item?id=13134183 2018: https://news.ycombinator.com/item?id=17745688 10 years ago today, I posted on here because I didn't know what else to do. I graduated with a software engineering degree 3 months earlier and was back living with my parents. At first I mostly applied to jobs in fields where I wanted to work, and within a couple of months I was applying to an…"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.cbc.ca/lite/story/9.7447059": {
+   "id": "https://www.cbc.ca/lite/story/9.7447059",
+   "title": "First footage of an anglerfish sucking prey into its toothed maw",
+   "link": "https://www.cbc.ca/lite/story/9.7447059",
+   "published": "2026-12-06T10:50:05+09:00",
+   "summary": [
+    "Article URL: https://www.cbc.ca/lite/story/9.7447059 Comments URL: https://news.ycombinator.com/item?id=50780079 Points: 102 # Comments: 24"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
    "sent": false
   }
  },
