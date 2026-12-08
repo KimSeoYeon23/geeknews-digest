@@ -1,184 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=38409": {
-   "id": "https://news.hada.io/topic?id=38409",
-   "title": "Show GN: awesome-pickle — 비서 AI(피클) 실전 레시피를 함께 모으는 오픈소스 저장소",
-   "link": "https://news.hada.io/topic?id=38409",
-   "published": "2026-12-05T17:11:17+09:00",
-   "summary": [
-    "피클(Pickle) 비서 AI 사용자들의 자동화 노하우와 프롬프트가 여기저기 흩어져 있어, 실제로 동작하는 레시피를 한곳에 모으려고 만든 오픈소스 저장소 awesome-pickle를 소개합니다. 제작자가 직접 굴려본 16가지 레시피를 스타터 팩으로 함께 담았습니다.",
-    "레시피보다 먼저 붙여넣는 안전선 5줄(safety-5lines.txt)을 별도 파일로 분리했습니다. 단순 프롬프트만 두면 결제나 외부 연락 같은 사고가 날 수 있다는 이유에서입니다.",
-    "돈이 나가는 작업은 실행 전에 금액과 조건을 보고받고 승인하도록 하는 원칙이 안전선에 포함됩니다. 자동화 범위가 넓어질수록 이런 승인 단계가 실무에서 사고를 막는 핵심 장치가 됩니다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=209992": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209992",
-   "title": "[긴급 보안점검] IBM·빔·팀뷰어·장고 취약점 19건…KISA, 보안 업데이트 권고",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209992",
-   "published": "2026-12-05T18:27:12+09:00",
-   "summary": [
-    "한국인터넷진흥원(KISA)은 12월 4일 보호나라를 통해 팀뷰어, 빔(Veeam), IBM, 장고(Django) 제품의 취약점 총 19건에 대한 보안 업데이트를 권고했습니다. 일부는 인증 없이 원격 코드 실행이나 관리자 권한 획득이 가능합니다.",
-    "빔 서비스 프로바이더 콘솔은 CVE-2026-58073(CVSS 4.0 9.5점)으로 인증되지 않은 공격자가 에이전트 인증정보를 탈취할 수 있으며, 9.0~9.2.1.33875 버전은 9.3.0.35057 이상으로 올려야 합니다. 백업 앤 리플리케이션 13.0~13.1.1.18은 13.1.2.57 이상으로 업데이트해야 합니다.",
-    "IBM AIX·PowerVM VIOS에서는 CVE-2026-119106(CVSS 3.1 9.8점) 힙 버퍼 오버플로가 확인됐고 취약점은 총 11건입니다. 팀뷰어 CVE-2026-125688·125689(8.8점)는 15.84 이상, 장고는 5.2.20·6.0.11·6.1.4 이상으로 업데이트가 필요합니다.",
-    "백업 서버의 관리 권한이 탈취되면 백업 데이터 유출이나 복구 방해로 랜섬웨어 피해가 커질 수 있습니다. 기업은 취약 제품과 버전을 전수 조사하고, 외부 노출 여부에 따라 우선 패치하며, 백업과 원격접속 계정의 이력도 함께 점검해야 합니다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=209991": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209991",
-   "title": "과기정통부, 내년 민간 정보보호 예산 5,265억원…AI 해킹 대응에 1,750억원 규모 신규 사업 추진",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209991",
-   "published": "2026-12-05T18:16:14+09:00",
-   "summary": [
-    "정부가 인공지능(AI)을 활용한 사이버 공격에 대응하고 국내 정보보호산업의 기술 경쟁력을 강화하기 위해 2027년 민간 정보보호 예산을 대폭 확대했다. 특히 사이버보안 특화 AI 학습데이터 구축과 AI 기반 사이버위협 탐지·대응 기술개발, 중소기업 AI 보안 서비스 지원에 집중적으로 투자한다.과학기술정보통신부의 2027년도 전체 예산은 지난 12월 2일 국회 본회의 의결을 거쳐 29조7290억원으로 확정됐다. 올해 추가경정예산 대비 24.8% 증가한 규모다.이 가운데 민간 정보보호 예산은 머니투데이방송이 4일 과기정통부를 통해 확인"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 2,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=209990": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209990",
-   "title": "정부, AI 에이전트 안전성 확보 나선다…신원 확인·권한 관리·사고 책임 기준 마련 논의",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209990",
-   "published": "2026-12-05T18:04:02+09:00",
-   "summary": [
-    "AI가 이용자를 대신해 상담, 예약, 상품 구매를 수행하는 AI 에이전트 서비스가 확산하면서 과학기술정보통신부가 12월 4일 서울 대한상공회의소에서 오픈AI, 구글, 피클, 네이버, 카카오, 이동통신 3사 등과 안전한 이용을 위한 사업자 간담회를 열었습니다.",
-    "기존 인터넷 서비스는 사람이 직접 접속하고 본인인증을 거치도록 설계되어 있어, 에이전트가 정당한 권한을 위임받았는지, 개인정보를 어디까지 조회할 수 있는지 통제하기 어렵다는 문제가 있습니다. 최근 일부 플랫폼과 통신사가 피클의 접근을 제한한 것도 논의를 키웠습니다.",
-    "보안 관점의 핵심은 신원 확인과 권한 관리입니다. 외부 문서에 숨긴 악성 명령을 AI가 지시로 받아들이는 프롬프트 인젝션 공격이 에이전트 환경에서 특히 위험하며, 최소권한 원칙, 토큰 보호, 중요 업무 전 이용자 재확인, 행위 기록과 이상행위 탐지가 필요합니다.",
-    "다만 인증과 접근권한에 관한 구체적 기술표준이나 사고 시 법적 책임을 정한 새 제도는 아직 확정되지 않았습니다. 정부는 사업자 협의체를 확대해 운영하며 서비스 설계 개선과 기술적 연동 방안을 검토할 계획입니다."
-   ],
-   "source": "데일리시큐",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=209989": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209989",
-   "title": "AI 해킹 시대, 대한민국 ‘보안 주권’ 어떻게 확보할 것인가…산학연 전문가 정책 모색",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209989",
-   "published": "2026-12-05T17:52:24+09:00",
-   "summary": [
-    "인공지능을 활용한 해킹 공격이 고도화하면서 국가 차원의 사이버보안 대응 역량과 독자적인 보안 기술 경쟁력 확보가 중요한 정책 과제로 떠오르고 있다. 특히 해외 AI 기술에 대한 의존도가 높아지는 상황에서 국내 정보보호산업의 경쟁력을 강화하고 급변하는 사이버위협에 대응할 수 있는 법·제도적 기반을 마련해야 할 필요성이 커지고 있다.과학기술정보통신부와 사이버보안 정책 포럼은 12월 4일 서울 강남구 섬유센터에서 ‘AI 보안 주권 확보를 위한 사이버보안 정책 방향 모색’을 주제로 ‘2026 사이버보안 정책 포럼 워크숍’을 마련했다. 한국"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 2,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=209988": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209988",
-   "title": "금감원, 대출중개법인 130여 곳에 AI 해킹 대응 주문…보험중개·금융 위탁업체 보안도 비상",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209988",
-   "published": "2026-12-05T17:44:46+09:00",
-   "summary": [
-    "금융감독원은 12월 4일 대출성 상품 판매대리·중개법인 워크숍을 열어 130여 개 법인과 6개 금융업협회 관계자 170여 명에게 AI를 악용한 사이버 공격 대응과 정보보호, 내부통제 강화를 주문했습니다. 해외 금융권의 AI 에이전트 악용 침해 사례도 공유됐습니다.",
-    "금감원 검사에서는 내부통제 점검 지침이 미비하거나 점검 기록이 남아 있지 않은 사례, 영업담당자와 내부통제 책임자의 직무를 규정과 달리 분리하지 않은 사례가 확인됐습니다.",
-    "사이먼글로벌보험중개는 단체상해보험 앱의 인증절차 취약점이 악용돼 2025년 발생한 해킹을 2026년 11월 말에야 인지했다고 밝혔습니다. 성명, 주민등록번호, 연락처, 보험 가입 내역, 질병 진단명 등 20여 개 항목이 유출됐거나 유출 가능성이 있습니다.",
-    "금융당국은 약 580개 금융 관련 사업자를 전수점검하는 계획을 세웠지만, 위탁받은 보험중개사와 대출중개사, 고객상담업체의 보안 수준까지 실질적으로 점검할 수 있는지는 불분명합니다. 개인정보보호법 제26조에 따라 금융회사는 수탁업체를 정기적으로 점검하고 접근권한과 이상행위를 관리해야 합니다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=209987": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209987",
-   "title": "정부, 양자내성암호(PQC) 전환 가속화…민간기업 전환 가이드라인 마련 추진",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209987",
-   "published": "2026-12-05T17:37:42+09:00",
-   "summary": [
-    "인공지능과 양자컴퓨터 기술 발전으로 기존 공개키 암호체계의 안전성에 대한 우려가 커지면서 정부가 양자내성암호(PQC·Post-Quantum Cryptography) 전환에 속도를 내고 있다. 국가·공공기관의 암호체계 전환 준비와 함께 민간기업의 전환을 지원하기 위한 가이드라인 마련도 추진 중이다.과학기술정보통신부와 한국인터넷진흥원(KISA)은 오는 12월 9일 서울 송파구 시그니엘 서울 그랜드볼룸에서 ‘2026년 양자내성암호 전환 성과공유회’를 개최한다.이번 행사에서는 산업별 양자내성암호 시범전환 성과와 실제 적용 사례, 암호자산"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 2,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=209986": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209986",
-   "title": "개인정보 유출 증거 은폐·폐기 신고에 포상금…개인정보위, 내년 예산 1,099억원 확정",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209986",
-   "published": "2026-12-05T17:30:44+09:00",
-   "summary": [
-    "정부가 기업의 개인정보 유출 사고 은폐와 증거자료 폐기 행위를 신고한 사람에게 포상금을 지급하는 사업을 추진한다. 이를 위해 94억원의 예산을 편성했으며, 다크웹을 통한 개인정보 불법 유통 감시와 유출 피해자의 권리 구제에도 투자를 확대한다.개인정보보호위원회(위원장 송경희, 이하 개인정보위)는 2027년도 예산이 올해 729억원보다 370억원(50.7%) 증가한 1,099억원으로 확정됐다고 밝혔다.12월 2일 국회 본회의에서 의결된 내년도 예산은 당초 정부안인 996억원보다 103억원 늘었다. 개인정보위 예산이 1,000억원을 넘어"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 2,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=209985": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209985",
-   "title": "내년부터 코스피·코스닥 상장사 정보보호 공시 의무 확대…기업 보안 투자 투명성 높인다",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209985",
-   "published": "2026-12-05T17:23:48+09:00",
-   "summary": [
-    "2027년 1월 1일부터 정보보호 공시 의무대상이 크게 확대됩니다. 매출액 3000억원 이상 상장기업 기준이 폐지되어 SPAC을 제외한 코스피·코스닥 상장법인은 매출과 관계없이 원칙적으로 대상이 되고, ISMS 인증 의무대상자도 새로 포함됩니다.",
-    "기존에 제외됐던 금융회사, 전자금융업자, 공공기관도 시행령상 요건을 충족하면 공시해야 합니다. 이용자 수 산정은 전년도 전체 기간의 일일평균으로 바뀌었고, 소기업은 2029년 1월 1일부터 적용됩니다.",
-    "매년 6월 30일까지 정보보호 투자 현황, 인력 현황, 인증·평가·점검 현황, 활동 현황 4개 분야를 공개해야 합니다. 신규 대상 기업은 재무·회계·인사 부서와 협력해 보안 투자액과 인력을 정확히 산정하고 증빙자료를 확보해야 합니다.",
-    "과기정통부와 KISA는 12월 4일 서울을 시작으로 광주(12월 8일), 대전(12월 9일), 부산(12월 17일), 대구(12월 18일)에서 설명회를 엽니다. 공시 내용의 정확성과 검증체계도 함께 강화될 필요가 있습니다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=209983": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209983",
-   "title": "정부, 사이버보안 특화 AI 개발에 450억원 투입…고품질 보안 데이터 확보·공급 추진",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209983",
-   "published": "2026-12-05T17:19:37+09:00",
-   "summary": [
-    "과학기술정보통신부와 KISA는 12월 4일 '2027년 사이버보안 데이터 확보·공급 지원사업' 수행기관을 공모했습니다. 정부지원금은 450억원이며 사업기간은 협약일부터 2027년 12월 31일까지입니다.",
-    "AI 보안 모델의 탐지 정확도를 높이려면 악성코드, 네트워크 트래픽, 침해사고 로그 같은 고품질 학습 데이터가 필요합니다. 중소 보안기업은 데이터를 자체 수집하는 비용이 커서 진입장벽에 부딪히는데, 이 사업은 이를 줄이려는 목적입니다.",
-    "데이터 확보, 가공·구축, 수요기업 공급, 특화 AI 모델 연계, 활용 효과 검증까지 전주기 관리체계를 구축하고 구축한 데이터와 학습환경은 국내 보안 생태계에 개방할 계획입니다.",
-    "참여하려면 주관기관과 참여기관을 포함해 최소 10개사 이상으로 컨소시엄을 구성해야 하며, 서류평가(최종 선정의 3배수 이내)와 발표평가를 거칩니다. 신청 마감은 2027년 1월 4일 오후 2시이고, 보안 데이터에 포함될 개인정보와 내부 정보를 보호하는 비식별화와 접근통제도 필요합니다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=209982": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209982",
-   "title": "개인정보 유출 잇따르자 금융결제원, CMS·지로 이용기관에 출금동의 확인 요청",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209982",
-   "published": "2026-12-05T17:10:12+09:00",
-   "summary": [
-    "금융결제원은 12월 4일 CMS와 지로 공지사항을 통해 자동이체 요금 수납 기관에 납부자의 출금동의를 확인하라고 요청했습니다. 최근 여러 기관에서 개인정보 유출이 잇따른 것이 배경으로, 신규 등록뿐 아니라 기존 신청 내용을 변경할 때도 동의 여부와 증빙 보관이 필요합니다.",
-    "이상거래는 실제 출금 청구 단계뿐 아니라 자동이체 신청 접수 단계에서도 납부자와 금융결제원에 신속히 통지해야 합니다. 전자금융거래법 제15조는 지급인의 출금동의를 미리 받도록 규정하며, 분쟁 시 서면 동의서나 전화 녹취가 판단 근거가 됩니다.",
-    "2014년 1월에는 대리운전 앱 사용료를 가장한 허위 CMS 출금 시도가 1인당 1만9800원 규모로 있었고, 한국은행은 이용기관의 동의 검증 절차가 미흡했다고 지적했습니다.",
-    "효성에프엠에스도 같은 날 11월 28일 연동 프로그램의 접근 정보 노출로 비정상 접속이 발생해 이름, 연락처, 일부 가려진 계좌·카드번호가 유출됐다고 공지했습니다. 다만 금융결제원이 이를 협조 요청의 계기로 삼았는지는 확인되지 않습니다. 납부자는 계좌정보통합관리서비스에서 자동이체 내역을 조회할 수 있습니다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=209981": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209981",
-   "title": "[단독] 웅진씽크빅 해킹, 보호자·자녀 개인정보 유출…자녀 이름·생년월일에 수학 진단평가 응시 이력까지",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209981",
-   "published": "2026-12-05T17:03:05+09:00",
-   "summary": [
-    "웅진씽크빅의 DKT수학 진단평가 응시 이력과 회원 개인정보가 외부 공격으로 유출됐습니다. 회사는 12월 4일 홈페이지에 사과문을 게시했고, 유출 정보에는 보호자 이름, 자녀의 이름과 생년월일, 응시 학년·학기가 포함됩니다.",
-    "외부인은 12월 3일 오전 4시 1분부터 11시 3분께까지 API를 통해 응시 이력을 조회했고, 회사는 같은 날 오후 4시 45분에 이를 확인했습니다. 회사는 접속을 차단하고 취약점을 보완한 뒤 개인정보보호위원회와 KISA에 신고했습니다.",
-    "유출 항목에는 회원코드, 진단자 이름, 응시 학년·학기가 포함되지만 점수와 문항별 답안은 포함되지 않았습니다. 이메일, 휴대전화번호, 주민등록번호, 결제정보는 유출되지 않았다고 설명했습니다.",
-    "자녀의 신원과 학습 이력이 함께 노출돼 학습상담 교사나 고객센터를 사칭한 연락이 정상 안내로 오인될 수 있습니다. 요청하지 않은 인증번호는 누구에게도 알려주지 말고, 홈페이지 고객지원 공지사항에서 유출 여부를 조회해야 합니다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=38414": {
    "id": "https://news.hada.io/topic?id=38414",
    "title": "OpenAI: 매끄러운 4차원 푸앵카레 추측의 반증 [pdf]",
@@ -207,49 +28,6 @@
    ],
    "source": "GeekNews",
    "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38412": {
-   "id": "https://news.hada.io/topic?id=38412",
-   "title": "Show GN: EyeChase - Mac과 Windows에서 쓸 수 있는 눈 운동 앱",
-   "link": "https://news.hada.io/topic?id=38412",
-   "published": "2026-12-05T18:42:25+09:00",
-   "summary": [
-    "안녕하세요. 지난번에 Mac용 눈 운동 앱 EyeGym을 소개했던 개발자입니다. EyeGym을 처음 출시했을 때는 Mac에서만 쓸 수 있었습니다. Windows를 사용하는 분들도 작업 중에 잠깐씩 눈을 쉬어갈 수 있으면 좋겠다고 생각해서, 이번에는 EyeChase라는 이름으로 앱을 처음부터 다시 만들었습니다. 운동을 시작하면 지금 쓰고 있는 화면 위에 움직이는 점이 나타납니다. 잠깐 그 점을 눈으로 따라가면 됩니다. Mac과 Windows를 오가며 쓰시는 분은 같은 계정으로 운동 기록을 이어서 볼 수 있습니다. 두 버전 모두 홈페이지에서 받으실 수 …"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38411": {
-   "id": "https://news.hada.io/topic?id=38411",
-   "title": "Nvidia, 내부통제의 중대한 취약점으로 분기 보고서 제출 지연",
-   "link": "https://news.hada.io/topic?id=38411",
-   "published": "2026-12-05T18:39:18+09:00",
-   "summary": [
-    "Nvidia 가 내부통제의 중대한 취약점으로 미국 증권거래위원회(SEC)에 분기 보고서를 기한 내 제출하지 못했다고 밝힘",
-    "Jensen Huang CEO 와 또 다른 고위 임원의 행위로 내부통제 취약점이 드러남"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38410": {
-   "id": "https://news.hada.io/topic?id=38410",
-   "title": "코딩과 바이브 코딩 사이의 스펙트럼",
-   "link": "https://news.hada.io/topic?id=38410",
-   "published": "2026-12-05T18:36:18+09:00",
-   "summary": [
-    "LLM 활용은 사용 여부로 나뉘는 이분법이 아니라, 사람이 설계와 코드를 얼마나 이해하고 책임지는지에 따라 달라지는 연속적인 스펙트럼으로 보아야 한다는 관점이다.",
-    "기본 작업 방식으로는 LLM이 코드를 작성하고 사람이 모든 코드를 검토하며 설계와 구현 책임을 지는 vibetyping을 권장한다.",
-    "LLM은 코드 생성에는 뛰어나지만 잘못된 추상화와 과잉 설계를 고를 수 있어, 장기적으로 발전할 프로덕션 아키텍처를 감독 없이 맡기면 기술 부채가 빠르게 쌓인다.",
-    "이를 줄이기 위해 사람과 LLM이 설계를 각자 구상해 비교하는 방식을 제안하며, 프로젝트 내에서도 작업마다 적절한 수준의 관여를 선택하라고 조언한다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
    "score": 3,
    "sent": true
   },
@@ -5476,6 +5254,180 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 3,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html": {
+   "id": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
+   "title": "HashiCorp, CI 공격 이후 Terraform·Vault 자동 업그레이드 일시 중단 권고",
+   "link": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
+   "published": "2026-12-08T17:48:17+09:00",
+   "summary": [
+    "HashiCorp는 자사 CI 시스템이 악용된 사고 이후 신규 릴리스를 제한하고, Terraform·Vault 등 제품의 자동 업그레이드를 당분간 피하라고 사용자에게 권고했다. 공격은 지난 주말 약 6시간 동안 진행됐으며, 회사 자동화 계정 hc-github-team-secure-vault-core와 hashibot-web이 Vault, Packer, AWS·Google Cloud·Azure용 Terraform 프로바이더 등 GitHub 저장소 12곳에 자격증명 탈취 코드가 담긴 브랜치를 푸시했다.",
+    "SafeDep 분석에 따르면 vault, terraform-provider-azurerm, go-discover, enos 저장소에서 비밀값이 외부 서버로 전송됐고, 구글 클라우드 프로바이더 저장소의 악성 작업은 릴리스·서명 자격증명과 Terraform Registry 동기화 토큰을 다운로드 가능한 워크플로 아티팩트에 기록했다. StepSecurity는 GitHub가 탐지 패턴을 차단하자 공격자가 약 2분 만에 기법을 바꿔 80분 동안 여섯 차례 우회했다고 전했다.",
+    "Aikido는 최소 6개 저장소에서 자격증명이 CI 밖으로 유출된 것으로 보고 있으며, 공개 자료상 고객이 자체 운영하는 Vault 서버의 비밀값은 영향을 받지 않은 것으로 나타났다. 아티팩트는 이미 만료됐고 GitHub는 다운로드 이력을 보여주지 않아 악용 여부는 확정할 수 없지만, 서명 키가 탈취됐다면 정상 배포물로 위장한 공급망 공격으로 이어질 수 있어 자동 업그레이드를 잠시 보류하고 업데이트 공지를 확인할 필요가 있다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html": {
+   "id": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
+   "title": "WhatsApp, 종단간 암호화를 유지하는 기기 내 스캠 탐지 기능 'Scam Alert' 출시",
+   "link": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
+   "published": "2026-12-08T16:44:42+09:00",
+   "summary": [
+    "메타 소유의 WhatsApp이 낯선 발신자로부터 사기로 의심되는 메시지가 오면 경고하는 선택형 기능 'Scam Alert'의 배포를 시작했다. 이 기능은 2026년 8월 처음 예고된 뒤 공개됐으며, 사용자가 신고한 스캠 대화 패턴으로 학습된 기기 내 머신러닝 모델을 사용한다.",
+    "경고가 뜨면 채팅이 일시 정지되고 발신자의 위치, 공통 그룹 등의 정보가 표시되며, 사용자는 채팅을 차단·신고하거나 신뢰 대화로 표시해 계속할 수 있다. WhatsApp은 분석이 기기 안에서만 이뤄지고 메시지 내용이 자동으로 WhatsApp, Meta 또는 제3자에게 신고되지 않으며, 경고는 상대방에게 보이지 않는다고 설명했다.",
+    "기능은 설정 > 계정 > Scam Alert에서 켤 수 있고, 영어 사용 지역부터 먼저 제공된 뒤 내년에 다른 언어로 확대된다. 오탐이 발생할 수 있어 정상 채팅은 신뢰 대화로 표시하도록 안내했다. 이 발표는 Coruna, DarkSword 등 iOS 익스플로잇 킷이 구형 iPhone을 노리는 상황에서 나와, 사용자가 최신 iOS로 업데이트하도록 권고한 직후 이뤄졌다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html": {
+   "id": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
+   "title": "CISA, 공격에 악용 중인 Microsoft Exchange 중대 취약점 경고",
+   "link": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
+   "published": "2026-12-08T15:10:57+09:00",
+   "summary": [
+    "미국 CISA는 실제 공격이 확인됐다며 Microsoft Exchange Server의 중대 취약점을 KEV(알려진 악용 취약점) 목록에 추가했다. 취약점은 CVE-2026-145693(CVSS 9.3)으로, 인증되지 않은 공격자가 특수하게 조작한 이메일을 보내 OWA(Outlook Web Access)에서 열람 시 사용자 세션에서 스크립트를 실행하고 메일을 읽거나 발송할 수 있다.",
+    "Microsoft는 이 취약점의 완화 조치가 6월에 패치된 제로데이 XSS 취약점 CVE-2026-42897의 임시 완화책과 동일하다고 밝혔다. 다만 이는 임시 조치로 정식 보안 업데이트가 아니며, Internet Explorer나 Internet Explorer 모드의 Edge에서 접속한 OWA 세션은 CSP 보호를 지원하지 않아 보호되지 않는다. 취약점은 Proofpoint의 Gregory Lesnewich가 신고했다.",
+    "Shadowserver 집계에 따르면 인터넷에 노출된 Exchange 서버 약 7만 8,500대 중 5,400대 이상이 CVE-2026-42897에 여전히 취약하며, 미국·독일·러시아·영국 등에 많이 분포한다. 연방 민간 행정기관은 2026년 12월 10일까지 완화 조치를 적용해야 하며, 세부 공격 정황은 아직 공개되지 않았다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/": {
+   "id": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
+   "title": "호주 우체국, 고객 500만 명 영향 데이터 침해 공개",
+   "link": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
+   "published": "2026-12-08T18:57:06+09:00",
+   "summary": [
+    "호주 우체국(Australia Post)은 최근 사이버 공격으로 고객 약 500만 명과 현재·전직 직원 33만 5,000명의 개인정보가 유출됐다고 공개했다. 회사는 12월 5일 금요일에 이 사건을 탐지했으며, 직원 수는 6만 4,000명이 넘고 전국 4,100여 개 우체국·소매점을 운영하는 국가 최대 배송망 사업자다.",
+    "고객 정보는 이름, 주소, 이메일 주소로 제한되며, 직원 정보에는 전화번호, 생년월일, 고용 정보와 급여 및 연금기금명이 포함됐다. 은행·신용카드 정보, 신분증 사본, 세금번호, 여권, 운전면허 정보는 유출되지 않았고 운영에도 영향이 없으며 사건은 봉쇄됐다고 밝혔다.",
+    "회사는 호주 정보위원회(OAIC)에 신고했고 범위를 조사하며 개인에게 통지하고 있다. 공격자가 일부 개인정보를 이미 알고 있을 수 있으므로 피싱에 주의하고, 중요한 계정에 고유한 비밀번호와 다단계 인증을 사용하라고 당부했다. 최근 Coles, Woolworths 등 호주 주요 기업이 잇따라 공격받은 흐름과도 맞물린다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/": {
+   "id": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
+   "title": "Woolworths, 추가 침해 발생으로 웹사이트·온라인 쇼핑 중단",
+   "link": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
+   "published": "2026-12-08T17:38:40+09:00",
+   "summary": [
+    "호주 최대 슈퍼마켓 체인 Woolworths는 추가 사이버 보안 사고가 감지되자 웹사이트와 온라인 쇼핑, Everyday Rewards 서비스를 일시 중단했다. 이에 앞서 회사는 최대 1,400만 명 고객의 개인정보가 담긴 데이터베이스에 공격자가 접근했다고 밝혔으며, 금융정보와 로그인 자격증명은 영향을 받지 않았다고 설명했다.",
+    "회사는 감염 시스템을 격리하기 위해 서비스를 내렸고, 매장 영업과 BIG W, 뉴질랜드 Woolworths 매장은 정상 운영된다고 밝혔다. 호주 신호정보국(ASD), 국가사이버보안국 등과 함께 영향 범위를 조사 중이며, 발견 시점과 랜섬 요구 여부는 공개하지 않았다.",
+    "해커 집단 KrimCo는 러시아어 사이버범죄 포럼 Exploit에 약 90GB 분량 데이터를 1,000만 명 이상의 이름, 이메일, 전화번호, 생년월일, 주소로 주장하며 10만~20만 달러에 판매한다고 올렸다. 회사 측은 이 주장을 공식 확인하지 않았으며, 이번 사고와 앞선 Coles 사고의 연관성도 아직 확인되지 않았다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://zhoujingyu.com/nedo/": {
+   "id": "https://zhoujingyu.com/nedo/",
+   "title": "Neural Deformable Optimizer: 천 시뮬레이션을 위한 학습형 반복 솔버",
+   "link": "https://zhoujingyu.com/nedo/",
+   "published": "2026-12-08T11:03:23+09:00",
+   "summary": [
+    "Neural Deformable Optimizer(NeDO)는 천(의류) 시뮬레이션을 위한 학습 기반 반복 솔버로, 암시적 오일러의 증분 포텐셜을 최소화하는 방식이다. 기존 수치 솔버처럼 교과서적 정답 데이터 없이 증분 포텐셜 자체를 손실 함수로 사용하는 완전 비지도 학습으로 훈련되며, 학습 데이터는 의상 자산 15개와 사람 동작 시퀀스 56개다.",
+    "동일 실행 시간에서 잔차는 VBD보다 두 자릿수, Newton보다 네 자릿수 낮고, 단일 상용 GPU에서 45K 삼각형의 2겹 의상을 실시간보다 빠르게 처리한다. 약 11만 개 파라미터 규모이며 RTX 4090에서 98분 학습으로 수렴하고, 학습 없이 다층 의상, 로봇 조작, 볼류메트릭 몸체에도 일반화되면서 관통이 없다고 보고했다.",
+    "반복 횟수를 늘리면 정확도가 높아지는 구조라 속도와 정밀도를 조절할 수 있다는 점이 실무적 장점이다. 공개 후 커뮤니티에서는 WebGPU 브라우저 구현과 Rust+Vulkan 포팅 등 후속 프로젝트가 나왔으며, 원 저자들의 공개 코드와 가중치가 활용되고 있다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://twitter.com/__alpoge__/status/2130080183470411888": {
+   "id": "https://twitter.com/__alpoge__/status/2130080183470411888",
+   "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+   "link": "https://twitter.com/__alpoge__/status/2130080183470411888",
+   "published": "2026-12-08T08:34:06+09:00",
+   "summary": [
+    "Article URL: https://twitter.com/__alpoge__/status/2130080183470411888 Comments URL: https://news.ycombinator.com/item?id=50802204 Points: 268 # Comments: 169"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210081": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210081",
+   "title": "에이아이딥, 지능형 저작권 보호 크롤링 솔루션 개발",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210081",
+   "published": "2026-12-08T18:16:52+09:00",
+   "summary": [
+    "에이아이딥(AIDEEP)이 불법 유통 의심 사이트의 구조를 분석해 사이트별 크롤러를 자동으로 생성하고 검증하는 지능형 저작권 보호 크롤링 솔루션을 개발했다.에이아이딥은 2026년 비욘드테크가 이끄는 컨소시엄에 참여해 크롤러 코드 생성과 실행 검증, 게시물 정보와 증거 화면 수집을 자동화하는 기술을 구현했으며, 이 기술은 한국저작권보호원에 적용됐다.불법 유통 의심 사이트는 주소를 바꾸거나 대체 사이트로 수시로 다시 등장하고 페이지 구조도 자주 바뀐다. 기존에는 구조가 달라질 때마다 개발자가 수집기를 일일이 수정해야 했으나, 새로 개발"
+   ],
+   "source": "데일리시큐",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210080": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210080",
+   "title": "2026 제주 사이버보안 컨퍼런스 개최…공공기관 실태평가 대응 방안 제시",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210080",
+   "published": "2026-12-08T17:53:26+09:00",
+   "summary": [
+    "제주 지역 공공·교육기관이 국가정보원 사이버보안 실태평가에 대비하려면 어떤 정보자산을 운영하는지부터 정확히 파악해야 한다는 제안이 나왔다. 임영훈 한국정보보안기술 대표는 12월 8일 열린 ‘2026 제주 사이버보안 컨퍼런스’에서 기관별 자산 목록을 기준으로 점검 대상을 정하고, 취약점을 발견하면 위험도에 따라 조치한 뒤 실제로 해소됐는지 확인해야 한다고 강조했다.제주특별자치도가 주최하고 제주사이버보안협의회가 주관한 이번 행사는 메종글래드 제주호텔 크리스탈홀에서 열렸다. 제주특별자치도 부지사는 지역 사이버안보 역량을 높이기 위해 도내"
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 2,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210079": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210079",
+   "title": "해킹 조직 N0n, 쿠팡 계열 명품 플랫폼 파페치 정보 탈취 주장",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210079",
+   "published": "2026-12-08T17:42:29+09:00",
+   "summary": [
+    "해킹 조직 N0n이 쿠팡 계열 글로벌 명품 플랫폼 파페치(Farfetch)의 내부 데이터를 탈취했다고 다크웹 피해 기업 명단에 올렸다. 게시물은 12월 7일 확인됐고, 기업명은 'Farfetch(Coupang group)'로 표기됐으며 대가 없이 'NOT PAID, EXPOSED'라고 공개됐다.",
+    "주장된 내용은 임직원 19명의 실명 명부, 온라인 스토어 6곳의 접근권한 정보, 상품 카탈로그 파싱 규칙, 쇼핑 이용자 행동 추적용 픽셀 설정, 페이지 관련 기록 184건이다. 전체 데이터 용량은 명시되지 않았고, 진위와 반출 여부, 공격 경로, 랜섬웨어 감염 여부는 독립적으로 검증되지 않았다.",
+    "쿠팡 Inc.는 2024년 1월 파페치 사업과 자산 인수를 마쳤으나, 현재 자료로는 파페치 자체 시스템 침해인지 외부 솔루션이나 협력사 경유인지 판단하기 어렵다. 픽셀 설정 정보가 곧바로 고객 개인정보 유출을 뜻하지는 않으며, 쿠팡 본사나 국내 고객 정보와의 연관 증거도 확인되지 않았다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210078": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210078",
+   "title": "랜섬웨어 조직 더 젠틀맨, 코스닥 이차전지 부품사 성우 해킹 주장",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210078",
+   "published": "2026-12-08T17:33:17+09:00",
+   "summary": [
+    "랜섬웨어 조직 더 젠틀맨(The Gentlemen)이 코스닥 상장 이차전지·자동차 전장부품 제조사 성우(SUNGWOO)를 피해 기업 명단에 등재했다. 게시물은 12월 7일 오후 7시 57분 최초 탐지됐으며, 성우의 공식 도메인과 제품, 사업 현황, 고객사 소개가 함께 올라왔다.",
+    "성우는 1992년 설립된 경북 구미 소재 기업으로 2024년 10월 31일 코스닥에 상장했으며, 원통형 배터리의 핵심 부품인 탑캡 어셈블리 등을 생산한다. 게시물에 LG에너지솔루션과의 거래 관계가 언급됐지만 이는 공격자가 쓴 기업 소개일 뿐 해당 기업 침해 증거는 없다.",
+    "구체적인 유출 규모와 항목, 암호화 여부는 확인되지 않았고 회사의 공식 입장도 나오지 않았다. 실제 침해가 있었다면 임직원 정보뿐 아니라 제품 설계 자료, 제조공정, 거래처 정보 등 산업기밀 유출도 점검해야 한다. 브랜드디펜스 집계상 더 젠틀맨 명단의 국내 기업은 누적 155곳이다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210077": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210077",
+   "title": "NHN클라우드 해킹 여파, NHN페이코 회원 약 606만 명 개인정보 유출",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210077",
+   "published": "2026-12-08T17:17:14+09:00",
+   "summary": [
+    "NHN클라우드 해킹 사고가 간편결제 서비스 NHN페이코로 번졌다. 페이코는 12월 8일 개인회원 약 570만 명과 가맹점회원 약 36만 명, 합산 약 606만 명의 개인정보가 외부 공격으로 유출됐다고 공식 발표했다. 중복 인원 여부는 확인 중이다.",
+    "공격은 11월 29일 오전 5시 25분경 시작됐고, 페이코가 이용하던 인프라 서비스의 소프트웨어 취약점으로 관리자 권한을 탈취한 뒤 서버 관리 영역에 악성 프로그램을 설치했다. 12월 5일 오후 2시부터 6시 사이 서버 개인정보가 빠져나갔으며, 회사는 12월 6일 오후 4시경에야 사고를 인지해 최초 공격 후 약 7일이 걸렸다. 앞서 NHN클라우드는 엔비디아 GPU 드라이버 취약점을 통한 광주 리전 침해를 공개한 바 있다.",
+    "로그인 정보, 결제 비밀번호, 카드 정보는 유출되지 않았고 암호화 키도 유출되지 않은 것으로 확인됐다. 다만 항목은 고객마다 달라 최종 피해 범위는 바뀔 수 있다. 회사는 공격 서버 통신 차단, 계정·인증 정보 교체, 관련 기관 신고를 진행했으며, 피해 고객에게는 2차 피해 주의를 안내하고 있다. 클라우드 관리 영역에서 다른 고객사로 침해가 확산됐는지도 규명이 필요하다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 5,
    "sent": false
   }
  },
