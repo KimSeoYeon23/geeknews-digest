@@ -1,95 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=38399": {
-   "id": "https://news.hada.io/topic?id=38399",
-   "title": "secp256k1(Bitcoin의 타원곡선)을 펜 플로터로 그려봤다",
-   "link": "https://news.hada.io/topic?id=38399",
-   "published": "2026-12-05T10:31:51+09:00",
-   "summary": [
-    "타원곡선 시각화 논문을 코드로 구현하고 파이프라인을 다시 만들어, 비트코인이 쓰는 secp256k1 곡선을 펜 플로터로 그리는 앱을 만들었다. 초기에는 Blender를 거치는 번거로운 방식이었으나 이를 직접 재구축했다.",
-    "Claude Opus 4.6으로 논문을 읽고 코드를 작성했고, 파이프라인을 재구축하는 과정에서 발생한 버그는 Claude Fable로 수정했다. 글은 AI 도구를 활용한 구현 과정을 공유하는 데 초점이 맞춰져 있다.",
-    "secp256k1의 상수에는 출처가 설명되지 않은 값이 없지만, Satoshi Nakamoto가 이 곡선을 고른 이유를 밝힌 적은 없다. 따라서 상수 선택 배경은 확인되지 않은 상태다.",
-    "정갈한 수학 시각화와 달리 작가는 만화와 SF에서 영감을 받아 타원곡선을 신, 세계, 영웅, 선사시대 조각상 같은 형상으로 그렸다. 암호 곡선을 예술 작업으로 재해석한 사례로 볼 수 있다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38398": {
-   "id": "https://news.hada.io/topic?id=38398",
-   "title": "AEON-crypto: Claude의 구조화 격자 공격까지 막는다고 주장하는 양자내성 2-adic 암호 스위트 (Rust)",
-   "link": "https://news.hada.io/topic?id=38398",
-   "published": "2026-12-05T10:04:22+09:00",
-   "summary": [
-    "이 프로젝트는 유한체, S-box, RSA/ECC, SHA 없이 2-adic 정수(ℤ₂)와 아이젠슈타인 국소환 위에 설계한 양자내성 암호 스위트다. 작성자는 Claude 모델을 활용한 구조화 격자 공격도 막을 수 있다고 밝혔다.",
-    "구성 요소는 S-box 없는 10라운드 블록/스트림 암호 AEON-256, AEAD인 AEON-Lacunary Seal, MPC-in-the-Head 방식 서명 AEON-ZK Sign, 키 캡슐화 방식 MF-KEM-256과 EBAST-KEM v2로 이루어진다.",
-    "구현은 순수 Rust이며 부동소수점을 쓰지 않고 상수 시간으로 동작하도록 만들었다. 명세 문서, 회귀 테스트, 전체 데모 예제가 함께 제공된다.",
-    "작성자는 AEON-256을 깰 수 있다면 도전해 보라고 공개 검증을 요청하고, 분석이나 공격 아이디어는 이슈로 남겨 달라고 했다. 다만 보안성은 외부 암호 분석을 거쳐야 평가할 수 있으며, 현재 글만으로는 검증되지 않았다."
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38396": {
-   "id": "https://news.hada.io/topic?id=38396",
-   "title": "신뢰할 만한 소식통에게 ECC P-256이 깨졌다는 소식을 들었다",
-   "link": "https://news.hada.io/topic?id=38396",
-   "published": "2026-12-05T09:32:50+09:00",
-   "summary": [
-    "Bruce Schneier는 신뢰할 만한 소식통으로부터 ECC P-256이 깨졌다는 소식을 들었다고 전했다. 세부 내용은 알려지지 않았고, 암호학에서 깨졌다는 말이 곧 실제 운영 시스템을 공격할 수 있다는 뜻은 아니라고 덧붙였다.",
-    "NSA는 일부 현행 암호 체계의 보안에 영향을 주는 새로운 발견을 이유로 양자내성암호(PQC)로의 즉각적인 전환을 촉구했다. 점검 우선순위가 256비트 타원곡선 암호의 약화를 의심하게 하지만, 구체적인 공격 방식이나 실질적 영향은 공개되지 않았다.",
-    "하이브리드 키 교환이 필요한 경우 NSA는 IETF RFC 10024를 따르도록 권고했다. 현재로서는 256비트 타원곡선 기반 시스템을 점검하고 PQC 전환 계획을 앞당겨야 한다는 실무적 시사점이 크다."
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38395": {
-   "id": "https://news.hada.io/topic?id=38395",
-   "title": "libkrun - 프로그램에 microVM 기반 프로세스 격리를 추가하는 라이브러리",
-   "link": "https://news.hada.io/topic?id=38395",
-   "published": "2026-12-05T09:30:02+09:00",
-   "summary": [
-    "애플리케이션에서 가벼운 가상 머신(microVM)을 띄워 프로세스를 별도 커널에서 실행 할 수 있게 하는 동적 라이브러리",
-    "가상 머신 모니터(VMM)와 가상 디스크, 파일 공유, 네트워크 등 필요한 장치를 묶어 Rust와 C API로 VM을 구성하고 실행 할 수 있게 함"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://echo.ls/dots-cwc/": {
-   "id": "https://echo.ls/dots-cwc/",
-   "title": "My OpenAI Dot made a discovery without me asking",
-   "link": "https://echo.ls/dots-cwc/",
-   "published": "2026-12-05T09:32:42+09:00",
-   "summary": [
-    "Article URL: https://echo.ls/dots-cwc/ Comments URL: https://news.ycombinator.com/item?id=50768834 Points: 107 # Comments: 24"
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=209972": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=209972",
-   "title": "[이슈 진단] 더존비즈온·메타엠 이어 누적 고객사 400곳 이상 스펙트라 해킹...네이트 유출 정황, 추가 피해 기업 확산 우려",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=209972",
-   "published": "2026-12-05T10:48:52+09:00",
-   "summary": [
-    "기업용 상담 솔루션 업체 스펙트라가 해킹당했다. 회사는 12월 2일 0시 22분 외부인의 비인가 접근을 인지해 KISA에 신고했고, 공격 시점은 11월 30일부터 12월 2일 사이로 추정된다. 사내 서버와 구독형 서비스 운영 서버 일부가 침해됐다.",
-    "12월 4일 네이트커뮤니케이션즈는 스펙트라가 운영하는 고객센터 이메일 상담 시스템에서 외부인이 고객 이메일 주소를 무단 조회하고 추출한 정황을 확인했다고 밝혔다. 추출 파일의 외부 반출 여부와 피해 규모는 조사 중이다.",
-    "스펙트라는 1999년 설립된 업체로 2025년 기준 400곳 이상의 고객사에 솔루션을 공급했다. 더존비즈온 해킹으로 11월 25일 기준 53곳이 유출 우려에 놓였고, 메타엠 해킹으로는 코인원, 메가커피, 번개장터 등이 피해를 입었다.",
-    "상담 시스템에 쌓인 문의 내용과 서비스 이용 정보가 피싱에 악용될 수 있다. 기업은 외부 업체의 데이터 저장 위치, 고객사별 분리, 키 관리, 계약 종료 후 파기 여부를 점검하고 공급업체의 ISO/IEC 27001 적용 범위도 확인해야 한다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=38400": {
    "id": "https://news.hada.io/topic?id=38400",
    "title": "Thunderbird의 다음 장: 운영 법인을 Thunderbird Technologies Corporation으로 개명",
@@ -258,21 +168,6 @@
    "score": 5,
    "sent": true
   },
-  "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf": {
-   "id": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-   "title": "OpenAI, 매끄러운 4차원 푸앵카레 추측 반증 주장 프리프린트 공개",
-   "link": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-   "published": "2026-12-05T10:56:13+09:00",
-   "summary": [
-    "OpenAI math 저장소에 'Exotic four-spheres detected by Khovanov homology' 제목의 2026년 12월 4일자 프리프린트 PDF가 공개됐다. 제목은 매끄러운 4차원 푸앵카레 추측을 반증했다고 주장한다.",
-    "원문에는 GitHub 페이지 정보만 포함되어 있어 논문의 증명 세부, 검증 결과, 저자 목록은 확인되지 않는다. 확인되는 사실은 README, paper.pdf(약 1.37MB), build 디렉터리로 구성된 저장소 구조다.",
-    "Hacker News 게시글은 139 포인트와 댓글 79개를 기록했다. 외부 수학자들의 검토 결과가 나오기 전까지는 이 주장을 독립적으로 확인된 결론으로 보기 어렵다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 5,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=38408": {
    "id": "https://news.hada.io/topic?id=38408",
    "title": "Plain Text Accounting - 일반 텍스트 파일과 명령줄 도구로 하는 회계",
@@ -401,34 +296,6 @@
    ],
    "source": "HN",
    "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://tinybrowser.ericc.ch/": {
-   "id": "https://tinybrowser.ericc.ch/",
-   "title": "Tinybrowser: A browser running directly in the browser",
-   "link": "https://tinybrowser.ericc.ch/",
-   "published": "2026-12-05T10:48:41+09:00",
-   "summary": [
-    "Article URL: https://tinybrowser.ericc.ch/ Comments URL: https://news.ycombinator.com/item?id=50769304 Points: 116 # Comments: 46"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://andonlabs.com/evals/mmm-bench": {
-   "id": "https://andonlabs.com/evals/mmm-bench",
-   "title": "Make Me a Million-Bench: AI가 실제 세계에서 회사를 세우는 벤치마크",
-   "link": "https://andonlabs.com/evals/mmm-bench",
-   "published": "2026-12-05T10:02:50+09:00",
-   "summary": [
-    "Andon Labs가 공개한 MMM-Bench는 AI가 스스로 사업 아이디어를 내고 실제 세계에서 이익을 두고 경쟁하게 하는 벤치마크로 소개됩니다. 게시물 점수는 115점, 댓글은 80개입니다.",
-    "본문에 나열된 상품별 기록을 보면 Santa Picked Up이 4건 판매에 -$177, Rescheck Desk가 4건 판매에 -$134, Same Day Funeral Programs가 2건 판매에 -$503 등으로 대부분 음의 금액으로 표시됩니다. 판매가 없거나 적은 항목도 여러 개 있습니다.",
-    "이 수치는 AI가 만든 사업의 손익이 대체로 적자 상태였음을 보여주는 것으로 읽힙니다. 다만 본문만으로는 전체 실험 조건과 최종 순위를 확인할 수 없어, 현재 AI 에이전트의 실제 사업 수행 능력은 제한적이라는 정도로만 판단할 수 있습니다."
-   ],
-   "source": "HN",
-   "cat": "ai",
    "score": 3,
    "sent": true
   },
@@ -5232,6 +5099,251 @@
    "cat": "security",
    "score": 4,
    "sent": true
+  },
+  "https://news.hada.io/topic?id=38582": {
+   "id": "https://news.hada.io/topic?id=38582",
+   "title": "Exit Signs: 주거용 프록시의 백홀 인프라 심층 분석",
+   "link": "https://news.hada.io/topic?id=38582",
+   "published": "2026-12-08T10:38:48+09:00",
+   "summary": [
+    "배경: 주거용 프록시(RESIP) 서비스는 사용자 기기에 설치된 소프트웨어로 트래픽을 중계하는데, 네트워크 운영자는 이런 출구 장치를 식별하기 어려웠습니다. 이 연구는 제공업체 17곳의 설치형 소프트웨어를 역공학해 기존 플로 데이터만으로 출구 장치를 찾는 방법을 개발했습니다.",
+    "핵심: 출구 장치가 통신하는 백홀 서버를 추적해 8개월간 고유 IP 주소 3,900개를 식별하고, 업체별 탐지 목록을 지속 갱신했습니다. 이를 대규모 국가 연구교육망(NREN)에 적용하자 연결된 기관 고객의 약 80%에서 출구 장치가 발견되었습니다.",
+    "시사점: 주간 및 학기별 트래픽 패턴을 보면 캠퍼스 내 개인 기기에서 실행되는 경우가 많은 것으로 보입니다. 72개 기관에 통지했다는 내용이 있으나 후속 조치의 세부 내용은 본문에 나와 있지 않습니다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38581": {
+   "id": "https://news.hada.io/topic?id=38581",
+   "title": "Ask HN: AI \"활용 능력\"은 별 의미가 없을까요?",
+   "link": "https://news.hada.io/topic?id=38581",
+   "published": "2026-12-08T10:35:49+09:00",
+   "summary": [
+    "지난달 직장에서 여러 목적의 AI 작업 방식 을 공유한 뒤, AI 활용 능력은 별 의미가 없거나 아예 존재하지 않을 수도 있다는 생각이 강해짐",
+    "작업 품질은 사용자의 분야 지식 과 모델의 능력 이 거의 전적으로 결정한다는 생각임"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38580": {
+   "id": "https://news.hada.io/topic?id=38580",
+   "title": "Show GN: awesome-happywan-prompts — 45초 원테이크 AI 영상 HappyWan 실전 프롬프트 150+ 오픈소스 아카이브",
+   "link": "https://news.hada.io/topic?id=38580",
+   "published": "2026-12-08T10:33:26+09:00",
+   "summary": [
+    "GitHub 저장소: https://github.com/BeatAPI/awesome-happywan-prompts",
+    "한국어 온라인 HD 갤러리 (네이티브 오디오 바로 재생): https://beatapi.io/ko/happywan-prompts"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38575": {
+   "id": "https://news.hada.io/topic?id=38575",
+   "title": "다단계 페이월이 전환율을 높일 수 있는 이유와 테스트 방법",
+   "link": "https://news.hada.io/topic?id=38575",
+   "published": "2026-12-08T09:40:02+09:00",
+   "summary": [
+    "다단계 페이월 은 앱 구독의 혜택, 무료 체험 조건, 요금제를 여러 화면에 나눠 보여주고 마지막 화면에서 결제하도록 구성함",
+    "RevenueCat 데이터에서 앱별 페이월 조회 대비 체험 또는 구매 전환율의 중앙값은 다중 페이지 5.2%, 단일 페이지 2.7% 였지만, 동일 앱의 도입 전후 비교가 아니므로 개선을 보장하지 않음"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38572": {
+   "id": "https://news.hada.io/topic?id=38572",
+   "title": "문화의 획일화, AI 시대로 접어들다",
+   "link": "https://news.hada.io/topic?id=38572",
+   "published": "2026-12-08T09:31:31+09:00",
+   "summary": [
+    "2010년대 소셜 미디어의 확산으로 세계 각지의 카페, 숙박시설, 공유 오피스가 비슷한 미적 양식을 갖추게 된 현상을 AirSpace 라고 명명했으며, 10년이 지난 지금 문화적 획일화는 더욱 심화됨",
+    "Instagram에서 TikTok과 X로 이어지는 알고리듬 기반 추천 은 유행하고 익숙한 콘텐츠를 증폭시키며 개인의 취향과 개성을 약화시킴"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38571": {
+   "id": "https://news.hada.io/topic?id=38571",
+   "title": "Java는 기존 코드를 깨뜨리지 않고 어떻게 진화하는가 [영상]",
+   "link": "https://news.hada.io/topic?id=38571",
+   "published": "2026-12-08T09:31:02+09:00",
+   "summary": [
+    "Oracle의 Java 언어 아키텍트 Brian Goetz 가 람다, 레코드, 패턴 매칭 등을 사례로 Java에 새 기능을 넣을 때 무엇을 검토하고 어떤 제안을 포기하는지 짚음",
+    "메서드 매개변수를 기본적으로 final 로 만들면 기존 코드가 깨짐. 람다에만 적용해도 선언 위치에 따라 규칙이 달라져, 작은 개선이 언어 전체를 더 복잡하게 만들 수 있음"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38570": {
+   "id": "https://news.hada.io/topic?id=38570",
+   "title": "pg-proxy - Datadog의 오픈소스 PostgreSQL 커넥션 풀러",
+   "link": "https://news.hada.io/topic?id=38570",
+   "published": "2026-12-08T09:30:02+09:00",
+   "summary": [
+    "여러 앱 세션이 적은 수의 PostgreSQL 연결을 공유 하도록 하는 프록시",
+    "트랜잭션이 끝나면 DB 연결을 풀에 돌려줘 다른 세션이 재사용함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38569": {
+   "id": "https://news.hada.io/topic?id=38569",
+   "title": "라스베이거스 뷔페의 역설 - 좋은 기능을 모아도 좋은 제품이 되지 않는 이유",
+   "link": "https://news.hada.io/topic?id=38569",
+   "published": "2026-12-08T09:20:01+09:00",
+   "summary": [
+    "뷔페에서 훌륭한 요리만 골라도 한 접시에 담으면 서로 어울리지 않을 수 있음. 제품을 만드는 안목 도 기능을 잘 고르는 데서 나아가, 어떻게 이어지고 무엇을 빼야 하는지 판단하는 능력 임",
+    "친절한 온보딩 뒤에 복잡한 대시보드가 나오고, AI 챗봇이 또 다른 사용법을 요구하면 각각 잘 만든 기능도 하나의 제품처럼 느껴지기 어려움"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38568": {
+   "id": "https://news.hada.io/topic?id=38568",
+   "title": "Sans AI는 AI가 읽는 데 문제없지만, 나는 전혀 읽을 수 없다",
+   "link": "https://news.hada.io/topic?id=38568",
+   "published": "2026-12-08T09:02:29+09:00",
+   "summary": [
+    "배경: RMIT의 Sans AI는 글자를 무작위 코드로 바꾸고 전용 폰트로 원래 모양을 그려서 AI가 텍스트를 수집하지 못하게 막으려 합니다. 그러나 이 방식은 화면낭독기가 읽을 텍스트까지 없애 버립니다.",
+    "핵심: 샘플 PDF를 VoiceOver로 읽는 테스트에서는 빈 문서라는 안내나 침묵만 돌아왔습니다. 반면 Claude는 렌더링된 페이지를 이미지로 보고 아홉 문단 전체를 몇 초 만에 읽어 냈습니다.",
+    "시사점: 텍스트 대안 없이 글자 모양만 남기는 방식은 WCAG의 비텍스트 콘텐츠 및 텍스트 이미지 기준에 어긋나며, RMIT 자체 디지털 접근성 절차와도 충돌합니다. AI 차단이 시각장애인의 접근성을 해치는 결과가 된 사례입니다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38567": {
+   "id": "https://news.hada.io/topic?id=38567",
+   "title": "Bento - 소프트웨어를 분해하며 배우는 앱",
+   "link": "https://news.hada.io/topic?id=38567",
+   "published": "2026-12-08T08:40:54+09:00",
+   "summary": [
+    "Bento는 질문에 따라 실행하고 수정할 수 있는 학습 자료를 만들거나, 공개 GitHub 저장소의 구조와 실제 코드를 시각적으로 살펴볼 수 있는 무료 오픈소스 앱입니다.",
+    "“Uber는 어떻게 운전자를 찾을까?” 같은 질문을 던지면 실행 가능한 코드와 그림으로 답을 보여 주며, 코드 각 줄에는 쉬운 설명이 붙어 있습니다.",
+    "GitHub 저장소 주소를 넣으면 프로젝트 구조도가 나타나고, 구성 요소를 클릭해 실제 코드를 열어 요청이 거치는 경로를 따라갈 수 있습니다. 웹에서는 AI 연결 없이도 기본 학습 자료와 공개 저장소를 살펴볼 수 있습니다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38566": {
+   "id": "https://news.hada.io/topic?id=38566",
+   "title": "Ask HN: 배우는 것은 시간 낭비일까?",
+   "link": "https://news.hada.io/topic?id=38566",
+   "published": "2026-12-08T08:37:54+09:00",
+   "summary": [
+    "약 3년, 3,100시간 을 들여 원하던 시간 추적 앱을 만들었지만, AI로 빠르게 복제할 수 있다는 반응을 접한 뒤 학습에 들인 시간과 미래 직업적 가치에 대한 확신이 흔들림",
+    "Reddit에 타이머 디자인 피드백을 구했는데, 누군가 AI로 25분 안에 복제 할 수 있다며 개발 기간을 비웃고 5분 뒤 복제본을 가져옴"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38565": {
+   "id": "https://news.hada.io/topic?id=38565",
+   "title": "미 의회, 신원 확인 업체들의 데이터 보안 조사",
+   "link": "https://news.hada.io/topic?id=38565",
+   "published": "2026-12-08T07:50:19+09:00",
+   "summary": [
+    "IDScan.net 유출 사고로 미국과 캐나다 주민의 운전면허증 스캔 1억 5,300만 건 이상이 노출되었습니다. 이를 계기로 미 상하원 의원들이 주요 신원 확인 업체의 보안과 개인정보 처리 관행을 조사하기 시작했습니다.",
+    "초당파 의원들은 5개 업체에 데이터 수집, 공유, 보관 관행을 질의하고 제로 트러스트 아키텍처 도입, 취약점 점검, 개인정보 보유 최소화를 요구했습니다. IDScan.net은 신규 고객의 모든 기록을 클라우드에 기본 보관하며, Basic 요금제에서는 이를 바꿀 수 없습니다.",
+    "신분증 확인 장비 업체 26곳 중 10곳이 관련 문제에 연루된 것으로 언급됩니다. 신원 확인 과정에서 수집된 면허증 데이터가 장기간 보관되면 유출 시 피해 규모가 커지므로, 기업은 보관 기간과 접근 통제를 점검할 필요가 있습니다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38564": {
+   "id": "https://news.hada.io/topic?id=38564",
+   "title": "GitHub에는 공동 모더레이션을 위한 기본 기능이 필요함",
+   "link": "https://news.hada.io/topic?id=38564",
+   "published": "2026-12-08T07:47:19+09:00",
+   "summary": [
+    "GitHub의 차단 기능은 개별 계정과 조직 범위 에 묶여 있어, 오픈소스 메인테이너가 스팸 대응 결정을 공유하고 여러 프로젝트에 적용하기 어려움",
+    "최근의 LLM을 매개로 한 기여 스팸 은 결과물 자체가 반드시 나쁘지는 않지만, 메인테이너가 직접 처리할 수 있는 작업에 불필요한 중개와 검토 부담을 더함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38563": {
+   "id": "https://news.hada.io/topic?id=38563",
+   "title": "Cohere, 한국어 지원 음성 인식 모델 Transcribe 2와 Nano 가중치 공개",
+   "link": "https://news.hada.io/topic?id=38563",
+   "published": "2026-12-08T07:44:19+09:00",
+   "summary": [
+    "Cohere가 Transcribe 2와 Transcribe 2 Nano 를 Apache 2.0으로 공개함. 한국어를 포함한 14개 언어를 지원하며, 기기 내 실행과 자체 클라우드 배포가 가능함",
+    "Transcribe 2 는 공개 당시 Hugging Face Open ASR Leaderboard의 영어와 다국어 평가에서 가중치 공개 모델 중 1위를 기록함. 영어 7개 데이터셋 평균 단어 오류율은 4.39% 로, 기존 Transcribe보다 1.87%포인트 낮음"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/": {
+   "id": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
+   "title": "AARP, AI 관련 보안 우려로 일부 온라인 시스템 가동 중단",
+   "link": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
+   "published": "2026-12-08T10:25:53+09:00",
+   "summary": [
+    "AARP는 급변하는 인공지능 환경에 대응해 보안 장치를 강화하기 위해 일부 온라인 시스템을 예방 차원에서 중단했다고 밝혔습니다. 처음에는 기술적 문제라고 안내했으나 이후 의도적인 조치였다고 정정했습니다.",
+    "회원 계정 접근, AARP Rewards, 온라인 멤버십 갱신, 일부 행사 등록 기능이 영향을 받았습니다. 회사는 멤버십은 유지되고 적립 포인트도 사라지지 않는다고 설명했지만 복구 일정은 제시하지 않았습니다.",
+    "보안 우려의 구체적 내용이나 사이버 공격 여부는 공개되지 않았고, 회원 데이터 유출 여부도 확인되지 않았습니다. AARP는 복구 과정에서 AARP를 사칭하는 사기에 주의하고 계정 복구 명목으로 개인정보나 금전을 요구하면 응하지 말라고 당부했습니다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210059": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210059",
+   "title": "파르나스호텔 또 해킹당했다…9월 멤버십 이어 12월 식음 예약정보 유출",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210059",
+   "published": "2026-12-08T09:32:19+09:00",
+   "summary": [
+    "파르나스호텔앤리조트가 두 달여 만에 다시 해킹 피해를 입었습니다. 9월에는 통합 멤버십 ‘파르나스 리워즈’ 회원 정보가 유출됐고, 12월에는 식음 예약 시스템에 저장된 고객 정보가 유출됐습니다.",
+    "12월 4일 외부의 비인가 접근으로 식음 예약 정보가 조회된 정황이 확인돼 접근 경로를 차단했습니다. 유출 항목은 이름, 전화번호, 이메일, 성별, 식음료 업장 예약 정보, 인룸 다이닝 이용 정보 등이며, 전체 피해 인원과 최초 침입 시점은 공개되지 않았습니다.",
+    "9월 사고는 약 36만 명 회원 중 8개 항목이 유출된 사건이었고, 두 사고 사이 약 70일 만에 재발했습니다. 실제 예약 내용을 근거로 한 맞춤형 피싱과 카드정보 탈취가 우려되므로, 회사는 피해 규모와 재발 방지 대책을 구체적으로 공개할 필요가 있습니다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://d2.naver.com/helloworld/3643442": {
+   "id": "https://d2.naver.com/helloworld/3643442",
+   "title": "에이전트, 개념부터 같이 정리해봐요 — 워크플로와 하네스, 도구",
+   "link": "https://d2.naver.com/helloworld/3643442",
+   "published": "2026-12-08T10:21:27+09:00",
+   "summary": [
+    "배경: 2025년부터 ‘에이전트’, 2026년부터 ‘하네스’라는 용어가 쓰이지만 사람마다 떠올리는 개념이 달라 논의가 어긋나는 일이 잦습니다. 이 글은 용어를 공통 기준으로 정리하려는 시도입니다.",
+    "핵심: 워크플로와 에이전트를 가르는 기준은 다음 실행 순서를 코드가 정하는지 모델이 정하는지입니다. 워크플로는 고정된 코드 경로로 LLM을 호출하고, 에이전트는 모델이 도구를 골라 루프를 반복하며 목표에 도달합니다.",
+    "예시: 환불 문의를 두 방식으로 처리하면, 워크플로는 카테고리 오선택 시 잘못된 정책으로 답하고, 에이전트는 구매 내역 조회와 되묻기를 거쳐 상황에 맞게 대응합니다. 다만 에이전트는 비용과 턴 수를 미리 예측하기 어렵고 디버깅도 까다롭습니다."
+   ],
+   "source": "네이버D2",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
   }
  },
  "last_sent": "2026-12-08"
