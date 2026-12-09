@@ -1,34 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=38443": {
-   "id": "https://news.hada.io/topic?id=38443",
-   "title": "OpenBridge, 산업용 UI를 위한 현대적 표준",
-   "link": "https://news.hada.io/topic?id=38443",
-   "published": "2026-12-06T11:31:28+09:00",
-   "summary": [
-    "OpenBridge 는 해양 및 산업 현장에서 안전하고 효율적이며 확장 가능한 인터페이스를 구축하기 위한 오픈소스 디자인 시스템이자 가이드라인임",
-    "디자이너용 디자인 툴킷 과 개발자용 코드 라이브러리, 산업용 HMI에 최적화한 아이콘을 함께 제공함"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 1,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210001": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210001",
-   "title": "지엘아이넷, 공유기 해킹 조사 중 고객 장비에 원격 접속…시간대와 목적지 공개",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210001",
-   "published": "2026-12-06T11:03:52+09:00",
-   "summary": [
-    "네트워크 장비 제조사 지엘아이넷(GL.iNet)은 원격 관리 서비스 굿클라우드(GoodCloud)의 침해 사고를 조사하는 과정에서 고객 공유기에 원격 명령을 내릴 수 있는 연결을 직접 사용했다고 밝혔다. 공격자는 굿클라우드의 결함을 악용해 연결된 일부 공유기와 원격 KVM 장비에 무단 명령을 보냈고, 일부 장비에서는 악성코드도 발견됐다.",
-    "회사는 11월 20일 이상 활동을 탐지했고, 11월 23일 공유기 18개 모델에 보안 펌웨어를 배포해 공격 경로를 차단했다. 제조사가 조사 활동이라고 밝힌 연결은 11월 20일 19시 13분부터 21일 12시 57분까지(UTC) 공지된 목적지로 향한 것이다.",
-    "국내 운영사는 장비 로그의 시간과 목적지를 제조사 공지와 대조해 공격자의 활동과 제조사의 접속을 구분해야 한다. 굿클라우드 연결 이력이 있는 장비는 모델별 보안 펌웨어를 적용하고 복구 절차를 확인해야 하며, 확인되지 않은 외부 연결은 침해 여부를 따로 점검해야 한다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=38447": {
    "id": "https://news.hada.io/topic?id=38447",
    "title": "미 의회, 다음 주 국방 법안 표결로 암호화 메시징을 위험에 빠뜨릴 수 있음",
@@ -42,20 +13,6 @@
    "cat": "security",
    "score": 4,
    "sent": true
-  },
-  "https://news.hada.io/topic?id=38444": {
-   "id": "https://news.hada.io/topic?id=38444",
-   "title": "Owls in Towels - 수건에 감싼 올빼미 사진 모음",
-   "link": "https://news.hada.io/topic?id=38444",
-   "published": "2026-12-06T12:30:53+09:00",
-   "summary": [
-    "Owls in Towels 는 야생동물 재활 과정에서 천에 감싼 올빼미 사진을 모아 보여주는 사이트임",
-    "야생동물 재활 담당자들은 올빼미의 체중 측정, 치료, 먹이 주기 를 위해 몸을 천으로 감싸곤 함"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210007": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210007",
@@ -181,32 +138,6 @@
    "cat": "ai",
    "score": 5,
    "sent": true
-  },
-  "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond": {
-   "id": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
-   "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
-   "link": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
-   "published": "2026-12-06T11:14:12+09:00",
-   "summary": [
-    "Article URL: https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond Comments URL: https://news.ycombinator.com/item?id=50780204 Points: 115 # Comments: 39"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://viva.pressbooks.pub/openmusictheory/": {
-   "id": "https://viva.pressbooks.pub/openmusictheory/",
-   "title": "Open Music Theory",
-   "link": "https://viva.pressbooks.pub/openmusictheory/",
-   "published": "2026-12-06T11:03:12+09:00",
-   "summary": [
-    "Article URL: https://viva.pressbooks.pub/openmusictheory/ Comments URL: https://news.ycombinator.com/item?id=50780145 Points: 129 # Comments: 22"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210010": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210010",
@@ -5596,6 +5527,121 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 2,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38646": {
+   "id": "https://news.hada.io/topic?id=38646",
+   "title": "업스테이지 Solar Mini 4.5 (34B-A3B) AA 종합점수 24.45점, 150B 이하 최상위권",
+   "link": "https://news.hada.io/topic?id=38646",
+   "published": "2026-12-09T11:55:11+09:00",
+   "summary": [
+    "업스테이지의 Solar Mini 4.5(34B-A3B)는 34B 규모의 MoE 모델로, 토큰마다 3B만 활성화되어 A100 80GB 한 장에서 FP8로 구동할 수 있다고 소개됐다. Artificial Analysis Intelligence Index v5.0.2에서 종합 24.45점을 기록했다.",
+    "같은 체급인 중국 모델 Qwen4-35B-A3B(24.7점)와는 0.25점 차이다. Qwen3.8-27B와 Inkling 2 Mini(20.1점)보다 높고, 120B 규모의 Nemotron 3.5 Super(13.6점)보다도 높은 점수다.",
+    "구조적으로는 linear attention 3층과 softmax attention 1층을 묶은 자체 하이브리드 어텐션을 사용한다. 이름은 Solar Delta Attention이며, gate를 group 단위로 공유해 계산 전체를 GEMM으로 처리하는 방식이다.",
+    "150B 이하 모델 중 상위권 성능을 소형 GPU 한 장 환경에서 낼 수 있다는 점이 강조된다. 다만 본문이 중간에 끊겨 KDA 공개 범위 등 나머지 세부 내용은 확인되지 않는다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38645": {
+   "id": "https://news.hada.io/topic?id=38645",
+   "title": "OpenAI, AI로 Exchange·SharePoint 공통 취약점의 영향 범위를 분석하고 공동 대응한 사례 공개",
+   "link": "https://news.hada.io/topic?id=38645",
+   "published": "2026-12-09T11:02:47+09:00",
+   "summary": [
+    "Searchlight Cyber 연구원 Adam Kues가 Codex와 OpenAI의 Daybreak 모델을 써서, Microsoft Exchange Server와 SharePoint Server가 함께 쓰는 Windows용 .NET 소프트웨어에서 여러 논리 결함이 이어진 취약점 체인을 발견함",
+    "같은 코드를 공유해도 제품마다 쓰는 방식이 달라, 한 제품이 취약하다는 확인만으로는 다른 제품의 위험을 거의 알 수 없었음 여러 버전 설치·설정, 버전별 동작 비교, 영향받는 버전과 설정 확인 같은 조사 작업을 AI가 맡을 수 있는 영역으로 제시"
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38642": {
+   "id": "https://news.hada.io/topic?id=38642",
+   "title": "암호학계의 절박한 호소: 암호 연구에서 LLM 사용을 제한하는 것은 해롭다",
+   "link": "https://news.hada.io/topic?id=38642",
+   "published": "2026-12-09T10:34:30+09:00",
+   "summary": [
+    "AI를 활용한 암호 분석 성과 이후 정부와 AI 기업이 암호 연구용 LLM 접근 제한 을 확대하고 있음. 안전 우려는 정당하지만, 광범위한 제한은 독립적인 공개 암호 연구를 위축시킬 수 있음",
+    "암호 설계와 암호 분석은 분리할 수 없음 . 안전성 증명에도 공격 구성이 필요하므로, 암호 해독을 막는 보호 장치가 정상적인 수학 연구와 안전한 프로토콜 설계까지 차단할 수 있음"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38641": {
+   "id": "https://news.hada.io/topic?id=38641",
+   "title": "KpqC 구현, \"어느 판\"인지부터 확인해야 합니다",
+   "link": "https://news.hada.io/topic?id=38641",
+   "published": "2026-12-09T10:10:06+09:00",
+   "summary": [
+    "SMAUG-T 1"
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 2,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38640": {
+   "id": "https://news.hada.io/topic?id=38640",
+   "title": "Node.js 2026년 12월 9일 이후 보안업데이트 예정",
+   "link": "https://news.hada.io/topic?id=38640",
+   "published": "2026-12-09T10:08:20+09:00",
+   "summary": [
+    "Node.js 보안 릴리스가 2026년 12월 9일 수요일 또는 그 직후에 출시될 예정이라고 공지됐다. 이번 업데이트에서 가장 심각한 취약점의 등급은 HIGH로 알려졌다.",
+    "현재까지 공개된 정보는 출시 일정과 최고 심각도 등급에 한정되며, 포함된 취약점의 구체적인 내용과 영향 범위는 아직 발표되지 않았다. 운영 중인 Node.js 환경을 가진 조직은 릴리스 공지를 확인하고 배포 일정에 맞춰 패치를 준비할 필요가 있다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38639": {
+   "id": "https://news.hada.io/topic?id=38639",
+   "title": "AGI 이후 데이터 분석은 어떻게 될까?",
+   "link": "https://news.hada.io/topic?id=38639",
+   "published": "2026-12-09T10:00:04+09:00",
+   "summary": [
+    "AI가 대부분의 지식 업무를 사람보다 잘하게 된다고 가정하면, 데이터 분석에서 AI가 맡는 일은 분석 실행 → 실험과 의사결정 → 탐구할 질문 선택 으로 넓어질 수 있음",
+    "에이전트가 쿼리와 대시보드를 만들면, 사람은 팀마다 다른 지표 정의와 집계 기준을 맞추고 분석을 검증 하는 데 집중함. 가입자 수가 줄었을 때 실제 감소인지, 집계 방식이 바뀐 탓인지 구분할 수 있어야 함"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210086": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210086",
+   "title": "[단독] 해외송금업체 머니박스레밋 해킹…회사 운영자금 무단 이체에 고객 개인정보까지 유출",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210086",
+   "published": "2026-12-09T12:29:53+09:00",
+   "summary": [
+    "소액해외송금업체 머니박스레밋이 2026년 12월 2일 외부 해킹 공격을 인지했고, 조사 과정에서 회사 운영자금이 무단 이체되고 고객 개인정보가 외부로 유출된 사실이 확인됐다. 회사는 금융감독원 등에 보고하고 피해 자금 회수를 추진 중이다.",
+    "유출 항목은 고객 성명과 이용 은행명 2개로 확인됐으며, 계좌번호·비밀번호·휴대전화번호·신분증 정보는 현재까지 확인되지 않았다. 12월 4일 입장문에서는 개인정보 유출 정황이 없다고 했으나, 12월 6일 사과문에서는 12월 3일 이미 유출을 확인했다고 정정해 인지 시점과 최초 입장문 작성 경위에 대한 추가 설명이 필요하다.",
+    "회사는 KISA와 개인정보보호위원회에 신고를 마쳤으며, 공격 경로와 수법, 전체 피해 금액, 피해 고객 수는 공개되지 않았다. 같은 시기 해킹을 당한 이나인페이(258명 개인정보 유출)와 함께 해외송금업계 전반의 자금 이체 권한 분리와 이상거래 탐지 체계 점검이 요구되는 상황이다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210085": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210085",
+   "title": "국내 병·의원 등 136곳 해킹 침입 확인…‘나이트스파이어’ 랜섬웨어 공격 확산, 일부 병원 휴진까지",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210085",
+   "published": "2026-12-09T11:11:43+09:00",
+   "summary": [
+    "나이트스파이어(NightSpire) 랜섬웨어 공격이 국내 중소형 병·의원을 겨냥해 확산되고 있으며, 경찰청은 136곳에 공격자의 침입 및 추가 공격 준비가 확인됐다고 밝혔다. 일부 의료기관은 환자 의료정보를 확인할 수 없어 휴진까지 했다.",
+    "공격자는 EMR·PACS·OCS 등을 구축·유지보수하는 IT 업체를 먼저 침해해 원격 접속정보를 탈취한 뒤 고객사 병·의원으로 침투했다. 초기 침투에는 FortiOS 인증 우회 취약점 CVE-2024-55591과 외부 노출 DB 취약점이 악용됐으며, Mimikatz, AnyDesk, PsExec, RDP, WinSCP, MEGACmd 등 정상 관리·전송 도구도 악용됐다.",
+    "요구 금액은 피해기관 연 매출의 10%를 비트코인으로 요구하는 이중 갈취 방식이었다. 경찰은 자체 복구 프로그램으로 피해 5곳의 암호화 파일 627만여 개를 복구했고, IP 7개·이메일 4개·파일 17종의 침해지표를 공개했다. 의료기관은 망분리, 외부 유지보수 접속 통제, 오프라인 백업을 점검해야 한다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 5,
    "sent": false
   }
  },
