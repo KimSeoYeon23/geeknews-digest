@@ -1,65 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=38459": {
-   "id": "https://news.hada.io/topic?id=38459",
-   "title": "Show GN: HTML Review Bridge – AI 코딩 에이전트에게 브라우저 화면 피드백을 바로 넘기는 로컬 메뉴바 앱",
-   "link": "https://news.hada.io/topic?id=38459",
-   "published": "2026-12-06T19:44:17+09:00",
-   "summary": [
-    "AI 코딩 에이전트로 HTML 프로토타입, 대시보드, 리포트를 만들 때 원치 않는 문장이나 UI를 발견하면, 브라우저에서 미세한 레이아웃 깨짐마다 스크린샷을 붙이고 설명을 적어야 하는 번거로움이 있다. 이 반복 작업을 줄이기 위해 HTML Review Bridge가 만들어졌다.",
-    "HTML Review Bridge는 macOS와 Windows에서 동작하는 오픈소스 메뉴바 유틸리티다. 브라우저를 바꾸지 않고 화면 위에 캡처 오버레이를 띄우는 2-Tier 하이브리드 캡처 방식을 기본 모드로 채택했다.",
-    "이를 통해 화면에서 발견한 피드백을 AI 코딩 에이전트에게 바로 전달할 수 있어, 프로토타입 수정 과정의 왕복 작업을 줄이는 데 실무적 의미가 있다. 원문 요약이 중간에 잘려 있어 세부 동작 방식은 확인된 범위 안에서만 정리했다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38458": {
-   "id": "https://news.hada.io/topic?id=38458",
-   "title": "Claude에게 100달러짜리 드론과 몇 가지 지시를 줘봤다",
-   "link": "https://news.hada.io/topic?id=38458",
-   "published": "2026-12-06T19:33:06+09:00",
-   "summary": [
-    "Claude를 Ryze Tello 드론과 연결해, 참조 이미지로 주어진 벽의 그림을 찾아 카메라 화면 중앙에 맞추는 기초적인 개념 증명(PoC)을 진행했다. 100달러대 소형 드론에 AI 판단을 얹을 수 있는지 확인하는 것이 목적이었다.",
-    "Claude는 드론에 직접 명령을 보내지 않고 도구(tool)를 호출한다. 하네스(harness)가 깊이 추정과 충돌 방지 검사를 거쳐 이동 허용 여부를 판단하는 구조라, 모델의 판단이 물리적 안전 검사를 우회하지 못한다.",
-    "영상 기준 판단까지 6초 남짓 걸렸고, 실제 이동까지 합치면 한 단계에 약 9초가 필요했다. 그중 Claude의 판단 시간 5.6초가 가장 큰 비중을 차지했으며, 드론은 실시간 제어와 크기·무게·전력 제약이 있어 실제 배포에는 지연 시간 개선이 필요하다는 시사점을 준다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38457": {
-   "id": "https://news.hada.io/topic?id=38457",
-   "title": "Show GN: foldmux - 접으면 pane 하나, 펼치면 tmux 분할 그대로 보이는 폴더블용 tmux 클라이언트",
-   "link": "https://news.hada.io/topic?id=38457",
-   "published": "2026-12-06T19:21:45+09:00",
-   "summary": [
-    "접으면: 보고 있는 pane을 tmux에서 확대해 커버 화면 너비를 다 씁니다. 스와이프로 다음 창.",
-    "펼치면: tmux 배치 그대로 모든 pane이 실시간으로 보이고, 경계를 끌어 크기를 바꿉니다."
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38460": {
-   "id": "https://news.hada.io/topic?id=38460",
-   "title": "OpenSSH, ML-DSA 87 / ECDSA p384 복합 서명 지원 추가",
-   "link": "https://news.hada.io/topic?id=38460",
-   "published": "2026-12-06T20:32:12+09:00",
-   "summary": [
-    "OpenSSH에 ML-DSA 87과 ECDSA P-384를 결합한 복합 서명 기능이 추가됐지만 아직 기본값으로는 켜지지 않아 명시적으로 활성화해야 사용할 수 있다. 양자내성 암호(PQC) 전환에 대비하면서 기존 고전 서명 방식과 함께 쓸 수 있도록 한 시도다.",
-    "draft-ietf-sshm-composite-sigs-01 초안을 기반으로 서명 유형 ssh-mldsa87-p384와 인증서 유형 ssh-mldsa87-p384-cert를 지원하며, ssh-keygen과 ssh-keyscan에 새 키 유형이 추가됐다. 에이전트 키 등록과 클라이언트·서버의 호스트 키 처리에도 연결됐다.",
-    "새 키 구현 등록과 호스트 키 일괄 생성은 USE_MLDSA와 WITH_OPENSSL 빌드 조건이 켜진 경우에만 포함된다. 기존 ML-DSA 44/Ed25519 구현의 복합 서명 메시지 구성 함수를 공용화해 입력 처리 로직도 함께 정리했다.",
-    "초안 단계 규격이라 스펙 변경 가능성이 있으므로 운영 환경 적용 전에는 테스트 환경에서 상호운용성과 인증서 호환성을 먼저 검증하는 것이 바람직하다."
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=38464": {
    "id": "https://news.hada.io/topic?id=38464",
    "title": "Nix를 위해 설계한 소프트웨어",
@@ -6054,6 +5994,151 @@
    "source": "네이버D2",
    "cat": null,
    "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38666": {
+   "id": "https://news.hada.io/topic?id=38666",
+   "title": "암호 해독 관련 이용 정책과 사이버 안전장치 업데이트",
+   "link": "https://news.hada.io/topic?id=38666",
+   "published": "2026-12-09T18:37:06+09:00",
+   "summary": [
+    "Anthropic은 실제 시스템에서 널리 쓰이는 암호를 깨는 기술이 발전하는 것을 막기 위해 Claude 이용 정책과 사이버 안전장치를 강화했습니다. 변경된 정책은 Claude를 이용해 새롭거나 개선된 암호 해독 방법을 개발하는 행위와, 암호의 안전성이 기대는 수학 문제를 푸는 행위를 금지합니다.",
+    "확대된 안전장치는 Claude Opus 5.5, Fable 5.2, Mythos 5.2에 적용 중이며, 예상 영향은 Opus 세션의 0.006% 미만입니다. 악용 가능성이 있는 소수 요청을 겨냥한 조치로 설명됩니다.",
+    "앱에 암호화를 추가하거나 암호 구현의 버그를 찾아 고치는 작업은 제한 대상이 아니라고 명시되어 있습니다. 반면 새로운 암호 설계와 관련 수학 연구는 정책 적용 범위에 해당할 수 있어 개발자와 연구자는 이용 조건을 확인할 필요가 있습니다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38665": {
+   "id": "https://news.hada.io/topic?id=38665",
+   "title": "Cloudflare CLI (cf) 1.0 정식 출시",
+   "link": "https://news.hada.io/topic?id=38665",
+   "published": "2026-12-09T18:34:06+09:00",
+   "summary": [
+    "Cloudflare CLI( cf ) 1.0 이 정식 출시됐으며, 신규 및 기존 Cloudflare 프로젝트 모두에 권장되는 기본 CLI가 됨",
+    "Cloudflare API 스키마에서 생성한 2,900개 이상의 명령 을 제공하며, JSON 출력과 표준 오류 분리, 요청 미리보기로 대화형 작업과 셸 파이프라인, 코딩 에이전트를 함께 지원함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html": {
+   "id": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
+   "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
+   "link": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
+   "published": "2026-12-09T20:30:00+09:00",
+   "summary": [
+    "For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough for a once-a-year snapshot to stay roughly accurate. That is no longer true. As the gap between discovery and exploitation narrows to three days or less, that mismatch shows why security teams need greater validation capabilities and continual"
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 2,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html": {
+   "id": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+   "title": "심각한 ASP.NET NemesIIS 취약점, 공개 몇 시간 만에 익스플로잇 시도 포착",
+   "link": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+   "published": "2026-12-09T20:26:24+09:00",
+   "summary": [
+    "클래식 ASP.NET에 영향을 주는 심각한 취약점이 패치된 지 24시간도 되지 않아 실제 공격 시도가 확인되었습니다. 취약점은 CVE-2026-142748(CVSS 9.8)으로, ASP.NET이 활성화된 Microsoft IIS 서버에서 인증 없이 원격 코드 실행이 가능한 결함입니다.",
+    "Searchlight Cyber가 OpenAI의 Daybreak AI 모델로 발견해 NemesIIS라는 코드명을 붙였고, Microsoft는 2026년 12월 Patch Tuesday에서 수정했습니다. .NET 5 이상과 .NET Core는 영향을 받지 않으며, 런타임 컴파일을 허용하는 .NET Framework 기반 ASP.NET 앱이 대상입니다.",
+    "Previdian 센서에서는 16개 고유 IP 주소에서 126건의 익스플로잇 시도가 확인되었고, HTTP 응답의 식별 문자열로 원격 코드 실행 여부를 검증하는 형태였습니다. 아직 성공은 확인되지 않았지만 취약점이 프레임워크 자체에 있어 악성코드 배포 증거를 기다리지 말고 즉시 패치를 우선해야 합니다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html": {
+   "id": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
+   "title": "WordPress 플러그인 알림 피드 오염으로 숨겨진 관리자 계정 심기",
+   "link": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
+   "published": "2026-12-09T20:07:42+09:00",
+   "summary": [
+    "ExtendThemes 생태계의 WordPress 플러그인 8종이 대시보드 프로모션 알림을 가져오는 원격 알림 피드를 오염시켜 공급망 공격이 벌어졌습니다. 공격자는 WordPress.org의 플러그인 소스 코드는 건드리지 않고 벤더 운영 알림 피드에 악성 알림을 주입했습니다.",
+    "악성 알림이 표시되면 로그인한 관리자의 브라우저에서 임의 JavaScript가 실행되어 가짜 플러그인 설치, 보이는 관리자 계정과 숨겨진 두 번째 관리자 계정 생성, 자격 증명의 C2 서버 전송이 이루어집니다. 최초 침해는 2026년 12월 6일에 보고되었고, Kubio 2.9.5 이하 등이 영향을 받습니다.",
+    "모든 플러그인은 알림 메시지 필드의 출력 이스케이프 누락으로 인한 XSS 취약점을 갖고 있으며, 레거시 4종은 HTTP로 피드를 가져와 중간자 변조 위험도 있습니다. 관리자는 Kubio 2.9.5.1 이상(최신 2.9.6)으로 업데이트하고 비정상 관리자 계정과 세션 탈취 흔적을 점검해야 합니다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/": {
+   "id": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
+   "title": "Emperador 랜섬웨어, 새 도구 SystemKiller로 보안 제품 무력화",
+   "link": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
+   "published": "2026-12-09T20:00:00+09:00",
+   "summary": [
+    "비교적 새로운 랜섬웨어 조직 Emperador는 Microsoft 서명을 받은 맞춤형 도구 SystemKiller로 30여 개 벤더의 보안 제품을 암호화 전에 무력화하고 있습니다. 한 금융 서비스 기업을 침해한 뒤 같은 그룹의 제조사로 측면 이동해 두 조직에 Rust 기반 암호화기를 배포했습니다.",
+    "SystemKiller는 오픈소스 DefenderKiller를 확장한 BYOVD 도구로, 서명된 KSLDriver.sys 커널 드라이버로 커널 권한을 얻습니다. 1,210개 프로세스 이름 중 138개를 식별했고, Microsoft, CrowdStrike, SentinelOne, ESET, Kaspersky 등의 프로세스를 5초마다 반복 종료하며 재시작을 막습니다.",
+    "암호화기는 ChaCha20과 하드코딩된 32바이트 키를 사용하며 Windows와 Linux용이 있고, 백업과 섀도 복사본, Safe Mode를 비활성화합니다. 8월부터 활동해 데이터 유출 사이트에 63개 피해자를 올렸고, CIS 국가 12곳을 제외해 러시아 연관 가능성이 제기됩니다. 방어팀은 취약 드라이버 차단과 공개된 IoC 점검을 우선해야 합니다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/": {
+   "id": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
+   "title": "Ivanti, ITSM 최고 심각도 원격 코드 실행 취약점 경고",
+   "link": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
+   "published": "2026-12-09T19:50:25+09:00",
+   "summary": [
+    "Ivanti가 IT 서비스 관리(ITSM) 플랫폼의 최고 심각도 취약점을 패치했습니다. CVE-2026-126124는 신뢰되지 않은 데이터의 역직렬화 결함으로, 인증되지 않은 공격자가 낮은 복잡도로 악용해 원격 코드 실행을 할 수 있습니다.",
+    "같은 권고에서 CVE-2026-126125, 126126, 126127 등 고위험 SQL 인젝션 3건도 수정되었습니다. 낮은 권한의 원격 공격자가 임의 SQL 구문을 실행할 수 있으며, 패치 전 실제 악용 증거는 확인되지 않았습니다.",
+    "클라우드 ITSM은 11월 8일 이미 업데이트되어 추가 조치가 필요 없고, 온프레미스 고객은 버전별 Nov 2026 보안 패치를 적용해야 합니다. Ivanti 제품은 과거 Connect Secure 제로데이가 연쇄 공격에 쓰인 전례가 있고 CISA는 38개 취약점을 악용 확인 목록에 올렸으므로 조기 패치가 중요합니다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/": {
+   "id": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
+   "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
+   "link": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
+   "published": "2026-12-09T14:08:06+09:00",
+   "summary": [
+    "Article URL: https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/ Comments URL: https://news.ycombinator.com/item?id=50818663 Points: 170 # Comments: 79"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210115": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210115",
+   "title": "랜섬웨어 조직 ‘건라’, 현대코퍼레이션 자회사 루치노바 해킹 주장…1TB 탈취 위협",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210115",
+   "published": "2026-12-09T19:30:35+09:00",
+   "summary": [
+    "랜섬웨어 조직 건라(Gunra)가 현대코퍼레이션의 자동차 부품 자회사 루치노바(Lucinova)를 해킹해 1TB 규모 데이터를 탈취했다고 주장했습니다. 12월 9일 건라의 다크웹 피해 기업 목록에 신규 등재되었으며, 약 3일 카운트다운이 표시되어 있습니다.",
+    "루치노바는 2006년 설립된 자동차 조명 부품 기업으로, 2025년 현대코퍼레이션이 인수했고 올해 초 사명을 시그마다에서 바꿨습니다. 차량용 엠비언트 라이트와 도어스커프, 가니시 램프 등을 현대차와 기아에 공급하고 있습니다.",
+    "다만 실제 시스템 침해와 데이터 유출 여부는 확인되지 않았고, 구체적인 탈취 내역과 금전 요구액도 공개되지 않았습니다. 공급망에 속한 기업인 만큼 설계와 연구개발 자료, 고객사 정보 반출 여부를 해당 기업과 관계기관이 조사해야 하며, 건라는 2025년 4월부터 활동이 확인된 조직입니다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://tech.kakao.com/posts/852": {
+   "id": "https://tech.kakao.com/posts/852",
+   "title": "if(kakao)26 기술 발표를 숏츠 자동화로 만들며 배운 AI 편집과 검토의 경계",
+   "link": "https://tech.kakao.com/posts/852",
+   "published": "2026-12-09T00:00:00+09:00",
+   "summary": [
+    "if(kakao)26 기술 세션을 숏츠 영상으로 옮기는 과정에서 구간 선택과 화면 생성 기능에 검토와 수정, 원본 추적, 업로드 확인 절차를 추가했다고 소개합니다. 자동화만으로는 발표의 맥락이 훼손될 수 있다는 문제의식이 설계 변경의 출발점입니다.",
+    "기술 발표의 짧은 부분에도 성능 개선 방법, 시스템 변경 이유, 운영 중 제약 같은 앞뒤 조건이 붙어 있어 단독으로 잘라내면 오해를 낳기 쉽습니다. 본문이 일부만 확인되어 구체적인 구현 방식과 결과 수치는 알 수 없습니다.",
+    "AI 편집 도구를 쓸 때는 자동 생성 결과를 사람이 검토하고 원본과 대조할 수 있는 장치가 필요하다는 점이 실무적 시사점입니다."
+   ],
+   "source": "카카오",
+   "cat": "ai",
+   "score": 3,
    "sent": false
   }
  },
