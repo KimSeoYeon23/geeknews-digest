@@ -1,19 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=38435": {
-   "id": "https://news.hada.io/topic?id=38435",
-   "title": "ESLint를 Rust로 다시 작성하지 않는 이유는?",
-   "link": "https://news.hada.io/topic?id=38435",
-   "published": "2026-12-06T07:32:32+09:00",
-   "summary": [
-    "ESLint 유지관리자는 전면 재작성보다 JavaScript 최적화 에 무게를 둠. 전원 자원봉사자인 팀이 기존 유지보수와 대규모 재작성을 병행할 여력이 없고, 언어 전환은 기여자 기반에도 부담을 줌",
-    "JavaScript 기반 확장 생태계 와 자체 코드에 ESLint를 적용하는 검증 과정도 중요한 제약임. Rust로 전환하면서 기존 규칙, 파서, 플러그인, 프로세서를 계속 지원하려면 상당한 추가 작업이 필요함"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=38440": {
    "id": "https://news.hada.io/topic?id=38440",
    "title": "왜 모든 것이 Rust로 옮겨가고 있을까?",
@@ -54,20 +40,6 @@
    "source": "GeekNews",
    "cat": "security",
    "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38436": {
-   "id": "https://news.hada.io/topic?id=38436",
-   "title": "Anthropic은 자신의 이상에 부응하지 못하고 있다",
-   "link": "https://news.hada.io/topic?id=38436",
-   "published": "2026-12-06T08:33:45+09:00",
-   "summary": [
-    "Anthropic은 초지능이 인류를 멸망시킬 위험을 인정하면서도, 위험을 대중에게 솔직하게 알리고 개발 경쟁 자체를 멈추려는 노력 은 충분히 하지 않는다는 비판을 받음",
-    "경쟁사보다 안전하게 개발할 수 있다는 이유로 초지능 개발을 정당화하려면, 위험한 경쟁 구도를 바꾸는 데에도 모든 역량을 쏟아야 함 이런 상황에서 개발을 계속하는 것이 도덕적으로 옳은지는 확신하기 어렵지만, 개발 책임을 자임할수록 상황을 바꿀 책임도 더 커짐"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 2,
    "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210000": {
@@ -274,22 +246,6 @@
    "cat": null,
    "score": 0,
    "sent": false
-  },
-  "https://oleksgorpynich.com/blog/claude-drone": {
-   "id": "https://oleksgorpynich.com/blog/claude-drone",
-   "title": "Claude에게 100달러짜리 드론과 지시를 주었다",
-   "link": "https://oleksgorpynich.com/blog/claude-drone",
-   "published": "2026-12-06T08:13:03+09:00",
-   "summary": [
-    "저자는 AI 논의가 공포 중심으로 흐르는 경향을 지적하며, 자율 드론이 재난 수색구조, 배송, 관개 등에서 활용될 수 있다는 점을 실험의 출발점으로 삼았다. 위험 작업을 사람 대신 맡길 수 있는 '공중 지능(Aerial Intelligence)'의 필요성을 제시한다.",
-    "실험 장비는 약 100달러의 Ryze Tello 드론으로, 전방 카메라와 하향 높이 센서만 있고 장애물 감지 센서는 없다. 명령은 UDP 8889번 포트로 문자열(takeoff, forward 50 등)을 보내며, 텔레메트리는 8890번 포트로 초당 10회, 영상은 11111번 포트로 960×720 H.264, 30fps로 수신한다.",
-    "Claude는 30fps 영상을 모두 처리하지 않고 가장 최근 프레임을 기준으로 판단하며, 상태 질의 왕복은 약 51ms가 걸린다. 이동 명령은 멱등성이 없어 재시도하지 않도록 설계했다. 제어 코드는 Python 모듈, 영상 수신은 FFmpeg 기반 C 프로그램으로 구성했다.",
-    "저자는 드론에서는 밀리초 단위의 실시간 제어와 무게·전력 제약 때문에 모델을 엣지에서 일부라도 돌려야 해 범용 로봇 모델을 그대로 적용하기 어렵다고 본다. 이 프로젝트는 개념 검증 수준이지만, 드론 특화 지능의 실무적 과제를 구체적으로 보여준다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210007": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210007",
@@ -3809,7 +3765,7 @@
    "source": "GeekNews",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38581": {
    "id": "https://news.hada.io/topic?id=38581",
@@ -3823,7 +3779,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 2,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38580": {
    "id": "https://news.hada.io/topic?id=38580",
@@ -3837,7 +3793,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 2,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38575": {
    "id": "https://news.hada.io/topic?id=38575",
@@ -3922,7 +3878,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38567": {
    "id": "https://news.hada.io/topic?id=38567",
@@ -3937,7 +3893,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38566": {
    "id": "https://news.hada.io/topic?id=38566",
@@ -3951,7 +3907,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 2,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38565": {
    "id": "https://news.hada.io/topic?id=38565",
@@ -3966,7 +3922,7 @@
    "source": "GeekNews",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38564": {
    "id": "https://news.hada.io/topic?id=38564",
@@ -3994,7 +3950,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/": {
    "id": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
@@ -4009,7 +3965,7 @@
    "source": "Bleeping",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210059": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210059",
@@ -4024,7 +3980,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://d2.naver.com/helloworld/3643442": {
    "id": "https://d2.naver.com/helloworld/3643442",
@@ -4039,7 +3995,7 @@
    "source": "네이버D2",
    "cat": "ai",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38583": {
    "id": "https://news.hada.io/topic?id=38583",
@@ -4053,7 +4009,7 @@
    "source": "GeekNews",
    "cat": "security",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://defyallchallenges.com/": {
    "id": "https://defyallchallenges.com/",
@@ -4081,7 +4037,7 @@
    "source": "HN",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210060": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210060",
@@ -4109,7 +4065,7 @@
    "source": "KISA",
    "cat": "security",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73304": {
    "id": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73304",
@@ -4124,7 +4080,7 @@
    "source": "KISA",
    "cat": "security",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38585": {
    "id": "https://news.hada.io/topic?id=38585",
@@ -4138,7 +4094,7 @@
    "source": "GeekNews",
    "cat": "security",
    "score": 2,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38584": {
    "id": "https://news.hada.io/topic?id=38584",
@@ -4181,7 +4137,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210062": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210062",
@@ -4194,7 +4150,7 @@
    "source": "데일리시큐",
    "cat": "ai",
    "score": 2,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210061": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210061",
@@ -4210,7 +4166,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://yozm.wishket.com/magazine/detail/4075": {
    "id": "https://yozm.wishket.com/magazine/detail/4075",
@@ -4238,7 +4194,7 @@
    "source": "요즘IT",
    "cat": "ai",
    "score": 2,
-   "sent": false
+   "sent": true
   },
   "https://mrbruh.com/zoom/": {
    "id": "https://mrbruh.com/zoom/",
@@ -4254,7 +4210,7 @@
    "source": "HN",
    "cat": "security",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210069": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210069",
@@ -4270,7 +4226,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210068": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210068",
@@ -4296,7 +4252,7 @@
    "source": "데일리시큐",
    "cat": "ai",
    "score": 2,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210066": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210066",
@@ -4309,7 +4265,7 @@
    "source": "데일리시큐",
    "cat": "ai",
    "score": 2,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210065": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210065",
@@ -4325,7 +4281,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38594": {
    "id": "https://news.hada.io/topic?id=38594",
@@ -4340,7 +4296,7 @@
    "source": "GeekNews",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38593": {
    "id": "https://news.hada.io/topic?id=38593",
@@ -4353,7 +4309,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38592": {
    "id": "https://news.hada.io/topic?id=38592",
@@ -4366,7 +4322,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 2,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38589": {
    "id": "https://news.hada.io/topic?id=38589",
@@ -4381,7 +4337,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38588": {
    "id": "https://news.hada.io/topic?id=38588",
@@ -4395,7 +4351,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38587": {
    "id": "https://news.hada.io/topic?id=38587",
@@ -4423,7 +4379,7 @@
    "source": "Bleeping",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://huggingface.co/blog/ssh-post-quantum": {
    "id": "https://huggingface.co/blog/ssh-post-quantum",
@@ -4438,7 +4394,7 @@
    "source": "HF",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210076": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210076",
@@ -4451,7 +4407,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 2,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210075": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210075",
@@ -4466,7 +4422,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210074": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210074",
@@ -4481,7 +4437,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210072": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210072",
@@ -4496,7 +4452,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210070": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210070",
@@ -4511,7 +4467,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html": {
    "id": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
@@ -4526,7 +4482,7 @@
    "source": "THN",
    "cat": "security",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html": {
    "id": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
@@ -4541,7 +4497,7 @@
    "source": "THN",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html": {
    "id": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
@@ -4556,7 +4512,7 @@
    "source": "THN",
    "cat": "security",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/": {
    "id": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
@@ -4571,7 +4527,7 @@
    "source": "Bleeping",
    "cat": "security",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/": {
    "id": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
@@ -4586,7 +4542,7 @@
    "source": "Bleeping",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://zhoujingyu.com/nedo/": {
    "id": "https://zhoujingyu.com/nedo/",
@@ -4601,7 +4557,7 @@
    "source": "HN",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://twitter.com/__alpoge__/status/2130080183470411888": {
    "id": "https://twitter.com/__alpoge__/status/2130080183470411888",
@@ -4627,7 +4583,7 @@
    "source": "데일리시큐",
    "cat": "ai",
    "score": 2,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210080": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210080",
@@ -4640,7 +4596,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 2,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210079": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210079",
@@ -4655,7 +4611,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210078": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210078",
@@ -4670,7 +4626,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210077": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210077",
@@ -4685,7 +4641,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38603": {
    "id": "https://news.hada.io/topic?id=38603",
@@ -4699,7 +4655,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 2,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38601": {
    "id": "https://news.hada.io/topic?id=38601",
@@ -4743,7 +4699,7 @@
    "source": "GeekNews",
    "cat": "security",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38597": {
    "id": "https://news.hada.io/topic?id=38597",
@@ -4771,7 +4727,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/": {
    "id": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
@@ -4787,7 +4743,7 @@
    "source": "Bleeping",
    "cat": "security",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://news.ycombinator.com/item?id=50805617": {
    "id": "https://news.ycombinator.com/item?id=50805617",
@@ -4843,7 +4799,7 @@
    "source": "THN",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html": {
    "id": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
@@ -4859,7 +4815,7 @@
    "source": "THN",
    "cat": "security",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html": {
    "id": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
@@ -4875,7 +4831,7 @@
    "source": "THN",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844": {
    "id": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
@@ -4890,7 +4846,7 @@
    "source": "HN",
    "cat": "security",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/": {
    "id": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
@@ -4905,7 +4861,7 @@
    "source": "Bleeping",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end": {
    "id": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
@@ -4946,7 +4902,7 @@
    "source": "HN",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/": {
    "id": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
@@ -4962,7 +4918,7 @@
    "source": "Bleeping",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/": {
    "id": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
@@ -4976,7 +4932,7 @@
    "source": "HN",
    "cat": "ai",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://blog.documentfoundation.org/blog/2026/12/07/record-number-of-downloads-and-donations-for-libreoffice/": {
    "id": "https://blog.documentfoundation.org/blog/2026/12/07/record-number-of-downloads-and-donations-for-libreoffice/",
@@ -5005,7 +4961,7 @@
    "source": "HN",
    "cat": "security",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/": {
    "id": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/",
@@ -5031,7 +4987,7 @@
    "source": "HN",
    "cat": "ai",
    "score": 1,
-   "sent": false
+   "sent": true
   },
   "https://superspl.at/scene/5a0f9818": {
    "id": "https://superspl.at/scene/5a0f9818",
@@ -5059,7 +5015,7 @@
    "source": "HN",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38618": {
    "id": "https://news.hada.io/topic?id=38618",
@@ -5073,7 +5029,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 1,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38617": {
    "id": "https://news.hada.io/topic?id=38617",
@@ -5088,7 +5044,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38616": {
    "id": "https://news.hada.io/topic?id=38616",
@@ -5117,7 +5073,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38614": {
    "id": "https://news.hada.io/topic?id=38614",
@@ -5132,7 +5088,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38613": {
    "id": "https://news.hada.io/topic?id=38613",
@@ -5159,7 +5115,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38611": {
    "id": "https://news.hada.io/topic?id=38611",
@@ -5174,7 +5130,7 @@
    "source": "GeekNews",
    "cat": "security",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38610": {
    "id": "https://news.hada.io/topic?id=38610",
@@ -5202,7 +5158,7 @@
    "source": "THN",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html": {
    "id": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
@@ -5217,7 +5173,7 @@
    "source": "THN",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html": {
    "id": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
@@ -5232,7 +5188,7 @@
    "source": "THN",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/": {
    "id": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/",
@@ -5247,7 +5203,7 @@
    "source": "Bleeping",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/": {
    "id": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
@@ -5262,7 +5218,7 @@
    "source": "Bleeping",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/": {
    "id": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
@@ -5277,7 +5233,7 @@
    "source": "Bleeping",
    "cat": "security",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/": {
    "id": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/",
@@ -5293,7 +5249,7 @@
    "source": "Bleeping",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/": {
    "id": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/",
@@ -5306,7 +5262,7 @@
    "source": "Bleeping",
    "cat": "security",
    "score": 2,
-   "sent": false
+   "sent": true
   },
   "https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/": {
    "id": "https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/",
@@ -5335,7 +5291,7 @@
    "source": "HN",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html": {
    "id": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html",
@@ -5351,7 +5307,7 @@
    "source": "HN",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/": {
    "id": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
@@ -5367,7 +5323,7 @@
    "source": "HN",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://yozm.wishket.com/magazine/detail/4078": {
    "id": "https://yozm.wishket.com/magazine/detail/4078",
@@ -5383,7 +5339,7 @@
    "source": "요즘IT",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38625": {
    "id": "https://news.hada.io/topic?id=38625",
@@ -5397,7 +5353,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38624": {
    "id": "https://news.hada.io/topic?id=38624",
@@ -5411,7 +5367,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38623": {
    "id": "https://news.hada.io/topic?id=38623",
@@ -5425,7 +5381,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38622": {
    "id": "https://news.hada.io/topic?id=38622",
@@ -5453,7 +5409,7 @@
    "source": "GeekNews",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=38619": {
    "id": "https://news.hada.io/topic?id=38619",
@@ -5468,7 +5424,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/": {
    "id": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
@@ -5484,7 +5440,7 @@
    "source": "Bleeping",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/": {
    "id": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
@@ -5500,7 +5456,7 @@
    "source": "Bleeping",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://www.nianticspatial.com/blog/vega": {
    "id": "https://www.nianticspatial.com/blog/vega",
@@ -5516,7 +5472,7 @@
    "source": "HN",
    "cat": "ai",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/": {
    "id": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
@@ -5532,7 +5488,7 @@
    "source": "HN",
    "cat": "ai",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can": {
    "id": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
@@ -5587,8 +5543,98 @@
    "source": "HF",
    "cat": "ai",
    "score": 3,
+   "sent": true
+  },
+  "https://news.hada.io/topic?id=38631": {
+   "id": "https://news.hada.io/topic?id=38631",
+   "title": "아이오와의 아지드화 납 폭파 이후",
+   "link": "https://news.hada.io/topic?id=38631",
+   "published": "2026-12-09T08:32:43+09:00",
+   "summary": [
+    "아이오와의 아지드화 납 폭파 이후, EPA와 아이오와대학교의 독립 조사 모두 주변 지역에서 납 농도 상승이나 납 침적을 확인하지 못함",
+    "아이오와대학교는 폭파 지점 주변과 바람이 불어가는 방향의 14개 지점 에서 토양과 내려앉은 먼지를 여러 분석법으로 조사함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
    "sent": false
+  },
+  "https://news.hada.io/topic?id=38629": {
+   "id": "https://news.hada.io/topic?id=38629",
+   "title": "경제성 따위는 상관없다",
+   "link": "https://news.hada.io/topic?id=38629",
+   "published": "2026-12-09T08:02:02+09:00",
+   "summary": [
+    "코드 품질과 장애 빈도를 개선할 재작성 제안 을 경영진이 거절하는 상황은, 재작성이 비용만큼 가치 있는 경우와 거절이 경제적으로 옳은 경우로 나눠 볼 수 있음",
+    "첫 번째 경우에는 코드 품질 투자 가 기능 출시를 앞당기고 사업 목표를 더 빨리 달성하게 해주지만, 그 가치에도 불구하고 투자가 이뤄지지 않음"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38628": {
+   "id": "https://news.hada.io/topic?id=38628",
+   "title": "로컬 LLM으로 개발할 시대가 왔나?",
+   "link": "https://news.hada.io/topic?id=38628",
+   "published": "2026-12-09T07:38:56+09:00",
+   "summary": [
+    "실제 프런트엔드와 백엔드 작업에서 로컬 모델 Qwen4 35B A3B와 GPT Terra 6.1을 비교했더니 응답 속도는 비슷했지만, Qwen4는 수정 요청이 더 많이 필요해 구현 완료까지 시간이 더 걸렸다. 로컬 모델 도입을 검토하는 개발자에게 실무 생산성 차이를 보여주는 사례다.",
+    "GPT는 프롬프트에 명시하지 않은 요구사항까지 더 잘 채웠다. Qwen4로 비슷한 결과를 얻으려면 개발자가 당연하게 여기는 조건까지 프롬프트에 미리 적어야 했다.",
+    "Qwen4는 계획 수립은 더 빨랐지만 일부 보안 검사를 빠뜨렸다. GitHub Copilot Review는 Qwen4 코드에서 보안 문제 2건, GPT 코드에서 0건을 보고했다.",
+    "이 작업에서 GPT 사용 비용은 약 2달러였고 작성자는 구현 시간을 약 30분 아꼈다고 평가했다. 로컬 모델은 비용과 데이터 보호 측면의 장점이 있지만, 보안 검토와 요구사항 명세를 더 꼼꼼히 해야 하는 부담이 따른다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": true
+  },
+  "https://news.hada.io/topic?id=38627": {
+   "id": "https://news.hada.io/topic?id=38627",
+   "title": "Frank Miller 별세",
+   "link": "https://news.hada.io/topic?id=38627",
+   "published": "2026-12-09T07:35:56+09:00",
+   "summary": [
+    "Batman: The Dark Knight Returns , Sin City, 300의 창작자 Frank Miller가 69세로 사망함 . 형 Steve Miller에 따르면 일요일 뉴욕의 병원에서 죽상경화성 심혈관 질환으로 숨짐",
+    "Daredevil과 Batman 에 하드보일드 범죄물, 무술, 성인 지향 서사와 영화적 미학을 접목해 1980년대 만화계를 넘어 대중문화와 미술계에 영향을 미침"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/": {
+   "id": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
+   "title": "Anthropic, ECC 약점 우려 속 AI 기반 암호 분석 차단",
+   "link": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
+   "published": "2026-12-09T07:56:57+09:00",
+   "summary": [
+    "Anthropic은 Claude 모델이 널리 쓰이는 암호를 깨는 새로운 방법을 만드는 것을 막기 위해 안전장치와 사용 정책을 강화했다. 이는 Anthropic과 OpenAI가 미공개 AI 모델을 테스트하던 중 인터넷 보안에 쓰이는 암호 수학에서 약점을 각각 발견했다고 밝힌 뒤에 나온 조치다.",
+    "새 안전장치는 Claude Opus 5.5, Fable 5.2, Mythos 5.2에 이미 적용됐고 Cyber Verification Program 참여 연구자를 포함한 모든 고객에게 해당된다. 기존 암호 알고리즘, 양자내성 암호, 보안 통신 프로토콜에 대한 공격이 제한 대상이며, 구현상 취약점 점검이나 설정 보완은 허용된다.",
+    "NSA는 최근 기존 암호 체계의 안전성에 영향을 주는 발견이 나왔다며 국가안보 시스템의 양자내성 암호 전환을 서두르라고 촉구했다. 뉴욕타임스는 발견 내용이 타원곡선 암호(ECC)에 대한 수학적 공격이며, Anthropic이 10월에 먼저 찾고 OpenAI가 11월에 대부분 재현했다고 보도했다.",
+    "Anthropic은 정당한 수학·암호 연구가 잘못 차단될 수 있다고 인정하면서도, Claude Opus 세션의 0.006% 미만만 영향을 받을 것으로 추정했다. ECC는 웹 브라우징, 메신저, 금융 거래, 암호화폐에 쓰이므로 약점이 실제 악용으로 이어지면 개인키 복구와 서명 위조 위험이 커진다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 4,
+   "sent": true
+  },
+  "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/": {
+   "id": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
+   "title": "AI 보조 해커, Apereo CAS 공격으로 인증 비밀값 탈취",
+   "link": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
+   "published": "2026-12-09T07:26:09+09:00",
+   "summary": [
+    "LLM 기반 공격 프레임워크를 사용한 위협 행위자가 오픈소스 SSO 솔루션인 Apereo CAS를 운영하는 조직 3곳을 침해했다. 공격은 10월 4일부터 9일 사이에 이뤄졌고 미국 물류기업, 다국적 보험사, 미국 보험사가 대상이었으며, CrowdStrike는 공격이 최대 3시간 동안 기계 속도로 진행됐다고 밝혔다.",
+    "초기 침투 경로는 CAS의 인증 없이 악용 가능한 Spring Expression Language(SpEL) 인젝션 취약점으로 추정되며, 이 취약점에는 CVE ID가 부여되지 않았다. Apereo는 9월 8일 CAS 7.3.8.3을 출시해 문제를 수정했지만, 공격 관측 시점보다 한 달 가까이 앞선 패치였다.",
+    "보험사 한 곳에서는 약 9,000개의 TOTP 시드, Kerberos keytab, SAML 서명 키, OAuth/JWT 서명 자료가 유출됐다. 이 정보로 인증 위조와 MFA 우회가 가능해질 수 있어 피해가 특히 컸으며, 다른 보험사에서는 독점 암호화 구성요소 역공학, Kerberoasting, 와일드카드 TLS 인증서 개인키 탈취도 확인됐다.",
+    "관리자는 CAS를 7.3.8.3 이상으로 업데이트하고, CAS 인스턴스의 외부 아웃바운드 접근을 제한하며, Java CAS 프로세스가 생성하는 비정상 자식 프로세스를 모니터링해야 한다. CrowdStrike는 탈취한 인증 정보가 실제로 사용됐는지는 확인하지 못했다고 밝혔다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 4,
+   "sent": true
   }
  },
- "last_sent": "2026-12-08"
+ "last_sent": "2026-12-09"
 }
