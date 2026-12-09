@@ -5643,6 +5643,35 @@
    "cat": "security",
    "score": 5,
    "sent": false
+  },
+  "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/": {
+   "id": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+   "title": "Cloudflare CLI (cf) 1.0 is now generally available",
+   "link": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+   "published": "2026-12-09T05:39:37+09:00",
+   "summary": [
+    "Article URL: https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/ Comments URL: https://news.ycombinator.com/item?id=50814250 Points: 102 # Comments: 32"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210087": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210087",
+   "title": "[단독] 코스닥 상장사 미트박스글로벌 해킹…고객 이름·주소·휴대전화번호 등 개인정보 유출",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210087",
+   "published": "2026-12-09T12:52:08+09:00",
+   "summary": [
+    "코스닥 상장사이자 축산물 직거래 플랫폼 '미트박스(MeatBox)'를 운영하는 미트박스글로벌이 외부 해킹으로 일부 고객의 개인정보가 유출된 사실이 확인됐다. 회사는 2014년 설립되어 2025년 1월 23일 코스닥에 상장했으며, 식당·정육점 등 구매자와 축산물 수입·유통업체를 연결하는 B2B 중심 플랫폼을 운영하고 있다.",
+    "외부인은 12월 4일 오전 8시 45분 회사 시스템에 처음 권한 없이 접근했고, 회사는 12월 8일 오전 9시 24분 홈페이지에 개인정보 보호법 제34조에 따른 유출 안내문을 게시했다. 유출 항목은 이름, 주소, 휴대전화번호, 회원 아이디, 이메일 주소 등 5개이며 고객마다 일부 항목만 유출된 것으로 파악됐다.",
+    "다만 전체 피해 고객 수, 유출 건수, 악용된 취약점, 비인가 접근 지속 기간은 공개되지 않았다. 비밀번호, 결제정보, 주문·거래 내역은 공개 유출 항목에 포함되지 않았으나 이들에 대한 접근 여부는 추가 확인이 필요한 상태다.",
+    "회사는 침입에 쓰인 IP를 차단하고 내부 시스템 긴급 점검을 실시했으며 KISA와 개인정보보호위원회에 신고했다고 밝혔다. 이름과 전화번호, 주소가 결합되면 거래처나 배송업체를 사칭한 피싱과 입금 유도 사기에 악용될 수 있어 회원은 비밀번호를 변경하고 불분명한 링크 접속을 피해야 한다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
+   "sent": false
   }
  },
  "last_sent": "2026-12-09"
