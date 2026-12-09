@@ -1,144 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=38447": {
-   "id": "https://news.hada.io/topic?id=38447",
-   "title": "미 의회, 다음 주 국방 법안 표결로 암호화 메시징을 위험에 빠뜨릴 수 있음",
-   "link": "https://news.hada.io/topic?id=38447",
-   "published": "2026-12-06T13:32:16+09:00",
-   "summary": [
-    "미 의회가 다음 주 표결할 가능성이 높은 필수 처리 법안에 STOP CSAM Act 가 포함될 수 있으며, 이 법안은 암호화 메시징 이용자의 프라이버시와 보안을 위협할 수 있음",
-    "법안은 이용자의 행위를 근거로 웹사이트나 앱이 아동 착취를 “조장했다”는 민사소송 을 허용하며, 이전 법안의 무모성 기준에 따르면 서비스가 해당 자료의 존재를 몰랐더라도 책임을 질 수 있음"
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210007": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210007",
-   "title": "소개팅 앱 아만다 해킹 피해 확대…본인인증용 셀카·지인 연락처·채팅 메시지까지 유출",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210007",
-   "published": "2026-12-06T14:09:44+09:00",
-   "summary": [
-    "소개팅 앱 아만다의 해킹 사고로 기존 공개 항목(계정, 프로필, 익명 게시판 기록) 외에 본인인증용 셀카, 지인 연락처, 채팅 메시지, 만남 약속 기록까지 유출된 사실이 추가 확인됐다. 운영사 링크허브는 12월 1일 안내문을 12월 3일 갱신했다.",
-    "사고는 11월 25일부터 29일까지 발생했고, 외부 공격자가 관리자 기능의 보안 취약점을 악용했다. 회사는 11월 30일 유출을 확인했다. 기존 유출 항목에는 휴대전화번호, 이메일, 생년월일, 암호화된 비밀번호, 로그인 인증값, 위치 기반 활동 기록 등이 포함되며, 탈퇴 회원과 가입 심사 대기자 정보도 대상이다. 주민등록번호, 계좌번호, 카드번호는 제외됐다고 한다.",
-    "가입하지 않은 지인의 연락처와 이름까지 유출되어 비회원 피해 가능성이 제기된다. 셀카 유출로 사진 도용, 사칭 계정, 딥페이크 악용 우려가 있으며, 익명 게시글 작성자 식별 정보와 만남 기록이 결합되면 사생활 노출 위험도 크다.",
-    "회사는 로그인 인증값 전면 교체, 사진 저장소 외부 접근 차단, 관리자 및 시스템 암호 교체를 시행했고 KISA, 개인정보보호위원회에 신고하고 경찰에 수사를 의뢰했다. 다만 전체 피해 인원, 데이터 규모, 비회원 피해 범위는 공개되지 않아 사용자는 비밀번호 변경과 피싱 주의가 필요하다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210006": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210006",
-   "title": "평강제일교회, 위탁업체 해킹으로 교인 4,788명 개인정보 유출",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210006",
-   "published": "2026-12-06T13:59:47+09:00",
-   "summary": [
-    "평강제일교회의 교적·헌금 관리 시스템을 위탁받은 외부 업체가 해킹당해 교인 4,788명의 개인정보가 유출됐다. 교회 운영 DB에는 침입 흔적이 없었고, 업체가 별도 보관하던 작업 문서가 유출 통로가 됐다.",
-    "공격자는 10월 4일 업체 이메일 계정을 도용했고 6일 작업 문서 보관함을 복제했다. 업체는 10월 8일 침해를 확인해 교회에 통보했고 다음 날 KISA와 개인정보보호위원회에 신고했다. 식별 가능한 정보가 유출된 교인은 3,398명이며, 세례 여부, 직분, 배우자 성명, 헌금 기록 등 민감 정보가 포함됐다. 헌금 기록 유출 대상은 처음 10명에서 20명으로 정정됐다.",
-    "교회는 두 달 가까이 지난 12월 4일에야 홈페이지에 안내했고, 통보 이후 지연 경위는 공개되지 않았다. 종교 정보는 높은 보호 수준이 필요한데도 위탁 문서가 관리되지 않은 점이 문제로 지적된다. 교회는 키 교체, 해외 접속 차단, 작업 문서 삭제 조치를 했다.",
-    "위탁업체 명칭은 공개되지 않아 같은 서비스를 쓰는 다른 종교기관의 피해 여부를 확인하기 어렵다. 개인정보 관리 범위는 운영 서버뿐 아니라 개발·유지보수 문서, 테스트 데이터, 백업, 업무 이메일까지 포함해야 한다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210005": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210005",
-   "title": "회계 클라우드와 공급망 관리 서비스 동시 중단…일본 B-EN-G 고객 4곳 랜섬웨어 피해",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210005",
-   "published": "2026-12-06T13:54:09+09:00",
-   "summary": [
-    "일본 기업용 소프트웨어 업체 비즈니스엔지니어링(B-EN-G)이 랜섬웨어 공격으로 고객사 4곳에 서비스를 제공하지 못했다고 12월 3일 발표했다. 고객 환경의 암호화 피해는 11월 30일에 확인됐다.",
-    "피해 서비스는 회계·판매관리 클라우드 이용 기업 3곳과 공급망 관리 시스템의 서버 수용 서비스 이용 기업 1곳이다. 외부인이 해당 환경에 무단 접근해 데이터를 암호화했으며, 공지 당시 나머지 서비스는 정상 운영 중이었다.",
-    "공지 시점에 데이터 반출 여부, 침입 원인, 영향 범위는 확정되지 않았고 외부 전문기관이 조사를 진행하고 있었다. 고객별 복구 시점도 밝혀지지 않았다.",
-    "회계와 공급망 관리는 기업 운영의 핵심이어서 클라우드 SaaS 업체의 랜섬웨어 피해가 고객사 업무 중단으로 직결될 수 있음을 보여준다. 고객사는 백업 복구 절차와 서비스 연속성 계획을 점검할 필요가 있다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210004": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210004",
-   "title": "일본 홋코쿠은행 방문예약 정보 유출",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210004",
-   "published": "2026-12-06T13:51:48+09:00",
-   "summary": [
-    "일본 홋코쿠은행의 지점 방문예약 시스템이 외부 침입을 받아 예약 고객 연인원 1만368명의 정보가 유출됐다. 은행은 12월 3일 이를 공개했다.",
-    "의심 접속은 12월 1일 밤부터 2일 아침까지 발생했다. 은행은 2일 평소와 다른 예약 상황을 발견해 조사에 착수했고, 같은 날 오후 2시 50분 시스템을 중단했다. 고객이 직접 입력한 정보와 직원이 대신 입력한 정보가 모두 포함됐다.",
-    "유출 항목은 이름, 주소, 전화번호, 이메일, 방문 예정 일시, 처리 업무이며 계좌번호는 고객이나 직원이 예약 시스템에 입력한 경우에만 포함됐다. 2027년 2월 28일까지 예약한 고객도 대상이다.",
-    "은행은 공개 시점까지 2차 피해가 확인되지 않았고, 유출 정보만으로 송금이나 잔액 조회는 불가능하다고 설명했다. 다만 방문 일정과 업무 내용이 노출되어 예약 변경이나 사전 확인을 가장한 보이스피싱에 주의가 필요하다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210003": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210003",
-   "title": "미즈노 체육시설 해킹, 일본 지자체로 영향 확산…보호자 이름·학교명까지 유출 우려",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210003",
-   "published": "2026-12-06T13:48:54+09:00",
-   "summary": [
-    "일본 스포츠기업 미즈노의 시설 운영관리 시스템 해킹으로 지자체가 위탁한 체육·교육시설 이용자 정보까지 유출 우려가 커졌다. 오사카부 기시와다시는 12월 5일 시내 3개 시설 등록자 1,118명이 영향 대상이라고 밝혔다.",
-    "후추시도 평생학습센터 이용 기록 65건이 관련됐다고 공개했다. 기시와다시는 12월 2일 위탁운영사로부터 통보를 받았다. 유출 가능 항목은 이름, 연락처, 보호자 이름, 수강료, 신청 강좌 정보이며 후추시는 학교명과 시설 이용 이력도 포함된다고 밝혔다.",
-    "미즈노가 12월 2일 발표한 전체 조사 대상은 80개 시설의 약 5만5,000건이다. 후추시는 미즈노가 직접 운영하는 강좌 정보를 저장한 'BIZ MANAGER'가 침해됐고, 시 운영 신청 시스템과 예약 시스템은 유출이 없었다고 설명했다.",
-    "두 도시 모두 모든 정보가 실제 반출됐다고 확정하지는 않았다. 지자체별 수치는 전체 집계의 일부이므로 합산하면 안 된다. 보호자와 아동 관련 정보가 포함되어 있어 해당 가정에 대한 주의와 공지 확인이 필요하다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210002": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210002",
-   "title": "해비치호텔앤드리조트 해킹…호텔·골프장 4곳 개인정보 유출 관련 공지",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210002",
-   "published": "2026-12-06T13:41:33+09:00",
-   "summary": [
-    "해비치호텔앤드리조트가 해킹을 당해 회원 개인정보가 외부에 노출됐다. 호텔, 롤링힐스 호텔, 해비치컨트리클럽 서울과 제주 등 4개 사업장이 공동으로 유출 안내문을 게시했다.",
-    "이번 사고는 12월 1일 외부인이 업무 시스템의 보안 취약점을 악용해 불법 접근하면서 발생했다. 노출된 개인정보는 성명, 성별, 생년월일, 주소, 회원번호 등 5개 항목이다.",
-    "회사는 외부인이 열람할 수 있는 상태였으나 실제 외부 반출은 확인되지 않았다고 밝혔다. 피해 서버를 격리하고 시스템 계정을 변경했으며, 관계기관에 신고하고 회원에게 문자와 이메일로 안내했다.",
-    "여러 사업장이 동시에 공지한 점을 볼 때 공통 회원관리 시스템이 침해됐을 가능성이 있다. 생년월일과 주소, 회원번호는 예약이나 회원권, 환불을 사칭한 피싱에 악용될 수 있어 회원들은 주의가 필요하다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38448": {
-   "id": "https://news.hada.io/topic?id=38448",
-   "title": "에이전트 메모리의 쓰라린 교훈",
-   "link": "https://news.hada.io/topic?id=38448",
-   "published": "2026-12-06T14:34:55+09:00",
-   "summary": [
-    "에이전트가 원본 이벤트 로그를 SQL과 전문 검색으로 직접 탐색 하는 방식이 주요 메모리 벤치마크에서 전용 메모리 시스템과 대등하거나 더 나은 결과를 냄",
-    "DolphinBench에서 동일한 GPT-5.6 Luna를 사용한 원본 로그 방식은 정확도 85.7%, 비용 4.73달러 로, Graphon의 84.0%, 11.84달러보다 높은 정확도와 낮은 비용을 기록함"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://microsoft.ai/news/mai-transcribe-2-5/": {
-   "id": "https://microsoft.ai/news/mai-transcribe-2-5/",
-   "title": "MAI Transcribe 2.5: 음성 인식의 새로운 기준",
-   "link": "https://microsoft.ai/news/mai-transcribe-2-5/",
-   "published": "2026-12-06T13:03:56+09:00",
-   "summary": [
-    "Microsoft AI가 음성 인식 모델 MAI Transcribe 2.5를 공개했다. 이전 버전인 MAI Transcribe 2보다 모든 항목에서 성능이 높아졌다고 밝혔으며, 전사 속도와 정확도, 화자 분리(diarization) 성능이 개선됐다.",
-    "최대 10,000개의 키워드를 지원하고 65개 언어를 커버하며, 가격은 오디오 1시간당 0.10달러다. 업계 용어가 많은 통화나 소음이 있는 회의 녹음도 처리하도록 설계됐고, 1시간 분량의 오디오를 6초 미만에 처리한다고 한다.",
-    "원문 본문은 대부분 사이트 내비게이션 메뉴로 구성돼 있어 벤치마크 수치와 세부 기술 정보는 확인되지 않는다. Hacker News에서 172포인트, 댓글 42개로 주목받았다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 5,
-   "sent": true
-  },
   "https://www.dailysecu.com/news/articleView.html?idxno=210010": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210010",
    "title": "공소청도 해킹당했다…전·현직 직원 1만3927명 개인정보 유출, 국가기관 보안 책임도 엄격히 물어야",
@@ -291,22 +152,6 @@
    "cat": null,
    "score": 0,
    "sent": false
-  },
-  "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94": {
-   "id": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
-   "title": "OpenSSH, ML-DSA-87/ECDSA P-384 복합 서명 지원 추가",
-   "link": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
-   "published": "2026-12-06T14:37:18+09:00",
-   "summary": [
-    "OpenSSH 저장소에 ML-DSA-87과 ECDSA P-384를 결합한 복합 서명 방식 지원을 추가하는 커밋이 올라왔다. 양자 내성 서명으로의 전환을 앞두고 두 알고리듬을 함께 쓰는 하이브리드 방식을 도입하는 변화다.",
-    "서명 방식은 draft-ietf-sshm-composite-sigs-01 초안을 기반으로 하며, 알고리듬 이름은 ssh-mldsa87-p384이고 인증서 타입은 ssh-mldsa87-p384-cert로 정의됐다.",
-    "커밋 메시지에 따르면 이 기능은 아직 기본값으로 활성화되지 않았다. 커밋 작성자는 Damien Miller이며 리뷰 승인은 markus가 맡았다.",
-    "본문에 제시된 정보는 커밋 메타데이터와 변경 범위에 한정된다. 실제 적용 시점과 상호운용성에 대한 세부 내용은 확인되지 않으므로, 관리자는 활성화 이후의 릴리스 노트를 참고해야 한다."
-   ],
-   "source": "HN",
-   "cat": "security",
-   "score": 3,
-   "sent": true
   },
   "https://news.hada.io/topic?id=38459": {
    "id": "https://news.hada.io/topic?id=38459",
@@ -5669,6 +5514,227 @@
     "회사는 침입에 쓰인 IP를 차단하고 내부 시스템 긴급 점검을 실시했으며 KISA와 개인정보보호위원회에 신고했다고 밝혔다. 이름과 전화번호, 주소가 결합되면 거래처나 배송업체를 사칭한 피싱과 입금 유도 사기에 악용될 수 있어 회원은 비밀번호를 변경하고 불분명한 링크 접속을 피해야 한다."
    ],
    "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38653": {
+   "id": "https://news.hada.io/topic?id=38653",
+   "title": "Zig, C, Rust, Go: 어떤 작업에 어떤 언어를 쓸까",
+   "link": "https://news.hada.io/topic?id=38653",
+   "published": "2026-12-09T14:02:15+09:00",
+   "summary": [
+    "언어 선택은 기존 프로젝트, 하드웨어 제약, 보안 요구, 유지보수 기간 에 따라 달라짐. Zig를 자주 선택하더라도 모든 작업의 답으로 삼지는 않음",
+    "C 는 기존 C 프로젝트에 코드를 추가하거나 대상 하드웨어가 C 컴파일러만 제공할 때 선택함. 언어 변화가 느려 오랫동안 손대지 않을 프로그램에도 고려함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38652": {
+   "id": "https://news.hada.io/topic?id=38652",
+   "title": "GameStop, 매입가보다 낮은 가격에 비트코인 포지션 전량 정리",
+   "link": "https://news.hada.io/topic?id=38652",
+   "published": "2026-12-09T13:32:51+09:00",
+   "summary": [
+    "GameStop 이 2026년 8~10월 분기에 비트코인 매각과 옵션 결제로 보유분을 모두 처분하며, 5억 달러($500m) 규모의 투자 를 2년도 안 돼 종료함",
+    "약 3,858개를 3억 2,870만 달러 에 매각했으며, 역산한 평균 매각가는 개당 약 8만 5,200달러로 매입가보다 거의 20% 낮음"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38651": {
+   "id": "https://news.hada.io/topic?id=38651",
+   "title": "Ask GN: ai 사용하실 때(특히 코딩 특화 모델) 가이드를 어떻게, 얼마나 활용하시는지 궁금합니다.",
+   "link": "https://news.hada.io/topic?id=38651",
+   "published": "2026-12-09T13:09:10+09:00",
+   "summary": [
+    "이게...각 개인의 노하우를 묻는 거라서 좀 조심스럽긴 합니다만 다른 분들의 생각이나 대안이 궁금해서 질문 올립니다. 최근에 클로드 코드를 사용하면서 계속 제 머리속에 남는 고민 같은 게 생겼거든요. '규칙을 더 빡빡하게 만들어서 모델의 행동에 더 강한 제약을 가하는 방식으로 예측 가능성을 높여야 하나, 아니면 확 풀어서 최대한 할 수 있는 걸 다 하게 만든 후에 결과물을 재조정하는 과정을 반복해야 하나' 하는 고민이요. 어설픈 제 생각에는 후자가 더 맞는 것 같은데... 이게 토큰 비용이 있다보니, 계속 고민만 하고 결 …"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38649": {
+   "id": "https://news.hada.io/topic?id=38649",
+   "title": "한국어권 Vim 사용자 모임 VIMRC 2026 발표자료 공유",
+   "link": "https://news.hada.io/topic?id=38649",
+   "published": "2026-12-09T12:21:36+09:00",
+   "summary": [
+    "한국어권 Vim 사용자 커뮤니티 vim.kr이 2026년 12월 5일 래블업 오피스에서 연 VIMRC 2026의 발표 영상 6편",
+    "올해 주제는 \"Vim 주변의 생태계 / CLI 특집\"으로, 터미널·셸·CLI 도구·코딩 에이전트를 다룸"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38648": {
+   "id": "https://news.hada.io/topic?id=38648",
+   "title": "오래 다니고 싶은 22살 개발자의 네 번째 회사",
+   "link": "https://news.hada.io/topic?id=38648",
+   "published": "2026-12-09T12:16:23+09:00",
+   "summary": [
+    "열아홉에 첫 회사에 들어갔을 때는 한 회사에 10년 넘게 다니고 싶었습니다. 스물두 살인 지금은 네 번째 회사의 첫 출근을 기다리고 있어요. 새 회사를 앞두고 그동안의 일을 돌아봤습니다. 고객사 DB를 옮기다 새벽에 퇴근한 일, 연구원들이 실제로 쓰는 도구를 만든 일, 마케팅 영상을 찍고 댓글에 답하다 다시 코드를 쓰게 된 일을 담았습니다. 재밌었던 경험과 함께, 일이 안 풀릴 때 다른 사람에게서 이유를 먼저 찾았던 제 모습도 돌아봤어요. 지금이라면 첫 회사에 더 오래 남았을 것 같다는 생각이 들더라고요. 회사를 옮긴 뒤에 …"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html": {
+   "id": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
+   "title": "Anthropic, Claude로 널리 쓰이는 암호를 깨는 새 공격 개발 금지",
+   "link": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
+   "published": "2026-12-09T13:52:38+09:00",
+   "summary": [
+    "Anthropic은 Claude 모델이 널리 쓰이는 암호를 깨는 새로운 방법이나 그 기반이 되는 수학 문제를 푸는 데 사용되지 않도록 이용 정책을 개정하고 새 안전장치를 도입했다고 발표했다. 적용 대상은 표준 알고리즘에 대한 공격, 양자내성 암호(PQC) 대체 알고리즘에 대한 공격, 보안 통신 프로토콜 설계 연구이다.",
+    "Anthropic은 애플리케이션에 암호화를 추가하는 작업, 비암호 양자 알고리즘 개발, 암호 구현상의 결함 발견, 구형 암호 스위트 수정은 제한하지 않는다고 밝혔다. 다만 새 암호 설계나 관련 수학 연구 요청이 잘못 차단되는 오탐이 발생할 수 있어 개선할 예정이다. 이 안전장치는 Claude Opus 5.5, Fable 5.2, Mythos 5.2에 적용되며 Opus 세션의 0.006% 미만에 영향을 줄 것으로 예상된다.",
+    "배경으로는 Anthropic과 OpenAI의 프런티어 AI 모델이 인터넷을 보호하는 일부 암호의 취약점을 독립적으로 찾아낸 사례가 있다. NIST의 PQC 표준은 영향받지 않는 것으로 알려졌지만, NSA는 공격자들이 이미 암호화된 정보를 수집해 두고 있다며 전환을 서두를 것을 촉구했다.",
+    "뉴욕타임스는 이번 발견이 약화된 타원곡선 암호(ECC) 변종에 대한 수학적 공격과 관련 있다고 보도했다. 이 취약점은 Anthropic이 2026년 10월에 처음 발견했고 OpenAI가 이후 재현한 것으로 전해졌다. 이를 계기로 Google은 2027년 3월 15일부터 Chrome에서 ECDSA P-256 키를 사용하는 인증기관을 신뢰하지 않기로 했고, Microsoft Edge도 같은 조치를 따를 예정이다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://github.com/google/anneal": {
+   "id": "https://github.com/google/anneal",
+   "title": "Anneal: Lean 4 기반 Rust 프로그램 형식 검증 도구",
+   "link": "https://github.com/google/anneal",
+   "published": "2026-12-09T12:30:24+09:00",
+   "summary": [
+    "Google이 GitHub에 공개한 Anneal은 Lean 4를 사용해 Rust 프로그램을 형식 검증하는 프로젝트이다. 저장소에는 crates, docs, theory, tools 등의 디렉터리와 1,110개의 커밋이 포함되어 있다.",
+    "Hacker News에 공유되어 141 포인트와 댓글 45개를 얻었다. 본문에는 저장소 화면 정보만 있어 세부 검증 방식이나 성능에 대한 내용은 확인되지 않는다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210094": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210094",
+   "title": "S2W, 자율형 AI 모의해킹 플랫폼 아트라 출시...상시 취약점 점검 지원",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210094",
+   "published": "2026-12-09T14:55:08+09:00",
+   "summary": [
+    "에스투더블유(S2W, 대표 서상덕)가 오는 16일 AI 기반 자율형 모의해킹 플랫폼 '아트라(ARTRA)'를 정식 출시한다고 9일 밝혔다. 아트라는 AI 에이전트를 활용해 기업의 외부 노출 자산 탐색부터 공격자 관점의 침투 테스트, 결과 검증까지 모의해킹 전 과정을 단일 플랫폼에서 처리한다.보안업계에서는 올해 아르텍스(ARTEX), 사이버스트라이크AI(CyberStrikeAI) 등 AI 기반 해킹 도구가 실제 사이버공격에 악용된 사례가 잇따라 보고됐다. 대규모 언어모델(LLM) 기반 AI 에이전트가 공격 대상 탐색과 전략 수립, 실"
+   ],
+   "source": "데일리시큐",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210093": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210093",
+   "title": "체크멀, 2026 경기도 수출기업인의 날서 KOTRA 사장 표창 수상",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210093",
+   "published": "2026-12-09T14:28:44+09:00",
+   "summary": [
+    "체크멀(CheckMAL, 대표 김소정)이 지난 8일 경기도경제과학진흥원에서 열린 '2026 경기도 수출기업인의 날' 행사에서 대한무역투자진흥공사(KOTRA) 사장 표창을 받았다고 9일 밝혔다.경기도수출기업협회가 주최·주관하는 이 행사는 도내 수출기업의 성과를 공유하고 해외시장 개척에 기여한 유공자를 격려하기 위해 마련됐다. 올해는 경기도지사와 유관기관 표창을 통해 70개사 내외의 우수 수출기업을 포상했으며, KOTRA 사장 표창은 체크멀을 포함해 5개 기업에 돌아갔다.체크멀은 랜섬웨어 대응 기술을 바탕으로 해외사업을 꾸준히 넓혀왔다"
+   ],
+   "source": "데일리시큐",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210092": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210092",
+   "title": "지란지교소프트, 웹 문서 뷰어 나모 크로스뷰어 1.2.02 버전 출시",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210092",
+   "published": "2026-12-09T13:58:47+09:00",
+   "summary": [
+    "지란지교소프트(대표 박승애·유병완)가 웹 문서 뷰어 '나모 크로스뷰어'의 1.2.02 버전을 출시하고 이미지와 텍스트 파일 열람, 반복 워터마크 기능을 추가했다고 9일 밝혔다. PDF 문서 화질도 개선했다.나모 크로스뷰어는 별도 프로그램 설치나 파일 다운로드 없이 PC와 모바일 브라우저에서 한글(HWP), MS 오피스, PDF 문서를 바로 열람하는 솔루션이다. 문서를 원본과 동일한 형태로 보여주면서도 사용자 기기에 파일을 남기지 않아 정보 유출 위험을 줄인다. 2025년 10월 출시 이후 공공기관과 금융사, 일반 기업이 업무 시스템"
+   ],
+   "source": "데일리시큐",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210091": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210091",
+   "title": "토마토시스템, DGIST 차세대 정보화 사업 착수...2012년 구축 시스템 전면 개편",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210091",
+   "published": "2026-12-09T13:43:13+09:00",
+   "summary": [
+    "토마토시스템(각자 대표 조길주·이강찬)이 대구경북과학기술원(DGIST)의 차세대 통합정보시스템 구축 사업에 돌입했다.지난 8일 착수보고회를 열고 2012년 구축된 기존 대학 정보시스템을 최신 IT 환경으로 전면 재구축하는 작업에 들어갔다.이번 사업은 학사·연구·행정 등 대학 운영 전반의 업무 절차를 재설계해 변화하는 교육 제도와 연구 환경에 대응하는 지능형 정보서비스 체계를 갖추기 위해 추진된다. 구축 대상은 학사·연구·행정 통합정보시스템과 교직원·학생 포털, 전자결재 시스템, 각종 업무 솔루션 도입, 시스템 간 연계 및 IT 인프"
+   ],
+   "source": "데일리시큐",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210090": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210090",
+   "title": "Equinix, \"아태 기업 86%, 3년 내 AI로 네트워크 구조 바뀐다\"",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210090",
+   "published": "2026-12-09T13:28:52+09:00",
+   "summary": [
+    "디지털 인프라 기업 Equinix가 전 세계 기술 리더 805명을 대상으로 설문조사를 진행해 '2027 멀티클라우드 AI 현황' 보고서를 9일 발표했다.조사 결과 기업용 AI는 실험 단계를 넘어 실제 운영 단계로 접어들었으며, 기업들은 여러 클라우드와 AI 모델을 함께 활용하면서 배포와 연결 방식을 재검토하고 있다.아시아태평양(아태) 지역 조사에서는 보안과 인프라가 AI 확산의 주요 과제로 꼽혔다. 아태 기업의 73%가 AI 프로젝트를 일시 중단하거나 연기·축소·취소한 경험이 있으며, 주된 이유로 보안·통제·데이터 주권 우려(48%"
+   ],
+   "source": "데일리시큐",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210089": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210089",
+   "title": "파수AI, 문서보안 솔루션 FED에 양자내성암호(PQC) 조기 적용",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210089",
+   "published": "2026-12-09T13:09:43+09:00",
+   "summary": [
+    "파수AI(대표 조규곤)가 데이터 보안 솔루션 '파수 엔터프라이즈 DRM(FED)'에 양자내성암호(PQC)를 적용한다. 파수AI는 이미 PQC 기술 검토를 마쳤으며, 기존 FED v6을 PQC 기반으로 바꾸는 업그레이드 및 마이그레이션 서비스 패키지를 곧 출시해 2027년 초부터 순차적으로 전환 작업을 진행할 계획이다.최근 국가정보원은 국가 기밀과 주요 기반시설 시스템의 PQC 전환 목표 시점을 기존 2035년에서 2031년으로 앞당기는 지침 초안을 공개했다. 당초 내년 상반기로 PQC 전환을 계획했던 파수AI는 정부의 암호체계 전환"
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 2,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210088": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210088",
+   "title": "KISIA, 정보보호 해외진출 협의체 2차 회의 개최",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210088",
+   "published": "2026-12-09T13:02:47+09:00",
+   "summary": [
+    "한국정보보호산업협회(KISIA)가 지난 8일 정보보호 해외진출 협의체 2차 회의를 열고 국내 보안기업의 해외시장 공략을 위한 지원 방안을 논의했다. 지난 5월 열린 1차 회의에 이어 마련된 이번 자리는 기업들이 해외진출 과정에서 겪는 어려움을 공유하고 정부 지원사업과 민관 협력 방향을 점검하기 위해 열렸다.회의에서는 한국수출입은행 관계자가 연사로 나서 해외진출 관련 금융지원 제도와 주요 프로그램을 소개했다. 참석한 기업 관계자들은 특강 이후 질의응답을 통해 각 제도의 실제 활용 가능성과 자사 해외사업 적용 방안을 구체적으로 따져봤다"
+   ],
+   "source": "데일리시큐",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73307": {
+   "id": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73307",
+   "title": "Microsoft 제품 보안 업데이트 권고",
+   "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73307",
+   "published": "2026-12-09T00:00:00+09:00",
+   "summary": [
+    "Microsoft는 .NET Framework에서 발생하는 코드 인젝션 취약점(CVE-2026-142748)을 해결한 보안 업데이트를 발표했다. 영향받는 버전을 사용 중이라면 해당 해결 버전으로 업데이트해야 한다.",
+    "취약점은 ASP.NET의 런타임 컴파일 파이프라인에 존재하며, 인증되지 않은 공격자가 특수하게 조작된 요청을 보내 영향받는 웹 애플리케이션의 권한으로 코드를 실행할 수 있다. 사용자 상호작용은 필요하지 않다.",
+    "영향받는 제품은 Windows 10 1607~22H2, Windows 11 23H2~26H2, Windows Server 2016~2025 등이며, 3.5, 4.6.2~4.8.1 등 여러 .NET Framework 버전이 포함된다. 예를 들어 Windows 11 26H1의 .NET Framework 3.5는 2.0.50727.9192 이상, 4.8.1은 4.8.9366.0 이상으로 업데이트해야 한다.",
+    "런타임 컴파일 파이프라인을 사용하는 타사 애플리케이션과 웹 프레임워크도 영향을 받을 수 있다. 보안 업데이트 설치 후 시스템을 재시작해야 하며, .NET 5 이상과 .NET Core는 영향받지 않는다."
+   ],
+   "source": "KISA",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73306": {
+   "id": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73306",
+   "title": "SAP 제품 보안 업데이트 권고",
+   "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73306",
+   "published": "2026-12-09T00:00:00+09:00",
+   "summary": [
+    "SAP는 자사 제품의 취약점 6건을 해결한 보안 업데이트를 발표했으며, 영향받는 버전을 사용 중인 사용자는 최신 버전으로 업데이트할 것이 권고된다.",
+    "NetWeaver ABAP의 Internet Communication Manager에서 권한 부여 누락 취약점(CVE-2026-89109)이, NetWeaver CommonCryptoLib에서 정수 언더플로 취약점(CVE-2026-109792)이 발견되었다. 또한 Web Dispatcher의 EPP 처리 기능에서 클래식 버퍼 오버플로(CVE-2026-120161)가, SAP Gateway에서 범위 外 읽기(CVE-2026-120162)가 확인되었다.",
+    "HANA 네트워크 프로토콜 핸들러에서는 코드 인젝션 취약점(CVE-2026-120172)이, EPP 처리에서는 범위 外 읽기 취약점(CVE-2026-120174)이, NetWeaver Message Server에서는 민감한 시스템 정보 노출 취약점(CVE-2026-120179)이 확인되었다.",
+    "영향받는 제품은 SAP_BASIS 700~816, KERNEL 7.22~9.21, HANA HDB 2.00·4.0, IQ, SQL Anywhere 등 다수이며, 해결 방법은 제품별로 제공되는 별도 보안 패치다. 실무적으로는 자사 SAP 시스템의 커널 및 기본 버전을 확인하고 패치를 적용하는 것이 필요하다."
+   ],
+   "source": "KISA",
    "cat": "security",
    "score": 4,
    "sent": false
