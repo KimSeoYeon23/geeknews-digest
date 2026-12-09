@@ -1,79 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=38483": {
-   "id": "https://news.hada.io/topic?id=38483",
-   "title": "Show GN: Idiolect – 쓸수록 내 말귀를 알아듣는 1인용 로컬 macOS 음성 입력기 (Swift 6 + Rust + MLX)",
-   "link": "https://news.hada.io/topic?id=38483",
-   "published": "2026-12-07T03:43:10+09:00",
-   "summary": [
-    "클라우드 전송이나 구독료 없이 Apple Silicon 맥에서 쓸 수 있는 1인용 음성 입력기로, 오른쪽 Option 키를 누른 채 말하면 커서 위치에 텍스트가 바로 입력된다. macOS 15 이상을 지원하며 MIT 라이선스로 공개되었다.",
-    "핵심은 외부 크레이트 없이 Rust로 구현한 1ms 미만의 정제 단계다. 추임새를 제거하고 한영 조사를 보존하며, \"어... 리액트로 풀리퀘스트 올릴게요\"를 \"React로 PR 올릴게요\"로 바꾸고, \"두 시 아니 세 시에 슬랙으로 말고 메일로 보내줘\"처럼 자가 정정이 나오면 마지막 발화만 남긴다.",
-    "\"뭐\" 같은 의문사를 지우지 않고 문장부호를 복원하는 처리도 포함된다. 사용할수록 사용자의 말버릇에 맞춰지는 3층 구조를 내세워, 반복 사용하는 한국어·영어 혼용 업무 환경에서 받아쓰기 후 수정 부담을 줄이는 데 초점을 둔다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38482": {
-   "id": "https://news.hada.io/topic?id=38482",
-   "title": "오픈소스 볼류메트릭 캡처 시스템",
-   "link": "https://news.hada.io/topic?id=38482",
-   "published": "2026-12-07T03:40:58+09:00",
-   "summary": [
-    "OpenVolCap 은 사람의 퍼포먼스를 4차원 데이터로 기록하는 무료 오픈소스 볼류메트릭 캡처 시스템으로, DIY 카메라 기반의 촬영과 데이터 처리 파이프라인을 제공함",
-    "Raspberry Pi 기반 카메라 로 24 또는 30fps 동기화 PoE 캡처 시스템을 구성할 수 있으며, 모노/스테레오/RGB-D 구성을 지원함"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38481": {
-   "id": "https://news.hada.io/topic?id=38481",
-   "title": "Minisign 2 출시, 양자내성 SLH-DSA 서명 지원",
-   "link": "https://news.hada.io/topic?id=38481",
-   "published": "2026-12-07T03:37:58+09:00",
-   "summary": [
-    "Minisign 2가 출시되어 양자내성 서명 방식인 SLH-DSA를 지원하기 시작했다. 장기간 유효해야 하는 서명을 위해 기존 Ed25519 이후의 선택지를 추가한 것이다.",
-    "SLH-DSA는 해시 기반의 보수적인 서명 방식이며, 알려진 양자 알고리듬 중 고전 알고리듬보다 효율적으로 이를 깨는 방법은 현재 없다고 설명된다. 128비트 보안 수준에서도 공개키 크기는 Ed25519와 같은 32바이트다.",
-    "속도는 Ed25519보다 느리지만 소프트웨어 업데이트 서명이 주된 용도라서 추가 비용은 실질적으로 작다고 보았다. 기존 구현에 SLH-DSA 구현이 있다면 점진적 업데이트 방식으로 변경량을 줄일 수 있다는 점이 실무적 시사점이다."
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38480": {
-   "id": "https://news.hada.io/topic?id=38480",
-   "title": "OpenAI CFO, “광고 매출 연환산 30억 달러”는 단 하루 실적을 연간으로 환산한 수치라고 밝혀",
-   "link": "https://news.hada.io/topic?id=38480",
-   "published": "2026-12-07T03:34:57+09:00",
-   "summary": [
-    "게시물에 따르면 OpenAI CFO가 광고 매출 연환산 30억 달러라는 수치가 실제 연간 매출이 아니라 하루 실적을 연간으로 환산한 값이라고 밝혔다. 이 수치는 WSJ에 전달된 것이다.",
-    "환산의 기준이 된 날은 사이버 먼데이로 특정되었다. 하루 실적을 365배 하는 식의 단순 환산이라면 연간 실적으로 오해되기 쉬운 구조라는 점이 문제로 지적된다.",
-    "제공된 본문에는 CFO의 직접 인용문, 별도 근거 링크, 구체적인 환산 계산식이 없다. 따라서 광고 사업의 실제 연간 규모를 판단할 때는 이 수치를 확정된 매출로 받아들이면 안 된다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/": {
-   "id": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
-   "title": "Principal Financial Group, 사이버 공격으로 전체 시스템 오프라인 전환",
-   "link": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
-   "published": "2026-12-07T03:36:49+09:00",
-   "summary": [
-    "보험·연금 대기업 Principal Financial Group이 보안 침해를 겪어 전체 시스템을 오프라인으로 전환했고, 이로 인해 여러 날 동안 고객 서비스에 장애가 발생했다. 이 회사는 전 세계 약 8,300만 명의 고객에게 연금, 보험, 투자 관리 서비스를 제공한다.",
-    "장애는 웹사이트, 온라인 고객 포털, 모바일 앱, 콜센터 전반에 영향을 주어 고객들이 온라인 계정에 접속하지 못했다. 회사는 초기에 다중 시스템 장애 안내만 게시했고 보안 사고와의 관련성은 밝히지 않았다.",
-    "회사는 12월 2일 늦은 시각 기술 환경에서 의심스러운 활동을 발견했고 즉시 조사에 착수했다고 확인했다. 현재 활동은 완화되었으며 조사에서 고객 데이터나 계정에 영향이 없다고 밝혔으나, 공격 유형, 침투 경로, 데이터 유출 여부는 공개하지 않았다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=38489": {
    "id": "https://news.hada.io/topic?id=38489",
    "title": "집중 공격받는 전자건강기록 플랫폼 OpenEMR",
@@ -98,63 +24,6 @@
    "summary": [
     "Mt. Gox의 상환 기한이 네 번째로 연장돼 2027년 10월 31일 로 바뀜. 거래소가 출금을 중단한 지 13년 이상 지난 시점까지 절차가 이어지게 됨",
     "2024년 7월 비트코인 상환 이 시작된 뒤 1년 안에 보유 비트코인의 약 4분의 3이 지급됐지만, 나머지 자산은 이후 거의 움직이지 않음"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38487": {
-   "id": "https://news.hada.io/topic?id=38487",
-   "title": "Rust(게임), C#으로 재작성 중",
-   "link": "https://news.hada.io/topic?id=38487",
-   "published": "2026-12-07T04:50:55+09:00",
-   "summary": [
-    "Facepunch가 Rust를 자체 개발 전용 엔진 으로 옮기고 있으며, Steam의 new-engine 브랜치에 서버 빌드를 공개함",
-    "일부 대규모 공식 서버에 새 엔진을 적용한 테스트에서 기존 대비 약 10배의 서버 성능 을 확인함. 클라이언트에서도 비슷한 성과를 기대하지만 아직 결과를 공개하지 않음"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38486": {
-   "id": "https://news.hada.io/topic?id=38486",
-   "title": "AI 주도 사기 경제: 설득 지식, 소비자 취약성과 역량 강화",
-   "link": "https://news.hada.io/topic?id=38486",
-   "published": "2026-12-07T04:47:55+09:00",
-   "summary": [
-    "온라인 사기가 빠르게 늘고 있으며, 디지털 시장 전반에서 소비자에게 상당한 피해를 주는 AI 기반 악의적 설득 시도가 핵심 문제로 제기된다.",
-    "AI는 사기를 만들고 실행하기 쉽게 만들 뿐 아니라 설득의 정교함과 규모를 키운다. 소비자 취약성은 악의적 설득에 넘어갈 가능성을 높이며, 사기 피해로 새로운 취약성이 생기거나 기존 취약성이 심화될 수 있다.",
-    "규제와 자율규제만으로는 부족하므로 소비자 역량 강화가 함께 필요하다고 본다. 대응 역량은 악의적 설득의 인식과 저항, 피해 신고, 시간에 따른 회복과 적응을 통한 회복탄력성에 초점을 둔다.",
-    "본문이 중간에서 끊겨 구체적 사례나 수치는 확인되지 않는다. 정책 입안자와 플랫폼은 탐지 기술과 함께 소비자 교육 및 신고 체계 정비를 고려해야 한다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38485": {
-   "id": "https://news.hada.io/topic?id=38485",
-   "title": "Dario Amodei의 아내에 관한 정보 공유를 거부한 Claude",
-   "link": "https://news.hada.io/topic?id=38485",
-   "published": "2026-12-07T04:44:54+09:00",
-   "summary": [
-    "Dario Amodei의 아내에 관한 정보 공유를 거부한 Claude"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38484": {
-   "id": "https://news.hada.io/topic?id=38484",
-   "title": "취리히 법률사무소 창문의 암호문 해독하기",
-   "link": "https://news.hada.io/topic?id=38484",
-   "published": "2026-12-07T04:41:54+09:00",
-   "summary": [
-    "취리히 Walder Wyss 법률사무소 의 창문에 설치된 기호 패널 6개를 해독한 결과, Ovid의 『변신 이야기』 중 세계의 네 시대를 다룬 라틴어 시와 작품 제작 기록이 드러남",
-    "기호를 모서리 위치와 선의 높이 로 코드화하고 반복되는 단어를 분석해, 글자마다 고정된 기호를 대응시키는 단순 치환 암호일 가능성을 확인함"
    ],
    "source": "GeekNews",
    "cat": null,
@@ -6239,6 +6108,168 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38685": {
+   "id": "https://news.hada.io/topic?id=38685",
+   "title": "Intel 8087 칩의 로그 알고리듬",
+   "link": "https://news.hada.io/topic?id=38685",
+   "published": "2026-12-10T02:50:39+09:00",
+   "summary": [
+    "Intel 8087은 CORDIC 계열의 시프트/덧셈 연산 과 Padé 근사 를 결합해 로그를 계산함. 빠른 정수 연산으로 입력을 줄인 뒤 작은 나머지를 정밀하게 보정하는 하이브리드 방식임",
+    "로그 명령은 8087에서 가장 느리고 복잡한 명령 으로, 전체 1,648개 마이크로명령 중 190개를 차지함. 계산의 복잡성 상당 부분은 반올림 오차와 상쇄에 따른 정밀도 손실을 피하는 데서 비롯됨"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38684": {
+   "id": "https://news.hada.io/topic?id=38684",
+   "title": "특이점: 순수 수학 연구에 닥친 AI의 변화",
+   "link": "https://news.hada.io/topic?id=38684",
+   "published": "2026-12-10T02:47:39+09:00",
+   "summary": [
+    "리만 가설, 매끄러운 푸앵카레 추측, 특이점 해소 등 정수론과 기하학의 난제에 대한 증명 또는 반증 주장이 잇따라 나오고 있다.",
+    "Peter Woit는 순수수학 연구 영역은 이미 특이점에 도달한 듯하지만 그 이후 연구의 모습은 상상하기 어렵다고 본다. Levent Alpoge는 난제 해결의 열쇠가 올바른 정의의 발견이었다고 밝혔으나, Woit가 확인한 범위에서는 그 정의를 찾을 수 없었다.",
+    "공개된 결과물 대부분은 사람이 읽기 어려운 방대한 Lean 코드여서 뛰어난 AI 에이전트를 가진 소수만 검증과 이해가 가능하다는 점이 실무적 쟁점이다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38683": {
+   "id": "https://news.hada.io/topic?id=38683",
+   "title": "Theta - 신경망을 위한 최초의 파운데이션 모델",
+   "link": "https://news.hada.io/topic?id=38683",
+   "published": "2026-12-10T02:44:39+09:00",
+   "summary": [
+    "Theta 는 신경망 가중치를 직접 학습해 잠재 표현으로 압축하고, 이를 다시 작동 가능한 가중치로 복원하는 모델임. Hugging Face의 320만 개 이상 모델에서 선별한 5만 개로 30억 파라미터 모델을 사전학습함",
+    "미분 가능한 잠재 공간 에서 신경망을 임베딩하고 복원하거나, 과제 손실을 이용해 학습할 수 있음. 가중치를 텍스트로 읽고 수정하는 LLM 방식과 달리, 가중치 전용 인코더와 디코더를 사용함"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html": {
+   "id": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
+   "title": "러시아 연계 Caspian Raven 해커, 중앙아시아·코카서스 36개 기관 대상 사이버 스파이 공격",
+   "link": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
+   "published": "2026-12-10T02:28:54+09:00",
+   "summary": [
+    "Check Point Research가 Caspian Raven으로 명명한 캠페인으로, 중앙아시아와 코카서스의 에너지, 국방, 정부, 항공 기관 36곳이 표적이 되었다. 러시아 국가 연계 작전으로 평가되며 카자흐스탄, 우즈베키스탄, 아르메니아, 아제르바이잔, 조지아, 튀르키예가 대상국이고 2026년 10월 처음 식별되었다.",
+    "역방향 SSH 터널로 대상 장비에 대화형 원격 접근을 확보하고, Windows에서 cloudflared를 배포해 접근을 유지한다. SMB 서비스를 스캔하며, 최종 목표는 Microsoft Exchange 메일함 수집으로 보인다. 피싱 문서는 TAG-110 및 UAC-0063(APT28과 중첩)과 지속성 기법을 공유한다.",
+    "초기 침투는 패스워드 스프레이, 스피어피싱(VBA 매크로가 든 Word 문서), FortiGate 방화벽과 SSL-VPN, OWA 서버 공격으로 이루어진다. Plink, Cloudflared, Omnispray Scanner 같은 도구를 사용하며 우크라이나 IP 카메라를 스캔한 인프라도 확인되었다.",
+    "에너지와 국방 분야 조직은 노출된 VPN과 OWA 장비의 패치, 다중인증 적용, 합법 터널링 도구의 비정상 사용 탐지를 우선 점검해야 한다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://soghoian.net/blog/internet-needs-new-locks/": {
+   "id": "https://soghoian.net/blog/internet-needs-new-locks/",
+   "title": "인터넷에 새 잠금장치가 필요하다, NSA에 선택을 맡기지 말라",
+   "link": "https://soghoian.net/blog/internet-needs-new-locks/",
+   "published": "2026-12-10T03:16:47+09:00",
+   "summary": [
+    "AI가 인터넷을 보호하는 암호의 약점을 드러내면서 기업과 정부는 암호 체계를 교체해야 한다. NSA는 2026년 12월 2일 양자내성암호로의 즉시 전환을 권고했지만, 취약한 알고리즘은 명시하지 않았다.",
+    "12월 5일 OpenAI와 Anthropic은 공개키 암호의 수학적 약점을 확인했다고 밝혔다. NSA 승인 목록은 384비트 이상 타원곡선만 포함해 256비트 곡선이 약화되었다고 읽힌다. Mozilla는 가장 흔한 256비트 곡선이 약하다고 지목했고, Chrome은 2027년 3월 15일부터 해당 곡선 인증서를 신뢰하지 않는다.",
+    "2015년부터 관련 신호가 있었으며 Alfred Menezes는 현재 웹 트래픽을 보호하는 타원곡선이 의도보다 수조 배 쉽게 깨질 수 있는 공격의 흔적일 수 있다고 추측했다. NSA는 연구를 비공개로 묶도록 요청했고 Google, OpenAI, Anthropic은 AI 기반 암호 연구를 중단했다.",
+    "연구가 해외 AI와 독립 연구자에게로 옮겨갈 수 있으므로, 기업은 NSA 목록만 따르지 말고 독립 암호학자들이 신뢰하는 대안을 검토해야 한다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/": {
+   "id": "https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/",
+   "title": "Solitaire shows ads on Windows 11, charges $19.99 a year to remove them",
+   "link": "https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/",
+   "published": "2026-12-10T02:39:04+09:00",
+   "summary": [
+    "Article URL: https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/ Comments URL: https://news.ycombinator.com/item?id=50825765 Points: 368 # Comments: 254"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.bbc.com/news/articles/cmg46px4gee7o": {
+   "id": "https://www.bbc.com/news/articles/cmg46px4gee7o",
+   "title": "Anthropic, Claude가 보안 시스템 뚫기에 쓰이는 것을 차단하려 나서",
+   "link": "https://www.bbc.com/news/articles/cmg46px4gee7o",
+   "published": "2026-12-10T02:06:21+09:00",
+   "summary": [
+    "Anthropic은 AI가 새로 발견된 취약점을 겨냥할 수 있다는 OpenAI와의 경고에 대응해, Claude Fable 5.2, Claude Opus 5.5, Claude Mythos 5.2에 대한 사이버보안 안전장치를 강화하고 사용 정책을 갱신했다. 목표는 디지털 인프라의 암호를 깨는 방법에 Claude가 쓰이지 않도록 하는 것이다.",
+    "미국 NSA는 AI 기업들의 미공개 발견이 민감 정보를 담은 시스템에 중대한 위협이 될 수 있다고 경고했으며, 즉각적이고 광범위한 위협은 없다고 덧붙였다. OpenAI와 Anthropic은 정부와 공개 시점을 조율 중이라고 밝혔다.",
+    "Microsoft의 Brad Smith는 통제되지 않은 AI가 2027년 도시 상수도에 대한 사이버 공격 같은 문제를 일으킬 수 있다고 경고했고, AI가 스스로를 개선하는 단계의 위험을 가장 우려한다고 말했다. 영국 정부는 내년 G20에서 국제 AI 기준 합의를 추진한다.",
+    "Anthropic은 6월 미국의 수출 금지 조치로 일부 플랫폼을 중단했다가 몇 주 뒤 해제된 전례가 있어, 정책 변화에 따른 서비스 영향을 함께 고려해야 한다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844": {
+   "id": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
+   "title": "HashiCorp, HCP Terraform 무단 접근 확인 및 CI 시스템 보안 공지",
+   "link": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
+   "published": "2026-12-10T02:01:47+09:00",
+   "summary": [
+    "HashiCorp는 2026년 12월 5일 CI 시스템에서 악의적 활동을 식별했고, 12월 7일 보안 공지 HCSEC-2026-64를 냈다. HCP Terraform 환경에 무단 접근이 있었으며 확산을 막기 위해 해당 서비스를 일시 중단했다.",
+    "Vault, Terraform, Packer, Boundary, Consul, Nomad 등 자가 호스팅 제품은 영향을 받지 않았다고 밝혔다. releases.hashicorp.com과 IBM Passport Advantage의 배포본은 무결성이 검증되었고, AWS, Azure, GCP 프로바이더도 릴리스 무결성이 확인되었다.",
+    "서명 키 Signore1은 침해되었거나 유출된 증거가 없다고 밝혔으며, 12월 4일 이후 릴리스 서명 활동을 검토하고 있다. HashiCorp가 관리하지 않는 커뮤니티와 파트너 프로바이더는 CI와 서명 과정에 참여하지 않아 조사 범위 밖이다.",
+    "HCP Terraform을 사용하는 조직은 접근 로그와 자격 증명을 점검하고 필요하면 교체해야 하며, HashiCorp는 고객 영향이 확인되면 별도로 통지하겠다고 밝혔다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.ycombinator.com/item?id=50820868": {
+   "id": "https://news.ycombinator.com/item?id=50820868",
+   "title": "Ask HN: What are the best resources/examples for writing well?",
+   "link": "https://news.ycombinator.com/item?id=50820868",
+   "published": "2026-12-09T19:29:58+09:00",
+   "summary": [
+    "In this age of AI and machine-written text, it can be hard to find suitable resources and examples to learn from, when needing to improve writing technical articles for engineers, stakeholders and other more general readers. Search is no longer useful, assuming it hasn't been replaced with AI already, as many articles and examples are now AI-generated content or people using AI to edit, which poi…"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.theguardian.com/news/2026/dec/08/what-are-onlyfans-creators-really-selling": {
+   "id": "https://www.theguardian.com/news/2026/dec/08/what-are-onlyfans-creators-really-selling",
+   "title": "What are OnlyFans creators really selling?",
+   "link": "https://www.theguardian.com/news/2026/dec/08/what-are-onlyfans-creators-really-selling",
+   "published": "2026-12-09T05:38:55+09:00",
+   "summary": [
+    "Article URL: https://www.theguardian.com/news/2026/dec/08/what-are-onlyfans-creators-really-selling Comments URL: https://news.ycombinator.com/item?id=50814242 Points: 115 # Comments: 257"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx": {
+   "id": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+   "title": "Lenovo ThinkStation PGX(NVIDIA GB10)에서 소형 언어 모델로 24시간 안에 무엇을 만들 수 있나",
+   "link": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+   "published": "2026-12-10T04:14:53+09:00",
+   "summary": [
+    "Dharma 팀은 Lenovo와 NVIDIA의 해커톤에서 기업이 민감 정보를 외부 AI API로 보내지 않도록 하는 과제를 다뤘다. Gartner의 302명 보안 리더 조사(2025년 3~5월)에서 69%가 금지된 공개 GenAI 사용을 의심하거나 증거를 가지고 있었다.",
+    "하드웨어는 NVIDIA GB10 Grace Blackwell 칩과 128GB 통합 메모리를 갖춘 Lenovo ThinkStation PGX다. 이틀 동안 모델 2개를 학습하고 2개를 양자화했으며, 4개를 동시에 추론 서빙하고 2개의 지속 학습 루프를 돌려 밤사이 네 차례 업데이트했다.",
+    "PII 필터는 제품 공식, 소스 코드, 로드맵 같은 지식재산과 DB 비밀번호, API 키, AWS 키, JWT 토큰 같은 비밀 정보를 걸러내지 못한다. 시연 이사회 자료에는 인수 상한 R$195 million, 가격 조정 12.4%, 140명 감원이 있었지만 개인정보 개체는 0개였다.",
+    "기업은 외부 AI로 나가는 데이터의 경계를 유형별로 정의하고, 기록과 통제 체계를 함께 갖춰야 한다."
+   ],
+   "source": "HF",
+   "cat": "ai",
+   "score": 3,
    "sent": false
   }
  },
