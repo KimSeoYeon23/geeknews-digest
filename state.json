@@ -1,62 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=38464": {
-   "id": "https://news.hada.io/topic?id=38464",
-   "title": "Nix를 위해 설계한 소프트웨어",
-   "link": "https://news.hada.io/topic?id=38464",
-   "published": "2026-12-06T22:01:42+09:00",
-   "summary": [
-    "Nix의 불변성 과 빌드 시점에 확정된 의존성 정보를 소프트웨어 설계에 활용하면, 실행할 때마다 의존성을 탐색하고 캐시를 재검증하는 작업을 줄일 수 있음",
-    "대부분의 Nixpkgs 패키지 는 변경 가능한 파일시스템을 전제로 만들어졌으며, Nix 저장소에서 실행하기 위해 경로 수정과 래퍼 등의 호환 계층에 의존함"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38463": {
-   "id": "https://news.hada.io/topic?id=38463",
-   "title": "Show GN: 론칫 매출 성적표 - 배달앱·카드 정산 엑셀로 매출이 새는 요일·채널 찾기",
-   "link": "https://news.hada.io/topic?id=38463",
-   "published": "2026-12-06T21:57:14+09:00",
-   "summary": [
-    "특정 요일이 3주 연속 평균보다 낮은지",
-    "채널 매출이 2주 새 20% 넘게 빠졌는지"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38462": {
-   "id": "https://news.hada.io/topic?id=38462",
-   "title": "Show GN: mac-ops - 지운 걸 72시간 안에 되돌릴 수 있는 Mac 자동 정리 CLI",
-   "link": "https://news.hada.io/topic?id=38462",
-   "published": "2026-12-06T21:57:08+09:00",
-   "summary": [
-    "옮김: 설치돼 있지 않거나 실행 중이지 않은 앱의 30일 넘은 캐시, 오래된 임시 파일·크래시 리포트, 7일 넘은 로그, 지운 앱이 남긴 캐시",
-    "보고만: 지운 앱의 설정·데이터 폴더"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38461": {
-   "id": "https://news.hada.io/topic?id=38461",
-   "title": "LLM이 제안한 노트 병합을 버그로 보고 프롬프트를 세 번 고쳤는데, 맞는 제안이었다",
-   "link": "https://news.hada.io/topic?id=38461",
-   "published": "2026-12-06T21:51:21+09:00",
-   "summary": [
-    "기사를 넣으면 LLM이 개념·인물별 노트를 만들고, 뒤따르는 정리 단계에서 LLM이 비슷한 노트를 합치자고 제안하는 Obsidian 플러그인을 개발하던 중의 일이다. 같은 기사에서 일부러 나눈 노트를 바로 다음 단계가 합치자고 하자, 처음에는 두 단계 기준이 어긋난 버그로 보고 AI 코딩 에이전트와 원인을 찾았다.",
-    "노트 생성 프롬프트를 세 번 고치면서 기사마다 3번씩 실측했고(LLM 호출 123번), 문제 노트 수는 15번 중 6 → 3 → 0 → 4번으로 변했다. 다만 고칠 때마다 노트가 너무 굵어지거나 너무 잘게 쪼개지는 부작용이 생겼다.",
-    "결국 원래 의심했던 병합 제안이 오히려 맞은 것으로 드러났고, 노트 분할 기준과 병합 기준을 함께 맞춰야 한다는 교훈을 얻었다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=38471": {
    "id": "https://news.hada.io/topic?id=38471",
    "title": "Show GN: Claude Code·Cursor 토큰 소모를 줄이는 100% 로컬 MCP 서버 CDX Code Booster (MIT 오픈코어)",
@@ -128,20 +71,6 @@
    "score": 0,
    "sent": false
   },
-  "https://news.hada.io/topic?id=38466": {
-   "id": "https://news.hada.io/topic?id=38466",
-   "title": "Gaia, 우리 은하와 그 너머의 별 20억 개를 담은 지도 공개",
-   "link": "https://news.hada.io/topic?id=38466",
-   "published": "2026-12-06T22:32:52+09:00",
-   "summary": [
-    "ESA가 Gaia Data Release 4(DR4) 로 66개월간 수집한 관측 자료를 공개함. 별과 기타 천체 28억 개에 대한 관측 1조 5,000억 건으로, 새 데이터 규모는 400TB를 넘음",
-    "동반성의 미세한 흔들림으로 휴면 블랙홀 23개 를 추가 발견함. 가장 무거운 휴면 블랙홀과 지구에서 가장 가까운 것으로 알려진 블랙홀이 포함됨"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/": {
    "id": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
    "title": "Monash IVF 데이터 유출, 난임 치료 및 환자 정보 노출",
@@ -155,35 +84,6 @@
    "source": "Bleeping",
    "cat": "security",
    "score": 4,
-   "sent": true
-  },
-  "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb": {
-   "id": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-   "title": "LLM이 만든 UI의 악취(Smell)와 회피 방법",
-   "link": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-   "published": "2026-12-06T22:36:11+09:00",
-   "summary": [
-    "LLM이 생성한 소프트웨어 UI에 동기 없는 장식이 과도하게 들어가는 문제를 다룬 가이드다. 영화의 '동기 없는 카메라 워크'에 빗대어, 스크롤 패럴랙스, 보라색 발광 구체, 글래스모피즘 블러, 불필요한 메타데이터 라벨 같은 요소를 악취로 정의한다.",
-    "원인으로는 LLM이 2019~2024년 웹에서 수집한 평균적 디자인 패턴으로 수렴하는 분포 수렴 현상과, 사람 평가자가 화려하고 완성도 있어 보이는 결과에 높은 점수를 주는 RLHF의 과장 편향이 제시된다. 또한 구현 지시문의 맥락이 UI 문구로 새어 나오는 Context Leakage도 주요 원인으로 꼽힌다.",
-    "대표 악취로 모노스페이스 아이브로(eyebrow) 라벨, 내부 아키텍처를 사용자에게 설명하는 문구, 과장된 기술 배지 등을 든다. 해결책은 각 장식 요소가 상태 변화를 알리거나 다음 행동을 안내하는지 묻고, 그렇지 않으면 제거하는 것이다. 본문 일부만 확인되어 전체 규칙 목록은 원문을 참고해야 한다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.potluria.com/blog/local-models-are-good-enough-now": {
-   "id": "https://www.potluria.com/blog/local-models-are-good-enough-now",
-   "title": "로컬 모델은 이제 충분히 쓸 만하다",
-   "link": "https://www.potluria.com/blog/local-models-are-good-enough-now",
-   "published": "2026-12-06T21:32:50+09:00",
-   "summary": [
-    "Potluria 블로그에 게시된 글로, 로컬에서 실행하는 LLM 모델이 실사용에 충분한 수준에 도달했다는 주제를 다룬 것으로 보인다. 해커뉴스에서 201포인트와 댓글 127개를 받았다.",
-    "본문 내용이 수집되지 않아 구체적인 벤치마크 수치, 모델명, 비교 결과는 확인할 수 없다. 따라서 어떤 모델과 작업 범위를 근거로 이런 판단을 내렸는지는 원문과 댓글을 통해 확인해야 한다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 3,
    "sent": true
   },
   "https://news.hada.io/topic?id=38476": {
@@ -6139,6 +6039,118 @@
    "source": "카카오",
    "cat": "ai",
    "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38672": {
+   "id": "https://news.hada.io/topic?id=38672",
+   "title": "Kodak, 장기 기록 보존을 위한 마이크로필름 생산 재개",
+   "link": "https://news.hada.io/topic?id=38672",
+   "published": "2026-12-09T21:32:04+09:00",
+   "summary": [
+    "Kodak이 마이크로필름 제조에 복귀 함. 정부 기관, 대학, 도서관 등이 디지털 저장과 아날로그 보존을 병행해 사이버 공격과 데이터 손실에 대비하도록 지원함",
+    "새 제품군은 2027년부터 전 세계에 공급 될 예정이며, 영국의 마이크로필름 및 디지털화 전문업체 Genus 가 독점 유통을 맡음"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38670": {
+   "id": "https://news.hada.io/topic?id=38670",
+   "title": "War Thunder 공식 포럼 폐쇄",
+   "link": "https://news.hada.io/topic?id=38670",
+   "published": "2026-12-09T20:38:34+09:00",
+   "summary": [
+    "War Thunder 공식 포럼 이 12월 28일부터 읽기 전용으로 전환되며, 2월 8일 이후 완전히 삭제될 예정임",
+    "포럼 삭제 시 게시물, 댓글, 메시지를 포함한 모든 포럼 데이터 가 삭제되므로, 보관할 콘텐츠는 미리 저장해야 함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38669": {
+   "id": "https://news.hada.io/topic?id=38669",
+   "title": "AI에 반대하는 동기가 궁금하다",
+   "link": "https://news.hada.io/topic?id=38669",
+   "published": "2026-12-09T20:35:34+09:00",
+   "summary": [
+    "John Carmack은 AI 반대의 동기 가 경제적 위협만으로 설명되지는 않으며, 연대 의식이나 집단 역학이 독립적 판단 대신 동기화된 추론을 증폭하는 듯하다고 봄",
+    "도구의 발전 은 창작의 중심에 있었으며, 기존 기술의 대체와 가치 하락으로 일부가 불이익을 받더라도 전체적으로는 그 대가를 치를 가치가 있다고 봄"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38668": {
+   "id": "https://news.hada.io/topic?id=38668",
+   "title": "TPDE로 rustc 속도 높이기",
+   "link": "https://news.hada.io/topic?id=38668",
+   "published": "2026-12-09T20:02:37+09:00",
+   "summary": [
+    "TPDE 는 LLVM과 같은 IR을 사용하는 대체 코드 생성 백엔드로, 낮은 최적화 수준의 디버그 빌드에서 Clang과 rustc의 백엔드 작업을 LLVM보다 10~20배 빠르게 처리함",
+    "초기 통합에서는 백엔드 작업량이 크게 줄어도 전체 컴파일 시간은 거의 줄지 않았으며, 직렬 IR 생성 때문에 빨라진 백엔드 작업 스레드가 대기하는 병목이 있었음"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38667": {
+   "id": "https://news.hada.io/topic?id=38667",
+   "title": "새로운 독학자들",
+   "link": "https://news.hada.io/topic?id=38667",
+   "published": "2026-12-09T19:35:29+09:00",
+   "summary": [
+    "온라인 평생교육 시장 은 지적 호기심뿐 아니라 대학 교육비 상승, 학자의 고용 불안, 외로움과 소속감에 대한 갈망을 바탕으로 성장하고 있음",
+    "교육의 접근성 확대 가 곧 참여의 평등을 뜻하지는 않음. 비공식 학습 참여자는 이미 고등교육을 받은 사람에게 치우쳐 있으며, 인문학은 청년기의 기초 교육에서 노년기의 여가로 밀려나고 있음"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html": {
+   "id": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
+   "title": "연구진, gVisor 취약점 4개를 연쇄 공격해 컨테이너 샌드박스를 탈출하고 호스트 루트 권한 획득",
+   "link": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
+   "published": "2026-12-09T21:40:00+09:00",
+   "summary": [
+    "Google이 만든 오픈소스 샌드박스 gVisor에서 취약점 4개가 발견됐다. 악성 컨테이너 이미지를 실행하면 호스트 머신에서 root 권한으로 코드를 실행할 수 있으며, 취약점 발견 플랫폼 Xint 연구진이 이를 공개했다. 기본 설정에서도 탈출이 가능했다.",
+    "gVisor는 컨테이너의 시스템 콜을 호스트 Linux 커널에 전달하지 않고 자체 애플리케이션 커널인 Sentry에서 사용자 공간으로 처리한다. 취약점 중 3개는 기본 시스콜 가로채기 구성요소인 systrap에 있고, 나머지 1개는 호스트 파일에 직접 접근하게 하는 기본 기능 DirectFS에 있다. 한 버그는 헬퍼 스레드 설정 실패 시 쓰기 가능한 메모리를 남기고, 다른 버그는 새로 생성된 헬퍼 프로세스 확인 결과를 검증 없이 신뢰하며, 또 다른 버그는 seccomp 알림 핸들을 두 소유자가 함께 갖게 한다. 마지막 버그는 파일 종류를 확인하기 전에 호스트 파일의 쓰기 핸들을 연다.",
+    "연구진의 테스트에서 연쇄 공격으로 호스트 루트 디스크에 대한 읽기·쓰기 권한을 얻었으며, 특별한 플래그나 추가 설정은 필요하지 않았다. 영향 버전은 release-20261019.0부터 release-20261109.0까지다. 현재 실제 공격 사례는 보고되지 않았고 CVE도 아직 부여되지 않았다.",
+    "대응책은 release-20261130.0 이상으로 업데이트하는 것이며, runsc 바이너리, containerd shim, 사이드카 바이너리를 모두 함께 갱신해야 한다. 특정 릴리스 날짜에 고정(pin)한 환경은 보안 백포트를 받지 못하므로 주의가 필요하다. 또한 최초 DirectFS 패치가 우회 가능하다는 추가 보고가 제출됐으나, 영향 범위와 수정 여부는 아직 확인되지 않았다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/": {
+   "id": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/",
+   "title": "Microsoft resolves SQL Server issues caused by Windows updates",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/",
+   "published": "2026-12-09T20:56:28+09:00",
+   "summary": [
+    "Microsoft has fixed a known issue that triggers SQL Server performance and stability problems after installing Windows updates released since the October 2026 Patch Tuesday. [...]"
+   ],
+   "source": "Bleeping",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://essenceia.github.io/projects/expresso/": {
+   "id": "https://essenceia.github.io/projects/expresso/",
+   "title": "Building a networking switch ASIC chip",
+   "link": "https://essenceia.github.io/projects/expresso/",
+   "published": "2026-12-09T12:59:54+09:00",
+   "summary": [
+    "Article URL: https://essenceia.github.io/projects/expresso/ Comments URL: https://news.ycombinator.com/item?id=50818230 Points: 118 # Comments: 10"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
    "sent": false
   }
  },
