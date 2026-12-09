@@ -59,34 +59,6 @@
    "score": 3,
    "sent": true
   },
-  "https://news.hada.io/topic?id=38478": {
-   "id": "https://news.hada.io/topic?id=38478",
-   "title": "운동은 주로 단백질 분해를 줄여 근육 크기를 키울 수도 있음",
-   "link": "https://news.hada.io/topic?id=38478",
-   "published": "2026-12-07T02:54:14+09:00",
-   "summary": [
-    "생쥐의 mTORC1 신호를 억제 하자 지속적인 기계적 과부하에 따른 근원섬유 수와 굵기 증가가 크게 줄어들어, 근육 성장의 초미세구조 적응에서 이 신호의 역할을 확인함",
-    "mTORC1은 단백질 합성을 촉진하기보다 단백질 분해를 제한해 축적을 허용 할 수 있다는 모델을 제안함"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38477": {
-   "id": "https://news.hada.io/topic?id=38477",
-   "title": "기본 하드웨어의 4MB Macintosh Plus에서 실행하는 Linux 7.3",
-   "link": "https://news.hada.io/topic?id=38477",
-   "published": "2026-12-07T02:51:14+09:00",
-   "summary": [
-    "Nugget Linux 는 MMU가 없는 7.83MHz 68000 CPU와 RAM 4MB를 갖춘 Macintosh Plus에서 메인라인 Linux를 실행하며, 800KB 플로피로 부팅함",
-    "단일 플로피 구성 은 네트워크 없는 BusyBox 셸을, 플로피 2장 구성 은 네트워크와 데스크톱을 제공함"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/": {
    "id": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
    "title": "Principal Financial Group, 사이버 공격으로 전체 시스템 오프라인 전환",
