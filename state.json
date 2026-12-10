@@ -1,94 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=38539": {
-   "id": "https://news.hada.io/topic?id=38539",
-   "title": "Show HN: 독일 Enigma 암호 기계의 작동 원리를 단계별로 살펴보기",
-   "link": "https://news.hada.io/topic?id=38539",
-   "published": "2026-12-07T21:36:32+09:00",
-   "summary": [
-    "배터리와 전구로 이루어진 단순 회로부터 로터, 반사판, 회전 기구, 플러그보드 까지 직접 조작하며 Enigma의 암호화 원리를 살펴볼 수 있는 대화형 해설임",
-    "키를 누를 때마다 로터가 회전 해 문자 치환 규칙이 바뀌며, 고정된 치환 암호의 문자 빈도 분석 취약점을 보완함"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/": {
-   "id": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
-   "title": "TeamViewer, 최고 심각도 원격코드실행 취약점 체인 긴급 패치 촉구",
-   "link": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
-   "published": "2026-12-07T21:21:42+09:00",
-   "summary": [
-    "원격 접속 소프트웨어 업체 TeamViewer는 공격자가 미패치 시스템에서 원격으로 코드를 실행할 수 있는 취약점 체인을 수정했다고 밝히고 고객에게 즉시 업데이트를 권고했다. 취약점은 CVE-2026-125690으로 최고 심각도이며, TeamViewer Remote, Tensor, ONE에 영향을 준다.",
-    "인증 없이 공격할 수 있고 공격 복잡도가 낮으며 사용자 상호작용도 필요하지 않다. 회사는 PoC 공개나 실제 악용 흔적은 확인되지 않았다고 밝혔고, 기술 세부 정보는 고객이 업데이트할 시간을 주기 위해 공개하지 않았다.",
-    "회사는 서버 측 보호 조치로 영향받는 버전 기기가 기존에 연결된 파트너의 접속만 허용하도록 했다. 패치를 즉시 적용할 수 없는 고객에게는 모든 TeamViewer 앱과 서비스를 중지하라고 안내했으며, DEX, Frontline, Engage는 영향이 없다고 밝혔다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210046": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210046",
-   "title": "부산시설공단 해킹…공영주차장 이용객 차량번호·신용카드 번호 유출 우려",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210046",
-   "published": "2026-12-07T22:51:06+09:00",
-   "summary": [
-    "부산시설공단이 운영하는 공영주차장의 구형 주차정보시스템에서 악성코드에 의한 개인정보 유출 의심 정황이 12월 4일경 확인됐다. 유출 가능성이 있는 항목은 이름, 차량번호, 휴대전화번호, 일부 신용카드 번호로, 공단은 12월 7일 홈페이지에 안내문을 공개하고 사과했다.",
-    "공단은 사고를 인지한 즉시 해당 시스템에 긴급 보안점검과 네트워크 격리 조치를 실시했다. 사고 원인, 실제 유출 여부, 피해 인원, 데이터 반출 규모, 악성코드 종류와 최초 침투 경로는 아직 공개되지 않았다.",
-    "이번 사고는 현재 사용 중인 신규 시스템이 아니라 구형 시스템에서 발생했고 과거 이용객의 카드번호가 남아 있었다는 점이 문제다. 명의도용, 보이스피싱, 파밍 등 2차 피해가 우려되며, 구형 시스템의 개인정보 파기와 암호화 적용 여부를 점검할 필요가 있다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210045": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210045",
-   "title": "[단독] 부산디자인진흥원 아시아디자인플랫폼 해킹…개인정보 유출 확인, 서비스 전면 중단",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210045",
-   "published": "2026-12-07T22:40:12+09:00",
-   "summary": [
-    "부산디자인진흥원이 운영하는 아시아디자인플랫폼(ADP)이 외부 해킹을 받아 일부 개인정보가 유출된 사실이 확인됐다. 진흥원은 12월 3일 사고를 최초 인지했고, 12월 4일 개인정보 유출 가능성 통지 및 피해 예방 안내문(공고 제2026-191호)을 공개했다.",
-    "외부 공격자가 시스템에 불법 접근해 일부 첨부파일을 무단 다운로드했으며, DB와 서버에 대한 비인가 접근 정황도 발견됐다. 조사 대상 침해 기간은 10월 3일부터 12월 4일까지 약 두 달이다.",
-    "유출 가능 항목은 회원 아이디, 성명, 생년월일, 연락처, 이메일, 주소, 소속, 비밀번호 관련 정보와 계정 인증정보다. 증빙자료에 포함된 주민등록번호와 금융정보도 유출됐을 가능성이 있어 명의도용과 금융사기 위험이 크며, 진흥원은 12월 3일 서비스를 전면 중단하고 12월 4일 피해 서버의 외부 통신을 차단했다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210044": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210044",
-   "title": "[단독] 행복ICT 해킹, 2022년 서비스 종료한 김포로컬푸드 개인정보까지 유출 정황",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210044",
-   "published": "2026-12-07T22:30:49+09:00",
-   "summary": [
-    "스마트로컬푸드 시스템을 운영하는 재단법인 행복ICT가 해킹을 당해 세종로컬푸드와 김포로컬푸드의 회원, 생산자, 관리자 개인정보가 유출될 가능성이 확인됐다. 특히 2022년 서비스를 종료한 김포로컬푸드의 개인정보까지 남아 있어 위험에 노출됐다.",
-    "행복ICT는 12월 4일 오후 8시 35분경 외부 보안관제로부터 비정상 접근 시도를 통보받았고, 일부 개인정보가 담긴 DB 덤프 파일이 서버 내부에 생성된 것을 확인했다. 같은 날 오후 11시 58분 KISA에 침해사고를 신고했으며, 비인가 접근 차단과 시스템 계정 비밀번호 전면 교체를 진행하고 있다.",
-    "유출 가능 항목은 회원의 이름, 전화번호, 주소, 생년월일, 생산자의 정산계좌 정보, 관리자의 아이디와 암호화된 비밀번호 등이다. 행복ICT는 신용카드 정보, 주민등록번호, 암호화되지 않은 비밀번호는 포함되지 않았다고 밝혔다. 개인정보보호법 제21조에 따라 불필요해진 정보는 지체 없이 파기해야 하므로 위탁업체의 보관·파기 실태와 다른 지역 시스템 피해 여부를 점검할 필요가 있다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210043": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210043",
-   "title": "행복ICT 서버 해킹…세종로컬푸드 회원·생산자 개인정보 유출 우려",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210043",
-   "published": "2026-12-07T22:16:42+09:00",
-   "summary": [
-    "세종로컬푸드 직매장 싱싱장터의 스마트로컬푸드 시스템을 운영·관리하는 행복ICT의 서버가 침해를 당해 회원과 생산자의 개인정보가 유출될 가능성이 제기됐다. 세종로컬푸드는 12월 7일 홈페이지에 개인정보 유출 가능성과 피해 예방 안내문을 공개했다.",
-    "행복ICT는 12월 4일 오후 8시 35분경 DB 서버에 대한 외부 비인가 접근 정황을 인지하고 KISA에 침해사고를 신고했다. 긴급 점검 과정에서 회원, 생산자, 관리자 개인정보가 담긴 DB 덤프 파일이 서버 내부에 생성된 것이 확인됐다.",
-    "행복ICT는 사고 인지 사흘 뒤인 12월 7일 오후 2시 31분경 세종로컬푸드에 사고 사실을 통보했다. 회원은 이름, 전화번호, 주소, 생년월일이, 생산자는 정산계좌 정보가 유출 가능성이 있으며, 실제 외부 반출 여부와 피해 규모는 아직 확인되지 않았다. 생산자 계좌를 노린 보이스피싱과 허위 정산 안내에 대한 주의가 필요하다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
   "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/": {
    "id": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
    "title": "GTA VI 출시를 미끼로 한 사이버범죄: 가짜 클라우드 게임과 카드 탈취 실태",
@@ -118,19 +29,6 @@
    "cat": "security",
    "score": 4,
    "sent": true
-  },
-  "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/tesla-spacex-call-off-merger-talks-ZLBQIjMhclrcAMynQJPV": {
-   "id": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/tesla-spacex-call-off-merger-talks-ZLBQIjMhclrcAMynQJPV",
-   "title": "Tesla, SpaceX Call Off Merger Talks",
-   "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/tesla-spacex-call-off-merger-talks-ZLBQIjMhclrcAMynQJPV",
-   "published": "2026-12-07T21:18:03+09:00",
-   "summary": [
-    "Article URL: https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/tesla-spacex-call-off-merger-talks-ZLBQIjMhclrcAMynQJPV Comments URL: https://news.ycombinator.com/item?id=50794338 Points: 112 # Comments: 67"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210050": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210050",
@@ -302,93 +200,6 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38543": {
-   "id": "https://news.hada.io/topic?id=38543",
-   "title": "인터넷 없이도 문제없다: 통신망 밖 알프스 산장을 위한 LoRa",
-   "link": "https://news.hada.io/topic?id=38543",
-   "published": "2026-12-07T22:36:14+09:00",
-   "summary": [
-    "인터넷 없이 태양광으로만 전력을 공급받는 오스트리아 알프스 산장 에서 약 3km 떨어진 부모님 집까지 LoRa 통신을 시험해, 센서 데이터를 전송할 경로를 확인함",
-    "Python 스크립트와 디지털 표고 모델(DEM) 로 두 장소가 서로 직접 보이는 가시선 조건임을 확인했으며, 이는 무선 통신에 적합한 조건임"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38542": {
-   "id": "https://news.hada.io/topic?id=38542",
-   "title": "TeamViewer의 원격 코드 실행(RCE) 익스플로잇",
-   "link": "https://news.hada.io/topic?id=38542",
-   "published": "2026-12-07T22:33:14+09:00",
-   "summary": [
-    "TeamViewer 클라이언트에서 네트워크를 통해 코드를 실행할 수 있는 취약점 체인이 발견되어 수정됐다. 취약점 번호는 CVE-2026-125690이며 CVSS 3.1 기준 심각도는 10.0점이다. 버그 바운티 프로그램으로 접수됐고, 공지 시점에는 실제 악용 정황이 확인되지 않았다.",
-    "모든 지원 플랫폼에 수정 버전이 제공되며 주요 데스크톱 클라이언트는 15.84.7 이상으로 업데이트해야 한다. 취약 버전 장치에는 서버 측 보호 조치가 적용되어 이전에 연결에 성공한 상대만 접속할 수 있고, 새 연결은 업데이트 후에만 가능하다.",
-    "즉시 업데이트할 수 없다면 해당 장치의 TeamViewer 애플리케이션과 서비스를 중지하는 것이 권고된다. 이 서버 측 조치는 업데이트를 대체하지 않으므로, 원격 지원에 TeamViewer를 쓰는 조직은 설치 버전을 점검하고 바로 패치해야 한다."
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38541": {
-   "id": "https://news.hada.io/topic?id=38541",
-   "title": "처음부터 만드는 임베디드 Rust",
-   "link": "https://news.hada.io/topic?id=38541",
-   "published": "2026-12-07T22:05:01+09:00",
-   "summary": [
-    "ARM Cortex-M0+ 마이크로컨트롤러 에서 외부 런타임이나 HAL에 의존하지 않고 Rust 애플리케이션을 구성하며, 교차 컴파일부터 메모리 배치, 부팅, GPIO, 인터럽트까지 구현함",
-    "no_std 와 링커 스크립트 로 베어메탈 실행 환경을 만들고, 벡터 테이블과 어셈블리 초기화 코드로 스택 설정, RAM 초기화, Rust 함수 호출을 연결함"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38540": {
-   "id": "https://news.hada.io/topic?id=38540",
-   "title": "2026년에 Kindle Paperwhite 1세대(Kindle 5세대) 사용하기",
-   "link": "https://news.hada.io/topic?id=38540",
-   "published": "2026-12-07T21:39:32+09:00",
-   "summary": [
-    "20달러에 구입한 중고 Kindle Paperwhite 1세대 는 2026년에도 EPUB/AZW3 독서용으로 충분히 쓸 만했으며, 큰 PDF는 반응이 느리지만 페이지 넘김은 충분히 빨랐음",
-    "독서만 목적이라면 탈옥은 필요 없음 . 기본 펌웨어가 지원하지 않는 EPUB은 컴퓨터에서 AZW3 등으로 변환해 USB로 복사하면 됨"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html": {
-   "id": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
-   "title": "AI 공격자가 노리는 탐지 공백과 이를 메우는 방법",
-   "link": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
-   "published": "2026-12-07T22:44:30+09:00",
-   "summary": [
-    "AI를 쓰는 공격자는 단일 단계 탐지 규칙을 피하기 위해 공격 기법 하나만 바꾸면 된다. 파일 해시나 악성 도메인처럼 고립된 지표에 의존하는 탐지는 침입 중간에 전술이 바뀌거나 활동이 느리게 분산되면 쉽게 우회당한다.",
-    "다중 계층 탐지는 시그니처·IOC 기반, 행위 기반(예: Sliver C2나 랜섬웨어 행위 탐지), 머신러닝(DNS에 숨긴 C2 터널, DGA, 일반 프로토콜을 통한 데이터 유출), 이상 징후 탐지 등 서로 다른 엔진으로 같은 활동을 여러 각도에서 본다.",
-    "다중 단계 탐지는 이 계층들이 찾은 결과를 개체, 세션, 시간 축에서 연결해 초기 침투부터 측면 이동과 데이터 유출까지 전체 공격 흐름을 재구성한다. AI SOC를 운영하는 팀이라면 중간·낮은 심각도 경보를 묶어 해석할 수 있는 상관분석 체계가 핵심이다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html": {
-   "id": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
-   "title": "TeamViewer, CVSS 10.0 원격 코드 실행 취약점 긴급 패치 발표",
-   "link": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
-   "published": "2026-12-07T21:56:26+09:00",
-   "summary": [
-    "TeamViewer가 모든 지원 플랫폼에 보안 업데이트를 배포하며, 네트워크를 통해 코드를 실행할 수 있는 치명적 취약점 체인을 수정했다. 취약점 번호는 CVE-2026-125690이고 CVSS 점수는 10.0으로 최고 심각도다.",
-    "독립 연구자가 2026년 12월 4일 버그 바운티로 제보했으며, 기술 세부 정보는 고객이 업데이트를 적용한 뒤 공개할 예정이다. 영향을 받는 제품은 TeamViewer Remote, TeamViewer Tensor, TeamViewer ONE이며 DEX, Frontline, Engage는 영향이 없다.",
-    "회사는 취약 버전 클라이언트가 이전에 연결된 파트너의 접속만 받도록 서버 측 보호 조치를 적용했다. 다만 이는 업데이트를 대체하지 않으며, 즉시 업데이트가 어려우면 해당 장치의 TeamViewer 앱과 서비스를 중지해야 한다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 5,
    "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210057": {
@@ -621,32 +432,6 @@
    "cat": "security",
    "score": 3,
    "sent": true
-  },
-  "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era": {
-   "id": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
-   "title": "The Flattening of Culture Enters the A.I. Era",
-   "link": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
-   "published": "2026-12-07T22:37:15+09:00",
-   "summary": [
-    "Article URL: https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era Comments URL: https://news.ycombinator.com/item?id=50795092 Points: 112 # Comments: 75"
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
-  "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2": {
-   "id": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
-   "title": "Tesla and SpaceX end talks over merger",
-   "link": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
-   "published": "2026-12-07T21:12:10+09:00",
-   "summary": [
-    "https://apnews.com/article/tesla-spacex-elon-musk-merger-ma-... Comments URL: https://news.ycombinator.com/item?id=50794287 Points: 167 # Comments: 272"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://news.hada.io/topic?id=38554": {
    "id": "https://news.hada.io/topic?id=38554",
@@ -935,19 +720,6 @@
    "cat": null,
    "score": 0,
    "sent": false
-  },
-  "https://www.int08h.com/post/p-256-obituary/": {
-   "id": "https://www.int08h.com/post/p-256-obituary/",
-   "title": "P-256, Workhorse Elliptic Curve, Dies at 29",
-   "link": "https://www.int08h.com/post/p-256-obituary/",
-   "published": "2026-12-07T22:02:00+09:00",
-   "summary": [
-    "Article URL: https://www.int08h.com/post/p-256-obituary/ Comments URL: https://news.ycombinator.com/item?id=50794739 Points: 259 # Comments: 98"
-   ],
-   "source": "HN",
-   "cat": "security",
-   "score": 2,
-   "sent": true
   },
   "https://news.hada.io/topic?id=38562": {
    "id": "https://news.hada.io/topic?id=38562",
@@ -6557,6 +6329,161 @@
    "source": "요즘IT",
    "cat": null,
    "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38739": {
+   "id": "https://news.hada.io/topic?id=38739",
+   "title": "RAM 대란에서 살아남기: Linux의 swap, zram, zswap",
+   "link": "https://news.hada.io/topic?id=38739",
+   "published": "2026-12-10T21:34:01+09:00",
+   "summary": [
+    "swap 은 단순한 비상 메모리가 아니라, Linux가 익명 페이지까지 회수하며 메모리를 관리할 수 있게 하는 수단임",
+    "zram 은 RAM 안에 페이지를 압축해 저장하므로 디스크보다 빠르지만, 압축 데이터도 RAM을 차지하고 CPU 부하가 높을 때 지연과 성능 변동이 커질 수 있음"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38737": {
+   "id": "https://news.hada.io/topic?id=38737",
+   "title": "Cloudflare, 벨기에에서 1.1.1.1 서비스 강제 철수",
+   "link": "https://news.hada.io/topic?id=38737",
+   "published": "2026-12-10T20:33:37+09:00",
+   "summary": [
+    "Cloudflare가 온라인 저작권 침해 차단을 요구한 법원 명령 에 따라 2027년 1월 2일부터 벨기에로 위치가 판정된 IP 주소에 1.1.1.1 DNS 서비스 를 중단함",
+    "법원은 공용 DNS 리졸버로 침해 의심 사이트를 차단하도록 명령하고, 불이행 시 하루 10만 유로 의 제재금을 부과함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38736": {
+   "id": "https://news.hada.io/topic?id=38736",
+   "title": "Show GN: Is Anyone There? | 말없이 함께 앉아 있는 온라인 방",
+   "link": "https://news.hada.io/topic?id=38736",
+   "published": "2026-12-10T20:19:07+09:00",
+   "summary": [
+    "가끔은 대화하고 싶진 않은데 누군가 곁에 있으면 좋겠다는 생각이 들어서, 작은 온라인 방을 만들었습니다. 회원가입도 채팅도 없어요. 의자 하나를 골라 앉으면, 같은 시간에 들어온 사람들과 말없이 시간을 보낼 수 있습니다. 창밖 날씨가 바뀌고, 고양이 모모가 방을 돌아다녀요. 모모가 앉아 있거나 잠들어 있을 때는 쓰다듬을 수도 있어요. 잠깐 쉬고 싶을 때 들러서 앉아 보세요. 써 보신 소감도 편하게 남겨 주세요. https://isanyonethere.life"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38735": {
+   "id": "https://news.hada.io/topic?id=38735",
+   "title": "AI 코딩 에이전트를 위한 샌드박스와 권한 정책",
+   "link": "https://news.hada.io/topic?id=38735",
+   "published": "2026-12-10T20:13:54+09:00",
+   "summary": [
+    "승인 창은 피로 때문에 무너짐 에이전트는 2분에 도구 호출을 30번 할 수 있는데, 명령 하나를 제대로 검토하려면 15~20초가 걸림. 결국 읽지 않고 Enter를 누르게 됨",
+    "npm test 처럼 짧은 명령도 package.json 스크립트, 테스트 헬퍼, node_modules의 postinstall, 셸 환경 변수까지 함께 실행하므로 명령 문자열만 봐서는 판단할 수 없음"
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/": {
+   "id": "https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/",
+   "title": "ChatGPT 웹과 Codex 장애 발생, OpenAI 수정 배포 중",
+   "link": "https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/",
+   "published": "2026-12-10T21:15:11+09:00",
+   "summary": [
+    "ChatGPT 웹에서 대화 로딩, Projects, GPTs 등 기능 접근에 오류가 보고되었고, OpenAI는 Codex Web 문제도 확인했다고 밝혔다.",
+    "OpenAI 상태 페이지에 따르면 ChatGPT 구성요소 6개와 Codex 구성요소 1개가 영향을 받았으며, Dots, Pages, Sites, 파일 다운로드, Admin Console 접근에도 문제가 있을 수 있다. 장애는 ET 기준 12월 10일 오전 5시 3분경 처음 보고되었고, ChatGPT Work 설정 실패도 함께 조사되었다.",
+    "OpenAI는 원인을 파악해 완화를 위한 수정을 배포 중이며 모니터링을 계속하고 있다. 다만 완전 복구 예상 시점은 아직 제시하지 않았다.",
+    "접속 문제는 계정이나 기기 문제가 아니라 진행 중인 장애와 관련된 것으로 보이므로, 복구 전까지는 사용자 측 설정을 바꿀 필요가 없다."
+   ],
+   "source": "Bleeping",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://github.com/QwenLM/Qwen-SVG": {
+   "id": "https://github.com/QwenLM/Qwen-SVG",
+   "title": "Qwen-SVG: 하나의 SVG 코드로 이미지·영상·텍스트·음성을 표현",
+   "link": "https://github.com/QwenLM/Qwen-SVG",
+   "published": "2026-12-10T21:50:21+09:00",
+   "summary": [
+    "멀티모달 AI에서는 언어, 영상, 오디오의 의미를 맞추는 일이 어렵고 기존 잠재 공간 표현은 해석이 힘들다. Qwen-SVG는 세 모달리티를 모두 코드로 쓴 공유 표현을 제안해 이 간극을 줄이려 한다.",
+    "이미지는 <path>, <linearGradient>, <g>로, 영상은 <animateTransform>이나 CSS @keyframes로, 텍스트는 <text>와 <path>로 표현한다. 오디오는 <cosine> 양자화 코사인 계수와 <band> 잡음 요소로 저장되고, JavaScript 디코더가 이를 음성, 효과음, 음악으로 재구성한다.",
+    "도라에몽 찻잔 장면은 CodeImage, CodeVideo, CodeLanguage, CodeAudio를 하나의 SVG 파일에 담아 브라우저에서 렌더링하고 소리를 디코딩하는 방식으로 구현되었다.",
+    "생성 결과가 편집 가능한 코드로 남아 개별 요소를 찾고 수정하기 쉬워진다는 점이 강점이다. 본문에는 성능 수치나 벤치마크 결과가 나와 있지 않으며, HN에서는 107포인트와 댓글 21개를 기록했다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://hyperknot.com/blog/github-sponsors-fee-bug/": {
+   "id": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+   "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+   "link": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+   "published": "2026-12-10T21:11:35+09:00",
+   "summary": [
+    "Article URL: https://hyperknot.com/blog/github-sponsors-fee-bug/ Comments URL: https://news.ycombinator.com/item?id=50837118 Points: 812 # Comments: 125"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://maccus.fr/en/theta-danish-social-network/": {
+   "id": "https://maccus.fr/en/theta-danish-social-network/",
+   "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
+   "link": "https://maccus.fr/en/theta-danish-social-network/",
+   "published": "2026-12-10T20:14:54+09:00",
+   "summary": [
+    "Article URL: https://maccus.fr/en/theta-danish-social-network/ Comments URL: https://news.ycombinator.com/item?id=50836606 Points: 326 # Comments: 156"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/": {
+   "id": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/",
+   "title": "Apple tests locking iPhone apps over missed device payments",
+   "link": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/",
+   "published": "2026-12-10T19:00:28+09:00",
+   "summary": [
+    "Article URL: https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/ Comments URL: https://news.ycombinator.com/item?id=50835942 Points: 113 # Comments: 70"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://lamag.com/technology/hidden-oil-wells/": {
+   "id": "https://lamag.com/technology/hidden-oil-wells/",
+   "title": "Oil Wells Hidden in Plain Sight in L.A",
+   "link": "https://lamag.com/technology/hidden-oil-wells/",
+   "published": "2026-12-10T09:34:37+09:00",
+   "summary": [
+    "Article URL: https://lamag.com/technology/hidden-oil-wells/ Comments URL: https://news.ycombinator.com/item?id=50831582 Points: 102 # Comments: 41"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://huggingface.co/blog/evaleval-eu-ai-office": {
+   "id": "https://huggingface.co/blog/evaleval-eu-ai-office",
+   "title": "EU AI 사무국의 유해 조작 평가, 표준화된 공개 보고 방식 적용",
+   "link": "https://huggingface.co/blog/evaleval-eu-ai-office",
+   "published": "2026-12-10T09:00:00+09:00",
+   "summary": [
+    "2026년 12월 9일 유럽위원회가 EU AI 사무국의 의뢰로 'Evaluating AI Models for Harmful Manipulation' 보고서를 공개했다. 평가 선택과 설정이 공개되지 않으면 점수 검증과 비교가 어렵고, 대규모 다중 턴 평가를 재실행하는 데도 비용이 많이 든다.",
+    "보고서는 10개 시나리오에 걸친 19개 벤치마크를 다루며, 이 중 초기 공개분 16개의 결과와 실행 정보를 Every Eval Ever(EEE) 스키마로 Evaluation Cards에 공개했다. 평가는 Inspect AI로 실행되었고 주로 GPT-6 Luna, Claude Sonnet 5.5, Gemini 3.8 Flash가 테스트되었다.",
+    "시뮬레이션 사용자나 자동 판정 모델의 선택, 프롬프트의 반복 실행 여부 같은 설정을 점수와 함께 기록해 감사와 재사용을 쉽게 했다. 대부분의 평가는 최소 시스템 프롬프트를 사용했고 웹 검색이나 메모리 같은 소비자용 채팅 도구는 쓰지 않았다.",
+    "EU AI법과 GPAI 행동강령의 평가 보고 기준에 맞춘 사례로, 연구, 배포 전 평가, 정책 감독에서 재현 가능한 기준이 될 수 있다. 본문이 중간에 잘려 나머지 3개 벤치마크의 결과는 확인할 수 없다."
+   ],
+   "source": "HF",
+   "cat": "ai",
+   "score": 3,
    "sent": false
   }
  },
