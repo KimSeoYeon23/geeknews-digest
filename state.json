@@ -1,111 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=38532": {
-   "id": "https://news.hada.io/topic?id=38532",
-   "title": "Google MedGemma 2로 Mac에서 100% 로컬 가족 의료 도우미 만들기",
-   "link": "https://news.hada.io/topic?id=38532",
-   "published": "2026-12-07T17:33:00+09:00",
-   "summary": [
-    "가족의 의료 기록과 검사 결과를 클라우드 없이 한 대의 Mac에서 관리하려는 수요를 겨냥한 오프라인 앱 KinDesk가 소개되었다. 가족별로 기록을 분리 보관하고 검사 수치 추적과 진료 준비를 돕는 것이 목적이다.",
-    "Google MedGemma 2 모델을 Ollama로 Apple Silicon에서 구동하며, FastAPI와 SQLite 백엔드, React UI를 2MB 미만의 Swift 앱으로 감싸는 구조다. 암호화된 검사 PDF는 메모리에서만 복호화하고, 88개 검사 지표의 코드와 단위를 정규화해 HL7 FHIR R4 번들과 한 페이지 진료 요약을 내보낸다.",
-    "보안 측면에서는 루프백 통신과 서버 측 가족 구성원 격리를 적용했고, 모델 호출 전에 응급 증상 키워드를 검사한다. 또한 네트워크와 파일 접근이 제한된 Python 계산 환경을 사용해 민감한 건강 데이터가 외부로 전송될 위험을 줄였다.",
-    "의료 데이터를 다루는 로컬 AI 앱의 설계 사례로서, 개인 건강정보를 외부 서비스 없이 처리하려는 이들에게 참고가 된다. 다만 의료 판단을 대체하지 않도록 응급 경고 로직과 진료 보조 역할로 한정하는 설계가 필요하다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38531": {
-   "id": "https://news.hada.io/topic?id=38531",
-   "title": "Show GN: Brello - 유저·기능별 AI API 비용 추적",
-   "link": "https://news.hada.io/topic?id=38531",
-   "published": "2026-12-07T17:20:51+09:00",
-   "summary": [
-    "AI API 비용을 유저별·기능별로 나눠 보여주는 도구 Brello를 만들었습니다. 가입 없이 샘플 데이터로 채워진 샌드박스(https://sandbox.brello.app)에서 대시보드부터 바로 눌러볼 수 있습니다. 만든 계기는 지난 10월 말~11월 초에 API 키가 유출된 개발자 세 분의 환불을 도와준 일이었습니다. 세 분 모두 청구서를 보고 나서야 사고를 알았고, 키를 폐기하고 증거를 모아 제공사에 문의하는 절차를 처음부터 혼자 해야 했습니다. 그때 알게 된 게, 유출 사고보다 훨씬 흔한 문제가 따로 있다는 점이었습니다. 청구서는 \"이번 달 얼마\"라는 한 덩어리 숫자로 오고, 그 안에서 어떤 유저와 어떤 기능이 비용을 만들었는지는 알 수 없습니다. 정액제 플랜을 쓰면 유저 한 명이 내는 금액보다 그…"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html": {
-   "id": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
-   "title": "Patchwork 해커, BADNEWS 백도어로 123개 기관 대상 간첩 공격",
-   "link": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
-   "published": "2026-12-07T17:28:10+09:00",
-   "summary": [
-    "인도와 연관된 것으로 추정되는 위협 행위자 Patchwork(Dropping Elephant, Operation Hangover 등 별칭 다수)가 파키스탄, 중국, 스리랑카의 여러 기관을 겨냥한 사이버 간첩 캠페인을 벌인 사실이 Group-IB 보고서로 공개되었다. 주요 표적은 파키스탄의 정부기관, 통신사, 인터넷 서비스 제공업체다.",
-    "공격은 침해된 정상 메일함에서 발송한 스피어피싱 메일로 시작하며, 암호가 걸린 RAR 압축파일 안의 악성 LNK 파일이 난독화된 PowerShell을 실행한다. 이후 미끼 문서를 열고 정상 실행파일과 악성 DLL을 내려받아 1분마다 실행되는 예약 작업을 만들며, 최종적으로 DLL 사이드로딩으로 BADNEWS 백도어가 구동된다.",
-    "BADNEWS는 2015년부터 Patchwork가 독점적으로 사용해 온 백도어로, 임의 명령 실행, 스크린샷, 자체 업데이트, 파일 다운로드 및 실행, 디렉터리 조회 기능을 갖춘다. C2 인프라로 RSS, 포럼, 블로그, 동적 DNS를 활용하는 점이 특징이다.",
-    "한 공격에서는 파키스탄 이동통신사 Zong(중국 모바일의 자회사)의 실제 내부 광케이블 장애 보고서를 미끼로 사용했다. 정상 조직의 메일함과 문서를 악용하므로 기관 간 신뢰를 이용한 공격으로, 실무에서는 암호 첨부 압축파일과 예약 작업 생성 여부를 점검하는 것이 필요하다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/": {
-   "id": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
-   "title": "CISA, 실제 악용 중인 Microsoft Azure 취약점 경고",
-   "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
-   "published": "2026-12-07T18:34:17+09:00",
-   "summary": [
-    "미국 CISA는 Microsoft Azure API Management(APIM)의 취약점 CVE-2026-139934가 API 자격증명 탈취에 악용되고 있다며 연방 기관에 조치를 명령했다. APIM은 API를 게시·보호·관리하는 클라우드 서비스이다.",
-    "Microsoft는 11월 말 이 취약점을 완화했다고 밝혔으며, 악용 시 Named Values에 저장된 비밀값, ID 공급자와 OpenID Connect의 클라이언트 비밀키, 구독 키, 관리 API 토큰이 노출될 수 있다. 원문에 따르면 Developer, Basic, Standard, Premium 등급의 APIM Classic 인스턴스가 대상이며, v2 및 Consumption 등급은 영향을 받지 않는다.",
-    "노르웨이 국가보안청은 이 취약점이 에너지 기업 Equinor와 Skagerak Energi를 겨냥한 공격에 쓰였다고 밝혔다. CISA는 이를 실제 악용 목록에 추가하고 연방 민간 기관에 12월 7일까지 조치를 요구했다.",
-    "취취약점 자체는 이미 수정되었지만, APIM에 저장된 자격증명과 Key Vault에서 참조되는 비밀값을 교체하고 의심스러운 활동을 점검해야 한다. Microsoft는 첫 또는 두 번째 Azure 서비스 상태 알림 이후 교체한 자격증명은 다시 교체할 필요가 없다고 안내했다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/": {
-   "id": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
-   "title": "Microsoft, 실제 공격에 쓰인 Exchange Server 제로데이 경고",
-   "link": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
-   "published": "2026-12-07T17:30:41+09:00",
-   "summary": [
-    "Microsoft는 Outlook Web Access(OWA) 사용자를 겨냥한 크로스사이트 스크립팅(XSS) 공격에 악용된 Exchange Server 제로데이 취약점 CVE-2026-145693에 대한 긴급 완화책을 공개했다. 스푸핑 취약점으로 분류되며 심각도는 높음이다.",
-    "영향 범위는 Exchange Server Subscription Edition(SE)이며, Exchange 2016과 2019도 취약하지만 지원이 종료되어 보안 패치가 제공되지 않는다. 악성 이메일을 열고 특정 상호작용 조건이 충족되면 브라우저에서 임의의 자바스크립트가 실행될 수 있으며, 이미 공격이 탐지되었다.",
-    "Shadowserver는 CVE-2026-42897 공격에 취약하고 인터넷에 노출된 Exchange 서버를 약 5,000대로 집계했으며, 유럽에 2,148대, 북미에 1,553대가 있다. Microsoft는 정식 보안 업데이트 전까지 EEMS가 SE 서버에서 자동 완화하도록 하며, 관리자는 EOMT 스크립트로 직접 적용할 수 있다.",
-    "이 완화책은 임시 조치이며 Internet Explorer나 IE 모드의 Edge에서 접근하는 OWA 세션은 보호되지 않는다. 또한 OWA 일정 인쇄 기능 장애, 인라인 이미지 표시 문제, OWACalendar.Proxy 상태 경고가 발생할 수 있어 운영팀은 이를 미리 공지하고 모니터링 알림을 조정해야 한다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210042": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210042",
-   "title": "서울행정법원, 이상중 KISA 원장 집행정지 신청 인용…해임 효력 멈췄다",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210042",
-   "published": "2026-12-07T17:38:55+09:00",
-   "summary": [
-    "법원이 이상중 전 한국인터넷진흥원(KISA) 원장에 대한 해임처분의 효력을 정지했다. 지난 10월 28일 해임된 지 40일 만이다. 당초 임기 만료일까지 38일을 남겨둔 상황에서 원장직 복귀 가능성이 열리면서 KISA의 기관 운영과 사이버 침해사고 대응 지휘체계에도 변화가 예상된다.서울행정법원 행정13부(재판장 진현섭)는 7일 이상중 전 원장이 제기한 해임처분 집행정지 신청을 인용했다. 이 전 원장의 법률대리인에 따르면 해임처분의 효력은 본안소송 판결 선고일로부터 30일이 되는 날까지 정지된다.재판부는 해임처분의 집행으로 회복하기"
-   ],
-   "source": "데일리시큐",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210041": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210041",
-   "title": "메타엠 해킹 추가 공지, 임직원 로그인 ID·비밀번호까지 유출…고객사 추가 침해 우려",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210041",
-   "published": "2026-12-07T17:13:48+09:00",
-   "summary": [
-    "고객상담 위탁 기업 메타엠(MetaM)의 해킹 사고에서 고객 개인정보뿐 아니라 메타엠 임직원의 로그인 ID와 비밀번호가 유출된 사실이 추가 공지로 확인되었다. 금융, 항공, 교육, 유통 등 여러 산업의 상담 시스템을 운영하는 기업이어서 고객사 연계 시스템으로의 추가 침해 우려가 크다.",
-    "공지에 따르면 공격자의 최초 침입은 11월 4일경이며, 메타엠은 약 8일 뒤인 11월 12일 상담 서비스 장애를 계기로 이상 징후를 인지했다. 11월 13일 KISA에 침해사고를 신고했고 14일 개인정보보호위원회에 유출을 신고했다. 유출 항목은 고객 전화번호와 최근 통화 시각, 상담 직원 및 임직원의 성명, 이메일, 로그인 ID, 서버 제출 비밀번호 등이다.",
-    "메타엠은 임직원 전체 정보가 유출된 것은 아니라고 설명했으나, 유출 인원 수와 비밀번호 암호화 여부, 공격자가 실제 로그인에 쓸 수 있었는지는 공개하지 않았다. 고객사 접근 계정과 내부 계정의 비밀번호 재사용, 관리자 및 퇴사자 계정 권한 회수 여부를 점검해야 한다.",
-    "코인원, 번개장터, 삼성화재, 에어프레미아 등 여러 고객사가 유출 또는 유출 가능성을 안내했으며, 삼성화재는 휴대전화번호 18건의 유출을 12월 2일 확인했다. 사고 인지 후 25일이 지났지만 전체 고객사 명단과 유출 규모가 공개되지 않아, 위탁 업무 환경의 보안 점검과 피해 현황 공개가 요구된다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=38535": {
    "id": "https://news.hada.io/topic?id=38535",
    "title": "FreeCAD 26.3 출시, 연 3회 릴리스 체제로 전환",
@@ -130,20 +24,6 @@
     "이번 업데이트에서는 MCP 서버가 새로 추가되었고, 누구나 확인할 수 있는 서명 영수증 기능이 도입되었다. 이 영수증은 에이전트가 발송한 메일의 기록을 제3자가 검증할 수 있는 형태로 남기는 역할을 한다.",
     "발송 전 검사 기능으로 주소 품질 문제를 걸러내 발송 평판을 보호하는 방향을 취하고 있다. 자동화된 에이전트 발송이 늘어나는 환경에서 발신 내역의 책임 추적이 필요한 팀이라면 참고할 만한 도구다.",
     "다만 본문이 중간에서 끊겨 있어 세부 기능 목록과 가격, 검증 절차의 구체적인 방식은 확인되지 않는다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38533": {
-   "id": "https://news.hada.io/topic?id=38533",
-   "title": "LessWrong 말뭉치로 Pangram 현상금에 도전하며 715달러를 썼다",
-   "link": "https://news.hada.io/topic?id=38533",
-   "published": "2026-12-07T18:34:53+09:00",
-   "summary": [
-    "AI 글 탐지기 Pangram의 오탐 을 찾기 위해 2020년 이전 LessWrong 글 1,226개 구간, 59만 8,000단어를 검사했지만 AI 작성이나 AI 보조로 판정된 사례가 없었음",
-    "최근 탐지된 글과 비슷한 과거 글, 짧은 글, 실험 보고 구간을 의도적으로 골랐으며, 취약 장르로 알려진 시와 조리법 등 외부 텍스트 99개 구간 에서도 오탐을 찾지 못함"
    ],
    "source": "GeekNews",
    "cat": "ai",
@@ -244,32 +124,6 @@
    "published": "2026-12-07T19:46:20+09:00",
    "summary": [
     "Article URL: https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/ Comments URL: https://news.ycombinator.com/item?id=50793627 Points: 181 # Comments: 46"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://wasmdroid.dev/": {
-   "id": "https://wasmdroid.dev/",
-   "title": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
-   "link": "https://wasmdroid.dev/",
-   "published": "2026-12-07T18:06:27+09:00",
-   "summary": [
-    "Article URL: https://wasmdroid.dev/ Comments URL: https://news.ycombinator.com/item?id=50792971 Points: 101 # Comments: 25"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://matduggan.com/so-all-software-is-free-as-in-money-now/": {
-   "id": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
-   "title": "So all software is free as in money now?",
-   "link": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
-   "published": "2026-12-07T17:43:46+09:00",
-   "summary": [
-    "Article URL: https://matduggan.com/so-all-software-is-free-as-in-money-now/ Comments URL: https://news.ycombinator.com/item?id=50792816 Points: 145 # Comments: 127"
    ],
    "source": "HN",
    "cat": null,
@@ -950,22 +804,6 @@
     "Aikido 분석에 따르면 최소 6개 저장소에서 자격 증명이 유출됐다. 여기에는 운영 및 스테이징 릴리스 키, 서명 서비스 자격 증명, Artifactory 토큰, Terraform Registry 동기화 토큰, 여러 GitHub 토큰, Vercel API 토큰이 포함된다.",
     "유출된 서명 키로 악성 릴리스를 만들어 공식 배포 채널에 올릴 수 있어, 앞으로의 유효 서명 릴리스도 자동으로 신뢰하면 안 된다. 다행히 기본 브랜치, 릴리스 브랜치, 배포된 릴리스, 개발자 포털에서 악성 코드 배포는 확인되지 않았다.",
     "Aikido는 기존 버전을 고정하고 자동 업그레이드를 중단하며 Terraform lock 파일을 유지할 것을 권고했다. HashiCorp와 IBM은 아직 공식 입장을 발표하지 않았다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/": {
-   "id": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
-   "title": "CISA, 공격에 악용된 Microsoft Azure 취약점 경고",
-   "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
-   "published": "2026-12-07T18:34:17+09:00",
-   "summary": [
-    "미국 CISA는 Azure API Management(APIM)의 취약점 CVE-2026-139934를 공격에 악용되는 취약점 목록에 추가하고, 연방 기관에 2025년 12월 7일까지 조치하도록 명령했다. 이 취약점은 API 자격 증명과 비밀값을 탈취하는 데 쓰였다.",
-    "Microsoft는 11월 말 Developer, Basic, Standard, Premium 등급의 APIM Classic 인스턴스가 공격받았다고 알렸다. 노출 가능한 정보에는 Named Values의 비밀값, ID 공급자와 OpenID Connect 클라이언트 비밀값, 구독 키, 관리 API 호출 토큰이 포함된다.",
-    "노르웨이 NSM은 이 취약점이 Equinor, Skagerak Energi 등 에너지 기업 공격에 쓰였다고 밝혔다. 공격자는 특수하게 조작된 요청으로 관리 작업까지 수행할 수 있었다.",
-    "이미 패치됐더라도 노출 가능성이 있는 APIM 및 연동 Key Vault의 비밀값을 교체하고, 해당 자격 증명이 접근하는 시스템의 비정상 활동을 점검해야 한다. APIM v2와 Consumption 등급은 영향을 받지 않는다. 같은 시기 Exchange 제로데이 CVE-2026-145693도 OWA 대상 XSS 공격에 악용되어 완화 조치가 나왔다."
    ],
    "source": "Bleeping",
    "cat": "security",
@@ -6516,6 +6354,183 @@
    "source": "KISA",
    "cat": "security",
    "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38731": {
+   "id": "https://news.hada.io/topic?id=38731",
+   "title": "결국 지능 폭발은 2027년에 일어날 것으로 보임",
+   "link": "https://news.hada.io/topic?id=38731",
+   "published": "2026-12-10T18:39:51+09:00",
+   "summary": [
+    "AI Futures 연구진은 상당한 의도적 개발 감속이 없다는 조건에서 초인적 AI 연구자(SAR)가 2027년에 등장할 가능성이 높다 고 예측을 앞당김",
+    "가장 큰 근거는 Anthropic의 AI 연구개발 진전이 과거보다 약 2배 빨라졌다는 METR의 추정 이며, 가속분 중 약 80%가 AI 때문이라는 판단을 적용하면 AI 자체의 기여는 약 1.7배 가속 에 해당함"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38728": {
+   "id": "https://news.hada.io/topic?id=38728",
+   "title": "Neovim 0.13: 다중 커서, Remote-SSH, vim.async",
+   "link": "https://news.hada.io/topic?id=38728",
+   "published": "2026-12-10T18:03:11+09:00",
+   "summary": [
+    "Neovim 0.13 은 실행 중인 인스턴스 연결, 구조화된 비동기 실행, 사용자 동작을 재현하는 다중 커서를 중심으로 편집기와 플러그인 기능을 확장함",
+    ":connect 가 Nvim 인스턴스와 Remote-SSH 호스트를 자동 탐색하며, :detach! 를 사용하면 UI가 예기치 않게 닫혀도 편집기를 계속 실행하고 다시 접속할 수 있음"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38727": {
+   "id": "https://news.hada.io/topic?id=38727",
+   "title": "Android에서 iOS 27을 앱으로 실행하기",
+   "link": "https://news.hada.io/topic?id=38727",
+   "published": "2026-12-10T17:31:50+09:00",
+   "summary": [
+    "iDroid 는 Android의 일반 앱 안에서 iOS 펌웨어의 사용자 공간을 실행해 홈 화면까지 구동함. 루팅 없이 launchd, 약 200개 데몬, backboardd와 SpringBoard를 실행하며, 아직 개발 중임",
+    "CPU 에뮬레이션이나 하이퍼바이저 없이 arm64 CPU에서 펌웨어 코드를 직접 실행함. 작은 프로그램인 ikernel 이 XNU 커널을 대신해 시스템 호출과 Mach IPC 등을 처리함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38726": {
+   "id": "https://news.hada.io/topic?id=38726",
+   "title": "Show GN: 흐름 - 사주 계산·풀이 API (만세력, 운 흐름, 궁합 등)",
+   "link": "https://news.hada.io/topic?id=38726",
+   "published": "2026-12-10T17:21:59+09:00",
+   "summary": [
+    "만세력은 월주를 절기로, 연주를 입춘 기준으로 계산하고 경계 시각을 엔진에서 명시적으로 처리합니다.",
+    "한국 서머타임 구간(1948-51, 1955-60, 1987-88)과 당시 표준 자오선 변화를 반영합니다."
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html": {
+   "id": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
+   "title": "Apache, 역방향 DNS 조회 환경의 HTTP/2 치명적 결함 패치... 원격 코드 실행 우려",
+   "link": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
+   "published": "2026-12-10T16:27:01+09:00",
+   "summary": [
+    "Apache HTTP Server의 HTTP/2 모듈(mod_http2)에서 발견된 치명적 취약점 CVE-2026-137827은 원격 공격자가 서버 힙 메모리를 손상시켜 자식 프로세스를 충돌시키고 원격 코드 실행으로 이어질 수 있다. 2.4.17부터 2.4.71까지 영향을 받으며, 4주 사이 HTTP/2 코드에서 두 번째 치명적 결함이다.",
+    "HTTP/2는 하나의 연결에서 여러 요청을 병렬로 처리하는데, 클라이언트 IP의 호스트명을 역조회해야 하는 리소스에 닿으면 모듈이 병렬 작업을 제대로 조율하지 못해 메모리 손상이 발생한다. 영향 조건은 HTTP/2 활성화와 'Require host' 또는 'HostnameLookups On' 설정이 함께 있는 경우이며, 기본 설정에서는 둘 다 꺼져 있다.",
+    "해결책은 2.4.72로의 업그레이드이며, 이 릴리스에서 총 14개 보안 결함이 수정되었다. 독립 배포되는 mod_http2 GitHub 모듈도 영향을 받지만 고정 버전이 명시되지 않았고 저장소는 6월에 보관 처리되었다.",
+    "Require host 규칙을 제거하면 접근 제어가 사라지므로 대체 규칙을 먼저 마련해야 한다. 리눅스 배포판 사용자는 벤더 패치를 확인해야 하며, Debian 12는 2.4.72-1~deb12u1로 수정되었지만 Debian 13은 아직 취약으로 표시되었다. 공개 익스플로잇이나 실제 공격 보고는 확인되지 않았다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html": {
+   "id": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
+   "title": "Ivanti ITSM, CVSS 10.0 원격 코드 실행 취약점 패치 하루 만에 공격 시도 포착",
+   "link": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
+   "published": "2026-12-10T15:41:22+09:00",
+   "summary": [
+    "Previdian이 글로벌 허니팟 네트워크에서 Ivanti IT Service Management(ITSM)을 겨냥한 공격 시도를 탐지했다. 공격자는 JSON 기반 .NET 역직렬화 페이로드를 담은 조작된 HTTP POST 요청을 보냈고, PowerShell 명령을 실행해 외부 서버로 HTTP 요청을 보내 원격 코드 실행 가능 여부를 확인하려 했다.",
+    "공격 대상이 된 CVE-2026-126124(CVSS 10.0)는 인증 없이 원격 코드 실행이 가능한 신뢰할 수 없는 데이터 역직렬화 결함이다. Ivanti는 이 결함과 SQL 인젝션 결함 3건(CVE-2026-126125, 126126, 126127, CVSS 8.8)을 2026.3.1.3 및 2025.3~2026.2 온프레미스 버전의 11월 2026 보안 패치로 수정했다.",
+    "Previdian은 공격자가 CVE-2026-126124를 노렸는지, 9월에 패치된 CVE-2026-12744 또는 CVE-2026-12745(CVSS 9.8)를 노렸는지 아직 구분하기 어렵다고 밝혔다. 세 결함 모두 역직렬화 문제로 미인증 원격 코드 실행이 가능하다.",
+    "관리자는 최신 보안 업데이트를 우선 적용하고, ITSM 애플리케이션 서버에서 비정상적인 외부 연결이나 예상치 못한 프로세스 실행이 있는지 점검해야 한다. 공격 세부 내용은 조사 중이라 공개되지 않았다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html": {
+   "id": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+   "title": "F5, 실제 악용 중인 취약점 2건 경고... BIG-IP 원격 코드 실행 결함 포함",
+   "link": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+   "published": "2026-12-10T15:25:53+09:00",
+   "summary": [
+    "F5는 BIG-IP Access Policy Manager(APM), AI Guardrails, AI Red Team 제품의 취약점 2건이 실제로 악용되고 있다고 밝혔다. CVE-2026-144435(CVSS v3 6.5/v4 8.5)는 AI Guardrails와 AI Red Team 웹 인터페이스의 결함으로, 비기본 설정(CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL=True)에서 고권한 인증 사용자가 로컬 네트워크의 HTTP 서비스에 접근할 수 있다.",
+    "CVE-2026-145717(CVSS v3 9.8/v4 9.3)은 VDI 프로파일이 구성된 BIG-IP APM에서 미인증 원격 공격자가 TMM(Traffic Management Microkernel)에서 임의 코드를 실행하게 할 수 있는 결함이다. 영향 버전은 21.1.0, 17.5.0~17.5.1, 17.1.0~17.1.3이며 각 버전별 핫픽스가 제공된다.",
+    "F5는 공격 주체와 규모를 공개하지 않았다. CISA는 12월 9일 두 취약점을 KEV 카탈로그에 등록했고, 연방 기관은 CVE-2026-145717은 12월 12일, CVE-2026-144435는 12월 23일까지 패치해야 한다.",
+    "BIG-IP APM은 인터넷에 노출되는 인증 게이트웨이로 쓰이는 경우가 많아 우선 점검 대상이다. 해당 버전을 사용하는 조직은 핫픽스를 즉시 적용하고, AI Guardrails와 AI Red Team 관리자 권한과 내부망 접근 정책을 함께 검토해야 한다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/": {
+   "id": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
+   "title": "Cisco, 실제 공격에 악용 중인 Secure Email Gateway 제로데이 경고",
+   "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
+   "published": "2026-12-10T18:44:22+09:00",
+   "summary": [
+    "Cisco는 Secure Email Gateway(SEG)의 AsyncOS에서 실제로 악용 중인 제로데이 취약점 CVE-2026-131530을 발표하고 긴급 패치를 요청했다. 이메일 헤더 파싱 로직의 보호 미비로 인해, 조작된 이메일의 SMTP 헤더에 숨긴 코드가 실행되어 root 권한 명령 실행으로 이어질 수 있다.",
+    "공격자는 인증 없이 낮은 복잡도로 공격할 수 있으며, Cisco는 개별적으로는 중간 수준인 결함들이 연결되면 root 권한 상승이 가능하다고 설명했다. 영향 대상은 Anti-Spam 엔진 3.13.3-118 이전 버전을 사용하는 SEG 배포본이다.",
+    "Cisco는 침해 지표(IOC)를 공개했으며, 침해 흔적을 지웠을 가능성이 있으므로 방화벽과 네트워크 로그를 교차 확인하라고 권고했다. 의심 장치 소유자에게는 자격 증명과 암호화 자료를 갱신하고 접근을 제한하라고 안내했다.",
+    "CISA는 이 취약점을 실제 악용 목록에 추가하고 BOD 26-04에 따라 연방 기관에 토요일까지 조치를 요구했다. Shadowserver는 인터넷에 노출된 Cisco SEG 인스턴스를 270개 이상으로 집계했으며, 이는 AsyncOS 제로데이가 반복되는 흐름의 최신 사례다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/": {
+   "id": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/",
+   "title": "Microsoft confirms Bluetooth issues after December Windows updates",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/",
+   "published": "2026-12-10T17:40:20+09:00",
+   "summary": [
+    "Microsoft has confirmed that this month's Windows 11 KB5135566 security update is causing Bluetooth issues that prevent users from making calls using hands-free devices. [...]"
+   ],
+   "source": "Bleeping",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/": {
+   "id": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/",
+   "title": "텍사스·메릴랜드, 실업급여 사이트 중단과 함께 사이버 공격 사실 확인",
+   "link": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/",
+   "published": "2026-12-10T17:01:11+09:00",
+   "summary": [
+    "텍사스 노동위원회(TWC)는 실업급여 포털과 여러 온라인 시스템이 지난주부터 중단된 원인이 사이버 사고라고 확인했다. 사고 직전 주민들은 계정이 밤사이 탈취되었다고 신고했으며, 메릴랜드 노동부도 실업 시스템 중단을 사이버 보안 사고 때문이라고 밝혔다.",
+    "TWC는 Texas Cyber Command, 주지사 사무실, 텍사스 정보자원부와 공동 대응 중이며 실업급여 지급은 계속된다고 밝혔다. 다만 계정 탈취와 사고의 연관성, 랜섬 요구 여부, 피해자 통보 방식은 확인하지 않았다.",
+    "미 노동부는 최소 17개 주의 실업 시스템이 공격받았다고 보고 형사 수사를 개시했으며, 그중 7개 주는 시스템을 오프라인으로 전환했다. 캔자스, 미주리, 뉴저지, 펜실베이니아, 사우스캐롤라이나, 사우스다코타, 위스콘신도 접속이 중단되거나 제한되었지만 모두 같은 사건인지는 불분명하다.",
+    "한 주 관계자는 AP통신에 공격이 금요일에 시작되었고 AI가 쓰였으며, 수급자의 이메일과 은행 정보가 비정상적으로 변경되었다고 전했다. 영국 DWP와 캐나다 등 다른 정부 서비스에서도 유사한 AI 기반 공격이 있었으므로, 실업급여 관련 계정 변경 알림을 강화하는 것이 중요하다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://huggingface.co/blog/qvac/transcribepsy2": {
+   "id": "https://huggingface.co/blog/qvac/transcribepsy2",
+   "title": "QVAC TranscribePsy2: 전화기부터 GPU까지 더 정확한 다국어 음성 인식",
+   "link": "https://huggingface.co/blog/qvac/transcribepsy2",
+   "published": "2026-12-10T18:18:08+09:00",
+   "summary": [
+    "이 글은 음성 인식(Automatic Speech Recognition) 모델 QVAC TranscribePsy2를 소개하는 허깅페이스 모델 페이지로, 제목에 따르면 다국어 음성 인식 정확도 향상과 전화기부터 GPU까지의 실행 범위를 강조한다.",
+    "페이지에 표시된 정보는 모델 규모 34B, 6일 전 업데이트, 다운로드 53.1k, 좋아요 1.03k가 전부다. 성능 수치와 지원 언어 목록은 본문에 없어 확인되지 않았다."
+   ],
+   "source": "HF",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://d2.naver.com/helloworld/7426315": {
+   "id": "https://d2.naver.com/helloworld/7426315",
+   "title": "Jetpack Compose 기반 커스텀 3D 캐러셀 개발기",
+   "link": "https://d2.naver.com/helloworld/7426315",
+   "published": "2026-12-10T17:26:57+09:00",
+   "summary": [
+    "드래그하는 동안 매 프레임 바뀌는 값을 '리컴포지션'(상태가 바뀌어 컴포저블 함수가 다시 실행되는 것) 없이 카드 여러 장에 전달하기",
+    "y축으로 기울인 카드를 눌렀더니 엉뚱한 카드가 열리는 '3D 터치 판정 버그'(Compose 1.7.0부터)"
+   ],
+   "source": "네이버D2",
+   "cat": null,
+   "score": 0,
    "sent": false
   }
  },
