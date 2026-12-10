@@ -1,93 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=38530": {
-   "id": "https://news.hada.io/topic?id=38530",
-   "title": "Show GN: Errand — AI 에이전트가 서울 강남의 사람을 부르는 MCP 서버 (베타)",
-   "link": "https://news.hada.io/topic?id=38530",
-   "published": "2026-12-07T15:58:01+09:00",
-   "summary": [
-    "1인 창조기업 유빅콜렉티브에서 만들고 있는 현장 실행 MCP 서버 Errand 입니다. 에이전트가 못 하는 마지막 구간인 \"지금 그 자리에 실제로 어떤 상태인가\"(매장 영업 여부, 대기줄, 신제품 매대 진열, 간판·공실 상태)를 반경 내 실제 워커(iOS/Android 앱)에게 보내고, 인앱 카메라 사진·GPS·촬영 시각·AI 판정( validation_criteria )을 돌려받습니다. 설계 포인트 • 지출 발생 도구 분리: 7개 도구 중 예치가 일어나는 건 errand_dispatch 하나뿐이고, errand_quote 가 서버 기준 총액( reward_krw + max(500, 20%) )을 반환해 명시적 동 …"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38529": {
-   "id": "https://news.hada.io/topic?id=38529",
-   "title": "Show GN: pqc - 코드·설정·서버의 양자 취약 암호를 찾아 고쳐주는 오픈소스 도구",
-   "link": "https://news.hada.io/topic?id=38529",
-   "published": "2026-12-07T15:37:36+09:00",
-   "summary": [
-    "양자컴퓨터가 실용화되면 RSA, ECDH, ECDSA 같은 현재 공개키 알고리즘이 깨질 수 있다. 특히 키 교환은 암호화된 통신을 지금 저장해 두었다가 나중에 해독하는 'HNDL(수확 후 나중에 해독)' 공격 때문에 이미 대응을 시작해야 하는 영역이다.",
-    "새 표준 알고리즘인 ML-KEM과 ML-DSA는 Go, OpenSSL, 주요 브라우저에 이미 탑재되어 있다. 그러나 조직에서 실제로 어려운 부분은 알고리즘 자체보다 시스템 내 어느 코드와 설정을 바꿔야 하는지 찾아내는 일이다.",
-    "오픈소스 도구 pqc(Apache-2.0)는 'pqc scan'으로 Go(AST 분석), Java, Python, JS/TS, .NET 코드와 nginx·sshd 설정, 인증서 및 키를 검사하며 결과를 SARIF 형식으로 출력하고 GitHub Action도 제공한다. 'pqc fix'는 Go TLS 설정, nginx, sshd 설정에 대해 양자 내성 알고리즘 전환을 자동 적용하는 방식으로 작업량을 줄인다.",
-    "실무에서는 장기 보존이 필요한 기밀 데이터와 키 교환 구간을 우선 점검하는 것이 효율적이다. 스캔 결과를 CI에 연결해 신규 코드에 취약 알고리즘이 들어오지 않도록 막는 방식도 함께 검토할 만하다."
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38528": {
-   "id": "https://news.hada.io/topic?id=38528",
-   "title": "“ARR”는 “사기”를 뜻한다",
-   "link": "https://news.hada.io/topic?id=38528",
-   "published": "2026-12-07T15:32:58+09:00",
-   "summary": [
-    "연환산 매출(Annualized Run-rate Revenue) 은 대표성 없는 특정 기간의 실적을 1년으로 늘려 잡아, 미래 목표를 실현 가능성이 높은 매출처럼 보이게 한다는 비판을 받음",
-    "OpenAI의 Cyber Monday 매출을 365배 하는 계산 이 대표 사례임. 이후 실제 매출이 이 추정을 반박하는데도 같은 수치를 내세웠다면, 단순한 과장을 넘어 사기에 해당한다는 비판임"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38526": {
-   "id": "https://news.hada.io/topic?id=38526",
-   "title": "1년간 깎아온 하네스를 버리며 알게 된 것",
-   "link": "https://news.hada.io/topic?id=38526",
-   "published": "2026-12-07T15:09:53+09:00",
-   "summary": [
-    "개발자는 모델 성능이 좋아질수록 에이전트 하네스(모델을 감싸는 지시와 도구 계층)를 얇게 줄여야 한다는 말을 자주 듣는다. 필자도 1년 가까이 직접 만든 하네스를 줄여 왔지만, 제대로 된 평가 체계가 없어 소극적으로 줄이고 있었다.",
-    "필자는 평가 도구를 직접 만들어 측정했고, 하네스를 대폭 줄인 뒤에도 별도 하네스 없이 Claude Code를 쓰는 경우보다 비용이 약 7배 높게 나왔다고 밝혔다. 테스트 작성을 지시하는 문장 하나를 추가했을 때 결함 검출률이 63%에서 99%로 올랐고, 기존 하네스 구성은 98%였다.",
-    "이 결과는 하네스를 줄이는 것이 무조건 비용 절감으로 이어지지 않으며, 검출률과 비용을 함께 측정해야 판단할 수 있다는 점을 보여 준다. 다만 본문이 짧아 평가 과제의 종류와 비용 산정 기준은 확인되지 않는다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38525": {
-   "id": "https://news.hada.io/topic?id=38525",
-   "title": "SIMD로 ASCII 검증 속도를 2.5GB/s에서 114GB/s로 높이기",
-   "link": "https://news.hada.io/topic?id=38525",
-   "published": "2026-12-07T15:04:04+09:00",
-   "summary": [
-    "Dart의 ASCII 검증 루프를 바이트 단위 검사에서 벡터 연산과 루프 최적화 로 바꿔, M3 MacBook Air의 L1 캐시에 데이터가 들어가는 조건에서 최대 114GB/s에 도달함",
-    "SIMD 없이도 64비트 정수에 8바이트씩 담아 처리하는 SWAR 만으로 약 17GB/s를 기록했으며, 추가 루프 최적화로 약 53GB/s까지 높아짐"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html": {
-   "id": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
-   "title": "Microsoft Exchange 신규 제로데이 CVE-2026-145693, 패치 없이 공격 진행 중",
-   "link": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
-   "published": "2026-12-07T15:16:21+09:00",
-   "summary": [
-    "마이크로소프트는 온프레미스 Exchange Server의 웹메일 인터페이스인 Outlook Web Access(OWA)에서 미확인 취약점이 악용되고 있다고 밝혔다. 특별히 조작된 이메일을 열면 수신자의 웹메일 세션에서 악성 자바스크립트가 실행되는 크로스사이트 스크립팅(XSS) 취약점으로, CVSS 점수는 9.3이다.",
-    "영향 범위는 모든 업데이트 수준의 Exchange Server Subscription Edition이며 Exchange Online은 해당하지 않는다. 공격자는 별도 계정이 필요 없고, 스크립트는 서버가 아닌 피해자 브라우저에서 실행되어 피해자 명의로 메일을 읽거나 보낼 수 있다. 정식 패치는 아직 없으며 5월에 적용했던 임시 완화 조치를 다시 활성화한 상태다.",
-    "관리자는 Get-ExchangeServer 명령으로 서버별 완화 적용 상태를 확인하고, 7월 보안 업데이트 이후 완화 조치가 제거되었거나 차단 설정된 서버는 점검이 필요하다. 망 분리 등으로 자동 서비스를 쓸 수 없는 환경은 EOMT 스크립트로 수동 적용할 수 있다. 완화 조치를 적용하면 OWA 캘린더 인쇄, 메일 내 인라인 이미지 표시, 게시된 캘린더 접근에 문제가 생길 수 있다.",
-    "Internet Explorer와 Edge IE 모드는 콘텐츠 보안 정책을 지원하지 않아 이 완화 조치의 보호를 받지 못한다. Exchange 2016과 2019는 지원 종료 상태라 수정 패치가 제공되지 않으므로, 해당 버전 사용 기관은 서비스 이전이나 격리 등 별도 대책을 세워야 한다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
   "https://www.dailysecu.com/news/articleView.html?idxno=210040": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210040",
    "title": "LF몰 해킹으로 고객 개인정보 유출…아이디·비밀번호·휴대전화번호 등 7개 항목",
@@ -101,138 +13,6 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 4,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210039": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210039",
-   "title": "휴니드, K-DEX 2026서 AI·무인체계용 전술 네트워크 장비 공개",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210039",
-   "published": "2026-12-07T16:28:18+09:00",
-   "summary": [
-    "방산·항공 전문기업 휴니드테크놀러지스(이하 휴니드)가 오는 8일부터 11일까지 KINTEX 제2전시장에서 열리는 K-DEX 2026(대한민국 국제지상군방위산업전)에 참가해 미래 전장 환경에 맞춘 전술 네트워크 제품군을 공개한다고 7일 밝혔다.드론과 로봇 등 무인 플랫폼 운용이 늘면서 전장에서 주고받는 실시간 영상과 센서 데이터 규모가 커지고 있다. 분산된 전력을 유기적으로 연결하기 위해 자율형 네트워크와 고속·대용량 무선통신 수요가 증가하는 추세다.휴니드는 기존 군 전술정보통신체계(TICN) 사업에서 축적한 기술력을 MANET·FA"
-   ],
-   "source": "데일리시큐",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210038": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210038",
-   "title": "한국사회보장정보원, 전산망 장애 대응·AI 활용 공공혁신 성과 발표",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210038",
-   "published": "2026-12-07T16:19:24+09:00",
-   "summary": [
-    "한국사회보장정보원이 지난 4일 서울대학교 행정대학원에서 열린 2026 한국정책학회 동계학술대회에서 기획세션을 열고 공공혁신과 ESG 경영 성과를 공유했다고 7일 밝혔다.AI 대전환 시대의 정책거버넌스 혁신을 주제로 열린 이번 학술대회에서 한국사회보장정보원은 디지털 복지 생태계와 공공기관 ESG 혁신을 다루는 세션을 운영했다. 행사는 주제발표와 전문가 지정토론, 종합토론 순으로 진행됐다.발표를 맡은 박성민 한국사회보장정보원 평가혁신부장은 현장중심 공공혁신과 ESG 실천 성과 및 과제를 소개하며 정보시스템 안정 운영과 생성형 AI 활용"
-   ],
-   "source": "데일리시큐",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210037": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210037",
-   "title": "라온시큐어, 원해커·원태그 '인공지능 제품·서비스 확인서' 획득",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210037",
-   "published": "2026-12-07T16:09:27+09:00",
-   "summary": [
-    "라온시큐어가 자사의 AI 모의해킹 솔루션 원해커(OneHacker)와 AI 데이터 라벨러 솔루션 원태그(OneTag)에 대해 한국인공지능·소프트웨어산업협회(KOSA)의 인공지능 제품·서비스 확인서를 각각 획득했다고 7일 밝혔다.인공지능 제품·서비스 확인제도는 KOSA가 인공지능기본법에 근거해 제품과 서비스에 AI 기술이 실질적으로 적용됐는지를 검증하는 제도다. 심사는 AI의 학습·추론 특성과 제품의 핵심 기능에 대한 기여도를 종합 평가해 확인서를 발급한다.원해커는 라온시큐어 화이트해커들이 쌓은 공격·방어 노하우와 보안연구소의 개발"
-   ],
-   "source": "데일리시큐",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210036": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210036",
-   "title": "에버스핀, 제63회 무역의 날 '300만불 수출의 탑' 수상",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210036",
-   "published": "2026-12-07T16:04:05+09:00",
-   "summary": [
-    "에버스핀이 지난 4일 제63회 무역의 날 기념식에서 '300만불 수출의 탑'을 수상했다고 밝혔다.이번 수상은 하드웨어나 제조 상품이 아닌 독자 개발한 순수 소프트웨어 원천기술을 통해 거둔 성과다. 국내 본사 수출 실적의 대부분은 해외 고객사가 에버스핀의 소프트웨어 기술을 사용하며 지급하는 로열티 수익으로 채워졌다. 에버스핀은 인공지능을 악용한 자동화 해킹에 대응하는 방어 기술을 중심으로 시장을 넓히고 있다. 지난 10월에는 국내 금융권을 겨냥한 AI 자율형 침투테스트 도구 아르텍스(ARTEX)의 특징을 띤 자동화 공격 시도를 실제"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 1,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210035": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210035",
-   "title": "GS네오텍, AWS re:Invent 2026 기술 대회서 보안·AI 부문 전원 입상",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210035",
-   "published": "2026-12-07T15:58:22+09:00",
-   "summary": [
-    "GS네오텍이 미국 라스베이거스에서 열린 아마존웹서비스(AWS) 연례 행사 AWS re:Invent 2026의 실전 기술 대회 게임데이(GameDay)에서 사이버 보안 부문 2·3위, 에이전틱 AI 부문 3위를 기록했다고 7일 밝혔다.지난달 30일부터 이달 4일까지 열린 AWS re:Invent는 전 세계에서 6만 명 이상이 참가하고 2200여 개 세션이 진행된 행사로, 에이전틱 AI와 AI 인프라가 주요 의제로 다뤄졌다.부대 행사인 게임데이는 실제 운영 환경과 같은 조건에서 참가 팀이 3시간 동안 라이브 AWS 환경의 과제를 해결해"
-   ],
-   "source": "데일리시큐",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210034": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210034",
-   "title": "파이오링크-망고부스트, 온프레미스 AI 팩토리 보안 사업 협력",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210034",
-   "published": "2026-12-07T15:47:07+09:00",
-   "summary": [
-    "파이오링크가 AI 인프라 기업 망고부스트와 AI 인프라 보안 강화 및 공동 사업 확대를 위한 업무협약(MOU)을 체결했다고 7일 밝혔다.기업과 공공기관의 AI 도입이 늘어나면서 데이터 보호와 데이터 주권 확보를 위해 온프레미스와 프라이빗 클라우드 기반 AI 인프라를 찾는 수요가 증가하고 있다.양사는 각자의 인프라 기술과 네트워크·보안 역량을 결합해 이러한 시장 요구에 대응하기로 했다.망고부스트는 자체 개발한 데이터처리기(DPU)와 AI 추론 최적화 소프트웨어인 LLMBoost를 기반으로 GPU 서버, 스토리지, AI 추론 서비스를"
-   ],
-   "source": "데일리시큐",
-   "cat": "ai",
-   "score": 1,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210033": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210033",
-   "title": "샌디스크, 상시 녹화용 고내구성 스토리지 '가디언 시리즈' 출시",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210033",
-   "published": "2026-12-07T15:41:01+09:00",
-   "summary": [
-    "스토리지 기업 샌디스크(Sandisk)가 상시 작동하는 카메라와 모니터링 시스템을 위한 고내구성 스토리지 신제품 '샌디스크 가디언 시리즈'를 공개했다고 7일 밝혔다.이번 신제품군은 가정용 보안 카메라와 차량용 블랙박스, 내장형 모니터링 시스템에 맞춰 설계됐다. 24시간 연속 녹화에 따른 지속적인 데이터 덮어쓰기와 열, 습도 등 까다로운 사용 환경에서도 영상 데이터를 안정적으로 저장하도록 내구성을 높인 것이 특징이다.신제품은 용도에 따라 두 가지 라인업으로 나뉜다. 먼저 샌디스크 대시캠 카드는 차량용 블랙박스 전용 제품으로, Full"
-   ],
-   "source": "데일리시큐",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210032": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210032",
-   "title": "두산 디지털이노베이션BU, AWS MSP 프로그램 인증 취득",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210032",
-   "published": "2026-12-07T15:22:27+09:00",
-   "summary": [
-    "두산 디지털이노베이션BU(이하 DDI)가 아마존웹서비스(AWS)의 매니지드 서비스 프로바이더(MSP) 프로그램 인증을 획득했다고 7일 밝혔다.AWS MSP 프로그램 인증은 기업의 클라우드 환경을 대신 관리할 수 있는 파트너사의 역량을 AWS가 공식 검증하는 제도다. 인증을 취득하려면 클라우드 도입 계획 수립과 설계, 구축, 기존 시스템 이전, 운영, 비용 최적화까지 전 과정을 수행할 수 있어야 한다. 기술 역량과 사업 건전성을 평가하는 독립적인 외부 감사기관의 심사도 통과해야 한다.DDI는 지난 7월 AWS 생성형 AI 기술로 고객"
-   ],
-   "source": "데일리시큐",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210030": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210030",
-   "title": "\"AI 해킹에 AI로 맞선다\"…타이거팀, AI 자율 모의해킹 서비스 ‘ARTEX 타이거팀 에디션’ 본격 제공",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210030",
-   "published": "2026-12-07T15:12:39+09:00",
-   "summary": [
-    "AI가 공격 대상을 분석해 취약점 탐색, 침투, 권한 상승까지 수행하는 자율형 해킹이 현실화되면서 기업의 취약점 점검 방식도 바뀌어야 하는 상황이다. AI 보안기업 타이거팀은 오픈소스 자율 모의해킹 프레임워크 ARTEX를 기반으로 한 'ARTEX 타이거팀 에디션'을 개발해 2027년부터 서비스를 제공한다고 밝혔다.",
-    "ARTEX는 2025년 7월 깃허브에 공개된 LLM 기반 다중 에이전트 모의해킹 도구다. 구글 위협 인텔리전스 그룹과 맨디언트는 위협 행위자들이 이를 액티브 디렉터리 정찰, 권한 상승, 클라우드 인증정보 탈취, 웹셸 배포에 악용했다고 보고했다. 위즈는 계정 탈취부터 높은 시스템 권한 확보까지 평균 4시간, 빠르면 15분이 걸렸다고 분석했다.",
-    "타이거팀은 XSS, SSRF, RCE, 인증정보 노출 등 점검 기능을 확장하고 탐지 결과에 공격 재현 증거를 연결했다. DVWA 대상 테스트에서 약 20분 만에 43건의 취약점을 찾았고, 자체 네트워크 실험에서는 공개판 ARTEX가 4건을 찾은 반면 VARO-RED는 57건을 탐지했다고 밝혔다. 다만 성능 수치는 회사 자체 시험 결과이므로 독립 검증이 필요하며, 실제 공격 검증 기능은 명시적 활성화와 인가 확인 후에만 동작하도록 설계됐다고 한다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210031": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210031",
-   "title": "SK네트웍스서비스, 시선AI와 손잡고 기업용 AI 인프라·솔루션 시장 공략",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210031",
-   "published": "2026-12-07T15:03:38+09:00",
-   "summary": [
-    "SK네트웍스서비스가 AI 기업 시선AI와 지난 4일 AI 풀스택 사업 협력을 위한 전략적 제휴를 체결했다고 7일 밝혔다.양사는 SK네트웍스서비스 솔루션 CIC의 IT 인프라 구축 역량과 시선AI의 소프트웨어 기술을 결합해 기반 시스템부터 AI 애플리케이션까지 아우르는 통합 사업 모델을 만든다. 구체적으로 HPE의 GPU 서버 인프라에 시선AI의 대규모 언어모델(LLM)과 광학 문자 인식(OCR) 솔루션을 연계해 제조, 금융, 공공, 유통 분야 기업에 문서 처리와 업무 자동화 환경을 공급할 계획이다.기업 고객을 대상으로 한 AI 전환"
-   ],
-   "source": "데일리시큐",
-   "cat": "ai",
-   "score": 1,
    "sent": true
   },
   "https://news.hada.io/topic?id=38532": {
@@ -510,21 +290,6 @@
    "cat": null,
    "score": 0,
    "sent": false
-  },
-  "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html": {
-   "id": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
-   "title": "AI 수학의 실제 모습: 서브 n log n 곱셈 알고리즘 살펴보기",
-   "link": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
-   "published": "2026-12-07T16:08:03+09:00",
-   "summary": [
-    "최근 AI가 정수 곱셈의 서브 n log n 알고리즘, O(n^{9/4}) 행렬 곱셈, 지수 시간 가설 반증, 격자에 대한 양자 준다항시간 공격 등 여러 알고리즘 성과를 냈다고 소개된다. 일부 보고서에는 타원곡선을 O(n^{1/3})에 공격하는 결과가 있다는 소문도 있으나 확인된 내용은 아니다.",
-    "대부분의 결과는 점근적 실행시간은 뛰어나지만 상수 인자가 너무 커서 실용적 크기에서는 의미가 없는 이른바 은하급(galactic) 알고리즘이라는 점이 지적된다. 글은 이를 설명하기 위해 기존 O(n log^{1+ε} n) 곱셈 알고리즘의 FFT 구조부터 정리한다.",
-    "새 알고리즘은 FFT 크기를 2의 거듭제곱이 아니라 서로 다른 소수들의 곱으로 잡고, 인덱스를 k차원 직사각형에 재배열해 각 축마다 작은 FFT를 수행하는 방식이다. 이 글은 AI가 만든 알고리즘의 구조와 한계, 향후 AI 수학 발전의 상한선에 대한 질문을 함께 던진다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210046": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210046",
@@ -6377,6 +6142,252 @@
     "2026년 여름, 토스 디자인 챕터는 Product Designer Challenge 2026 을 열었어요. 경력이나 포트폴리오를 보지 않고 과제 하나로만 디자이너를 뽑는 채용 챌린지였어요. 과제는 '여러 사람의 일정을 조율하는 캘린더'를 만들어 실제로 써볼 수 있는 형태로 제출하는 거였죠. 600개의 서로 다른 캘린더가 모였고, 하나하나 직접 써보며 평가했어요. AI로 누구나 화면을 만들 수 있는 지금, 디자이너의 역량을 측정할 수 있는 과제는 어떤 모습이어야 할까요? 과제의 조건 하나하나에 저희가 지원자에게서 보고 싶었던 것을 담으려고 노력했어요. 이 글에서는 과제의 기획 과정에 대해 이야기해 보려고 해요. 과제 전형을 열었던 이유 토스 디자인 챕터는 역량 있는 디자이너를 어떻게 발굴할 수 있을지 늘 …"
    ],
    "source": "토스",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38721": {
+   "id": "https://news.hada.io/topic?id=38721",
+   "title": ".NET Framework 취약점으로 인증되지 않은 공격자의 코드 실행 가능",
+   "link": "https://news.hada.io/topic?id=38721",
+   "published": "2026-12-10T15:32:47+09:00",
+   "summary": [
+    "CVE-2026-142748 은 .NET Framework의 ASP.NET 런타임 컴파일 파이프라인에 있는 코드 주입 취약점으로, 인증 없이 조작된 요청 하나만으로 웹 애플리케이션 권한의 코드를 실행할 수 있음",
+    "공격 대상은 런타임 컴파일을 허용하는 ASP.NET 애플리케이션 이며, 사용자 상호작용이 필요 없고 같은 파이프라인을 사용하는 서드파티 애플리케이션과 웹 프레임워크도 영향을 받을 수 있음"
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38720": {
+   "id": "https://news.hada.io/topic?id=38720",
+   "title": "Show GN: Simple Issue Tracker - JIRA 대용, 팀과 AI 에이전트가 함께 쓰는 자체 호스팅 이슈 트래커",
+   "link": "https://news.hada.io/topic?id=38720",
+   "published": "2026-12-10T15:16:48+09:00",
+   "summary": [
+    "서버로: 저장소를 받아 docker compose up --build 하면 웹·API·DB·파일 저장소가 함께 뜹니다. 처음 가입한 계정이 관리자가 되고, 샘플 프로젝트와 안내 문서가 같이 만들어집니다.",
+    "서버 없이: macOS·Windows 데스크톱 앱을 설치하고 단독버전을 켜면 가입·로그인 없이 내 컴퓨터에서만 돕니다. https://github.com/TypoStudio/issue-tracker-desktop/releases/latest"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html": {
+   "id": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
+   "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
+   "published": "2026-12-10T15:20:08+09:00",
+   "summary": [
+    "Cisco has released security updates for a Critical-severity security flaw impacting Secure Email Gateway that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-131530 (CVSS score: 6.5), is a case of code injection impacting the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway that could allow an unauthenticated, remote attacker to"
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://github.com/tiann/iDroid": {
+   "id": "https://github.com/tiann/iDroid",
+   "title": "Run iOS 27 as an App on Android",
+   "link": "https://github.com/tiann/iDroid",
+   "published": "2026-12-10T13:39:10+09:00",
+   "summary": [
+    "Article URL: https://github.com/tiann/iDroid Comments URL: https://news.ycombinator.com/item?id=50833569 Points: 127 # Comments: 34"
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf": {
+   "id": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+   "title": "US draft law that could restrict publication of open weights AI models [pdf]",
+   "link": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+   "published": "2026-12-10T13:24:35+09:00",
+   "summary": [
+    "Article URL: https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf Comments URL: https://news.ycombinator.com/item?id=50833479 Points: 230 # Comments: 143"
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210156": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210156",
+   "title": "홍성욱 에어코드 대표, 정보보호산업 발전 유공 과기정통부 장관 표창",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210156",
+   "published": "2026-12-10T16:14:48+09:00",
+   "summary": [
+    "원격 웹 격리(RBI) 보안 기업 에어코드의 홍성욱 대표가 지난 9일 서울 양재 엘타워에서 열린 '2026 정보보호산업인의 밤' 행사에서 부총리 겸 과학기술정보통신부 장관 표창을 받았다.과학기술정보통신부와 한국정보보호산업협회(KISIA)가 주관한 올해 행사는 '정보보호산업이 만드는 모두가 안전한 AX(인공지능 전환) 시대'를 주제로 열렸다.홍 대표는 자체 기술로 개발한 원격 웹 격리 솔루션 AirRBI를 금융권과 공공기관에 공급해 생성형 AI와 인터넷을 안전하게 쓰는 업무 환경을 넓힌 공로를 인정받았다.최근 통신·금융·플랫폼 기업에"
+   ],
+   "source": "데일리시큐",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210155": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210155",
+   "title": "내년 2월 개인정보 본인전송요구권 민간 전 분야 확대…기업 대응 준비해야",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210155",
+   "published": "2026-12-10T16:03:15+09:00",
+   "summary": [
+    "내년 2월 20일부터 개인정보 본인전송요구권이 민간 전 분야로 확대 시행된다. 일정 규모 이상의 개인정보를 처리하는 기업은 이용자가 자신의 개인정보 전송을 요구할 경우 이에 응해야 한다. 대상 기업들은 개인정보 전송 기능 구현과 안전한 데이터 관리체계 마련 등 제도 시행에 대비해야 한다.개인정보보호위원회(위원장 송경희)와 한국인터넷진흥원(KISA)은 10일 서울 강남구 세텍(SETEC)에서 정보전송자와 서비스 사업자를 대상으로 본인전송요구권 확대 시행에 관한 설명회를 마련했다.본인전송요구권은 기업이나 기관이 보유한 자신의 개인정보를"
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 2,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210154": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210154",
+   "title": "국민성장펀드, AI 보안 6대 주력 투자 분야로 선정…사이버 위협 탐지·산업보안 기업 지원",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210154",
+   "published": "2026-12-10T15:57:06+09:00",
+   "summary": [
+    "정부가 인공지능(AI) 보안산업을 국민성장펀드의 6대 주력 투자 분야에 포함했다. AI를 활용한 사이버 위협정보 수집·분석 기술과 공장, 차량 등 산업시스템의 보안 취약점 탐지·관리 기술을 보유한 기업에 대한 자금 지원을 추진한다.금융위원회는 10일 한국산업은행에서 국민성장펀드 출범 1주년 기념행사 겸 제3차 전략위원회를 개최하고 2027년도 펀드 운용 방향과 3차 주력 프로젝트를 발표했다.이번에 발표된 6대 주력 투자 분야는 ▲피지컬 AI ▲로봇 ▲AI 보안 ▲AI 인프라 ▲미래형 모빌리티 ▲핵심광물이다.◇ AI 해킹 확산에 보안"
+   ],
+   "source": "데일리시큐",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210153": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210153",
+   "title": "한국정보시스템감사통제협회, 창립 40주년 맞아 AI 감사·통제 전문성 강화 선포",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210153",
+   "published": "2026-12-10T15:35:33+09:00",
+   "summary": [
+    "한국정보시스템감사통제협회(ISACA Korea, 회장 나재훈)가 지난 9일 서울 한국프레스센터에서 ‘창립 40주년 기념행사 및 2026년 정기총회’를 열었다.1986년 국제정보시스템감사통제협회(ISACA International)의 107번째 지부로 출범한 한국정보시스템감사통제협회는 지난 40년간 국내 정보시스템 감사, 통제, 보안 및 IT 거버넌스 분야 발전과 전문인력 양성, 국제 전문자격 보급을 위해 활동해 왔다. 이번 행사는 협회의 지난 성과를 돌아보고 인공지능과 디지털 기술 변화에 맞춘 미래 발전 방향을 공유하기 위해 마련됐"
+   ],
+   "source": "데일리시큐",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210152": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210152",
+   "title": "오픈AI, 정기현 신임 한국 대표 선임...소비자 사업 및 오피스 운영 총괄",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210152",
+   "published": "2026-12-10T15:31:46+09:00",
+   "summary": [
+    "오픈AI(OpenAI)가 정기현 신임 한국 대표를 선임했다고 9일 밝혔다. 정 대표는 앞으로 오픈AI 코리아의 국내 소비자 사업과 한국 사무소 운영을 총괄한다.정 대표는 IT 업계에서 제품 개발과 사업 운영을 이끌며 25년 이상 경력을 쌓았다. 최근까지 LG전자 부사장으로 AI 홈 사업을 담당하며 LG와 애플(Apple)의 협업 등 파트너십을 추진했고, AI와 AI 에이전트를 제품과 생활 공간에 접목하는 업무를 이끌었다. 2019년부터 2022년까지는 메타 한국 대표를 지냈다.2015년부터 2018년까지는 라인 최고사업책임자(CBO"
+   ],
+   "source": "데일리시큐",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210151": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210151",
+   "title": "한국금융정보산업협동조합-공공 SW 중소기업, 세종청사서 K-에듀파인 사업 정상화 촉구",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210151",
+   "published": "2026-12-10T15:25:40+09:00",
+   "summary": [
+    "한국금융정보산업협동조합(이사장 허창용)이 10일과 11일 이틀간 정부세종청사 일대에서 ‘K-에듀파인 사업 정상화 촉구’ 집회를 연다.이번 집회에는 K-에듀파인 사업에 참여한 공공 소프트웨어(SW) 중소기업들이 참여해 중단된 기술협상 재개를 요구한다. 참가자들은 ‘공정하게 이긴 중소기업, 계약하게 해 주십시오’라고 적힌 어깨띠와 피켓을 들고 오전 8시 국무조정실 앞을 출발해 과학기술정보통신부, 재정경제부, 교육부를 거쳐 오후 3시 중소벤처기업부 앞 인도까지 약 2.8km 구간을 행진한다. 집회 종료 후에도 이달 31일까지 1인 시위를"
+   ],
+   "source": "데일리시큐",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210150": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210150",
+   "title": "휴니드, 미국 무인기 ‘MQ-9B’용 전기배선시스템 초도품 출하",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210150",
+   "published": "2026-12-10T15:23:53+09:00",
+   "summary": [
+    "휴니드테크놀러지스(휴니드)가 지난 8일 미국 방산업체 제너럴 아토믹스 에어로노티컬 시스템즈(GA-ASI)의 무인항공기 MQ-9B에 탑재되는 와이어하네스(전기배선시스템) 초도품 출하식을 열었다고 9일 밝혔다.지난 10월 19일 1031억 원 규모의 공급 계약을 맺은 지 두 달 만에 첫 물량을 출하했다. 휴니드는 이번 초도품 납품을 시작으로 2029년 11월까지 계약 물량을 순차적으로 공급한다.와이어하네스는 항공기 내부 각종 전자장비에 전력을 공급하고 제어 신호를 전달하는 핵심 배선 시스템이다. 기체 전반을 연결하는 부품인 만큼 정밀성"
+   ],
+   "source": "데일리시큐",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210149": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210149",
+   "title": "구글 클라우드, 기업용 ‘제미나이 에이전트’ 출시...특화 에이전트 ‘미니’ 공개",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210149",
+   "published": "2026-12-10T15:19:06+09:00",
+   "summary": [
+    "구글 클라우드가 9일(현지시간) 전 세계 기업 고객을 대상으로 웹과 모바일 환경에서 제미나이 에이전트를 공식 출시했다고 10일 밝혔다.이번 출시에는 특정 업무에 맞춘 특화 에이전트 ‘미니’가 포함됐다. 미니는 개인 업무를 돕는 개인용 미니와 여러 팀원의 협업을 지원하는 팀 미니 두 가지로 제공된다. 개인용 미니는 사용자에게 허용된 시스템과 데이터에만 접근해 병렬 작업과 상시 업무를 분담한다. 팀 미니는 검증된 기업 아이덴티티와 전용 이메일·드라이브·캘린더를 부여받아 공유된 폴더와 대화 스레드 안에서 팀원과 협업하며, 팀원의 개인 이"
+   ],
+   "source": "데일리시큐",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210148": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210148",
+   "title": "웹케시, PFCT와 손잡고 은행권 신용 분석·여신 전략 AI 솔루션 시장 공략",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210148",
+   "published": "2026-12-10T15:15:25+09:00",
+   "summary": [
+    "웹케시(대표 강원주)가 AI 기술금융사 PFCT(피에프씨테크놀로지스, 대표 이수환)와 금융 AI 에이전트 솔루션 공동 사업을 위한 전략적 업무 협약(MOU)을 체결했다고 10일 밝혔다.이번 협약은 은행 등 금융기관이 보유한 자체 데이터를 여신 업무에 바로 활용하도록 돕기 위해 추진됐다. 양사는 웹케시의 데이터 연결·조회 솔루션 ‘오페리아’와 PFCT의 금융 특화 AI 렌딩테크 솔루션 ‘에어팩’을 결합해 금융기관에 공동 공급한다.금융기관 여신 담당자는 내부 데이터를 토대로 신용평가 모델을 개발하고 여신 전략 설계와 실행에 적용할 수"
+   ],
+   "source": "데일리시큐",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210147": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210147",
+   "title": "메가존클라우드, AWS 파트너 어워드 3관왕 달성",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210147",
+   "published": "2026-12-10T15:11:12+09:00",
+   "summary": [
+    "메가존클라우드(대표 염동훈)가 지난주 미국 라스베이거스에서 열린 아마존웹서비스(AWS) 연례 콘퍼런스 ‘AWS 리인벤트 2026(AWS re:Invent 2026)’에서 아시아·태평양 및 일본 지역 ‘올해의 컨설팅 파트너’상과 ‘올해의 혁신 파트너’상을 받았다.메가존클라우드는 2024년부터 3년 연속 ‘올해의 컨설팅 파트너’에 이름을 올렸다. 앞서 ‘올해의 AI 컨설팅 파트너’상을 받은 데 이어 2개 부문을 추가하며 올해 AWS 파트너 어워드 3관왕을 차지했다. 데이터, 데브옵스, AI, 보안 등 AWS가 매년 선보이는 신규 서비스"
+   ],
+   "source": "데일리시큐",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210146": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210146",
+   "title": "엠클라우드브리지, AI 에이전트 실행과 사람 승인 결합한 ‘D365 + Ai 365’ 출시",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210146",
+   "published": "2026-12-10T15:04:31+09:00",
+   "summary": [
+    "엠클라우드브리지(대표 이혁재)가 마이크로소프트 다이나믹스 365(Dynamics 365)와 자사 기업용 AI 플랫폼 ‘Ai 365’를 결합한 AI ERP 업무 플랫폼 ‘D365 + Ai 365’를 발표했다.이 플랫폼은 ERP에서 관리하는 회계·구매·생산·재고 등 핵심 데이터와 업무 절차를 AI 에이전트 및 한국형 그룹웨어에 연결한다. AI 에이전트가 사내 데이터를 분석해 처리안을 작성하면, 담당자 검토와 승인을 거쳐 실제 ERP 업무까지 실행하는 구조다. 데이터 기록과 관리에 머물렀던 기존 ERP와 달리 조회와 분석, 의사결정 지원"
+   ],
+   "source": "데일리시큐",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73315": {
+   "id": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73315",
+   "title": "MongoDB 제품 보안 업데이트 권고",
+   "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73315",
+   "published": "2026-12-10T00:00:00+09:00",
+   "summary": [],
+   "source": "KISA",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73314": {
+   "id": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73314",
+   "title": "Linux 제품 보안 업데이트 권고",
+   "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73314",
+   "published": "2026-12-10T00:00:00+09:00",
+   "summary": [],
+   "source": "KISA",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://d2.naver.com/helloworld/9583491": {
+   "id": "https://d2.naver.com/helloworld/9583491",
+   "title": "JuiceFS P2P 워밍업 — GPU 노드들이 캐시를 서로 나눠 채우게 하기",
+   "link": "https://d2.naver.com/helloworld/9583491",
+   "published": "2026-12-10T15:27:44+09:00",
+   "summary": [
+    "블록이 로컬 디스크 캐시에 원하는 크기 그대로 있으면 그것을 사용합니다.",
+    "없으면 그 블록을 가진 피어에게서 받아 옵니다."
+   ],
+   "source": "네이버D2",
    "cat": null,
    "score": 0,
    "sent": false
