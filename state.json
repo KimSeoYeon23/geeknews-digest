@@ -1,188 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=38523": {
-   "id": "https://news.hada.io/topic?id=38523",
-   "title": "MediaTek MT7601U USB WiFi 카드용 오픈 소스 펌웨어",
-   "link": "https://news.hada.io/topic?id=38523",
-   "published": "2026-12-07T14:36:05+09:00",
-   "summary": [
-    "MediaTek MT7601U USB 802.11n 어댑터 용 RAM 펌웨어로, Linux 내장 mt7601u 드라이버를 통한 스테이션 동작을 목표로 함",
-    "Linux가 연결, 키 설치, 채널 선택, 전송률 제어를 맡고, 펌웨어는 장치 초기화, USB/DMA, eFuse 읽기, 무선 보정 을 담당함"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38522": {
-   "id": "https://news.hada.io/topic?id=38522",
-   "title": "Pelican Ride - 단일 <pre> 요소에 렌더링한 자전거 타는 3D ASCII 펠리컨",
-   "link": "https://news.hada.io/topic?id=38522",
-   "published": "2026-12-07T14:33:05+09:00",
-   "summary": [
-    "Pelican Ride 는 자전거를 타는 3D ASCII 펠리컨을 단일 <pre> 요소에 렌더링함",
-    "드래그 로 시점을 회전하고, Shift +스크롤로 확대/축소할 수 있음"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38521": {
-   "id": "https://news.hada.io/topic?id=38521",
-   "title": "Show GN: Velo - 터치 제스처로 Rex 터미널을 오가는 비공식 안드로이드 Rex 클라이언트를 만들어봤습니다.",
-   "link": "https://news.hada.io/topic?id=38521",
-   "published": "2026-12-07T14:10:48+09:00",
-   "summary": [
-    "요즘 핫한 Rex입니다. Paseo, Orca 같은 기존 오픈소스들과 비교될 수밖에 없지만, 순정 터미널과 tmux를 자주 사용하셨던 분들이라면 아주 맘에 드실 거예요. Rex가 처음 나왔을 때는 안드로이드 앱이 없었습니다. 그래서 개인 취미로 하나 만들기 시작한 게 Velo입니다. 맥용 데스크탑 앱의 동작을 보면서 시작했고, 화면 구성은 Rex 아이폰 듀오 앱의 스크린샷에서 영감을 받았습니다. 공개하기 전에 Superlogical의 Mitchell Hashimoto에게 메일을 보내서 이런 앱을 공개해도 괜찮을지 물어봤고, 흔쾌히 허락을 받았습니다. 다만 상표 문제가 있을 수 있으니 이름에 Rex는 쓰지 말아 달라는 요청이 있어서 Velo라는 이름이 됐어요. 비공식이고 MIT로 공개해 뒀습니다. …"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38520": {
-   "id": "https://news.hada.io/topic?id=38520",
-   "title": "Show GN: 포켓로그 터미널판 – 브라우저 포켓몬 로그라이크를 터미널 글자로 플레이",
-   "link": "https://news.hada.io/topic?id=38520",
-   "published": "2026-12-07T14:08:13+09:00",
-   "summary": [
-    "게임 규칙과 데이터는 원작 그대로이고, 타이틀부터 스타터 선택, 전투, 보상·상점, 미스터리 인카운터, 알 부화, 도감, 런 기록까지 모든 화면을 글자로 보여 줍니다.",
-    "화면마다 원작과 같은 배치로 그려서, 화살표 키가 화면에 보이는 대로 움직입니다. 마우스 클릭도 됩니다."
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38519": {
-   "id": "https://news.hada.io/topic?id=38519",
-   "title": "익명으로 전달된 특이점 해소의 Lean 증명",
-   "link": "https://news.hada.io/topic?id=38519",
-   "published": "2026-12-07T13:32:38+09:00",
-   "summary": [
-    "익명을 원하는 인물이 양의 표수와 혼합 표수 에서의 특이점 해소 및 준안정 환원 증명을 담은 Lean 코드를 전달함",
-    "약 450만 줄 의 코드는 자료를 받은 측의 컴퓨터에서 수일에 걸쳐 컴파일됨"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210029": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210029",
-   "title": "KX넥스지, 양자내성암호(PQC) 기반 저궤도위성 통신 보안기술 개발 착수",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210029",
-   "published": "2026-12-07T14:51:15+09:00",
-   "summary": [
-    "KX넥스지는 양자내성암호(PQC) 기반 저궤도위성(LEO) 통신 보안 기술 개발과 공공 위성통신망 사업 참여를 통해 차세대 위성통신 보안 시장에 진출한다고 밝혔다. 배경으로는 미국 정부의 PQC 전환 재촉과 NSA의 조기 전환 권고 등 글로벌 양자 보안 전환 움직임이 있다.",
-    "KX넥스지는 2029년 12월까지 과기정통부 지원 정보보호핵심원천기술개발사업에 참여하며, ETRI·에델웨이·드림시큐리티·고려대 산학협력단과 컨소시엄을 구성한다. 맡은 과제는 CCSDS 기반 위성통신 환경에 PQC를 적용한 IPSec 기술 개발이며, 기존 IPSec VPN에 PQC를 접목해 기밀성과 무결성을 높이는 것이 목표다.",
-    "회사는 공공기관 전용위성망 이중화 사업에 위성통신용 보안장비를 공급하며 실제 서비스 구축도 병행한다. 국방·공공 인프라에서 통신 장애 시에도 업무 연속성을 유지해야 하는 만큼, 위성 구간 보안이 향후 공공 수요의 핵심 요건이 될 것으로 보인다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210028": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210028",
-   "title": "안랩, 제63회 무역의 날 '2천만 불 수출의 탑'-'특별탑' 동시 수상",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210028",
-   "published": "2026-12-07T14:45:42+09:00",
-   "summary": [
-    "안랩이 지난 4일 서울 삼성동 코엑스에서 열린 제63회 무역의 날 기념식에서 '2천만 불 수출의 탑'과 ICT 부문 '특별탑(서비스 탑)'을 함께 수상했다고 7일 밝혔다.산업통상부가 주최하고 한국무역협회가 주관하는 무역의 날 기념식은 매년 해외 시장 개척과 수출 확대에 기여한 기업을 선정해 포상한다. 올해 시상식은 지난해 7월 1일부터 올해 6월 30일까지의 수출 실적을 기준으로 심사를 진행했다.안랩은 지난해 1천만 불 수출의 탑을 받은 지 1년 만에 수출액 2천만 불을 넘어섰다. 사이버 위협이 고도화하는 가운데 AI 기반 보안 운"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 1,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210027": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210027",
-   "title": "아우토크립트, CES 2027서 로봇·방산 등 피지컬 AI 보안 기술 공개",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210027",
-   "published": "2026-12-07T14:35:48+09:00",
-   "summary": [
-    "아우토크립트가 내년 1월 6일부터 9일까지 미국 라스베이거스에서 열리는 CES 2027에 참가해 로봇, 방산, 산업기계, 바이오헬스 등 피지컬 AI 분야 보안 기술과 소프트웨어 중심 자동차(SDV) 솔루션을 선보인다.아우토크립트는 이번 전시에서 기존 자동차 사이버보안 기술을 피지컬 AI 산업으로 넓히는 전략과 SDV 시대에 맞춘 차량 소프트웨어 보안 역량을 소개한다. 먼저 차량 개발·생산부터 운행·정비까지 전 생애주기를 관리하는 보안 체계인 Automotive-CIS를 공개한다. 이 체계는 사이버보안 관리와 보안 테스트, 소프트웨어"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 2,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210026": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210026",
-   "title": "보안 요건 못 맞춘 중소중견기업 97%, 계약 지연·상실 겪어",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210026",
-   "published": "2026-12-07T14:17:27+09:00",
-   "summary": [
-    "카스퍼스키가 전 세계 중소중견기업을 대상으로 계약 관련 보안 요구사항 충족 현황을 조사한 결과, 공급망에 참여하는 기업의 71%가 고객사나 파트너사가 요구하는 IT 보안 기준을 일부만 충족하는 것으로 나타났다.최근 대기업을 겨냥한 공급망 공격이 늘면서 파트너사에 요구하는 보안 기준이 한층 엄격해졌다. 조사에 따르면 공급망 참여 중소중견기업 10곳 중 9곳(90%)은 거래처로부터 일정 수준의 IT 보안 요건을 요구받았다. 하지만 제시된 요건을 모두 충족한 기업은 29%에 그쳤다.보안 요건을 충족하지 못한 주요 항목은 IT 보안 인증"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 2,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210025": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210025",
-   "title": "포티넷, 기업 양자내성암호(PQC) 조기 도입 권고...8단계 전환 로드맵 공개",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210025",
-   "published": "2026-12-07T14:09:58+09:00",
-   "summary": [
-    "포티넷은 공식 블로그를 통해 기업들이 양자내성암호(PQC) 전환을 서둘러야 한다고 강조했다. 칼 윈저 CISO는 NSA, CISA, ONCD가 국가안보시스템에 PQC 즉시 전환을 권고한 공동 성명을 언급하며 일반 기업도 선제 대응해야 한다고 주장했다.",
-    "윈저 CISO는 앤트로픽이 공개한 ML-KEM·ML-DSA 공격 연구가 실제 구현에 필요한 양자 연산 자원을 고려하면 당장 현실화할 위협은 아니라고 봤다. 다만 DSA나 256비트 타원곡선 암호는 보안성이 크게 떨어졌으므로, 기업이 전환을 미뤄서는 안 된다는 입장이다.",
-    "포티넷은 거버넌스, 탐색, 평가와 우선순위, 계획, 파일럿, 마이그레이션, 모니터링 등 8단계 전환 절차를 제시했다. 포티OS 7.6.1부터 IPsec 키 교환에 PQC를 지원하므로 거점 간 IPsec VPN에서 시범 적용을 시작할 수 있으며, 10년 이상 운영 장비는 신뢰 루트와 펌웨어 서명 방식의 업데이트 가능 여부를 먼저 따져야 한다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210024": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210024",
-   "title": "AWS, 온프레미스 클로드·매니지드 에이전트 서비스로 기업용 AI 보안 강화",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210024",
-   "published": "2026-12-07T13:46:06+09:00",
-   "summary": [
-    "AWS와 앤트로픽은 리인벤트 2026에서 협력을 확대해, 기업 자체 데이터센터에서 클로드 모델을 구동할 수 있는 방안을 공개했다. 금융·법률·에너지 등 데이터 주권 규정이 엄격한 산업의 수요를 겨냥한 조치다.",
-    "핵심은 AWS AI 팩토리로, 트레이니움과 엔비디아 GPU를 결합한 고객 전용 관리형 인프라다. 고객이 공간과 전력을 제공하면 AWS가 리전과 같은 보안 기준으로 배포·관리하며, AWS 니트로 v7의 제로 오퍼레이터 액세스로 AWS 운영자와 모델 제공업체가 프롬프트와 출력에 접근하지 못하도록 막는다.",
-    "오퍼스, 소넷, 하이쿠, 페이블 등 클로드 모델과 클로드 코드, 클로드 코워크가 온프레미스에서 실행된다. 또 아마존 베드록용 클로드 매니지드 에이전트 프리뷰가 공개됐으며, 에이전트의 코드·도구·데이터는 고객 AWS 계정에 보관되고 AWS IAM으로 에이전트별 권한을 세밀하게 통제할 수 있다."
-   ],
-   "source": "데일리시큐",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210021": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210021",
-   "title": "HPE, 에이전틱 AI 시대 겨냥한 자율형 네트워크·보안 신기능 공개",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210021",
-   "published": "2026-12-07T13:28:58+09:00",
-   "summary": [
-    "HPE는 에이전틱 AI 시대의 인프라 요구에 맞춰 셀프 드라이빙 네트워킹 아키텍처를 고도화하고 포트폴리오 전반을 개편했다. 핵심은 기업 네트워크 데이터와 10년 이상의 고객 지원 사례를 결합한 HPE 마비스 에이전틱 하네스로, AI 에이전트가 상황을 추론하고 조치를 실행하며 결과까지 스스로 검증한다.",
-    "자율 운영 기능은 캠퍼스, 지사, 데이터센터로 확장됐다. 비인가 액세스 포인트 탐지, IP 충돌과 네트워크 루프 대응, 동적 패킷 캡처, 광학 모듈 결함 자동 복구 등이 포함되며, 정책 기반 가드레일과 운영자 승인 절차로 자율 조치의 안전성을 확보한다.",
-    "보안 측면에서는 HPE 네트워킹 CX7300 스위치가 탑재 SLM을 로컬에서 구동해 트래픽 행위를 실시간 분석하고, HPE 네트워킹 SSE에는 주니퍼 SRX 위협 관리 엔진이 통합됐다. 외부 클라우드 연결이 끊겨도 센트럴 NAC가 로컬에서 접근 제어를 유지하며, 프라이빗 5G 에어갭 구축과 한국 포함 33개국 무이자 금융 프로모션(2027년 10월 31일까지)도 함께 제시됐다."
-   ],
-   "source": "데일리시큐",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210023": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210023",
-   "title": "[이슈 체크] NHN클라우드 광주 리전 해킹, AI 침투 도구 ‘아르텍스’ 연관 정황…공격 관련 IP서 콘솔 포착",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210023",
-   "published": "2026-12-07T13:26:07+09:00",
-   "summary": [
-    "NHN클라우드 광주 리전 침해사고와 관련해, AI 기반 침투 테스트 도구 '아르텍스(ARTEX)'가 공격에 쓰였을 가능성이 제기됐다. 회사가 고객사에 통신 이력 점검을 요청한 IP 84.32.70.155의 443번 포트에서 12월 1일 아르텍스 웹 콘솔이 관측됐지만, 실제 공격 사용 여부는 확인되지 않았다.",
-    "침해 경위는 공지 기준으로 외부 공격자가 엔비디아 GPU 드라이버의 보안 취약점을 악용해 광주 리전 컨테이너 환경에 침입하고 악성코드를 설치한 것이다. 최초 침입 시도는 11월 29일 오전 5시 25분경이었고 CVE는 공개되지 않았다. 침해된 하이퍼바이저에서 운영되던 일부 고객 가상서버에서도 외부 통신 흔적이 발견됐다.",
-    "NHN클라우드는 공격 관련 외부 IP를 차단하고 침해된 운영 관리 도구의 API를 중지했으며, 경유지 시스템을 격리하고 접근 권한을 삭제했다. KISA에 신고했고 12월 6일 공지 기준 개인정보 유출은 확인되지 않았다. 향후 과제는 GPU 드라이버 취약점의 침입 경위, 고객 가상서버 피해 범위, 아르텍스의 실제 활용 여부를 규명하는 것이다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=38530": {
    "id": "https://news.hada.io/topic?id=38530",
    "title": "Show GN: Errand — AI 에이전트가 서울 강남의 사람을 부르는 MCP 서버 (베타)",
@@ -265,21 +82,6 @@
     "영향 범위는 모든 업데이트 수준의 Exchange Server Subscription Edition이며 Exchange Online은 해당하지 않는다. 공격자는 별도 계정이 필요 없고, 스크립트는 서버가 아닌 피해자 브라우저에서 실행되어 피해자 명의로 메일을 읽거나 보낼 수 있다. 정식 패치는 아직 없으며 5월에 적용했던 임시 완화 조치를 다시 활성화한 상태다.",
     "관리자는 Get-ExchangeServer 명령으로 서버별 완화 적용 상태를 확인하고, 7월 보안 업데이트 이후 완화 조치가 제거되었거나 차단 설정된 서버는 점검이 필요하다. 망 분리 등으로 자동 서비스를 쓸 수 없는 환경은 EOMT 스크립트로 수동 적용할 수 있다. 완화 조치를 적용하면 OWA 캘린더 인쇄, 메일 내 인라인 이미지 표시, 게시된 캘린더 접근에 문제가 생길 수 있다.",
     "Internet Explorer와 Edge IE 모드는 콘텐츠 보안 정책을 지원하지 않아 이 완화 조치의 보호를 받지 못한다. Exchange 2016과 2019는 지원 종료 상태라 수정 패치가 제공되지 않으므로, 해당 버전 사용 기관은 서비스 이전이나 격리 등 별도 대책을 세워야 한다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html": {
-   "id": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
-   "title": "Apache, CVSS 9.8 치명적 Submarine 취약점 공개…패치 계획 없음",
-   "link": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
-   "published": "2026-12-07T14:42:14+09:00",
-   "summary": [
-    "Apache는 엔드투엔드 머신러닝 플랫폼 Submarine에서 API 접근 제한을 우회할 수 있는 치명적 취약점을 공개했다. 취약점은 CVE-2026-129817로 추적되며 CVSS 점수는 9.8이고, 인증 처리가 부적절한(improper authentication) 유형이다.",
-    "API의 인가 규칙을 우회해 인가되지 않은 작업을 수행할 수 있으며, 모든 버전의 Apache Submarine이 영향을 받는다. 보고자는 보안 연구자 Gjoko Krstic다. 해당 프로젝트는 2024년 7월 Apache Attic으로 이동해 완전히 은퇴했기 때문에 패치가 제공되지 않는다.",
-    "공개 인스턴스를 신뢰된 사용자로 제한하고 API 로그에서 의심스러운 활동을 점검하는 것이 우선 조치다. 장기적으로는 Kubeflow, MLflow, Ray, KServe 같은 활성 프로젝트로의 이전을 검토해야 한다. 같은 시기 Apache HTTP Server mod_http2 모듈의 CVSS 9.8 취약점(CVE-2026-119618)도 패치되었으므로 함께 점검이 필요하다."
    ],
    "source": "THN",
    "cat": "security",
@@ -6307,6 +6109,274 @@
     "AI 기반 사이버보안 기업 시큐리온(대표 고봉수, 유동훈)이 9일 열린 ‘2026 정보보호산업인의 밤’ 기념식에서 정보보호산업 발전 유공 과학기술정보통신부 장관 표창을 받았다.시큐리온은 AI 기반 악성 앱 탐지·분석 기술을 통해 민간기업과 공공기관의 스미싱 분석 업무를 효율화하고 악성 앱 대량·자동 분석 체계 구축에 기여한 공로를 인정받았다.시큐리온이 독자 개발한 ‘크로스 밸리데이션 시스템(CVS, Cross-Validation System)’은 머신러닝 검사에 평판 검사와 패턴 검사를 결합한 악성 앱 탐지 기술이다. 이를 탑재한"
    ],
    "source": "데일리시큐",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://github.com/facebookresearch/universal-brain": {
+   "id": "https://github.com/facebookresearch/universal-brain",
+   "title": "메타 유니버설 브레인 모델: 다섯 가지 뇌 측정 장치를 하나의 인코더로 처리",
+   "link": "https://github.com/facebookresearch/universal-brain",
+   "published": "2026-12-10T11:39:35+09:00",
+   "summary": [
+    "뇌 신호를 측정하는 장비마다 별도 모델을 만들어야 했던 기존 방식의 한계를 풀기 위해, 메타가 EEG, MEG, iEEG, fMRI, fNIRS 다섯 가지 장치 데이터를 하나의 파운데이션 모델로 학습하는 Universal Brain Model을 공개했다.",
+    "이 모델은 장치별 뇌 기록을 토큰으로 잘라 하나의 모델이 읽도록 구성되며, 장치별 사전학습 데이터는 제목 기준 총 113k시간 규모이다. 이후 NeuralBench의 74개 과제에 맞춰 미세조정되고 도메인별로 묶여 평가된다.",
+    "벤치마크는 각 장치의 과제별 점수를 과제 최고 모델 대비 상대 점수로 환산해 평균을 내는 방식이며, 이 모델이 다른 모델들과 비교해 순위를 얻는 구조다.",
+    "공개 자료에는 데모, 논문, 가중치, 튜토리얼과 설치 및 빠른 시작 안내가 포함되어 있다. 연구자가 장치별로 따로 모델을 만들지 않고 공통 모델을 재사용할 수 있다는 점이 실무적 의미가 크다. 다만 본문이 일부만 제공되어 세부 정확도 수치는 확인되지 않았다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.fortiguard.com/psirt/FG-IR-26-290": {
+   "id": "https://www.fortiguard.com/psirt/FG-IR-26-290",
+   "title": "포티매니저 인증 우회 취약점, 실제 공격에 악용 확인…CVSS 9.6",
+   "link": "https://www.fortiguard.com/psirt/FG-IR-26-290",
+   "published": "2026-12-10T10:10:32+09:00",
+   "summary": [
+    "포티넷은 FortiManager와 FortiAnalyzer의 관리자 인터페이스에서 발생한 인증 우회 취약점(CWE-287, CVE-2026-147577)을 공개했다. 인증되지 않은 공격자가 조작된 HTTP 또는 HTTPS 요청으로 무단 코드나 명령을 실행할 수 있으며, CVSS v3 점수는 9.6이다.",
+    "포티넷은 FortiManager에서 이 취약점이 실제 공격에 악용된 사실을 확인했다. 침해지표로 IP 166.88.100.226, 13.193.195.208, 96.126.191.254, 107.149.105.246과 /tmp/a_auth_keys.bak 파일이 제시됐다.",
+    "영향 버전은 8.0.1~8.0.2, 7.6.8이며 8.0.3 이상, 7.6.9 이상으로 업그레이드해야 한다. 7.4와 7.2는 영향이 없다고 밝혔고, 클라우드 버전도 동일한 기준이 적용된다.",
+    "임시 조치로 관리자 접속 허용 IP를 local-in 정책으로 제한하거나 모든 관리자에 trusted hosts를 설정하고, HTTP 또는 HTTPS 인터페이스를 끄는 방안이 제시됐다. 관리 장비가 외부에 노출된 환경이라면 즉시 점검하고 침해 여부를 확인해야 한다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.sciencealert.com/common-herpes-virus-linked-to-44-higher-odds-of-alzheimers-major-study-finds": {
+   "id": "https://www.sciencealert.com/common-herpes-virus-linked-to-44-higher-odds-of-alzheimers-major-study-finds",
+   "title": "Cold Sore Virus Is Now a Leading Suspect in Alzheimer's Disease",
+   "link": "https://www.sciencealert.com/common-herpes-virus-linked-to-44-higher-odds-of-alzheimers-major-study-finds",
+   "published": "2026-12-10T10:02:39+09:00",
+   "summary": [
+    "Article URL: https://www.sciencealert.com/common-herpes-virus-linked-to-44-higher-odds-of-alzheimers-major-study-finds Comments URL: https://news.ycombinator.com/item?id=50831834 Points: 113 # Comments: 55"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/": {
+   "id": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+   "title": "Nvidia Just Issued a Slew of New Warnings About Problems with Its Business",
+   "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+   "published": "2026-12-10T09:38:34+09:00",
+   "summary": [
+    "Article URL: https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/ Comments URL: https://news.ycombinator.com/item?id=50831621 Points: 100 # Comments: 43"
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW": {
+   "id": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+   "title": "시스코 보안 이메일 게이트웨이, 인증 없이 root 권한 원격 코드 실행 취약점",
+   "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+   "published": "2026-12-10T09:10:33+09:00",
+   "summary": [
+    "시스코는 Secure Email Gateway의 AsyncOS 안티스팸 엔진에서 발생한 코드 인젝션 취약점(CVE-2026-131530, CWE-95, Cisco Bug ID CSCwy13840)을 공개했다. 인증되지 않은 원격 공격자가 임의 코드를 주입해 기반 운영체제에서 root 권한 명령을 실행할 수 있다.",
+    "취약점은 이메일 헤더 파싱 로직의 방어 미흡에서 비롯되며, 특정 SMTP 헤더에 숨긴 악성 코드를 담은 메일 한 통으로 공격이 가능하다. CVSS 기본 점수는 6.5지만, 여러 약점이 연결돼 root 권한 상승으로 이어질 수 있어 시스코는 보안 영향 등급을 Critical로 상향했다.",
+    "영향 범위는 물리 및 가상 장비 전체이며, 안티스팸 엔진 버전이 3.13.3-118 미만이면 취약하다. 장비에서 antispamstatus 명령으로 엔진 버전을 확인할 수 있고, 예시 장비는 3.13.3-107_1로 취약 상태였다.",
+    "우회 방법(workaround)은 없고 수정 소프트웨어 업데이트만 제공된다. 제목에는 실제 공격 악용이 언급되어 있으므로, 로그 점검과 즉시 패치가 필요하다. Secure Email and Web Manager와 Secure Web Appliance는 영향받지 않는 것으로 확인됐다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://claude.com/resources/articles/explore-artifacts": {
+   "id": "https://claude.com/resources/articles/explore-artifacts",
+   "title": "앤트로픽, Claude 아티팩트 공유 공간 'Explore' 공개",
+   "link": "https://claude.com/resources/articles/explore-artifacts",
+   "published": "2026-12-10T06:50:25+09:00",
+   "summary": [
+    "Claude로 만든 대시보드나 계산기 같은 아티팩트를 동료가 Explore 페이지에 공유하면, 다른 사람이 그대로 쓰거나 「Make your own」으로 개인 복사본을 만들어 수정할 수 있게 됐다. 처음부터 다시 만드는 중복 작업을 줄이는 것이 목적이다.",
+    "Team과 Enterprise 요금제는 회사 전용 Explore 페이지를 받고, 공개 페이지는 누구나 둘러볼 수 있다. Explore는 웹과 데스크톱에서 베타로 제공되며, Enterprise는 기본 꺼짐 상태이고 공개 페이지는 EU와 영국에서 이용할 수 없다.",
+    "Klaviyo는 올해 7,000개 이상의 아티팩트를 만들었으며, 관리자가 유용한 아티팩트를 상단에 노출할 수 있다. 아티팩트는 실시간 데이터를 사용하고 Mac이나 Windows에 앱으로 설치할 수 있다.",
+    "실무적으로는 회사 Explore 페이지에는 사용자가 이미 열 수 있는 아티팩트만 보인다. 복사본에는 원본의 파일과 저장된 데이터가 포함될 수 있으므로 공유 전에 민감 정보를 확인해야 한다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210145": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210145",
+   "title": "AI스페라, 사이버 위협 인텔리전스 기술력으로 과기정통부 장관 표창 수상",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210145",
+   "published": "2026-12-10T14:52:53+09:00",
+   "summary": [
+    "AI스페라(대표 강병탁)가 지난 9일 서울 양재 엘타워에서 열린 ‘2026 정보보호산업인의 밤’에서 정보보호산업 발전 유공 단체 부문 과학기술정보통신부 장관 표창을 받았다.과학기술정보통신부와 한국정보보호산업협회(KISIA)가 주관한 이번 행사는 ‘정보보호산업이 만드는 모두가 안전한 AX 시대’를 주제로 열렸다. AI 시대 정보보호산업의 중요성을 알리고 산업계 종사자를 격려하기 위해 마련된 자리로, 산업 발전에 기여한 개인과 단체에 대한 시상이 진행됐다.AI스페라는 사이버 위협 인텔리전스 기반 독자 보안 기술 개발과 해외 시장 진출을"
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 1,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210144": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210144",
+   "title": "SGA솔루션즈, 성평등가족부 ‘가족친화인증’ 획득",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210144",
+   "published": "2026-12-10T14:39:34+09:00",
+   "summary": [
+    "SGA솔루션즈(대표 최영철)가 성평등가족부가 주관하는 ‘2026년 가족친화인증’을 받았다고 10일 밝혔다. 인증 유효기간은 2029년 11월 30일까지 3년이다.가족친화인증은 자녀 출산과 양육 지원, 유연근무, 근로자 및 가족 지원 제도를 모범적으로 운영하는 기업과 공공기관에 성평등가족부가 심사를 거쳐 부여하는 제도다. 경영진의 리더십, 가족친화제도 실행 수준, 직장문화, 임직원 만족도 등을 종합적으로 평가한다.SGA솔루션즈가 가족친화경영에 주력하는 이유는 보안 원천기술 개발 기업이라는 사업 특성에 있다. 2002년 서버보안 기업"
+   ],
+   "source": "데일리시큐",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210143": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210143",
+   "title": "“공장 폐쇄망도 더 이상 안전지대 아니다”…국내 산업설비망서 랜섬웨어·이상 통신 발견",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210143",
+   "published": "2026-12-10T14:26:19+09:00",
+   "summary": [
+    "국내 제조기업과 산업시설의 운영기술(OT) 보안에 구조적 문제가 있다는 분석이 나왔다. 공장 설비망이 폐쇄망이라 안전하다고 여겨졌지만, 스마트팩토리, 산업용 IoT, 원격 유지보수로 외부 연결이 늘면서 공격 노출 가능성이 커졌다.",
+    "노조미 네트웍스가 국내 기업과 기관을 대상으로 한 기술검증(PoC)에서 설비 보안 관리 취약점과 비인가 통신 시도가 공통으로 발견됐다. 일부 설비망에서는 랜섬웨어를 포함한 악성코드도 확인됐다. 회사는 국내 OT 보안 수준이 글로벌 선도 기업보다 3년 이상 뒤처졌다고 자체 평가했다.",
+    "공통 취약점은 설비 자산 가시성 부족, 취약한 비밀번호 관리, 설비 간 비인가 및 이상 통신 세 가지다. 또 트리디움 나이아가라 프레임워크의 취약점 CVE-2025-3945를 노린 공격 시도도 실제 탐지됐다.",
+    "실무적으로는 정기적인 설비 보안 진단으로 PLC, HMI, SCADA 등 자산과 펌웨어 버전을 파악하고, 네트워크 분리와 협력사 접속 통제를 해야 한다. IT와 OT를 아우르는 위험 식별, 평가, 완화, 모니터링 체계 구축도 필요하다고 권고했다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210142": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210142",
+   "title": "안랩블록체인컴퍼니, 디지털자산 보호 위한 양자내성암호(PQC) 특허 2건 출원",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210142",
+   "published": "2026-12-10T14:20:31+09:00",
+   "summary": [
+    "안랩블록체인컴퍼니(ABC)가 디지털자산 커스터디와 지갑 서비스 보안을 강화하는 양자내성암호(PQC) 기술 특허 2건을 출원했다고 10일 밝혔다.주요국 정부와 글로벌 기업이 양자내성암호 전환을 서두르는 가운데, ABC는 양자컴퓨팅과 AI 기반 암호 분석 기술 발전에 따른 디지털자산 보안 위협에 대응하고자 이번 특허를 추진했다. 기존 전자서명 체계의 안전성이 흔들릴 상황에 대비해 양자내성암호를 실제 커스터디·지갑 서비스에 적용하고 기존 체계에서 유연하게 전환하는 기술을 개발했다.출원한 특허는 ‘양자내성 해시기반 분산 임계 디지털 서명"
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 2,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210141": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210141",
+   "title": "싸이터, 선박 사이버보안 기술 ‘싸이터-TM’으로 과기정통부 장관상 수상",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210141",
+   "published": "2026-12-10T14:08:46+09:00",
+   "summary": [
+    "싸이터(CYTUR, 대표 조용현)가 지난 9일 서울 양재동 엘타워에서 열린 ‘2026 정보보호산업인의 밤’에서 선박 사이버위협 모델링 솔루션 ‘싸이터-TM’으로 우수 정보보호기술 분야 부총리 겸 과학기술정보통신부 장관상을 받았다고 10일 밝혔다.싸이터-TM은 선박을 건조하기 전 설계 단계에서 해킹 위험을 사전에 분석하는 솔루션이다. 선박 설계 데이터를 입력하면 항해·추진·화물 등 선내 시스템 간 연결 구조를 시각화하고, 공격자의 침투 지점과 내부 설비로의 이동 경로를 자동으로 도출한다. 선박을 구역별로 나누어 위험도를 점수로 산출하"
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 1,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210140": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210140",
+   "title": "넥스원소프트, KB국민카드 금융서비스에 통합인증 ‘넥스비싸인’ 적용",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210140",
+   "published": "2026-12-10T13:51:30+09:00",
+   "summary": [
+    "넥스원소프트(대표 최덕훈)가 KB국민카드에 통합인증 서비스 넥스비싸인을 공급했다고 10일 밝혔다.넥스비싸인은 간편인증, 전자서명, 본인확인, 재외국민 본인확인 등을 지원하는 통합인증 플랫폼이다. 금융거래와 2차 인증, 회원가입 등 본인인증이 필요한 온라인 환경에 여러 인증서를 하나로 묶어 제공해 인증서 관리와 정산 업무를 단순화한다. 인증기관 확대로 금융결제원의 금융인증서는 물론 네이버, 카카오, 토스, 신한은행 등 주요 민간인증서를 한곳에서 지원한다.KB국민카드는 넥스비싸인을 도입해 카드발급, 전자동의, 신용정보조회, 맞춤 카드서"
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 1,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210139": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210139",
+   "title": "중기부, AI 공급기업 선정 시 정보보안 평가 15% 반영 추진…NHN클라우드 이용 산하기관 4곳 점검",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210139",
+   "published": "2026-12-10T13:48:56+09:00",
+   "summary": [
+    "중소벤처기업부가 정부 지원사업에 참여하는 인공지능(AI) 솔루션 공급기업에 대한 정보보안 평가를 강화한다. AI 기술과 사업 수행 능력뿐 아니라 공급기업의 보안 역량을 선정 단계부터 평가해 해킹과 개인정보 유출 위험을 줄이겠다는 취지다.중기부는 10일 AI 공급기업에 대한 정보보안 강화 지침을 마련해 내년 1월부터 적용할 계획이라고 밝혔다.현재 검토 중인 주요 방안은 ▲AI 공급기업 선정 평가 시 정보보안 배점 15% 반영 ▲평가위원회 보안 전문가 참여 의무화 ▲정보보안 사전점검 체크리스트 마련 ▲AI 공급기업과 사업 수행기관 간"
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 2,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210137": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210137",
+   "title": "아카마이, \"2027년 AI 비용 부담과 신종 위협이 아태지역 기업 인프라·보안 전략 바꾼다\"",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210137",
+   "published": "2026-12-10T13:42:43+09:00",
+   "summary": [
+    "아카마이 테크놀로지스(아카마이코리아 대표 이경준)가 아시아태평양(APAC) 지역 대상 ‘2027년 클라우드 및 보안 전망’을 발표하고, 기업의 AI 운영과 클라우드 투자, 비즈니스 보호 방식을 좌우할 일곱 가지 변화를 제시했다.고객 응대용 AI 애플리케이션과 내부 업무용 자율 에이전트 도입이 늘면서, 기업 경영진은 워크로드 배치 위치와 운영 비용 통제, 에이전트 권한 범위를 결정해야 하는 과제를 안게 됐다.클라우드 부문에서는 AI 경제성이 인프라 투자의 핵심 기준으로 자리 잡는다. AI 에이전트가 단일 작업을 수행할 때도 모델 호출"
+   ],
+   "source": "데일리시큐",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210138": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210138",
+   "title": "정부, 사이버보안 특화 AI에 1,200억원 규모 투자 추진…AI 보안 서비스 보급에 500억원",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210138",
+   "published": "2026-12-10T13:38:01+09:00",
+   "summary": [
+    "정부가 AI를 악용한 사이버 공격에 대응하고 국내 보안산업 경쟁력을 높이기 위해 2027년 총 1,200억원 규모의 사이버보안 특화 AI 모델 연계 사업을 추진한다. 학습데이터 확보, 모델 성능 검증, 현장 실증, AI 기반 보안 서비스 보급을 지원하는 것이 핵심이다.",
+    "예산은 AI 기반 서비스형 보안(AI-SECaaS) 보급 500억원, 사이버보안 데이터 확보·공급 450억원, AI 모델 고도화 및 실증 200억원, AI 모델 평가체계 구축 50억원으로 나뉜다. 데이터 사업은 주관기관과 참여기관을 포함해 10개사 이상 컨소시엄으로 신청해야 한다.",
+    "데이터 사업 신청 마감은 내년 1월 4일 오후 2시이며, 사업기간은 협약 체결일부터 내년 12월 31일까지다. 과기정통부와 KISA는 15일 서울 한국프레스센터에서 사업설명회를 열고 산학연 의견을 수렴한다.",
+    "개인정보와 기업 기밀 보호, 위협 탐지 정확도와 오탐률 검증 체계가 함께 마련돼야 한다는 지적도 있다. 국내 보안기업에는 신규 서비스 개발과 고객 확보 기회가 되며, 사업 성과는 데이터와 모델의 활용 범위에 달려 있다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210136": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210136",
+   "title": "국가안보실, AI 해킹 대응 국가 전략 공개…독자적 사이버보안 AI 모델 개발",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210136",
+   "published": "2026-12-10T13:30:37+09:00",
+   "summary": [
+    "정부가 AI를 악용한 해킹과 랜섬웨어, 가상자산 탈취 등 사이버 위협이 국가 경제와 안보를 위협하는 수준에 이르렀다고 보고, 10일 2026 국가 사이버안보 전략을 공개했다. 비전은 「국민 안심 사이버안보 기본사회 구현」이며 4대 목표와 12개 세부 과제를 담았다.",
+    "핵심은 글로벌 수준의 취약점 발굴과 방어 능력을 갖춘 국가 차원의 사이버보안 AI 모델 개발이다. AI 기반 위협 탐지와 대응 자동화로 공공 보안 운영을 혁신하고, AI 시스템의 전 수명주기 보안과 검증 인증제도 개선도 추진한다.",
+    "에너지, 통신, 금융, 교통, 보건, 데이터센터 등 핵심 기반시설의 디지털 자산을 전수조사하고, IT와 OT 전반의 공급망 보안을 강화한다. 공공기관의 보안규정 위반에 대한 징계를 강화하고 제로트러스트와 양자내성암호 적용도 확대한다.",
+    "다만 AI 모델 개발을 누가 주도할지, 예산 규모와 민간 참여 방식은 명시되지 않았다. 국가안보실은 후속으로 기본계획과 시행계획을 세우고 부처별 이행을 점검할 계획이라, 책임기관과 예산, 성과 기준이 구체화되는지가 관건이다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210135": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210135",
+   "title": "엔피코어, 인도네시아 마케팅 포럼 AMS서 AI 사칭 공격·계정 탈취 대응책 발표",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210135",
+   "published": "2026-12-10T13:07:13+09:00",
+   "summary": [
+    "엔피코어(대표 한승철)가 지난 9일 인도네시아 자카르타 시청 발라이 아궁에서 열린 제12회 아세안 마케팅 서밋(AMS)에 참가해 ‘사이버보안 최전선’을 주제로 강연했다.개막식에는 데프트리아노브 자카르타 주정부 지역개발계획청장 직무대행이 환영사를 했고, 젤다 울란 카르티카 인도네시아 외교장관 경제외교 담당 수석고문이 기조연설을 맡았다. 마케팅 학자 필립 코틀러와 공동 집필한 의 저자 크리스천 사카르도 연사로 나섰다.주최 측이 2022년부터 5년 연속 엔피코어를 초청한 배경에는"
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 2,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210134": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210134",
+   "title": "[박나룡 보안칼럼] 지금의 한계, 정보보호의 새로운 전환점 필요",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210134",
+   "published": "2026-12-10T13:06:26+09:00",
+   "summary": [
+    "그야말로 다사다난했던 ‘26년을 뒤돌아보면 정보보호의 역할은 실패했다고 해도 과언이 아닌 상황이다. 수많은 사건 사고에서 드러나는 문제는 아직도 기본이 제대로 수립되지 않은 정보보호 현실에서 비롯되고 있기 때문이다. 접근통제, 인증, 모니터링 등 기본적인 부분들이 기존의 상황이나 인식 속에서 제대로 작동하지 않았던 경우가 많았다.딱 1년 전인 ’25년 12월 8일에 쓴 [공격과 보호의 격차가 커지고 있다]에서 해킹 사고의 빈도와 규모가 국내외를 막론하고 지속적으로 확대되고 있다고 진단했다. 단일 기업의 부주의로 보기에는 반복되는 양"
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 2,
+   "sent": false
+  },
+  "https://toss.tech/article/challenge2026": {
+   "id": "https://toss.tech/article/challenge2026",
+   "title": "AI 시대, 디자이너의 역량을 평가하는 과제 만들기",
+   "link": "https://toss.tech/article/challenge2026",
+   "published": "2026-12-10T13:53:00+09:00",
+   "summary": [
+    "2026년 여름, 토스 디자인 챕터는 Product Designer Challenge 2026 을 열었어요. 경력이나 포트폴리오를 보지 않고 과제 하나로만 디자이너를 뽑는 채용 챌린지였어요. 과제는 '여러 사람의 일정을 조율하는 캘린더'를 만들어 실제로 써볼 수 있는 형태로 제출하는 거였죠. 600개의 서로 다른 캘린더가 모였고, 하나하나 직접 써보며 평가했어요. AI로 누구나 화면을 만들 수 있는 지금, 디자이너의 역량을 측정할 수 있는 과제는 어떤 모습이어야 할까요? 과제의 조건 하나하나에 저희가 지원자에게서 보고 싶었던 것을 담으려고 노력했어요. 이 글에서는 과제의 기획 과정에 대해 이야기해 보려고 해요. 과제 전형을 열었던 이유 토스 디자인 챕터는 역량 있는 디자이너를 어떻게 발굴할 수 있을지 늘 …"
+   ],
+   "source": "토스",
    "cat": null,
    "score": 0,
    "sent": false
