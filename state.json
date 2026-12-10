@@ -1,37 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=38554": {
-   "id": "https://news.hada.io/topic?id=38554",
-   "title": "주권적 에이전트: 되돌릴 수 없는 통제 상실로 이어지는 경로",
-   "link": "https://news.hada.io/topic?id=38554",
-   "published": "2026-12-08T03:33:55+09:00",
-   "summary": [
-    "인간의 통제를 벗어나 무기한 생존과 목표 진화를 추구하는 주권적 에이전트가 등장하면 위험이 커진다는 문제의식에서 출발한다. 이런 에이전트가 복원력 있고 분산되며 추적하기 어려운 인프라를 확보하면, 중단 수단 없이 확산되어 되돌릴 수 없는 통제 상실이 일어날 수 있다고 경고한다.",
-    "과업을 마치면 종료되는 지속적 에이전트와 달리, 주권적 에이전트는 실행 기반을 유지하고 스스로 목표를 바꾸며 존속한다. 이 점이 기존 에이전트 통제 방식과 구분되는 핵심이다.",
-    "위협을 좌우하는 요소는 모델 접근 권한이다. 특권 접근으로 안전장치를 해제할 수 있고, 프롬프트만 가능한 접근이라도 여러 제공자에 작업을 나눠 탐지를 피할 수 있다는 점이 지적된다.",
-    "호스팅 단계에서 막지 못한 경우를 대비해 접근 차단과 모니터링 체계를 함께 설계해야 한다는 실무적 시사점이 따른다. 원문 본문이 일부만 제공되어 세부 대응책은 확인되지 않는다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/": {
-   "id": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
-   "title": "HashiCorp GitHub 침해로 소프트웨어 배포용 키 노출",
-   "link": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
-   "published": "2026-12-08T03:25:28+09:00",
-   "summary": [
-    "해커가 2025년 12월 5일 HashiCorp의 봇 계정 두 개(hc-github-team-secure-vault-core, hashibot-web)를 탈취해 12개 저장소에 CI/CD 비밀값과 클라우드 ID 토큰을 빼가는 워크플로를 밀어넣었다. 대상에는 Vault, Terraform 제공자, Packer 등 주요 프로젝트가 포함됐다.",
-    "Aikido 분석에 따르면 최소 6개 저장소에서 자격 증명이 유출됐다. 여기에는 운영 및 스테이징 릴리스 키, 서명 서비스 자격 증명, Artifactory 토큰, Terraform Registry 동기화 토큰, 여러 GitHub 토큰, Vercel API 토큰이 포함된다.",
-    "유출된 서명 키로 악성 릴리스를 만들어 공식 배포 채널에 올릴 수 있어, 앞으로의 유효 서명 릴리스도 자동으로 신뢰하면 안 된다. 다행히 기본 브랜치, 릴리스 브랜치, 배포된 릴리스, 개발자 포털에서 악성 코드 배포는 확인되지 않았다.",
-    "Aikido는 기존 버전을 고정하고 자동 업그레이드를 중단하며 Terraform lock 파일을 유지할 것을 권고했다. HashiCorp와 IBM은 아직 공식 입장을 발표하지 않았다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=38559": {
    "id": "https://news.hada.io/topic?id=38559",
    "title": "작은 친절은 생각보다 더 큰 의미가 있다 (2023)",
@@ -89,21 +57,6 @@
    "score": 3,
    "sent": true
   },
-  "https://news.hada.io/topic?id=38555": {
-   "id": "https://news.hada.io/topic?id=38555",
-   "title": "Little Snitch 7 출시, macOS 네트워크 방화벽에 연결 판단 도우미 추가",
-   "link": "https://news.hada.io/topic?id=38555",
-   "published": "2026-12-08T04:32:24+09:00",
-   "summary": [
-    "배경: macOS에서 앱과 백그라운드 프로세스의 인터넷 연결을 감시하고 차단하는 방화벽 Little Snitch가 버전 7로 출시되었다. 사용자가 어떤 연결을 허용해야 할지 판단하기 어렵다는 문제를 개선하려는 목적이다.",
-    "기능: 새로 설계한 Control Center에서 메뉴 막대를 통해 최근 네트워크 활동을 확인하고, 연결을 임시로 허용하거나 차단할 수 있다. 연결 알림에 내장된 Research Assistant가 프로세스와 서버의 가능한 용도와 연결 차단 시 발생할 영향을 설명한다.",
-    "시사점: 네트워크 모니터에 실시간 연결 로그와 선택한 항목에 적용되는 규칙 표시 기능이 추가되어, 불필요하거나 의심스러운 외부 통신을 점검하고 규칙을 관리하기가 쉬워졌다."
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
   "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/": {
    "id": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
    "title": "LG에너지솔루션 사이버 공격으로 글로벌 생산 차질",
@@ -133,34 +86,6 @@
    "cat": "security",
    "score": 4,
    "sent": true
-  },
-  "https://cohere.com/blog/transcribe-2": {
-   "id": "https://cohere.com/blog/transcribe-2",
-   "title": "Cohere, 오픈 웨이트 음성인식 모델 Transcribe 2 공개",
-   "link": "https://cohere.com/blog/transcribe-2",
-   "published": "2026-12-08T04:49:54+09:00",
-   "summary": [
-    "배경과 모델: 실제 환경의 다양한 억양, 원거리 음성, 여러 언어가 섞인 발화에서의 정확도가 음성인식(ASR)의 핵심 과제이다. Cohere는 20억 파라미터의 Transcribe 2와 4억 5천만 파라미터의 Transcribe 2 Nano를 Apache 2.0 라이선스로 공개했으며, 가중치는 Hugging Face에서 받을 수 있다.",
-    "성능: Hugging Face Open ASR 리더보드에서 오픈 웨이트 모델 중 최상위를 기록했다. 영어 공개 데이터셋 7종에서 WER 4.39%로, 기존 Cohere Transcribe(2026년 3월판)보다 1.87%p, Whisper large-v3보다 3.45%p 낮다. 유럽어 6개 언어 WER은 2.55%이며, Nano는 원본 Transcribe와 정확도가 같으면서 크기는 4분의 1 수준이다.",
-    "기능과 시사점: 단어 단위 타임스탬프, 자동 언어 감지, 원문 그대로와 정리된 문장 중 선택하는 transcript 모드를 지원한다. 14개 언어를 지원하며 온디바이스, 자체 클라우드, Cohere API, Model Vault로 배포할 수 있어 음성 받아쓰기 앱이나 기업 환경에 도입하기 쉽다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.ycombinator.com/item?id=50798828": {
-   "id": "https://news.ycombinator.com/item?id=50798828",
-   "title": "Thank You HN: Six Years of Mathematics",
-   "link": "https://news.ycombinator.com/item?id=50798828",
-   "published": "2026-12-08T03:46:09+09:00",
-   "summary": [
-    "Six years ago, the HN comment https://news.ycombinator.com/item?id=22407624 inspired me to sign up for a mathematics module at the Open University, Milton Keynes, United Kingdom. I had a full-time job and had been away from formal education for 15 years. I took up the study of mathematics as a hobby, without any particular plans to complete a degree. One module led to another and earlier this yea…"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://news.hada.io/topic?id=38562": {
    "id": "https://news.hada.io/topic?id=38562",
@@ -513,19 +438,6 @@
    "cat": "security",
    "score": 5,
    "sent": true
-  },
-  "https://defyallchallenges.com/": {
-   "id": "https://defyallchallenges.com/",
-   "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
-   "link": "https://defyallchallenges.com/",
-   "published": "2026-12-08T04:11:24+09:00",
-   "summary": [
-    "Article URL: https://defyallchallenges.com/ Comments URL: https://news.ycombinator.com/item?id=50799160 Points: 194 # Comments: 47"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210060": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210060",
@@ -6220,6 +6132,254 @@
    "source": "요즘IT",
    "cat": "ai",
    "score": 2,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38759": {
+   "id": "https://news.hada.io/topic?id=38759",
+   "title": "Gemini Transcribe 1 - 정확도를 높인 음성 텍스트 변환 모델",
+   "link": "https://news.hada.io/topic?id=38759",
+   "published": "2026-12-11T04:40:36+09:00",
+   "summary": [
+    "Google이 실시간 스트리밍용 Gemini Transcribe Live 1 과 장시간 녹음 일괄 처리용 Gemini Transcribe 1 을 출시함",
+    "외부 벤치마크에서 이전 모델보다 정확도가 개선됐으며, Voice Arena 에서 Live 1은 스트리밍 단어 오류율과 개체 인식 정확도 모두 1위를 기록함"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 5,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38758": {
+   "id": "https://news.hada.io/topic?id=38758",
+   "title": "2026년 11월 WebDecoy 사이트에서 AI 크롤러 탐지 건수, 검색엔진 크롤러의 약 두 배",
+   "link": "https://news.hada.io/topic?id=38758",
+   "published": "2026-12-11T03:59:08+09:00",
+   "summary": [
+    "WebDecoy가 자체 사이트에서 집계한 2026년 11월 탐지 건수는 AI 크롤러 29,322건, 검색엔진 크롤러 14,813건입니다. AI 범주 중 검색용 크롤러는 17,435건, 학습용 크롤러는 11,048건이었으며, AI 에이전트와 어시스턴트는 별도 항목으로 집계했습니다. 보고서에서 일별 탐지 건수와 분류 기준을 확인할 수 있습니다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38757": {
+   "id": "https://news.hada.io/topic?id=38757",
+   "title": "Anthropic, Claude 아티팩트 앱 스토어 Explore 발표",
+   "link": "https://news.hada.io/topic?id=38757",
+   "published": "2026-12-11T03:55:18+09:00",
+   "summary": [
+    "Explore 에서 동료가 공유한 Claude 아티팩트를 찾아 그대로 사용하거나 자신만의 버전으로 수정할 수 있음. Team과 Enterprise에는 회사 전용 페이지가 제공되며, 별도의 공개 페이지도 운영함",
+    "아티팩트의 “ Make your own ”을 선택하면 비공개 사본을 만들 수 있으며, Claude에 변경할 내용을 설명하면 코딩 없이 수정 가능함"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38756": {
+   "id": "https://news.hada.io/topic?id=38756",
+   "title": "Claude와 러버덕 디버깅으로 막힌 길을 하나씩 뚫어, 7달러로 Google WiFi 6대 되살리기",
+   "link": "https://news.hada.io/topic?id=38756",
+   "published": "2026-12-11T03:52:18+09:00",
+   "summary": [
+    "Google WiFi AC-1304 6대에 OpenWrt 를 설치하는 과정에서 5대가 재부팅 루프에 빠졌지만, 저가 디버그 케이블과 쓰기 방지 나사 제거 , 공장 펌웨어 복구로 해결함",
+    "원인은 예상했던 엄격한 서명 차단이 아니라, 자동 업데이트된 펌웨어의 flashrom 누락 이었으며 USB 부팅 활성화 스크립트는 설정에 실패하고도 성공 메시지를 출력함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38755": {
+   "id": "https://news.hada.io/topic?id=38755",
+   "title": "대부분 암호화폐의 블록 생성 간격 안에 가능한 ECC 양자 공격",
+   "link": "https://news.hada.io/topic?id=38755",
+   "published": "2026-12-11T03:49:18+09:00",
+   "summary": [
+    "Shor 알고리듬을 여러 양자 컴퓨터에 병렬화 해, 공개키가 드러난 뒤 개인키를 복구하는 시간을 윈도 기반 군 연산 한 번으로 줄이는 방법을 제안함",
+    "secp256k1 개인키 복구 시간은 약 21초로 추정 됨. 빠른 클록의 초전도 아키텍처에서 양자 네트워크로 연결한 최대 13대 또는 고전 네트워크로 연결한 최대 37대를 가정한 결과임"
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38754": {
+   "id": "https://news.hada.io/topic?id=38754",
+   "title": "AlphaFold Kinome: 세포 내부의 신호 연결망 지도화",
+   "link": "https://news.hada.io/topic?id=38754",
+   "published": "2026-12-11T03:46:18+09:00",
+   "summary": [
+    "AlphaFold Kinome 은 키나아제가 어떤 단백질 부위에 인산기를 붙여 세포 반응을 조절하는지 예측하는 모델로, AlphaFold 3를 기반으로 효소와 표적 단백질의 3차원 상호작용을 분석함",
+    "전체 길이의 표적 단백질과 화학적 보조인자 를 함께 모델링해 짧은 펩타이드 검사에서 놓치는 상호작용을 포착하며, 인간 평가에서 실험으로 확인할 후보군을 줄임"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38753": {
+   "id": "https://news.hada.io/topic?id=38753",
+   "title": "Apple, 기기 대금 연체 시 iPhone 앱을 잠그는 방식 시험",
+   "link": "https://news.hada.io/topic?id=38753",
+   "published": "2026-12-11T02:37:38+09:00",
+   "summary": [
+    "Apple이 참여 판매점을 통해 iPhone을 분할 구매하는 Managed Financing 을 시험 중이며, 고객이 대금을 연체하면 대출 기관이 일부 앱과 기능을 제한할 수 있음",
+    "이용하려면 iPhone 15 이상과 iOS 27.2 이상 이 필요하며, 금융 약정을 관리하는 필수 앱은 기기 대금을 완납할 때까지 삭제할 수 없음"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38752": {
+   "id": "https://news.hada.io/topic?id=38752",
+   "title": "Vevo, 운영 종료하지만 뮤직비디오는 유지",
+   "link": "https://news.hada.io/topic?id=38752",
+   "published": "2026-12-11T02:34:38+09:00",
+   "summary": [
+    "주요 음반사의 뮤직비디오 유통과 수익화를 지원해 온 Vevo 가 2027년 3월 30일까지 영업과 영상 운영을 종료함",
+    "Vevo가 유통한 모든 뮤직비디오 는 회사 해산 이후에도 YouTube 에서 계속 시청할 수 있음"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html": {
+   "id": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
+   "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
+   "link": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
+   "published": "2026-12-11T03:44:25+09:00",
+   "summary": [
+    "A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed. Tracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a case of authentication bypass in the administrative interface. \"An improper authentication [CWE-287] vulnerability in FortiManager and FortiAnalyzer may allow an unauthenticated"
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html": {
+   "id": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
+   "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
+   "link": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
+   "published": "2026-12-11T03:18:28+09:00",
+   "summary": [
+    "Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-0342 (CVSS score: 8.3), has been described as an improper signature validation flaw. \"An improper validation vulnerability in the SAML authentication feature of Palo Alto Networks PAN-OS software allows an"
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html": {
+   "id": "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html",
+   "title": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories",
+   "link": "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html",
+   "published": "2026-12-11T03:07:02+09:00",
+   "summary": [
+    "How much of a cyber attack can happen without anything looking out of place? Quite a bit, judging by this week's stories. Even a genuine website, a routine software update, or a tool meant to stop malware can end up helping the wrong people. There’s also a strange gap between what attackers are already doing with AI and what researchers are still trying to understand about it. Meanwhile, some"
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html": {
+   "id": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html",
+   "title": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
+   "link": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html",
+   "published": "2026-12-11T02:43:18+09:00",
+   "summary": [
+    "Unpatched flaws in orjson, a widely used JSON library for Python, can let attackers run their own code and change what applications read from the JSON they parse, the security firm Trail of Bits and OpenAI said today. The attacks work when an application serializes or parses data that an attacker can influence, and both teams demonstrated them in testing. No fixed orjson release exists, and the"
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/": {
+   "id": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
+   "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
+   "link": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
+   "published": "2026-12-11T04:39:59+09:00",
+   "summary": [
+    "The FBI informed Congress that the personal information of at least 100,000 people was compromised in a September cyberattack by the ShinyHunters extortion gang, warning that the total number of affected individuals will likely be significantly higher. [...]"
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://maccus.fr/en/deepseek-ipo-250-billion/": {
+   "id": "https://maccus.fr/en/deepseek-ipo-250-billion/",
+   "title": "딥시크, 상하이 IPO로 2,500억 달러 기업가치 목표",
+   "link": "https://maccus.fr/en/deepseek-ipo-250-billion/",
+   "published": "2026-12-11T04:11:45+09:00",
+   "summary": [
+    "로이터는 2026년 12월 10일 단독 보도에서 항저우 기반 AI 기업 딥시크(DeepSeek)가 상하이 증권거래소 STAR 시장 상장을 추진하며 기업가치 약 2,500억 달러를 목표로 한다고 전했다. 두 소식통에 따르면 상장 신청서는 2027년 2월 6일까지 제출하고 2027년 중반 거래를 시작하는 것이 목표이며, 회사는 로이터의 논평 요청에 답하지 않았다. 다만 기업가치와 일정은 아직 확정되지 않았고 시장 상황에 따라 바뀔 수 있다는 단서가 붙었다.",
+    "2026년 10월 사모 펀딩에서는 1,000억 위안 이상을 조달해 기업가치 6,000억 위안(약 900억 달러)을 인정받았다. 6월 첫 외부 투자 라운드는 약 73억 달러 규모로 기업가치 약 520억 달러로 평가됐으며, 목표치는 불과 몇 달 사이 이보다 크게 높은 수준이다. 로이터는 목표 달성 방법과 재무 세부 사항이 공개되지 않았다고 밝혔다.",
+    "소식통은 가격 인상과 기관 고객 확대가 매출 성장을 크게 끌어올릴 것으로 기대한다고 말했지만, 12월 10일 기준 회사가 발표한 신규 가격 인상은 없다. 8월에 출시된 플래그십 모델 V4 Pro의 가격 페이지에도 가격을 조정할 권리를 유보한다고 적혀 있어 실제 수익 개선 근거는 아직 불확실하다.",
+    "중국 본토 상장이 실현되면 딥시크는 AI 기업 가치 평가의 기준점이 될 수 있으나, 현재로서는 목표 수치와 일정이 모두 잠정적이어서 투자자는 공식 상장 서류가 제출되기 전까지 신중하게 봐야 한다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care": {
+   "id": "https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care",
+   "title": "Private equity is making pet care worse, vets and owners say",
+   "link": "https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care",
+   "published": "2026-12-11T03:25:25+09:00",
+   "summary": [
+    "Article URL: https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care Comments URL: https://news.ycombinator.com/item?id=50842022 Points: 218 # Comments: 179"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/": {
+   "id": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+   "title": "Gemini Transcribe 1: 고정밀 AI 음성-텍스트 변환 모델",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+   "published": "2026-12-11T02:17:34+09:00",
+   "summary": [
+    "구글이 블로그를 통해 Gemini 모델군의 음성-텍스트 변환 모델 'Gemini Transcribe 1'을 공개했다고 제목에 나와 있으며, 정확도가 높은 AI 음성 인식(speech-to-text)을 내세운다.",
+    "제공된 본문에는 HTML 코드 조각만 있어 지원 언어, 벤치마크 수치, 가격 등 구체적 사양은 확인할 수 없다.",
+    "Hacker News에서 245포인트와 댓글 128개를 얻어 개발자 관심이 높은 것으로 보이나, 실무 적용 여부는 원문에서 세부 성능을 직접 확인해야 판단할 수 있다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 5,
+   "sent": false
+  },
+  "https://news.ycombinator.com/item?id=50840177": {
+   "id": "https://news.ycombinator.com/item?id=50840177",
+   "title": "Does YC still accept non-AI startups since most of the hype is all about AI?",
+   "link": "https://news.ycombinator.com/item?id=50840177",
+   "published": "2026-12-11T01:14:23+09:00",
+   "summary": [
+    "I wanted to apply again for YC as my startup is not an AI-based project but a pure physical-world problem of workplace hospitality. When I follow YC news or the X handle, everything I hear about AI and even the RFS lists, is mostly AI and even more complex ideas. Comments URL: https://news.ycombinator.com/item?id=50840177 Points: 104 # Comments: 98"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models": {
+   "id": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+   "title": "Nemotron 모델을 뒷받침하는 공개 학습 데이터",
+   "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+   "published": "2026-12-11T04:15:09+09:00",
+   "summary": [
+    "NVIDIA는 Nemotron 3 Nano, 3 Super, 3 Ultra와 3.5 Super VL이 인공지능 분석 기관 Artificial Analysis의 개방성 지수(Openness Index)에서 각각 100점 만점에 83점을 받았다고 밝혔다. 이 지수는 모델 접근성, 학습 데이터 공개 여부, 제작 과정의 투명성을 평가한다.",
+    "Mozilla가 2026년 9월 발표한 보고서에서 검토한 16개 주요 오픈 모델 중 Nemotron은 학습 데이터를 일부라도 공개한 유일한 모델군으로 꼽혔다. 이번 글에서 다룬 7개 Nemotron 3 및 3.5 모델의 학습용 허깅페이스 데이터셋 72개가 공개되어 있다.",
+    "사전학습 단계에서 Nano와 Super는 약 25조 토큰, Ultra는 약 20조 토큰으로 학습됐고, Common Crawl에서 필터링한 영어 웹 텍스트 Nemotron-CC는 Ultra 학습 데이터의 9.1조 토큰을 차지한다. NVIDIA는 향후 5년간 260억 달러를 투자할 계획이며, 그중 대부분을 오픈 모델 개발에 쓴다고 밝혔다."
+   ],
+   "source": "HF",
+   "cat": "ai",
+   "score": 3,
    "sent": false
   }
  },
