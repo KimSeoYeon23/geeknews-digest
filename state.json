@@ -1,20 +1,5 @@
 {
  "items": {
-  "https://www.dailysecu.com/news/articleView.html?idxno=210040": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210040",
-   "title": "LF몰 해킹으로 고객 개인정보 유출…아이디·비밀번호·휴대전화번호 등 7개 항목",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210040",
-   "published": "2026-12-07T16:54:59+09:00",
-   "summary": [
-    "패션 온라인 쇼핑몰 LF몰이 외부 비인가자의 해킹을 받아 고객 개인정보가 유출됐다. 12월 4일 오후 2시 1분경 개인정보처리시스템 접근이 확인됐으며, 유출 고객 수는 공개되지 않았다.",
-    "유출 항목은 아이디, 암호화된 비밀번호, 이름, 생년월일, 휴대전화번호, 성별, 이메일 주소 등 7개다. LF몰은 비인가 접근에 사용된 IP를 차단하고 개인정보보호위원회, KISA, 수사기관에 신고했으며 전체 시스템을 긴급 점검 중이다. 다만 악용된 취약점과 유출 규모 등 구체적 경위는 밝히지 않았다.",
-    "비밀번호가 암호화되어 있어도 저장 방식과 알고리즘에 따라 복원이나 추측 공격에 노출될 수 있어 LF몰은 비밀번호 재설정을 권고했다. 동일 아이디와 비밀번호를 쓰는 다른 서비스 계정도 함께 바꿔야 하며, 이름과 휴대전화번호가 함께 유출돼 LF몰을 사칭한 스미싱과 피싱에도 주의가 필요하다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=38532": {
    "id": "https://news.hada.io/topic?id=38532",
    "title": "Google MedGemma 2로 Mac에서 100% 로컬 가족 의료 도우미 만들기",
@@ -6390,6 +6375,147 @@
    "source": "네이버D2",
    "cat": null,
    "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38725": {
+   "id": "https://news.hada.io/topic?id=38725",
+   "title": "Meta의 Universal Brain Model: 뇌 측정 장치 5종을 하나의 인코더로 처리, 11만 3천 시간 사전학습",
+   "link": "https://news.hada.io/topic?id=38725",
+   "published": "2026-12-10T16:38:11+09:00",
+   "summary": [
+    "Meta의 Universal Brain Model은 EEG, MEG, 두개내 EEG, fMRI, fNIRS 등 5종 뇌 측정 장치의 신호를 장치별 입력층과 하나의 공통 인코더로 처리하는 뇌 신호 파운데이션 모델이다. 장치마다 별도 모델을 두는 방식과 달리 여러 측정 방식을 하나의 구조로 묶은 점이 특징이다.",
+    "11만 3천 시간 분량의 기록으로 사전학습했으며, 가려진 뇌 신호를 복원하고 텍스트, 음성, 이미지, 영상 자극을 예측하도록 학습시켰다.",
+    "74개 과제와 60개 모델을 비교하는 NeuralBench에서 장치별 평가 모두 1위를 기록했고, 모델 크기와 연산량이 늘수록 성능이 향상되었다. 현재 xtiny부터 base까지 4개 크기가 공개되었다.",
+    "다만 v0.1 체크포인트는 전체 사전학습 연구 데이터 중 일부로만 학습되었다고 명시되어 있어, 연구에 활용할 때는 체크포인트 버전 차이를 확인해야 한다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38724": {
+   "id": "https://news.hada.io/topic?id=38724",
+   "title": "오픈 웨이트 AI 모델 공개를 제한할 수 있는 미국 법안 초안 [pdf]",
+   "link": "https://news.hada.io/topic?id=38724",
+   "published": "2026-12-10T16:35:11+09:00",
+   "summary": [
+    "SAFE AI Act 초안은 프런티어 AI 개발사에 연방 최소 안전 기준을 충족하는 안전 프레임워크를 요구하고, 정부 권한 아래 독립적인 평가와 지속적인 검사를 도입하는 내용을 담고 있다. 고성능 모델 개발을 대상으로 한 규제 틀을 마련하려는 시도로 보인다.",
+    "기본 규제 대상은 누적 학습 연산량이 10^26회 이상인 모델을 학습했거나 학습 중인 개발사이며, 계열사를 합산해 최근 12개월간 AI 모델 학습에 1억 달러 이상을 지출한 곳이다.",
+    "프런티어 모델을 미세 조정하거나 증류해 만든 파생 모델도 원칙적으로 프런티어 모델에 해당하며, 이런 모델 제작에 1,000만 달러 이상을 쓴 개발사에는 별도 적용 기준이 마련되어 있다.",
+    "오픈 웨이트 모델은 공개 후 회수할 수 없다는 점에서 이 규정이 공개 범위에 직접 영향을 줄 수 있다. 국내 AI 기업과 오픈소스 모델 배포자도 미국 규제 동향을 주시할 필요가 있다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38722": {
+   "id": "https://news.hada.io/topic?id=38722",
+   "title": "Show GN: 브라우저에서 AI 에이전트를 직접 만들어보는 Agent Canvas를 만들었습니다",
+   "link": "https://news.hada.io/topic?id=38722",
+   "published": "2026-12-10T15:56:01+09:00",
+   "summary": [
+    "브라우저는 웹페이지를 보는 것 외에도 자료를 읽고 검색하거나 정보를 비교하고 메일을 작성하는 등 다양한 작업을 처리하는 공간입니다. 이런 작업을 AI 에이전트가 브라우저 안에서 직접 처리할 수 있다면 어떨까 하는 생각에서 시작한 프로젝트입니다. 단순히 웹페이지를 요약하거나 질문에 답하는 기능을 넘어 여러 작업을 블록으로 연결하고 실행할 수 있는 크롬 확장 프로그램 Agent Canvas를 만들었습니다. 예를 들어 페이지를 읽고 필요한 정보를 추출한 뒤 다른 에이전트가 결과를 검토하도록 구성할 수 있습니다. 질문 유형에 …"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/": {
+   "id": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
+   "title": "Microsoft NemesIIS 취약점(CVE-2026-142748), 공개 직후 대규모 악용 확산",
+   "link": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
+   "published": "2026-12-10T16:35:31+09:00",
+   "summary": [
+    "ASP.NET과 IIS에서 발견된 치명적 취약점 NemesIIS(CVE-2026-142748)가 Microsoft 보안 패치 발표 몇 시간 만에 대규모로 악용되고 있다. 발견자는 Searchlight Cyber의 Adam Kues이다.",
+    "IIS와 ASP.NET 동적 런타임 컴파일 과정의 로직 결함 3개가 연쇄적으로 작동한다. 259자를 넘는 긴 URL 경로, 유니코드 인코딩, 쿠키리스 세션 토큰을 담은 단일 HTTP GET 요청으로 경로 순회 검사를 우회하고 악성 VB.NET 코드를 주입할 수 있다.",
+    "기본 IIS 페이지만 호스팅해도 클래식 ASP.NET이 활성화된 서버는 기본적으로 취약하다. Huntress는 수백 개 조직의 호스트 1,300여 대가 침해되었다고 밝혔고, GreyNoise는 약 2,000건의 악성 이벤트를 기록했다.",
+    "공격자는 ASP.NET 머신 키를 탈취해 패치 후에도 지속 접근을 유지하고 있다. CISA와 영국 NCSC가 경고했으며, 즉시 .NET Framework 패치 적용과 서버 재시작, WAF 임시 완화가 권고된다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://blog.bosscher.ch/posts/linux_memory_hierarchy/": {
+   "id": "https://blog.bosscher.ch/posts/linux_memory_hierarchy/",
+   "title": "RAM 가격 상승 시대의 Linux 메모리 관리: swap, zram, zswap 활용법",
+   "link": "https://blog.bosscher.ch/posts/linux_memory_hierarchy/",
+   "published": "2026-12-08T22:18:55+09:00",
+   "summary": [
+    "RAM 가격이 높아진 상황에서 메모리를 늘리는 대신 Linux의 메모리 관리 도구를 활용하는 방법을 다룬다. 프로그램이 할당하는 익명 페이지, 파일 페이지, 공유 메모리, 슬랩 등 메모리 페이지 종류별 특성을 먼저 설명한다.",
+    "메모리가 모두 소진되면 커널이 oom_score가 높은 프로세스를 OOM 킬로 종료한다. systemd-oomd나 earlyoom 같은 사용자 공간 OOM 킬러는 시스템이 멈추기 전에 더 일찍 개입한다.",
+    "swap이 없으면 Linux는 파일 페이지와 일부 커널 캐시만 회수할 수 있다. swap을 활성화하면 익명 페이지까지 메모리 밖으로 옮길 수 있어 OOM 킬을 줄이는 데 도움이 된다.",
+    "글은 swap 설정 다음 단계로 zram과 zswap을 소개한다. 장시간 작업 중 OOM으로 작업이 날아가는 상황에서 이런 도구가 실무적 완충 수단이 될 수 있다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210158": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210158",
+   "title": "코웨이 해킹으로 고객 7만 8,000명 개인정보 유출…모바일 주문 시스템 인증 취약점 악용",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210158",
+   "published": "2026-12-10T16:43:46+09:00",
+   "summary": [
+    "코웨이가 외부 해킹 공격을 받아 고객 약 7만 8,000명의 개인정보가 유출되었다. 공격자는 판매인(코디)이 쓰는 모바일 주문 시스템의 인증 취약점을 악용해 고객정보에 접근했다.",
+    "공격은 8일 오전 2시 13분부터 9일 오전 0시 44분까지 이뤄졌다. 유출 항목은 고객 성명, 기본주소, 고객번호, 주문번호, 주문상품명, 월 렌탈료, 계약 설치일자, 담당 코디 이름이다.",
+    "회사는 주민등록번호, 카드번호, 계좌번호, 상세주소는 유출되지 않았다고 설명했다. 연락처가 없어 개별 통지가 어려운 5,164명은 홈페이지로 안내했으며, 접근 경로를 차단하고 긴급 패치를 진행했다.",
+    "개인정보보호위원회와 KISA에 신고했다. 구체적 인증 취약점과 공격자의 접근 범위는 추가 확인이 필요하며, 유출된 계약정보가 피싱이나 허위 계약 변경 안내에 악용될 수 있어 주의가 요구된다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210157": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210157",
+   "title": "롯데온 해킹, 회원 714만 명 개인정보 유출…환불계좌·공동현관 비밀번호까지",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210157",
+   "published": "2026-12-10T16:38:47+09:00",
+   "summary": [
+    "롯데쇼핑의 이커머스 플랫폼 롯데온이 해킹 공격을 받아 개인회원 약 714만 명의 개인정보가 유출되었다. 외부 공격자가 5일 오전 10시경 비정상적인 시스템 호출로 불법 로그인한 것으로 확인되었다.",
+    "전체 피해 회원 중 약 336만 명은 본인확인 연계정보(CI)만 유출되었고, 약 378만 명은 그 외 정보도 함께 유출되었다. 가능 항목은 회원번호, 아이디, 이름, 휴대전화번호, 이메일, 생년월일, 성별, CI, 환불계좌, 배송지 주소와 연락처, 공동현관 비밀번호, 주문상품 내역이다.",
+    "회사는 기술적 한계로 회원별 실제 유출 항목을 특정하지 못해 가능성이 있는 정보를 모두 안내했다. 7일 사고를 인지한 뒤 공격 IP와 접근 경로를 차단하고 개인정보보호위원회, KISA, 경찰에 신고했다.",
+    "배송지 주소와 공동현관 비밀번호가 포함되어 주거 안전 위협과 배송기사 사칭 범죄가 우려된다. 환불계좌를 활용한 보이스피싱과 스미싱 위험도 있으며, 추대식 대표는 취약점 전수조사와 실시간 보안관제 강화를 약속했다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73317": {
+   "id": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73317",
+   "title": "Node.js 제품 보안 업데이트 권고",
+   "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73317",
+   "published": "2026-12-10T00:00:00+09:00",
+   "summary": [
+    "OpenJS 재단이 Node.js 제품의 취약점을 해결한 보안 업데이트를 발표하여 KISA가 이용자에게 최신 버전 업데이트를 권고했다. 대상 취약점은 Use After Free 1건, Improper Certificate Validation 2건, Uncontrolled Resource Consumption 1건이다.",
+    "CVE-2026-143941은 Use After Free, CVE-2026-143942와 CVE-2026-143943은 인증서 검증 미흡, CVE-2026-143948은 제어되지 않는 자원 소비 취약점이다. 자원 소비 취약점은 서비스 거부 상태를 유발할 수 있다.",
+    "영향 버전은 22.24.0 미만, 23.0.0 이상 24.24.0 미만, 25.0.0 이상 26.15.0 미만이다. 해결 버전은 각각 22.24.0, 24.24.0, 26.15.0 이상이다.",
+    "해당 버전을 사용하는 서버와 개발 환경은 Node.js 공식 보안 공지를 확인해 즉시 업데이트해야 한다. 문의는 국번없이 118 사이버민원센터를 이용할 수 있다."
+   ],
+   "source": "KISA",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73316": {
+   "id": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73316",
+   "title": "Adobe 제품 보안 업데이트 권고",
+   "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73316",
+   "published": "2026-12-10T00:00:00+09:00",
+   "summary": [
+    "Adobe가 ColdFusion 제품의 취약점을 해결한 보안 업데이트를 발표했고, KISA가 최신 버전으로 업데이트를 권고했다. 대상은 ColdFusion 2023과 2025 버전이다.",
+    "확인된 취약점은 XXE 1건, Code Injection 2건, Improper Input Validation 1건, Incorrect Authorization 1건, XSS 1건, SSRF 1건으로 총 7건이다. 각 CVE 번호는 CVE-2026-130526부터 CVE-2026-141494까지다.",
+    "영향 버전은 ColdFusion 2023의 2023.26 이하와 ColdFusion 2025의 2025.14 이하다. 해결 버전은 2023.27 이상과 2025.15 이상이다.",
+    "외부 입력을 처리하는 ColdFusion 서버는 Adobe 보안 공지 apsb26-192를 확인해 즉시 패치해야 한다. 패치 전에는 외부 노출 범위와 접근 권한을 점검하는 것이 필요하다."
+   ],
+   "source": "KISA",
+   "cat": "security",
+   "score": 4,
    "sent": false
   }
  },
