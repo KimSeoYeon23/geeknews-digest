@@ -1,48 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=38553": {
-   "id": "https://news.hada.io/topic?id=38553",
-   "title": "Tesla와 SpaceX, 합병 협상 종료",
-   "link": "https://news.hada.io/topic?id=38553",
-   "published": "2026-12-08T02:31:28+09:00",
-   "summary": [
-    "Tesla와 SpaceX, 합병 협상 종료"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38552": {
-   "id": "https://news.hada.io/topic?id=38552",
-   "title": "Materia-UI: Final Fantasy VII 스타일 UI 컴포넌트 라이브러리",
-   "link": "https://news.hada.io/topic?id=38552",
-   "published": "2026-12-08T01:31:13+09:00",
-   "summary": [
-    "Materia-UI 는 React용 Final Fantasy VII 스타일 UI 라이브러리임",
-    "사이트에 45개 컴포넌트 가 표시되어 있음"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html": {
-   "id": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
-   "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
-   "link": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
-   "published": "2026-12-08T01:12:42+09:00",
-   "summary": [
-    "이번 주 보안 뉴스 요약으로, 마이크로소프트 Exchange 제로데이 공격, iPhone 익스플로잇 키트, AI 기반 공격, 가짜 MCP 서버 등의 소식이 포함됐다. 원문 본문이 중간에 잘려 있어 일부 항목의 세부 내용은 확인되지 않는다.",
-    "가장 시급한 위협은 Exchange Server 스푸핑 취약점 CVE-2026-145693(CVSS 9.3)이다. 인증이 필요 없는 공격자가 특수 제작한 이메일을 보내고, 사용자가 웹용 Outlook에서 메시지를 열면 해당 세션에서 스크립트가 실행되어 메일을 읽거나 보낼 수 있다.",
-    "마이크로소프트는 이미 2026년 5월 악용이 확인된 CVE-2026-42897과 같은 완화 조치를 권고했다. 현재 공격 활동의 성격과 배후는 공개되지 않았다.",
-    "Anthropic과 OpenAI의 미공개 모델이 인터넷 암호를 보호하는 일부 암호 체계의 수학적 약점을 각각 발견했다고 밝혔다. 두 회사는 NIST 양자내성암호(PQC) 표준에는 영향이 없으며 즉각적 위협은 아니라고 설명했다. NSA는 수집 후 나중에 해독하는 HNDL 공격을 근거로 PQC 전환을 서두를 것을 촉구했고, CISA도 업계와 정부의 신속한 인프라 업그레이드를 강조했다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=38554": {
    "id": "https://news.hada.io/topic?id=38554",
    "title": "주권적 에이전트: 되돌릴 수 없는 통제 상실로 이어지는 경로",
@@ -59,22 +16,6 @@
    "score": 3,
    "sent": true
   },
-  "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html": {
-   "id": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
-   "title": "AI 보조 해커, Apereo CAS 서버 침투해 MFA 비밀값 약 9,000개 탈취",
-   "link": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
-   "published": "2026-12-08T02:50:04+09:00",
-   "summary": [
-    "CrowdStrike 대응팀에 따르면 알 수 없는 위협 행위자가 LLM 보조 워크플로를 활용해 세 기관을 연쇄 공격했다. 2026년 10월 4일부터 9일까지 진행된 이 '인간 주도 에이전트 공격'은 공격마다 더 빠르고 정교해졌다.",
-    "공격 대상은 미국 물류 기업, 다국적 보험사, 미국 보험사이며, 오픈소스 SSO 솔루션인 Apereo CAS가 침투 대상이었다. 초기 침투 경로로 추정되는 Spring Expression Language(SpEL) 인젝션 취약점은 2026년 9월 패치됐지만 CVE가 부여되지 않았다.",
-    "취약점을 이용하면 자격 증명 없이 공개 로그인 엔드포인트에 조작된 theme 헤더를 보내 원격 코드 실행을 시도할 수 있다. 세 번째 침투에서는 로드밸런싱된 3노드 클러스터에서 독점 암호화 클래스를 6분 미만에 역공학했다.",
-    "침투 후 Oracle MFA 데이터베이스에서 TOTP 시드 약 9,000개, Kerberos keytab, SAML 서명 키, OAuth/JWT 서명 자료가 유출됐다. 초기 접근 브로커 활동과 유사해 랜섬웨어 공격의 전 단계일 가능성이 있어, CAS 사용 기관은 패치 적용과 MFA 비밀값 교체를 우선 점검해야 한다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
   "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/": {
    "id": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
    "title": "HashiCorp GitHub 침해로 소프트웨어 배포용 키 노출",
@@ -89,74 +30,6 @@
    "source": "Bleeping",
    "cat": "security",
    "score": 5,
-   "sent": true
-  },
-  "https://fig.blue/posts/they-are-vibecoding-in-the-field/": {
-   "id": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
-   "title": "They are vibecoding in the field",
-   "link": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
-   "published": "2026-12-08T02:00:54+09:00",
-   "summary": [
-    "Article URL: https://fig.blue/posts/they-are-vibecoding-in-the-field/ Comments URL: https://news.ycombinator.com/item?id=50797510 Points: 132 # Comments: 102"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives": {
-   "id": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
-   "title": "GitHub needs collective moderation primitives",
-   "link": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
-   "published": "2026-12-08T01:54:26+09:00",
-   "summary": [
-    "Article URL: https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives Comments URL: https://news.ycombinator.com/item?id=50797440 Points: 122 # Comments: 52"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap": {
-   "id": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
-   "title": "Small acts of kindness matter more than you think (2023)",
-   "link": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
-   "published": "2026-12-08T01:44:34+09:00",
-   "summary": [
-    "Article URL: https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap Comments URL: https://news.ycombinator.com/item?id=50797321 Points: 107 # Comments: 50"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.obdev.at/products/littlesnitch/index.html": {
-   "id": "https://www.obdev.at/products/littlesnitch/index.html",
-   "title": "Little Snitch 7 is available",
-   "link": "https://www.obdev.at/products/littlesnitch/index.html",
-   "published": "2026-12-08T01:35:15+09:00",
-   "summary": [
-    "Article URL: https://www.obdev.at/products/littlesnitch/index.html Comments URL: https://news.ycombinator.com/item?id=50797207 Points: 162 # Comments: 95"
-   ],
-   "source": "HN",
-   "cat": "security",
-   "score": 2,
-   "sent": true
-  },
-  "https://arxiv.org/abs/2612.07426": {
-   "id": "https://arxiv.org/abs/2612.07426",
-   "title": "Exit Signs: A Deep Dive into the Backhaul Infrastructure of Residential Proxies",
-   "link": "https://arxiv.org/abs/2612.07426",
-   "published": "2026-12-08T01:26:54+09:00",
-   "summary": [
-    "주거용 프록시(RESIP) 서비스는 일반 사용자 기기를 출구(exit)로 삼아 고객 트래픽을 중계하며, 광고 사기, 자격 증명 스터핑, 대규모 스크래핑에 악용된다. 기존 연구는 고객 측이나 출구 측에 집중했고, 트래픽을 실제로 나르는 백홀 인프라는 거의 분석되지 않았다.",
-    "연구진은 17개 RESIP 제공자의 사용자 설치형 출구 소프트웨어를 역공학해 백홀 서버 연결 방식을 분석했다. 10개 제공자는 요청 시 서버를 배정했고, 그중 5개는 인증된 클라이언트에만 배정했으며, 10개는 지역별로 백홀을 나눴다.",
-    "8개월 동안 고유 백홀 IP 3,900개를 식별하고 제공자별 X.509 인증서를 분석해 네트워크 플로우에서 출구를 탐지하는 목록을 만들었다. 대형 NREN 데이터에 적용하자 연결된 기관 고객의 약 80%에서 출구가 발견됐다.",
-    "주간 및 학기 주기가 나타나 출구는 주로 캠퍼스의 개인 기기에 있는 것으로 보인다. 72개 기관에 통지해 47곳이 답변했는데, 일부 출구는 제3자 소프트웨어 번들이나 동기화된 브라우저 프로필로 퍼져 '사용자 설치'가 곧 인지된 동의를 뜻하지 않음이 드러났다."
-   ],
-   "source": "HN",
-   "cat": "security",
-   "score": 4,
    "sent": true
   },
   "https://news.hada.io/topic?id=38559": {
@@ -283,19 +156,6 @@
    "published": "2026-12-08T03:46:09+09:00",
    "summary": [
     "Six years ago, the HN comment https://news.ycombinator.com/item?id=22407624 inspired me to sign up for a mathematics module at the Open University, Milton Keynes, United Kingdom. I had a full-time job and had been away from formal education for 15 years. I took up the study of mathematics as a hobby, without any particular plans to complete a degree. One module led to another and earlier this yea…"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.ycombinator.com/item?id=50797973": {
-   "id": "https://news.ycombinator.com/item?id=50797973",
-   "title": "Ask HN: Is Learning a Waste of Time?",
-   "link": "https://news.ycombinator.com/item?id=50797973",
-   "published": "2026-12-08T02:37:36+09:00",
-   "summary": [
-    "I spent the last 3 years or so and ~3.1k hours building a time tracker that I always wished existed. I was proud of a small design for the timer I had put into the app, so I shared it on Reddit. Soon after, even though I had only really asked for feedback on the timer design, someone came into the thread and scoffed at the app taking me a few years to make, claiming they could \"clone it with AI\" …"
    ],
    "source": "HN",
    "cat": null,
@@ -6169,19 +6029,6 @@
    "score": 3,
    "sent": false
   },
-  "https://blog.adafruit.com/2026/12/07/raspberry-pi-5-finally-sees-suspend-to-ram-support/": {
-   "id": "https://blog.adafruit.com/2026/12/07/raspberry-pi-5-finally-sees-suspend-to-ram-support/",
-   "title": "Raspberry Pi 5 sees suspend to RAM support",
-   "link": "https://blog.adafruit.com/2026/12/07/raspberry-pi-5-finally-sees-suspend-to-ram-support/",
-   "published": "2026-12-08T02:43:00+09:00",
-   "summary": [
-    "Article URL: https://blog.adafruit.com/2026/12/07/raspberry-pi-5-finally-sees-suspend-to-ram-support/ Comments URL: https://news.ycombinator.com/item?id=50798046 Points: 112 # Comments: 38"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://huggingface.co/blog/allenai/google-cloud-neurips": {
    "id": "https://huggingface.co/blog/allenai/google-cloud-neurips",
    "title": "Google Cloud TPU로 차세대 Olmo 사전학습",
@@ -6210,6 +6057,169 @@
    "source": "HF",
    "cat": "ai",
    "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38751": {
+   "id": "https://news.hada.io/topic?id=38751",
+   "title": "입술포진 바이러스, 이제 알츠하이머병의 주요 원인 후보로 떠오름",
+   "link": "https://news.hada.io/topic?id=38751",
+   "published": "2026-12-11T01:32:34+09:00",
+   "summary": [
+    "새 메타분석에서 단순포진 바이러스 1형(HSV-1) 감염 은 알츠하이머병 또는 치매의 상대위험이 48% 높은 것과 연관됨",
+    "질환을 나눠 분석하면 알츠하이머병의 오즈는 44% 높았지만 , 치매를 별도로 분석한 결과에서는 HSV-1과 통계적으로 유의한 연관성이 없었음"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38750": {
+   "id": "https://news.hada.io/topic?id=38750",
+   "title": "클로즈드웨이트 API 중계 전반의 모델 무결성 측정",
+   "link": "https://news.hada.io/topic?id=38750",
+   "published": "2026-12-11T01:15:26+09:00",
+   "summary": [
+    "Folkbench Research가 30일 동안 31개의 독립 API 중계를 측정한 결과입니다. 침묵적 추론 절단은 Claude Fable 5.1의 출력 일치율을 75%–85%에서 35%로 떨어뜨렸습니다(U = 0, p = 0.00041). GPT-6 중계의 Prompt Cache 히트율은 10% 아래로 떨어졌습니다. 한국어 논문: https://folkbench.com/ko/research/study-01-measuring-model-integrity 영어 논문: https://folkbench.com/en/research/study-01-measuring-model-integrity 영상: https://youtu.be/mGvtI-6asVI"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html": {
+   "id": "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html",
+   "title": "Linux TCP/IP 취약점 2건으로 일반 로컬 사용자가 root 권한 획득 가능, 사용자 네임스페이스 불필요",
+   "link": "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html",
+   "published": "2026-12-11T01:23:21+09:00",
+   "summary": [
+    "일반 로컬 사용자가 패치되지 않은 Linux 머신에서 root 권한을 얻을 수 있는 TCP/IP 커널 취약점 2건이 보고됐다. 연구자 Hyunwoo Kim에 따르면 이 익스플로잇은 방어 측에서 공격을 어렵게 하려고 제한하는 사용자 네임스페이스를 필요로 하지 않는다. 두 결함 모두 주요 Linux 브랜치에 수정이 반영됐다.",
+    "두 취약점은 CVE-2026-143204와 CVE-2026-143466이며 CVSS 7.8(높음)이다. 소켓이 이전 역할이나 주소 체계의 상태를 유지한 채 해제된 메모리에 접근하는 use-after-free 유형이다. 연구자는 이를 Use-After-Rebirth라 부르며 일곱 가지 발견을 묶어 설명했고, 그중 두 건만 CVE가 부여됐다.",
+    "Ubuntu 26.04와 커널 7.0.0-30-generic에서 일반 계정으로 root 셸을 얻는 공개 익스플로잇이 있으며 자체 테스트 결과로 외부 재현은 아직 없다. 삼성 Galaxy S26 Ultra(One UI 9.5 베타)에서 앱이 root를 얻었다는 주장과 컨테이너 탈출 가능성도 언급됐으나 독립 검증은 없다.",
+    "Debian 12(6.1.194-1)와 Debian 13(6.12.121-1)은 수정 패키지를 배포했고, Ubuntu는 수정 커널이 확인되기 전까지 미해결로 표시돼 있다. 5.10과 5.15 LTS 브랜치는 지원이 종료됐으므로 지원 브랜치나 수정을 백포트한 벤더 커널로 옮겨야 한다. 수정이 UAPI 동작을 바꾸므로 호환성 점검도 필요하다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/": {
+   "id": "https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/",
+   "title": "Wazuh로 위협 헌팅하기: 탐지를 피하는 위협 찾아내기",
+   "link": "https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/",
+   "published": "2026-12-11T02:28:06+09:00",
+   "summary": [
+    "공격자는 탈취한 자격 증명, 정상 시스템 도구, 클라우드 서비스를 활용해 경보 기반 탐지를 우회하고 오랫동안 머무른다. 이 글은 이러한 공백을 메우는 방법으로 자동 탐지 결과를 기다리지 않고 환경 안에 이미 있는 위협을 능동적으로 찾는 위협 헌팅을 소개한다.",
+    "위협 헌팅은 가설 기반, 인텔리전스 기반(IoC 활용), ATT&CK 같은 프레임워크 기반 기법 중심, 이상 행위 기반 등의 접근으로 수행된다. 예를 들어 알 수 없는 IP에서 액세스 키가 사용됐는지, 프로세스가 허용되지 않은 커널 프로그램을 로드했는지 등 구체적인 질문으로 시작한다.",
+    "현재 위협 환경에서는 악성 파일 없이 PowerShell, cURL, 패키지 관리자 같은 내장 도구를 쓰는 Living-off-the-land 기법과 커널 내부에서 동작하는 eBPF 악용이 늘고 있다. 로그 양과 경보 대기열이 커지는 상황에서 AI 보조 도구가 헌팅 속도를 높이는 데 쓰이기 시작했다.",
+    "Wazuh는 엔드포인트, 클라우드, 네트워크 장비, 애플리케이션의 로그를 한곳에서 분석하고 Threat Hunting 모듈로 검색할 수 있게 한다. 이 글은 스폰서 콘텐츠이며, 무료 오픈소스 XDR/SIEM 플랫폼으로 소개된다. 헌팅에서 찾은 패턴은 탐지 규칙으로 전환해 다음 번에는 경보가 발생하도록 할 수 있다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/": {
+   "id": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
+   "title": "Fortinet, 공격에 악용 중인 FortiManager 치명적 취약점 경고",
+   "link": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
+   "published": "2026-12-11T02:14:11+09:00",
+   "summary": [
+    "Fortinet은 FortiManager와 FortiAnalyzer 관리 인터페이스의 인증 우회 취약점 CVE-2026-147577이 실제 공격에 악용되고 있다고 고객에게 경고했다. CVSS 점수는 9.6(치명적)이며, 인증되지 않은 공격자가 특수하게 조작한 HTTP/HTTPS 요청으로 코드나 명령을 실행할 수 있다.",
+    "영향 버전은 FortiManager와 FortiAnalyzer의 7.6.8, 8.0.1, 8.0.2이며, 수정 버전은 8.0.3 이상과 7.6.9 이상이다. 현재 가상 패치는 없다. Fortinet 제품보안팀의 Theo Leleu가 내부적으로 발견했다.",
+    "침해 지표로 공격자가 떨군 파일 /tmp/a_auth_keys.bak이 제시됐고, diagnose system filesystem list tmp 명령으로 존재 여부를 확인하라고 안내했다. 공격 IP 4개(166.88.100.226, 13.193.195.208, 96.126.191.254, 107.149.105.246)도 공개됐다.",
+    "CISA는 이 취약점을 KEV 목록에 추가했고 연방 기관은 12월 13일까지 조치해야 한다. 즉시 업그레이드할 수 없다면 local-in 정책으로 관리 접근을 신뢰 IP로 제한하고, 관리자 계정에 trusted host를 설정하거나 HTTP/HTTPS 관리 접근을 끄도록 권고됐다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/": {
+   "id": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+   "title": "AlphaFold Kinome: 세포 내부 신호 배선 지도화",
+   "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+   "published": "2026-12-10T23:04:16+09:00",
+   "summary": [
+    "단백질 인산화 부위의 대부분은 어떤 키나아제가 작용하는지 알려지지 않았다. 기존 실험은 시간과 비용이 많이 들고, AlphaFold 같은 구조 예측 모델은 단백질이 살아 있는 세포에서 일시적으로 상호작용하는 방식을 보여주지 못했다는 한계가 있다.",
+    "AlphaFold Kinome은 AlphaFold 3을 기반으로 키나아제, 전장 표적 단백질, 필수 보조인자를 3차원에서 함께 모델링한다. 사람의 미확인 부위에 대해 인간 세린/트레오닌 키나아제 372종 전체와 비교 평가했으며, 실험 펩타이드 스크리닝보다 우수한 결과를 보고했다.",
+    "EMBL-EBI와 협력해 사람을 포함한 여섯 종에 걸쳐 1억 5천만 건 이상의 키나아제 신호 예측 결과를 AlphaFold Database에 공개했다. 각 예측에는 신뢰도 점수가 붙어 있다.",
+    "Google Antigravity용 AlphaFold Kinome Science Skill도 함께 제공된다. 암을 포함한 질병에서 세포 신호 오작동을 이해하는 연구, 특히 세포 분열과 DNA 손상 복구 경로 분석에 활용될 수 있다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://wassimulator.com/blog/programming-vehicles-in-games": {
+   "id": "https://wassimulator.com/blog/programming-vehicles-in-games",
+   "title": "Programming Vehicles in Games",
+   "link": "https://wassimulator.com/blog/programming-vehicles-in-games",
+   "published": "2026-12-10T21:48:51+09:00",
+   "summary": [
+    "Article URL: https://wassimulator.com/blog/programming-vehicles-in-games Comments URL: https://news.ycombinator.com/item?id=50837498 Points: 113 # Comments: 27"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/": {
+   "id": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
+   "title": "orjson의 미패치 치명적 취약점",
+   "link": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
+   "published": "2026-12-10T21:32:16+09:00",
+   "summary": [
+    "Python JSON 라이브러리 orjson에는 신뢰할 수 없는 데이터를 직렬화할 때 임의 코드 실행이 가능하고, 신뢰할 수 없는 JSON을 파싱할 때 애플리케이션이 읽는 값을 바꿀 수 있는 취약점이 있다. Trail of Bits와 OpenAI가 각각 발견했고 두 팀 모두 코드 실행을 시연했다.",
+    "영향 범위는 최신 3.13.0, 3.12.x와 3.11.x 전체, 그리고 2024년 7월 출시된 3.10.6 이상이다. 직접 의존 패키지는 약 3,000개, 간접 의존은 17,000개이며 하루 약 800만 회 다운로드된다. 메인테이너는 여러 차례 연락에도 응답하지 않았고 수정 없이 두 번 새 릴리스를 냈다.",
+    "OpenAI 연구진은 캐시 최적화에 쓰인 약한 해시 함수를 이용해 JWT 페이로드를 위조하는 방법을 보였다. 데모에서는 json으로 읽으면 admin이 False인 토큰이 orjson으로 읽으면 admin이 True로 바뀌어 관리자 권한이 얻어졌다.",
+    "권장 대응은 표준 라이브러리 json 또는 pydantic_core로 이전하는 것이다. 즉시 바꾸기 어렵다면 Trail of Bits가 만든 임시 포크 meteorjson을 쓸 수 있다. 다운그레이드는 우회책이 되지 않는다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.latimes.com/business/lazarus/la-fi-lazarus-drug-names-20190719-story.html": {
+   "id": "https://www.latimes.com/business/lazarus/la-fi-lazarus-drug-names-20190719-story.html",
+   "title": "Wonder where generic drug names come from? Two women in Chicago, that's where",
+   "link": "https://www.latimes.com/business/lazarus/la-fi-lazarus-drug-names-20190719-story.html",
+   "published": "2026-12-09T21:09:04+09:00",
+   "summary": [
+    "Article URL: https://www.latimes.com/business/lazarus/la-fi-lazarus-drug-names-20190719-story.html Comments URL: https://news.ycombinator.com/item?id=50821619 Points: 122 # Comments: 46"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://huggingface.co/blog/color-speech": {
+   "id": "https://huggingface.co/blog/color-speech",
+   "title": "오픈 모델로 Color 베타 개발 가속하기",
+   "link": "https://huggingface.co/blog/color-speech",
+   "published": "2026-12-10T09:00:00+09:00",
+   "summary": [
+    "Color는 사용자의 중요한 일을 기억하고 먼저 처리하는 AI 비서를 목표로 한다. 자연스러운 대화에서는 말 사이의 짧은 멈춤만으로 턴을 판단하면 문맥을 놓치므로, 문장 전체의 의미를 파악하는 실시간 턴 감지가 핵심 과제로 제시된다.",
+    "음성 파이프라인은 Hugging Face의 speech-to-speech 프레임워크를 기반으로 구성됐다. 방·도구·중단 처리는 LiveKit Agents가 맡고, Silero VAD가 음성을 감지해 ASR로 전사를 보내며, 턴 감지에는 Pipecat의 Smart Turn 모델을 적용했다.",
+    "응답 음성은 vLLM-Omni 엔진에서 Qwen3-TTS CustomVoice 체크포인트로 생성되고, Charsiu 정렬 모델이 음소를 만들어 립싱크를 구동한다. 사용된 모델은 모두 오픈 가중치이며 LiveKit과 vLLM도 오픈소스다.",
+    "이 구조 덕분에 새 오픈 모델이 나올 때마다 턴 감지와 음성 품질을 부분적으로 교체해 개선할 수 있다. 원문은 중간에 끊겨 있어 구체적인 성능 수치는 확인되지 않는다."
+   ],
+   "source": "HF",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://yozm.wishket.com/magazine/detail/4076": {
+   "id": "https://yozm.wishket.com/magazine/detail/4076",
+   "title": "초보 AX 담당자가 AI보다 먼저 봐야 할 것",
+   "link": "https://yozm.wishket.com/magazine/detail/4076",
+   "published": "2026-12-11T03:01:05.717825+09:00",
+   "summary": [
+    "ERP 등 전사 시스템이 아니라 엑셀로 돌아간다 : 일이 기록되는 시스템이 업무와 맞지 않습니다.",
+    "손으로 옮겨 입력한다 : 흩어진 데이터와 제각각인 기준을 사람이 손으로 맞추고 있습니다."
+   ],
+   "source": "요즘IT",
+   "cat": "ai",
+   "score": 2,
    "sent": false
   }
  },
