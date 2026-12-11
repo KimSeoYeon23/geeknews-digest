@@ -43,136 +43,6 @@
    "score": 2,
    "sent": true
   },
-  "https://news.hada.io/topic?id=38575": {
-   "id": "https://news.hada.io/topic?id=38575",
-   "title": "다단계 페이월이 전환율을 높일 수 있는 이유와 테스트 방법",
-   "link": "https://news.hada.io/topic?id=38575",
-   "published": "2026-12-08T09:40:02+09:00",
-   "summary": [
-    "다단계 페이월 은 앱 구독의 혜택, 무료 체험 조건, 요금제를 여러 화면에 나눠 보여주고 마지막 화면에서 결제하도록 구성함",
-    "RevenueCat 데이터에서 앱별 페이월 조회 대비 체험 또는 구매 전환율의 중앙값은 다중 페이지 5.2%, 단일 페이지 2.7% 였지만, 동일 앱의 도입 전후 비교가 아니므로 개선을 보장하지 않음"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38572": {
-   "id": "https://news.hada.io/topic?id=38572",
-   "title": "문화의 획일화, AI 시대로 접어들다",
-   "link": "https://news.hada.io/topic?id=38572",
-   "published": "2026-12-08T09:31:31+09:00",
-   "summary": [
-    "2010년대 소셜 미디어의 확산으로 세계 각지의 카페, 숙박시설, 공유 오피스가 비슷한 미적 양식을 갖추게 된 현상을 AirSpace 라고 명명했으며, 10년이 지난 지금 문화적 획일화는 더욱 심화됨",
-    "Instagram에서 TikTok과 X로 이어지는 알고리듬 기반 추천 은 유행하고 익숙한 콘텐츠를 증폭시키며 개인의 취향과 개성을 약화시킴"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38571": {
-   "id": "https://news.hada.io/topic?id=38571",
-   "title": "Java는 기존 코드를 깨뜨리지 않고 어떻게 진화하는가 [영상]",
-   "link": "https://news.hada.io/topic?id=38571",
-   "published": "2026-12-08T09:31:02+09:00",
-   "summary": [
-    "Oracle의 Java 언어 아키텍트 Brian Goetz 가 람다, 레코드, 패턴 매칭 등을 사례로 Java에 새 기능을 넣을 때 무엇을 검토하고 어떤 제안을 포기하는지 짚음",
-    "메서드 매개변수를 기본적으로 final 로 만들면 기존 코드가 깨짐. 람다에만 적용해도 선언 위치에 따라 규칙이 달라져, 작은 개선이 언어 전체를 더 복잡하게 만들 수 있음"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38570": {
-   "id": "https://news.hada.io/topic?id=38570",
-   "title": "pg-proxy - Datadog의 오픈소스 PostgreSQL 커넥션 풀러",
-   "link": "https://news.hada.io/topic?id=38570",
-   "published": "2026-12-08T09:30:02+09:00",
-   "summary": [
-    "여러 앱 세션이 적은 수의 PostgreSQL 연결을 공유 하도록 하는 프록시",
-    "트랜잭션이 끝나면 DB 연결을 풀에 돌려줘 다른 세션이 재사용함"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38569": {
-   "id": "https://news.hada.io/topic?id=38569",
-   "title": "라스베이거스 뷔페의 역설 - 좋은 기능을 모아도 좋은 제품이 되지 않는 이유",
-   "link": "https://news.hada.io/topic?id=38569",
-   "published": "2026-12-08T09:20:01+09:00",
-   "summary": [
-    "뷔페에서 훌륭한 요리만 골라도 한 접시에 담으면 서로 어울리지 않을 수 있음. 제품을 만드는 안목 도 기능을 잘 고르는 데서 나아가, 어떻게 이어지고 무엇을 빼야 하는지 판단하는 능력 임",
-    "친절한 온보딩 뒤에 복잡한 대시보드가 나오고, AI 챗봇이 또 다른 사용법을 요구하면 각각 잘 만든 기능도 하나의 제품처럼 느껴지기 어려움"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38568": {
-   "id": "https://news.hada.io/topic?id=38568",
-   "title": "Sans AI는 AI가 읽는 데 문제없지만, 나는 전혀 읽을 수 없다",
-   "link": "https://news.hada.io/topic?id=38568",
-   "published": "2026-12-08T09:02:29+09:00",
-   "summary": [
-    "배경: RMIT의 Sans AI는 글자를 무작위 코드로 바꾸고 전용 폰트로 원래 모양을 그려서 AI가 텍스트를 수집하지 못하게 막으려 합니다. 그러나 이 방식은 화면낭독기가 읽을 텍스트까지 없애 버립니다.",
-    "핵심: 샘플 PDF를 VoiceOver로 읽는 테스트에서는 빈 문서라는 안내나 침묵만 돌아왔습니다. 반면 Claude는 렌더링된 페이지를 이미지로 보고 아홉 문단 전체를 몇 초 만에 읽어 냈습니다.",
-    "시사점: 텍스트 대안 없이 글자 모양만 남기는 방식은 WCAG의 비텍스트 콘텐츠 및 텍스트 이미지 기준에 어긋나며, RMIT 자체 디지털 접근성 절차와도 충돌합니다. AI 차단이 시각장애인의 접근성을 해치는 결과가 된 사례입니다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/": {
-   "id": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
-   "title": "AARP, AI 관련 보안 우려로 일부 온라인 시스템 가동 중단",
-   "link": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
-   "published": "2026-12-08T10:25:53+09:00",
-   "summary": [
-    "AARP는 급변하는 인공지능 환경에 대응해 보안 장치를 강화하기 위해 일부 온라인 시스템을 예방 차원에서 중단했다고 밝혔습니다. 처음에는 기술적 문제라고 안내했으나 이후 의도적인 조치였다고 정정했습니다.",
-    "회원 계정 접근, AARP Rewards, 온라인 멤버십 갱신, 일부 행사 등록 기능이 영향을 받았습니다. 회사는 멤버십은 유지되고 적립 포인트도 사라지지 않는다고 설명했지만 복구 일정은 제시하지 않았습니다.",
-    "보안 우려의 구체적 내용이나 사이버 공격 여부는 공개되지 않았고, 회원 데이터 유출 여부도 확인되지 않았습니다. AARP는 복구 과정에서 AARP를 사칭하는 사기에 주의하고 계정 복구 명목으로 개인정보나 금전을 요구하면 응하지 말라고 당부했습니다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210059": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210059",
-   "title": "파르나스호텔 또 해킹당했다…9월 멤버십 이어 12월 식음 예약정보 유출",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210059",
-   "published": "2026-12-08T09:32:19+09:00",
-   "summary": [
-    "파르나스호텔앤리조트가 두 달여 만에 다시 해킹 피해를 입었습니다. 9월에는 통합 멤버십 ‘파르나스 리워즈’ 회원 정보가 유출됐고, 12월에는 식음 예약 시스템에 저장된 고객 정보가 유출됐습니다.",
-    "12월 4일 외부의 비인가 접근으로 식음 예약 정보가 조회된 정황이 확인돼 접근 경로를 차단했습니다. 유출 항목은 이름, 전화번호, 이메일, 성별, 식음료 업장 예약 정보, 인룸 다이닝 이용 정보 등이며, 전체 피해 인원과 최초 침입 시점은 공개되지 않았습니다.",
-    "9월 사고는 약 36만 명 회원 중 8개 항목이 유출된 사건이었고, 두 사고 사이 약 70일 만에 재발했습니다. 실제 예약 내용을 근거로 한 맞춤형 피싱과 카드정보 탈취가 우려되므로, 회사는 피해 규모와 재발 방지 대책을 구체적으로 공개할 필요가 있습니다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://d2.naver.com/helloworld/3643442": {
-   "id": "https://d2.naver.com/helloworld/3643442",
-   "title": "에이전트, 개념부터 같이 정리해봐요 — 워크플로와 하네스, 도구",
-   "link": "https://d2.naver.com/helloworld/3643442",
-   "published": "2026-12-08T10:21:27+09:00",
-   "summary": [
-    "배경: 2025년부터 ‘에이전트’, 2026년부터 ‘하네스’라는 용어가 쓰이지만 사람마다 떠올리는 개념이 달라 논의가 어긋나는 일이 잦습니다. 이 글은 용어를 공통 기준으로 정리하려는 시도입니다.",
-    "핵심: 워크플로와 에이전트를 가르는 기준은 다음 실행 순서를 코드가 정하는지 모델이 정하는지입니다. 워크플로는 고정된 코드 경로로 LLM을 호출하고, 에이전트는 모델이 도구를 골라 루프를 반복하며 목표에 도달합니다.",
-    "예시: 환불 문의를 두 방식으로 처리하면, 워크플로는 카테고리 오선택 시 잘못된 정책으로 답하고, 에이전트는 구매 내역 조회와 되묻기를 거쳐 상황에 맞게 대응합니다. 다만 에이전트는 비용과 턴 수를 미리 예측하기 어렵고 디버깅도 까다롭습니다."
-   ],
-   "source": "네이버D2",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=38583": {
    "id": "https://news.hada.io/topic?id=38583",
    "title": "21년 된 Linux 커널 결함, 조작된 IPv6 패킷으로 방화벽 우회 가능",
@@ -6462,6 +6332,159 @@
    "cat": "ai",
    "score": 4,
    "sent": true
+  },
+  "https://news.hada.io/topic?id=38776": {
+   "id": "https://news.hada.io/topic?id=38776",
+   "title": "취약점 홍수는 40년간 쌓인 기술 부채다 [pdf]",
+   "link": "https://news.hada.io/topic?id=38776",
+   "published": "2026-12-11T09:41:17+09:00",
+   "summary": [
+    "AI가 대량으로 찾아내는 취약점은 새로 생긴 결함이라기보다, 업계가 수십 년간 출하하면서도 수정을 미뤄 온 코드에 대한 감사 결과에 가깝다. 과거부터 쌓인 기술 부채가 한꺼번에 드러나고 있는 셈이다.",
+    "취약점 발견 비용이 급락하면서 병목은 탐지에서 검증과 패치 적용 역량으로 옮겨 갔다. 실제로 악용되는 취약점은 소수에 불과하지만, 그 몇 개만으로도 큰 피해가 발생할 수 있다.",
+    "메모리 안전성, 명세 작성, 코드 검토 같은 예방책은 이미 알려져 있었지만 일정과 기능을 우선하면서 의도적으로 미뤄졌다. 고객의 구매 기준과 패치 미적용도 부채를 키웠고, 특히 운영 기술(OT) 분야에서 문제가 두드러진다.",
+    "따라서 보안 개선 여부는 과거 코드에 적용한 패치 수보다 새로 작성하는 코드의 품질로 판단해야 한다. 기업은 신규 개발 단계부터 보안 설계를 요구하고 패치 주기를 관리해야 한다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38775": {
+   "id": "https://news.hada.io/topic?id=38775",
+   "title": "Evangelion UI - 경보와 텔레메트리, 관제실을 위한 React 컴포넌트",
+   "link": "https://news.hada.io/topic?id=38775",
+   "published": "2026-12-11T09:38:17+09:00",
+   "summary": [
+    "Evangelion UI 는 경보, 텔레메트리, 관제실 인터페이스를 만들기 위한 접근성을 갖춘 React 컴포넌트 41개 로 구성됨",
+    "Original, Modern, Mono 의 세 가지 테마로 신세기 에반게리온에서 영감을 받은 인터페이스를 제공함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38774": {
+   "id": "https://news.hada.io/topic?id=38774",
+   "title": "CLI-Anything - AI 에이전트가 기존 앱을 조작할 수 있게 CLI를 만들어주는 도구",
+   "link": "https://news.hada.io/topic?id=38774",
+   "published": "2026-12-11T09:30:02+09:00",
+   "summary": [
+    "CLI-Anything은 기존 소프트웨어를 AI 에이전트가 조작할 수 있도록 명령줄 인터페이스(CLI)를 자동으로 만들어 주는 도구다. 앱의 소스 코드나 API 문서를 입력하면 코딩 에이전트가 필요한 기능을 찾아 반복 사용 가능한 명령 도구로 구성한다.",
+    "생성된 CLI는 실제 앱이나 백엔드의 기능을 직접 호출한다. 예를 들어 Blender로 3D 장면을 렌더링하거나 LibreOffice로 문서를 PDF로 내보내는 작업을 명령으로 실행할 수 있다.",
+    "각 명령에는 JSON 출력, 테스트 코드, 사용법을 담은 SKILL.md 문서가 함께 생성된다. 에이전트는 이 문서로 명령과 인자를 파악하고 결과를 JSON으로 받아 다음 작업에 이어 쓸 수 있다.",
+    "처음 만든 CLI에 필요한 기능이 빠져 있으면 에이전트가 기능을 추가로 구현해 확장할 수 있다. 기존 GUI 중심 소프트웨어를 자동화 파이프라인에 편입하려는 개발자에게 실무적으로 유용하다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38772": {
+   "id": "https://news.hada.io/topic?id=38772",
+   "title": "주의 집중이야말로 정말 필요한 전부다",
+   "link": "https://news.hada.io/topic?id=38772",
+   "published": "2026-12-11T08:32:45+09:00",
+   "summary": [
+    "인간의 집중된 주의 는 세상을 만드는 가장 강력한 힘이지만, 스마트폰과 상시 연결 속에서 이를 잃고 있음",
+    "스마트폰은 Orwell의 텔레스크린 과 Huxley의 소마 를 결합한 장치와 같음: 즐거움 때문에 손이 가지만, 사용하는 동안 감시하고 광고 구매자의 선전을 전달함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210164": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210164",
+   "title": "NHN테코러스 해킹 피해 확산…사이게임즈 데이터 유출·게임 5종 AWS 이전, 이메일 서비스도 중단",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210164",
+   "published": "2026-12-11T10:24:46+09:00",
+   "summary": [
+    "NHN의 일본 클라우드 계열사 NHN테코러스가 해킹되면서 일본 게임사 사이게임즈의 게임 이용 관련 데이터가 유출됐다. 이메일 발송 시스템(MMDS)과 일부 완전관리형 호스팅 모니터링 서비스도 중단된 상태다.",
+    "사이게임즈는 이용자의 이름, 주소, 전화번호, 이메일 등 개인정보는 영향을 받지 않았다고 밝혔다. 최초 침해는 6일 오후 6시 5분경 발생했고, 이후 기존과 다른 경로를 통한 비인가 접근도 확인됐다.",
+    "사이게임즈는 우마무스메 프리티 더비, 그랑블루 판타지, 프린세스 커넥트! Re:Dive 등 게임 5종의 운영 환경을 아마존웹서비스(AWS)로 옮기기로 했다. 회사는 관리 정보를 보관하는 SaaS 사업자들의 피해 여부도 조사하고 있다.",
+    "국내 NHN클라우드 광주 리전 침해에 이어 일본 계열사에서도 피해가 발생해, NHN그룹 전체의 클라우드 보안관리 체계 점검이 필요한 상황이다. 다만 두 사고의 기술적 연관성과 동일 공격자 여부, 전체 피해 고객사 규모는 아직 확인되지 않았다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210163": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210163",
+   "title": "NHN클라우드 해킹 여파 인크로스도 피해…SK텔레콤 ‘티딜’ 고객 개인정보 유출",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210163",
+   "published": "2026-12-11T10:11:29+09:00",
+   "summary": [
+    "NHN클라우드 해킹의 고객사 피해가 이어지면서 디지털 광고 기업 인크로스가 운영을 위탁받은 SK텔레콤 커머스 서비스 티딜의 고객 개인정보가 유출됐다. 인크로스는 7일 NHN클라우드로부터 침해 사실을 통보받은 뒤 자체 점검에서 운영 서버 침해를 확인했다.",
+    "조사 결과 4~5일 서버에서 비인가 명령이 실행된 기록이 있었고, 개인정보가 포함된 데이터가 외부로 반출됐다. 유출 항목은 고객 내부 식별값, 포인트 고유번호, 적립·사용 구분과 수량, 적립 유형, 이벤트명, 포인트 지급·사용·만료 일시 등이다.",
+    "인크로스는 내부 식별값만으로는 제3자가 이름이나 전화번호를 알아낼 수 없다고 설명했다. 회사는 7일 KISA에 침해사고를, 9일 개인정보보호위원회에 유출 사실을 신고했으며, 정확한 반출 시점과 전체 피해 인원은 공개하지 않았다.",
+    "인크로스는 2029년 10월까지 유효한 ISMS-P 인증을 보유하고 있어, 인증 기업도 외부 클라우드 침해로 피해를 입을 수 있음이 드러났다. 포인트 환급을 사칭한 스미싱과 보이스피싱에 주의하고, 사용하지 않은 포인트 내역은 신고하도록 당부했다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210162": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210162",
+   "title": "엔키화이트햇, 코스닥 상장…AI 모의해킹 자동화·글로벌 시장 공략 본격화",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210162",
+   "published": "2026-12-11T10:03:44+09:00",
+   "summary": [
+    "AI 기반 모의해킹 자동화 플랫폼 전문기업 엔키화이트햇(대표 이성권)이 11일 코스닥 시장에 신규 상장했다. 엔키화이트햇은 이번 상장을 계기로 AI 기반 공격형 보안 기술 경쟁력을 강화하고 해외 시장 진출과 신규 사업 확대에 나선다.앞서 진행된 기관투자자 대상 수요예측에는 국내외 1,920개 기관이 참여해 933.57대 1의 경쟁률을 기록했다. 참여 기관의 98.4%가 희망 공모가 밴드(13,000~16,500원) 상단 이상의 가격을 제시하면서 최종 공모가는 16,500원으로 확정됐다.지난 1~2일 진행된 일반투자자 대상 공모주 청"
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 2,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210161": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210161",
+   "title": "숭실대, 클라우드 사업자 해킹으로 31,718명 개인정보 유출…추가 피해 조사 중",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210161",
+   "published": "2026-12-11T09:56:35+09:00",
+   "summary": [
+    "숭실대학교가 이용하던 외부 클라우드 서비스 사업자의 인프라가 해킹돼 학생, 교직원, 졸업생 31,718명의 개인정보가 유출됐다. 서비스가 종료된 다른 시스템도 유출 여부를 조사 중이어서 피해 규모가 더 늘어날 수 있다.",
+    "유출은 5일 낮 12시 8분에 발생했다. 대학은 6일 오전 클라우드 사업자로부터 침해 사실을 통보받았고, 7일 오후 자체 확인을 거쳐 개인정보 유출로 판단했다.",
+    "연구실 안전관리시스템에서는 14,175명의 학번, 이름, 성별, 이메일, 휴대전화번호, 소속, 신분, 입학일 등이 유출됐다. 메타어드바이저 시스템에서는 25,511명의 이름, 학번, 생년월일, 성별, 입학연도가 유출됐으며, 중복을 제외한 전체 인원은 31,718명이다.",
+    "클라우드 사업자는 공격 차단과 침해 경로 제거를 마쳤고 대학은 개인정보보호위원회 등에 신고했다. 다만 사업자명은 공개되지 않았고 NHN클라우드 광주 리전 사고와의 직접적 연관성도 확인되지 않았다. 외부 클라우드 침해가 대학 개인정보 유출로 이어진 사례인 만큼, 기관은 위탁 서비스의 보안 책임과 미사용 시스템 관리를 점검해야 한다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210160": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210160",
+   "title": "[긴급] 포티넷 포티매니저 인증 우회 취약점 실제 악용…긴급 조치 필요",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210160",
+   "published": "2026-12-11T09:38:59+09:00",
+   "summary": [
+    "포티넷의 중앙 보안관리 솔루션 포티매니저와 포티애널라이저에서 관리자 인증을 우회해 원격으로 악성코드를 실행할 수 있는 취약점 CVE-2026-147577이 발견됐다. CVSS 기준 9.6점의 크리티컬 등급이며, 이미 실제 공격에 악용된 사실이 확인됐다.",
+    "취약점은 웹 기반 관리 인터페이스의 사용자 인증 검증 미흡에서 발생한다. 관리 인터페이스에 접근할 수 있는 공격자는 관리자 계정과 비밀번호 없이 조작된 HTTP 또는 HTTPS 요청으로 임의의 코드나 명령을 실행할 수 있다.",
+    "영향 제품은 포티매니저, 포티애널라이저와 각각의 클라우드 버전 등 4종이며 버전 7.6.8과 8.0.1~8.0.2가 해당된다. 7.6 계열은 7.6.9 이상, 8.0 계열은 8.0.3 이상으로 업데이트해야 하며, 미국 CISA는 실제 악용 목록(KEV)에 추가하고 연방기관에 13일까지 조치를 요구했다.",
+    "즉시 업데이트가 어려우면 신뢰된 IP에서만 관리 페이지에 접근하도록 제한하고 HTTP·HTTPS 관리 기능을 끄는 것이 필요하다. 포티넷이 공개한 침해지표 파일 /tmp/a_auth_keys.bak의 존재 여부와 비인가 계정 생성, 정책 변경 기록을 조사하고, 패치 후에도 과거 침해 흔적과 인증정보 교체를 확인해야 한다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210159": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210159",
+   "title": "MS 웹서버 대규모 해킹…3,247대 침해 확인, 랜섬웨어 공격까지 확산",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210159",
+   "published": "2026-12-11T09:23:10+09:00",
+   "summary": [
+    "마이크로소프트 IIS 웹서버를 겨냥한 대규모 공격이 확산되고 있다. 헌트리스는 약 2,945개 조직의 서버 3,247대에서 네메시스(NemesIIS) 취약점 공격을 확인했으며, 실제 피해는 이보다 클 가능성이 있다고 밝혔다.",
+    "악용된 취약점은 CVE-2026-142748로 CVSS 9.8점의 원격 코드 실행 결함이다. ASP.NET이 외부 입력을 제대로 통제하지 못해 발생하며, 마이크로소프트가 8일 패치를 배포한 뒤 9일부터 공격이 관측됐다. 피해 서버는 하루 만에 2,261대에서 3,247대로 늘었다.",
+    "공격자는 웹셸 설치, 가상자산 채굴, 데이터베이스와 API 비밀키 탈취를 시도했고, 아마존웹서비스와 애저, 구글 클라우드 인증정보 확보도 노렸다. 특히 ASP.NET 머신 키를 노려 패치 후에도 재침입할 수 있는 위험이 제기됐다. 사이넷은 말록스 랜섬웨어가 1분 안에 실행된 사례도 확인했다.",
+    "KISA는 9일 보호나라를 통해 업데이트를 권고했고, 마이크로소프트는 10일 별도의 IIS 취약점 CVE-2026-105519에 대한 긴급 패치를 추가 배포했다. 인터넷에 공개된 IIS 서버와 외부 위탁 운영 웹사이트를 우선 점검하고, 웹셸과 머신 키, 클라우드 인증정보 교체까지 포함한 침해 대응이 필요하다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 5,
+   "sent": false
   }
  },
  "last_sent": "2026-12-11"
