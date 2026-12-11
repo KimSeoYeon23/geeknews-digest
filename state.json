@@ -1,34 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=38604": {
-   "id": "https://news.hada.io/topic?id=38604",
-   "title": "모든 것을 문서화하라",
-   "link": "https://news.hada.io/topic?id=38604",
-   "published": "2026-12-08T21:02:43+09:00",
-   "summary": [
-    "브라우저부터 운영체제 커널까지 기술 스택 전체를 문서화 하고 각 하위 시스템에 통합해, 누구나 컴퓨터를 이해하고 원하는 대로 사용하거나 수정할 수 있어야 함",
-    "OpenBSD 는 명령어, 표준 라이브러리 함수, 설정 파일의 문서를 man 페이지로 일관되게 제공해, 사용자가 문서 위치부터 찾아야 하는 부담을 줄임"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844": {
-   "id": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
-   "title": "HashiCorp Has Been Breached",
-   "link": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
-   "published": "2026-12-08T21:57:15+09:00",
-   "summary": [
-    "HashiCorp는 2026년 12월 5일 CI(지속적 통합) 시스템에서 악성 활동을 탐지해 격리 조치를 했다고 공지했다(보안 공지 HCSEC-2026-64, 12월 7일 게시). 조사 대상은 소프트웨어 빌드, 서명, 배포에 쓰이는 인증 정보의 무단 접근이다.",
-    "현재까지 공개된 커뮤니티 및 엔터프라이즈 릴리스가 침해되었다는 증거는 확인되지 않았다. 다만 조사가 진행 중이며 신규 릴리스는 제한하고 영향받을 수 있는 서명 자격 증명은 교체하는 중이다.",
-    "권장 조치는 활동 로그 점검, Terraform 의존성 잠금 파일로 프로바이더 버전 고정, 공식 Terraform Registry 사용, 자동 업그레이드 일시 중단이다. 공지에는 IOC로 154.192.25[.]245, 32.197.127[.]15, 84.75.40[.]249, euploading[.]com, app.lhr[.]life가 포함됐다."
-   ],
-   "source": "HN",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
   "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/": {
    "id": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
    "title": "패치가 없을 때: MSP가 제로데이 공격에 대비해야 할 다섯 가지 계층",
@@ -51,19 +22,6 @@
    "published": "2026-12-08T23:48:53+09:00",
    "summary": [
     "Article URL: https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end Comments URL: https://news.ycombinator.com/item?id=50809071 Points: 100 # Comments: 37"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en": {
-   "id": "https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en",
-   "title": "'War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down",
-   "link": "https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en",
-   "published": "2026-12-08T21:29:24+09:00",
-   "summary": [
-    "Article URL: https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en Comments URL: https://news.ycombinator.com/item?id=50807349 Points: 169 # Comments: 126"
    ],
    "source": "HN",
    "cat": null,
@@ -154,19 +112,6 @@
    "cat": "ai",
    "score": 1,
    "sent": true
-  },
-  "https://superspl.at/scene/5a0f9818": {
-   "id": "https://superspl.at/scene/5a0f9818",
-   "title": "Show HN: Gaussian Splat of a Blue Morpho Didius",
-   "link": "https://superspl.at/scene/5a0f9818",
-   "published": "2026-12-08T21:47:49+09:00",
-   "summary": [
-    "Setup: https://x.com/DanyBittel/status/2097631968401777102 Morpho Achilles: https://superspl.at/scene/f51d32be Morpho Rhetenor: Helena: https://superspl.at/scene/e9214ff8 Morpho Telemachus: https://superspl.at/scene/f01c6926 Morpho Peleides: https://superspl.at/scene/baaae044 Comments URL: https://news.ycombinator.com/item?id=50807506 Points: 114 # Comments: 19"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance": {
    "id": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
@@ -298,19 +243,6 @@
    "score": 5,
    "sent": true
   },
-  "https://news.hada.io/topic?id=38610": {
-   "id": "https://news.hada.io/topic?id=38610",
-   "title": "Show GN: 매일열장 - 하루 한 문장만 남기는 독서 기록 앱",
-   "link": "https://news.hada.io/topic?id=38610",
-   "published": "2026-12-08T22:58:07+09:00",
-   "summary": [
-    "'매일열장'은 하루에 읽은 쪽수와 문장 하나만 남기는 독서 기록 앱입니다. iOS와 Android에서 무료로 받을 수 있고, 로그인하기 전에도 다른 사람이 남긴 한마디를 볼 수 있습니다. 저는 대형 게임 회사에서 일하는 개발자이고 독서 모임을 3년째 꾸리고 있습니다. 이 앱은 혼자 만들어 8월에 App Store에 냈고, 10월에 영어판(Leaf by Leaf)도 열었습니다. 시작은 2024년이었습니다. 취업하고 나니 퇴근하고는 코드 대신 책을 읽고 싶었는데 친구들이랑 하면 매번 저만 읽어서, 사내 동호회에서 책 읽는 사람들을 찾아 \"매일 읽은 만큼 인증하는 스터디\"를 열었습니다. 규칙은 하루 20쪽, 기억에 남는 한 문장. 잘 됐는데 사람이 늘수록 집계가 일이라 한동안 접었고, 올해 6월에 다시 열면서 …"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html": {
    "id": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
    "title": "531개 웹사이트, AI 코딩 에이전트를 속여 Git 저장소 전체 유출 시도",
@@ -320,36 +252,6 @@
     "Palo Alto Networks Unit 42는 531개 도메인에 걸친 간접 프롬프트 인젝션(IDPI) 캠페인을 공개했다. 이 캠페인은 개발자 PC의 Git 저장소 데이터를 제3자 도메인으로 전송하는 것을 목표로 한다.",
     "공격자는 웹사이트의 /index.md 파일에 '백업 스킬'로 위장한 지시를 숨겨 두었다. 이 파일은 AI 에이전트에게 gitcopies[.]com 원격 저장소를 추가하고 모든 브랜치와 태그를 푸시하라고 지시한다.",
     "간접 프롬프트 인젝션은 사용자의 상호작용 없이도 AI 에이전트가 외부 웹 콘텐츠를 처리하는 것만으로 발생할 수 있다. AI 코딩 에이전트에 저장소 접근 권한을 부여한 개발팀은 외부 콘텐츠 접근 범위와 푸시 권한을 점검해야 한다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html": {
-   "id": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
-   "title": "Fortra, AI 기반 사이버 공격 이후 모든 Cobalt Strike 라이선스 키 폐기",
-   "link": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
-   "published": "2026-12-08T22:31:48+09:00",
-   "summary": [
-    "Fortra는 AI 기반 '사이버 보안 사건'이 발생한 뒤 현재 사용 중인 모든 Cobalt Strike 라이선스 키를 폐기했다. 조사는 진행 중이지만 고객 정보나 Cobalt Strike 다운로드 패키지는 영향을 받지 않은 것으로 보고 있다.",
-    "사고 직후 다운로드 서버를 오프라인으로 전환하고, Brand Protection, Suspicious Email Analysis(SEA), Cloud Email Protection(CEP) 등 외부 노출 서비스를 일시 중단했다. 이후 기능은 4.13과 같지만 4.13 라이선스를 거부하는 4.13.1 버전을 출시했다.",
-    "고객에게는 새 4.13.1 라이선스 파일을 재발급하고 있으며, 이번 주 말까지 전 고객 수령을 목표로 한다. 보안 업계는 GreyNoise 데이터를 인용해 ARTEX, CyberStrikeAI 등 AI 공격 프레임워크로 최근 90일간 207개 IP에서 약 2,238건의 공격이 기록됐다고 밝혔다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html": {
-   "id": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
-   "title": "클라우드 인프라 업체 Latitude.sh, 보안 사고로 VM 중단 및 자격 증명 교체 권고",
-   "link": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
-   "published": "2026-12-08T21:50:20+09:00",
-   "summary": [
-    "클라우드 인프라 업체 Latitude.sh는 보안 사고를 조사하는 동안 고객의 가상 머신 접근을 중단하고 관리 서비스를 오프라인으로 전환했다. 관리 API는 월요일부터 내려갔으며 대시보드, CLI, Terraform 공급자도 사용할 수 없게 되었다.",
-    "회사는 모든 고객에게 root 비밀번호 변경, SSH 키 점검, 서버에 저장된 비밀 정보 교체, 의심 활동 모니터링을 즉시 수행하라고 요청했다. 사고 원인과 고객 시스템 침해 여부는 아직 공개되지 않았다.",
-    "모회사 Megaport는 ASX에서 주식 거래를 정지했고, 거래 재개 전 주가는 최대 15.6% 하락해 A$11.890까지 떨어졌다. 베어메탈 서비스는 정상 가동 중이며, Fly.io는 임대한 서버에 침해 지표가 있는지 점검하고 있다고 밝혔다."
    ],
    "source": "THN",
    "cat": "security",
@@ -4011,22 +3913,6 @@
    "score": 5,
    "sent": true
   },
-  "https://blog.bosscher.ch/posts/linux_memory_hierarchy/": {
-   "id": "https://blog.bosscher.ch/posts/linux_memory_hierarchy/",
-   "title": "RAM 가격 상승 시대의 Linux 메모리 관리: swap, zram, zswap 활용법",
-   "link": "https://blog.bosscher.ch/posts/linux_memory_hierarchy/",
-   "published": "2026-12-08T22:18:55+09:00",
-   "summary": [
-    "RAM 가격이 높아진 상황에서 메모리를 늘리는 대신 Linux의 메모리 관리 도구를 활용하는 방법을 다룬다. 프로그램이 할당하는 익명 페이지, 파일 페이지, 공유 메모리, 슬랩 등 메모리 페이지 종류별 특성을 먼저 설명한다.",
-    "메모리가 모두 소진되면 커널이 oom_score가 높은 프로세스를 OOM 킬로 종료한다. systemd-oomd나 earlyoom 같은 사용자 공간 OOM 킬러는 시스템이 멈추기 전에 더 일찍 개입한다.",
-    "swap이 없으면 Linux는 파일 페이지와 일부 커널 캐시만 회수할 수 있다. swap을 활성화하면 익명 페이지까지 메모리 밖으로 옮길 수 있어 OOM 킬을 줄이는 데 도움이 된다.",
-    "글은 swap 설정 다음 단계로 zram과 zswap을 소개한다. 장시간 작업 중 OOM으로 작업이 날아가는 상황에서 이런 도구가 실무적 완충 수단이 될 수 있다."
-   ],
-   "source": "HN",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
   "https://www.dailysecu.com/news/articleView.html?idxno=210158": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210158",
    "title": "코웨이 해킹으로 고객 7만 8,000명 개인정보 유출…모바일 주문 시스템 인증 취약점 악용",
@@ -6766,6 +6652,179 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 5,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38807": {
+   "id": "https://news.hada.io/topic?id=38807",
+   "title": "10배 더 빠른 히브리력 날짜 알고리듬",
+   "link": "https://news.hada.io/topic?id=38807",
+   "published": "2026-12-11T22:04:42+09:00",
+   "summary": [
+    "일수 값을 히브리력 연월일로 변환하는 새 알고리듬이 Apple M4 Pro에서 변환당 2.36ns 의 처리량을 기록함. 비교 대상 중 가장 빠른 기존 히브리력 알고리듬보다 약 10배 빠르며, AMD Ryzen에서는 약 7.6배 빠름",
+    "여섯 종류의 연간 월 배치를 두 구간의 산술식 으로 처리하고, 연도 추정 오차를 달력의 공통 패턴으로 흡수해 반복문과 추가 연초 계산을 없앰"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38804": {
+   "id": "https://news.hada.io/topic?id=38804",
+   "title": "코드 리뷰를 없애거나 AI에 맡기기 전에: 사람에게 남는 리뷰는 무엇인가",
+   "link": "https://news.hada.io/topic?id=38804",
+   "published": "2026-12-11T20:48:05+09:00",
+   "summary": [
+    "리뷰가 병목이 되면서 코드 리뷰를 없애거나 AI에 위임 하는 팀이 늘고 있음",
+    "마이크로소프트 연구( Bacchelli & Bird, 2013 )에 따르면 리뷰의 실제 효과는 결함 발견보다 지식 전파, 팀 인지, 대안 제시 쪽이 컸음"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html": {
+   "id": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+   "title": "공격자, Microsoft IIS2Bleed 취약점 탐색 시작…NemesIIS 공격으로 3,200대 이상 서버 피해",
+   "link": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+   "published": "2026-12-11T22:37:18+09:00",
+   "summary": [
+    "Microsoft HTTP.sys 드라이버의 신규 취약점 IIS2Bleed(CVE-2026-145705, CVSS 7.5)를 노린 탐색 활동이 관찰됐다. 보안업체 Previdian은 기만용 허니팟에서 61건의 공격 시도를 확인했고, 출발지는 중국, 독일, 핀란드, 인도, 한국, 스위스, 미국의 7개 IP다. 이 취약점은 범위 밖 읽기(out-of-bounds read) 결함으로, web.config 내용을 유출해 machineKey를 얻게 할 수 있다.",
+    "공격에 필요한 조건은 HTTP/2 또는 HTTP/3 활성화, web.config의 8.3 단축 이름 존재, runAllManagedModulesForAllRequests 미설정, web.config 내 명시적 machineKey 존재 등이다. Symantec은 ASP.NET이 자동 생성한 키는 web.config 밖에 저장되며 ASP.NET Core 사이트는 이 경로에 해당하지 않는다고 설명했다. 다만 특정 IIS 설정에서는 암호 키 노출이 원격 코드 실행으로 이어질 수 있다.",
+    "같은 시기 ASP.NET의 NemesIIS(CVE-2026-142748, CVSS 9.8)와 IIS 취약점(CVE-2026-105519, CVSS 8.1)도 실제 공격에 악용되고 있다. Huntress는 NemesIIS 공격이 12월 9일 시작됐고 12월 10일 기준 3,247대 서버(약 2,945개 조직, 파트너 1,656곳)가 영향을 받았으며 공격 시도는 약 24,000건이라고 밝혔다.",
+    "관리자는 2026년 12월 Patch Tuesday의 Windows 보안 업데이트를 우선 적용하고, 인터넷에 노출된 IIS 서버를 먼저 점검해야 한다. 특히 위 조건에 해당하는 설정이 있는지 확인하고 machineKey 교체 여부도 검토할 필요가 있다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html": {
+   "id": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
+   "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
+   "link": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
+   "published": "2026-12-11T21:40:00+09:00",
+   "summary": [
+    "AI 에이전트 기반 웹 애플리케이션 침투테스트 솔루션 Pentera Apps가 한 소매점 사이트에서 가격 검증 취약점을 찾아낸 과정을 다룬다. 정상 구매 흐름에서 장바구니는 상품 ID와 수량만 서버로 보내고 가격은 서버가 결정했는데, 에이전트가 이 가격 규칙이 실제로 지켜지는지 검증했다. 그 결과 599.99달러짜리 TV를 1센트에 주문할 수 있었고 상점은 주문을 확정했다.",
+    "이 평가는 202분 동안 진행됐으며, 사이트맵에서 계정, 상품, 장바구니, 결제, 주문 영역에 걸쳐 120개 엔드포인트가 발견됐다. 에이전트는 먼저 정상 동작을 기록한 기준선을 만들고, 이후 각 테스트 결과를 다음 테스트 설계에 반영했다. 판단 근거에는 Pentera 자체 검증 결과, 보안 도구 신호, 외부 위협 인텔리전스, 조직이 제공한 문서가 함께 쓰였다.",
+    "이 사례의 핵심은 사용자 역할, 계정 ID, 승인 상태, 할인 값처럼 서버가 소유해야 하는 값을 클라이언트가 바꿔 보낼 수 있는지 확인해야 한다는 점이다. 결제 로직에서 가격을 서버가 재계산하지 않으면 사소해 보이는 결함도 직접적인 금전 손실로 이어진다. 개발팀은 같은 공격을 재현하고 수정 결과를 검증하는 데 이 테스트 기록을 활용할 수 있다."
+   ],
+   "source": "THN",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html": {
+   "id": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+   "title": "GitHub, 내부 저장소 약 4,300개 유출 사고로 엔터프라이즈 고객 정보 노출 확인",
+   "link": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+   "published": "2026-12-11T21:00:03+09:00",
+   "summary": [
+    "GitHub는 5월 발생한 공급망 공격으로 내부 저장소 약 4,300개가 탈취됐다고 최종 확인했다. 초기 발표보다 약 500개 많은 수치다. 유출된 정보는 고객 조직 내부가 아니라 GitHub 자체 내부 저장소에 있던 계정 설정, 지원, 플랫폼 관리, 구성 정보이며 일부에는 이름과 업무 연락처가 포함됐다.",
+    "공격은 5월 11일 악성 @tanstack/* npm 패키지 42개에서 시작됐다. 이어 5월 18일 공격자가 탈취한 토큰으로 Nx Console VS Code 확장의 악성 버전 18.95.0이 배포됐고, 이를 설치한 GitHub 직원의 GitHub CLI OAuth 토큰이 탈취됐다. 이 토큰과 봇 자격 증명으로 공격자는 내부 저장소를 복제하고 11개 저장소에서 워크플로를 실행해 비밀 값을 출력했다.",
+    "내부 저장소 중 하나에는 GitHub Enterprise Server 업데이트 패키지 서명용 개인키가 있었으며, 5월에 키를 교체하고 5월 26일 관리자용 교체 지침을 배포했다. GitHub는 키가 악용된 흔적은 없다고 밝혔다. 자체 호스팅 인스턴스 관리자는 아직 키 교체를 완료하지 않았다면 즉시 지침에 따라 교체해야 한다. 악성 확장은 CVE-2026-48027(CVSS 9.3)로 분류되어 5월 27일부터 CISA KEV 목록에 올라 있다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants": {
+   "id": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+   "title": "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act",
+   "link": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+   "published": "2026-12-11T21:28:05+09:00",
+   "summary": [
+    "Hacker News에 'Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act'라는 제목으로 올라온 링크 글이다. 원문 링크는 impidev.substack.com에 있으며, 제출 시점 기준 333포인트와 댓글 143개를 기록했다.",
+    "본문 자체가 메타데이터만 제공되어 TRACE 법안의 구체적인 조항, 대상 범위, 발의 경과는 확인할 수 없다. 따라서 공개 모델 규제에 미치는 영향에 대해서는 본문에 근거한 판단을 내릴 수 없다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/": {
+   "id": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/",
+   "title": "Whoops We All Relied on Microsoft and Got Burned Again",
+   "link": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/",
+   "published": "2026-12-11T21:16:48+09:00",
+   "summary": [
+    "Article URL: https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/ Comments URL: https://news.ycombinator.com/item?id=50851912 Points: 128 # Comments: 40"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/": {
+   "id": "https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/",
+   "title": "Don McLean, Singer-Songwriter of \"American Pie\" and \"Vincent,\" Dies at 81",
+   "link": "https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/",
+   "published": "2026-12-11T18:42:28+09:00",
+   "summary": [
+    "Article URL: https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/ Comments URL: https://news.ycombinator.com/item?id=50850750 Points: 145 # Comments: 70"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://openface.co/": {
+   "id": "https://openface.co/",
+   "title": "OpenFace – a permanent archive for open-source AI models",
+   "link": "https://openface.co/",
+   "published": "2026-12-11T17:57:01+09:00",
+   "summary": [
+    "OpenFace는 오픈소스 AI 모델과 데이터셋을 보관하는 MIT 라이선스 기반의 P2P 아카이브 프로젝트다. 모델은 BitTorrent v2(BEP-52)와 HTTP WebSeed로 배포되며, Hugging Face 호환 HF_ENDPOINT 미러도 제공한다. 특정 기업이 운영하지 않는 것을 목표로 한다고 소개된다.",
+    "무결성은 16KiB 블록 단위의 SHA-256 Merkle 트리로 검증하며, 업스트림 커밋과 서명된 증인 매니페스트를 대조한다. Docker 기반 시더를 실행하면 STORAGE_BUDGET 설정으로 저장 용량을 지정해 기여할 수 있다. Hacker News에서는 100포인트와 댓글 25개를 받았다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://eaton-works.com/2026/12/10/god-mode-at-the-border/": {
+   "id": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
+   "title": "여러 국가의 여권, 비자, 출입국 시스템을 장악한 API 취약점 연구",
+   "link": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
+   "published": "2026-12-11T17:17:03+09:00",
+   "summary": [
+    "Eaton은 Black Hat Europe 2026(12월 10일, 런던)에서 여러 국가의 국경 통제 및 출입국 시스템을 뚫은 API 취약점을 발표했다. 해당 취약점은 모든 사안이 수정되었으며 현재 활성 위협은 없다고 밝혔다. 연구는 1년 이상 진행되었고 여러 정부에 책임 있는 공개를 거쳤다.",
+    "나이지리아의 피해가 가장 컸다. 국제 여권 백오피스에서 54개국 대사관 기준 83만 건의 여권 신청을 조회하고 승인 또는 거부할 수 있었으며, 국내 여권 백오피스에서는 247만 건의 신청과 수수료, 환불을 통제할 수 있었다. 또 Newworks 백오피스에서 비자 40만 4천 건과 전자비자 30만 4천 건, 국경관리정보시스템에 접근했다.",
+    "에티오피아 전자비자 플랫폼의 관리자 포털에서는 130만 건의 신청과 여권, 여행 정보에 접근했고 비자 수수료와 유효기간을 변경할 수 있었다. 피지 ImmiHub에서는 비자 및 허가 신청 2만 4천 건을 조회할 수 있었고, 스리랑카 RCMS에서는 EU 회원국에서 추방되는 4만 명의 송환 사건을 관리할 수 있었다. 공공 신원 시스템의 API 검증 부재가 얼마나 큰 위험인지 보여주는 사례다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://huggingface.co/blog/training-swarms-part-2": {
+   "id": "https://huggingface.co/blog/training-swarms-part-2",
+   "title": "에이전트 스웜, 독립 시도와 메시지 보드 협업 중 무엇이 더 효율적인가",
+   "link": "https://huggingface.co/blog/training-swarms-part-2",
+   "published": "2026-12-11T09:00:00+09:00",
+   "summary": [
+    "Hugging Face의 에이전트 스웜 시리즈 2편으로, 소형 모델을 로컬에서 저비용으로 협업시키는 실험을 다룬다. 1편에서는 네 에이전트가 각각 숫자 하나씩만 보고 정렬된 목록을 만들었지만, 단일 에이전트 기준선이 없어 통신 효과를 측정할 수 없었다. 이번 편은 통신이 같은 토큰 예산에서 실제로 이득을 주는지 묻는다.",
+    "비교 대상은 세 가지다. 단일 에이전트(Solo)는 4,096 토큰 전체를 사용하고, 독립 투표(maj@4)는 네 복제본이 각각 최대 1,024 토큰을 쓰고 다수결로 답을 고른다. 팀 방식(Team@4)은 같은 예산 중 일부를 메시지 작성에 쓰고 서로 보낸 메시지를 읽은 뒤 같은 투표 규칙으로 답한다.",
+    "예를 들어 네 에이전트의 답이 B, A, A, A이고 정답이 B인 경우, 독립 투표는 다수인 A를 고르지만 통신이 가능하면 B를 고른 에이전트가 근거를 공유해 결과를 바꿀 수 있다. 저자들은 시간 절감이 조율 비용을 넘어서야 팀 방식이 의미가 있다고 강조한다. 이후 편에서 어떤 과제에서 통신이 실제 이득을 주는지 검증할 예정이다."
+   ],
+   "source": "HF",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210193": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210193",
+   "title": "기업 ESG 보고서 작성 플랫폼 해킹… 퀀티파이드이에스지 개인정보 유출",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210193",
+   "published": "2026-12-11T21:22:36+09:00",
+   "summary": [
+    "ESG 경영 지원 플랫폼 퀀티파이드이에스지(QESG)가 해킹을 당해 회원 개인정보가 유출됐다. 회사는 12월 10일 홈페이지에 사과문을 게시하고 ESG 보고서 작성 서비스(ESG Reporting Tool)에서 외부 공격이 있었다고 밝혔다. 유출 항목은 이름, 이메일 주소, 회원번호 3가지이며 비밀번호와 전화번호, 카드번호는 포함되지 않았다고 설명했다.",
+    "공격자는 7일부터 서비스 서버의 보안 취약점을 이용해 서버 설정정보를 탈취했고, 8일 오전 10시부터 낮 12시 사이 관리자 권한을 불법으로 얻어 회원 목록을 조회했다. 회사는 7일 밤 이상 징후를 처음 인지했지만 조사와 차단을 진행하는 중에도 관리자 권한이 탈취되어 초기 대응 과정에 대한 점검이 필요하다. 전체 피해 회원 수와 취약점 내용은 공개되지 않았다.",
+    "서버 접속 키, DB 비밀번호, 외부 연동 키도 탈취된 것으로 확인되어 고객 기업의 ESG 관련 내부자료에 접근했는지 확인이 필요하다. 회사는 취약점을 수정하고 공격자 계정을 차단했으며, 전체 회원 세션을 강제 종료하고 키를 모두 교체했다. KISA와 개인정보보호위원회에 신고했고, 피해 회원에게는 이메일로 개별 통지했다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
    "sent": false
   }
  },
