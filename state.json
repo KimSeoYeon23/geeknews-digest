@@ -1,48 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=38582": {
-   "id": "https://news.hada.io/topic?id=38582",
-   "title": "Exit Signs: 주거용 프록시의 백홀 인프라 심층 분석",
-   "link": "https://news.hada.io/topic?id=38582",
-   "published": "2026-12-08T10:38:48+09:00",
-   "summary": [
-    "배경: 주거용 프록시(RESIP) 서비스는 사용자 기기에 설치된 소프트웨어로 트래픽을 중계하는데, 네트워크 운영자는 이런 출구 장치를 식별하기 어려웠습니다. 이 연구는 제공업체 17곳의 설치형 소프트웨어를 역공학해 기존 플로 데이터만으로 출구 장치를 찾는 방법을 개발했습니다.",
-    "핵심: 출구 장치가 통신하는 백홀 서버를 추적해 8개월간 고유 IP 주소 3,900개를 식별하고, 업체별 탐지 목록을 지속 갱신했습니다. 이를 대규모 국가 연구교육망(NREN)에 적용하자 연결된 기관 고객의 약 80%에서 출구 장치가 발견되었습니다.",
-    "시사점: 주간 및 학기별 트래픽 패턴을 보면 캠퍼스 내 개인 기기에서 실행되는 경우가 많은 것으로 보입니다. 72개 기관에 통지했다는 내용이 있으나 후속 조치의 세부 내용은 본문에 나와 있지 않습니다."
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38581": {
-   "id": "https://news.hada.io/topic?id=38581",
-   "title": "Ask HN: AI \"활용 능력\"은 별 의미가 없을까요?",
-   "link": "https://news.hada.io/topic?id=38581",
-   "published": "2026-12-08T10:35:49+09:00",
-   "summary": [
-    "지난달 직장에서 여러 목적의 AI 작업 방식 을 공유한 뒤, AI 활용 능력은 별 의미가 없거나 아예 존재하지 않을 수도 있다는 생각이 강해짐",
-    "작업 품질은 사용자의 분야 지식 과 모델의 능력 이 거의 전적으로 결정한다는 생각임"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38580": {
-   "id": "https://news.hada.io/topic?id=38580",
-   "title": "Show GN: awesome-happywan-prompts — 45초 원테이크 AI 영상 HappyWan 실전 프롬프트 150+ 오픈소스 아카이브",
-   "link": "https://news.hada.io/topic?id=38580",
-   "published": "2026-12-08T10:33:26+09:00",
-   "summary": [
-    "GitHub 저장소: https://github.com/BeatAPI/awesome-happywan-prompts",
-    "한국어 온라인 HD 갤러리 (네이티브 오디오 바로 재생): https://beatapi.io/ko/happywan-prompts"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=38583": {
    "id": "https://news.hada.io/topic?id=38583",
    "title": "21년 된 Linux 커널 결함, 조작된 IPv6 패킷으로 방화벽 우회 가능",
@@ -94,19 +51,6 @@
     "청중은 코드로 들어옵니다(앱 설치 없음). 질문과 투표를 올리고, 진행자는 질문을 승인·숨김·고정합니다"
    ],
    "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/": {
-   "id": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
-   "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
-   "link": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
-   "published": "2026-12-08T10:43:08+09:00",
-   "summary": [
-    "Article URL: https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/ Comments URL: https://news.ycombinator.com/item?id=50803268 Points: 113 # Comments: 52"
-   ],
-   "source": "HN",
    "cat": null,
    "score": 0,
    "sent": false
@@ -182,22 +126,6 @@
    "source": "요즘IT",
    "cat": "ai",
    "score": 2,
-   "sent": true
-  },
-  "https://mrbruh.com/zoom/": {
-   "id": "https://mrbruh.com/zoom/",
-   "title": "Zoom 커스텀 비디오 코덱에서 제로데이 RCE 찾기",
-   "link": "https://mrbruh.com/zoom/",
-   "published": "2026-12-08T10:32:55+09:00",
-   "summary": [
-    "배경: 한 연구자가 AI로 Zoom 제로데이 원격코드실행(RCE) 취약점을 24시간 안에 찾은 사례를 보고, 사람이 같은 작업을 하면 얼마나 걸리는지 직접 측정해 보기로 했다. 작업은 4일간 총 60~70시간이 걸렸다고 한다.",
-    "과정: Linux용 Zoom 바이너리는 300MB가 넘어 IDA Pro 로딩에만 3시간 이상 걸렸고 함수가 약 50만 개로 집계됐다. 이에 Windows, macOS, Android 버전이 모듈형 구조라는 점을 활용해 148개 파일에서 약 7만 개의 함수 export 이름과 위치를 이용해 기능을 추적했다.",
-    "핵심: zlt.dll이 Zoom이 자체 구현한 C++ 기반 H.264 계열 비디오 디코더/인코더로 확인됐다. Decode 함수가 소프트웨어 디코딩과 FrameInit 경로로 이어지며, SPS 프레임의 너비·높이 등 메타데이터를 처리하는 구조가 분석됐다.",
-    "시사점: 본문에 따르면 발견된 취약점은 아직 패치되지 않은 상태다. 자체 구현 코덱은 메모리 안전성 문제가 흔해 공격 표면으로 주목받는다. 다만 본문이 중간에서 끝나 취약점의 세부 기술 내용과 영향 범위는 확인되지 않았다."
-   ],
-   "source": "HN",
-   "cat": "security",
-   "score": 5,
    "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210069": {
@@ -6484,6 +6412,53 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 5,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210166": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210166",
+   "title": "NHN 자회사 와플랫도 해킹, AI 노인 돌봄 서비스 개인정보 유출",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210166",
+   "published": "2026-12-11T10:44:13+09:00",
+   "summary": [
+    "NHN클라우드, NHN페이코, 일본 계열사 NHN테코러스에 이어 시니어케어 자회사 엔에이치엔와플랫도 해킹을 당해 개인정보가 유출됐다. 와플랫은 지자체와 복지기관에 AI 기반 노인 돌봄 서비스를 공급하는 기업이다.",
+    "11월 24일 오후 8시 57분경부터 다음 날 오전 3시 8분경까지 약 6시간 동안 관리자 시스템 일부 API의 접근통제 취약점이 악용됐다. 회사는 25일 오전 1시 27분 보안관제센터의 연락으로 사고를 인지했으며, 이름, 휴대전화번호, 주소, 생년월일, 성별, 해시 처리된 비밀번호 등 10개 항목이 유출 가능한 것으로 안내됐다.",
+    "와플랫은 공격 IP와 문제 API를 차단하고 관련 서비스를 일시 중단했으며, KISA와 개인정보보호위원회에 신고하고 피해자에게 개별 통지했다. 전체 피해 인원은 공개되지 않았다.",
+    "경기도에서만 약 50개 복지시설을 통해 누적 2,000여 명의 노인이 이용했다고 알려져 고령층 피해 범위와 건강·돌봄 기록 접근 여부 확인이 필요하다. 계열사 전반의 관리자 API 접근통제 실태 점검이 요구된다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210165": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210165",
+   "title": "공영장례 지원단체 나눔과나눔 해킹…유족 주민번호·가족관계증명서 유출 가능성",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210165",
+   "published": "2026-12-11T10:34:03+09:00",
+   "summary": [
+    "무연고 사망자와 저소득층의 공영장례를 지원하는 사단법인 나눔과나눔이 해킹 공격을 받아 민감한 개인정보가 유출됐을 가능성이 제기됐다. 단체는 11월 29일 홈페이지에 이를 공지하고 12월 2일 내용을 수정했다.",
+    "공격은 11월 26일 발생했으며, 공격자는 데이터 백업용 시놀로지 NAS의 관리자 권한을 확보해 원격접속 프로그램을 설치했다. 단체는 2단계 인증을 적용했지만 인증 절차를 우회하는 취약점이 악용된 것으로 추정했다.",
+    "유출 가능 정보에는 유족의 주민등록번호와 가족관계증명서, 장례 상담 녹음파일, 후원회원의 계좌번호와 후원 내역, 전현직 직원의 급여 자료 등이 포함된다. 실제 파일 반출 흔적은 확인되지 않았으나 저장장치 전체 접근이 가능했던 만큼 유출 가능성을 배제할 수 없다.",
+    "단체는 11월 27일 개인정보보호위원회와 KISA에 사고를 신고했으며, 정확한 피해 인원과 악용된 취약점은 아직 확인되지 않았다. 백업 저장장치도 주요 공격 대상이 될 수 있어 비영리단체의 정보보호 실태 점검이 필요하다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://d2.naver.com/helloworld/3643442": {
+   "id": "https://d2.naver.com/helloworld/3643442",
+   "title": "에이전트, 개념부터 같이 정리해봐요 — 워크플로와 하네스, 도구",
+   "link": "https://d2.naver.com/helloworld/3643442",
+   "published": "2026-12-10T17:35:56+09:00",
+   "summary": [
+    "2025년부터 에이전트, 2026년부터 하네스라는 용어가 널리 쓰이지만 사람마다 개념이 달라 논의가 자주 어긋난다. 이 글은 워크플로와 에이전트를 구분하고, 하네스와 도구(MCP, A2A)를 공통 기준으로 정리하려는 목적을 밝힌다.",
+    "판단 기준은 다음 실행 순서를 누가 정하느냐다. 코드가 정하면 워크플로이고 모델이 관측에 따라 정하면 에이전트다. 워크플로는 결과가 일관되고 감사하기 쉽지만 잘못된 카테고리 선택을 스스로 바꾸지 못하고, 에이전트는 구매 내역 조회, 정책 검색, 되묻기 도구로 궤도를 수정하지만 비용과 디버깅을 미리 예측하기 어렵다.",
+    "에이전트의 실체는 종료 조건까지 도는 while 루프다. 모델이 도구 호출을 결정하면 하네스가 이를 실행해 결과를 컨텍스트에 추가하고, 도구 호출 없는 응답이 나오면 종료한다. 턴 상한과 오류 종료는 모델이 아닌 하네스가 정한 상한이며, 2022년 ReAct의 텍스트 규약은 현재 native tool calling으로 바뀌었다."
+   ],
+   "source": "네이버D2",
+   "cat": "ai",
+   "score": 4,
    "sent": false
   }
  },
