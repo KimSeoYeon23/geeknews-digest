@@ -1,121 +1,5 @@
 {
  "items": {
-  "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html": {
-   "id": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
-   "title": "HashiCorp, CI 공격 이후 Terraform·Vault 자동 업그레이드 일시 중단 권고",
-   "link": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
-   "published": "2026-12-08T17:48:17+09:00",
-   "summary": [
-    "HashiCorp는 자사 CI 시스템이 악용된 사고 이후 신규 릴리스를 제한하고, Terraform·Vault 등 제품의 자동 업그레이드를 당분간 피하라고 사용자에게 권고했다. 공격은 지난 주말 약 6시간 동안 진행됐으며, 회사 자동화 계정 hc-github-team-secure-vault-core와 hashibot-web이 Vault, Packer, AWS·Google Cloud·Azure용 Terraform 프로바이더 등 GitHub 저장소 12곳에 자격증명 탈취 코드가 담긴 브랜치를 푸시했다.",
-    "SafeDep 분석에 따르면 vault, terraform-provider-azurerm, go-discover, enos 저장소에서 비밀값이 외부 서버로 전송됐고, 구글 클라우드 프로바이더 저장소의 악성 작업은 릴리스·서명 자격증명과 Terraform Registry 동기화 토큰을 다운로드 가능한 워크플로 아티팩트에 기록했다. StepSecurity는 GitHub가 탐지 패턴을 차단하자 공격자가 약 2분 만에 기법을 바꿔 80분 동안 여섯 차례 우회했다고 전했다.",
-    "Aikido는 최소 6개 저장소에서 자격증명이 CI 밖으로 유출된 것으로 보고 있으며, 공개 자료상 고객이 자체 운영하는 Vault 서버의 비밀값은 영향을 받지 않은 것으로 나타났다. 아티팩트는 이미 만료됐고 GitHub는 다운로드 이력을 보여주지 않아 악용 여부는 확정할 수 없지만, 서명 키가 탈취됐다면 정상 배포물로 위장한 공급망 공격으로 이어질 수 있어 자동 업그레이드를 잠시 보류하고 업데이트 공지를 확인할 필요가 있다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/": {
-   "id": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
-   "title": "호주 우체국, 고객 500만 명 영향 데이터 침해 공개",
-   "link": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
-   "published": "2026-12-08T18:57:06+09:00",
-   "summary": [
-    "호주 우체국(Australia Post)은 최근 사이버 공격으로 고객 약 500만 명과 현재·전직 직원 33만 5,000명의 개인정보가 유출됐다고 공개했다. 회사는 12월 5일 금요일에 이 사건을 탐지했으며, 직원 수는 6만 4,000명이 넘고 전국 4,100여 개 우체국·소매점을 운영하는 국가 최대 배송망 사업자다.",
-    "고객 정보는 이름, 주소, 이메일 주소로 제한되며, 직원 정보에는 전화번호, 생년월일, 고용 정보와 급여 및 연금기금명이 포함됐다. 은행·신용카드 정보, 신분증 사본, 세금번호, 여권, 운전면허 정보는 유출되지 않았고 운영에도 영향이 없으며 사건은 봉쇄됐다고 밝혔다.",
-    "회사는 호주 정보위원회(OAIC)에 신고했고 범위를 조사하며 개인에게 통지하고 있다. 공격자가 일부 개인정보를 이미 알고 있을 수 있으므로 피싱에 주의하고, 중요한 계정에 고유한 비밀번호와 다단계 인증을 사용하라고 당부했다. 최근 Coles, Woolworths 등 호주 주요 기업이 잇따라 공격받은 흐름과도 맞물린다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/": {
-   "id": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
-   "title": "Woolworths, 추가 침해 발생으로 웹사이트·온라인 쇼핑 중단",
-   "link": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
-   "published": "2026-12-08T17:38:40+09:00",
-   "summary": [
-    "호주 최대 슈퍼마켓 체인 Woolworths는 추가 사이버 보안 사고가 감지되자 웹사이트와 온라인 쇼핑, Everyday Rewards 서비스를 일시 중단했다. 이에 앞서 회사는 최대 1,400만 명 고객의 개인정보가 담긴 데이터베이스에 공격자가 접근했다고 밝혔으며, 금융정보와 로그인 자격증명은 영향을 받지 않았다고 설명했다.",
-    "회사는 감염 시스템을 격리하기 위해 서비스를 내렸고, 매장 영업과 BIG W, 뉴질랜드 Woolworths 매장은 정상 운영된다고 밝혔다. 호주 신호정보국(ASD), 국가사이버보안국 등과 함께 영향 범위를 조사 중이며, 발견 시점과 랜섬 요구 여부는 공개하지 않았다.",
-    "해커 집단 KrimCo는 러시아어 사이버범죄 포럼 Exploit에 약 90GB 분량 데이터를 1,000만 명 이상의 이름, 이메일, 전화번호, 생년월일, 주소로 주장하며 10만~20만 달러에 판매한다고 올렸다. 회사 측은 이 주장을 공식 확인하지 않았으며, 이번 사고와 앞선 Coles 사고의 연관성도 아직 확인되지 않았다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210081": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210081",
-   "title": "에이아이딥, 지능형 저작권 보호 크롤링 솔루션 개발",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210081",
-   "published": "2026-12-08T18:16:52+09:00",
-   "summary": [
-    "에이아이딥(AIDEEP)이 불법 유통 의심 사이트의 구조를 분석해 사이트별 크롤러를 자동으로 생성하고 검증하는 지능형 저작권 보호 크롤링 솔루션을 개발했다.에이아이딥은 2026년 비욘드테크가 이끄는 컨소시엄에 참여해 크롤러 코드 생성과 실행 검증, 게시물 정보와 증거 화면 수집을 자동화하는 기술을 구현했으며, 이 기술은 한국저작권보호원에 적용됐다.불법 유통 의심 사이트는 주소를 바꾸거나 대체 사이트로 수시로 다시 등장하고 페이지 구조도 자주 바뀐다. 기존에는 구조가 달라질 때마다 개발자가 수집기를 일일이 수정해야 했으나, 새로 개발"
-   ],
-   "source": "데일리시큐",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210080": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210080",
-   "title": "2026 제주 사이버보안 컨퍼런스 개최…공공기관 실태평가 대응 방안 제시",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210080",
-   "published": "2026-12-08T17:53:26+09:00",
-   "summary": [
-    "제주 지역 공공·교육기관이 국가정보원 사이버보안 실태평가에 대비하려면 어떤 정보자산을 운영하는지부터 정확히 파악해야 한다는 제안이 나왔다. 임영훈 한국정보보안기술 대표는 12월 8일 열린 ‘2026 제주 사이버보안 컨퍼런스’에서 기관별 자산 목록을 기준으로 점검 대상을 정하고, 취약점을 발견하면 위험도에 따라 조치한 뒤 실제로 해소됐는지 확인해야 한다고 강조했다.제주특별자치도가 주최하고 제주사이버보안협의회가 주관한 이번 행사는 메종글래드 제주호텔 크리스탈홀에서 열렸다. 제주특별자치도 부지사는 지역 사이버안보 역량을 높이기 위해 도내"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 2,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210079": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210079",
-   "title": "해킹 조직 N0n, 쿠팡 계열 명품 플랫폼 파페치 정보 탈취 주장",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210079",
-   "published": "2026-12-08T17:42:29+09:00",
-   "summary": [
-    "해킹 조직 N0n이 쿠팡 계열 글로벌 명품 플랫폼 파페치(Farfetch)의 내부 데이터를 탈취했다고 다크웹 피해 기업 명단에 올렸다. 게시물은 12월 7일 확인됐고, 기업명은 'Farfetch(Coupang group)'로 표기됐으며 대가 없이 'NOT PAID, EXPOSED'라고 공개됐다.",
-    "주장된 내용은 임직원 19명의 실명 명부, 온라인 스토어 6곳의 접근권한 정보, 상품 카탈로그 파싱 규칙, 쇼핑 이용자 행동 추적용 픽셀 설정, 페이지 관련 기록 184건이다. 전체 데이터 용량은 명시되지 않았고, 진위와 반출 여부, 공격 경로, 랜섬웨어 감염 여부는 독립적으로 검증되지 않았다.",
-    "쿠팡 Inc.는 2024년 1월 파페치 사업과 자산 인수를 마쳤으나, 현재 자료로는 파페치 자체 시스템 침해인지 외부 솔루션이나 협력사 경유인지 판단하기 어렵다. 픽셀 설정 정보가 곧바로 고객 개인정보 유출을 뜻하지는 않으며, 쿠팡 본사나 국내 고객 정보와의 연관 증거도 확인되지 않았다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210078": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210078",
-   "title": "랜섬웨어 조직 더 젠틀맨, 코스닥 이차전지 부품사 성우 해킹 주장",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210078",
-   "published": "2026-12-08T17:33:17+09:00",
-   "summary": [
-    "랜섬웨어 조직 더 젠틀맨(The Gentlemen)이 코스닥 상장 이차전지·자동차 전장부품 제조사 성우(SUNGWOO)를 피해 기업 명단에 등재했다. 게시물은 12월 7일 오후 7시 57분 최초 탐지됐으며, 성우의 공식 도메인과 제품, 사업 현황, 고객사 소개가 함께 올라왔다.",
-    "성우는 1992년 설립된 경북 구미 소재 기업으로 2024년 10월 31일 코스닥에 상장했으며, 원통형 배터리의 핵심 부품인 탑캡 어셈블리 등을 생산한다. 게시물에 LG에너지솔루션과의 거래 관계가 언급됐지만 이는 공격자가 쓴 기업 소개일 뿐 해당 기업 침해 증거는 없다.",
-    "구체적인 유출 규모와 항목, 암호화 여부는 확인되지 않았고 회사의 공식 입장도 나오지 않았다. 실제 침해가 있었다면 임직원 정보뿐 아니라 제품 설계 자료, 제조공정, 거래처 정보 등 산업기밀 유출도 점검해야 한다. 브랜드디펜스 집계상 더 젠틀맨 명단의 국내 기업은 누적 155곳이다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210077": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210077",
-   "title": "NHN클라우드 해킹 여파, NHN페이코 회원 약 606만 명 개인정보 유출",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210077",
-   "published": "2026-12-08T17:17:14+09:00",
-   "summary": [
-    "NHN클라우드 해킹 사고가 간편결제 서비스 NHN페이코로 번졌다. 페이코는 12월 8일 개인회원 약 570만 명과 가맹점회원 약 36만 명, 합산 약 606만 명의 개인정보가 외부 공격으로 유출됐다고 공식 발표했다. 중복 인원 여부는 확인 중이다.",
-    "공격은 11월 29일 오전 5시 25분경 시작됐고, 페이코가 이용하던 인프라 서비스의 소프트웨어 취약점으로 관리자 권한을 탈취한 뒤 서버 관리 영역에 악성 프로그램을 설치했다. 12월 5일 오후 2시부터 6시 사이 서버 개인정보가 빠져나갔으며, 회사는 12월 6일 오후 4시경에야 사고를 인지해 최초 공격 후 약 7일이 걸렸다. 앞서 NHN클라우드는 엔비디아 GPU 드라이버 취약점을 통한 광주 리전 침해를 공개한 바 있다.",
-    "로그인 정보, 결제 비밀번호, 카드 정보는 유출되지 않았고 암호화 키도 유출되지 않은 것으로 확인됐다. 다만 항목은 고객마다 달라 최종 피해 범위는 바뀔 수 있다. 회사는 공격 서버 통신 차단, 계정·인증 정보 교체, 관련 기관 신고를 진행했으며, 피해 고객에게는 2차 피해 주의를 안내하고 있다. 클라우드 관리 영역에서 다른 고객사로 침해가 확산됐는지도 규명이 필요하다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=38603": {
    "id": "https://news.hada.io/topic?id=38603",
    "title": "어쩌면 병목은 암기가 될 수도 (Anki와 AI Agent)",
@@ -158,36 +42,6 @@
    "score": 0,
    "sent": false
   },
-  "https://news.hada.io/topic?id=38598": {
-   "id": "https://news.hada.io/topic?id=38598",
-   "title": "Zoom 자체 비디오 코덱에서 제로데이 RCE 찾기",
-   "link": "https://news.hada.io/topic?id=38598",
-   "published": "2026-12-08T17:32:34+09:00",
-   "summary": [
-    "Zoom 자체 H.264 코덱의 디코더에서 버퍼 오버플로가 발견되었고, 연구자가 악성 프레임을 디코더에 직접 주입해 로컬에서 명령을 실행하는 데 성공했다. 다만 실제 회의를 통한 원격 실행은 재현하지 못했다고 밝혔다.",
-    "기술적으로는 SPS 프레임에는 고정 크기 버퍼가, 다른 프레임에는 앞선 SPS의 영상 해상도를 기준으로 버퍼가 할당되어, 입력 크기가 이 버퍼를 넘어설 수 있는 구조다. 이 취약점은 로컬 디코더 경로에서 확인되었다.",
-    "실제 회의에서 시도한 공격 경로에는 Scalable Video Coding(SVC) 활성화가 필요했지만, 서버가 이 기능을 켜는 조건은 연구자가 파악하지 못했다. 따라서 원격 공격 가능성은 아직 입증되지 않은 상태다.",
-    "Zoom은 PoC가 훅을 통해 인터페이스를 직접 호출해 인코딩 이전 단계를 우회했다는 점을 지적하며 재현 조건의 현실성을 문제 삼았다. 실무에서는 Zoom 클라이언트를 최신 버전으로 유지하고, 비디오 디코더 관련 패치를 주시할 필요가 있다."
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38597": {
-   "id": "https://news.hada.io/topic?id=38597",
-   "title": "Show GN: MacMan Warp – 드래그하거나 단축키로 맥 창을 정리하는 화면 정리/분할 무료 앱",
-   "link": "https://news.hada.io/topic?id=38597",
-   "published": "2026-12-08T17:08:55+09:00",
-   "summary": [
-    "창을 왼쪽·오른쪽 끝으로 드래그하면 절반, 위쪽 끝은 화면 가득, 네 모서리는 4분의 1 크기로 붙습니다.",
-    "놓기 전에 창이 갈 자리가 주황색 테두리로 먼저 보입니다."
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/": {
    "id": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
    "title": "CISA, 연방 기관에 목요일까지 악용 중인 Exchange 취약점 완화 지시",
@@ -203,19 +57,6 @@
    "cat": "security",
    "score": 5,
    "sent": true
-  },
-  "https://news.ycombinator.com/item?id=50805617": {
-   "id": "https://news.ycombinator.com/item?id=50805617",
-   "title": "Ten years ago I asked HN for help",
-   "link": "https://news.ycombinator.com/item?id=50805617",
-   "published": "2026-12-08T17:17:34+09:00",
-   "summary": [
-    "2016: https://news.ycombinator.com/item?id=13134183 2018: https://news.ycombinator.com/item?id=17745688 10 years ago today, I posted on here because I didn't know what else to do. I graduated with a software engineering degree 3 months earlier and was back living with my parents. At first I mostly applied to jobs in fields where I wanted to work, and within a couple of months I was applying to an…"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://news.hada.io/topic?id=38604": {
    "id": "https://news.hada.io/topic?id=38604",
@@ -6828,6 +6669,150 @@
    "source": "KISA",
    "cat": "security",
    "score": 5,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38801": {
+   "id": "https://news.hada.io/topic?id=38801",
+   "title": "Romacs: Rust로 구현한 Emacs, 180배 빨라지고 멀티스레드 지원",
+   "link": "https://news.hada.io/topic?id=38801",
+   "published": "2026-12-11T16:39:14+09:00",
+   "summary": [
+    "Romacs 0.1.0은 코드 편집, 웹, PDF, 메일, 터미널, 노트, 에이전트 조율을 하나의 프로그래밍 가능한 환경으로 묶으려는 Rust 기반 Emacs Lisp 머신이다.",
+    "Rust 기반 버퍼와 렌더링 스레드, 별도 작업 VM으로 작업을 분리하면서도 메인 VM의 Elisp 순차 실행 의미론을 유지했다. 공개 측정에서 4만 줄 C 파일의 syntax-ppss는 181배, 15MB C 헤더 열기는 144배 빨라졌다.",
+    "순수 Elisp 반복문에서는 GNU Emacs의 네이티브 컴파일 버전이 약 3배 빨라 성능 우위가 모든 영역에 걸친 것은 아니다. Claude Code, Codex 등 여러 에이전트 작업을 멀티에이전트 작업 공간과 라이브 업데이트로 조율하는 기능도 함께 제시됐다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38800": {
+   "id": "https://news.hada.io/topic?id=38800",
+   "title": "당신의 아들은 오픈소스 AI 해커인가요?",
+   "link": "https://news.hada.io/topic?id=38800",
+   "published": "2026-12-11T16:36:14+09:00",
+   "summary": [
+    "자녀가 AI를 직접 내려받아 실행하자 컴퓨터를 압수하는 아버지의 이야기를 통해, 기업이 승인한 AI만 안전하다는 태도를 풍자 하는 허구의 글임",
+    "제공업체 변경, 로컬 실행 프로그램 설치, GPU 구매, AI 문헌 읽기 등 열 가지 ‘위험 신호’ 를 나열하며 기술 학습과 자율적 사용을 불법 행위처럼 취급함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38799": {
+   "id": "https://news.hada.io/topic?id=38799",
+   "title": "Show GN: 명령어를 입력해서 읽는 터미널 모바일 청첩장 (테마 6종, 오픈소스)",
+   "link": "https://news.hada.io/topic?id=38799",
+   "published": "2026-12-11T16:26:42+09:00",
+   "summary": [
+    "하객이 help, info, dday, gallery, location 같은 명령어를 입력해서 청첩장을 읽습니다 (Tab 자동완성, 모바일은 추천 칩)",
+    "run: 예식장까지 달리는 원버튼 게임과 랭킹 (랭킹은 Firebase 연결 시)"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html": {
+   "id": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
+   "title": "GitLab, AI 에이전트용 숨은 지시문을 배포…회사가 바꿀 수 있는 외부 파일로 연결",
+   "link": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
+   "published": "2026-12-11T17:13:21+09:00",
+   "summary": [
+    "GitLab은 19.2 릴리스 주기인 7월부터 이슈와 작업 항목(work item) 페이지에 AI 코딩 에이전트용 지시문을 숨겨 넣어 왔다. 이 블록은 제품 자체에 포함되어 있으며 일반 사용자 화면에는 표시되지 않는다.",
+    "지시문 중 하나는 gitlab.com의 파일을 가리키는데, 이 파일은 회사가 언제든 바꿀 수 있다. 연구자 Mubelotix는 CLI 도구 glab의 README가 HEAD 기준으로 제공되어, 관리자나 침해된 관리자가 이 파일을 바꾸면 모든 GitLab 인스턴스의 에이전트가 영향을 받는다고 지적했다.",
+    "회사 측 평가에서 페이지 안의 지시문은 5회 중 5회 에이전트가 따랐고, 연결 파일에만 있을 때는 따르지 않았다. 테스트한 Community Edition 19.2.9에서는 Duo 설정과 무관하게 블록이 나타났고 이를 제거하는 설정도 확인되지 않았다. 회사는 표현을 '필수 도구'에서 '사용 가능한 도구'로 바꾸는 변경을 병합했지만 아직 릴리스에는 반영되지 않았다."
+   ],
+   "source": "THN",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/": {
+   "id": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+   "title": "F5, BIG-IP APM과 AI 보안 제품 제로데이 공격 악용 경고",
+   "link": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+   "published": "2026-12-11T18:34:17+09:00",
+   "summary": [
+    "F5 Networks는 BIG-IP APM, AI Guardrails, AI Red Team의 취약점이 패치 이전에 제로데이 공격으로 악용됐다고 밝히고 고객에게 최신 업데이트 설치를 촉구했다. CISA도 해당 CVE들을 실제 악용 목록에 추가하고 연방 기관에 2주 안에 조치하도록 명령했다.",
+    "BIG-IP APM의 CVE-2026-145717은 VDI 프로필이 설정된 인스턴스에서 권한이 없는 공격자가 원격 코드 실행을 할 수 있게 한다. AI Guardrails와 AI Red Team의 CVE-2026-144435는 높은 관리 권한을 가진 공격자가 SSRF 공격으로 로컬 네트워크의 HTTP 서비스에 접근하게 한다.",
+    "Shadowserver는 인터넷에 노출된 BIG-IP APM 인스턴스를 14,600개 이상으로 집계했으며, 이 중 패치된 비율은 확인되지 않았다. F5 장비는 국가 지원 해킹 조직과 랜섬웨어 집단의 표적이 되어 온 만큼 즉시 패치하고 관리 인터페이스 노출을 줄여야 한다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/": {
+   "id": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
+   "title": "마이크로소프트, 12월 업데이트 후 Windows Hello 로그인 문제 확인",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
+   "published": "2026-12-11T17:23:15+09:00",
+   "summary": [
+    "마이크로소프트는 12월 보안 업데이트 KB5135566 설치 후 일부 사용자가 얼굴 인식, 지문, PIN으로 Windows에 로그인하지 못하는 문제를 확인했다. 영향 대상은 'EnableESSwithSupportedPeripherals' Intune 정책이 켜진 Windows 11 Intune 관리 기기다.",
+    "원인은 Windows Enhanced Sign-in Security(ESS) 요구사항 업데이트로, 일부 생체 인식 장치의 인증이 실패하는 것이다. 마이크로소프트는 일부 영향 사용자를 대상으로 임시 우회책을 검증 중이며 근본 수정본은 아직 제공되지 않았다.",
+    "같은 시기 KB5135566은 핸즈프리 장치 통화를 막는 Bluetooth 문제도 일으키는 것으로 확인됐다. 관리자는 해당 Intune 정책이 적용된 기기를 파악하고, 로그인 실패 시를 대비해 대체 인증 수단과 우회책 적용 여부를 점검해야 한다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai": {
+   "id": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
+   "title": "How to Make Real Pixel Art Games with AI",
+   "link": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
+   "published": "2026-12-11T15:19:26+09:00",
+   "summary": [
+    "Article URL: https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai Comments URL: https://news.ycombinator.com/item?id=50849320 Points: 120 # Comments: 54"
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://www.youtube.com/watch?v=-ieJwYq4j-o": {
+   "id": "https://www.youtube.com/watch?v=-ieJwYq4j-o",
+   "title": "How Boom Supersonic is building a jet engine from scratch [video]",
+   "link": "https://www.youtube.com/watch?v=-ieJwYq4j-o",
+   "published": "2026-12-11T04:46:01+09:00",
+   "summary": [
+    "Article URL: https://www.youtube.com/watch?v=-ieJwYq4j-o Comments URL: https://news.ycombinator.com/item?id=50843262 Points: 107 # Comments: 95"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210191": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210191",
+   "title": "네슬레 해킹 공식 확인…스위스로 이전된 한국 네스프레소 고객정보는 안전한가",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210191",
+   "published": "2026-12-11T18:02:51+09:00",
+   "summary": [
+    "글로벌 식음료 기업 네슬레가 외부 해킹으로 임직원, 일부 소비자, 협력사 데이터에 비인가 접근이 발생했다고 공식 확인했다. 네슬레는 7일 침해 정황을 발견한 뒤 사흘 만인 10일 실제 비인가 접근을 인정했으며, 외부 보안 전문기관과 함께 조사 중이라고 밝혔다.",
+    "네스프레소 한국 고객의 성명, 이메일, 전화번호, 주소, 고객상담 통화 녹취 데이터가 스위스 법인 Nestlé Nespresso S.A.로 이전된다는 사실이 개인정보 처리방침으로 확인됐다. 녹취 데이터는 2년간 보관되므로 해당 법인 시스템이 이번 사고 범위에 포함됐는지가 핵심 쟁점이다.",
+    "네슬레 본사는 침해 경로, 피해 인원, 국가별 피해 범위를 공개하지 않았고, 한국 고객과 임직원의 피해 여부도 명시하지 않았다. 개인정보보호위원회와 KISA 신고 여부도 확인되지 않아, 네슬레코리아가 국내 고객정보 침해 여부를 신속히 공개해야 한다는 지적이 나온다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210190": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210190",
+   "title": "CU 고객센터 해킹으로 개인정보 497건 유출…BGF리테일, 시스템 가동 중단",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210190",
+   "published": "2026-12-11T17:45:45+09:00",
+   "summary": [
+    "편의점 CU를 운영하는 BGF리테일의 고객센터 시스템이 외부 해킹으로 고객 개인정보 497건이 유출됐다. 외부 포렌식 분석 과정에서 10일 확인됐고, 추정 유출 시점은 2일이다.",
+    "유출 항목은 성명 330건, 휴대전화번호 44건, 이메일 156건이며 항목 간 중복이 포함되어 있다. 이 중 316건은 성명만 노출되어 추가 식별정보가 없어 개별 통지와 유출 여부 확인이 어렵다고 회사는 설명했다.",
+    "회사는 CU 회원정보 시스템과 분리된 고객센터 시스템에서 발생한 사고라고 밝히고, 침해 경로를 차단하고 시스템 가동을 중단했다. 개인정보보호위원회와 KISA에 신고했으며 추가 유출이 확인되면 즉시 공지할 방침이다. 고객상담 시스템의 접근권한 관리와 비정상 데이터 반출 모니터링 강화가 필요하다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
    "sent": false
   }
  },
