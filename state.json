@@ -1,125 +1,5 @@
 {
  "items": {
-  "https://yozm.wishket.com/magazine/detail/4078": {
-   "id": "https://yozm.wishket.com/magazine/detail/4078",
-   "title": "HeyGen·클로바더빙, 무료로 사흘 만에 만든 AI 연사 영상",
-   "link": "https://yozm.wishket.com/magazine/detail/4078",
-   "published": "2026-12-09T05:01:11.855478+09:00",
-   "summary": [
-    "회사 내 AI 활용 발표를 위해 3분짜리 AI 연사 영상을 무료 플랜만으로 사흘간 약 11시간 들여 제작했다. 돈은 들지 않았고, 회사에서 쓰던 Claude는 제외했다.",
-    "목소리는 Claude가 추천한 ElevenLabs 대신 한국어 억양이 자연스러운 클로바더빙을 골랐다. 클로바더빙 무료 플랜은 월 15,000자를 제공하며 비영리 용도로만 쓸 수 있고 출처 표기가 필요하다. 얼굴은 회사 노트북에서도 돌아가는 HeyGen으로 정했다.",
-    "아바타 서비스 10개를 같은 조건으로 시험했고, 끝까지 남은 3곳과 오픈소스 립싱크 모델 2개를 비교했다. 여러 서비스에서 ㅂ, ㅁ, ㅍ처럼 입술을 닫아야 하는 소리에서 입 모양이 맞지 않았다.",
-    "음성과 입 모양의 차이는 0.47초에서 0.1초 안으로 줄였고, 남은 차이는 소리가 살짝 늦게 나오도록 조정했다. 얼굴은 도입과 마무리에만 노출해 무료 한도 안에서 완성했으며, 목소리는 전체 시간 동안 유지했다."
-   ],
-   "source": "요즘IT",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38625": {
-   "id": "https://news.hada.io/topic?id=38625",
-   "title": "Vega - 영상으로 3D 공간을 재구성하고 카메라 위치를 찾는 물리 AI 기반 모델",
-   "link": "https://news.hada.io/topic?id=38625",
-   "published": "2026-12-09T06:29:18+09:00",
-   "summary": [
-    "Niantic Spatial이 Vega 를 공개함. 실제 현장을 실측 규모의 3D 공간으로 재구성하고, 같은 공간에서 기계의 위치와 방향을 정밀하게 추정하는 물리 AI 기반 모델임",
-    "일반 영상에서 공간을 재구성하는 속도는 기존 방식보다 평균 15배 빠름 . 공간이 크고 세밀할수록 속도 향상 폭이 커져 360도 영상 1분 분량을 약 1분에 처리하며, 도시 규모에서는 500배 이상 속도가 향상됨"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 5,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38624": {
-   "id": "https://news.hada.io/topic?id=38624",
-   "title": "OpenRouter가 3,130조 토큰으로 본 2026년 AI 사용 현황",
-   "link": "https://news.hada.io/topic?id=38624",
-   "published": "2026-12-09T06:26:02+09:00",
-   "summary": [
-    "OpenRouter의 지난 1년간 처리량은 3,130조 토큰으로 전년 대비 약 25배 늘었고 지출은 약 9배 증가함. 요청 수 증가와 요청당 문맥 길이 확대가 함께 성장을 이끎",
-    "11월에 에이전트형 API 키 는 요청의 21%였지만 토큰의 79%, 지출의 54% 를 차지함. 10월 기준 요청당 토큰은 인간형 키의 약 24배로, 이전 지시와 도구 결과를 반복해서 입력하는 사용 패턴이 두드러짐"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38623": {
-   "id": "https://news.hada.io/topic?id=38623",
-   "title": "Copilot Fusion - 매 턴 모델과 작업 흐름을 선택하는 코딩 에이전트",
-   "link": "https://news.hada.io/topic?id=38623",
-   "published": "2026-12-09T06:18:59+09:00",
-   "summary": [
-    "Copilot Fusion이 모든 Copilot 요금제에 정식 출시 됨. 사용자는 Standard, High, Max 중 작업에 맞는 추론 수준을 고르고, Fusion은 매 턴 어떤 모델을 쓸지, 여러 모델을 함께 쓸지 결정함",
-    "독립 평가인 Artificial Analysis Coding Agent Index v2.1 에서 Fusion Max가 17개 에이전트 중 1위를 기록함. 작업당 비용은 4.13달러로, Claude Opus 5.5 (max)를 쓰는 Claude Code보다 67% 낮음"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 5,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38622": {
-   "id": "https://news.hada.io/topic?id=38622",
-   "title": "2027년 R2 요금 변경",
-   "link": "https://news.hada.io/topic?id=38622",
-   "published": "2026-12-09T05:31:46+09:00",
-   "summary": [
-    "R2 Standard 저장 요금 이 GB-month당 0.015달러에서 0.0185달러로 인상됨",
-    "신규 종량제 구독과 재구독 에는 2027년 1월 1일부터 새 요금이 적용되며, 기존 종량제 구독에는 3월 15일부터 적용됨"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/": {
-   "id": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
-   "title": "AGCO, 사이버공격으로 제조 중단과 고객 주문 지연",
-   "link": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
-   "published": "2026-12-09T06:55:55+09:00",
-   "summary": [
-    "AGCO는 정밀농업 기술 사업부 PTx에서 11월 15일 제3자의 무단 접근을 탐지했고, 이로 인해 일부 시설 가동이 중단되고 주문 이행이 차질을 빚었다고 SEC 제출 문서에서 밝혔다.",
-    "회사는 사고 대응 및 사업 연속성 절차를 가동했으며, 현재까지 PTx 제품의 품질과 안전에는 영향이 없고 위협은 PTx 내부에 국한된 것으로 판단한다고 설명했다.",
-    "AGCO는 2026년 실적, 특히 4분기에 중대한 영향을 줄 가능성이 높다고 밝혔고, 복구 후 일부 매출을 회수할 것으로 기대하지만 시점은 제시하지 못했다.",
-    "직원, 대리점, 고객 개인정보 영향은 현재까지 확인되지 않았고 랜섬웨어 단체의 공개 주장도 없으나 조사는 진행 중이다. 2022년 BlackBasta 랜섬웨어 피해 전례가 있어 농기계 제조사의 공급망과 운영 보안 점검이 필요하다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/": {
-   "id": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
-   "title": "ExtendThemes 공급망 공격, 워드프레스 관리자 계정 무단 생성",
-   "link": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
-   "published": "2026-12-09T05:55:48+09:00",
-   "summary": [
-    "공격자는 ExtendThemes 플러그인 8종의 프로모션 알림 피드를 변조해, 이스케이프되지 않은 콘텐츠로 관리자 브라우저에서 임의 자바스크립트를 실행하게 했다. 영향을 받는 설치 수는 합계 22만 5,000건이다.",
-    "Wordfence는 알림 메시지 필드의 출력 이스케이프 누락에 따른 XSS로 분석했으며, 실제 악용은 Kubio AI Page Builder 2.9.5 이하에서만 확인됐다. 악성 코드는 무작위 자격증명의 관리자 계정을 만들고 WP Object Cache Extension 1.1.3 악성 플러그인을 설치했다.",
-    "탐지는 12월 6일 연구자 Théophile Bellintani의 제보로 이뤄졌고, WordPress.org는 같은 날 8종을 카탈로그에서 제거했으며 벤더는 2.9.5.1에서 알림 보안 수정을 배포했다. 다만 엔드포인트의 악성 알림 제거는 아직 확인되지 않았다.",
-    "관리자 접속 로그에 /wp-admin/x 대상 404 요청이 남으므로, 해당 플러그인을 사용하는 사이트는 관리자 계정 목록과 설치 플러그인을 점검하고 로그를 확인해야 한다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://huggingface.co/blog/allenai/specter3": {
-   "id": "https://huggingface.co/blog/allenai/specter3",
-   "title": "SPECTER3: 과학 검색과 특허 검색을 위한 임베딩 모델",
-   "link": "https://huggingface.co/blog/allenai/specter3",
-   "published": "2026-12-09T05:06:21+09:00",
-   "summary": [
-    "Ai2는 과학 논문과 특허용 임베딩 모델 패밀리 SPECTER3와 학습 및 평가용 데이터셋 모음 SPECTER-Bench를 공개했다. 임베딩은 문서를 벡터로 바꿔 벡터 간 거리로 관련도를 판단하게 한다.",
-    "SPECTER3는 파라미터 2억 7천만에서 40억 개까지 네 가지 크기로 제공되며, 기존 SPECTER2는 허깅페이스에서 1,200만 회 넘게 다운로드됐다.",
-    "SPECTER는 SciBERT 기반으로 Semantic Scholar 인용 그래프에 맞춰 학습됐고, SPECTER2는 태스크별 어댑터를 더했다. SPECTER3는 LLM 기반 임베더의 학습 방식을 적용해 연구 에이전트의 근거 검색 성능을 높이는 것을 목표로 한다.",
-    "OpenReview의 리뷰어 매칭과 Ai2의 Paper Finder, Theorizer 같은 연구 도구에 쓰이며, 연구 에이전트가 올바른 논문과 구절을 찾는 능력이 중요해진 상황에 대응한다."
-   ],
-   "source": "HF",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=38631": {
    "id": "https://news.hada.io/topic?id=38631",
    "title": "아이오와의 아지드화 납 폭파 이후",
@@ -309,19 +189,6 @@
    "score": 0,
    "sent": false
   },
-  "https://www.science.org/content/blog-post/after-lead-detonation-iowa": {
-   "id": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
-   "title": "After the Lead Detonation in Iowa",
-   "link": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
-   "published": "2026-12-09T05:58:32+09:00",
-   "summary": [
-    "Article URL: https://www.science.org/content/blog-post/after-lead-detonation-iowa Comments URL: https://news.ycombinator.com/item?id=50814491 Points: 287 # Comments: 177"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://www.dailysecu.com/news/articleView.html?idxno=210084": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210084",
    "title": "에어스메디컬 해킹, 국내외 1만2,997명 개인정보 유출…환자 검사정보·소견까지",
@@ -477,19 +344,6 @@
    "cat": "security",
    "score": 5,
    "sent": true
-  },
-  "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/": {
-   "id": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
-   "title": "Cloudflare CLI (cf) 1.0 is now generally available",
-   "link": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
-   "published": "2026-12-09T05:39:37+09:00",
-   "summary": [
-    "Article URL: https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/ Comments URL: https://news.ycombinator.com/item?id=50814250 Points: 102 # Comments: 32"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210087": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210087",
@@ -1924,19 +1778,6 @@
    "published": "2026-12-09T19:29:58+09:00",
    "summary": [
     "In this age of AI and machine-written text, it can be hard to find suitable resources and examples to learn from, when needing to improve writing technical articles for engineers, stakeholders and other more general readers. Search is no longer useful, assuming it hasn't been replaced with AI already, as many articles and examples are now AI-generated content or people using AI to edit, which poi…"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.theguardian.com/news/2026/dec/08/what-are-onlyfans-creators-really-selling": {
-   "id": "https://www.theguardian.com/news/2026/dec/08/what-are-onlyfans-creators-really-selling",
-   "title": "What are OnlyFans creators really selling?",
-   "link": "https://www.theguardian.com/news/2026/dec/08/what-are-onlyfans-creators-really-selling",
-   "published": "2026-12-09T05:38:55+09:00",
-   "summary": [
-    "Article URL: https://www.theguardian.com/news/2026/dec/08/what-are-onlyfans-creators-really-selling Comments URL: https://news.ycombinator.com/item?id=50814242 Points: 115 # Comments: 257"
    ],
    "source": "HN",
    "cat": null,
@@ -4755,19 +4596,6 @@
    "score": 0,
    "sent": false
   },
-  "https://lists.openwrt.org/pipermail/openwrt-announce/2026-December/000091.html": {
-   "id": "https://lists.openwrt.org/pipermail/openwrt-announce/2026-December/000091.html",
-   "title": "OpenWrt: Changes to the Security Support Policy",
-   "link": "https://lists.openwrt.org/pipermail/openwrt-announce/2026-December/000091.html",
-   "published": "2026-12-09T06:06:14+09:00",
-   "summary": [
-    "Article URL: https://lists.openwrt.org/pipermail/openwrt-announce/2026-December/000091.html Comments URL: https://news.ycombinator.com/item?id=50814585 Points: 114 # Comments: 29"
-   ],
-   "source": "HN",
-   "cat": "security",
-   "score": 2,
-   "sent": true
-  },
   "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73318": {
    "id": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73318",
    "title": "F5 제품 보안 업데이트 권고",
@@ -6726,6 +6554,155 @@
    ],
    "source": "HN",
    "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38828": {
+   "id": "https://news.hada.io/topic?id=38828",
+   "title": "Windows 제로데이 14건을 공개한 연구자 MSNightmare, 사망한 것으로 전해짐",
+   "link": "https://news.hada.io/topic?id=38828",
+   "published": "2026-12-12T06:36:46+09:00",
+   "summary": [
+    "Windows 제로데이 취약점 14건을 공개했던 연구자 MSNightmare의 사망 소식이 전해진 가운데, PNC Blog가 사망을 재확인하며 이를 둘러싼 논란을 다뤘습니다. 이 블로그는 앞선 게시물에 의문을 제기하는 이들이 있다고 밝혔습니다.",
+    "PNC Blog에 따르면 사망 전 경찰이 그의 거처를 급습해 모든 장비와 휴대전화, 비밀번호를 압수했습니다. 블로그는 게시 시점 기준 지난 24시간의 온라인 활동은 본인이 한 것이 아니라고 주장했습니다.",
+    "블로그는 앞으로 며칠에서 몇 주, 그 이상에 걸쳐 조작된 이야기와 비난이 나올 수 있다고 경고하며, 이런 의혹은 사실이 아니라 사망 직전 그의 명예를 훼손하려는 시도라고 반박했습니다.",
+    "이 계정들로 어떤 플랫폼에서도 메시지를 보내지 말라는 당부도 함께 나왔습니다. 세부 경위는 본문이 짧아 독립적으로 확인된 내용이 제한적입니다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38827": {
+   "id": "https://news.hada.io/topic?id=38827",
+   "title": "PQ-Proof 0.13.0: 「민간 양자내성암호 전환 가이드」 초안 25개 항목 대응표와 TLS 확인 추가",
+   "link": "https://news.hada.io/topic?id=38827",
+   "published": "2026-12-12T06:20:03+09:00",
+   "summary": [
+    "PQ-Proof는 PQC 전환 전후의 소스 트리를 같은 규칙으로 비교해 판정하고, 재계산 가능한 증적을 남기는 MIT 라이선스 오픈소스 도구이며 오프라인으로 동작합니다. 양자내성암호(PQC) 전환 점검 수단으로 쓰일 수 있습니다.",
+    "0.13.0 버전은 12월 9일 공개된 「민간 양자내성암호 전환 가이드」 초안의 25개 항목을 원문 쪽수와 함께 도구 동작에 맞춰 대응시켰습니다. 결과는 대응 4개, 부분 대응 20개, 공백 1개(암호 민첩성)입니다.",
+    "이 가이드는 초안이므로 확정판에서 내용이 바뀔 수 있습니다. 또한 어느 기관도 이 대응표를 검토하거나 보증하지 않았다고 명시되어 있어, 결과를 공식 적합성 판정으로 보기는 어렵습니다.",
+    "0.13.0에서는 TLS 점검 방식도 바뀌었습니다. 대상마다 하이브리드 그룹과 기존 그룹을 함께 제시하는 접속을 추가로 수행해 하이브리드 협상 여부를 확인합니다. 본문이 잘려 세부 판정 기준은 제한적으로만 확인됩니다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38826": {
+   "id": "https://news.hada.io/topic?id=38826",
+   "title": "암호학 연구자들의 성명",
+   "link": "https://news.hada.io/topic?id=38826",
+   "published": "2026-12-12T05:31:42+09:00",
+   "summary": [
+    "암호학 연구자들이 Anthropic과 OpenAI에 정책 변경을 요구하며, 오용 방지 장치를 좁은 범위에만 적용하고 연구 커뮤니티에 최첨단 모델 접근을 허용할 것을 촉구했습니다. AI 발전으로 암호 연구 환경이 달라졌다는 문제의식이 배경입니다.",
+    "두 회사는 AI 발전으로 디지털 인프라를 보호하는 일부 암호 기술의 약점이 드러났다고 밝혔습니다. 이에 따라 널리 쓰이는 암호 기술의 보안 조사에 자사 모델을 쓰는 데 새로운 제한을 도입했습니다.",
+    "연구자들은 취약점 탐색이 안전한 암호 기술을 설계하고 이를 쓰는 시스템을 보호하는 데 필수적이라고 주장합니다. 현재의 제한이 이 작업을 방해한다는 것이 핵심 논지입니다.",
+    "연구자들은 공격자가 다른 모델로도 같은 취약점을 찾을 수 있다고 지적합니다. 그래서 방어자만 제한받는 구조가 불균형을 낳는다는 점을 문제로 삼고 있으며, 본문이 짧아 구체적 취약점 사례는 확인되지 않습니다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38825": {
+   "id": "https://news.hada.io/topic?id=38825",
+   "title": "Claude가 내가 소유한 Kindle 책의 DRM 제거를 의심하고 스스로 종료함",
+   "link": "https://news.hada.io/topic?id=38825",
+   "published": "2026-12-12T04:42:37+09:00",
+   "summary": [
+    "사용자에 따르면 Claude 는 사용자가 소유한 Kindle 책의 DRM 제거를 의심 한 뒤 스스로 종료함",
+    "대상은 사용자가 직접 소유하고 있다고 밝힌 Kindle 책 임"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/": {
+   "id": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+   "title": "라이언에어, 결제 업체 침해로 승객 50만 명 개인정보 노출",
+   "link": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+   "published": "2026-12-12T05:16:48+09:00",
+   "summary": [
+    "아일랜드 항공사 라이언에어는 제3자 결제 서비스 업체 APEXX의 데이터 침해로 약 50만 명 승객의 개인정보가 노출됐다고 밝혔습니다. 무단 접근은 2026년 12월 3일경 APEXX 데이터베이스에서 일어난 것으로 알려졌습니다.",
+    "노출된 정보는 이름, 연락처, 항공권 예약번호입니다. 회사는 결제 정보는 유출되지 않았다고 밝혔고, 자사 IT 시스템은 침해되지 않았다고 강조했습니다.",
+    "라이언에어는 APEXX를 통한 결제 처리를 중단했고, 영향을 받은 예약의 온라인 변경을 제한했습니다. 이름, 날짜, 시간, 노선 변경은 고객센터를 통해서만 가능하며, 수하물 추가와 좌석 예약은 온라인으로 가능합니다.",
+    "라이언에어는 아일랜드 정보보호위원회(DPC)에 사고를 신고했습니다. 이 정보로 승객을 사칭한 표적 피싱이 시도될 수 있어 링크 클릭이나 개인정보 요구에 주의하라고 경고했습니다. APEXX는 독립 보안 전문가가 격리를 확인했다고 밝혔습니다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://twitter.com/GergelyOrosz/status/2131474363119800642": {
+   "id": "https://twitter.com/GergelyOrosz/status/2131474363119800642",
+   "title": "IBM banning communications about HashiCorp incident",
+   "link": "https://twitter.com/GergelyOrosz/status/2131474363119800642",
+   "published": "2026-12-12T05:17:24+09:00",
+   "summary": [
+    "Article URL: https://twitter.com/GergelyOrosz/status/2131474363119800642 Comments URL: https://news.ycombinator.com/item?id=50858627 Points: 103 # Comments: 27"
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 2,
+   "sent": false
+  },
+  "https://jank-lang.org/blog/2026-12-11-clojurenative/": {
+   "id": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+   "title": "Jank is being renamed to ClojureNative",
+   "link": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+   "published": "2026-12-12T03:53:40+09:00",
+   "summary": [
+    "Article URL: https://jank-lang.org/blog/2026-12-11-clojurenative/ Comments URL: https://news.ycombinator.com/item?id=50857365 Points: 173 # Comments: 31"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.swissre.com/reinsurance/insights/waymo-safety.html": {
+   "id": "https://www.swissre.com/reinsurance/insights/waymo-safety.html",
+   "title": "What insurance claims say about Waymo safety",
+   "link": "https://www.swissre.com/reinsurance/insights/waymo-safety.html",
+   "published": "2026-12-12T03:51:46+09:00",
+   "summary": [
+    "Article URL: https://www.swissre.com/reinsurance/insights/waymo-safety.html Comments URL: https://news.ycombinator.com/item?id=50857341 Points: 142 # Comments: 116"
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://github.com/charmbracelet/crush/releases/tag/v1.0.0": {
+   "id": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
+   "title": "Crush v1.0.0",
+   "link": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
+   "published": "2026-12-12T03:05:42+09:00",
+   "summary": [
+    "Charm의 터미널 기반 코딩 에이전트 Crush가 v1.0.0으로 출시됐습니다. 거의 모든 모델과 함께 동작하며, macOS, Linux, Windows, FreeBSD, OpenBSD 등을 지원하는 작은 정적 링크 바이너리로 배포됩니다.",
+    "이번 버전의 핵심은 실제 터미널 실행입니다. 에이전트가 에디터 위 패널에서 인터랙티브 프로그램을 실행하고, 사용자가 커밋 메시지 작성이나 2FA 입력 같은 작업을 맡을 수 있습니다. ctrl+t로 키보드 제어권을 언제든 넘길 수 있습니다.",
+    "긴 세션의 컨텍스트 압축도 개선됐습니다. 최근 대화 일정량(기본값은 컨텍스트 창의 15%, tail-tokens 40000 예시)을 원문 그대로 유지하고, 오래된 도구 출력은 줄입니다. auto-summarize-threshold 90 같은 설정으로 조정할 수 있습니다.",
+    "전용 문서 사이트(crush.charm.land)가 생겼고 문서가 저장소 안에 있어 PR로 수정할 수 있습니다. 모드 선택기도 새로 추가됐으나 본문이 잘려 세부 동작은 제한적으로 확인됩니다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://arxiv.org/abs/2509.24372": {
+   "id": "https://arxiv.org/abs/2509.24372",
+   "title": "대규모 진화 전략: 강화학습을 넘어선 LLM 미세조정",
+   "link": "https://arxiv.org/abs/2509.24372",
+   "published": "2026-12-12T02:12:56+09:00",
+   "summary": [
+    "대형 언어모델(LLM)의 미세조정은 현재 강화학습(RL)이 주류이지만, 진화 전략(ES)은 현대 모델 규모로 확장되지 않는다는 믿음 때문에 거의 간과되어 왔습니다. 이 논문은 그 통념에 도전합니다.",
+    "연구진은 차원 축소 없이 수십억 파라미터 규모의 LLM 전체 파라미터 미세조정에 ES를 처음으로 성공적으로 적용했습니다. 장기 과제와 지연 보상에 대한 내성, 다양한 기반 LLM에서의 견고성, 보상 해킹 감소, 학습 안정성에서 RL 구현을 능가했다고 보고합니다.",
+    "논문은 ES를 RL의 단순 대안이 아니라 역전파가 필요 없는 근본적으로 다른 사후 학습 패러다임으로 제시합니다. 이는 RL 기반 접근을 넘어서는 새로운 방향을 열 수 있다는 의미입니다.",
+    "arXiv 논문 2509.24372로, 2025년 9월 제출되어 v3가 2026년 7월 수정됐고 ICML 2026 본회의에 게재되었습니다. 저자는 Xin Qiu 외 8명이며, 구체적 벤치마크 수치는 본문 발췌에서 확인되지 않습니다."
+   ],
+   "source": "HN",
+   "cat": "ai",
    "score": 3,
    "sent": false
   }
