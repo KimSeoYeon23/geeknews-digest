@@ -1,60 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=38583": {
-   "id": "https://news.hada.io/topic?id=38583",
-   "title": "21년 된 Linux 커널 결함, 조작된 IPv6 패킷으로 방화벽 우회 가능",
-   "link": "https://news.hada.io/topic?id=38583",
-   "published": "2026-12-08T11:31:28+09:00",
-   "summary": [
-    "Linux 커널의 IPv6 연결 추적 취약점 CVE-2026-139281 은 인증 없이 상태 기반 iptables/nftables 규칙을 우회해 차단된 서비스에 접근할 수 있게 하며, 심각도는 CVSS 9.1 임",
-    "IPv6 확장 헤더 체인이 길어지면 8비트 오프셋이 넘쳐 , 연결 추적이 인식한 전송 계층 정보와 커널이 실제 전달하는 정보가 달라지는 것이 원인임"
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210060": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210060",
-   "title": "파고네트웍스, 글로벌 관리형 보안 서비스 기업 100위…2년 연속 한국 기업 유일 선정",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210060",
-   "published": "2026-12-08T11:36:53+09:00",
-   "summary": [
-    "파고네트웍스(대표 권영목)는 글로벌 보안 전문매체 MSSP 얼럿(MSSP Alert)이 발표한 ‘2026년 상위 250대 관리형 보안 서비스 제공기업(Top 250 MSSPs)’에서 100위를 기록했다고 밝혔다.파고네트웍스는 2025년에 이어 올해도 한국 기업으로는 유일하게 명단에 올랐다. MSSP 얼럿은 관리형 보안 서비스 매출을 주요 기준으로 순위를 산정해 11월 19일 발표했다.파고네트웍스의 주력 사업은 고객사를 대신해 보안 경보를 분석하고 위협에 대응하는 관리형 탐지·대응(MDR) 서비스다. 자체 보안 운영 플랫폼 딥액트(D"
-   ],
-   "source": "데일리시큐",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38585": {
-   "id": "https://news.hada.io/topic?id=38585",
-   "title": "Show HN: 3달러짜리 티셔츠에서 접속되지 않는 Microsoft URL을 발견하고 도메인을 등록함",
-   "link": "https://news.hada.io/topic?id=38585",
-   "published": "2026-12-08T12:31:18+09:00",
-   "summary": [
-    "중고 매장에서 산 3달러짜리 Microsoft 티셔츠 뒷면의 주소가 열리지 않아 확인한 결과, 소유자가 없는 도메인이어서 직접 등록함",
-    "defyallchallenges.com 은 Microsoft가 2007년 시작한 Visual Studio 광고 캠페인에 사용했던 주소임"
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 2,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38584": {
-   "id": "https://news.hada.io/topic?id=38584",
-   "title": "Show GN: LivePulse – 강연·세미나 당일을 한 화면으로 진행하는 도구 (질문·투표·수료증)",
-   "link": "https://news.hada.io/topic?id=38584",
-   "published": "2026-12-08T12:30:57+09:00",
-   "summary": [
-    "큐시트를 따라가며 발표 자료·청중 질문·투표 결과를 프로젝터 화면에 한 번에 띄웁니다",
-    "청중은 코드로 들어옵니다(앱 설치 없음). 질문과 투표를 올리고, 진행자는 질문을 승인·숨김·고정합니다"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://www.dailysecu.com/news/articleView.html?idxno=210063": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210063",
    "title": "인스피언, SAP 암호화 솔루션에 PQC 기술 적용 완료",
@@ -443,21 +388,6 @@
    "source": "Bleeping",
    "cat": "security",
    "score": 4,
-   "sent": true
-  },
-  "https://zhoujingyu.com/nedo/": {
-   "id": "https://zhoujingyu.com/nedo/",
-   "title": "Neural Deformable Optimizer: 천 시뮬레이션을 위한 학습형 반복 솔버",
-   "link": "https://zhoujingyu.com/nedo/",
-   "published": "2026-12-08T11:03:23+09:00",
-   "summary": [
-    "Neural Deformable Optimizer(NeDO)는 천(의류) 시뮬레이션을 위한 학습 기반 반복 솔버로, 암시적 오일러의 증분 포텐셜을 최소화하는 방식이다. 기존 수치 솔버처럼 교과서적 정답 데이터 없이 증분 포텐셜 자체를 손실 함수로 사용하는 완전 비지도 학습으로 훈련되며, 학습 데이터는 의상 자산 15개와 사람 동작 시퀀스 56개다.",
-    "동일 실행 시간에서 잔차는 VBD보다 두 자릿수, Newton보다 네 자릿수 낮고, 단일 상용 GPU에서 45K 삼각형의 2겹 의상을 실시간보다 빠르게 처리한다. 약 11만 개 파라미터 규모이며 RTX 4090에서 98분 학습으로 수렴하고, 학습 없이 다층 의상, 로봇 조작, 볼류메트릭 몸체에도 일반화되면서 관통이 없다고 보고했다.",
-    "반복 횟수를 늘리면 정확도가 높아지는 구조라 속도와 정밀도를 조절할 수 있다는 점이 실무적 장점이다. 공개 후 커뮤니티에서는 WebGPU 브라우저 구현과 Rust+Vulkan 포팅 등 후속 프로젝트가 나왔으며, 원 저자들의 공개 코드와 가중치가 활용되고 있다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 3,
    "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210081": {
@@ -5103,19 +5033,6 @@
    "score": 0,
    "sent": false
   },
-  "https://toaster.locust.lol": {
-   "id": "https://toaster.locust.lol",
-   "title": "Toaster – Turns whatever’s playing into live Strudel code",
-   "link": "https://toaster.locust.lol",
-   "published": "2026-12-08T12:48:29+09:00",
-   "summary": [
-    "Article URL: https://toaster.locust.lol Comments URL: https://news.ycombinator.com/item?id=50804005 Points: 107 # Comments: 18"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://yozm.wishket.com/magazine/detail/4086": {
    "id": "https://yozm.wishket.com/magazine/detail/4086",
    "title": "코딩은 AI가, 그럼 개발자의 일은? 올리브영 CTO의 답",
@@ -6458,6 +6375,205 @@
    ],
    "source": "네이버D2",
    "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38786": {
+   "id": "https://news.hada.io/topic?id=38786",
+   "title": "libexpat과 Sorona.xyz는 같은 팀이 아님",
+   "link": "https://news.hada.io/topic?id=38786",
+   "published": "2026-12-11T12:01:09+09:00",
+   "summary": [
+    "Sorona.xyz가 libexpat 등 오픈소스 프로젝트의 버그 바운티를 운영하지만, libexpat 측은 취약점을 Sorona가 아닌 해당 프로젝트에 직접 신고해 달라고 밝히며 두 조직이 같은 팀이 아님을 분명히 했다.",
+    "Sorona 약관에 따르면 제출 내용은 기밀로 취급되지 않으며, 영향받는 공급업체, 고객, 정보 파트너 등 제3자에게 공유하거나 판매될 수 있다. 공개 여부와 시점, 대상도 Sorona가 통제하며 제출자는 허용 없이 공개할 수 없다.",
+    "libexpat 측은 이런 조건 때문에 취약점이 프로젝트에 제때 전달된다는 보장이 없다고 판단했다. 보안 연구자는 버그 바운티 참여 전에 공유와 공개 조항을 확인하고, 오픈소스 취약점은 해당 프로젝트의 보안 채널로 제보하는 것이 안전하다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38785": {
+   "id": "https://news.hada.io/topic?id=38785",
+   "title": "넷북을 다시 만들어 주세요",
+   "link": "https://news.hada.io/topic?id=38785",
+   "published": "2026-12-11T11:32:57+09:00",
+   "summary": [
+    "태블릿과 경량 노트북이 넷북 시장을 대체했지만, 가방에 들어가는 크기에 제대로 된 키보드와 USB 포트 를 갖춘 작은 글쓰기용 노트북을 쓸 이용자도 있을 것으로 봄",
+    "Eee PC 는 작은 화면과 물리 키보드를 갖춰 이동 중 블로그 글을 쓰기에 만족스러웠던 기기이며, 원하는 것은 책상이나 주변기기 없이 꺼내 쓸 수 있는 비슷한 크기의 노트북임"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38784": {
+   "id": "https://news.hada.io/topic?id=38784",
+   "title": "Show GN: FloatWeb+ – 웹사이트를 떠 있는 창으로 (항상 위·반투명·클릭 통과, Windows/Android)",
+   "link": "https://news.hada.io/topic?id=38784",
+   "published": "2026-12-11T11:08:52+09:00",
+   "summary": [
+    "저장한 사이트마다 별도의 작은 창(WebView2), 창별 '항상 위에 표시'",
+    "창 투명도 + 클릭 통과: 클릭이 창을 지나 아래 앱으로 감 → 창 아래에서 바로 입력 가능"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38783": {
+   "id": "https://news.hada.io/topic?id=38783",
+   "title": "Show GN: commercial-license-skill - AI로 만든 앱, 배포 버튼 앞에서 멈춘 이야기",
+   "link": "https://news.hada.io/topic?id=38783",
+   "published": "2026-12-11T11:02:38+09:00",
+   "summary": [
+    "AI에게 앱을 만들어달라고 했다. 화면도 기능도 금방 나왔다. 배포 버튼만 누르면 끝인 줄 알았다. 그런데 의존성 목록을 열어보니 낯선 이름이 수십 개였다. MIT도 있고 Apache도 있고, GPL·AGPL도 섞여 있었다. 하나라도 팀 정책을 어기면 배포 권한이 사라져 계속 배포하는 것이 저작권 침해가 될 수 있다는 걸 그때 알았다. 실제 사례도 있다. 2024년 프랑스 법원은 GPL 위반에 86만 유로를 물렸고, 미국의 BusyBox 소송들은 소스 공개와 합의금으로 끝났다. 판매 금지까지 나온 사례도 있다. 법률 자문이 아니라, 배포 전에 확인하라는 이야기다. 그래서 배포 전에 꼭 실행하는 습관을 만들었다. commercial-license-skill 1.0.0은 프로젝트를 스캔해 팀 라이선스 정책에 …"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38782": {
+   "id": "https://news.hada.io/topic?id=38782",
+   "title": "Show GN: RemoteDebug - Tailscale로 iPhone에 Debug 빌드를 무선 설치하고 AI 에이전트 작업을 실기기에서 검토...",
+   "link": "https://news.hada.io/topic?id=38782",
+   "published": "2026-12-11T10:56:58+09:00",
+   "summary": [
+    "안녕하세요, 직접 만든 오픈소스 RemoteDebug (MIT)와 순수 Swift Tailscale 구현체 Swiftail (BSD-3-Clause)을 공유합니다. RemoteDebug는 Mac에서 빌드한 Xcode Debug(개발 서명) 앱을 케이블이나 TestFlight 없이 Tailscale을 거쳐 iPhone·iPad에 무선으로 보내 설치하는 도구입니다. AI 코딩 에이전트가 직접 실기기용 Debug 빌드를 만들고, 기기 로그와 크래시 보고서를 읽고, 화면·영상·문서 검토 요청까지 올릴 수 있습니다. Mac 앱은 GitHub 릴리스 (v0.2.0-82, Developer ID 공증)나 안내 페이지 에서 바로 받아 실행할 수 있습니다. iOS 앱은 저장소 소스를 유료 Apple Developer Pr…"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38781": {
+   "id": "https://news.hada.io/topic?id=38781",
+   "title": "작게 잡은 목표가 에이전트의 병목이다",
+   "link": "https://news.hada.io/topic?id=38781",
+   "published": "2026-12-11T10:56:13+09:00",
+   "summary": [
+    "에이전트에 작은 일만 맡기면 어디까지 해낼 수 있는지 알기 어려움 . 사람과 모델 모두의 능력 추정을 넘어, 검증 가능한 더 큰 목표를 시도 할 필요가 있음",
+    "목표는 단순한 생산량 10배가 아니라 검증된 생산량 10배 로 늘리 는 것. 제대로 동작하는지 확인하고, 출시할 가치가 있는지 판단해, 기준에 못 미치는 결과는 버릴수 있어야 함"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38779": {
+   "id": "https://news.hada.io/topic?id=38779",
+   "title": "GitHub Copilot 코드 리뷰 심각도 필터",
+   "link": "https://news.hada.io/topic?id=38779",
+   "published": "2026-12-11T10:33:58+09:00",
+   "summary": [
+    "GitHub Changelog가 2026년 12월 9일 발표한 내용으로, Copilot 코드 리뷰가 pull request에 남기는 댓글의 심각도를 저장소 설정에서 고를 수 있게 됐다.",
+    "기본값인 Show all comments는 모든 심각도 댓글을 표시하고, Show medium and high는 낮은 심각도를 숨기며, Show high only는 높은 심각도만 보여준다. 사소한 제안이 많아 핵심 피드백이 묻히는 팀에 유용하다.",
+    "Copilot 코드 리뷰를 끄지 않고 필터링만 조정할 수 있어 리뷰 자동화는 유지하면서 피드백 피로도를 줄일 수 있다. 다만 낮은 심각도 지적을 놓칠 수 있으니 팀의 기준을 정해 적용하는 것이 좋다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://apnews.com/article/germany-restaurant-grandma-kitchen-1054ef17ad8dcc039f136046e5ed72c9": {
+   "id": "https://apnews.com/article/germany-restaurant-grandma-kitchen-1054ef17ad8dcc039f136046e5ed72c9",
+   "title": "German restaurant serves up the full grandma experience",
+   "link": "https://apnews.com/article/germany-restaurant-grandma-kitchen-1054ef17ad8dcc039f136046e5ed72c9",
+   "published": "2026-12-11T05:05:21+09:00",
+   "summary": [
+    "Article URL: https://apnews.com/article/germany-restaurant-grandma-kitchen-1054ef17ad8dcc039f136046e5ed72c9 Comments URL: https://news.ycombinator.com/item?id=50843600 Points: 117 # Comments: 58"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion": {
+   "id": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
+   "title": "ZAYA1.5-8B-Diffusion: SWE-bench Verified 61.1%, 디코딩 2.1배 빠른 확산 언어 모델",
+   "link": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
+   "published": "2026-12-11T04:39:30+09:00",
+   "summary": [
+    "ZAYA1.5-8B-Diffusion은 총 8.8B, 활성 1.3B 파라미터의 자기 추측(self-speculative) 확산 언어 모델로, 하나의 가중치 세트가 마스크 확산으로 토큰 블록을 초안 작성하고 같은 forward pass에서 자기회귀 방식으로 검증한다.",
+    "SWE-bench Verified 61.1%, WorkBuddy Coding 54.6%, WorkBuddy Office 60.4%를 기록했고 16개 코딩·에이전트·추론 평가 평균은 49.5%로 Nemotron 3.5 Lightning과 비슷하다. 단일 NVIDIA B200에서 요청 하나당 약 1,200 토큰/초, 128개 동시 요청에서 25,000 토큰/초 이상을 낸다.",
+    "1~64개 동시 요청에서 같은 가중치의 자기회귀 디코딩 대비 1.7~2.1배 빠르며 출력 분포는 동일하다고 밝혔다. Apache 2.0 오픈소스로 공개되었고 vLLM을 day-0부터 지원해, 대형 모델의 서브에이전트나 로컬 하드웨어 실행 용도로 활용하기 좋다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 5,
+   "sent": false
+  },
+  "https://thanosapollo.org/posts/romacs-intro/": {
+   "id": "https://thanosapollo.org/posts/romacs-intro/",
+   "title": "Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded",
+   "link": "https://thanosapollo.org/posts/romacs-intro/",
+   "published": "2026-12-09T23:48:54+09:00",
+   "summary": [
+    "Article URL: https://thanosapollo.org/posts/romacs-intro/ Comments URL: https://news.ycombinator.com/item?id=50823234 Points: 160 # Comments: 74"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210167": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210167",
+   "title": "랜섬웨어 조직 메타인크립터, 국내 기업 2곳 해킹 주장…총 100만 달러 요구",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210167",
+   "published": "2026-12-11T12:44:44+09:00",
+   "summary": [
+    "랜섬웨어 조직 메타인크립터(MetaEncryptor)가 국내 기업 Gnsoft Co., Ltd.와 SM Information Co., Ltd.를 해킹했다고 주장하며 각각 50만 달러, 총 100만 달러를 요구한 것으로 확인됐다. 데일리시큐가 해외 위협 인텔리전스 플랫폼 랜섬룩과 다크아이 자료를 조사해 파악했다.",
+    "두 게시물에는 동일하게 12월 3일 날짜와 50만 달러 요구액이 적혀 있지만 이 날짜가 실제 침해일인지는 확인되지 않았다. SM Information은 12월 7일 다크아이에서도 피해 주장 게시물이 수집됐다.",
+    "실제 시스템 침해, 데이터 유출 규모, 랜섬웨어 감염 여부, 신고 여부는 확인되지 않았고 기업 측 공식 입장도 없다. 피해 주장 게시물은 공격자의 주장이라 독립적 증거가 아니므로 관련 기업과 관계기관의 확인이 필요하다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73321": {
+   "id": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73321",
+   "title": "Microsoft 제품 보안 업데이트 권고",
+   "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73321",
+   "published": "2026-12-11T00:00:00+09:00",
+   "summary": [
+    "Microsoft가 Internet Information Services(IIS)의 Improper Resolution of Path Equivalence 취약점(CVE-2026-105519)을 해결한 아웃오브밴드 보안 업데이트를 발표해, KISA가 영향받는 버전 사용자에게 최신 버전 업데이트를 권고했다.",
+    "영향 범위는 Windows 10 1607·1809·21H2·22H2, Windows 11 24H2·25H2·26H1·26H2(Hotpatch 포함), Windows Server 2016·2019·2022·2025 등 다수 빌드다. 예를 들어 Windows Server 2025는 26100.34034 미만, Windows 11 24H2는 26100.10251 미만이 영향 버전이다.",
+    "해결 버전 이상으로 업데이트해야 하며 세부 빌드 번호는 MSRC 공지와 NVD 정보를 함께 확인해야 한다. IIS를 운영하는 웹 서버 관리자는 우선 패치 대상으로 분류해 적용 일정을 잡는 것이 필요하다."
+   ],
+   "source": "KISA",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73320": {
+   "id": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73320",
+   "title": "GeoServer 제품 보안 업데이트 권고",
+   "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73320",
+   "published": "2026-12-11T00:00:00+09:00",
+   "summary": [
+    "GeoServer 개발팀이 5개 취약점을 해결한 보안 업데이트를 발표했고 KISA가 최신 버전 업데이트를 권고했다. 대상은 Code Injection(CVE-2026-120704), XML Injection(CVE-2026-120705), 신뢰되지 않은 데이터 역직렬화(CVE-2026-129242), 잘못된 권한 부여(CVE-2026-129243), 하드코딩된 암호화 키(CVE-2026-129245)다.",
+    "영향 버전은 2.27.7 미만, 2.28.0 이상 2.28.6 미만, 3.0.0 이상 3.0.2 미만이며 해결 버전은 각각 2.27.7, 2.28.6, 3.0.2 이상이다. 5개 취약점 모두 같은 버전 구간에 적용된다.",
+    "코드 인젝션과 역직렬화 취약점이 포함되어 있어 GeoServer를 외부에 노출한 환경은 우선 점검이 필요하다. 참고 사이트의 2026년 11월 23일 공지와 NVD 상세 정보에서 영향도를 확인하는 것이 좋다."
+   ],
+   "source": "KISA",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73319": {
+   "id": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73319",
+   "title": "Palo Alto Networks 제품 보안 업데이트 권고",
+   "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73319",
+   "published": "2026-12-11T00:00:00+09:00",
+   "summary": [
+    "Palo Alto Networks가 PAN-OS와 Prisma Access에서 발생한 Improper Verification of Cryptographic Signature 취약점(CVE-2026-0342)을 해결한 보안 업데이트를 발표했고 KISA가 최신 버전 적용을 권고했다.",
+    "영향 제품은 PAN-OS 10.2, 11.1, 11.2, 12.1, 12.2와 Prisma Access 10.2, 11.2, 12.1이다. 예를 들어 PAN-OS 12.1은 12.1.2 이상 12.1.4-h16 미만, 11.2는 11.2.0 이상 11.2.4-h26 미만 버전이 영향을 받는다.",
+    "일부 해결 버전은 제조사 공지 기준 2026년 12월 16일 배포 예정이므로 배포 일정을 미리 확인해야 한다. 방화벽과 VPN 게이트웨이를 운영하는 기관은 해결 버전 적용 전까지 임시 완화 조치를 검토해야 한다."
+   ],
+   "source": "KISA",
+   "cat": "security",
    "score": 4,
    "sent": false
   }
