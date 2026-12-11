@@ -1,63 +1,5 @@
 {
  "items": {
-  "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/": {
-   "id": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
-   "title": "네슬레, 두 해킹 조직이 주장한 사이버 공격 조사 중",
-   "link": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
-   "published": "2026-12-09T01:41:24+09:00",
-   "summary": [
-    "스위스 식품 기업 네슬레는 두 해킹 조직이 시스템을 침해해 기업 데이터를 탈취했다고 주장한 사안을 조사 중이라고 밝혔다. 외부 사이버보안 전문가를 투입했으며, 현재까지 운영에 영향은 확인되지 않았다고 설명했다.",
-    "랜섬 조직 Emperador는 자사 유출 사이트에 218.4KB 분량의 샘플을 공개하고 8천만 달러의 몸값을 요구했다. 이 조직은 51GB, 36만 개 파일을 탈취했다고 주장하며, Microsoft Entra ID 기록, 직원 ID 사진, 결제 로그, 재무 정보, 고객 개인정보, SAP 직무 데이터가 포함됐다고 밝혔다.",
-    "월요일에는 The CABAL이 Entra ID 디렉터리 기록 987,400건을 담은 62MB 압축 파일을 공개했다. BleepingComputer가 샘플을 검증한 결과 두 조직의 데이터에서 계정 ID, 이름, 이메일, 직책, 부서가 일치했고 기록 수도 거의 같아 동일 출처일 가능성이 크다. 다만 두 조직의 관계나 침해 경로는 확인되지 않았다.",
-    "임직원과 외부 게스트 계정 정보가 노출됐을 가능성이 있어 계정 탈취나 피싱 공격에 대비할 필요가 있다. 네슬레는 데이터 유출 여부와 침입 경위를 아직 공식 확인하지 않았으며 조사를 계속하고 있다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/": {
-   "id": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-   "title": "Nano Banana 3 공개",
-   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-   "published": "2026-12-09T02:03:55+09:00",
-   "summary": [
-    "구글 블로그를 통해 Nano Banana 3 모델이 소개됐다는 내용으로, Gemini 모델 및 연구 카테고리에 올라온 발표 글이다. 원문 본문이 HTML/SVG 코드 조각만 포함되어 성능이나 기능에 대한 구체적 내용은 확인되지 않는다.",
-    "Hacker News에서 163 포인트, 댓글 70개를 기록하며 관심을 받았다. 이 정보만으로는 세부 기능, 출시 일정, 가격 등은 알 수 없다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 5,
-   "sent": true
-  },
-  "https://blog.documentfoundation.org/blog/2026/12/07/record-number-of-downloads-and-donations-for-libreoffice/": {
-   "id": "https://blog.documentfoundation.org/blog/2026/12/07/record-number-of-downloads-and-donations-for-libreoffice/",
-   "title": "Record number of downloads and donations for LibreOffice",
-   "link": "https://blog.documentfoundation.org/blog/2026/12/07/record-number-of-downloads-and-donations-for-libreoffice/",
-   "published": "2026-12-09T01:11:31+09:00",
-   "summary": [
-    "Article URL: https://blog.documentfoundation.org/blog/2026/12/07/record-number-of-downloads-and-donations-for-libreoffice/ Comments URL: https://news.ycombinator.com/item?id=50810194 Points: 235 # Comments: 65"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance": {
-   "id": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
-   "title": "EU, 채팅 감시 '챗 컨트롤'을 뒷문으로 영구 도입 추진",
-   "link": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
-   "published": "2026-12-09T01:59:41+09:00",
-   "summary": [
-    "배경: 'Chat Control'은 아동 성착취물 탐지를 명분으로 암호화되지 않은 사용자 통신을 대량 스캔하도록 허용하는 EU 규정으로, 2021년 임시 조치로 처음 채택된 뒤 여러 차례 연장되어 왔다. 수십만 명의 시민 서명과 수백 명의 과학자·보안 전문가의 반대 서한, 일부 회원국의 저지 시도, 유럽의회의 폐기 시도에도 집행위원회와 이사회는 이를 영구법으로 만들려는 입장을 굽히지 않고 있다.",
-    "핵심 내용: 유출된 합의 초안에 따르면 아일랜드 의장국과 EPP 소속 의회 보고관 Javier Zarzalejos는 '독립 행정기관'이 법원 영장 없이 서비스 일부가 아동 성착취에 쓰였을 때 모든 이용자의 사적 메시지를 스캔하도록 '탐지 명령'을 자체 발부할 수 있게 하려 한다. 종단간 암호화는 제외되지만 기기에서 암호화 전에 검사하는 클라이언트 측 스캔은 허용될 수 있다. 2023년 이사회 법률국은 이러한 전 이용자 대상 명령이 무차별 감시에 해당한다고 결론내린 바 있다.",
-    "쟁점과 시사점: 유럽의회 섀도 보고관들은 이 타협에 반대하고 있으며, 독일 외교 전문에 따르면 아일랜드 의장국은 협상을 더 높은 정치 수준으로 넘기는 방안을 제시한 것으로 기록되었다. 집행위와 프랑스는 반대하는 의원들을 아동 보호에 무관심하다고 비난하고 있어, 프라이버시와 디지털 권리 측면에서 EU 통신 감시 규정의 향방이 중요한 쟁점으로 남아 있다."
-   ],
-   "source": "HN",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=38618": {
    "id": "https://news.hada.io/topic?id=38618",
    "title": "Ask HN: 번아웃이 왔습니다",
@@ -85,92 +27,6 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 5,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38616": {
-   "id": "https://news.hada.io/topic?id=38616",
-   "title": "LibreOffice 다운로드와 기부 건수, 역대 최고 기록",
-   "link": "https://news.hada.io/topic?id=38616",
-   "published": "2026-12-09T02:31:34+09:00",
-   "summary": [
-    "LibreOffice 26.8 발표 를 기점으로 수년간 완만하게 늘던 다운로드와 기부 건수가 급증함",
-    "월간 다운로드 는 2026년 10월과 11월 각각 550만 건을 넘었으며, 11월에는 600만 건에 근접함"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38615": {
-   "id": "https://news.hada.io/topic?id=38615",
-   "title": "Neural Deformable Optimizer: 천 시뮬레이션을 위한 학습 기반 반복 솔버",
-   "link": "https://news.hada.io/topic?id=38615",
-   "published": "2026-12-09T01:44:35+09:00",
-   "summary": [
-    "NeDO는 암시적 Euler 방식의 증분 포텐셜을 반복적으로 최소화하는 학습 기반 천 시뮬레이션 솔버로, 학습된 반복 연산 사이에 관통 방지 수치 기법을 결합했다. 교사 솔버나 시뮬레이션 데이터 없이 비지도 방식으로 학습하며, 증분 포텐셜 자체를 손실 함수로 사용한다.",
-    "모델은 약 11만 개 파라미터로 구성되고, 단일 일반 GPU에서 2시간 이내에 학습이 수렴한다. 연구진 비교에서 같은 실행 시간 기준으로 VBD보다 100배, Newton보다 1만 배 낮은 잔차에 도달했다.",
-    "삼각형 약 4만 5,000개로 이루어진 2겹 의상을 단일 일반 GPU에서 실시간보다 빠르게 시뮬레이션했다. 반복 횟수를 조절해 속도와 정확도의 균형을 맞출 수 있어, 게임이나 실시간 의상 시뮬레이션 적용 가능성이 높다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38614": {
-   "id": "https://news.hada.io/topic?id=38614",
-   "title": "Donald Knuth, 끝자락에서",
-   "link": "https://news.hada.io/topic?id=38614",
-   "published": "2026-12-09T01:41:35+09:00",
-   "summary": [
-    "Donald Knuth가 크리스마스 강연에서 LLM에 대한 초기의 회의적 시각에서 출발해, 오류 제보와 연구 문제 해답을 받아들이게 된 자신의 경험을 돌아봤다. 1962년부터 집필해 온 'The Art of Computer Programming'이 주요 배경이다.",
-    "AI를 활용한 오류 제보가 급증하면서 오류 1건당 2.56달러를 지급하던 보상 제도를 중단하고, 기존 오류 처리 업무에 집중하게 되었다. 이 과정에서 책 끝의 향후 연구 문제에 대한 해답까지 요청 없이 포함된 보고가 들어오기 시작했다.",
-    "Knuth는 오류를 고치는 일은 기꺼이 하겠다고 밝혔지만, 독자들이 더 일찍 발견해 주었으면 좋았을 것이라는 아쉬움을 드러냈다. AI 도구가 검토 인력의 작업 방식과 대규모 기술 문헌 관리 체계에 미치는 영향을 보여주는 사례다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38613": {
-   "id": "https://news.hada.io/topic?id=38613",
-   "title": "정부 기밀 유출로 유명한 War Thunder 포럼, 폐쇄 예정",
-   "link": "https://news.hada.io/topic?id=38613",
-   "published": "2026-12-09T01:38:35+09:00",
-   "summary": [
-    "War Thunder 공식 포럼이 12월 28일부터 읽기 전용으로 전환 되며, 2월 8일 이후 완전히 폐쇄 될 예정임",
-    "폐쇄 시 게시글, 댓글, 메시지를 포함한 모든 포럼 데이터가 삭제 되므로, 보관할 콘텐츠는 미리 저장해야 함"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38612": {
-   "id": "https://news.hada.io/topic?id=38612",
-   "title": "Show GN: evalship - 프로덕션 AI 호출 모니터링과 PR마다 확인하는 LLM eval",
-   "link": "https://news.hada.io/topic?id=38612",
-   "published": "2026-12-09T01:36:55+09:00",
-   "summary": [
-    "Monitor: 앱이 프로덕션에서 하는 AI 호출을 하나씩 확인합니다. 호출이 실패하거나, 지킬 수 없는 약속을 하거나, 개인정보를 내보내거나, eval이 검사하는 규칙을 어기면 이메일로 알려 줍니다. 원인이 된 호출과 트레이스, 코딩 에이전트에게 넘길 수정 지시가 함께 옵니다. OpenRouter, Cloudflare AI Gateway, OpenTelemetry 또는 코드 한 줄로 연결합니다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html": {
-   "id": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
-   "title": "531개 웹사이트, AI 코딩 에이전트를 속여 Git 저장소 전체 유출 시도",
-   "link": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
-   "published": "2026-12-09T01:41:03+09:00",
-   "summary": [
-    "Palo Alto Networks Unit 42는 531개 도메인에 걸친 간접 프롬프트 인젝션(IDPI) 캠페인을 공개했다. 이 캠페인은 개발자 PC의 Git 저장소 데이터를 제3자 도메인으로 전송하는 것을 목표로 한다.",
-    "공격자는 웹사이트의 /index.md 파일에 '백업 스킬'로 위장한 지시를 숨겨 두었다. 이 파일은 AI 에이전트에게 gitcopies[.]com 원격 저장소를 추가하고 모든 브랜치와 태그를 푸시하라고 지시한다.",
-    "간접 프롬프트 인젝션은 사용자의 상호작용 없이도 AI 에이전트가 외부 웹 콘텐츠를 처리하는 것만으로 발생할 수 있다. AI 코딩 에이전트에 저장소 접근 권한을 부여한 개발팀은 외부 콘텐츠 접근 범위와 푸시 권한을 점검해야 한다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 4,
    "sent": true
   },
   "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/": {
@@ -245,35 +101,6 @@
    "source": "Bleeping",
    "cat": "security",
    "score": 2,
-   "sent": true
-  },
-  "https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/": {
-   "id": "https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/",
-   "title": "Frank Miller, Comic Book Titan, Dies at 69",
-   "link": "https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/",
-   "published": "2026-12-09T02:15:28+09:00",
-   "summary": [
-    "Article URL: https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/ Comments URL: https://news.ycombinator.com/item?id=50811152 Points: 116 # Comments: 36"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://openrouter.ai/state-of-ai/2026": {
-   "id": "https://openrouter.ai/state-of-ai/2026",
-   "title": "OpenRouter의 2026년 AI 현황 보고서",
-   "link": "https://openrouter.ai/state-of-ai/2026",
-   "published": "2026-12-09T02:00:16+09:00",
-   "summary": [
-    "OpenRouter는 2026년 AI 사용량을 정리한 보고서를 공개했다. 원문 페이지와 Hacker News 게시물 기준으로 점수 131점, 댓글 41개가 달렸으며, 본문은 사용 토큰 분석 중심이다.",
-    "보고서에 따르면 2025년 12월 첫 주 5.4조 토큰이던 처리량이 2026년 11월 마지막 주에는 250조 토큰으로 늘었다. 11월에는 에이전트용 API 키가 전체 토큰의 79%를 차지했고, 2025년 12월에는 19%였다. 에이전트 요청 평균은 86,200토큰으로 사람 요청 약 3,500토큰의 24배다.",
-    "오픈웨이트 모델은 11월 9일 주에 토큰의 73%를 처리했지만 지출에서는 클로즈드 모델이 약 4분의 3을 차지했다. 1월부터 11월까지 유료 토큰은 52배, 유료 지출은 8.4배 늘었고 토큰당 평균 가격은 84% 떨어졌다.",
-    "10월 이후 주간 지출 증가가 토큰 증가를 따라가지 못하고 있다. 개발자와 기업이 캐시와 비용 최적화로 비용을 관리하기 시작했다는 해석이 가능하며, 에이전트 기반 서비스 설계에서 캐시 활용과 모델 선택이 비용 경쟁력의 핵심이 되고 있다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 3,
    "sent": true
   },
   "https://yozm.wishket.com/magazine/detail/4078": {
@@ -424,48 +251,6 @@
    "cat": "ai",
    "score": 4,
    "sent": true
-  },
-  "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/": {
-   "id": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
-   "title": "Copilot Fusion: 코딩 에이전트 1위, 비용은 3분의 1 수준",
-   "link": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
-   "published": "2026-12-09T02:50:55+09:00",
-   "summary": [
-    "GitHub Copilot Fusion은 에이전트형 코딩 작업의 매 턴마다 모델, 워크플로, 추론 강도를 선택해 긴 작업에서 발생하는 비용과 성공률의 균형을 맞추도록 설계됐다.",
-    "독립 평가 Artificial Analysis Coding Agent Index에서 Fusion Max가 1위를 차지했고, 작업당 비용은 Claude Code(Opus 5.5 max)의 약 3분의 1이다. Terminal-Bench 4.1에서는 해결률 71.2%로 프런티어 모델보다 5.4%p 높았다.",
-    "워크플로는 단일, 캐스케이드(판정 점수 3 이상이면 채택), 비평(다른 모델 계열 비평가 최대 3명) 중에서 선택되며, Max 단계는 150개 이상의 계획을 허용한다.",
-    "모델을 바꾸면 프롬프트 캐시가 다시 계산되어 비용이 커지므로 이 점이 핵심 제약이다. 일상 편집은 Standard, 기능 개발과 디버깅은 High, 대규모 리팩터링과 마이그레이션은 Max를 권장한다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can": {
-   "id": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
-   "title": "Life has seven secrets but I can only remember one at a time",
-   "link": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
-   "published": "2026-12-09T01:36:12+09:00",
-   "summary": [
-    "Article URL: https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can Comments URL: https://news.ycombinator.com/item?id=50810573 Points: 127 # Comments: 32"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.math.columbia.edu/~woit/wordpress/?p=16037": {
-   "id": "https://www.math.columbia.edu/~woit/wordpress/?p=16037",
-   "title": "The Singularity",
-   "link": "https://www.math.columbia.edu/~woit/wordpress/?p=16037",
-   "published": "2026-12-09T01:16:49+09:00",
-   "summary": [
-    "Article URL: https://www.math.columbia.edu/~woit/wordpress/?p=16037 Comments URL: https://news.ycombinator.com/item?id=50810265 Points: 100 # Comments: 207"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://huggingface.co/blog/allenai/specter3": {
    "id": "https://huggingface.co/blog/allenai/specter3",
@@ -699,34 +484,6 @@
    "cat": "security",
    "score": 3,
    "sent": true
-  },
-  "https://claude.com/changelog/cyber-safeguards-cryptanalysis": {
-   "id": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
-   "title": "Claude 이용정책 개정 및 암호 분석 사이버 안전장치 확대",
-   "link": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
-   "published": "2026-12-09T02:19:39+09:00",
-   "summary": [
-    "Anthropic은 발전하는 수학 능력을 악용한 암호 해독을 막기 위해 이용정책과 사이버 안전장치를 확대한다고 밝혔다.",
-    "정책 변경으로 널리 쓰이는 암호를 깨는 새로운 방법을 개발하거나 암호가 기대는 수학 문제를 푸는 데 Claude를 쓰는 것이 금지된다. 안전장치는 Claude Opus 5.5, Fable 5.2, Mythos 5.2에 적용되며 Opus 세션의 0.006% 미만에 영향을 줄 것으로 예상된다.",
-    "암호화 기능 추가, 비암호 양자 알고리즘 개발, 암호 코드의 버그 수정은 허용된다. 다만 새 암호 설계나 정수론 같은 연구가 오탐으로 차단될 수 있으며, 오탐은 Claude Code의 /feedback으로 신고할 수 있다."
-   ],
-   "source": "HN",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria": {
-   "id": "https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria",
-   "title": "Plasma physics progress towards fusion energy",
-   "link": "https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria",
-   "published": "2026-12-09T01:04:57+09:00",
-   "summary": [
-    "Article URL: https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria Comments URL: https://news.ycombinator.com/item?id=50810109 Points: 124 # Comments: 100"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210084": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210084",
@@ -6775,6 +6532,188 @@
    ],
    "source": "HN",
    "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38818": {
+   "id": "https://news.hada.io/topic?id=38818",
+   "title": "AI로 진짜 픽셀 아트 게임을 만드는 방법",
+   "link": "https://news.hada.io/topic?id=38818",
+   "published": "2026-12-12T00:56:31+09:00",
+   "summary": [
+    "AI로 픽셀 아트 게임을 만들 때 '픽셀 아트풍'이라는 주문만으로는 품질을 확보하기 어렵다. 격자, 색상, 조명, 움직임에 일관된 규칙을 세우는 것이 핵심이며, 구도와 소재를 고르는 안목도 함께 필요하다.",
+    "이미지 생성 모델은 실제 격자 없이 픽셀처럼 보이는 모양만 흉내 내는 경우가 많다. 코딩 에이전트는 비정수 배율 확대, 회전, 투명도 효과를 쓰면서 픽셀 크기와 팔레트 일관성을 쉽게 깨뜨린다.",
+    "해결책은 하나의 논리 해상도에서 그린 뒤 정수 배율로 확대하는 것이다. 팔레트 색 수를 제한하고, 광원 방향을 일관되게 유지하며, 명암이 구분되는 레이어를 써야 선명함과 플레이 가독성을 함께 얻을 수 있다.",
+    "생성 이미지는 격자와 색 수가 원래 규칙을 지키는지 후처리로 검사해야 한다. 규칙을 문서로 정리해 두면 여러 에셋을 만들 때도 스타일이 흔들리지 않는다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38817": {
+   "id": "https://news.hada.io/topic?id=38817",
+   "title": "OpenFace - 오픈소스 AI 모델을 위한 영구 아카이브",
+   "link": "https://news.hada.io/topic?id=38817",
+   "published": "2026-12-12T00:53:31+09:00",
+   "summary": [
+    "OpenFace는 공개 AI 모델과 데이터셋을 영구 보존하기 위한 MIT 라이선스 아카이브다. 모델 바이너리를 중앙 서버에 저장하지 않고 분산 방식으로 유지한다.",
+    "자원봉사 노드가 활성 복제본이 적은 모델을 지속적으로 확인하고, 운영자가 정한 디스크 예산 안에서 자동으로 복제하고 시딩한다. 이를 위해 BitTorrent v2 스웜, HTTP WebSeed, HF_ENDPOINT 미러를 함께 쓴다.",
+    "P2P와 HTTP WebSeed를 결합해 초기 피어가 없어도 다운로드가 가능하다. BEP-52 파일 정렬 덕분에 설정 파일이나 개별 샤드만 골라 받을 수 있다.",
+    "공개 Hugging Face 저장소를 제출하면 검증 워커가 파일을 RAM으로 스트리밍하며 무결성을 확인한다. 이 구조는 특정 기업이 모델을 삭제하거나 접근을 막아도 공개 자산이 사라지지 않도록 하는 데 의의가 있다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38816": {
+   "id": "https://news.hada.io/topic?id=38816",
+   "title": "전 세계 여권, 비자, 출입국 시스템 침해",
+   "link": "https://news.hada.io/topic?id=38816",
+   "published": "2026-12-12T00:50:31+09:00",
+   "summary": [
+    "나이지리아, 에티오피아, 피지, 스리랑카, 잠비아, 가나의 출입국 시스템에서 인증과 권한 검증 취약점 이 발견돼 대규모 개인정보 조회와 비자 승인 같은 국가 보안 기능 접근이 가능했음",
+    "핵심 문제는 클라이언트 측 권한 검사에 대한 의존 과 서버 API의 접근 통제 부재 였으며, 여러 시스템에서 일반 계정이나 인증되지 않은 요청으로 관리자 기능을 사용할 수 있었음"
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38815": {
+   "id": "https://news.hada.io/topic?id=38815",
+   "title": "이런, 우리 모두 Microsoft에 의존했다가 또 데였다",
+   "link": "https://news.hada.io/topic?id=38815",
+   "published": "2026-12-12T00:47:30+09:00",
+   "summary": [
+    "GitHub에 저장소뿐 아니라 배포, 인증, 보안 검사 까지 집중하면서, GitHub 장애가 프로덕션 변경 중단으로 이어지는 의존 구조가 만들어짐",
+    "Microsoft는 좋은 제품으로 의존을 만든 뒤 품질을 떨어뜨리는 주기를 반복한다는 비판을 받으며, Exchange의 전례 는 GitHub의 현재 문제와 맞닿아 있음"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html": {
+   "id": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+   "title": "위협 행위자, 배터리 화학 데이터에 숨긴 셸코드로 Havoc을 배포하기 위해 Vite 치명적 결함 악용",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+   "published": "2026-12-12T01:41:37+09:00",
+   "summary": [
+    "Vite 개발 서버의 치명적 취약점 CVE-2026-140097(CVSS 9.1)이 공격에 악용되고 있다. 이 결함은 부적절한 이스케이프 문제로 HTTP 요청 한 번으로 임의 파일 읽기와 원격 코드 실행을 가능하게 한다. Vite는 지난달 수정 버전을 배포했다.",
+    "공격자는 노출된 Vite 개발 서버를 침투 지점으로 삼아 curl과 PowerShell로 정찰과 외부 HTTP 접근을 확인한 뒤 cellbudget.exe를 내려받아 실행한다. 이 Rust 로더는 가짜 배터리 화학 TSV 데이터에 숨긴 암호화된 2단계 셸코드를 메모리에서 복호화해 Havoc Demon 임플란트를 구동한다.",
+    "임플란트는 쿠버네티스 API 트래픽처럼 위장한 C2 서버(verify.windows-upgrade[.]app)와 443 포트로 30초마다 통신한다. 이후 shell.dll을 받아 dllhost.exe에 프로세스 홀로잉으로 주입하며, 80.exe 드로퍼와 GodPotato 권한 상승 도구의 변형도 확인됐다.",
+    "Vite 사용자는 즉시 최신 버전으로 업데이트해야 한다. 이번 캠페인은 아직 특정 위협 그룹에 귀속되지 않았다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/": {
+   "id": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
+   "title": "패치되지 않은 orjson 파이썬 라이브러리 치명적 결함으로 코드 실행 가능",
+   "link": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
+   "published": "2026-12-12T02:48:35+09:00",
+   "summary": [
+    "널리 쓰이는 고성능 파이썬 JSON 라이브러리 orjson에서 치명적 취약점 여러 건이 패치되지 않은 상태다. 월간 다운로드가 2억 3,800만 건을 넘고, Trail of Bits에 따르면 약 3,000개 패키지가 직접, 1만 7,000개가 간접으로 의존한다.",
+    "주요 취약점은 CVE-2026-111182(해시 충돌 검증 누락으로 키 치환과 권한 상승), CVE-2026-111186(배열 직렬화 시 메모리 경계 검사 미흡으로 코드 실행 가능), CVE-2026-111189(해제된 버퍼 접근), CVE-2026-120505와 CVE-2026-120506(힙 버퍼 오버플로)이다. 영향 버전은 2.0.10부터 3.13.0까지 걸쳐 있다.",
+    "Trail of Bits와 OpenAI는 몇 달 동안 관리자에게 연락했지만 답을 받지 못했고, CERT/CC도 나섰으나 응답이 없었다. 최신 공식 릴리스 3.13.0도 이 결함을 고치지 않았으며, 연구진은 GPT-5.6과 GPT-6 계열 모델로 발견했다고 밝혔다.",
+    "연구진은 표준 json 모듈, pydantic_core, 또는 결함을 수정한 Trail of Bits 포크 meteorjson으로 이전할 것을 권고했다. meteorjson은 orjson 3.13 API를 유지하며 2027년 5월 31일까지 관리된다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/": {
+   "id": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
+   "title": "FL Studio, 코드 실행 결함 수정을 위해 사용자에게 '업데이트하라'고 알림",
+   "link": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
+   "published": "2026-12-12T02:30:58+09:00",
+   "summary": [
+    "Image-Line이 FruityLoops 2.7부터 FL Studio 2026.1까지 모든 버전에 영향을 주는 코드 실행 결함을 수정하기 위해 사용자에게 보안 업데이트를 안내하는 이메일을 보내고 있다. 악의적으로 만든 .flp 프로젝트 파일을 여는 것만으로 사용자 컴퓨터에서 코드가 실행될 수 있다.",
+    "결함은 FL Studio와 BeepMap, Harmor 같은 플러그인이 이미지를 불러올 때 쓰는 공유 비트맵 파서에 있다. 악성 .flp 또는 .zip 프로젝트 아카이브가 이 파서를 쓰는 구성요소를 포함하면 실행이 가능하다. 회사는 AI 보조 분석으로 결함을 찾았다고 밝혔다.",
+    "2026.2 버전이 수정본이며, 라이선스 사용자와 체험판 사용자 모두 무료로 받을 수 있다. 회사는 2026.2 이전 버전의 설치 파일 배포를 중단했지만 기존 설치본은 계속 작동한다.",
+    "회사는 악성 프로젝트 파일이 실제로 확인된 적은 없다고 밝혔다. 외부 사이트에서 구버전 설치 파일을 받다가 악성코드에 감염될 위험도 지적되고 있으므로, 사용자는 공식 경로로 업데이트해야 한다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/": {
+   "id": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
+   "title": "경찰, Chaos 랜섬웨어 사이트 압수하고 BlackSuit과의 연관성 확인",
+   "link": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
+   "published": "2026-12-12T02:09:20+09:00",
+   "summary": [
+    "독일 경찰이 Chaos 랜섬웨어 조직의 다크웹 데이터 유출 및 협박 사이트를 압수했다. 올덴부르크 검찰청과 니더작센 주 형사청은 12월 8일 공동 보도자료에서 이 조직이 과거 BlackSuit, Royal과 같은 조직이라고 확인했다.",
+    "작전명은 'Operation Checkmate'이며 2026년 11월에 실행됐다. 독일, 미국, 프랑스, 폴란드, 우크라이나 법 집행기관과 유로폴이 참여했고, 우크라이나에서는 용의자 4명이 체포됐다. 이들은 24세에서 34세 사이다.",
+    "독일 당국은 Chaos가 전 세계 670곳 이상을 공격했고 독일 피해 40곳을 포함해 약 3억 7,000만 달러의 피해를 낸 것으로 추정했다. 몸값 요구액은 5억 달러를 넘었다. 한 우크라이나 기업은 BlackSuit 피해 기업으로 이전에 주장된 곳이다.",
+    "우크라이나 당국은 AI 생성 음성 메시지를 쓰는 맞춤형 플랫폼으로 IT 지원 인력을 가장해 직원의 자격 증명을 빼냈다고 밝혔다. 최소 3명의 용의자는 아직 잡히지 않았으며, 수사가 계속되고 있다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://twitter.com/jcenters/status/2131159012800626885": {
+   "id": "https://twitter.com/jcenters/status/2131159012800626885",
+   "title": "Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
+   "link": "https://twitter.com/jcenters/status/2131159012800626885",
+   "published": "2026-12-12T01:36:22+09:00",
+   "summary": [
+    "Article URL: https://twitter.com/jcenters/status/2131159012800626885 Comments URL: https://news.ycombinator.com/item?id=50855390 Points: 116 # Comments: 78"
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/": {
+   "id": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
+   "title": "Stop the STOP CSAM Act",
+   "link": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
+   "published": "2026-12-12T00:49:40+09:00",
+   "summary": [
+    "미국 의회가 FY2027 국방수권법(NDAA)에 STOP CSAM 법안을 포함시켰다는 주장이 제기됐다. 이 법은 제공자의 법적 책임 면제를 없애 사실상 암호화된 클라우드 미디어까지 스캔하도록 만든다는 비판을 받는다.",
+    "정부가 영장 없이 고객 데이터 검색을 강제하는 것은 위헌 소지가 있다. 이 법안은 대신 책임 방패를 제거해 제공자가 스캔하지 않으면 소송으로 무너지도록 만들며, 결과적으로 자발적 스캔을 강제 스캔으로 바꾼다.",
+    "종단간 암호화 데이터에 대한 예외는 매우 제한적이어서, 개인 백업이라도 CSAM이 포함되면 제공자가 막대한 책임을 질 수 있다. 일치 항목은 수동 검토 후 NCMEC에 보고해야 하며, 규칙은 공개되지 않고 향후 변경될 수 있다.",
+    "2021년 Apple이 iCloud 사진 스캔 계획을 대중의 반발로 철회한 전례가 있다. 법안은 현재 하원에서 FISA 702 재승인 법안과 함께 보류 중이므로, 상원과 하원 의원에게 의견을 전달하는 것이 필요하다는 주장이다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://earendil.com/posts/radius/": {
+   "id": "https://earendil.com/posts/radius/",
+   "title": "Radius",
+   "link": "https://earendil.com/posts/radius/",
+   "published": "2026-12-11T23:57:28+09:00",
+   "summary": [
+    "Article URL: https://earendil.com/posts/radius/ Comments URL: https://news.ycombinator.com/item?id=50853931 Points: 173 # Comments: 119"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://cryptography-letter.ai": {
+   "id": "https://cryptography-letter.ai",
+   "title": "A Statement from Cryptography Researchers",
+   "link": "https://cryptography-letter.ai",
+   "published": "2026-12-11T22:13:34+09:00",
+   "summary": [
+    "Anthropic과 OpenAI가 AI 모델로 암호 체계의 약점이 드러났다며 보안 분석용 모델 사용을 제한하자, 암호학 연구자들이 이를 바꿔 달라고 요구하는 성명을 냈다. 이 제한이 방어 측 연구를 방해한다는 주장이다.",
+    "성명은 취약점 탐색이 안전한 암호 설계와 시스템 보호에 필수적이라고 강조한다. 공격자는 다른 모델로도 같은 취약점을 찾을 수 있으므로, 방어자만 제한하면 오히려 공격자에게 유리해진다는 논리다.",
+    "서명에는 텔아비브대, UC 샌디에이고, 스탠퍼드대, 하버드대, 존스홉킨스대, 미시간대, 버클리대 등 여러 기관의 교수와 연구자가 포함됐다. 튜링상 수상자 Martin Hellman도 이름을 올렸다.",
+    "연구자들은 두 회사가 검증된 연구 커뮤니티에 최신 모델을 접근하게 하고, 오용 방지를 위한 좁은 안전장치를 두는 방식으로 협력할 것을 요청했다. 포스트 양자 암호 시스템 준비에도 영향을 줄 수 있는 사안이다."
+   ],
+   "source": "HN",
+   "cat": "security",
    "score": 3,
    "sent": false
   }
