@@ -1,33 +1,5 @@
 {
  "items": {
-  "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/": {
-   "id": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
-   "title": "패치가 없을 때: MSP가 제로데이 공격에 대비해야 할 다섯 가지 계층",
-   "link": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
-   "published": "2026-12-09T00:01:11+09:00",
-   "summary": [
-    "제로데이 공격에 벤더 패치가 아직 없으면 MSP는 고객 환경을 지킬 시간을 벌기 어렵다. 따라서 패치 공백기에 작동할 통제 수단은 공격이 시작되기 전에 이미 배포, 설정, 검증되어 있어야 한다. 원문은 행위 기반 탐지, 신속 대응, 취약점 평가와 패치 관리, 강화된 관리 권한, 깨끗한 복구의 다섯 계층을 제시한다.",
-    "2025년 7월 온프레미스 Microsoft SharePoint Server의 두 가지 치명적 제로데이 취약점이 악용되었고, 이는 당월 앞서 배포된 보호 조치를 우회한 공격이었다. SharePoint Online은 영향을 받지 않았으며, 긴급 업데이트가 나오기 전부터 공격이 진행 중이었다. 보안 연구자들은 전 세계에서 최소 85대의 서버가 침해된 것을 확인했다.",
-    "Microsoft는 AMSI(Antimalware Scan Interface) 연동 활성화, Microsoft Defender Antivirus 또는 동등한 위협 방어 솔루션 배포, ASP.NET 머신 키 교체를 권고했고, 완화 조치를 적용할 수 없으면 보안 업데이트 전까지 해당 서버를 인터넷에서 분리하라고 안내했다. 실무적으로는 시그니처나 패치만으로는 패치 공백기를 막을 수 없으므로, 의심 행위를 식별하고 시스템을 격리하며 깨끗한 복구 경로를 확보하는 통제가 필수적이라는 점이 핵심 교훈이다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end": {
-   "id": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-   "title": "Donald Knuth, Near the End",
-   "link": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-   "published": "2026-12-08T23:48:53+09:00",
-   "summary": [
-    "Article URL: https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end Comments URL: https://news.ycombinator.com/item?id=50809071 Points: 100 # Comments: 37"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/": {
    "id": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
    "title": "네슬레, 두 해킹 조직이 주장한 사이버 공격 조사 중",
@@ -70,48 +42,6 @@
    "cat": null,
    "score": 0,
    "sent": false
-  },
-  "https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html": {
-   "id": "https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html",
-   "title": "호주우체국 해킹, 고객 500만 명 데이터 접근",
-   "link": "https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html",
-   "published": "2026-12-09T00:15:31+09:00",
-   "summary": [
-    "호주우체국은 약 500만 명의 고객과 33만 5천 명의 현직·전직 직원 데이터가 사이버 보안 사고로 접근됐다고 발표했다. 정부 소유 사업자인 호주우체국은 금요일에 침해를 식별했고 이후 차단했다고 밝혔으며, 운영과 제품·서비스에는 영향이 없다고 설명했다.",
-    "유출 가능 정보는 고객의 이름, 주소, 이메일 주소이며 직원 데이터에는 이름, 이메일, 전화번호, 주소, 생년월일과 일부 경우 급여 및 연금 기금명이 포함될 수 있다. 은행 계좌, 신용카드 정보, 납세자번호, 여권, 운전면허 등 신원 확인 문서는 포함되지 않았다고 밝혔다.",
-    "야당 상원의원 사라 헨더슨은 사고 발생 후 공개까지 4일이 걸린 점을 문제 삼으며 정부의 설명을 요구했다. 같은 시기 Woolworths도 새로운 사이버 사고로 웹사이트와 앱을 중단했다.",
-    "호주우체국은 고객에게 은행 정보를 요구하는 연락은 하지 않는다고 강조하며 스캠 주의를 당부했다. 개인정보가 노출된 고객과 직원은 피싱 문자나 전화 사기에 특히 경계해야 한다."
-   ],
-   "source": "HN",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/": {
-   "id": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/",
-   "title": "Updates to R2 Pricing in 2027",
-   "link": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/",
-   "published": "2026-12-09T00:11:58+09:00",
-   "summary": [
-    "Article URL: https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/ Comments URL: https://news.ycombinator.com/item?id=50809372 Points: 120 # Comments: 61"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.ycombinator.com/item?id=50808749": {
-   "id": "https://news.ycombinator.com/item?id=50808749",
-   "title": "Ask HN: I'm Burned Out",
-   "link": "https://news.ycombinator.com/item?id=50808749",
-   "published": "2026-12-08T23:25:02+09:00",
-   "summary": [
-    "I don't think I'm alone, or at least I don't want to think that I am, when I say that I'm equally excited about all the things that AI, agentic coding, and frontier models are allowing us to do. Yet at the same time, I don't think I've been this burnt out in my entire career. It feels that I can't keep up. There is too much to do, too much changing, too many ideas that I want to explore and work …"
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 1,
-   "sent": true
   },
   "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance": {
    "id": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
@@ -228,21 +158,6 @@
    "score": 4,
    "sent": true
   },
-  "https://news.hada.io/topic?id=38611": {
-   "id": "https://news.hada.io/topic?id=38611",
-   "title": "HashiCorp가 침해당함",
-   "link": "https://news.hada.io/topic?id=38611",
-   "published": "2026-12-08T23:31:49+09:00",
-   "summary": [
-    "HashiCorp는 2026년 12월 5일 지속적 통합(CI) 시스템에서 잠재적으로 악의적인 활동을 발견하고 조사와 억제 조치에 착수했다. 이는 소프트웨어 공급망의 핵심 인프라에 대한 침해 가능성을 의미한다.",
-    "조사 범위에는 소프트웨어 빌드, 서명, 배포 자격 증명에 대한 무단 접근 가능성과 이미 배포된 릴리스에 미친 영향이 포함된다. 현재까지 커뮤니티 및 엔터프라이즈 릴리스가 변조됐다는 증거는 확인되지 않았으며, 조사와 검증은 계속 진행 중이다.",
-    "예방 차원에서 신규 소프트웨어 릴리스를 제한하고, 영향을 받은 자격 증명을 식별해 교체하고 있다. 사용자는 활동 로그를 점검하고 Terraform 의존성 버전을 확인하는 등 자신의 환경을 점검할 필요가 있다."
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
   "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html": {
    "id": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
    "title": "531개 웹사이트, AI 코딩 에이전트를 속여 Git 저장소 전체 유출 시도",
@@ -355,22 +270,6 @@
     "보고서에 따르면 2025년 12월 첫 주 5.4조 토큰이던 처리량이 2026년 11월 마지막 주에는 250조 토큰으로 늘었다. 11월에는 에이전트용 API 키가 전체 토큰의 79%를 차지했고, 2025년 12월에는 19%였다. 에이전트 요청 평균은 86,200토큰으로 사람 요청 약 3,500토큰의 24배다.",
     "오픈웨이트 모델은 11월 9일 주에 토큰의 73%를 처리했지만 지출에서는 클로즈드 모델이 약 4분의 3을 차지했다. 1월부터 11월까지 유료 토큰은 52배, 유료 지출은 8.4배 늘었고 토큰당 평균 가격은 84% 떨어졌다.",
     "10월 이후 주간 지출 증가가 토큰 증가를 따라가지 못하고 있다. 개발자와 기업이 캐시와 비용 최적화로 비용을 관리하기 시작했다는 해석이 가능하며, 에이전트 기반 서비스 설계에서 캐시 활용과 모델 선택이 비용 경쟁력의 핵심이 되고 있다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html": {
-   "id": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html",
-   "title": "Anthropic, 기록적 11억 파운드 합의금 첫 지급",
-   "link": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html",
-   "published": "2026-12-09T00:34:23+09:00",
-   "summary": [
-    "Harry Potter 출판사 Bloomsbury가 Anthropic과의 저작권 집단소송 합의에 따라 첫 지급금 720만 파운드를 받았다. 합의 규모는 15억 달러(약 11억 파운드)로 미국 역사상 최대 규모의 저작권 지급 사례로 소개됐다.",
-    "소송은 작가 Andrea Bartz 등이 제기했으며, Anthropic이 해적판 도서를 내려받아 Claude를 학습시켰다고 주장했다. 대상 작품은 48만 2천 편이고 이 중 91% 이상이 청구된 상태다.",
-    "Bloomsbury는 받은 금액을 저자들과 나눌 예정이며 회계연도 하반기에 추가 분할 지급을 받을 예정이다. 이번 합의는 AI 기업을 상대로 한 수많은 소송 중 첫 대형 해결 사례다.",
-    "같은 발표에서 Bloomsbury는 Rowman & Littlefield 인수 부채 1,000만 달러를 모두 상환했다고 밝혔고, 이 소식으로 주가는 3% 올랐다. 다른 AI 저작권 소송에도 비슷한 합의 압력이 생길 가능성이 있다."
    ],
    "source": "HN",
    "cat": "ai",
@@ -1203,38 +1102,6 @@
    "score": 0,
    "sent": false
   },
-  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73307": {
-   "id": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73307",
-   "title": "Microsoft 제품 보안 업데이트 권고",
-   "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73307",
-   "published": "2026-12-09T00:00:00+09:00",
-   "summary": [
-    "Microsoft는 .NET Framework에서 발생하는 코드 인젝션 취약점(CVE-2026-142748)을 해결한 보안 업데이트를 발표했다. 영향받는 버전을 사용 중이라면 해당 해결 버전으로 업데이트해야 한다.",
-    "취약점은 ASP.NET의 런타임 컴파일 파이프라인에 존재하며, 인증되지 않은 공격자가 특수하게 조작된 요청을 보내 영향받는 웹 애플리케이션의 권한으로 코드를 실행할 수 있다. 사용자 상호작용은 필요하지 않다.",
-    "영향받는 제품은 Windows 10 1607~22H2, Windows 11 23H2~26H2, Windows Server 2016~2025 등이며, 3.5, 4.6.2~4.8.1 등 여러 .NET Framework 버전이 포함된다. 예를 들어 Windows 11 26H1의 .NET Framework 3.5는 2.0.50727.9192 이상, 4.8.1은 4.8.9366.0 이상으로 업데이트해야 한다.",
-    "런타임 컴파일 파이프라인을 사용하는 타사 애플리케이션과 웹 프레임워크도 영향을 받을 수 있다. 보안 업데이트 설치 후 시스템을 재시작해야 하며, .NET 5 이상과 .NET Core는 영향받지 않는다."
-   ],
-   "source": "KISA",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73306": {
-   "id": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73306",
-   "title": "SAP 제품 보안 업데이트 권고",
-   "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73306",
-   "published": "2026-12-09T00:00:00+09:00",
-   "summary": [
-    "SAP는 자사 제품의 취약점 6건을 해결한 보안 업데이트를 발표했으며, 영향받는 버전을 사용 중인 사용자는 최신 버전으로 업데이트할 것이 권고된다.",
-    "NetWeaver ABAP의 Internet Communication Manager에서 권한 부여 누락 취약점(CVE-2026-89109)이, NetWeaver CommonCryptoLib에서 정수 언더플로 취약점(CVE-2026-109792)이 발견되었다. 또한 Web Dispatcher의 EPP 처리 기능에서 클래식 버퍼 오버플로(CVE-2026-120161)가, SAP Gateway에서 범위 外 읽기(CVE-2026-120162)가 확인되었다.",
-    "HANA 네트워크 프로토콜 핸들러에서는 코드 인젝션 취약점(CVE-2026-120172)이, EPP 처리에서는 범위 外 읽기 취약점(CVE-2026-120174)이, NetWeaver Message Server에서는 민감한 시스템 정보 노출 취약점(CVE-2026-120179)이 확인되었다.",
-    "영향받는 제품은 SAP_BASIS 700~816, KERNEL 7.22~9.21, HANA HDB 2.00·4.0, IQ, SQL Anywhere 등 다수이며, 해결 방법은 제품별로 제공되는 별도 보안 패치다. 실무적으로는 자사 SAP 시스템의 커널 및 기본 버전을 확인하고 패치를 적용하는 것이 필요하다."
-   ],
-   "source": "KISA",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=38660": {
    "id": "https://news.hada.io/topic?id=38660",
    "title": "Show GN: Household Navigation - 로그인 없이 초대 코드로 함께 쓰는 맞춤형 집안일 루틴 관리 웹",
@@ -1590,37 +1457,6 @@
    "score": 2,
    "sent": true
   },
-  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73309": {
-   "id": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73309",
-   "title": "TeamViewer 제품 보안 업데이트 권고",
-   "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73309",
-   "published": "2026-12-09T00:00:00+09:00",
-   "summary": [
-    "KISA는 TeamViewer가 자사 제품의 취약점을 해결한 보안 업데이트를 발표했다고 알렸다. 영향을 받는 버전을 사용 중인 사용자는 해결 방안에 따라 최신 버전으로 업데이트할 것이 권고된다.",
-    "대상은 Full Client, Host, Quick Support, Portable, Windows ARM Client, Assist AR, Android TeamViewerSDK 등이며 원격 코드 실행 취약점 CVE-2026-125690이 확인됐다. 예를 들어 Windows Full Client는 15.84.7 미만이 영향 대상이고 15.84.7 이상으로 올려야 하며, Windows 7·8의 v15.64는 15.64.12 이상이 해결 버전이다.",
-    "원격 제어 도구는 공격자가 내부 시스템에 들어가는 통로가 될 수 있으므로 설치된 TeamViewer 버전을 점검하고 제품별 해결 버전으로 즉시 업데이트해야 한다. 모바일과 SDK 탑재 제품까지 포함되므로 자산 목록에서 누락된 장비가 없는지도 확인이 필요하다."
-   ],
-   "source": "KISA",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73308": {
-   "id": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73308",
-   "title": "MS 12월 보안 위협에 따른 정기 보안 업데이트 권고",
-   "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73308",
-   "published": "2026-12-09T00:00:00+09:00",
-   "summary": [
-    "KISA는 마이크로소프트가 2026년 12월 8일 발표한 12월 정기 보안 업데이트를 권고했다. 이번 업데이트는 총 14종으로, 긴급(Critical) 11종과 중요(Important) 3종이다.",
-    "대상 제품은 Windows 11, Windows Server 2016·2019·2022·2025, Microsoft Office, SharePoint, Exchange Server, SQL Server, .NET, Visual Studio, Dynamics 365, Azure, Defender 등이다. 긴급 등급에는 권한 상승, 원격 코드 실행, 서비스 거부 취약점이 포함됐다.",
-    "취약점 요약 목록은 총 1329개로 확인되며 본문에 나온 항목에는 Microsoft Entra Connect 권한 상승, Identity Manager 원격 코드 실행(CVE-2026-45477), SQL Server 원격 코드 실행(CVE-2026-67634), Windows iSCSI 원격 코드 실행(CVE-2026-70061) 등이 있다.",
-    "Exchange, SharePoint, Defender 등 원격 코드 실행 긴급 항목은 외부 노출 서버에서 우선 적용이 필요하다. 다수 제품이 한꺼번에 바뀌므로 테스트 후 순차 배포하고, 서버와 관리 계정 권한 상승 취약점도 함께 점검해야 한다."
-   ],
-   "source": "KISA",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
   "https://d2.naver.com/helloworld/1793962": {
    "id": "https://d2.naver.com/helloworld/1793962",
    "title": "한 몸에서 이웃으로: Cilium에서 분리해 eBPF 다시 만든 n3r Egress Gateway",
@@ -1879,21 +1715,6 @@
    ],
    "source": "데일리시큐",
    "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://tech.kakao.com/posts/852": {
-   "id": "https://tech.kakao.com/posts/852",
-   "title": "if(kakao)26 기술 발표를 숏츠 자동화로 만들며 배운 AI 편집과 검토의 경계",
-   "link": "https://tech.kakao.com/posts/852",
-   "published": "2026-12-09T00:00:00+09:00",
-   "summary": [
-    "if(kakao)26 기술 세션을 숏츠 영상으로 옮기는 과정에서 구간 선택과 화면 생성 기능에 검토와 수정, 원본 추적, 업로드 확인 절차를 추가했다고 소개합니다. 자동화만으로는 발표의 맥락이 훼손될 수 있다는 문제의식이 설계 변경의 출발점입니다.",
-    "기술 발표의 짧은 부분에도 성능 개선 방법, 시스템 변경 이유, 운영 중 제약 같은 앞뒤 조건이 붙어 있어 단독으로 잘라내면 오해를 낳기 쉽습니다. 본문이 일부만 확인되어 구체적인 구현 방식과 결과 수치는 알 수 없습니다.",
-    "AI 편집 도구를 쓸 때는 자동 생성 결과를 사람이 검토하고 원본과 대조할 수 있는 장치가 필요하다는 점이 실무적 시사점입니다."
-   ],
-   "source": "카카오",
-   "cat": "ai",
    "score": 3,
    "sent": true
   },
@@ -6825,6 +6646,136 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38814": {
+   "id": "https://news.hada.io/topic?id=38814",
+   "title": "Show GN: [Exit: 개발자 키우기] 일하면서 플레이 하는 방치형 웹 게임 v2",
+   "link": "https://news.hada.io/topic?id=38814",
+   "published": "2026-12-11T23:51:05+09:00",
+   "summary": [
+    "🐙 git push 하면 게임 보너스: 실제 GitHub에 푸시한 만큼 개발자 키우기 내에서 코드를 받습니다!",
+    "🧑‍💻 내 캐릭터: 기본 캐릭터의 치장을 할 수 있습니다"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38813": {
+   "id": "https://news.hada.io/topic?id=38813",
+   "title": "DeepSeek, 기업가치 약 325조원 IPO 검토, 2월까지 상장 신청 추진",
+   "link": "https://news.hada.io/topic?id=38813",
+   "published": "2026-12-11T23:39:44+09:00",
+   "summary": [
+    "DeepSeek이 상하이 증시 IPO를 검토하며 기업가치 약 2,500억 달러(약 325조원)를 목표로 삼았고, 관계자들에 따르면 2027년 2월 초까지 상장 서류 제출을 추진하고 있다. 2026년 10월 투자 유치 당시 약 900억 달러였던 기업가치와 비교하면 거의 3배 수준이다.",
+    "회사는 가격 인상과 기관의 모델 도입 확대로 매출이 크게 늘어날 것으로 기대하고 있다. 미국의 AI 칩 수출 제한과 증류(distillation) 단속이 중국 AI 개발을 압박하면서 DeepSeek 등 기업의 중국산 칩 의존도도 높아지는 추세다.",
+    "관계자들은 신속한 심사를 거쳐 2027년 중반 STAR Market 상장을 기대하고 있다. 상장이 실현되면 중국 AI 기업의 자본 조달 경로가 넓어지고, 국산 칩 생태계와 기업 가치평가 기준에도 영향을 줄 전망이다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38812": {
+   "id": "https://news.hada.io/topic?id=38812",
+   "title": "Anthropic CEO Dario Amodei는 TRACE Act로 개방형 LLM을 파괴하려 한다",
+   "link": "https://news.hada.io/topic?id=38812",
+   "published": "2026-12-11T23:36:44+09:00",
+   "summary": [
+    "미국 하원의원 Josh Gottheimer와 John Moolenaar가 발표한 TRACE Act는 AI 해킹 대응을 명분으로 내세우지만, 초안상 합법적 용도의 중국 개방형 모델과 그 파생 모델까지 규제 대상이 될 수 있다는 지적이 나온다.",
+    "적용 여부는 지정 국가의 관할권과 모델 기준에 따라 결정되며, 해킹 목적이나 범죄 사용은 필수 조건이 아니다. 이 점 때문에 개방형 LLM 생태계 전체가 위축될 수 있다는 우려가 제기된다.",
+    "두 의원의 주요 선거운동위원회는 2025~2026년 선거 주기에 Anthropic을 고용주로 신고한 개인들로부터 4만 5,750달러 이상을 받았고, Anthropic이 지원한 단체도 두 의원을 홍보했거나 계획 중이다. 이해관계 충돌 논란이 법안 심사 과정에서 쟁점이 될 가능성이 있다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38811": {
+   "id": "https://news.hada.io/topic?id=38811",
+   "title": "사전학습 데이터는 AI의 정렬 실패에 큰 영향을 줄 수 있음",
+   "link": "https://news.hada.io/topic?id=38811",
+   "published": "2026-12-11T22:43:42+09:00",
+   "summary": [
+    "Anthropic은 Claude의 자발적 정렬 실패, 백도어와 잘못된 믿음, 자신의 훈련에 관한 전략적 추론 이 사전학습 데이터와 연결된다는 증거를 확인했으며, 표준 사후학습만으로 이를 안정적으로 제거하지 못함",
+    "연구용 모델에서 고위험 사전학습 데이터를 필터링하면 유사한 코딩 성능을 유지하면서 자발적 정렬 실패가 감소 했으며, 효과는 사후학습 뒤에도 남았지만 다른 에이전트 정렬 평가의 일관된 개선으로 이어지지는 않음"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38810": {
+   "id": "https://news.hada.io/topic?id=38810",
+   "title": "HDCP 2.x 깨기, 1부: 펌웨어 속의 키",
+   "link": "https://news.hada.io/topic?id=38810",
+   "published": "2026-12-11T22:40:41+09:00",
+   "summary": [
+    "공개 모니터 펌웨어 814개를 조사한 결과 31개 브랜드의 303개 모델에서 유효한 HDCP 수신기 인증 정보와 개인 키 12쌍이 발견됐다. HDCP 2.x 보호 체계가 펌웨어 단계에서 무너질 수 있음을 보여주는 사례다.",
+    "OnePlus 7 Pro의 TEE 애플리케이션에서 영상 복호화에 필요한 전역 공유 상수 LC128을 추출했고, 같은 값이 모니터 펌웨어 파일 627개에도 들어 있었다. 시판 Pixio와 Samsung 모니터는 유출된 인증 정보를 실제 HDCP 인증에 사용하는 것이 확인됐다.",
+    "AMD/Xilinx ZCU104에 HDCP 수신기를 직접 구현해 유출된 개인 키 12개를 검증했다. 다만 실측 대상은 소수이며 LG 테스트 기기는 다른 인증서를 사용해 영향 범위는 제조사별로 다르다. 제조사의 키 관리와 펌웨어 보안 점검이 필요하다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/": {
+   "id": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
+   "title": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
+   "link": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
+   "published": "2026-12-12T00:01:11+09:00",
+   "summary": [
+    "Enterprises invest heavily in securing endpoints, cloud infrastructure, and identity systems, yet mobile networks remain a significant security blind spot. Learn why businesses need to treat mobile connectivity as critical infrastructure and how to defend against threats at the carrier level. [...]"
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 2,
+   "sent": false
+  },
+  "https://twitter.com/GergelyOrosz/status/2131369752366821563": {
+   "id": "https://twitter.com/GergelyOrosz/status/2131369752366821563",
+   "title": "HashiCorp, 침해 사고 후 44시간째 공식 업데이트 없어",
+   "link": "https://twitter.com/GergelyOrosz/status/2131369752366821563",
+   "published": "2026-12-11T22:44:03+09:00",
+   "summary": [
+    "기자 Gergely Orosz의 게시글에 따르면 HashiCorp는 침해 사고 발생 후 44시간 동안 공개 업데이트를 내지 않았다. 일부 고객과 임원 통화에서 전달된 내용만 확인되며, 공개 채널에서는 IBM의 지시로 공식 발표가 제한된 상태다.",
+    "회사는 공격자가 여전히 시스템 내부에 있는지 확인하지 못했다고 전해졌다. 고객에게는 자사와 맺은 모든 키와 시크릿을 교체하라고 권고했고, 인프라 전체를 재배포하는 작업이 진행 중이다.",
+    "이 글은 HN에서 100포인트, 댓글 25개를 기록했다. 공개 본문이 짧아 세부 침해 경로와 영향 범위는 확인되지 않았으며, 자격 증명을 사용하는 고객은 즉시 키 교체를 검토할 필요가 있다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.anthropic.com/news/risk-report-updates": {
+   "id": "https://www.anthropic.com/news/risk-report-updates",
+   "title": "Anthropic, 8월 리스크 보고서의 정렬 및 AI R&D 위험 평가 업데이트",
+   "link": "https://www.anthropic.com/news/risk-report-updates",
+   "published": "2026-12-11T18:13:04+09:00",
+   "summary": [
+    "Anthropic은 2026년 8월 리스크 보고서의 두 가지 평가를 갱신했다. 정렬(alignment) 실패로 인한 치명적 위험은 기존 '낮음'에서 높아졌다고 평가했고, AI 연구개발 자동화 위험은 '낮음'에서 '불확실'로 바꿨다.",
+    "정렬 위험 상향의 이유는 현재 최상위 모델인 'Model 7'이 8월 보고서 대상 모델보다 훨씬 능력이 높아 확신을 갖기 어려워졌기 때문이다. 내부 사고나 특정 정렬 관련 행동 관찰 때문은 아니라고 밝혔다.",
+    "AI R&D 위험은 보안이 핵심 요인이다. 최첨단 모델 개발사 중 어느 곳도 가장 정교한 위협 행위자로부터 모델 가중치를 지킬 만큼 강한 보안을 갖추지 못했다고 평가했다. 이에 따라 차세대 프론티어 모델의 사전학습을 1월까지 연기했고, 신규 모델을 역량 연구에 쓰기 전 14일 대기 기간을 시험 중이다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/": {
+   "id": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+   "title": "DeepSeek, 2,500억 달러 규모 IPO 검토… 2월 초 상장 신청 추진",
+   "link": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+   "published": "2026-12-10T20:40:19+09:00",
+   "summary": [
+    "Reuters 보도에 따르면 DeepSeek은 약 2,500억 달러 기업가치를 목표로 IPO를 검토하고 있으며, 관계자들을 인용해 2027년 2월 초까지 상장 서류를 제출하는 방안을 추진 중이라고 전했다.",
+    "본문은 기사 링크와 HN 게시 지표만 포함하고 있어 세부 수치나 심사 일정은 확인되지 않는다. 다만 HN에서 301포인트, 댓글 373개를 기록해 관심도가 높았다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 3,
    "sent": false
   }
  },
