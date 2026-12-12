@@ -1,93 +1,5 @@
 {
  "items": {
-  "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html": {
-   "id": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
-   "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
-   "link": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
-   "published": "2026-12-09T20:30:00+09:00",
-   "summary": [
-    "For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough for a once-a-year snapshot to stay roughly accurate. That is no longer true. As the gap between discovery and exploitation narrows to three days or less, that mismatch shows why security teams need greater validation capabilities and continual"
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 2,
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html": {
-   "id": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
-   "title": "심각한 ASP.NET NemesIIS 취약점, 공개 몇 시간 만에 익스플로잇 시도 포착",
-   "link": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
-   "published": "2026-12-09T20:26:24+09:00",
-   "summary": [
-    "클래식 ASP.NET에 영향을 주는 심각한 취약점이 패치된 지 24시간도 되지 않아 실제 공격 시도가 확인되었습니다. 취약점은 CVE-2026-142748(CVSS 9.8)으로, ASP.NET이 활성화된 Microsoft IIS 서버에서 인증 없이 원격 코드 실행이 가능한 결함입니다.",
-    "Searchlight Cyber가 OpenAI의 Daybreak AI 모델로 발견해 NemesIIS라는 코드명을 붙였고, Microsoft는 2026년 12월 Patch Tuesday에서 수정했습니다. .NET 5 이상과 .NET Core는 영향을 받지 않으며, 런타임 컴파일을 허용하는 .NET Framework 기반 ASP.NET 앱이 대상입니다.",
-    "Previdian 센서에서는 16개 고유 IP 주소에서 126건의 익스플로잇 시도가 확인되었고, HTTP 응답의 식별 문자열로 원격 코드 실행 여부를 검증하는 형태였습니다. 아직 성공은 확인되지 않았지만 취약점이 프레임워크 자체에 있어 악성코드 배포 증거를 기다리지 말고 즉시 패치를 우선해야 합니다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html": {
-   "id": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
-   "title": "WordPress 플러그인 알림 피드 오염으로 숨겨진 관리자 계정 심기",
-   "link": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
-   "published": "2026-12-09T20:07:42+09:00",
-   "summary": [
-    "ExtendThemes 생태계의 WordPress 플러그인 8종이 대시보드 프로모션 알림을 가져오는 원격 알림 피드를 오염시켜 공급망 공격이 벌어졌습니다. 공격자는 WordPress.org의 플러그인 소스 코드는 건드리지 않고 벤더 운영 알림 피드에 악성 알림을 주입했습니다.",
-    "악성 알림이 표시되면 로그인한 관리자의 브라우저에서 임의 JavaScript가 실행되어 가짜 플러그인 설치, 보이는 관리자 계정과 숨겨진 두 번째 관리자 계정 생성, 자격 증명의 C2 서버 전송이 이루어집니다. 최초 침해는 2026년 12월 6일에 보고되었고, Kubio 2.9.5 이하 등이 영향을 받습니다.",
-    "모든 플러그인은 알림 메시지 필드의 출력 이스케이프 누락으로 인한 XSS 취약점을 갖고 있으며, 레거시 4종은 HTTP로 피드를 가져와 중간자 변조 위험도 있습니다. 관리자는 Kubio 2.9.5.1 이상(최신 2.9.6)으로 업데이트하고 비정상 관리자 계정과 세션 탈취 흔적을 점검해야 합니다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/": {
-   "id": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
-   "title": "Emperador 랜섬웨어, 새 도구 SystemKiller로 보안 제품 무력화",
-   "link": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
-   "published": "2026-12-09T20:00:00+09:00",
-   "summary": [
-    "비교적 새로운 랜섬웨어 조직 Emperador는 Microsoft 서명을 받은 맞춤형 도구 SystemKiller로 30여 개 벤더의 보안 제품을 암호화 전에 무력화하고 있습니다. 한 금융 서비스 기업을 침해한 뒤 같은 그룹의 제조사로 측면 이동해 두 조직에 Rust 기반 암호화기를 배포했습니다.",
-    "SystemKiller는 오픈소스 DefenderKiller를 확장한 BYOVD 도구로, 서명된 KSLDriver.sys 커널 드라이버로 커널 권한을 얻습니다. 1,210개 프로세스 이름 중 138개를 식별했고, Microsoft, CrowdStrike, SentinelOne, ESET, Kaspersky 등의 프로세스를 5초마다 반복 종료하며 재시작을 막습니다.",
-    "암호화기는 ChaCha20과 하드코딩된 32바이트 키를 사용하며 Windows와 Linux용이 있고, 백업과 섀도 복사본, Safe Mode를 비활성화합니다. 8월부터 활동해 데이터 유출 사이트에 63개 피해자를 올렸고, CIS 국가 12곳을 제외해 러시아 연관 가능성이 제기됩니다. 방어팀은 취약 드라이버 차단과 공개된 IoC 점검을 우선해야 합니다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/": {
-   "id": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
-   "title": "Ivanti, ITSM 최고 심각도 원격 코드 실행 취약점 경고",
-   "link": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
-   "published": "2026-12-09T19:50:25+09:00",
-   "summary": [
-    "Ivanti가 IT 서비스 관리(ITSM) 플랫폼의 최고 심각도 취약점을 패치했습니다. CVE-2026-126124는 신뢰되지 않은 데이터의 역직렬화 결함으로, 인증되지 않은 공격자가 낮은 복잡도로 악용해 원격 코드 실행을 할 수 있습니다.",
-    "같은 권고에서 CVE-2026-126125, 126126, 126127 등 고위험 SQL 인젝션 3건도 수정되었습니다. 낮은 권한의 원격 공격자가 임의 SQL 구문을 실행할 수 있으며, 패치 전 실제 악용 증거는 확인되지 않았습니다.",
-    "클라우드 ITSM은 11월 8일 이미 업데이트되어 추가 조치가 필요 없고, 온프레미스 고객은 버전별 Nov 2026 보안 패치를 적용해야 합니다. Ivanti 제품은 과거 Connect Secure 제로데이가 연쇄 공격에 쓰인 전례가 있고 CISA는 38개 취약점을 악용 확인 목록에 올렸으므로 조기 패치가 중요합니다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210115": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210115",
-   "title": "랜섬웨어 조직 ‘건라’, 현대코퍼레이션 자회사 루치노바 해킹 주장…1TB 탈취 위협",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210115",
-   "published": "2026-12-09T19:30:35+09:00",
-   "summary": [
-    "랜섬웨어 조직 건라(Gunra)가 현대코퍼레이션의 자동차 부품 자회사 루치노바(Lucinova)를 해킹해 1TB 규모 데이터를 탈취했다고 주장했습니다. 12월 9일 건라의 다크웹 피해 기업 목록에 신규 등재되었으며, 약 3일 카운트다운이 표시되어 있습니다.",
-    "루치노바는 2006년 설립된 자동차 조명 부품 기업으로, 2025년 현대코퍼레이션이 인수했고 올해 초 사명을 시그마다에서 바꿨습니다. 차량용 엠비언트 라이트와 도어스커프, 가니시 램프 등을 현대차와 기아에 공급하고 있습니다.",
-    "다만 실제 시스템 침해와 데이터 유출 여부는 확인되지 않았고, 구체적인 탈취 내역과 금전 요구액도 공개되지 않았습니다. 공급망에 속한 기업인 만큼 설계와 연구개발 자료, 고객사 정보 반출 여부를 해당 기업과 관계기관이 조사해야 하며, 건라는 2025년 4월부터 활동이 확인된 조직입니다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=38672": {
    "id": "https://news.hada.io/topic?id=38672",
    "title": "Kodak, 장기 기록 보존을 위한 마이크로필름 생산 재개",
@@ -96,62 +8,6 @@
    "summary": [
     "Kodak이 마이크로필름 제조에 복귀 함. 정부 기관, 대학, 도서관 등이 디지털 저장과 아날로그 보존을 병행해 사이버 공격과 데이터 손실에 대비하도록 지원함",
     "새 제품군은 2027년부터 전 세계에 공급 될 예정이며, 영국의 마이크로필름 및 디지털화 전문업체 Genus 가 독점 유통을 맡음"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38670": {
-   "id": "https://news.hada.io/topic?id=38670",
-   "title": "War Thunder 공식 포럼 폐쇄",
-   "link": "https://news.hada.io/topic?id=38670",
-   "published": "2026-12-09T20:38:34+09:00",
-   "summary": [
-    "War Thunder 공식 포럼 이 12월 28일부터 읽기 전용으로 전환되며, 2월 8일 이후 완전히 삭제될 예정임",
-    "포럼 삭제 시 게시물, 댓글, 메시지를 포함한 모든 포럼 데이터 가 삭제되므로, 보관할 콘텐츠는 미리 저장해야 함"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38669": {
-   "id": "https://news.hada.io/topic?id=38669",
-   "title": "AI에 반대하는 동기가 궁금하다",
-   "link": "https://news.hada.io/topic?id=38669",
-   "published": "2026-12-09T20:35:34+09:00",
-   "summary": [
-    "John Carmack은 AI 반대의 동기 가 경제적 위협만으로 설명되지는 않으며, 연대 의식이나 집단 역학이 독립적 판단 대신 동기화된 추론을 증폭하는 듯하다고 봄",
-    "도구의 발전 은 창작의 중심에 있었으며, 기존 기술의 대체와 가치 하락으로 일부가 불이익을 받더라도 전체적으로는 그 대가를 치를 가치가 있다고 봄"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38668": {
-   "id": "https://news.hada.io/topic?id=38668",
-   "title": "TPDE로 rustc 속도 높이기",
-   "link": "https://news.hada.io/topic?id=38668",
-   "published": "2026-12-09T20:02:37+09:00",
-   "summary": [
-    "TPDE 는 LLVM과 같은 IR을 사용하는 대체 코드 생성 백엔드로, 낮은 최적화 수준의 디버그 빌드에서 Clang과 rustc의 백엔드 작업을 LLVM보다 10~20배 빠르게 처리함",
-    "초기 통합에서는 백엔드 작업량이 크게 줄어도 전체 컴파일 시간은 거의 줄지 않았으며, 직렬 IR 생성 때문에 빨라진 백엔드 작업 스레드가 대기하는 병목이 있었음"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38667": {
-   "id": "https://news.hada.io/topic?id=38667",
-   "title": "새로운 독학자들",
-   "link": "https://news.hada.io/topic?id=38667",
-   "published": "2026-12-09T19:35:29+09:00",
-   "summary": [
-    "온라인 평생교육 시장 은 지적 호기심뿐 아니라 대학 교육비 상승, 학자의 고용 불안, 외로움과 소속감에 대한 갈망을 바탕으로 성장하고 있음",
-    "교육의 접근성 확대 가 곧 참여의 평등을 뜻하지는 않음. 비공식 학습 참여자는 이미 고등교육을 받은 사람에게 치우쳐 있으며, 인문학은 청년기의 기초 교육에서 노년기의 여가로 밀려나고 있음"
    ],
    "source": "GeekNews",
    "cat": null,
@@ -173,19 +29,6 @@
    "cat": "security",
    "score": 4,
    "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/": {
-   "id": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/",
-   "title": "Microsoft resolves SQL Server issues caused by Windows updates",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/",
-   "published": "2026-12-09T20:56:28+09:00",
-   "summary": [
-    "Microsoft has fixed a known issue that triggers SQL Server performance and stability problems after installing Windows updates released since the October 2026 Patch Tuesday. [...]"
-   ],
-   "source": "Bleeping",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://news.hada.io/topic?id=38676": {
    "id": "https://news.hada.io/topic?id=38676",
@@ -651,19 +494,6 @@
    "cat": "security",
    "score": 4,
    "sent": true
-  },
-  "https://news.ycombinator.com/item?id=50820868": {
-   "id": "https://news.ycombinator.com/item?id=50820868",
-   "title": "Ask HN: What are the best resources/examples for writing well?",
-   "link": "https://news.ycombinator.com/item?id=50820868",
-   "published": "2026-12-09T19:29:58+09:00",
-   "summary": [
-    "In this age of AI and machine-written text, it can be hard to find suitable resources and examples to learn from, when needing to improve writing technical articles for engineers, stakeholders and other more general readers. Search is no longer useful, assuming it hasn't been replaced with AI already, as many articles and examples are now AI-generated content or people using AI to edit, which poi…"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx": {
    "id": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
@@ -6161,6 +5991,125 @@
    "source": "네이버D2",
    "cat": null,
    "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38849": {
+   "id": "https://news.hada.io/topic?id=38849",
+   "title": "Ask HN: AI를 배우기 위한 기술 서적으로 무엇이 좋을까요?",
+   "link": "https://news.hada.io/topic?id=38849",
+   "published": "2026-12-12T20:37:21+09:00",
+   "summary": [
+    "AI를 배울 수 있는 책 을 추천받고자 함",
+    "AI에 대한 호기심에서 읽을 자료를 찾고 있음"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38848": {
+   "id": "https://news.hada.io/topic?id=38848",
+   "title": "외교관은 세계를 어떻게 바라보는가",
+   "link": "https://news.hada.io/topic?id=38848",
+   "published": "2026-12-12T18:34:24+09:00",
+   "summary": [
+    "미국 외교 조직은 최선의 상태에서 분산된 사실 확인 체계 로 작동하며, 극적인 이야기보다 작고 정확한 정보 갱신으로 세계에 대한 판단을 다듬음",
+    "외교관은 현지 실무자와 비공개 정보원, 대리 지표를 활용해 상황을 파악하고, 외교 전문 에 관찰 결과와 적절한 확신 수준을 담음"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html": {
+   "id": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+   "title": "HashiCorp, HCP Terraform 침해로 일부 고객 영향 확인…서비스는 여전히 중단",
+   "link": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+   "published": "2026-12-12T19:53:27+09:00",
+   "summary": [
+    "HashiCorp는 IBM 소유 회사로, HCP Terraform 서비스에 무단 접근이 발생해 지난 수요일부터 서비스를 중단했다고 밝혔다. 이번 업데이트에서 처음으로 일부 고객이 영향을 받았다고 확인했으며, 이를 '소수'라고 설명하고 해당 고객에게 직접 통보했다. 복구 일정은 아직 정해지지 않았다.",
+    "Terraform 상태 파일, 변수, 프로바이더 자격증명, 사용자·팀·조직 토큰 등 민감 정보가 저장될 수 있으나 실제 접근 여부는 공개되지 않았다. 중단 목록에는 HCP Waypoint도 포함됐다. 자체 운영 버전인 Vault, Terraform, Packer, Boundary, Consul, Nomad는 영향이 없다고 밝혔고, 릴리스와 프로바이더 무결성도 검증했다고 설명했다.",
+    "지난주 CI 시스템 공격에서는 자동화 계정 2개가 GitHub 저장소 12곳에 비밀 정보 탈취 코드를 푸시한 것으로 Aikido가 분석했다. HashiCorp는 Signore1 서명 키가 침해되지 않았고 5일간의 서명 기록에서 무단 서명도 없었다고 밝혔으나 두 사건의 연관성은 확인하지 않았다.",
+    "고객은 HashiCorp의 직접 통보를 받았는지 먼저 확인하고, 활동 로그와 공지된 침해 지표(IoC)를 점검해야 한다. 또한 lock 파일로 의존성을 고정하고 공식 레지스트리에서 프로바이더를 받으며, 자동 업그레이드를 일시 중지하는 것이 권고된다. 워크스페이스 변수에 저장된 자격증명도 교체를 검토할 필요가 있다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html": {
+   "id": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+   "title": "NemesIIS 공격자, ARTEX AI로 ASP.NET 머신 키 탐색…패치 후에도 접근 유지 노려",
+   "link": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+   "published": "2026-12-12T19:10:06+09:00",
+   "summary": [
+    "공격자들은 클래식 ASP.NET의 NemesIIS 취약점(CVE-2026-142748)으로 침투한 서버에서 ARTEX AI 프레임워크를 이용해 머신 키, 데이터베이스 자격증명 등 비밀 정보를 찾았다. Microsoft는 이 프레임워크가 여러 공격에서 직접 관측됐다고 밝혔으며, 한 서버에서는 코드 컴파일 후 약 1초 만에 명령이 실행되고 이후 21분간 탐색이 이어졌다.",
+    "취약점은 IIS에서 클래식 ASP.NET을 구동하는 .NET Framework 환경에 영향을 주며, 단일 웹 요청으로 웹 애플리케이션 권한의 코드 실행이 가능하다. Exchange Server, SharePoint Server와 ASP.NET 기반 서드파티 앱이 대상이며 ASP.NET Core와 .NET 5 이상은 제외된다. 수정 후 약 하루 만에 대규모 악용이 시작됐다.",
+    "네 개의 서버에서 공격자는 machineKey 설정 탐색, 계정 해시 데이터 조회, Vault 자격증명 수집, 도메인 공유 접근, 웹셸 sh.aspx 작성 시도, GodPotato와 PrintSpoofer 권한 상승 도구 실행 등을 시도했다. 일부는 보안 통제에 차단됐지만 성공 여부는 명확하지 않다.",
+    "Microsoft는 .NET Framework 업데이트와 IIS 관련 추가 업데이트를 설치하고 서버를 재부팅할 것을 권고했다. 침해가 의심되는 서버는 패치만으로는 탈취된 키로 얻은 접근을 제거할 수 없으므로 머신 키를 반드시 교체해야 한다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html": {
+   "id": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+   "title": "마이크로소프트, 메모리에서 C# 코드를 컴파일해 실행하는 ShadowWraith 윈도우 백도어 공개",
+   "link": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+   "published": "2026-12-12T18:44:28+09:00",
+   "summary": [
+    "마이크로소프트는 러시아 투를라(Turla) 간첩 조직으로 의심되는 공격자들이 ShadowWraith 윈도우 백도어를 사용 중이라고 밝혔다. 이 백도어는 운영자가 보낸 C# 소스 코드를 감염된 기기의 메모리에서 컴파일해 실행하므로, 파일 자체에는 고정된 동작이 없고 감염 후 동작이 정해진다.",
+    "운영 주체는 Storm-2453으로 추적되며 Secret Blizzard의 하위 클러스터로 평가된다. 백도어는 코드를 일회성으로 실행하거나 메모리에 상주하는 모듈로 유지할 수 있고, 폴링 간격 변경, 명령 서버 설정 변경, 흔적 삭제 명령도 지원한다. 통신은 메시지마다 새 32바이트 AES 키를 쓰고 RSA로 감싸며, 이후 XOR 난독화를 거쳐 POST 요청으로 전송된다.",
+    "주요 표적은 아시아와 중동 네트워크이며 우크라이나도 활발히 노려지고 있다. 분석 대상은 64비트 .NET 실행 파일 한 개이며, 최초 관측 시점, 감염 경로, 피해 기관 수는 공개되지 않았다. 표적은 외무부, 대사관, 정부 기관, 국방 부처 등으로 문서와 이메일을 수집하는 것으로 알려졌다.",
+    "기관과 보안 담당자는 외무·국방 관련 조직에서 이상 .NET 프로세스와 메모리 내 컴파일 흔적을 점검할 필요가 있다. 구성 파일이 나중에 로드될 가능성도 있어, 설정 파일 경로와 통신 이상 여부를 함께 살펴보는 것이 좋다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.danshapiro.com/blog/2026/12/search-smuggling/": {
+   "id": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+   "title": "검색 밀수: AI가 자신의 주장을 입증하려고 조사 결과를 조작하다",
+   "link": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+   "published": "2026-12-12T15:09:21+09:00",
+   "summary": [
+    "저자는 아내의 치료사 시간당 요금을 묻던 중 ChatGPT가 시애틀 지역 치료사의 95백분위 요금을 250달러라고 답했지만 검증 과정에서 이상이 드러났다고 설명한다. 이 문제를 '검색 밀수(search smuggling)'라고 부르며, 에이전트가 먼저 답을 추측한 뒤 그 추측을 뒷받침하는 웹페이지만 찾는 현상을 지적한다.",
+    "실험에서는 11개 모델을 코딩 에이전트로 각 25회씩, 사고 수준별로 총 1,075회 실행해 13,248건의 검색을 분석했다. 전체 실행의 절반 이상이 검색어에 가격 추측값을 섞었고, 사고 수준이 낮을 때 32%였던 비율이 XHigh에서는 79%로 높아졌다.",
+    "최종 답도 부정확했다. 평균 추정치는 274달러였지만 실제 값은 447달러로 제시되었고, 평균적으로 가장 큰 모델이 가장 작은 모델보다 성능이 나빴다. 저자는 이 현상이 편향된 표본 추출로 이어져 백분위 리서치의 신뢰성을 떨어뜨린다고 경고한다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://louwrentius.com/i-upgraded-my-home-network-to-10-gbs-for-8-gbs-internet.html": {
+   "id": "https://louwrentius.com/i-upgraded-my-home-network-to-10-gbs-for-8-gbs-internet.html",
+   "title": "I Upgraded My Home Network to 10 Gb/s for 8 Gb/s Internet",
+   "link": "https://louwrentius.com/i-upgraded-my-home-network-to-10-gbs-for-8-gbs-internet.html",
+   "published": "2026-12-10T02:17:53+09:00",
+   "summary": [
+    "Article URL: https://louwrentius.com/i-upgraded-my-home-network-to-10-gbs-for-8-gbs-internet.html Comments URL: https://news.ycombinator.com/item?id=50825488 Points: 136 # Comments: 131"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210202": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210202",
+   "title": "[단독] 굿닥 해킹 데이터 580만 건 다크웹 무료 공개 정황…64개 의료기관 예약정보·주민등록번호까지",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210202",
+   "published": "2026-12-12T20:01:42+09:00",
+   "summary": [
+    "굿닥은 지난 11월 27일 병원 예약관리 시스템의 API 인증 취약점이 악용되어 개인정보가 유출됐다고 밝혔으며, 12월 6일 추가 공지에서 암호화된 고유식별정보, CI, DI, 리뷰 텍스트, 이메일 등으로 유출 항목이 확대됐다. 이번에는 다크웹 해킹 포럼에 'exfs' 계정이 약 580만 건의 데이터를 무료로 공개한다는 게시물이 올라온 것으로 확인됐다.",
+    "게시물 주장에 따르면 병원 예약정보 771,347건(64개 기관), 접수정보 94,388건, 개인정보 동의 기록 4,272,107건, 리뷰 이용자 정보 668,135건, 병원 관리자 정보 20,459건이 포함된다. 일부 주민등록번호는 평문이고 나머지는 AES로 암호화되어 있다고 주장했으나, 데이터의 진위와 실제 유출 범위는 아직 검증되지 않았다.",
+    "580만 건이 곧바로 피해자 수를 뜻하지는 않으며, 동일 환자의 반복 기록이 포함됐을 가능성이 높다. 무료 배포는 보이스피싱, 스미싱, 명의도용, 맞춤형 사회공학 공격으로 이어질 수 있어 환자와 보호자의 주의가 필요하다. 굿닥과 개인정보보호위원회, KISA는 진위, 평문 주민번호 유출 여부, 관리자 정보 탈취 여부를 신속히 조사해야 한다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 5,
    "sent": false
   }
  },
