@@ -1,303 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=38660": {
-   "id": "https://news.hada.io/topic?id=38660",
-   "title": "Show GN: Household Navigation - 로그인 없이 초대 코드로 함께 쓰는 맞춤형 집안일 루틴 관리 웹",
-   "link": "https://news.hada.io/topic?id=38660",
-   "published": "2026-12-09T15:40:23+09:00",
-   "summary": [
-    "만들게 된 이유 맞벌이를 하면서 집안일 때문에 은근히 서운한 일이 쌓이는 걸 겪고 퇴근 후 틈틈이 혼자 만들었습니다. 특히 서로 청소의 기준과 끝맺음이 다르다 보니, 나는 분명 할 일을 다 끝냈다고 생각했는데 상대방 기준에는 그게 아니어서 \"왜 집안일을 안 하지?\" 하고 오해하거나 서운해하는 일이 종종 생기곤 했습니다. 여기에 세탁조나 에어컨 필터처럼 분기·반기마다 하는 일을 까먹는 문제, 가족용 앱을 깔아도 한쪽이 회원가입을 귀찮아해서 결국 안 쓰게 되는 문제까지 한 번에 해결해 보고 싶었습니다. 기존 앱과 다르게 가져간 점 …"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38659": {
-   "id": "https://news.hada.io/topic?id=38659",
-   "title": "Anneal - Lean 4로 Rust 프로그램을 형식 검증하는 도구",
-   "link": "https://news.hada.io/topic?id=38659",
-   "published": "2026-12-09T15:32:21+09:00",
-   "summary": [
-    "Anneal은 Lean 4를 사용해 Rust 프로그램을 형식 검증하는 도구로, 프로그램, 의도한 동작의 명세, 명세를 충족한다는 증명을 함께 검증한다. 검증 결과는 무엇이 증명되었고 무엇이 가정으로 남았으며 무엇이 올바르지 않은지를 사람이 읽을 수 있는 기록으로 남긴다.",
-    "Rust의 타입 검사만으로는 보장하기 어려운 unsafe 코드의 안전성과 메모리 안전성을 넘어, 개발자가 정의한 계약까지 기계적으로 검증하는 것을 목표로 한다. 증명 생성과 검사를 분리하고 신뢰해야 하는 코드를 작고 감사 가능한 신뢰 컴퓨팅 기반(TCB)으로 제한하는 구조를 택했다.",
-    "lean-miri와 MiniRust를 기준으로 한 형식 증명을 활용하며, 실제 rustc와의 대응 관계를 확인하는 방식으로 신뢰성을 높이려 한다. 실무자에게는 unsafe 코드가 많은 시스템 소프트웨어에서 수작업 리뷰만으로 놓치기 쉬운 메모리 안전성 결함을 사전에 점검할 수 있는 접근으로 의미가 있다. 다만 본문이 요약 수준이라 지원 범위와 적용 난이도는 원문 확인이 필요한 부분으로 남는다."
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html": {
-   "id": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
-   "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
-   "link": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
-   "published": "2026-12-09T16:04:21+09:00",
-   "summary": [
-    "Windows의 HTTP.sys 드라이버에 있는 결함으로, 네트워크로 접근 가능한 누구나 서버 메모리를 일부 유출할 수 있다. 연구진은 HWG Sababa와 Equixly의 실험실 시연으로, 이 메모리 누출이 ASP.NET 애플리케이션의 암호화 키를 노출시킬 수 있음을 보였다.",
-    "결함은 HTTP/2 또는 HTTP/3에서 한 파일의 여러 범위를 요청할 때 응답을 만드는 과정에 있다. 일부 범위를 제공하지 못하면 드라이버가 그 부분은 빼지만 원래 개수를 유지해, 파일 끝 너머의 메모리가 응답에 추가된다. 실험에서는 web.config와 그 안의 machineKey, 데이터베이스 암호를 얻었고, DNN 사이트에서는 39개 요청, 약 1초 만에 응용 프로그램 풀 계정 권한의 명령 실행까지 이어졌다.",
-    "Microsoft는 CVE-2026-145705를 CVSS 7.5(정보 노출)로 평가하고 이번 보안 업데이트에서 수정했으며, 릴리스 시점 악용 사례는 없다고 밝혔다. 연구진은 전체 공격 체인을 IIS 9.8에서 치명적 수준으로 보고 있다. 기본 설정 조건이 충족되는 서버라면 즉시 패치가 필요하며, SANS도 우선 패치를 권고했다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html": {
-   "id": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
-   "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
-   "link": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
-   "published": "2026-12-09T15:42:54+09:00",
-   "summary": [
-    "기존 ASP.NET(.NET Framework 기반)에 치명적 취약점이 발견되어, 인증 없이 HTTP 요청 한 번으로 IIS 서버에서 코드를 실행할 수 있다. 취약점은 CVE-2026-142748이며 연구자들이 NemesIIS라고 명명했고 CVSS 9.8이다.",
-    "요청 URL 경로에 특수하게 구성된 문자가 ASP.NET이 요청 처리 중 생성·컴파일하는 소스 코드에 섞여 들어가 공격자 코드가 실행된다. 영향 범위는 .NET Framework 3.5 및 4.6.2~4.8.1이며 Windows Server 2016~2025와 여러 Windows 10/11 버전이 포함된다. ASP.NET Core와 .NET 5 이상은 영향이 없다고 한다.",
-    "Searchlight Cyber 연구자가 OpenAI 모델과 함께 발견했고, 연구진은 기본 설정의 새 설치 환경에서도 재현했다고 밝혔다. 코드는 IIS 워커 프로세스 권한으로 실행된다. Microsoft는 최신 .NET Framework 보안 업데이트 설치와 재시작, 제3자 ASP.NET 앱의 업데이트를 권고한다. CISA 등록 시점에는 악용이 확인되지 않았으나 GreyNoise가 같은 날 악용 활동을 기록했다고 전해져, 지체 없이 패치해야 한다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html": {
-   "id": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
-   "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
-   "link": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
-   "published": "2026-12-09T15:22:36+09:00",
-   "summary": [
-    "Microsoft는 2026년을 마무리하며 역대 최다인 1,329건의 보안 결함을 수정했고, 서드파티 취약점 197건까지 합치면 총 1,526건을 다뤘다. 결함 분포는 Windows 811건, Office 220건, SQL Server 104건, 개발 도구 78건, SharePoint Server 43건이다.",
-    "공개된 취약점 중 실제 악용이 확인된 것은 두 건이다. CVE-2026-139934(CVSS 9.8)는 Azure API Management의 잘못된 권한 부여로 네트워크를 통한 권한 상승이 가능하고, CVE-2026-145693(CVSS 9.3)은 Exchange Server의 XSS로 인증되지 않은 공격자가 스푸핑을 수행할 수 있다. 두 건 모두 CISA KEV에 등재되어 연방기관은 각각 12월 7일과 10일까지 완화 조치를 해야 한다.",
-    "공개 상태인 CVE-2026-20961(CVSS 7.2)은 Entra Connect Sync의 권한 부여 결함으로 동기화된 온프레미스 계정을 이용해 클라우드 테넌트 관리자 권한을 얻는 ‘Syncjacking’ 공격이 가능하다. 실무자는 Entra Connect 환경의 하이브리드 계정 권한을 우선 점검해야 한다. Windows Narrator 결함(CVE-2026-135312)은 물리 접근이 필요하며 Windows 11 24H2 이상과 Server 2025에 영향을 준다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html": {
-   "id": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
-   "title": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
-   "link": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
-   "published": "2026-12-09T15:22:09+09:00",
-   "summary": [
-    "Ivanti, SAP, WatchGuard가 기업용 소프트웨어와 방화벽의 중대한 취약점에 대한 패치를 발표했다. 그중 CVSS 10.0 취약점 3건은 로그인 없이 악용 가능하다는 점에서 우선순위가 높다.",
-    "가장 심각한 Ivanti ITSM의 CVE-2026-126124는 신뢰할 수 없는 데이터의 역직렬화 문제로, 계정이 없는 원격 공격자가 코드를 실행할 수 있다. 온프레미스 2025.3, 2025.4, 2026.1, 2026.2 버전은 Nov 2026 Security Patch가 필요하다. Ivanti Virtual Traffic Manager 22.9R6 이하는 CVE-2026-141275(CVSS 9.8)로 관리자 인증 우회가 가능하므로 22.9R7로 업그레이드해야 한다.",
-    "SAP는 Commerce Cloud의 CVE-2026-120171(yForms 모듈 노출 시 무인증 데이터 변경)과 Kyma Runtime API Gateway의 CVE-2026-120164(3.12.1 이하, 3.12.2에서 수정)를 패치했다. Commerce Cloud는 2211-jdk21.21 적용 후 재빌드·재배포가 필요하다. Ivanti와 WatchGuard는 악용 사례를 확인하지 못했다고 밝혔으나, 관리 인터페이스 노출을 줄이고 신속히 패치하는 것이 바람직하다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210110": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210110",
-   "title": "NHN 일본 계열사 테코러스도 해킹…추가 침투 경로 확인, 고객사 서비스 중단 확산",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210110",
-   "published": "2026-12-09T16:48:53+09:00",
-   "summary": [
-    "NHN그룹 국내 계열사에서 해킹과 개인정보 유출이 잇따르는 가운데, 일본에서 데이터센터와 클라우드 사업을 하는 NHN테코러스도 사이버 침해사고를 공지했다. 기업용 IT 인프라 업체의 침해가 여러 산업의 고객 서비스로 번진 사례다.",
-    "회사는 12월 6일 오후 6시 5분 데이터센터 내부 관리 서버에서 외부인의 비인가 접근이 발생했다고 밝혔고, 7일 오후 8시 11분 침투 경로를 특정해 차단했다. 그러나 8일 후속 공지에서 일부 고객 환경에서 다른 경로의 비인가 접근이 확인됐다고 정정했다. 현재 영향 고객 수, 악용 취약점, 권한 범위, 악성코드 여부는 공개되지 않았다.",
-    "기업용 메일 발송 시스템 MMDS가 7일 오후 10시부터 순차 중단돼 발송 예약과 API 연동 시스템에 오류가 생겼다. 홋카이도 닛폰햄 파이터스의 회원가입과 티켓 구매, 사이게임즈 게임 5종의 긴급 점검도 이어졌다. 개인정보 유출 여부는 조사 중이며, NHN클라우드와 NHN페이코 사고와의 직접 연관성은 확인되지 않았다. 계열사 간 네트워크와 관리자 권한 체계 전반의 점검이 필요하다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210109": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210109",
-   "title": "[단독] 중국 해커 \"스카이72·웰리힐리파크·은화삼CC 회원정보 52만건 판매\" 주장 …더스트아이(DustEYE) 탐지",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210109",
-   "published": "2026-12-09T16:38:32+09:00",
-   "summary": [
-    "국내 골프장과 리조트 회원 개인정보가 중국어권 텔레그램 채널에서 판매 대상으로 등장했다. 씨엔시큐리티의 위협 인텔리전스 플랫폼 더스트아이가 12월 7일 12시 27분에 해당 게시물을 탐지했다.",
-    "판매자가 주장한 규모는 스카이72 골프앤리조트 30만건, 웰리힐리파크 20만건, 은화삼CC 2만건으로 합계 52만건이다. 각 업체의 홈페이지 주소와 엑셀 샘플 파일(스카이72 67.2KB, 웰리힐리파크 76.4KB, 은화삼CC 36.1KB)이 첨부됐다. 다만 스카이72는 2023년 영업을 종료하고 클럽72로 운영 주체가 바뀌었으므로 과거 데이터인지 확인이 필요하다.",
-    "게시물에는 한국의 ‘韩国’과 공안·검찰·법원을 뜻하는 ‘公检法’ 해시태그가 포함돼 수사기관 사칭 보이스피싱 등 2차 범죄에 악용될 가능성이 제기된다. 실제 유출 여부, 데이터 진위, 중복 여부, 유출 경위는 확인되지 않았다. 해당 업체들은 KISA 등과 함께 회원 DB, 백업 파일, 관리자 접속 기록, 외부 위탁업체 접근 이력을 점검해야 한다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210107": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210107",
-   "title": "개인정보 유출 뒤 명의도용·금전 피해 입어도 64.3%는 구제절차 포기",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210107",
-   "published": "2026-12-09T16:27:54+09:00",
-   "summary": [
-    "개인정보 유출 이후 명의도용이나 금전 피해를 직접 겪은 소비자 10명 중 6명 이상이 공식적인 피해구제 절차를 이용하지 않은 것으로 나타났다.사단법인 소비자공익네트워크(회장 김연화)는 지난 10월 전국 만 19~69세 성인 1,000명을 대상으로 실시한 '개인정보 유출에 대한 소비자 인식 및 대응 실태조사' 심층분석 결과를 9일 발표했다.조사 결과 전체 응답자의 89.3%(893명)가 개인정보 유출을 직접 확인하거나 관련 사고를 인지·의심한 경험이 있었다. 이 가운데 명의도용, 부정결제, 보이스피싱 등 금전 피해를 직접 입은 소비자"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 2,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210105": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210105",
-   "title": "NC AI, 현대로템-HD현대중공업-대한항공과 '다영역 무인체계 AI 얼라이언스' 출범",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210105",
-   "published": "2026-12-09T16:21:04+09:00",
-   "summary": [
-    "NC AI(대표 이연수)가 현대로템, HD현대중공업, 대한항공과 손잡고 육·해·공 유·무인 복합전투체계(MUM-T)와 국방 AI를 연결하는 '다영역 무인체계 AI 얼라이언스'를 출범했다고 9일 밝혔다.4사는 경기도 고양 킨텍스(KINTEX)에서 열린 '대한민국 국제지상군방위산업전시회(K-DEX 2026)' 현장에서 전략적 업무협약(MOU)을 체결했다.이번 협력의 핵심은 육·해·공 다영역의 무인 무기체계를 지능형 분산 메시지 버스로 통합하는 '무인체계 AI 임무 플랫폼'을 국내 독자 기술로 구축하는 것이다. 국방부가 '국방 AX 거점"
-   ],
-   "source": "데일리시큐",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210104": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210104",
-   "title": "웹케시-신용보증기금, 상거래 데이터 제공·협력에 관한 업무협약 체결",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210104",
-   "published": "2026-12-09T16:14:02+09:00",
-   "summary": [
-    "웹케시(대표 강원주)가 신용보증기금(이사장 강승준, 이하 신보)과 '상거래 데이터 제공·협력에 관한 업무협약'을 체결했다고 9일 밝혔다. 협약식은 지난 4일 서울 영등포구 웹케시 본사에서 강원주 웹케시 대표와 이영우 신보 상임이사 등 양 기관 관계자가 참석한 가운데 열렸다.이번 협약은 경리나라에 축적되는 기업의 상거래 데이터를 활용해 신보 매출채권보험 가입부터 보상까지 전 과정을 지원하기 위해 추진됐다. 매출채권보험은 중소기업이 거래처에 물품이나 용역을 외상으로 공급한 뒤 대금을 받지 못해 생기는 손실 일부를 보상하는 공적 보험제도"
-   ],
-   "source": "데일리시큐",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210103": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210103",
-   "title": "LG유플러스, '6G 비전 페스트'서 AI 기반 자율 네트워크·피지컬 AI 기술 공개",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210103",
-   "published": "2026-12-09T16:09:44+09:00",
-   "summary": [
-    "LG유플러스가 오는 11일까지 인천 송도컨벤시아에서 열리는 '6G 비전 페스트 2026'에 LG전자와 공동 전시관을 마련하고 차세대 통신과 AI 기술을 공개한다고 9일 밝혔다.과학기술정보통신부가 주최하는 이번 행사에는 국내외 45개 기업과 기관이 참여해 6G 연구개발 성과와 미래 서비스를 소개한다.전시관은 '사람을 위한 미래의 연결'을 주제로 모든 순간을 위한 네트워크, 피지컬 AI, 지능형 네트워크 등 3개 구역으로 꾸며졌다. 각 구역에서는 안정적인 통신 연결 기술과 로봇·가전이 결합한 미래 생활상, 공공안전 서비스 등을 선보인다"
-   ],
-   "source": "데일리시큐",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210102": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210102",
-   "title": "KOSA, 제3회 AI·SW기업 ESG 경영대상 아이티센엔텍 등 3개사 시상",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210102",
-   "published": "2026-12-09T16:05:25+09:00",
-   "summary": [
-    "한국인공지능·소프트웨어산업협회(KOSA, 회장 조준희)가 '제3회 AI·SW기업 ESG 경영대상' 수상 기업 11개사를 선정했다고 9일 밝혔다. AI·SW 산업 분야의 ESG(환경·사회·지배구조) 경영 우수사례를 발굴하고 확산하기 위해 마련된 상이다.대상인 부총리 겸 과학기술정보통신부 장관상은 아이티센엔텍, 인젠트, 제로퀘스트 등 3개 기업이 받는다. 최우수상인 한국인공지능·소프트웨어산업협회장상은 케이엑스넥스지, 지란지교시큐리티, 마크애니, 안랩 등 4개 기업에 돌아갔다. 특별상은 시옷(전자신문 사장상), 와이즈와이어즈(소프트웨어공"
-   ],
-   "source": "데일리시큐",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210101": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210101",
-   "title": "[CISO 보안기고] 개인정보 유출은 예고편에 불과하다… AI 해킹의 다음 조준점은 ‘국가 기반시설 SCADA’",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210101",
-   "published": "2026-12-09T16:03:12+09:00",
-   "summary": [
-    "연이은 개인정보 유출이 일상화되면서 보안 피로감이 커졌지만, 필자는 공격의 목표가 기업 IT망을 넘어 국가 기반시설로 이동하고 있다고 경고한다. 공격자들이 AI를 활용해 정찰부터 권한 상승, 내부 확산까지 초단위로 자동화하면서 방어 대응 속도가 따라가기 어려워졌다는 점이 배경이다.",
-    "최근 글로벌 배터리 기업의 국내외 생산공장 다수가 사이버 공격으로 가동을 멈췄고, 해운·항만·조선 분야 랜섬웨어 공격이 이어졌다. 이는 데이터 손실을 넘어 생산 중단과 공급망 마비로 이어진다는 사례다. 필자는 발전소, 철도, 항만, 도로망의 SCADA 망이 다음 표적이 될 수 있다고 본다. 특히 IT-OT 연계, 협력사 원격 유지보수, EWS 연결 노트북과 USB, 설비 패치 과정 등으로 ‘폐쇄망’은 이미 실질적으로 열려 있다는 점을 지적한다.",
-    "필자는 4가지 전환을 제시한다. 첫째, 경계 기반 폐쇄망 보안에서 OT 특화 제로 트러스트로 옮기고 세그멘테이션으로 횡적 이동을 차단할 것. 둘째, OT 자산 가시성을 확보하고 AI 기반 이상 탐지를 배치할 것. 셋째, 협력사 원격 접속과 반입 장비의 무결성 검증 및 JIT 권한을 의무화할 것. 넷째, 수동 전환과 독립 가동이 가능한 사이버 회복력과 BCP 모의훈련을 상시 검증할 것. 이 기고는 전략 제안 중심이라 구체적 사고 사례의 기술적 세부는 제한적이다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210099": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210099",
-   "title": "코헤시티, 데이터 보호 솔루션 포톤 출시...전력 소비 60% 줄이고 복구 속도 높였다",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210099",
-   "published": "2026-12-09T16:00:54+09:00",
-   "summary": [
-    "코헤시티(Cohesity)가 사이버 레질리언스 솔루션 '코헤시티 포톤(Cohesity Photon)'을 9일 공개했다.포톤은 올플래시 데이터 보호 어플라이언스 'CX10K'와 코헤시티 데이터 클라우드(Cohesity Data Cloud)의 특허 출원 소프트웨어 기능인 'QLC 액셀러레이터(QLC Accelerator)'를 결합한 제품이다. 수 페타바이트 규모의 데이터를 빠르게 복구하면서 데이터센터 공간과 전력 소비를 줄이는 데 초점을 맞췄다.포톤은 기존 Cohesity C5000 및 C6000 시리즈 어플라이언스 대비 복구 속도를"
-   ],
-   "source": "데일리시큐",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210100": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210100",
-   "title": "[서정택 교수 OT보안 칼럼] 정상 설비 멈춰 세운 사이버공격, OT 보안 적색등",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210100",
-   "published": "2026-12-09T15:57:18+09:00",
-   "summary": [
-    "2026년 12월 6일 새벽 LG에너지솔루션의 전 세계 15개 공장 생산라인이 동시에 멈췄다. 화재, 정전, 설비 고장 없이 사이버공격으로 멈춘 사례로, 랜섬웨어로 추정된다. 생산을 움직이는 OT가 뚫리면 생산 중단, 공급망 차질, 인명 피해로 이어질 수 있다.",
-    "회사는 국내외 네트워크를 차단했고 7일부터 순차 재가동해 중국 난징 공장을 제외한 14곳이 가동 중이며 9일 정상화가 전망된다. 한화투자증권은 사흘간 가동 중단 시 약 3,145억 원의 매출 영향을 추산했다. 기술 유출과 설비 제어권 상실은 확인되지 않았으며 정부는 오창 단지 서버를 중심으로 조사 중이다.",
-    "공격 사례는 제어로직 변조 위험을 보여준다. 2010년 스턱스넷은 이란 핵시설 원심분리기의 제어로직을 바꿔 설비를 파괴했고, 2021년 미국 콜로니얼 파이프라인은 업무망 감염만으로 송유관을 닷새간 세웠다. Modbus 같은 산업 통신 규약에는 인증과 암호화가 없다.",
-    "실무 대응으로는 자산 목록과 SBOM 관리, IEC 62443 기준의 공정 단위 망분리와 허용 통신만 허용하는 정책, 원격접속 통로 차단이 필요하다. 제조사별 프로토콜까지 분석하는 OT 전용 AI 탐지 체계와 AI 서버·클라우드 연결 구간 보안도 함께 갖춰야 한다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210098": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210098",
-   "title": "아우토크립트-로비고스, 로봇·모빌리티 사이버보안 체계 구축 업무협약 체결",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210098",
-   "published": "2026-12-09T15:42:16+09:00",
-   "summary": [
-    "아우토크립트(대표 이석우·김덕수)가 AI 기반 스마트 물류 플랫폼 기업 로비고스(대표 김태용)와 로봇·피지컬 AI 환경의 사이버보안 강화를 위한 업무협약(MOU)을 체결했다고 9일 밝혔다. 협약식은 지난 8일 서울 여의도 아우토크립트 본사에서 열렸다.이번 협약에 따라 두 회사는 로봇·모빌리티 통합 관제에 특화된 보안 아키텍처 구축, 국내외 사이버보안 가이드라인 준수 및 표준 모델 정립, 서로 다른 유형의 모빌리티와 자율주행 로봇 간 V2X(차량-사물)·R2X(로봇-사물) 통신 보안 인증 체계 마련을 공동 추진한다.로비고스는 자율주행"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 2,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210097": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210097",
-   "title": "순천제일대학교, 개인정보 유출 사고 원인 조사 결과 및 조치 완료 공지",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210097",
-   "published": "2026-12-09T15:29:39+09:00",
-   "summary": [
-    "순천제일대학교는 11월 15일 교육부 사이버안전센터로부터 대학 자료가 텔레그램에 게시·유통된다는 통보를 받았고, 유출 자료가 회계시스템 자료와 일치함을 확인했다. 당시 파악된 대상은 회계시스템을 쓰는 교직원 430명이었다.",
-    "유출 항목은 성명, 주민등록번호와 외국인등록번호, 회계시스템 로그인 아이디, 비밀번호 관련 저장값, 로그인·로그아웃 일시, 접속 IP 등이다. 계좌번호 등 금융정보는 포함되지 않았다고 알려졌다. 해당 시스템은 한국사학진흥재단이 보급한 회계시스템이다.",
-    "대학은 사고 인지 직후 회계시스템 운영을 중단하고 외부 접속을 차단했으며, 교육부 사이버안전센터에 침해사고를 신고하고 서버와 방화벽 접속기록을 제출했다. 이후 외부 접속을 차단한 상태에서 운영을 재개했고 12월 8일 조사 결과와 조치 완료를 공지했다.",
-    "12월 2일 국회 제출 자료에서는 피해 규모가 456개 계정으로 집계되어 앞선 430명과 단위가 달라 실제 피해가 늘었는지는 추가 확인이 필요하다. 교육부 조사 31개 대학 중 18개교에서 총 6만8644개 계정이 유출돼 명의도용과 계정 탈취 등 2차 피해 관리가 요구된다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210096": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210096",
-   "title": "[단독] POS 솔루션 기업 링크 해킹으로 매장 비밀번호부터 고객 결제 내역까지 유출",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210096",
-   "published": "2026-12-09T15:22:20+09:00",
-   "summary": [
-    "매장 운영과 결제, 고객관리 서비스를 제공하는 POS 솔루션 업체 링크(LYNK)가 12월 5일부터 6일까지 시스템 취약점을 악용한 공격으로 내부 시스템에 무단 접속당했다. 회사는 6일 침해 사실을 확인했다.",
-    "유출 정보는 가맹점 이름, 휴대전화번호, 매장명, 대표자명, 사업자등록번호, 주소, 전화번호와 매장 운영 비밀번호(PIN) 일부다. 매장 회원은 이름, 휴대전화번호, 포인트와 방문 이력 일부가 유출됐고 일부 결제 내역도 포함됐다. 회사는 주민등록번호, 전체 카드번호, 계좌번호는 유출되지 않았고 결제·포인트 정보가 변경되지 않았다고 설명했다.",
-    "링크는 공격 경로를 차단하고 취약점을 보완했으며 개인정보보호위원회와 KISA에 신고했다. 가맹점에는 매장 비밀번호 변경을 요청했고, 고객에게는 사칭 전화와 문자, 출처 불명 링크에 주의하고 요청하지 않은 포인트 사용 인증 알림을 무시하라고 안내했다. 피해 가맹점과 회원 수, 결제 세부 항목은 밝히지 않았다.",
-    "방문 이력과 결제 내역이 함께 유출되면 특정 매장이나 거래를 언급하는 사칭 범죄에 악용될 수 있다. 공급업체 시스템이 뚫리면 이를 쓰는 가맹점과 소비자가 동시에 피해를 입는 구조라는 점에서 외부 솔루션 공급망 보안 점검이 필요하다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210095": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210095",
-   "title": "옥타코리아, AI 에이전트 보안 앞세워 내년 엔터프라이즈·금융권 시장 공략 강화",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210095",
-   "published": "2026-12-09T15:16:05+09:00",
-   "summary": [
-    "아이덴티티 보안 기업 옥타(Okta)의 한국 법인 옥타코리아(대표 황규언)가 AI 에이전트 보안 사업을 중심으로 내년 엔터프라이즈와 금융권 시장 공략을 본격화한다고 9일 밝혔다.옥타코리아는 국내 영업 인력을 충원하고 파트너 생태계와 고객 커뮤니티를 강화해 사업 확장에 나선다.그동안 옥타코리아는 대기업과 글로벌 기업을 중심으로 사내 인증 통합, 기존 온프레미스 다중요소인증(MFA) 대체, 계정 수명주기 자동화 영역에서 사업을 넓혀 왔다. 클라우드와 SaaS 활용이 늘고 원격·하이브리드 근무가 확산되면서 제로 트러스트 전환 수요가 커진"
-   ],
-   "source": "데일리시큐",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
-  "https://d2.naver.com/helloworld/1793962": {
-   "id": "https://d2.naver.com/helloworld/1793962",
-   "title": "한 몸에서 이웃으로: Cilium에서 분리해 eBPF 다시 만든 n3r Egress Gateway",
-   "link": "https://d2.naver.com/helloworld/1793962",
-   "published": "2026-12-09T15:55:36+09:00",
-   "summary": [
-    "네이버 사내 기술 교류 행사인 NAVER Engineering Day 10th 에서 발표되었던 세션을 공개합니다. ​ ​ 발표 내용 네이버 컨테이너 플랫폼 n3r의 Egress Gateway는 원래 Cilium 포크 안에 들어 있었습니다. Cilium 버전을 올릴 때마다 수정한 코드의 diff를 전부 검토해야 했고, 장애가 나면 Cilium 문제인지 우리 코드 문제인지 가르기 어려웠으며, eBPF verifier의 instruction 한계 때문에 기능을 넣기도 힘들었습니다. 그래서 Cilium은 CNI로 그대로 두고, 그 옆에 독립된 eBPF datapath(tcx multi-prog)로 Egress Gateway를 처음부터 다시 만들었습니다. ​ 이 영상은 레퍼런스 없이 바닥부터 만들며 내려야 했던 설…"
-   ],
-   "source": "네이버D2",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/": {
    "id": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/",
    "title": "Microsoft fixes boot issues caused by recent Windows updates",
@@ -717,19 +419,6 @@
    "cat": "ai",
    "score": 2,
    "sent": true
-  },
-  "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html": {
-   "id": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
-   "title": "The Intel 8087 chip: logarithm algorithms",
-   "link": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
-   "published": "2026-12-09T15:28:47+09:00",
-   "summary": [
-    "Article URL: http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html Comments URL: https://news.ycombinator.com/item?id=50819142 Points: 127 # Comments: 27"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210116": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210116",
@@ -6472,6 +6161,82 @@
    "source": "KISA",
    "cat": "security",
    "score": 5,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38846": {
+   "id": "https://news.hada.io/topic?id=38846",
+   "title": "Show HN: 아이들을 위해 직접 만든 레트로 게임 콘솔",
+   "link": "https://news.hada.io/topic?id=38846",
+   "published": "2026-12-12T16:33:03+09:00",
+   "summary": [
+    "Skiva 는 NFC 태그를 넣은 3D 프린트 미니 레코드로 게임을 선택하고, 캐릭터 토큰으로 아이별 프로필을 불러오는 자작 레트로 콘솔임",
+    "아이마다 일일 플레이 시간과 저장 상태 를 따로 관리하며, 시간이 끝나면 자동 저장 후 게임을 종료해 저장 지점을 찾을 때까지 기다릴 필요가 없음"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38845": {
+   "id": "https://news.hada.io/topic?id=38845",
+   "title": "Crush v1.0 - 대화형 터미널 제어를 추가한 터미널 기반 코딩 에이전트",
+   "link": "https://news.hada.io/topic?id=38845",
+   "published": "2026-12-12T15:38:17+09:00",
+   "summary": [
+    "Crush v1.0.0은 에이전트와 사용자가 제어권을 주고받는 대화형 터미널을 추가해, 편집기, REPL, 인증 프롬프트처럼 키보드 입력이 필요한 프로그램을 에이전트가 실행할 수 있게 했다.",
+    "대화 압축은 최근 대화를 원문 그대로 두고 이전 내용만 요약하도록 바뀌었으며, 오래된 도구 출력을 줄여 긴 세션에서 컨텍스트가 과도하게 쌓이는 문제를 관리한다.",
+    "Go로 구현한 내장 Turtle coreutils를 모든 플랫폼에서 기본 활성화해, 에이전트의 셸 명령, 사용자 명령, 훅에서 같은 명령 동작을 제공한다.",
+    "모드 선택 메뉴에서 각 모드의 기능을 확인하고 전환할 수 있으며, Plan 모드 관련 내용이 이어지지만 본문이 잘려 세부 동작은 확인되지 않는다. 실무적으로는 터미널 입력이 필요한 도구와 긴 세션 작업을 에이전트에 맡길 수 있는 범위가 넓어진 점이 의미가 있다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38844": {
+   "id": "https://news.hada.io/topic?id=38844",
+   "title": "Cosmopolitan v5.0 - C/C++ 크로스플랫폼 실행을 위한 표준 호환성과 메모리 성능 개선",
+   "link": "https://news.hada.io/topic?id=38844",
+   "published": "2026-12-12T15:35:17+09:00",
+   "summary": [
+    "한 번 빌드한 C/C++ 프로그램을 여러 OS에서 네이티브로 실행하는 Cosmopolitan Libc 가 v5.0에서 표준 호환성, 메모리 할당 성능, Windows 지원을 개선함",
+    "errno 값이 상수로 변경 되어 case symbol: 처리를 위한 자체 C/C++ 언어 변경이 더 이상 필요하지 않으며, 해당 언어 변경은 다음 릴리스에서 제거할 예정임"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210200": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210200",
+   "title": "체코 내무부, 사이버 공격 탐지 후 시스템 차단…여권·신분증 창구 업무도 중단",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210200",
+   "published": "2026-12-12T15:23:28+09:00",
+   "summary": [
+    "체코 내무부는 12월 10일 사이버 공격을 탐지한 뒤 확산을 막기 위해 일부 정보시스템을 차단했다. 공격 주체와 구체적인 침입 수법은 공개되지 않았고 경찰과 사이버보안 당국의 포렌식 조사가 진행 중이다.",
+    "12월 11일 기준으로 시민포털, 공공행정포털, 모바일 신분증 서비스 에이도클라디(eDoklady)가 의존하는 내무부 시스템이 중단됐다. 같은 행정망을 쓰는 지방 행정기관 창구에서도 주민등록과 신분증, 여권, 운전면허 관련 업무를 처리하지 못했다.",
+    "체코 내무장관은 신속한 외부 연결 차단으로 시민 정보 탈취를 막은 것으로 판단한다고 밝혔다. 이는 피해 확산을 줄이기 위한 조치였으나, 그 과정에서 시민 서비스 공백이 발생했다.",
+    "실무적으로는 재난복구 훈련에서 웹사이트 복구 시간만 측정하면 실제 시민이 겪는 창구 업무 공백을 놓칠 수 있다. 공통 행정망이 차단됐을 때 창구에서 접수 가능한 업무와 추후 본인 확인이 필요한 업무를 미리 구분해 두어야 한다는 것이 전문가들의 의견이다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210199": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210199",
+   "title": "일본 라쿠텐증권, 자산정보 유출 고객에 1인당 2,000엔 지급…약 271만 건 대상",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210199",
+   "published": "2026-12-12T15:17:32+09:00",
+   "summary": [
+    "일본 라쿠텐증권은 개인정보와 함께 자산·소득 관련 정보가 유출된 고객 약 271만 건을 대상으로 1인당 현금 2,000엔 상당을 지급한다고 12월 11일 밝혔다. 구체적인 지급 방법은 확정 뒤 고객에게 개별 안내할 예정이다.",
+    "유출 항목은 이름, 주소, 전화번호 등 개인정보와 상품별 예탁자산 잔액, 고객이 신고한 연소득 구간, 신고한 자산 구간 중 하나 이상이다. 상품별 잔액 정보에는 개별 보유 종목이나 거래 내역이 포함되지 않았고, 소득과 자산은 고객이 선택한 구간으로 기록돼 있었다.",
+    "사고는 실제 서비스 가동 전 시험 환경에서 발생했다. 조사 결과 공격자는 11월 8일 내부에 침입했고, 11월 11일과 15~16일 고객정보를 외부로 반출했다. 회사는 11월 17일 유출 가능성을 처음 알린 뒤 조사를 거쳐 반출 시점과 항목을 확인했다.",
+    "모회사 라쿠텐은행은 이번 조치로 발생할 특별손실을 최대 약 54억 엔으로 전망했으며 최종 손실액은 집계 중이다. 국내 금융사도 시험 환경에 실고객 자료를 반입하는 절차와 작업 종료 후 삭제 여부를 함께 점검해야 한다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 3,
    "sent": false
   }
  },
