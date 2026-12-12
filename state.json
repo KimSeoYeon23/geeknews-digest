@@ -13,38 +13,6 @@
    "score": 0,
    "sent": false
   },
-  "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/": {
-   "id": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
-   "title": "NemesIIS 취약점, 제로클릭 공격으로 Microsoft IIS 서버 노출",
-   "link": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
-   "published": "2026-12-09T18:00:37+09:00",
-   "summary": [
-    "NemesIIS(CVE-2026-142748)는 Microsoft IIS와 ASP.NET Framework에 존재하는 사전 인증 원격 코드 실행 취약점으로, 인증 없이 단일 HTTP 요청만으로 공격이 가능하다. 기본 설정에서도 발생하며 Exchange 이메일, RD Web Access, Citrix 원격접속 포털 등 IIS 기반 애플리케이션이 영향을 받는다.",
-    "Searchlight Cyber의 Adam Kues가 OpenAI Daybreak 모델의 도움을 받아 발견했으며, 메모리 손상이 아닌 로직 기반 결함이라고 설명했다. Microsoft는 12월 정기 패치에서 CVSS 9.8 등급으로 수정했고, Windows Server 2012 이후 버전이 영향을 받는다고 밝혔다.",
-    "시연에서 Exchange OWA는 SYSTEM 권한, WSUS는 Network Service 권한으로 코드가 실행됐고 RD Web Access, Citrix StoreFront 등은 애플리케이션 풀 권한이 탈취됐다. 공개된 PoC와 패치 리버스엔지니어링 자료로 악용 가능성이 커졌으며, Kevin Beaumont은 공격자가 수일 내 익스플로잇을 만들 수 있다고 경고했다.",
-    "실무적으로는 즉시 12월 보안 업데이트를 적용해야 하며, Symantec Enterprise Vault 등 같은 컴파일 메커니즘을 쓰는 서드파티 프레임워크도 점검이 필요하다. ASP.NET Core와 .NET 5 이상은 영향이 없다고 확인됐다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/": {
-   "id": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/",
-   "title": "SAP, 커머스 클라우드·API 게이트웨이 최고 심각도 취약점 패치",
-   "link": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/",
-   "published": "2026-12-09T17:25:38+09:00",
-   "summary": [
-    "SAP가 12월 보안 업데이트로 24개 취약점을 수정했으며, 그중 CVSS 10점의 최고 심각도 취약점 2건이 Commerce Cloud와 Kyma API Gateway에 포함됐다. 두 취약점 모두 인증 없이 악용 가능하며 사용자 상호작용이 필요하지 않다.",
-    "Commerce Cloud 취약점(CVE-2026-120171)은 설정 문제로 내부 컴포넌트에 접근을 허용해 콘텐츠 변조 등 무단 작업이 가능하게 하며, 기밀성·무결성·가용성에 높은 영향을 준다. Kyma API Gateway 취약점(CVE-2026-120164)은 API 규칙이 중첩될 때 인가가 약해 내부 경로가 인증 없이 노출되며, 백엔드 데이터 조회와 레코드 변경이 가능하다.",
-    "SAP는 같은 날 Web Dispatcher, SAP HANA 등 5개 제품의 중대(Critical) 취약점도 함께 수정했다. 최근 몇 달간 CVE-2026-58231(8월, 실제 악용 확인), OVERPASS, ICM2SHELL, PROXYGATE 등 10점 취약점이 연이어 나왔고, CISA는 SAP 취약점 14건을 악용 확인 목록에 올렸다.",
-    "SAP 환경을 운영하는 기업은 Commerce Cloud와 Kyma 관련 패치를 우선 적용하고, API 게이트웨이의 라우팅 규칙 중첩 여부와 내부 경로 노출 상태를 점검해야 한다. 패치 직후 악용 사례가 나온 전례가 있어 지체 없는 대응이 필요하다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
   "https://www.dailysecu.com/news/articleView.html?idxno=210114": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210114",
    "title": "이동약자 접근성 정보 플랫폼 ‘계단뿌셔클럽’ 해킹…회원 개인정보 유출",
@@ -89,34 +57,6 @@
    "cat": "security",
    "score": 3,
    "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210111": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210111",
-   "title": "[이슈 진단] NHN클라우드 해킹, 민관협력형 클라우드 PPP존은 안전한가…김승주 교수 “국정원 중심 공공 사이버보안 체계 재검토해야”",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210111",
-   "published": "2026-12-09T17:22:01+09:00",
-   "summary": [
-    "NHN페이코 개인회원 약 570만명과 가맹점회원 약 36만명, 총 약 606만명의 정보가 NHN클라우드 해킹으로 유출됐다. 이름, 휴대전화번호, 주소, 계좌번호, 생년월일, CI, 일부 주민등록번호 등이 포함됐으나 로그인·결제 비밀번호와 카드정보는 제외됐다고 회사는 밝혔다.",
-    "공격은 11월 29일 시작됐고 NVIDIA GPU 드라이버 취약점을 통해 광주 리전 컨테이너 환경이 침해됐다. 이후 판교 리전까지 확산했고, 12월 5일 개인정보가 반출됐으며 회사는 12월 6일에야 인지해 일주일 이상 지연됐다.",
-    "NHN클라우드는 국정원 보안 '상' 등급을 받아 공공 민관협력형 클라우드(PPP)존에 참여하고 있다. 김승주 교수는 망분리와 영역분리를 맹신하지 말고 국정원 중심의 보안성 검토 체계와 정부의 권한·책임 배분을 재검토해야 한다고 강조했다. 대구센터 PPP존 침해는 확인되지 않았지만 관리자 계정, 가상화, 원격 유지보수 체계의 점검이 필요하다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://d2.naver.com/helloworld/0483461": {
-   "id": "https://d2.naver.com/helloworld/0483461",
-   "title": "Kubernetes에서 HBase WAL 저장소 고르기",
-   "link": "https://d2.naver.com/helloworld/0483461",
-   "published": "2026-12-09T17:24:06+09:00",
-   "summary": [
-    "이 글은 HBase를 Kubernetes에서 실행하기 위해 WAL(Write-Ahead Log) 저장소가 갖춰야 할 네 가지 조건을 정리하고, 이 조건으로 HDFS(Hadoop Distributed File System)와 JuiceFS를 비교해 WAL을 어디에 저장할지 정한 과정을 다룹니다. 결론은 HFile을 JuiceFS에, WAL을 WAL 전용 소규모 HDFS에 저장하는 구성입니다. AIDA(Advanced Interface for Data & AI)는 네이버의 사내 통합 데이터 플랫폼입니다. YARN(Yet Another Resource Negotiator)의 Docker 컨테이너 지원 기능으로 Hadoop 클러스터에서 HBase를 실행하는 방식으로, HBase 클러스터의 설치와 운영을 지원해 왔…"
-   ],
-   "source": "네이버D2",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://news.hada.io/topic?id=38666": {
    "id": "https://news.hada.io/topic?id=38666",
@@ -1281,19 +1221,6 @@
    "published": "2026-12-10T04:05:35+09:00",
    "summary": [
     "Article URL: https://zed.dev/blog/gpui-own-repository Comments URL: https://news.ycombinator.com/item?id=50827147 Points: 109 # Comments: 22"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://asteriskmag.com/issues/16/we-are-all-playable-characters": {
-   "id": "https://asteriskmag.com/issues/16/we-are-all-playable-characters",
-   "title": "We Are All Playable Characters",
-   "link": "https://asteriskmag.com/issues/16/we-are-all-playable-characters",
-   "published": "2026-12-09T17:25:08+09:00",
-   "summary": [
-    "Article URL: https://asteriskmag.com/issues/16/we-are-all-playable-characters Comments URL: https://news.ycombinator.com/item?id=50820041 Points: 102 # Comments: 82"
    ],
    "source": "HN",
    "cat": null,
@@ -6237,6 +6164,61 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 3,
+   "sent": false
+  },
+  "https://spectrum.ieee.org/human-vs-machine-rights": {
+   "id": "https://spectrum.ieee.org/human-vs-machine-rights",
+   "title": "Humans Have Rights. Machines Do Not",
+   "link": "https://spectrum.ieee.org/human-vs-machine-rights",
+   "published": "2026-12-12T16:46:51+09:00",
+   "summary": [
+    "Article URL: https://spectrum.ieee.org/human-vs-machine-rights Comments URL: https://news.ycombinator.com/item?id=50863491 Points: 104 # Comments: 45"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://developers.googleblog.com/whats-new-in-tensorflow-222/": {
+   "id": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
+   "title": "TensorFlow, 유지보수 모드로 전환",
+   "link": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
+   "published": "2026-12-12T08:26:07+09:00",
+   "summary": [
+    "TensorFlow 2.22 릴리스 소식과 함께 프로젝트의 향후 개발 방향이 공개되었다. 구글은 이번 버전 이후 새로운 기능 개발보다 치명적 버그 수정과 의존성 업데이트에 자원을 집중하겠다고 밝혔다.",
+    "핵심 변경 사항으로 Python 3.14 지원, NVIDIA tensorflow-cuda13 패키지, cuDNN 9.10/9.12 및 Intel oneDNN v3.14.1 업그레이드가 포함되었다. 보안 취약점과 중대한 버그는 마이너·패치 버전으로 신속히 배포하고, 새 Python 릴리스에 맞춘 의존성 갱신도 계속 제공한다.",
+    "구글은 생성형 AI 신규 프로젝트에는 Keras 3, JAX, TorchTPU 사용을 권장했다. 또한 TensorFlow Lite 사용자에게는 온디바이스 ML을 개선한 LiteRT로의 이전을 권고했다.",
+    "실무적으로는 기존 TensorFlow 기반 프로덕션 시스템은 당장 중단할 필요는 없지만, 신규 프로젝트와 온디바이스 추론 워크로드는 대안 스택으로의 전환을 계획에 넣는 것이 바람직하다. 보안 패치 릴리스를 정기적으로 반영하는 운영 체계가 특히 중요해진다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://apnews.com/article/don-mclean-dead-american-pie-095dd9178ebf867f1994e44b65100dfa": {
+   "id": "https://apnews.com/article/don-mclean-dead-american-pie-095dd9178ebf867f1994e44b65100dfa",
+   "title": "Don McLean has died",
+   "link": "https://apnews.com/article/don-mclean-dead-american-pie-095dd9178ebf867f1994e44b65100dfa",
+   "published": "2026-12-11T18:42:28+09:00",
+   "summary": [
+    "https://donmclean.com/don-mclean-singer-songwriter-of-americ... Comments URL: https://news.ycombinator.com/item?id=50850750 Points: 268 # Comments: 170"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://d2.naver.com/helloworld/1793962": {
+   "id": "https://d2.naver.com/helloworld/1793962",
+   "title": "한 몸에서 이웃으로: Cilium에서 분리해 eBPF로 다시 만든 n3r Egress Gateway",
+   "link": "https://d2.naver.com/helloworld/1793962",
+   "published": "2026-12-10T10:43:24+09:00",
+   "summary": [
+    "네이버 사내 기술 교류 행사인 NAVER Engineering Day 10th 에서 발표되었던 세션을 공개합니다. ​ ​ 발표 내용 네이버 컨테이너 플랫폼 n3r의 Egress Gateway는 원래 Cilium 포크 안에 들어 있었습니다. Cilium 버전을 올릴 때마다 수정한 코드의 diff를 전부 검토해야 했고, 장애가 나면 Cilium 문제인지 우리 코드 문제인지 가르기 어려웠으며, eBPF verifier의 instruction 한계 때문에 기능을 넣기도 힘들었습니다. 그래서 Cilium은 CNI로 그대로 두고, 그 옆에 독립된 eBPF datapath(tcx multi-prog)로 Egress Gateway를 처음부터 다시 만들었습니다. ​ 이 영상은 레퍼런스 없이 바닥부터 만들며 내려야 했던 설…"
+   ],
+   "source": "네이버D2",
+   "cat": null,
+   "score": 0,
    "sent": false
   }
  },
