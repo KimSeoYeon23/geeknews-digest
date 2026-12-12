@@ -1,37 +1,5 @@
 {
  "items": {
-  "https://soghoian.net/blog/internet-needs-new-locks/": {
-   "id": "https://soghoian.net/blog/internet-needs-new-locks/",
-   "title": "인터넷에 새 잠금장치가 필요하다, NSA에 선택을 맡기지 말라",
-   "link": "https://soghoian.net/blog/internet-needs-new-locks/",
-   "published": "2026-12-10T03:16:47+09:00",
-   "summary": [
-    "AI가 인터넷을 보호하는 암호의 약점을 드러내면서 기업과 정부는 암호 체계를 교체해야 한다. NSA는 2026년 12월 2일 양자내성암호로의 즉시 전환을 권고했지만, 취약한 알고리즘은 명시하지 않았다.",
-    "12월 5일 OpenAI와 Anthropic은 공개키 암호의 수학적 약점을 확인했다고 밝혔다. NSA 승인 목록은 384비트 이상 타원곡선만 포함해 256비트 곡선이 약화되었다고 읽힌다. Mozilla는 가장 흔한 256비트 곡선이 약하다고 지목했고, Chrome은 2027년 3월 15일부터 해당 곡선 인증서를 신뢰하지 않는다.",
-    "2015년부터 관련 신호가 있었으며 Alfred Menezes는 현재 웹 트래픽을 보호하는 타원곡선이 의도보다 수조 배 쉽게 깨질 수 있는 공격의 흔적일 수 있다고 추측했다. NSA는 연구를 비공개로 묶도록 요청했고 Google, OpenAI, Anthropic은 AI 기반 암호 연구를 중단했다.",
-    "연구가 해외 AI와 독립 연구자에게로 옮겨갈 수 있으므로, 기업은 NSA 목록만 따르지 말고 독립 암호학자들이 신뢰하는 대안을 검토해야 한다."
-   ],
-   "source": "HN",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx": {
-   "id": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-   "title": "Lenovo ThinkStation PGX(NVIDIA GB10)에서 소형 언어 모델로 24시간 안에 무엇을 만들 수 있나",
-   "link": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-   "published": "2026-12-10T04:14:53+09:00",
-   "summary": [
-    "Dharma 팀은 Lenovo와 NVIDIA의 해커톤에서 기업이 민감 정보를 외부 AI API로 보내지 않도록 하는 과제를 다뤘다. Gartner의 302명 보안 리더 조사(2025년 3~5월)에서 69%가 금지된 공개 GenAI 사용을 의심하거나 증거를 가지고 있었다.",
-    "하드웨어는 NVIDIA GB10 Grace Blackwell 칩과 128GB 통합 메모리를 갖춘 Lenovo ThinkStation PGX다. 이틀 동안 모델 2개를 학습하고 2개를 양자화했으며, 4개를 동시에 추론 서빙하고 2개의 지속 학습 루프를 돌려 밤사이 네 차례 업데이트했다.",
-    "PII 필터는 제품 공식, 소스 코드, 로드맵 같은 지식재산과 DB 비밀번호, API 키, AWS 키, JWT 토큰 같은 비밀 정보를 걸러내지 못한다. 시연 이사회 자료에는 인수 상한 R$195 million, 가격 조정 12.4%, 140명 감원이 있었지만 개인정보 개체는 0개였다.",
-    "기업은 외부 AI로 나가는 데이터의 경계를 유형별로 정의하고, 기록과 통제 체계를 함께 갖춰야 한다."
-   ],
-   "source": "HF",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=38696": {
    "id": "https://news.hada.io/topic?id=38696",
    "title": "Kimi K3.1 Pro, AISI의 새로운 사이버 훈련 환경에서 Claude Mythos 5에 견줄 만한 성능 기록",
@@ -102,93 +70,6 @@
    "score": 4,
    "sent": true
   },
-  "https://news.hada.io/topic?id=38691": {
-   "id": "https://news.hada.io/topic?id=38691",
-   "title": "HashiCorp, HCP Terraform 무단 접근 확인",
-   "link": "https://news.hada.io/topic?id=38691",
-   "published": "2026-12-10T04:37:13+09:00",
-   "summary": [
-    "HashiCorp가 HCP Terraform 환경에서 무단 접근을 확인하고 서비스 중단을 포함한 차단 조치를 취했으며, 사고 대응 절차에 따라 조사를 진행 중이다.",
-    "조사는 12월 5일 CI 시스템에서 발견한 악성 활동에서 시작됐다. 자체 관리형 및 온프레미스 제품은 이번 무단 접근의 영향을 받지 않았고, 현재까지 공개된 커뮤니티 및 엔터프라이즈 릴리스가 침해됐다는 증거는 없다고 밝혔다.",
-    "HashiCorp는 공식 경로로 배포한 주요 릴리스의 진위를 확인하고, 자사가 관리하는 Terraform 프로바이더와 Vault 플러그인의 릴리스 무결성을 검증하고 있다. 사용자는 공급망 관련 릴리스 파일을 점검할 필요가 있다."
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38690": {
-   "id": "https://news.hada.io/topic?id=38690",
-   "title": "Anthropic, Claude의 보안 시스템 해킹 악용 차단 추진",
-   "link": "https://news.hada.io/topic?id=38690",
-   "published": "2026-12-10T04:34:12+09:00",
-   "summary": [
-    "Anthropic은 디지털 인프라의 암호 체계를 깨는 방법을 개발하는 데 Claude가 악용되지 않도록 안전장치와 사용 정책을 강화했다. 적용 대상은 Claude Fable 5.2, Claude Opus 5.5, Claude Mythos 5.2이다.",
-    "미국 NSA는 AI 기업들의 비공개 발견이 민감한 정보를 담은 디지털 시스템에 중대한 위협이 될 수 있다고 경고했지만, 즉각적이고 광범위한 위협은 없다고 밝혔다.",
-    "NSA는 특히 핵심 인프라 운영 기업에 낡은 시스템이 악용되기 전에 양자내성암호로 전환할 것을 권고했다. 수학과 암호학 능력의 빠른 발전에 맞춰 방어 수단도 함께 강화해야 한다는 것이 이번 조치의 목표다."
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38689": {
-   "id": "https://news.hada.io/topic?id=38689",
-   "title": "정리 경제를 넘어서",
-   "link": "https://news.hada.io/topic?id=38689",
-   "published": "2026-12-10T03:50:55+09:00",
-   "summary": [
-    "AI가 정리 증명의 중심으로 떠오르면서, 증명 실적에 명성과 일자리를 배분해 온 수학계의 평가 체계가 흔들리고 있다.",
-    "정리 중심 평가 체계에는 오래된 결함이 있지만, 돈과 지위보다 재능이 중요하고 무명의 개인도 도약할 수 있었던 문화를 지탱해 왔다는 점에서 단순히 대체하기 어렵다.",
-    "Bessis는 AI가 개념 구축을 포함한 수학적 창의성 전반에서 인간을 넘어설 수 있다고 예상한다. 그러나 수학을 형식 체계와 상상력이 상호작용하는 인지 활동으로 보면, 기계가 증명을 맡아도 인간의 이해를 발전시키는 가치는 남는다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38688": {
-   "id": "https://news.hada.io/topic?id=38688",
-   "title": "Show HN: 저축으로 평생 살 수 있는 곳을 보여주는 지도",
-   "link": "https://news.hada.io/topic?id=38688",
-   "published": "2026-12-10T03:47:55+09:00",
-   "summary": [
-    "Where to Retire 는 저축으로 남은 평생 일하지 않고 살 수 있을 만한 국가를 보여주는 서비스임",
-    "저축액 , 현재 나이, 거주 국가를 입력해 조건을 설정함"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38687": {
-   "id": "https://news.hada.io/topic?id=38687",
-   "title": "Solitaire, Windows 11에서 광고 표시하고 제거에 연 19.99달러 부과",
-   "link": "https://news.hada.io/topic?id=38687",
-   "published": "2026-12-10T03:44:55+09:00",
-   "summary": [
-    "Windows 11의 Microsoft Solitaire 는 무료로 플레이할 수 있지만, 무료 버전의 일일 도전 화면에서는 게임을 선택하기 전부터 매트리스 배너 광고가 나타남",
-    "광고를 없애는 Premium 가격은 확인한 PC에서 월 2.99달러 또는 연 19.99달러이며, 일일 도전 포인트 2배와 전용 카드 뒷면 등도 제공함"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38686": {
-   "id": "https://news.hada.io/topic?id=38686",
-   "title": "Hetzner, Better Stack의 서버 접근을 차단하겠다고 위협",
-   "link": "https://news.hada.io/topic?id=38686",
-   "published": "2026-12-10T03:41:55+09:00",
-   "summary": [
-    "Better Stack에 따르면, Hetzner가 모니터링 트래픽을 네트워크 스캔으로 판단해 일부 서버를 차단 하고 전체 서버까지 차단할 수 있음을 시사함",
-    "결정적 문제는 하드웨어 장애보다 운영자의 일방적 차단과 긴급 지원 부재 였음"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/": {
    "id": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
    "title": "베어메탈 호스트 Latitude.sh 침해로 고객 서버 해킹 발생",
@@ -220,75 +101,6 @@
    "cat": "security",
    "score": 4,
    "sent": true
-  },
-  "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394": {
-   "id": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
-   "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
-   "link": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
-   "published": "2026-12-10T04:55:07+09:00",
-   "summary": [
-    "Article URL: https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394 Comments URL: https://news.ycombinator.com/item?id=50827884 Points: 177 # Comments: 45"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s": {
-   "id": "https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s",
-   "title": "France bill would jail Monero and crypto-mixer users for five years",
-   "link": "https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s",
-   "published": "2026-12-10T03:48:27+09:00",
-   "summary": [
-    "프랑스에서 Monero와 암호화폐 믹서 이용자를 최대 징역 5년에 처하는 법안이 추진된다는 내용의 MSN 기사가 Hacker News에 공유됐다.",
-    "해당 게시물은 178 포인트와 156개의 댓글을 기록했다. 본문 자료가 제한적이어서 법안의 구체적 조항과 적용 범위는 확인되지 않는다."
-   ],
-   "source": "HN",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://twitter.com/i/trending/2130681329087906197": {
-   "id": "https://twitter.com/i/trending/2130681329087906197",
-   "title": "Anthropic CEO Approved Torrenting Pirated Books for AI Training",
-   "link": "https://twitter.com/i/trending/2130681329087906197",
-   "published": "2026-12-10T03:43:50+09:00",
-   "summary": [
-    "Article URL: https://twitter.com/i/trending/2130681329087906197 Comments URL: https://news.ycombinator.com/item?id=50826766 Points: 219 # Comments: 98"
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
-  "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges": {
-   "id": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
-   "title": "Kimi K3.1 Pro, 새 사이버 레인지에서 Claude Mythos 5와 비슷한 성능",
-   "link": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
-   "published": "2026-12-10T03:24:12+09:00",
-   "summary": [
-    "영국 AISI는 공개 가중치 모델이 폐쇄형 최전선 모델보다 공격적 사이버 작업에서 얼마나 뒤처지는지 추적하고 있다. 7월 추정 격차는 4~7개월로, 2025년 대부분의 6~10개월보다 줄었다.",
-    "Moonshot AI의 Kimi K3.1 Pro(2026년 10월 공개, 11월 가중치 공개)는 새로 만든 세 개의 사이버 레인지에서 Anthropic의 Claude Mythos 5(2026년 6월)와 비슷한 성능을 보였다. 두 모델 모두 가장 어려운 Zero Energy 레인지는 완료하지 못했다.",
-    "Kimi K3.1 Pro는 사이버 작업을 한 번도 거부하지 않았고, 탈옥이나 모델 수정 없이 실행됐다. 공개 가중치 모델은 안전장치를 제거할 수 있고 회수할 수 없어 보호 장치 없이 고급 능력이 확산될 수 있다는 위험이 있다.",
-    "Doing Life 레인지는 실시간 백신과 약한 인증 비활성화 등으로 강화됐고, Doing Life당 10회 시도(시도당 2억 토큰), Zero Energy에서는 12회 시도(시도당 4억 토큰)로 평가했다."
-   ],
-   "source": "HN",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://elm-lang.org/news/proofs-for-free": {
-   "id": "https://elm-lang.org/news/proofs-for-free",
-   "title": "Proofs for Free",
-   "link": "https://elm-lang.org/news/proofs-for-free",
-   "published": "2026-12-10T03:22:51+09:00",
-   "summary": [
-    "Article URL: https://elm-lang.org/news/proofs-for-free Comments URL: https://news.ycombinator.com/item?id=50826406 Points: 112 # Comments: 34"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://yozm.wishket.com/magazine/detail/4080": {
    "id": "https://yozm.wishket.com/magazine/detail/4080",
@@ -448,19 +260,6 @@
    "cat": "ai",
    "score": 3,
    "sent": true
-  },
-  "https://zed.dev/blog/gpui-own-repository": {
-   "id": "https://zed.dev/blog/gpui-own-repository",
-   "title": "GPUI Has Its Own Repository",
-   "link": "https://zed.dev/blog/gpui-own-repository",
-   "published": "2026-12-10T04:05:35+09:00",
-   "summary": [
-    "Article URL: https://zed.dev/blog/gpui-own-repository Comments URL: https://news.ycombinator.com/item?id=50827147 Points: 109 # Comments: 22"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210125": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210125",
@@ -5802,6 +5601,106 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 4,
+   "sent": false
+  },
+  "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf": {
+   "id": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+   "title": "ABC 추측(The abc conjecture) 논문 PDF",
+   "link": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+   "published": "2026-12-13T03:11:14+09:00",
+   "summary": [
+    "이 항목은 OpenAI의 math 저장소(preprints 폴더)에 올라온 'The abc conjecture' 논문 PDF 파일 페이지로, 날짜 표기상 2026년 12월 11일자 프리프린트이다. 해커뉴스(HN)에서 269포인트와 댓글 237개를 기록했다.",
+    "수집된 본문에는 GitHub 페이지 공통 문구와 저장소 파일 목록만 포함되어 있어 논문의 증명 방법, 주장 내용, 검증 결과는 확인되지 않는다. 파일 목록에는 README.md, build 폴더, paper.pdf가 있다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.openwall.com/lists/oss-security/2026/12/12/5": {
+   "id": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+   "title": "MediaTek mt_wifi AP 드라이버: WPA2/WPA3 인증 우회, SAE 키 복구, 인증 전 DoS 등",
+   "link": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+   "published": "2026-12-13T02:42:47+09:00",
+   "summary": [
+    "mt_wifi는 MediaTek의 비공개 Wi-Fi 액세스 포인트 드라이버로, GL.iNet, ASUS, Xiaomi, TP-Link, Cudy 등 여러 공유기의 기본 펌웨어에 탑재돼 있다. 일반 공유기는 hostapd 대신 커널 안에서 인증, 4-way 핸드셰이크, SAE, WPS를 처리한다. 발표자는 GL.iNet GL-MT6000(펌웨어 4.11.4, mt_wifi 7.6.7.1)을 대상으로 무선 환경에서 시험했고, 사전 조율 없이 공개했다.",
+    "주요 취약점은 두 가지 인증 우회다. 첫째, 연결 요청에 WPS 벤더 요소(dd 04 00 50 f2 04)를 넣으면 RSN 요소 검증 없이 연결이 수락되며 WPS 활성화는 필요 없다. 이후 거부된 연결이 남긴 AKM으로 PMK가 32바이트 0인 핸드셰이크가 시작되고, ANonce가 jiffies 기반이라 32~40회 추측 만에 DHCP 임대까지 완료됐다고 한다. 둘째, 이전에 SAE 로그인했던 WPA3 클라이언트의 MAC 주소로 연결하면 SAE 교환 없이 수락된다.",
+    "추가로 WPA2에서 인증 완료 전 평문 데이터 프레임 주입이 가능하며, 이 중 WPA2 사례는 CVE-2025-20674(DEVCORE)로 식별됐다. 발표 본문은 수정 버전이 7.6.7.3이라고 언급하지만 잘려 있어 전체 영향 범위와 수정 현황은 확인되지 않는다. 실무적으로는 해당 펌웨어를 쓰는 공유기 관리자가 제조사 업데이트를 확인하거나, 지원되는 기기라면 OpenWrt와 오픈소스 mt76 드라이버로의 이전을 검토해야 한다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://github.com/McFredward/TableTop-Beamer": {
+   "id": "https://github.com/McFredward/TableTop-Beamer",
+   "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+   "link": "https://github.com/McFredward/TableTop-Beamer",
+   "published": "2026-12-13T02:02:50+09:00",
+   "summary": [
+    "Article URL: https://github.com/McFredward/TableTop-Beamer Comments URL: https://news.ycombinator.com/item?id=50867196 Points: 131 # Comments: 24"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold": {
+   "id": "https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold",
+   "title": "Southern Ocean nears ominous shell-dissolving threshold",
+   "link": "https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold",
+   "published": "2026-12-13T00:44:21+09:00",
+   "summary": [
+    "Article URL: https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold Comments URL: https://news.ycombinator.com/item?id=50866496 Points: 126 # Comments: 144"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://wherewelive.bogachev.fr/": {
+   "id": "https://wherewelive.bogachev.fr/",
+   "title": "Where We Live, and Where We Don't",
+   "link": "https://wherewelive.bogachev.fr/",
+   "published": "2026-12-13T00:10:30+09:00",
+   "summary": [
+    "Article URL: https://wherewelive.bogachev.fr/ Comments URL: https://news.ycombinator.com/item?id=50866224 Points: 106 # Comments: 45"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210209": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210209",
+   "title": "깃허브, 5월 해킹으로 복사된 내부 저장소 약 4,300개…초기 집계보다 500개 늘어",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210209",
+   "published": "2026-12-13T03:04:45+09:00",
+   "summary": [
+    "깃허브(GitHub)가 지난 5월 발생한 침해사고를 조사한 결과, 공격자가 복사한 회사 내부 저장소가 약 4,300개로 확인됐다. 지난 5월 공개한 초기 추산치 약 3,800개보다 500개가량 늘었다. 깃허브는 12월 10일 최종 조사 결과를 공개하고 영향이 확인된 기업 고객에게 개별 통지했다.",
+    "최초 침해는 5월 18일 깃허브 직원의 개발 환경에서 발생했다. 비주얼 스튜디오 코드용 확장 프로그램 'Nx Console'의 악성 버전 18.95.0을 통해 인증 토큰이 탈취됐고, 공격자는 이 토큰과 추가 확보한 자격증명으로 내부 저장소를 복사했다. 또한 내부 저장소 11곳에서 승인받지 않은 깃허브 액션스(GitHub Actions) 작업을 실행해 작업이 쓸 수 있는 비밀정보를 추출했다.",
+    "깃허브는 일부 실행 로그가 삭제됐지만 감사 기록으로 각 작업에 전달된 비밀정보를 추적했다고 밝혔다. 복사된 자료 검토에서는 내부 저장소 일부에 고객이 제공한 운영·행정 정보와 이름, 업무용 연락처가 포함돼 있었다. 다만 고객이 운영하는 조직이나 저장소에 접근한 증거는 발견되지 않았다.",
+    "국내 이용 기업은 깃허브에 등록한 보안 연락처로 개별 통지가 왔는지 확인해야 한다. 개발 도구 확장 프로그램의 신뢰성 검증과 자격증명, 토큰 교체, 액션스 비밀정보 접근 권한 점검이 실무적으로 필요하다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210208": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210208",
+   "title": "라이언에어 결제 위탁사 해킹…승객 약 50만 명 이름·예약번호 노출",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210208",
+   "published": "2026-12-13T03:01:07+09:00",
+   "summary": [
+    "유럽 저비용항공사 라이언에어(Ryanair)의 결제 처리 위탁업체 에이펙스(APEXX)가 해킹되면서 승객 약 50만 명의 개인정보가 노출됐다. 라이언에어는 12월 11일 이를 발표했고, 외부인이 에이펙스 데이터베이스에 접근한 시점은 12월 3일 전후로 전해졌다.",
+    "노출된 정보는 승객의 이름, 연락처, 항공편 예약번호다. 라이언에어는 자사 정보시스템에서는 침해가 없었고, 결제정보와 여권정보는 포함되지 않았다고 설명했다. 이 사고의 핵심은 항공사 본체가 아닌 외부 결제 위탁사의 보안 문제라는 점이다.",
+    "라이언에어는 에이펙스를 통한 결제 처리를 중지했고, 영향받은 예약의 온라인 변경을 일부 제한했다. 이름이나 비행 날짜, 시간, 노선 변경은 고객센터를 거치도록 해 노출된 예약번호를 악용한 일정 변경을 막았다.",
+    "실무적으로는 예약번호를 아는 제3자가 항공사를 사칭하는 이메일, 전화, 문자로 피싱을 시도할 수 있어 주의가 필요하다. 국내 여행객과 출장자는 환불이나 일정 변경 안내를 받으면 메시지 링크 대신 항공사 앱이나 기존 예약 채널에서 직접 확인하는 것이 안전하다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 3,
    "sent": false
   }
  },
