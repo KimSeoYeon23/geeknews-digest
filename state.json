@@ -1,92 +1,5 @@
 {
  "items": {
-  "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/": {
-   "id": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/",
-   "title": "Microsoft fixes boot issues caused by recent Windows updates",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/",
-   "published": "2026-12-09T18:44:22+09:00",
-   "summary": [
-    "Microsoft has resolved a known issue that caused boot problems on systems with outdated PxHlpa64.sys drivers after installing Windows 11 updates released since October 2026. [...]"
-   ],
-   "source": "Bleeping",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210114": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210114",
-   "title": "이동약자 접근성 정보 플랫폼 ‘계단뿌셔클럽’ 해킹…회원 개인정보 유출",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210114",
-   "published": "2026-12-09T18:43:17+09:00",
-   "summary": [
-    "이동약자를 위한 시설 접근성 정보 플랫폼 '계단뿌셔클럽'이 외부 해킹으로 일부 회원의 개인정보가 유출됐다. 회사는 12월 4일 홈페이지에 개인정보 유출 및 유출 가능성 안내문을 게시했다.",
-    "외부인이 11월 24일부터 28일까지 앱 서비스 데이터베이스에 무단 접근했으며, 이 과정에서 일부 회원의 정보 유출이 확인됐다. 다른 회원의 정보 유출 가능성도 배제할 수 없는 상황이다.",
-    "이 플랫폼은 장애인 등 이동약자가 음식점, 카페, 상업시설의 접근성 정보를 확인·공유하도록 돕는 서비스다. 위치정보 등 민감한 정보가 유출 대상에 포함됐는지는 추가 확인이 필요하며, 이용자는 비밀번호 변경 등 기본 보호 조치를 점검하는 것이 좋다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210113": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210113",
-   "title": "웅진그룹 계열사 잇단 해킹…웅진프리드라이프 침해사고 발생, 개인정보 유출 조사",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210113",
-   "published": "2026-12-09T18:35:41+09:00",
-   "summary": [
-    "웅진그룹 계열사에서 사이버 침해사고가 잇따르고 있다. 웅진씽크빅에 이어 상조 서비스 기업 웅진프리드라이프에서도 외부 침해 정황이 확인됐으며, 회사는 12월 9일 공식 홈페이지로 고객에게 알렸다.",
-    "웅진프리드라이프는 12월 7일 침해 정황을 인지하고 추가 피해 방지 보안 조치와 재해복구시스템(DR)을 이용한 복구 작업을 진행했다. 개인정보보호위원회와 KISA에도 신고를 마쳤고, 현재 유출 여부와 피해 범위를 조사 중이다.",
-    "공격 수법, 최초 침투 시점, 피해 시스템 및 유출 규모는 아직 공개되지 않았다. 웅진씽크빅의 경우 회원코드, 이름, 학년, 이메일, 암호화된 비밀번호, 자녀·부모코드 등이 유출된 것으로 확인됐다. 두 사건이 동일 공격자 또는 공통 인프라와 관련됐는지는 확인되지 않아 계열사 간 네트워크와 위탁업체 보안 점검이 필요하다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210112": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210112",
-   "title": "한국예탁결제원 해킹 피해 확대, 고객 성명·암호화된 실명번호까지 유출",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210112",
-   "published": "2026-12-09T18:31:41+09:00",
-   "summary": [
-    "한국예탁결제원 증권대행 홈페이지 침해사고로 당초 알려진 주소와 우편번호 외에 고객 성명과 일부 고객의 암호화된 실명번호까지 유출된 사실이 추가로 확인됐다. 예탁결제원은 9일 추가 조사 결과를 바탕으로 재안내에 나섰다.",
-    "증권대행 업무는 주주명부 관리, 명의개서, 배당금 지급 등을 담당하므로 다수 기업의 주주정보가 포함될 수 있다. 피해 기업 수와 전체 유출 규모, 실명번호의 구체적 유형은 아직 확인되지 않았다.",
-    "실명번호가 암호화됐더라도 적용된 암호화 방식, 키 관리 상태, 공격자의 내부 접근 범위가 확인되어야 피해 위험을 판단할 수 있다. 금융 인프라 기관의 사고인 만큼 유출 범위 확대 경위에 대한 철저한 원인 규명이 요구된다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38666": {
-   "id": "https://news.hada.io/topic?id=38666",
-   "title": "암호 해독 관련 이용 정책과 사이버 안전장치 업데이트",
-   "link": "https://news.hada.io/topic?id=38666",
-   "published": "2026-12-09T18:37:06+09:00",
-   "summary": [
-    "Anthropic은 실제 시스템에서 널리 쓰이는 암호를 깨는 기술이 발전하는 것을 막기 위해 Claude 이용 정책과 사이버 안전장치를 강화했습니다. 변경된 정책은 Claude를 이용해 새롭거나 개선된 암호 해독 방법을 개발하는 행위와, 암호의 안전성이 기대는 수학 문제를 푸는 행위를 금지합니다.",
-    "확대된 안전장치는 Claude Opus 5.5, Fable 5.2, Mythos 5.2에 적용 중이며, 예상 영향은 Opus 세션의 0.006% 미만입니다. 악용 가능성이 있는 소수 요청을 겨냥한 조치로 설명됩니다.",
-    "앱에 암호화를 추가하거나 암호 구현의 버그를 찾아 고치는 작업은 제한 대상이 아니라고 명시되어 있습니다. 반면 새로운 암호 설계와 관련 수학 연구는 정책 적용 범위에 해당할 수 있어 개발자와 연구자는 이용 조건을 확인할 필요가 있습니다."
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38665": {
-   "id": "https://news.hada.io/topic?id=38665",
-   "title": "Cloudflare CLI (cf) 1.0 정식 출시",
-   "link": "https://news.hada.io/topic?id=38665",
-   "published": "2026-12-09T18:34:06+09:00",
-   "summary": [
-    "Cloudflare CLI( cf ) 1.0 이 정식 출시됐으며, 신규 및 기존 Cloudflare 프로젝트 모두에 권장되는 기본 CLI가 됨",
-    "Cloudflare API 스키마에서 생성한 2,900개 이상의 명령 을 제공하며, JSON 출력과 표준 오류 분리, 요청 미리보기로 대화형 작업과 셸 파이프라인, 코딩 에이전트를 함께 지원함"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html": {
    "id": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
    "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
@@ -6215,6 +6128,35 @@
    "published": "2026-12-10T10:43:24+09:00",
    "summary": [
     "네이버 사내 기술 교류 행사인 NAVER Engineering Day 10th 에서 발표되었던 세션을 공개합니다. ​ ​ 발표 내용 네이버 컨테이너 플랫폼 n3r의 Egress Gateway는 원래 Cilium 포크 안에 들어 있었습니다. Cilium 버전을 올릴 때마다 수정한 코드의 diff를 전부 검토해야 했고, 장애가 나면 Cilium 문제인지 우리 코드 문제인지 가르기 어려웠으며, eBPF verifier의 instruction 한계 때문에 기능을 넣기도 힘들었습니다. 그래서 Cilium은 CNI로 그대로 두고, 그 옆에 독립된 eBPF datapath(tcx multi-prog)로 Egress Gateway를 처음부터 다시 만들었습니다. ​ 이 영상은 레퍼런스 없이 바닥부터 만들며 내려야 했던 설…"
+   ],
+   "source": "네이버D2",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://neilmacintyre.com/posts/trace-act/": {
+   "id": "https://neilmacintyre.com/posts/trace-act/",
+   "title": "TRACE 법안에 대한 메모",
+   "link": "https://neilmacintyre.com/posts/trace-act/",
+   "published": "2026-12-12T14:16:54+09:00",
+   "summary": [
+    "배경: 미국 하원 법안 H.R.11301인 TRACE 법안은 중국, 러시아, 북한, 이란 등 '우려 외국 기업'이 개발한 모델 가중치를 호스팅하는 개인과 기업에게, 연간 기준으로 정해지는 파라미터 수를 넘는 모델이라면 업로드와 다운로드 이용자를 기록하도록 요구한다. 법안의 주요 발의자인 뉴저지주 Josh Gottheimer 하원의원은 중국 국가 지원 해커들이 무료 오픈소스 AI 도구로 미국 표적 공격을 자동화하고 있다는 점을 입법 이유로 든다.",
+    "내용: 기록 대상에는 해당 모델뿐 아니라 지정 국가에서 개발된 특정 에이전트 루프(agent loop)와 하네스(harness)의 업로드·다운로드 이력도 포함된다. 이용자 등록 정보는 계정 마지막 접속 후 최대 2년간 보관해야 하며, 법안은 최소 보관 기간을 정하지 않는다. 또한 법안은 규정을 준수하는 이용자의 접근을 거부할 권한을 부여하지 않는다고 명시한다. 다만 파라미터 기준을 어떻게 정할지에 대한 지침은 본문에 없어 과소 규정되어 있다는 평가다.",
+    "한계: 필자는 중국 국가 지원 해커들이 이미 미국 관할 밖의 중국산 모델과 도구에 직접 접근할 수 있으므로, 미국 내 호스트에 기록을 남기는 방식으로는 실효성이 낮다고 본다. 2년 뒤에도 현재 모델이 가진 생화학·핵무기 관련 능력이 유지될 수 있다는 점에서 보관 기간의 근거도 불분명하다.",
+    "시사점: 하깅페이스 같은 대형 호스트는 규제 준수 비용을 감당하며 경쟁 우위를 얻을 수 있지만, 학계, 스타트업, 개인 연구자는 신원 기록 관리를 위해 제3자 계약이 필요해질 수 있다. 필자는 행정 부담만 늘리는 비효과적 법안이거나, 장기적으로는 공개 모델 접근을 검열하는 기반이 될 수 있다고 우려한다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://d2.naver.com/helloworld/0483461": {
+   "id": "https://d2.naver.com/helloworld/0483461",
+   "title": "Kubernetes에서 HBase WAL 저장소 고르기",
+   "link": "https://d2.naver.com/helloworld/0483461",
+   "published": "2026-12-10T17:23:50+09:00",
+   "summary": [
+    "이 글은 HBase를 Kubernetes에서 실행하기 위해 WAL(Write-Ahead Log) 저장소가 갖춰야 할 네 가지 조건을 정리하고, 이 조건으로 HDFS(Hadoop Distributed File System)와 JuiceFS를 비교해 WAL을 어디에 저장할지 정한 과정을 다룹니다. 결론은 HFile을 JuiceFS에, WAL을 WAL 전용 소규모 HDFS에 저장하는 구성입니다. AIDA(Advanced Interface for Data & AI)는 네이버의 사내 통합 데이터 플랫폼입니다. YARN(Yet Another Resource Negotiator)의 Docker 컨테이너 지원 기능으로 Hadoop 클러스터에서 HBase를 실행하는 방식으로, HBase 클러스터의 설치와 운영을 지원해 왔…"
    ],
    "source": "네이버D2",
    "cat": null,
