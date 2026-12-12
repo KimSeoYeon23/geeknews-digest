@@ -1,76 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=38672": {
-   "id": "https://news.hada.io/topic?id=38672",
-   "title": "Kodak, 장기 기록 보존을 위한 마이크로필름 생산 재개",
-   "link": "https://news.hada.io/topic?id=38672",
-   "published": "2026-12-09T21:32:04+09:00",
-   "summary": [
-    "Kodak이 마이크로필름 제조에 복귀 함. 정부 기관, 대학, 도서관 등이 디지털 저장과 아날로그 보존을 병행해 사이버 공격과 데이터 손실에 대비하도록 지원함",
-    "새 제품군은 2027년부터 전 세계에 공급 될 예정이며, 영국의 마이크로필름 및 디지털화 전문업체 Genus 가 독점 유통을 맡음"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html": {
-   "id": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
-   "title": "연구진, gVisor 취약점 4개를 연쇄 공격해 컨테이너 샌드박스를 탈출하고 호스트 루트 권한 획득",
-   "link": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
-   "published": "2026-12-09T21:40:00+09:00",
-   "summary": [
-    "Google이 만든 오픈소스 샌드박스 gVisor에서 취약점 4개가 발견됐다. 악성 컨테이너 이미지를 실행하면 호스트 머신에서 root 권한으로 코드를 실행할 수 있으며, 취약점 발견 플랫폼 Xint 연구진이 이를 공개했다. 기본 설정에서도 탈출이 가능했다.",
-    "gVisor는 컨테이너의 시스템 콜을 호스트 Linux 커널에 전달하지 않고 자체 애플리케이션 커널인 Sentry에서 사용자 공간으로 처리한다. 취약점 중 3개는 기본 시스콜 가로채기 구성요소인 systrap에 있고, 나머지 1개는 호스트 파일에 직접 접근하게 하는 기본 기능 DirectFS에 있다. 한 버그는 헬퍼 스레드 설정 실패 시 쓰기 가능한 메모리를 남기고, 다른 버그는 새로 생성된 헬퍼 프로세스 확인 결과를 검증 없이 신뢰하며, 또 다른 버그는 seccomp 알림 핸들을 두 소유자가 함께 갖게 한다. 마지막 버그는 파일 종류를 확인하기 전에 호스트 파일의 쓰기 핸들을 연다.",
-    "연구진의 테스트에서 연쇄 공격으로 호스트 루트 디스크에 대한 읽기·쓰기 권한을 얻었으며, 특별한 플래그나 추가 설정은 필요하지 않았다. 영향 버전은 release-20261019.0부터 release-20261109.0까지다. 현재 실제 공격 사례는 보고되지 않았고 CVE도 아직 부여되지 않았다.",
-    "대응책은 release-20261130.0 이상으로 업데이트하는 것이며, runsc 바이너리, containerd shim, 사이드카 바이너리를 모두 함께 갱신해야 한다. 특정 릴리스 날짜에 고정(pin)한 환경은 보안 백포트를 받지 못하므로 주의가 필요하다. 또한 최초 DirectFS 패치가 우회 가능하다는 추가 보고가 제출됐으나, 영향 범위와 수정 여부는 아직 확인되지 않았다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38676": {
-   "id": "https://news.hada.io/topic?id=38676",
-   "title": "Show GN: Read On Me - 읽고 싶은 책 중 동네 도서관에서 빌릴 수 있는 책을 보여 주는 웹앱",
-   "link": "https://news.hada.io/topic?id=38676",
-   "published": "2026-12-09T22:52:40+09:00",
-   "summary": [
-    "메모장에 적어 둔 책 제목 목록을 그대로 붙여넣으면 서재에 한 번에 담김",
-    "자주 가는 공공도서관을 고르면 목록 전체에 '대출 가능 / 대출 중 / 도서관에 없음' 표시. 빌릴 수 있는 책이 앞에 오고 필터도 있음"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38675": {
-   "id": "https://news.hada.io/topic?id=38675",
-   "title": "핵융합 에너지를 향한 플라스마 물리학의 진전",
-   "link": "https://news.hada.io/topic?id=38675",
-   "published": "2026-12-09T22:33:51+09:00",
-   "summary": [
-    "핵융합 실험의 물리 성능은 온도 와 연료 밀도 × 가둠 시간 을 함께 평가해야 함. 높은 이득을 얻으려면 충분히 높은 온도와 밀도-시간 곱이 모두 필요함",
-    "중수소-삼중수소 핵융합에서 헬륨 핵은 반응 에너지의 20% 를 플라스마에 전달해 자체 가열하고, 중성자는 나머지 80%를 가지고 빠져나감. 자체 가열이 냉각을 상쇄하면 외부 가열 없이 유지되는 점화가 가능함"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38673": {
-   "id": "https://news.hada.io/topic?id=38673",
-   "title": "Show GN: Freeboard: 태블릿으로 필기하고 웹으로 실시간으로 공유",
-   "link": "https://news.hada.io/topic?id=38673",
-   "published": "2026-12-09T22:01:34+09:00",
-   "summary": [
-    "안녕하세요. 대학교에서 강사를 하다가 제가 쓰려고 만든 건데, 비슷한 수요가 있을 것 같아 공유드립니다. 개요 강의실에 칠판이 있으면 판서를 할 수 있는데, 온라인 강의, Zoom 등의 칠판이 없거나, 있어도 글씨 크기의 한계상 뒤의 학생까지는 잘 전달되지 않는 경우가 종종 있습니다. 대부분 PC / 프로젝터는 있어서, PC에 필기하고 그걸 화면에 보여줄 수 있으면 좋겠다 라는 생각을 했는데, 마우스로 필기하는 것은 어렵고 태블릿을 연결해 쓰자니 귀찮은 것이 좀 많습니다. 기존 방법 및 한계 AI에 물어봤을때는 miro, tempc …"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/": {
    "id": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
    "title": "윈도우 IIS2Bleed 취약점, ASP.NET 키 탈취와 원격 코드 실행 위험",
@@ -769,35 +698,6 @@
    "score": 0,
    "sent": false
   },
-  "https://swiftcrossui.dev": {
-   "id": "https://swiftcrossui.dev",
-   "title": "SwiftCrossUI",
-   "link": "https://swiftcrossui.dev",
-   "published": "2026-12-09T22:57:57+09:00",
-   "summary": [
-    "Article URL: https://swiftcrossui.dev Comments URL: https://news.ycombinator.com/item?id=50822639 Points: 137 # Comments: 39"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://arxiv.org/abs/2612.13694": {
-   "id": "https://arxiv.org/abs/2612.13694",
-   "title": "암호화폐 블록 시간 내 타원곡선 암호에 대한 양자 공격",
-   "link": "https://arxiv.org/abs/2612.13694",
-   "published": "2026-12-09T21:34:13+09:00",
-   "summary": [
-    "2026년 12월 8일 공개된 arXiv 논문(2612.13694)은 대부분 암호화폐의 블록 시간 안에 타원곡선 암호를 깨는 양자 공격 가능성을 다룬다. 기존 Shor 알고리즘의 개인키 복구 지연을 여러 양자 컴퓨터에 분산해 줄이는 방식을 제시한다.",
-    "연구진은 양자 네트워크로 연결된 최대 13대 또는 고전 네트워크로 연결된 최대 37대의 기계면 secp256k1 곡선의 개인키 복구 시간을 약 21초로 줄일 수 있다고 추정했다. 이는 초고속 클록의 초전도 구조를 가정한 추정이다.",
-    "이 공격이 성공하면 비트코인에서 지불 중 공격(on-spend attack)의 성공 확률이 약 61%에서 96%로 높아진다. 이더리움에도 같은 위협이 처음으로 현실화될 수 있다는 점이 제시됐다.",
-    "논문은 사전 공개(preprint) 단계이므로 수치는 추정치로 봐야 한다. 그러나 암호화폐 업계는 양자내성 암호 전환 계획과 키 관리 체계를 점검할 필요가 있다."
-   ],
-   "source": "HN",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
   "https://yozm.wishket.com/magazine/detail/4080": {
    "id": "https://yozm.wishket.com/magazine/detail/4080",
    "title": "클로드 MCP vs 직접 만든 에이전트, AI 영상 제작 비교",
@@ -1206,21 +1106,6 @@
    "source": "HN",
    "cat": "security",
    "score": 5,
-   "sent": true
-  },
-  "https://www.lesswrong.com/posts/f9PajMLmBYzmWzyDv/q3-5-timelines-update-looks-like-the-intelligence-explosion": {
-   "id": "https://www.lesswrong.com/posts/f9PajMLmBYzmWzyDv/q3-5-timelines-update-looks-like-the-intelligence-explosion",
-   "title": "타임라인 갱신: 지능 폭발은 2027년에 일어날 것으로 보인다",
-   "link": "https://www.lesswrong.com/posts/f9PajMLmBYzmWzyDv/q3-5-timelines-update-looks-like-the-intelligence-explosion",
-   "published": "2026-12-09T22:08:53+09:00",
-   "summary": [
-    "LessWrong에 올라온 'Q3.5 Timelines Update' 글은 지능 폭발이 2027년에 일어날 것으로 보는 타임라인 갱신 내용이다. 제목을 통해 확인되는 내용이며 본문의 세부 근거는 제공된 텍스트에 충분히 나타나지 않는다.",
-    "Hacker News에서 100포인트와 댓글 121개를 기록해 토론이 활발했다. 제공된 본문 대부분은 웹 페이지 스크립트 데이터로, 작성자 정보와 프로필 소개 외에 구체적인 예측 근거는 확인되지 않는다.",
-    "AI 발전 속도에 대한 예측이 단기화되는 흐름을 보여주므로, 정책과 보안 계획을 세울 때 타임라인 불확실성을 고려할 필요가 있다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 3,
    "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210133": {
@@ -2658,19 +2543,6 @@
    "cat": "security",
    "score": 4,
    "sent": true
-  },
-  "https://www.latimes.com/business/lazarus/la-fi-lazarus-drug-names-20190719-story.html": {
-   "id": "https://www.latimes.com/business/lazarus/la-fi-lazarus-drug-names-20190719-story.html",
-   "title": "Wonder where generic drug names come from? Two women in Chicago, that's where",
-   "link": "https://www.latimes.com/business/lazarus/la-fi-lazarus-drug-names-20190719-story.html",
-   "published": "2026-12-09T21:09:04+09:00",
-   "summary": [
-    "Article URL: https://www.latimes.com/business/lazarus/la-fi-lazarus-drug-names-20190719-story.html Comments URL: https://news.ycombinator.com/item?id=50821619 Points: 122 # Comments: 46"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://huggingface.co/blog/color-speech": {
    "id": "https://huggingface.co/blog/color-speech",
@@ -6110,6 +5982,36 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 5,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38850": {
+   "id": "https://news.hada.io/topic?id=38850",
+   "title": "Lean도 멋지지만, Dafny는 들어보셨나요?",
+   "link": "https://news.hada.io/topic?id=38850",
+   "published": "2026-12-12T20:40:22+09:00",
+   "summary": [
+    "에이전트가 작성한 코드가 명세대로 동작하는지 확인하려면 Dafny 를 먼저 고려할 만함. 코드와 계약, 루프 불변식을 작성하면 SMT 솔버가 증명을 탐색하므로, 모델이 증명 구조까지 작성해야 하는 Lean과 차이가 있음",
+    "vericoding 벤치마크 에서 명세를 제공하고 코드와 증명을 생성하게 했을 때, 별도 특화 없이 사용한 모델들의 성공률은 Dafny 약 82% , Verus 44%, Lean 27%였음"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html": {
+   "id": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+   "title": "Ledger, 서명 결함으로 개인키 노출 위험…8개 암호화폐 앱 대상 자금 이동 권고",
+   "link": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+   "published": "2026-12-12T20:48:35+09:00",
+   "summary": [
+    "Ledger 하드웨어 지갑 기기의 결함으로, 해당 키가 충분한 횟수의 트랜잭션에 서명하면 공격자가 개인키를 도출할 수 있다고 회사가 밝혔다. 영향을 받는 것은 Ledger Bitcoin 앱 2.6.0 미만 버전으로 비트코인을 송금한 Taproot(bc1p) 계정과 기기에서 동작하는 다른 7개 앱이며, 복구 구문은 영향을 받지 않는다고 설명했다.",
+    "회사는 '잠재적 악용과 일치하는' 거래에서 약 1 BTC를 확인했다고 밝혔지만 이 수치는 변동될 수 있다. 외부 보안업체 두 곳은 더 큰 피해를 주장했으며, 한 곳은 연구자의 공개 경고 이후 수백 개의 Taproot 주소가 비워졌다고 전했다. 블록체인상 어느 기기가 서명했는지는 드러나지 않아 이 수치는 출금 패턴과 일부 소유자 신고에 근거한 추정이다.",
+    "원인은 기기 앱이 서명 시 호출하는 공용 SDK의 난수 생성(randomness) API다. 영향 앱은 Bitcoin 외에 Kaspa, Qtum, Acre, Babylon Vault, Core, Hashi, Solar이며, bc1q(네이티브 SegWit), 중첩 SegWit, 레거시 계정은 위험 대상이 아니다.",
+    "실무 대응은 업데이트를 먼저 하고 자금을 나중에 옮기는 순서다. Bitcoin 앱을 2.6.0으로 올린 뒤 새 복구 구문의 주소나 bc1q 주소로 이동해야 하며, Nano S 사용자는 bc1q 계정으로 옮기고 구 계정의 Taproot를 다시 쓰지 말라는 안내를 받았다. 업데이트만으로는 이미 서명한 계정이 보호되지 않으므로, 과거 서명이 공개돼 있는 만큼 자금을 새 키로 이동해야 한다. Ordinals나 Runes 보유자는 먼저 해당 자산을 지원하는 지갑으로 옮겨야 영구 손실을 막을 수 있다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 4,
    "sent": false
   }
  },
