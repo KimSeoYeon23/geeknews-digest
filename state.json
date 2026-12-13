@@ -1,296 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=38721": {
-   "id": "https://news.hada.io/topic?id=38721",
-   "title": ".NET Framework 취약점으로 인증되지 않은 공격자의 코드 실행 가능",
-   "link": "https://news.hada.io/topic?id=38721",
-   "published": "2026-12-10T15:32:47+09:00",
-   "summary": [
-    "CVE-2026-142748 은 .NET Framework의 ASP.NET 런타임 컴파일 파이프라인에 있는 코드 주입 취약점으로, 인증 없이 조작된 요청 하나만으로 웹 애플리케이션 권한의 코드를 실행할 수 있음",
-    "공격 대상은 런타임 컴파일을 허용하는 ASP.NET 애플리케이션 이며, 사용자 상호작용이 필요 없고 같은 파이프라인을 사용하는 서드파티 애플리케이션과 웹 프레임워크도 영향을 받을 수 있음"
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38720": {
-   "id": "https://news.hada.io/topic?id=38720",
-   "title": "Show GN: Simple Issue Tracker - JIRA 대용, 팀과 AI 에이전트가 함께 쓰는 자체 호스팅 이슈 트래커",
-   "link": "https://news.hada.io/topic?id=38720",
-   "published": "2026-12-10T15:16:48+09:00",
-   "summary": [
-    "서버로: 저장소를 받아 docker compose up --build 하면 웹·API·DB·파일 저장소가 함께 뜹니다. 처음 가입한 계정이 관리자가 되고, 샘플 프로젝트와 안내 문서가 같이 만들어집니다.",
-    "서버 없이: macOS·Windows 데스크톱 앱을 설치하고 단독버전을 켜면 가입·로그인 없이 내 컴퓨터에서만 돕니다. https://github.com/TypoStudio/issue-tracker-desktop/releases/latest"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html": {
-   "id": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
-   "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
-   "published": "2026-12-10T15:20:08+09:00",
-   "summary": [
-    "Cisco has released security updates for a Critical-severity security flaw impacting Secure Email Gateway that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-131530 (CVSS score: 6.5), is a case of code injection impacting the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway that could allow an unauthenticated, remote attacker to"
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210156": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210156",
-   "title": "홍성욱 에어코드 대표, 정보보호산업 발전 유공 과기정통부 장관 표창",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210156",
-   "published": "2026-12-10T16:14:48+09:00",
-   "summary": [
-    "원격 웹 격리(RBI) 보안 기업 에어코드의 홍성욱 대표가 지난 9일 서울 양재 엘타워에서 열린 '2026 정보보호산업인의 밤' 행사에서 부총리 겸 과학기술정보통신부 장관 표창을 받았다.과학기술정보통신부와 한국정보보호산업협회(KISIA)가 주관한 올해 행사는 '정보보호산업이 만드는 모두가 안전한 AX(인공지능 전환) 시대'를 주제로 열렸다.홍 대표는 자체 기술로 개발한 원격 웹 격리 솔루션 AirRBI를 금융권과 공공기관에 공급해 생성형 AI와 인터넷을 안전하게 쓰는 업무 환경을 넓힌 공로를 인정받았다.최근 통신·금융·플랫폼 기업에"
-   ],
-   "source": "데일리시큐",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210155": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210155",
-   "title": "내년 2월 개인정보 본인전송요구권 민간 전 분야 확대…기업 대응 준비해야",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210155",
-   "published": "2026-12-10T16:03:15+09:00",
-   "summary": [
-    "내년 2월 20일부터 개인정보 본인전송요구권이 민간 전 분야로 확대 시행된다. 일정 규모 이상의 개인정보를 처리하는 기업은 이용자가 자신의 개인정보 전송을 요구할 경우 이에 응해야 한다. 대상 기업들은 개인정보 전송 기능 구현과 안전한 데이터 관리체계 마련 등 제도 시행에 대비해야 한다.개인정보보호위원회(위원장 송경희)와 한국인터넷진흥원(KISA)은 10일 서울 강남구 세텍(SETEC)에서 정보전송자와 서비스 사업자를 대상으로 본인전송요구권 확대 시행에 관한 설명회를 마련했다.본인전송요구권은 기업이나 기관이 보유한 자신의 개인정보를"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 2,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210154": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210154",
-   "title": "국민성장펀드, AI 보안 6대 주력 투자 분야로 선정…사이버 위협 탐지·산업보안 기업 지원",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210154",
-   "published": "2026-12-10T15:57:06+09:00",
-   "summary": [
-    "정부가 인공지능(AI) 보안산업을 국민성장펀드의 6대 주력 투자 분야에 포함했다. AI를 활용한 사이버 위협정보 수집·분석 기술과 공장, 차량 등 산업시스템의 보안 취약점 탐지·관리 기술을 보유한 기업에 대한 자금 지원을 추진한다.금융위원회는 10일 한국산업은행에서 국민성장펀드 출범 1주년 기념행사 겸 제3차 전략위원회를 개최하고 2027년도 펀드 운용 방향과 3차 주력 프로젝트를 발표했다.이번에 발표된 6대 주력 투자 분야는 ▲피지컬 AI ▲로봇 ▲AI 보안 ▲AI 인프라 ▲미래형 모빌리티 ▲핵심광물이다.◇ AI 해킹 확산에 보안"
-   ],
-   "source": "데일리시큐",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210153": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210153",
-   "title": "한국정보시스템감사통제협회, 창립 40주년 맞아 AI 감사·통제 전문성 강화 선포",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210153",
-   "published": "2026-12-10T15:35:33+09:00",
-   "summary": [
-    "한국정보시스템감사통제협회(ISACA Korea, 회장 나재훈)가 지난 9일 서울 한국프레스센터에서 ‘창립 40주년 기념행사 및 2026년 정기총회’를 열었다.1986년 국제정보시스템감사통제협회(ISACA International)의 107번째 지부로 출범한 한국정보시스템감사통제협회는 지난 40년간 국내 정보시스템 감사, 통제, 보안 및 IT 거버넌스 분야 발전과 전문인력 양성, 국제 전문자격 보급을 위해 활동해 왔다. 이번 행사는 협회의 지난 성과를 돌아보고 인공지능과 디지털 기술 변화에 맞춘 미래 발전 방향을 공유하기 위해 마련됐"
-   ],
-   "source": "데일리시큐",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210152": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210152",
-   "title": "오픈AI, 정기현 신임 한국 대표 선임...소비자 사업 및 오피스 운영 총괄",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210152",
-   "published": "2026-12-10T15:31:46+09:00",
-   "summary": [
-    "오픈AI(OpenAI)가 정기현 신임 한국 대표를 선임했다고 9일 밝혔다. 정 대표는 앞으로 오픈AI 코리아의 국내 소비자 사업과 한국 사무소 운영을 총괄한다.정 대표는 IT 업계에서 제품 개발과 사업 운영을 이끌며 25년 이상 경력을 쌓았다. 최근까지 LG전자 부사장으로 AI 홈 사업을 담당하며 LG와 애플(Apple)의 협업 등 파트너십을 추진했고, AI와 AI 에이전트를 제품과 생활 공간에 접목하는 업무를 이끌었다. 2019년부터 2022년까지는 메타 한국 대표를 지냈다.2015년부터 2018년까지는 라인 최고사업책임자(CBO"
-   ],
-   "source": "데일리시큐",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210151": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210151",
-   "title": "한국금융정보산업협동조합-공공 SW 중소기업, 세종청사서 K-에듀파인 사업 정상화 촉구",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210151",
-   "published": "2026-12-10T15:25:40+09:00",
-   "summary": [
-    "한국금융정보산업협동조합(이사장 허창용)이 10일과 11일 이틀간 정부세종청사 일대에서 ‘K-에듀파인 사업 정상화 촉구’ 집회를 연다.이번 집회에는 K-에듀파인 사업에 참여한 공공 소프트웨어(SW) 중소기업들이 참여해 중단된 기술협상 재개를 요구한다. 참가자들은 ‘공정하게 이긴 중소기업, 계약하게 해 주십시오’라고 적힌 어깨띠와 피켓을 들고 오전 8시 국무조정실 앞을 출발해 과학기술정보통신부, 재정경제부, 교육부를 거쳐 오후 3시 중소벤처기업부 앞 인도까지 약 2.8km 구간을 행진한다. 집회 종료 후에도 이달 31일까지 1인 시위를"
-   ],
-   "source": "데일리시큐",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210150": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210150",
-   "title": "휴니드, 미국 무인기 ‘MQ-9B’용 전기배선시스템 초도품 출하",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210150",
-   "published": "2026-12-10T15:23:53+09:00",
-   "summary": [
-    "휴니드테크놀러지스(휴니드)가 지난 8일 미국 방산업체 제너럴 아토믹스 에어로노티컬 시스템즈(GA-ASI)의 무인항공기 MQ-9B에 탑재되는 와이어하네스(전기배선시스템) 초도품 출하식을 열었다고 9일 밝혔다.지난 10월 19일 1031억 원 규모의 공급 계약을 맺은 지 두 달 만에 첫 물량을 출하했다. 휴니드는 이번 초도품 납품을 시작으로 2029년 11월까지 계약 물량을 순차적으로 공급한다.와이어하네스는 항공기 내부 각종 전자장비에 전력을 공급하고 제어 신호를 전달하는 핵심 배선 시스템이다. 기체 전반을 연결하는 부품인 만큼 정밀성"
-   ],
-   "source": "데일리시큐",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210149": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210149",
-   "title": "구글 클라우드, 기업용 ‘제미나이 에이전트’ 출시...특화 에이전트 ‘미니’ 공개",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210149",
-   "published": "2026-12-10T15:19:06+09:00",
-   "summary": [
-    "구글 클라우드가 9일(현지시간) 전 세계 기업 고객을 대상으로 웹과 모바일 환경에서 제미나이 에이전트를 공식 출시했다고 10일 밝혔다.이번 출시에는 특정 업무에 맞춘 특화 에이전트 ‘미니’가 포함됐다. 미니는 개인 업무를 돕는 개인용 미니와 여러 팀원의 협업을 지원하는 팀 미니 두 가지로 제공된다. 개인용 미니는 사용자에게 허용된 시스템과 데이터에만 접근해 병렬 작업과 상시 업무를 분담한다. 팀 미니는 검증된 기업 아이덴티티와 전용 이메일·드라이브·캘린더를 부여받아 공유된 폴더와 대화 스레드 안에서 팀원과 협업하며, 팀원의 개인 이"
-   ],
-   "source": "데일리시큐",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210148": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210148",
-   "title": "웹케시, PFCT와 손잡고 은행권 신용 분석·여신 전략 AI 솔루션 시장 공략",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210148",
-   "published": "2026-12-10T15:15:25+09:00",
-   "summary": [
-    "웹케시(대표 강원주)가 AI 기술금융사 PFCT(피에프씨테크놀로지스, 대표 이수환)와 금융 AI 에이전트 솔루션 공동 사업을 위한 전략적 업무 협약(MOU)을 체결했다고 10일 밝혔다.이번 협약은 은행 등 금융기관이 보유한 자체 데이터를 여신 업무에 바로 활용하도록 돕기 위해 추진됐다. 양사는 웹케시의 데이터 연결·조회 솔루션 ‘오페리아’와 PFCT의 금융 특화 AI 렌딩테크 솔루션 ‘에어팩’을 결합해 금융기관에 공동 공급한다.금융기관 여신 담당자는 내부 데이터를 토대로 신용평가 모델을 개발하고 여신 전략 설계와 실행에 적용할 수"
-   ],
-   "source": "데일리시큐",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210147": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210147",
-   "title": "메가존클라우드, AWS 파트너 어워드 3관왕 달성",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210147",
-   "published": "2026-12-10T15:11:12+09:00",
-   "summary": [
-    "메가존클라우드(대표 염동훈)가 지난주 미국 라스베이거스에서 열린 아마존웹서비스(AWS) 연례 콘퍼런스 ‘AWS 리인벤트 2026(AWS re:Invent 2026)’에서 아시아·태평양 및 일본 지역 ‘올해의 컨설팅 파트너’상과 ‘올해의 혁신 파트너’상을 받았다.메가존클라우드는 2024년부터 3년 연속 ‘올해의 컨설팅 파트너’에 이름을 올렸다. 앞서 ‘올해의 AI 컨설팅 파트너’상을 받은 데 이어 2개 부문을 추가하며 올해 AWS 파트너 어워드 3관왕을 차지했다. 데이터, 데브옵스, AI, 보안 등 AWS가 매년 선보이는 신규 서비스"
-   ],
-   "source": "데일리시큐",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210146": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210146",
-   "title": "엠클라우드브리지, AI 에이전트 실행과 사람 승인 결합한 ‘D365 + Ai 365’ 출시",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210146",
-   "published": "2026-12-10T15:04:31+09:00",
-   "summary": [
-    "엠클라우드브리지(대표 이혁재)가 마이크로소프트 다이나믹스 365(Dynamics 365)와 자사 기업용 AI 플랫폼 ‘Ai 365’를 결합한 AI ERP 업무 플랫폼 ‘D365 + Ai 365’를 발표했다.이 플랫폼은 ERP에서 관리하는 회계·구매·생산·재고 등 핵심 데이터와 업무 절차를 AI 에이전트 및 한국형 그룹웨어에 연결한다. AI 에이전트가 사내 데이터를 분석해 처리안을 작성하면, 담당자 검토와 승인을 거쳐 실제 ERP 업무까지 실행하는 구조다. 데이터 기록과 관리에 머물렀던 기존 ERP와 달리 조회와 분석, 의사결정 지원"
-   ],
-   "source": "데일리시큐",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
-  "https://d2.naver.com/helloworld/9583491": {
-   "id": "https://d2.naver.com/helloworld/9583491",
-   "title": "JuiceFS P2P 워밍업 — GPU 노드들이 캐시를 서로 나눠 채우게 하기",
-   "link": "https://d2.naver.com/helloworld/9583491",
-   "published": "2026-12-10T15:27:44+09:00",
-   "summary": [
-    "블록이 로컬 디스크 캐시에 원하는 크기 그대로 있으면 그것을 사용합니다.",
-    "없으면 그 블록을 가진 피어에게서 받아 옵니다."
-   ],
-   "source": "네이버D2",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38725": {
-   "id": "https://news.hada.io/topic?id=38725",
-   "title": "Meta의 Universal Brain Model: 뇌 측정 장치 5종을 하나의 인코더로 처리, 11만 3천 시간 사전학습",
-   "link": "https://news.hada.io/topic?id=38725",
-   "published": "2026-12-10T16:38:11+09:00",
-   "summary": [
-    "Meta의 Universal Brain Model은 EEG, MEG, 두개내 EEG, fMRI, fNIRS 등 5종 뇌 측정 장치의 신호를 장치별 입력층과 하나의 공통 인코더로 처리하는 뇌 신호 파운데이션 모델이다. 장치마다 별도 모델을 두는 방식과 달리 여러 측정 방식을 하나의 구조로 묶은 점이 특징이다.",
-    "11만 3천 시간 분량의 기록으로 사전학습했으며, 가려진 뇌 신호를 복원하고 텍스트, 음성, 이미지, 영상 자극을 예측하도록 학습시켰다.",
-    "74개 과제와 60개 모델을 비교하는 NeuralBench에서 장치별 평가 모두 1위를 기록했고, 모델 크기와 연산량이 늘수록 성능이 향상되었다. 현재 xtiny부터 base까지 4개 크기가 공개되었다.",
-    "다만 v0.1 체크포인트는 전체 사전학습 연구 데이터 중 일부로만 학습되었다고 명시되어 있어, 연구에 활용할 때는 체크포인트 버전 차이를 확인해야 한다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38724": {
-   "id": "https://news.hada.io/topic?id=38724",
-   "title": "오픈 웨이트 AI 모델 공개를 제한할 수 있는 미국 법안 초안 [pdf]",
-   "link": "https://news.hada.io/topic?id=38724",
-   "published": "2026-12-10T16:35:11+09:00",
-   "summary": [
-    "SAFE AI Act 초안은 프런티어 AI 개발사에 연방 최소 안전 기준을 충족하는 안전 프레임워크를 요구하고, 정부 권한 아래 독립적인 평가와 지속적인 검사를 도입하는 내용을 담고 있다. 고성능 모델 개발을 대상으로 한 규제 틀을 마련하려는 시도로 보인다.",
-    "기본 규제 대상은 누적 학습 연산량이 10^26회 이상인 모델을 학습했거나 학습 중인 개발사이며, 계열사를 합산해 최근 12개월간 AI 모델 학습에 1억 달러 이상을 지출한 곳이다.",
-    "프런티어 모델을 미세 조정하거나 증류해 만든 파생 모델도 원칙적으로 프런티어 모델에 해당하며, 이런 모델 제작에 1,000만 달러 이상을 쓴 개발사에는 별도 적용 기준이 마련되어 있다.",
-    "오픈 웨이트 모델은 공개 후 회수할 수 없다는 점에서 이 규정이 공개 범위에 직접 영향을 줄 수 있다. 국내 AI 기업과 오픈소스 모델 배포자도 미국 규제 동향을 주시할 필요가 있다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38722": {
-   "id": "https://news.hada.io/topic?id=38722",
-   "title": "Show GN: 브라우저에서 AI 에이전트를 직접 만들어보는 Agent Canvas를 만들었습니다",
-   "link": "https://news.hada.io/topic?id=38722",
-   "published": "2026-12-10T15:56:01+09:00",
-   "summary": [
-    "브라우저는 웹페이지를 보는 것 외에도 자료를 읽고 검색하거나 정보를 비교하고 메일을 작성하는 등 다양한 작업을 처리하는 공간입니다. 이런 작업을 AI 에이전트가 브라우저 안에서 직접 처리할 수 있다면 어떨까 하는 생각에서 시작한 프로젝트입니다. 단순히 웹페이지를 요약하거나 질문에 답하는 기능을 넘어 여러 작업을 블록으로 연결하고 실행할 수 있는 크롬 확장 프로그램 Agent Canvas를 만들었습니다. 예를 들어 페이지를 읽고 필요한 정보를 추출한 뒤 다른 에이전트가 결과를 검토하도록 구성할 수 있습니다. 질문 유형에 …"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/": {
-   "id": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
-   "title": "Microsoft NemesIIS 취약점(CVE-2026-142748), 공개 직후 대규모 악용 확산",
-   "link": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
-   "published": "2026-12-10T16:35:31+09:00",
-   "summary": [
-    "ASP.NET과 IIS에서 발견된 치명적 취약점 NemesIIS(CVE-2026-142748)가 Microsoft 보안 패치 발표 몇 시간 만에 대규모로 악용되고 있다. 발견자는 Searchlight Cyber의 Adam Kues이다.",
-    "IIS와 ASP.NET 동적 런타임 컴파일 과정의 로직 결함 3개가 연쇄적으로 작동한다. 259자를 넘는 긴 URL 경로, 유니코드 인코딩, 쿠키리스 세션 토큰을 담은 단일 HTTP GET 요청으로 경로 순회 검사를 우회하고 악성 VB.NET 코드를 주입할 수 있다.",
-    "기본 IIS 페이지만 호스팅해도 클래식 ASP.NET이 활성화된 서버는 기본적으로 취약하다. Huntress는 수백 개 조직의 호스트 1,300여 대가 침해되었다고 밝혔고, GreyNoise는 약 2,000건의 악성 이벤트를 기록했다.",
-    "공격자는 ASP.NET 머신 키를 탈취해 패치 후에도 지속 접근을 유지하고 있다. CISA와 영국 NCSC가 경고했으며, 즉시 .NET Framework 패치 적용과 서버 재시작, WAF 임시 완화가 권고된다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210158": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210158",
-   "title": "코웨이 해킹으로 고객 7만 8,000명 개인정보 유출…모바일 주문 시스템 인증 취약점 악용",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210158",
-   "published": "2026-12-10T16:43:46+09:00",
-   "summary": [
-    "코웨이가 외부 해킹 공격을 받아 고객 약 7만 8,000명의 개인정보가 유출되었다. 공격자는 판매인(코디)이 쓰는 모바일 주문 시스템의 인증 취약점을 악용해 고객정보에 접근했다.",
-    "공격은 8일 오전 2시 13분부터 9일 오전 0시 44분까지 이뤄졌다. 유출 항목은 고객 성명, 기본주소, 고객번호, 주문번호, 주문상품명, 월 렌탈료, 계약 설치일자, 담당 코디 이름이다.",
-    "회사는 주민등록번호, 카드번호, 계좌번호, 상세주소는 유출되지 않았다고 설명했다. 연락처가 없어 개별 통지가 어려운 5,164명은 홈페이지로 안내했으며, 접근 경로를 차단하고 긴급 패치를 진행했다.",
-    "개인정보보호위원회와 KISA에 신고했다. 구체적 인증 취약점과 공격자의 접근 범위는 추가 확인이 필요하며, 유출된 계약정보가 피싱이나 허위 계약 변경 안내에 악용될 수 있어 주의가 요구된다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210157": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210157",
-   "title": "롯데온 해킹, 회원 714만 명 개인정보 유출…환불계좌·공동현관 비밀번호까지",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210157",
-   "published": "2026-12-10T16:38:47+09:00",
-   "summary": [
-    "롯데쇼핑의 이커머스 플랫폼 롯데온이 해킹 공격을 받아 개인회원 약 714만 명의 개인정보가 유출되었다. 외부 공격자가 5일 오전 10시경 비정상적인 시스템 호출로 불법 로그인한 것으로 확인되었다.",
-    "전체 피해 회원 중 약 336만 명은 본인확인 연계정보(CI)만 유출되었고, 약 378만 명은 그 외 정보도 함께 유출되었다. 가능 항목은 회원번호, 아이디, 이름, 휴대전화번호, 이메일, 생년월일, 성별, CI, 환불계좌, 배송지 주소와 연락처, 공동현관 비밀번호, 주문상품 내역이다.",
-    "회사는 기술적 한계로 회원별 실제 유출 항목을 특정하지 못해 가능성이 있는 정보를 모두 안내했다. 7일 사고를 인지한 뒤 공격 IP와 접근 경로를 차단하고 개인정보보호위원회, KISA, 경찰에 신고했다.",
-    "배송지 주소와 공동현관 비밀번호가 포함되어 주거 안전 위협과 배송기사 사칭 범죄가 우려된다. 환불계좌를 활용한 보이스피싱과 스미싱 위험도 있으며, 추대식 대표는 취약점 전수조사와 실시간 보안관제 강화를 약속했다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=38731": {
    "id": "https://news.hada.io/topic?id=38731",
    "title": "결국 지능 폭발은 2027년에 일어날 것으로 보임",
@@ -346,54 +55,6 @@
    "cat": null,
    "score": 0,
    "sent": false
-  },
-  "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html": {
-   "id": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
-   "title": "Apache, 역방향 DNS 조회 환경의 HTTP/2 치명적 결함 패치... 원격 코드 실행 우려",
-   "link": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
-   "published": "2026-12-10T16:27:01+09:00",
-   "summary": [
-    "Apache HTTP Server의 HTTP/2 모듈(mod_http2)에서 발견된 치명적 취약점 CVE-2026-137827은 원격 공격자가 서버 힙 메모리를 손상시켜 자식 프로세스를 충돌시키고 원격 코드 실행으로 이어질 수 있다. 2.4.17부터 2.4.71까지 영향을 받으며, 4주 사이 HTTP/2 코드에서 두 번째 치명적 결함이다.",
-    "HTTP/2는 하나의 연결에서 여러 요청을 병렬로 처리하는데, 클라이언트 IP의 호스트명을 역조회해야 하는 리소스에 닿으면 모듈이 병렬 작업을 제대로 조율하지 못해 메모리 손상이 발생한다. 영향 조건은 HTTP/2 활성화와 'Require host' 또는 'HostnameLookups On' 설정이 함께 있는 경우이며, 기본 설정에서는 둘 다 꺼져 있다.",
-    "해결책은 2.4.72로의 업그레이드이며, 이 릴리스에서 총 14개 보안 결함이 수정되었다. 독립 배포되는 mod_http2 GitHub 모듈도 영향을 받지만 고정 버전이 명시되지 않았고 저장소는 6월에 보관 처리되었다.",
-    "Require host 규칙을 제거하면 접근 제어가 사라지므로 대체 규칙을 먼저 마련해야 한다. 리눅스 배포판 사용자는 벤더 패치를 확인해야 하며, Debian 12는 2.4.72-1~deb12u1로 수정되었지만 Debian 13은 아직 취약으로 표시되었다. 공개 익스플로잇이나 실제 공격 보고는 확인되지 않았다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html": {
-   "id": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
-   "title": "Ivanti ITSM, CVSS 10.0 원격 코드 실행 취약점 패치 하루 만에 공격 시도 포착",
-   "link": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
-   "published": "2026-12-10T15:41:22+09:00",
-   "summary": [
-    "Previdian이 글로벌 허니팟 네트워크에서 Ivanti IT Service Management(ITSM)을 겨냥한 공격 시도를 탐지했다. 공격자는 JSON 기반 .NET 역직렬화 페이로드를 담은 조작된 HTTP POST 요청을 보냈고, PowerShell 명령을 실행해 외부 서버로 HTTP 요청을 보내 원격 코드 실행 가능 여부를 확인하려 했다.",
-    "공격 대상이 된 CVE-2026-126124(CVSS 10.0)는 인증 없이 원격 코드 실행이 가능한 신뢰할 수 없는 데이터 역직렬화 결함이다. Ivanti는 이 결함과 SQL 인젝션 결함 3건(CVE-2026-126125, 126126, 126127, CVSS 8.8)을 2026.3.1.3 및 2025.3~2026.2 온프레미스 버전의 11월 2026 보안 패치로 수정했다.",
-    "Previdian은 공격자가 CVE-2026-126124를 노렸는지, 9월에 패치된 CVE-2026-12744 또는 CVE-2026-12745(CVSS 9.8)를 노렸는지 아직 구분하기 어렵다고 밝혔다. 세 결함 모두 역직렬화 문제로 미인증 원격 코드 실행이 가능하다.",
-    "관리자는 최신 보안 업데이트를 우선 적용하고, ITSM 애플리케이션 서버에서 비정상적인 외부 연결이나 예상치 못한 프로세스 실행이 있는지 점검해야 한다. 공격 세부 내용은 조사 중이라 공개되지 않았다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html": {
-   "id": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
-   "title": "F5, 실제 악용 중인 취약점 2건 경고... BIG-IP 원격 코드 실행 결함 포함",
-   "link": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
-   "published": "2026-12-10T15:25:53+09:00",
-   "summary": [
-    "F5는 BIG-IP Access Policy Manager(APM), AI Guardrails, AI Red Team 제품의 취약점 2건이 실제로 악용되고 있다고 밝혔다. CVE-2026-144435(CVSS v3 6.5/v4 8.5)는 AI Guardrails와 AI Red Team 웹 인터페이스의 결함으로, 비기본 설정(CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL=True)에서 고권한 인증 사용자가 로컬 네트워크의 HTTP 서비스에 접근할 수 있다.",
-    "CVE-2026-145717(CVSS v3 9.8/v4 9.3)은 VDI 프로파일이 구성된 BIG-IP APM에서 미인증 원격 공격자가 TMM(Traffic Management Microkernel)에서 임의 코드를 실행하게 할 수 있는 결함이다. 영향 버전은 21.1.0, 17.5.0~17.5.1, 17.1.0~17.1.3이며 각 버전별 핫픽스가 제공된다.",
-    "F5는 공격 주체와 규모를 공개하지 않았다. CISA는 12월 9일 두 취약점을 KEV 카탈로그에 등록했고, 연방 기관은 CVE-2026-145717은 12월 12일, CVE-2026-144435는 12월 23일까지 패치해야 한다.",
-    "BIG-IP APM은 인터넷에 노출되는 인증 게이트웨이로 쓰이는 경우가 많아 우선 점검 대상이다. 해당 버전을 사용하는 조직은 핫픽스를 즉시 적용하고, AI Guardrails와 AI Red Team 관리자 권한과 내부망 접근 정책을 함께 검토해야 한다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 5,
-   "sent": true
   },
   "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/": {
    "id": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
@@ -5329,6 +4990,36 @@
    "source": "HN",
    "cat": null,
    "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38895": {
+   "id": "https://news.hada.io/topic?id=38895",
+   "title": "Show HN: No Slop UI - Claude Code와 Codex용 무료 UI 디자인 스킬",
+   "link": "https://news.hada.io/topic?id=38895",
+   "published": "2026-12-13T15:32:29+09:00",
+   "summary": [
+    "프로젝트나 에이전트가 바뀔 때마다 사람이 반복해서 요청하던 UI 수정 지시를 에이전트가 읽고 재사용할 수 있는 스킬 파일로 정리한 도구다. Claude Code와 Codex에서 쓸 수 있도록 무료로 공개됐다.",
+    "핵심 방식은 사용자가 화면에서 먼저 찾으려는 정보를 파악한 뒤, 기존 기능을 유지하면서 최소한의 변경으로 필요한 정보가 바로 보이도록 UI를 고치는 것이다. 예컨대 릴리스 관리 화면에서는 카드 목록에서 찾기 어려웠던 진행이 막힌 릴리스와 담당자를 한눈에 확인하도록 개선했다.",
+    "기존 화면 수정뿐 아니라 UI 초안 설계에도 쓰이며, 초대장을 보내기 전에 상대방의 편집 권한을 확인할 수 있게 하는 사례가 소개됐다. 별도 설치 없이 화면 검토에 활용할 수 있다는 점이 실무적으로 의미가 있다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html": {
+   "id": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+   "title": "중국 연계 해커, 네팔-티베트 홍수 미끼로 200여 개 대상에 Sliver 피싱 공격",
+   "link": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+   "published": "2026-12-13T15:14:43+09:00",
+   "summary": [
+    "중국 연계 위협 행위자가 2026년 8월 네팔-티베트 홍수를 주제로 한 미끼 이메일을 만들어 티베트 조직을 겨냥했다. Volexity가 StormBamboo(이전명 StormCloud)로 추적하는 사이버 스파이 그룹으로, Bronze Highland, Daggerfly, Evasive Panda와 겹치며 2012년부터 활동한 것으로 평가된다.",
+    "홍수 발생 1주일 뒤 200여 개 표적에 사상자와 실종자 확인을 돕자는 내용의 메일을 보냈으며, 일부는 네팔 Bagmati 주정부의 침해된 계정에서 발송됐다. 메일 링크는 hr.aiimsraipur.edu.in에 호스팅된 TAR.GZ 파일로 연결되고, 그 안의 ZIP을 풀면 HEADACHE(Roxwrapper) 드로퍼가 실행되어 Sliver 임플란트를 내려받는다.",
+    "C2도 같은 도메인을 사용하며, Roxwrapper는 APT41(Winnti) 산하 Earth Longzhi와 연관된 도구라 여러 중국계 운영자가 공유했을 가능성이 제기됐다. 공격자는 TAR.GZ 안에 ZIP을 넣어 Windows 탐색기 압축 해제 시 MoTW가 제거되고 SmartScreen 경고를 피하도록 한 것으로 의심된다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 4,
    "sent": false
   }
  },
