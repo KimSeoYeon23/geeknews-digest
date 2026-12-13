@@ -1,53 +1,5 @@
 {
  "items": {
-  "https://www.dailysecu.com/news/articleView.html?idxno=210128": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210128",
-   "title": "NHN페이코 570만 명 개인정보 유출 사건…손해배상 공동소송 진행",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210128",
-   "published": "2026-12-10T10:55:05+09:00",
-   "summary": [
-    "간편결제 서비스 페이코(PAYCO)는 11월 29일 인프라 서비스에 대한 외부 공격을 받았고, 공격자가 관리자 권한을 탈취해 악성 프로그램을 설치하는 과정에서 12월 5일 개인정보가 외부로 유출됐다. 개인회원 약 570만 명과 가맹점 회원 약 36만 명의 정보가 노출된 것으로 파악됐으며, 생년월일, 성별, 국적, 연계정보(CI), 암호화된 이름·주소·휴대전화번호·계좌번호가 포함됐다.",
-    "법무법인 엘케이파트너스는 개인정보 보호법 제39조와 제39조의2를 근거로 피해자 1인당 30만 원의 손해배상을 청구하는 공동소송을 추진하며, 12월 9일부터 참여 신청을 받고 있다. 참여 대상은 유출이 확인된 만 19세 이상 개인회원이고, 착수금 1만 원에 성공보수는 실제 배상금의 10~20%이다. 다만 현재는 모집 단계로 소장 접수 여부와 참여 인원은 확인되지 않았다.",
-    "직장 정보, 자금 출처, 거래 목적, 암호화된 주민등록번호, 신분증 사본 등 민감한 정보도 일부 유출됐다. 페이코는 로그인 정보, 결제 비밀번호, 카드 정보, 복호화 키는 유출되지 않았다고 밝혔다.",
-    "향후 재판에서는 보호조치 이행 여부, 관리자 계정 관리, 침해사고 탐지·대응의 적절성, 유출 정보의 성격과 피해 범위가 쟁점이 될 전망이다. 과거 카드 3사·인터파크 사건에서는 1인당 10만 원 배상이 인정됐지만 옥션·GS칼텍스 사건은 대법원에서 청구가 받아들여지지 않아, 배상 책임 인정 여부는 보안 의무 위반과 실질적 위험성에 따라 달라질 것으로 보인다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210127": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210127",
-   "title": "아이스크림미디어 해킹으로 개인정보 45만 건 유출…과징금 17억 2,200만 원",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210127",
-   "published": "2026-12-10T10:30:41+09:00",
-   "summary": [
-    "초등학교 교사들이 이용하는 교육 플랫폼 아이스크림미디어가 해킹으로 약 45만 건의 개인정보를 유출해 과징금 17억 2,200만 원을 부과받았다. 개인정보보호위원회는 개인정보 보호법 위반을 근거로 과징금, 시정명령, 처분사실 공표명령을 의결했다.",
-    "공격자는 지난해 6월 교육 플랫폼 '아이스크림S'의 관리자 페이지에 약 8시간 동안 46만 회 접근해 회원정보를 탈취했다. 회사는 모니터링 과정에서 비정상 접근을 확인했지만 적절히 대응하지 않았고, 관리자 페이지의 접근 통제와 안전한 인증수단 적용도 미흡했다.",
-    "회사는 올해 3월 KISA의 통보를 받고서야 유출 사실을 파악했으며, 사고 발생 9개월 만의 인지였다. 당초 약 20만 건으로 추정됐던 규모는 디지털 포렌식 조사 끝에 약 45만 건으로 늘어났다.",
-    "유출 정보에는 아이디, 이름, 생년월일, 이메일, 휴대전화번호와 함께 소속 학교명, 담임 여부, 담당 학년과 반, 임용 연도 등 교사 관련 정보가 포함됐다. 이를 악용한 교육기관 사칭 표적형 피싱 등 2차 피해가 우려되므로, 민간 교육 서비스 전반의 관리자 페이지 보안과 이상징후 대응 체계 점검이 필요하다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210126": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210126",
-   "title": "점포라인 랜섬웨어 공격 추정, 회원·공인중개사 개인정보 유출 가능성",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210126",
-   "published": "2026-12-10T10:08:18+09:00",
-   "summary": [
-    "상가·점포 매매 및 창업정보 플랫폼 점포라인이 외부 공격으로 데이터베이스가 암호화되는 피해를 입었다. 회사는 12월 4일 서버 장애 원인을 점검하던 중 외부 침입과 DB 암호화를 확인했고, 12월 8일 홈페이지를 통해 침해사고와 개인정보 유출 가능성을 공지했다.",
-    "유출 가능성이 있는 개인정보는 이름, 아이디, 암호화된 비밀번호, 휴대전화번호, 이메일, 닉네임, 회원분류정보 등이다. 공인중개사 회원의 경우 중개사무소명, 소재지, 대표자명, 대표전화번호, 사업자등록번호, 직책 등도 유출됐을 가능성이 있다.",
-    "정황상 랜섬웨어 공격 가능성이 높으며, 최근 흔한 이중 협박 방식으로 내부 데이터를 탈취한 뒤 암호화하고 금전을 요구했을 수 있다. 다만 랜섬웨어 조직의 정체, 악성코드 유형, 금전 요구 여부, 실제 외부 반출 여부와 전체 피해 규모는 확인되지 않았다.",
-    "일반 회원과 공인중개사의 연락처와 사업자 정보가 포함돼 있어 부동산 거래를 사칭한 피싱이나 스미싱 등 2차 피해 우려가 크다. 이용자는 출처가 불분명한 거래 제안이나 링크를 주의하고, 해당 플랫폼의 추가 공지를 확인할 필요가 있다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=38715": {
    "id": "https://news.hada.io/topic?id=38715",
    "title": "GPUI, 독립 저장소로 분리",
@@ -105,78 +57,6 @@
    "cat": "ai",
    "score": 3,
    "sent": true
-  },
-  "https://news.hada.io/topic?id=38710": {
-   "id": "https://news.hada.io/topic?id=38710",
-   "title": "메타, 개인 AI 에이전트 ‘뮤즈(Muse)’ 한국 출시",
-   "link": "https://news.hada.io/topic?id=38710",
-   "published": "2026-12-10T10:47:02+09:00",
-   "summary": [
-    "Meta가 개인 AI 에이전트 Muse를 12월 10일 한국에 출시했다. 채팅으로 업무를 맡기면 이메일 작성, 온라인 양식 입력, 상품 가격 비교, 여행 일정 정리 등을 처리한다.",
-    "iOS와 Android 앱, muse.ai에서 이용할 수 있으며 기본 기능은 무료이고 유료 구독도 제공된다. 오래 걸리는 작업은 앱을 닫아도 계속 진행된다.",
-    "11번가, 마이리얼트립, 무신사/29CM, 쏘카, 요기요, 지니뮤직, CJ온스타일, CJ올리브영, G마켓이 한국 출시 파트너로 참여했다. 개인정보를 가진 에이전트가 쇼핑과 여행 서비스에 연결되므로 권한 범위 점검이 필요하다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38708": {
-   "id": "https://news.hada.io/topic?id=38708",
-   "title": "mirroir-mcp - AI 에이전트가 내 아이폰을 조작하는 MCP 서버",
-   "link": "https://news.hada.io/topic?id=38708",
-   "published": "2026-12-10T09:30:02+09:00",
-   "summary": [
-    "Claude Code, Codex, Cursor 같은 AI 에이전트가 Mac의 iPhone 미러링을 통해 실제 아이폰의 앱을 열고 화면을 읽고 탭하거나 글자를 입력할 수 있게 하는 MCP 서버다. 이미 로그인된 앱을 그대로 사용한다.",
-    "기본적으로 Mac에서 OCR로 화면 글자와 위치를 파악하고, 필요하면 AI 이미지 인식으로 아이콘과 스위치 상태도 읽는다. 아이폰에 별도 앱을 설치하거나 개발자 모드를 켤 필요가 없다.",
-    "macOS 26부터는 앱 재생 음성을 Mac에서 텍스트로 변환할 수 있다. 수행 절차는 SKILL.md로 저장되고 실행용으로 변환하면 LLM 호출 없이 반복 실행된다. 로그인된 개인 계정이 에이전트에 노출되므로 권한 통제가 중요하다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38706": {
-   "id": "https://news.hada.io/topic?id=38706",
-   "title": "글항아리 출판사, AI로 번역한 책에 가짜 번역자 표기한 뒤 2번에 걸쳐 공식 사과",
-   "link": "https://news.hada.io/topic?id=38706",
-   "published": "2026-12-10T09:15:02+09:00",
-   "summary": [
-    "출판사 글항아리가 콜린 우다드의 『분열하는 미국』을 AI로 초벌 번역한 뒤 가공의 인물을 번역자로 내세워 출간 한 일에 대해 사과문을 냄",
-    "10월 출간된 이 책의 번역자 ‘김주헌’은 실존하지 않는 인물 로, 책에 실린 학력과 기자·편집자 경력도 허위였음"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38705": {
-   "id": "https://news.hada.io/topic?id=38705",
-   "title": "개인 보안, 어떻게 챙기고 있나요?",
-   "link": "https://news.hada.io/topic?id=38705",
-   "published": "2026-12-10T09:07:17+09:00",
-   "summary": [
-    "최근 잇따른 보안 사고를 계기로, 계정과 기기, 개인 데이터를 실제로 어떻게 보호하는지 물어본 것에 대한 답변들",
-    "가입처마다 다른 이메일 주소 사용 — 은행처럼 중요한 계정과 일반 가입용 주소를 분리하고, 서비스마다 이메일 별칭과 긴 무작위 비밀번호를 사용함. 별칭으로 스팸이 들어오면 어느 가입처에 썼는지 알 수 있고 그 주소만 끌 수 있음. 스팸 필터만으로 충분해서 별칭을 일일이 관리할 실익이 적었다는 경험도 나옴."
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 2,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38703": {
-   "id": "https://news.hada.io/topic?id=38703",
-   "title": "공짜로 얻는 증명",
-   "link": "https://news.hada.io/topic?id=38703",
-   "published": "2026-12-10T09:04:16+09:00",
-   "summary": [
-    "Elm 같은 타입 기반 함수형 언어 는 개발자가 프로그램마다 직접 증명을 작성하지 않아도, 언어 설계와 타입 검사로 여러 종류의 오류가 없음을 보장함",
-    "타입 건전성 과 대수적 데이터 타입 을 결합하면 예상하지 못한 데이터, 널 포인터 예외, 처리되지 않은 예외 같은 오류 범주를 제거할 수 있음"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210133": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210133",
@@ -248,64 +128,6 @@
    "source": "HN",
    "cat": "ai",
    "score": 4,
-   "sent": true
-  },
-  "https://www.fortiguard.com/psirt/FG-IR-26-290": {
-   "id": "https://www.fortiguard.com/psirt/FG-IR-26-290",
-   "title": "포티매니저 인증 우회 취약점, 실제 공격에 악용 확인…CVSS 9.6",
-   "link": "https://www.fortiguard.com/psirt/FG-IR-26-290",
-   "published": "2026-12-10T10:10:32+09:00",
-   "summary": [
-    "포티넷은 FortiManager와 FortiAnalyzer의 관리자 인터페이스에서 발생한 인증 우회 취약점(CWE-287, CVE-2026-147577)을 공개했다. 인증되지 않은 공격자가 조작된 HTTP 또는 HTTPS 요청으로 무단 코드나 명령을 실행할 수 있으며, CVSS v3 점수는 9.6이다.",
-    "포티넷은 FortiManager에서 이 취약점이 실제 공격에 악용된 사실을 확인했다. 침해지표로 IP 166.88.100.226, 13.193.195.208, 96.126.191.254, 107.149.105.246과 /tmp/a_auth_keys.bak 파일이 제시됐다.",
-    "영향 버전은 8.0.1~8.0.2, 7.6.8이며 8.0.3 이상, 7.6.9 이상으로 업그레이드해야 한다. 7.4와 7.2는 영향이 없다고 밝혔고, 클라우드 버전도 동일한 기준이 적용된다.",
-    "임시 조치로 관리자 접속 허용 IP를 local-in 정책으로 제한하거나 모든 관리자에 trusted hosts를 설정하고, HTTP 또는 HTTPS 인터페이스를 끄는 방안이 제시됐다. 관리 장비가 외부에 노출된 환경이라면 즉시 점검하고 침해 여부를 확인해야 한다."
-   ],
-   "source": "HN",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://www.sciencealert.com/common-herpes-virus-linked-to-44-higher-odds-of-alzheimers-major-study-finds": {
-   "id": "https://www.sciencealert.com/common-herpes-virus-linked-to-44-higher-odds-of-alzheimers-major-study-finds",
-   "title": "Cold Sore Virus Is Now a Leading Suspect in Alzheimer's Disease",
-   "link": "https://www.sciencealert.com/common-herpes-virus-linked-to-44-higher-odds-of-alzheimers-major-study-finds",
-   "published": "2026-12-10T10:02:39+09:00",
-   "summary": [
-    "Article URL: https://www.sciencealert.com/common-herpes-virus-linked-to-44-higher-odds-of-alzheimers-major-study-finds Comments URL: https://news.ycombinator.com/item?id=50831834 Points: 113 # Comments: 55"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/": {
-   "id": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-   "title": "Nvidia Just Issued a Slew of New Warnings About Problems with Its Business",
-   "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-   "published": "2026-12-10T09:38:34+09:00",
-   "summary": [
-    "Article URL: https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/ Comments URL: https://news.ycombinator.com/item?id=50831621 Points: 100 # Comments: 43"
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
-  "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW": {
-   "id": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
-   "title": "시스코 보안 이메일 게이트웨이, 인증 없이 root 권한 원격 코드 실행 취약점",
-   "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
-   "published": "2026-12-10T09:10:33+09:00",
-   "summary": [
-    "시스코는 Secure Email Gateway의 AsyncOS 안티스팸 엔진에서 발생한 코드 인젝션 취약점(CVE-2026-131530, CWE-95, Cisco Bug ID CSCwy13840)을 공개했다. 인증되지 않은 원격 공격자가 임의 코드를 주입해 기반 운영체제에서 root 권한 명령을 실행할 수 있다.",
-    "취약점은 이메일 헤더 파싱 로직의 방어 미흡에서 비롯되며, 특정 SMTP 헤더에 숨긴 악성 코드를 담은 메일 한 통으로 공격이 가능하다. CVSS 기본 점수는 6.5지만, 여러 약점이 연결돼 root 권한 상승으로 이어질 수 있어 시스코는 보안 영향 등급을 Critical로 상향했다.",
-    "영향 범위는 물리 및 가상 장비 전체이며, 안티스팸 엔진 버전이 3.13.3-118 미만이면 취약하다. 장비에서 antispamstatus 명령으로 엔진 버전을 확인할 수 있고, 예시 장비는 3.13.3-107_1로 취약 상태였다.",
-    "우회 방법(workaround)은 없고 수정 소프트웨어 업데이트만 제공된다. 제목에는 실제 공격 악용이 언급되어 있으므로, 로그 점검과 즉시 패치가 필요하다. Secure Email and Web Manager와 Secure Web Appliance는 영향받지 않는 것으로 확인됐다."
-   ],
-   "source": "HN",
-   "cat": "security",
-   "score": 5,
    "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210145": {
@@ -1214,19 +1036,6 @@
    "published": "2026-12-10T19:00:28+09:00",
    "summary": [
     "Article URL: https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/ Comments URL: https://news.ycombinator.com/item?id=50835942 Points: 113 # Comments: 70"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://lamag.com/technology/hidden-oil-wells/": {
-   "id": "https://lamag.com/technology/hidden-oil-wells/",
-   "title": "Oil Wells Hidden in Plain Sight in L.A",
-   "link": "https://lamag.com/technology/hidden-oil-wells/",
-   "published": "2026-12-10T09:34:37+09:00",
-   "summary": [
-    "Article URL: https://lamag.com/technology/hidden-oil-wells/ Comments URL: https://news.ycombinator.com/item?id=50831582 Points: 102 # Comments: 41"
    ],
    "source": "HN",
    "cat": null,
@@ -4763,19 +4572,6 @@
    "score": 0,
    "sent": false
   },
-  "https://d2.naver.com/helloworld/1793962": {
-   "id": "https://d2.naver.com/helloworld/1793962",
-   "title": "한 몸에서 이웃으로: Cilium에서 분리해 eBPF로 다시 만든 n3r Egress Gateway",
-   "link": "https://d2.naver.com/helloworld/1793962",
-   "published": "2026-12-10T10:43:24+09:00",
-   "summary": [
-    "네이버 사내 기술 교류 행사인 NAVER Engineering Day 10th 에서 발표되었던 세션을 공개합니다. ​ ​ 발표 내용 네이버 컨테이너 플랫폼 n3r의 Egress Gateway는 원래 Cilium 포크 안에 들어 있었습니다. Cilium 버전을 올릴 때마다 수정한 코드의 diff를 전부 검토해야 했고, 장애가 나면 Cilium 문제인지 우리 코드 문제인지 가르기 어려웠으며, eBPF verifier의 instruction 한계 때문에 기능을 넣기도 힘들었습니다. 그래서 Cilium은 CNI로 그대로 두고, 그 옆에 독립된 eBPF datapath(tcx multi-prog)로 Egress Gateway를 처음부터 다시 만들었습니다. ​ 이 영상은 레퍼런스 없이 바닥부터 만들며 내려야 했던 설…"
-   ],
-   "source": "네이버D2",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://neilmacintyre.com/posts/trace-act/": {
    "id": "https://neilmacintyre.com/posts/trace-act/",
    "title": "TRACE 법안에 대한 메모",
@@ -5573,6 +5369,148 @@
    "source": "HN",
    "cat": null,
    "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38882": {
+   "id": "https://news.hada.io/topic?id=38882",
+   "title": "Home Assistant 2026.12.2 긴급 보안 업데이트",
+   "link": "https://news.hada.io/topic?id=38882",
+   "published": "2026-12-13T10:32:37+09:00",
+   "summary": [
+    "Home Assistant가 JSON 처리에 쓰는 Python 라이브러리 orjson에서 심각한 보안 취약점이 발견되어 2026.12.2 버전으로 즉시 업데이트할 것을 권고했습니다. 이 취약점은 신뢰할 수 없는 데이터를 직렬화할 때 임의 코드 실행이 가능하고, 신뢰할 수 없는 JSON을 파싱할 때 공격자가 애플리케이션이 읽는 내용을 조작할 수 있게 합니다.",
+    "현재까지 Home Assistant 인스턴스에서 이 취약점이 실제로 악용된 증거는 확인되지 않았습니다. 다만 Nabu Casa는 예방 조치로 2026.12.1 이하 버전의 Home Assistant Link 원격 접속을 차단했습니다.",
+    "실무적으로는 Home Assistant와 Link 원격 접속을 사용하는 환경이라면 2026.12.2 이상으로 업데이트해야 합니다. 업데이트 후에는 원격 접속이 정상적으로 다시 이용 가능해집니다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38881": {
+   "id": "https://news.hada.io/topic?id=38881",
+   "title": "Mason - Postgres의 집계 쿼리를 빠르게 처리하는 컬럼형 읽기 복제본",
+   "link": "https://news.hada.io/topic?id=38881",
+   "published": "2026-12-13T09:30:02+09:00",
+   "summary": [
+    "Postgres에서 필요한 데이터만 복제해 DuckDB의 컬럼형 저장소 에 담고, 대시보드와 리포트의 집계 쿼리를 복제본에서 처리함",
+    "월별 매출처럼 많은 행을 집계할 때 쿼리에 필요한 열만 읽어 처리 속도를 높임"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38880": {
+   "id": "https://news.hada.io/topic?id=38880",
+   "title": "하드웨어 비용 급등이 2027년 이후 Wikimedia 커뮤니티에 미칠 영향",
+   "link": "https://news.hada.io/topic?id=38880",
+   "published": "2026-12-13T09:09:06+09:00",
+   "summary": [
+    "AI 데이터센터 확산으로 주요 부품의 공급 부족이 이어지면서 Wikimedia 재단의 하드웨어 비용이 2025년 12월 이후 3배 로 늘었으며, 단기간에 완화될 조짐이 없음",
+    "자체 서버 약 2,500대를 운영하는 재단의 연간 하드웨어 구매 비용은 기존 400만~500만 달러에서 이번 회계연도 1,300만 달러 로 늘어남"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38879": {
+   "id": "https://news.hada.io/topic?id=38879",
+   "title": "Rex와 Superlogical에 대한 Zellij의 입장",
+   "link": "https://news.hada.io/topic?id=38879",
+   "published": "2026-12-13T09:06:07+09:00",
+   "summary": [
+    "Zellij는 Superlogical의 폐쇄형 터미널 멀티플렉서 Rex 가 기존 도구를 대체할 만큼 근본적으로 새로운 아키텍처를 갖췄다는 개발진의 주장에 반박함",
+    "Rex의 알림 프로토콜 OSC 7501 과 모바일 사용성 개선은 높이 평가하지만, 클라이언트별 화면 처리와 이중 파싱 문제 해결에는 이미 선례가 있음"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38878": {
+   "id": "https://news.hada.io/topic?id=38878",
+   "title": "알츠하이머병 논문에서 재사용된 이미지를 발견했다",
+   "link": "https://news.hada.io/topic?id=38878",
+   "published": "2026-12-13T08:44:12+09:00",
+   "summary": [
+    "알츠하이머병 분야의 피인용 상위 200개 연구 그룹 중 17곳 에서 논문 간 이미지 재사용을 발견했으며, 이 중 9곳은 같은 이미지에 서로 다른 실험 조건을 표기함",
+    "공개 논문 약 14,700편의 그림 86,000개 를 데스크톱 한 대의 GPU로 며칠간 대조했으며, AI 토큰 비용은 100달러 미만이었음"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://math.mit.edu/~drew/erh/": {
+   "id": "https://math.mit.edu/~drew/erh/",
+   "title": "OpenAI, 확장 리만 가설 증명을 Lean 검증 통과",
+   "link": "https://math.mit.edu/~drew/erh/",
+   "published": "2026-12-13T07:48:46+09:00",
+   "summary": [
+    "원문은 OpenAI의 확장 리만 가설(Extended Riemann Hypothesis) 증명이 Lean 검증을 통과했다는 내용을 다룹니다. 원문 링크는 MIT 수학과 페이지(math.mit.edu/~drew/erh/)로 확인됩니다.",
+    "해커뉴스에서 139포인트와 댓글 88개를 기록했습니다. 본문 정보가 제한적이라 증명의 세부 내용이나 검증 범위는 확인되지 않습니다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://no-slop-ui.dev/": {
+   "id": "https://no-slop-ui.dev/",
+   "title": "Show HN: No Slop UI",
+   "link": "https://no-slop-ui.dev/",
+   "published": "2026-12-12T21:34:40+09:00",
+   "summary": [
+    "My frustration with sloppy UIs done by (mostly) by ai agents I use, but also by myself because I'm anything but a great UI designer, led me to create this skill. What it does exactly you can see in the slider example before/after we've built to showcase the capabilities. I'd appreciate a comment or feedback what you think of this. Cheers! Leo. Comments URL: https://news.ycombinator.com/item?id=50…"
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210210": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210210",
+   "title": "식약처, 공공데이터 API서 개인정보 118건 유출…민간 플랫폼으로까지 확산",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210210",
+   "published": "2026-12-13T10:44:05+09:00",
+   "summary": [
+    "식품의약품안전처가 공공데이터 개방 과정에서 개인정보 118건을 유출한 사실이 확인되었습니다. 유출된 정보는 성명과 소속 등이며, 오픈API를 통해 민간 플랫폼에 전달되어 외부에 공개되었습니다.",
+    "식약처는 8일 식의약데이터포털의 의료제품 행정처분 정보에서 처분사유에 개인정보가 포함된 사실을 발견했다고 밝혔습니다. 사고 인지 직후 위반내용 항목을 삭제하고 민간 플랫폼에 공개된 개인정보를 비공개 처리했습니다.",
+    "다만 개인정보가 최초 노출된 시점과 노출 기간, 민간 플랫폼의 전체 규모, 수집된 데이터의 회수 여부는 공개되지 않았습니다. 식약처는 보이스피싱과 파밍 등 2차 피해 가능성을 경고하며 출처가 불분명한 문자, 이메일과 개인·금융정보 입력 요구에 주의할 것을 당부했습니다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://yozm.wishket.com/magazine/detail/4080": {
+   "id": "https://yozm.wishket.com/magazine/detail/4080",
+   "title": "클로드 MCP vs 직접 만든 에이전트, AI 영상 제작 비교",
+   "link": "https://yozm.wishket.com/magazine/detail/4080",
+   "published": "2026-12-13T10:57:45.410322+09:00",
+   "summary": [
+    "1년 전에는 Sora 2, Veo 3.1, Kling 2.5로 10초 안팎의 영상을 만드는 것이 놀라운 수준이었으나, OpenAI는 2026년 3월 Sora 앱 서비스를 종료했습니다. 바이트댄스의 Seedance 2.5로는 30초 길이의 호흡 긴 스토리텔링이 가능해졌고, 중국 숏드라마 플랫폼 홍궈에서는 AI 숏드라마가 누적 조회수 66억 회를 기록했습니다.",
+    "글은 뮤직비디오와 숏드라마를 실제로 만들어 두 가지 방식을 비교합니다. 첫 번째는 구글 안티그래비티로 영상과 음악 API를 직접 연결한 에이전트 방식으로, 초당 0.05~0.4달러 비용이 들어 30초 영상 한 편에 1만 원이 조금 넘게 듭니다.",
+    "두 번째는 클로드 코드에 힉스필드, Kling, Suno를 MCP나 스킬로 연결하는 방식입니다. Kling 4.0은 30초 1080p 영상에 112.5크레딧, Seedance 2.5는 480크레딧이 들었고, Suno는 공식 MCP가 없어 중계 플랫폼을 거쳐 약 80원이 추가로 들었습니다.",
+    "본문은 두 방식의 차이가 영상 품질보다 쓰임새에 있다고 정리하며, 에이전트 방식은 정해진 포맷의 반복 제작에, MCP 방식은 대화로 세부 조정하는 작업에 적합하다는 점을 시사합니다."
+   ],
+   "source": "요즘IT",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://yozm.wishket.com/magazine/detail/4079": {
+   "id": "https://yozm.wishket.com/magazine/detail/4079",
+   "title": "클로드 코드로 토스 미니앱을 혼자 출시하며 놓친 4가지",
+   "link": "https://yozm.wishket.com/magazine/detail/4079",
+   "published": "2026-12-13T10:57:45.410322+09:00",
+   "summary": [
+    "토스 미니앱을 혼자 내 보기로 한 이유 토스 미니앱은 토스 앱 안에서 돌아가는 작은 앱입니다. 외부 개발자가 앱인토스라는 플랫폼에서 만들어 올리면, 사용자는 따로 설치하지 않고 토스 안에서 바로 열어 씁니다. 토스 홈 추천을 타고 퍼지기도 합니다. 2025년 10월 토스 보도자료에 따르면, 게임 미니앱 ‘용사단 키우기’는 입점 한 달 반 만에 누적 이용자 80만 명을 모았습니다. 저는 간단한 게임을 가볍게 하나 만들어 내놓고, 광고 수익까지 이어지는지 확인해 보고 싶었어요. 앱인토스가 거기에 잘 맞았습니다. 실패했을 때 광고를 보고 이어 하는 보상형 광고가 게임에 자연스럽게 붙고, 익숙한 웹 기술로 만들 수 있었거든요. 그렇게 만든 게임은 카드를 뒤집어 같은 동물 짝을 찾는 기억력 게임입니다. 제한 시간 …"
+   ],
+   "source": "요즘IT",
+   "cat": "ai",
+   "score": 2,
    "sent": false
   }
  },
