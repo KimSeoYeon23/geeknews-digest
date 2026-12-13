@@ -1,135 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=38715": {
-   "id": "https://news.hada.io/topic?id=38715",
-   "title": "GPUI, 독립 저장소로 분리",
-   "link": "https://news.hada.io/topic?id=38715",
-   "published": "2026-12-10T12:32:35+09:00",
-   "summary": [
-    "Zed의 화면을 그려 온 Rust UI 프레임워크 GPUI 가 Zed 저장소에서 분리돼, Apache 2.0 라이선스의 독립 저장소와 새로운 crates.io 릴리스로 제공됨",
-    "게임 엔진처럼 GPU 셰이더에 데이터를 공급하는 구조 로 설계됐으며, 키 입력에 한 프레임 안에 반응하는 편집기를 만들기 위해 처음부터 개발됨"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38714": {
-   "id": "https://news.hada.io/topic?id=38714",
-   "title": "Show GN: EveryComment - 광고 없고 가입 없는 댓글 위젯 — Disqus 대신 URL 하나",
-   "link": "https://news.hada.io/topic?id=38714",
-   "published": "2026-12-10T11:45:15+09:00",
-   "summary": [
-    "설치 없음: 글 URL에 댓글 레이어가 붙음",
-    "가입 없음: 링크만 열면 바로 댓글"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38713": {
-   "id": "https://news.hada.io/topic?id=38713",
-   "title": "Backblaze 고객 파일 이름이 LinkedIn으로 전송된 추적 픽셀 발견",
-   "link": "https://news.hada.io/topic?id=38713",
-   "published": "2026-12-10T11:39:24+09:00",
-   "summary": [
-    "Backblaze B2 웹 콘솔의 파일 탐색 화면에서 파일 이름, 경로, 업로드 시점 등 메타데이터를 LinkedIn으로 보내는 추적 도구가 발견됐다. 보안 연구자의 분석에 따르면 파일 이름을 클릭할 때 데이터가 전송됐다.",
-    "Base64 디코딩과 gzip 압축 해제를 거치면 파일 정보가 담긴 JSON이 나타났다. Backblaze는 로그인 후 영역에서 해당 도구를 제거했으며 의도적 행위나 해킹은 아니었다고 밝혔다.",
-    "2021년에도 Facebook 광고 픽셀을 로그인 후 페이지에 잘못 배치해 B2 파일 메타데이터에 접근 가능했던 전력이 있다. 고객 데이터를 다루는 클라우드 서비스는 서드파티 추적 코드를 정기적으로 점검할 필요가 있다."
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38712": {
-   "id": "https://news.hada.io/topic?id=38712",
-   "title": "AI는 물과 전기를 얼마나 사용할까?",
-   "link": "https://news.hada.io/topic?id=38712",
-   "published": "2026-12-10T11:36:25+09:00",
-   "summary": [
-    "OpenAI가 2026년 7월 ChatGPT와 Codex의 실제 요청 및 데이터센터 기록을 분석해 질의당 전력, 물 소비량, 배출량을 추산했다. 데이터센터의 직접 물 소비와 발전 과정의 간접 물 소비를 함께 측정했다.",
-    "질의당 전력은 중앙값 0.33Wh, 평균 2.9Wh로 나타났으며, 일부 길고 복잡한 작업이 평균을 크게 끌어올렸다. 질의당 물은 데이터센터 기준 중앙값 0.002mL, 평균 0.97mL였다.",
-    "미국 시설의 발전 과정 간접 물 소비는 중앙값 0.91mL, 평균 11mL였다. 각 중앙값은 서로 다른 질의에 해당할 수 있어 합산하면 안 되며, AI 서비스의 환경 영향을 볼 때 평균과 중앙값을 구분해야 한다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210133": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210133",
-   "title": "2027년 보안 위협 대응 열쇠 ‘허가된 권한’ 통제...AI 에이전트 노린 공격 증가할 것",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210133",
-   "published": "2026-12-10T12:56:50+09:00",
-   "summary": [
-    "포티넷이 '2027 사이버보안 전망 보고서'를 내고 내년 핵심 과제로 '허가된 권한' 통제를 제시했다. 향후 12~18개월 동안 기업 업무에 도입된 AI 에이전트의 정당한 권한을 가로채 주요 자원에 접근하려는 공격이 늘어날 전망이다.",
-    "포티가드 랩스가 MITRE ATLAS의 208개 항목을 조사한 결과, 에이전트 행동 탈취(20개)와 정당한 권한 악용(14개) 기법이 34개로 약 6분의 1에 달했다. 악성 지시문을 문서나 이메일에 숨기면 에이전트가 이를 그대로 실행할 수 있다.",
-    "2026년 4월 조사에서 중대 취약점이 악용되기까지 24~48시간이 걸렸고 일부는 몇 시간 만이었다. 보안 담당자는 에이전트별 작업 기록과 요청 주체를 추적하고, 탈취 시 즉시 권한을 회수할 수 있는지 점검해야 한다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210132": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210132",
-   "title": "파이오링크, 네트워크 기반 제로트러스트 스위치 ‘티프론트 ZT’ 신제품(NEP) 지정",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210132",
-   "published": "2026-12-10T12:48:09+09:00",
-   "summary": [
-    "파이오링크(대표 조영철)의 네트워크 기반 마이크로 세그멘테이션 솔루션 ‘티프론트 ZT(TiFRONT ZT)’가 산업통상부 국가기술표준원으로부터 신제품(NEP) 지정을 받았다.최근 탈취된 인증정보를 이용해 내부 업무시스템과 중요 자산에 접근하는 침해 사고가 잇따르면서 네트워크를 잘게 나누어 필수 통신만 허용하는 마이크로 세그멘테이션 기술이 주목받고 있다. 기존 망분리 방식만으로는 세밀한 접근 제어가 어렵고, 단말에 소프트웨어를 설치하는 에이전트 방식은 프린터나 IP 카메라, IoT 기기 등에 적용하기 힘들다는 한계가 있었다.티프론트"
-   ],
-   "source": "데일리시큐",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210131": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210131",
-   "title": "오에스비씨(OSBC), 실행 중인 서버 취약점 골라내는 ‘클래리티 RX’ 국내 출시",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210131",
-   "published": "2026-12-10T12:30:29+09:00",
-   "summary": [
-    "PHP2Shell, Node2Shell, Java4Shell 등 언어와 런타임에서 비롯된 고위험 취약점이 잇따르고 있다. 금융감독원 등 규제 기관이 외부 접점 전수점검을 요구하면서 담당자들이 수작업 점검표 작성에 많은 시간을 쓰고 있다.",
-    "오에스비씨(OSBC)가 바이너리 기반 SCA 솔루션 '인사이너리 클래리티'의 신규 모듈 '클래리티 RX'를 국내 출시했다. 형상관리 소스코드와 운영 서버에서 실행 중인 바이너리를 동시에 검사해 미등록 자산까지 식별하고 SBOM 확보를 돕는다.",
-    "실행 중이고 네트워크에 노출된 활성 구성요소만 추려 호스트별 조치 우선순위를 제시한다. 별도 제품이 아닌 기능 활성화 방식이라 기존 고객은 에이전트 라이선스만 추가하면 되며, 업계에서는 수작업 점검에서 실제 구동 자산 자동 식별 체계로의 전환이 요구되고 있다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210129": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210129",
-   "title": "시큐리온, 정보보호산업 발전 유공 과기정통부 장관 표창 수상",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210129",
-   "published": "2026-12-10T11:19:30+09:00",
-   "summary": [
-    "AI 기반 사이버보안 기업 시큐리온(대표 고봉수, 유동훈)이 9일 열린 ‘2026 정보보호산업인의 밤’ 기념식에서 정보보호산업 발전 유공 과학기술정보통신부 장관 표창을 받았다.시큐리온은 AI 기반 악성 앱 탐지·분석 기술을 통해 민간기업과 공공기관의 스미싱 분석 업무를 효율화하고 악성 앱 대량·자동 분석 체계 구축에 기여한 공로를 인정받았다.시큐리온이 독자 개발한 ‘크로스 밸리데이션 시스템(CVS, Cross-Validation System)’은 머신러닝 검사에 평판 검사와 패턴 검사를 결합한 악성 앱 탐지 기술이다. 이를 탑재한"
-   ],
-   "source": "데일리시큐",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://github.com/facebookresearch/universal-brain": {
-   "id": "https://github.com/facebookresearch/universal-brain",
-   "title": "메타 유니버설 브레인 모델: 다섯 가지 뇌 측정 장치를 하나의 인코더로 처리",
-   "link": "https://github.com/facebookresearch/universal-brain",
-   "published": "2026-12-10T11:39:35+09:00",
-   "summary": [
-    "뇌 신호를 측정하는 장비마다 별도 모델을 만들어야 했던 기존 방식의 한계를 풀기 위해, 메타가 EEG, MEG, iEEG, fMRI, fNIRS 다섯 가지 장치 데이터를 하나의 파운데이션 모델로 학습하는 Universal Brain Model을 공개했다.",
-    "이 모델은 장치별 뇌 기록을 토큰으로 잘라 하나의 모델이 읽도록 구성되며, 장치별 사전학습 데이터는 제목 기준 총 113k시간 규모이다. 이후 NeuralBench의 74개 과제에 맞춰 미세조정되고 도메인별로 묶여 평가된다.",
-    "벤치마크는 각 장치의 과제별 점수를 과제 최고 모델 대비 상대 점수로 환산해 평균을 내는 방식이며, 이 모델이 다른 모델들과 비교해 순위를 얻는 구조다.",
-    "공개 자료에는 데모, 논문, 가중치, 튜토리얼과 설치 및 빠른 시작 안내가 포함되어 있다. 연구자가 장치별로 따로 모델을 만들지 않고 공통 모델을 재사용할 수 있다는 점이 실무적 의미가 크다. 다만 본문이 일부만 제공되어 세부 정확도 수치는 확인되지 않았다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
   "https://www.dailysecu.com/news/articleView.html?idxno=210145": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210145",
    "title": "AI스페라, 사이버 위협 인텔리전스 기술력으로 과기정통부 장관 표창 수상",
@@ -5511,6 +5381,91 @@
    "source": "요즘IT",
    "cat": "ai",
    "score": 2,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38885": {
+   "id": "https://news.hada.io/topic?id=38885",
+   "title": "Acorn Computers 공동 창업자 Chris Curry, 향년 80세로 별세",
+   "link": "https://news.hada.io/topic?id=38885",
+   "published": "2026-12-13T11:39:38+09:00",
+   "summary": [
+    "BBC Micro 를 개발해 영국 학생 한 세대가 IT를 처음 접하는 데 기여한 Chris Curry가 80세로 별세함",
+    "Curry는 1978년 12월 영국 케임브리지에서 Hermann Hauser, Andy Hopper와 함께 Acorn Computers 를 설립함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38884": {
+   "id": "https://news.hada.io/topic?id=38884",
+   "title": "OpenAI의 확장 리만 가설 증명, Lean 검증 통과",
+   "link": "https://news.hada.io/topic?id=38884",
+   "published": "2026-12-13T11:36:38+09:00",
+   "summary": [
+    "OpenAI가 제출한 리만 가설(RH), 일반화 리만 가설(GRH), 확장 리만 가설(ERH)과 헤케 및 아르틴 L-함수 관련 정리를 포함해 총 5개 결과가 Lean 형식 검증을 통과했다. 수학 증명을 기계적으로 검증한 사례라는 점에서 의미가 있다.",
+    "검증 대상은 Mathlib 위에 작성된 1,081개 모듈, 199,784줄의 Lean 코드이며, 네트워크가 차단된 샌드박스에서 빌드해 검증했다. 증명에 쓰인 Mathlib와 의존성 패키지는 별도로 준비한 원본과 바이트 단위로 일치하는 것으로 확인됐다.",
+    "5개 정리 모두 Lean의 기본 공리 3개에만 의존하며, 기본 커널과 강화된 검증용 커널에서 모두 확인됐다. 또한 con-leche, con-ron, nanoda, lean4lean 등 여러 검증기에서도 증명이 확인되어 단일 검증기 오류 가능성을 줄였다.",
+    "대규모 수학 증명을 독립적인 여러 검증기로 교차 확인한 사례로, 형식 검증의 신뢰도를 높이는 참고점이 된다. 다만 본문이 중간에서 끊겨 검증 과정의 나머지 세부 결과는 확인되지 않는다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.tunbury.org/2026/12/02/zinc-fpga/": {
+   "id": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
+   "title": "Zinc: An OCaml Bytecode CPU on FPGA",
+   "link": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
+   "published": "2026-12-13T06:13:04+09:00",
+   "summary": [
+    "Article URL: https://www.tunbury.org/2026/12/02/zinc-fpga/ Comments URL: https://news.ycombinator.com/item?id=50869674 Points: 102 # Comments: 5"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://pet-the-cat.pages.dev/": {
+   "id": "https://pet-the-cat.pages.dev/",
+   "title": "Cat Petting Simulator",
+   "link": "https://pet-the-cat.pages.dev/",
+   "published": "2026-12-13T05:19:27+09:00",
+   "summary": [
+    "Article URL: https://pet-the-cat.pages.dev/ Comments URL: https://news.ycombinator.com/item?id=50869171 Points: 159 # Comments: 62"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://github.com/dadanobel/ptolemy": {
+   "id": "https://github.com/dadanobel/ptolemy",
+   "title": "Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
+   "link": "https://github.com/dadanobel/ptolemy",
+   "published": "2026-12-12T23:46:13+09:00",
+   "summary": [
+    "Article URL: https://github.com/dadanobel/ptolemy Comments URL: https://news.ycombinator.com/item?id=50866006 Points: 107 # Comments: 34"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210211": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210211",
+   "title": "보이저엑스, 12일 개인정보 유출 추가 공지…현금영수증 발급정보까지 유출",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210211",
+   "published": "2026-12-13T11:49:52+09:00",
+   "summary": [
+    "AI 기업 보이저엑스가 운영하는 손글씨 글꼴 제작 서비스 온글잎(Ownglyph)의 개인정보 유출 피해가 추가로 확인됐다. 홈페이지 이용자 외에도 2023년 갤럭시 S23 출시 행사와 와디즈 펀딩으로 글꼴을 제작한 일부 이용자가 대상에 포함됐다.",
+    "보이저엑스는 10일 최초 공지에 이어 12일 추가 안내문을 게시했다. 유출 가능 항목은 이름, 이메일 주소, 전화번호, 생년월일, 현금영수증 발급정보(휴대전화번호 또는 사업자등록번호)이며, 실제 항목은 이용자가 입력한 정보에 따라 다르다.",
+    "회사는 접속 기록 분석 결과 위 항목 외 정보 유출은 확인되지 않았다고 밝혔다. 글꼴 파일에는 연락처, 생년월일, 현금영수증 정보가 없다며 기존 공지 내용을 정정했고, 전체 피해 인원은 공개하지 않았다.",
+    "회사는 글꼴을 공동 저작물로 보고 저작권자 정보를 글꼴과 함께 보관했으며, 현금영수증 정보도 데이터베이스에 함께 저장돼 있었다. 외부인의 목적은 글꼴 파일 수집으로 추정되며, 외부 접근을 차단하고 다운로드 외 기능 접근을 막은 뒤 개인정보보호위원회에 신고했다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
    "sent": false
   }
  },
