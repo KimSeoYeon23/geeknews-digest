@@ -1,94 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=38749": {
-   "id": "https://news.hada.io/topic?id=38749",
-   "title": "Qwen-SVG - 시각, 언어, 오디오를 공통 코드 표현으로 생성",
-   "link": "https://news.hada.io/topic?id=38749",
-   "published": "2026-12-11T00:31:32+09:00",
-   "summary": [
-    "Qwen-SVG는 이미지, 영상, 텍스트, 소리를 모두 코드로 표현해 모달리티 사이의 의미를 명시적이고 해석 가능한 방식으로 연결하려는 프로젝트이다. 생성 결과를 블랙박스 픽셀이 아닌 읽을 수 있는 코드로 다루는 것이 핵심 목표다.",
-    "CodeImage와 CodeVideo는 SVG 경로, 그라디언트, 시간 기반 변환으로 장면과 움직임을 구성하며, 개별 객체나 부분을 찾아 수정할 수 있다. CodeLanguage는 편집 가능한 다국어 텍스트 배치와 벡터 경로 기반 서예를 지원해 글자 내용뿐 아니라 글자 모양과 획도까지 표현한다.",
-    "CodeAudio는 주파수 계수와 잡음 에너지 정보를 코드에 담고 JavaScript로 파형을 복원한다. 예제에서는 107줄의 코드로 오디오를 표현했다고 소개되며, 이는 소리 데이터를 작은 텍스트 코드로 다룰 수 있다는 실무적 가능성을 보여준다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38747": {
-   "id": "https://news.hada.io/topic?id=38747",
-   "title": "Show GN: 히든라운지(Breakdoze) - 주사위를 던져 떠나는 브라우저 기반 3D 가상 여행",
-   "link": "https://news.hada.io/topic?id=38747",
-   "published": "2026-12-11T00:10:56+09:00",
-   "summary": [
-    "주사위를 던져 무작위 여행지로 출발",
-    "3D 공간을 직접 돌아다니며 풍경 감상"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38746": {
-   "id": "https://news.hada.io/topic?id=38746",
-   "title": "Fortinet, FortiManager 인증 우회 취약점의 실제 공격 악용 확인(CVSS 9.6)",
-   "link": "https://news.hada.io/topic?id=38746",
-   "published": "2026-12-10T23:38:42+09:00",
-   "summary": [
-    "FortiManager와 FortiAnalyzer의 관리 인터페이스에 인증 우회 취약점이 있어, 인증되지 않은 공격자가 조작된 HTTP/HTTPS 요청으로 허가되지 않은 코드나 명령을 실행할 수 있다. 취약점의 CVSSv3 점수는 9.6으로 치명적 등급이며 CVE-2026-147577로 식별된다.",
-    "Fortinet은 이 취약점이 FortiManager에서 실제 공격에 악용된 사실을 확인했다. 영향 버전은 8.0.1~8.0.2와 7.6.8이며, 각 Cloud 제품도 포함된다.",
-    "관리자는 FortiManager와 FortiAnalyzer를 8.0.3 이상 또는 7.6.9 이상으로 업그레이드해야 한다. 침해 여부 점검을 위해 공개된 IP 주소 4개와 /tmp/a_auth_keys.bak 파일의 존재를 파일 시스템 조회 명령으로 확인하는 것이 권장된다."
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38745": {
-   "id": "https://news.hada.io/topic?id=38745",
-   "title": "Cisco Secure Email Gateway: 인증 없이 root 권한으로 원격 코드 실행 가능한 취약점, 실제 악용 중",
-   "link": "https://news.hada.io/topic?id=38745",
-   "published": "2026-12-10T23:35:42+09:00",
-   "summary": [
-    "Cisco Secure Email Gateway의 Anti-Spam 엔진 취약점으로, 인증되지 않은 원격 공격자가 조작된 이메일을 보내 root 권한으로 명령을 실행할 수 있다. 이 취약점은 실제 공격에 악용된 것이 확인되었으며 Cisco는 전체 위험도를 Critical로 분류했다.",
-    "이메일 헤더 파싱의 보호 조치가 불충분해 특정 SMTP 헤더에 악성 코드를 숨겨 주입할 수 있다. Anti-Spam 엔진 3.13.3-118 미만 버전은 설정과 무관하게 물리 및 가상 장비 모두 영향을 받으며, 이를 막는 우회책은 없다.",
-    "3.13.3-118 이상으로 엔진을 업데이트하면 전체 공격 체인이 차단된다. 이메일 게이트웨이는 외부 유입의 첫 관문이므로 즉시 버전을 점검하고 업데이트를 적용하는 것이 필요하다."
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/": {
-   "id": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/",
-   "title": "네슬레, 사이버 공격으로 고객과 파트너 데이터 유출 확인",
-   "link": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/",
-   "published": "2026-12-10T23:04:41+09:00",
-   "summary": [
-    "네슬레는 공격자가 시스템에 침입해 직원, 소비자, 비즈니스 파트너의 정보에 접근했다고 확인했다. 외부 사이버보안 전문가와 함께 봉쇄와 조사를 진행 중이며, 12월 8일 두 갈취 그룹이 침해를 주장한 이후 데이터 탈취를 공식 인정했다.",
-    "Emperador는 51GB, 36만 개 파일을 탈취했다며 8,000만 달러의 몸값을 요구했고, The CABAL은 Microsoft Entra ID 기록 987,400건이 담긴 압축 파일을 공개했다. BleepingComputer는 두 그룹이 공개한 샘플에서 직원과 외부 게스트 계정 기록이 일치함을 확인해 공통 데이터 출처가 있을 것으로 봤다.",
-    "네슬레는 영향을 받은 개인에게 직접 통지하겠다고 밝혔다. 아직 공격 주체, 영향받은 인원 수, 초기 침투 경로는 공개되지 않았으며, 이해관계자는 자격 증명이나 결제 정보를 요구하는 의심 연락에 주의해야 한다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://huggingface.co/blog/allenai/google-cloud-neurips": {
-   "id": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-   "title": "Google Cloud TPU로 차세대 Olmo 사전학습",
-   "link": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-   "published": "2026-12-11T00:05:52+09:00",
-   "summary": [
-    "Ai2는 Google Cloud와 협력해 완전 공개 모델 Olmo의 차세대 버전을 TPU에서 사전학습하고 있다. 2024년 2월 첫 Olmo 이후 모든 릴리스는 가중치, 학습 데이터, 코드를 공개해 왔으며, 앞서 Google은 MaxText와 Cloud TPU로 Olmo 3 7B의 학습 재현에 성공했다.",
-    "새 모델은 총 726억 파라미터 중 토큰당 41억 파라미터가 활성화되는 혼합 전문가(MoE) 구조다. TPU v4 칩 3,072개 한 슬라이스로 14조 토큰을 17.8일 동안 학습했으며, 예비 평가에서 Olmo 3 32B와 동등하거나 더 나은 성능을 약 70% 적은 학습 연산량으로 냈다.",
-    "학습 스택은 JAX, MaxText, Cloud Pathways(768개 호스트 단일 컨트롤러), Pallas 커스텀 커널, GKE로 구성됐다. 전문가 세분화와 7:1 하이브리드 어텐션 비율 등을 하드웨어 인지형으로 공동 설계해, 효율적인 공개 모델 학습의 실무 사례를 제시한다. 사후 학습은 아직 진행 중이다."
-   ],
-   "source": "HF",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=38751": {
    "id": "https://news.hada.io/topic?id=38751",
    "title": "입술포진 바이러스, 이제 알츠하이머병의 주요 원인 후보로 떠오름",
@@ -162,22 +73,6 @@
    "source": "Bleeping",
    "cat": "security",
    "score": 5,
-   "sent": true
-  },
-  "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/": {
-   "id": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-   "title": "AlphaFold Kinome: 세포 내부 신호 배선 지도화",
-   "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-   "published": "2026-12-10T23:04:16+09:00",
-   "summary": [
-    "단백질 인산화 부위의 대부분은 어떤 키나아제가 작용하는지 알려지지 않았다. 기존 실험은 시간과 비용이 많이 들고, AlphaFold 같은 구조 예측 모델은 단백질이 살아 있는 세포에서 일시적으로 상호작용하는 방식을 보여주지 못했다는 한계가 있다.",
-    "AlphaFold Kinome은 AlphaFold 3을 기반으로 키나아제, 전장 표적 단백질, 필수 보조인자를 3차원에서 함께 모델링한다. 사람의 미확인 부위에 대해 인간 세린/트레오닌 키나아제 372종 전체와 비교 평가했으며, 실험 펩타이드 스크리닝보다 우수한 결과를 보고했다.",
-    "EMBL-EBI와 협력해 사람을 포함한 여섯 종에 걸쳐 1억 5천만 건 이상의 키나아제 신호 예측 결과를 AlphaFold Database에 공개했다. 각 예측에는 신뢰도 점수가 붙어 있다.",
-    "Google Antigravity용 AlphaFold Kinome Science Skill도 함께 제공된다. 암을 포함한 질병에서 세포 신호 오작동을 이해하는 연구, 특히 세포 분열과 DNA 손상 복구 경로 분석에 활용될 수 있다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 3,
    "sent": true
   },
   "https://yozm.wishket.com/magazine/detail/4076": {
@@ -773,36 +668,6 @@
    "score": 0,
    "sent": false
   },
-  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73318": {
-   "id": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73318",
-   "title": "F5 제품 보안 업데이트 권고",
-   "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73318",
-   "published": "2026-12-11T00:00:00+09:00",
-   "summary": [
-    "배경: KISA는 F5가 자사 제품의 취약점을 해결한 보안 업데이트를 발표했다고 알렸다. 영향을 받는 버전을 쓰는 사용자는 해결 방안에 따라 최신 버전으로 업데이트해야 한다.",
-    "핵심 내용: F5 AI Guardrails 및 F5 AI Red Team의 SSRF 취약점(CVE-2026-144435)은 10.102.0 이상 10.160.5 미만 버전이 영향을 받으며 10.160.5.1 이상으로 업데이트해야 한다. BIG-IP APM의 Eval Injection 취약점(CVE-2026-145717)은 17.1.0~17.1.3, 17.5.0~17.5.1 버전과 21.1.0에 영향을 주며, 해당 버전은 핫픽스를 적용해야 한다.",
-    "시사점: F5 제품을 운영하는 기업은 자산 목록에서 해당 모듈과 버전을 확인하고, F5 공지 K000163962와 K000163963에 따라 우선 업데이트해야 한다. 문의는 한국인터넷진흥원 사이버민원센터 국번없이 118로 할 수 있다."
-   ],
-   "source": "KISA",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://tech.kakao.com/posts/853": {
-   "id": "https://tech.kakao.com/posts/853",
-   "title": "자체 멀티모달 기술을 하나로, 온디바이스 옴니모달 AI 모델 Kanana-2-o-1.3b 개발기",
-   "link": "https://tech.kakao.com/posts/853",
-   "published": "2026-12-11T00:00:00+09:00",
-   "summary": [
-    "배경: 카카오 Multimodal Model Training팀은 텍스트, 이미지, 음성을 함께 이해하고 음성으로 답할 수 있는 자체 옴니모달 AI 모델 Kanana-o를 연구·개발하고 있다. 팀은 2025년 5월 옴니모달 모델 개발기를 국내 최초로 공개한 바 있다.",
-    "핵심 내용: 제목에 따르면 이번 글은 하나로 통합한 자체 멀티모달 기술을 바탕으로 온디바이스에서 동작하는 Kanana-2-o-1.3b 모델의 개발 과정을 다룬다. 다만 본문이 중간에서 잘려 있어 모델 구조, 학습 방법, 벤치마크 수치는 확인되지 않는다.",
-    "시사점: 온디바이스 실행이 가능한 경량 옴니모달 모델이라는 점에서 단말 내 음성·이미지 처리를 요구하는 서비스에 활용 가능성이 있다. 정확한 성능과 적용 범위는 원문 전체를 확인해야 판단할 수 있다."
-   ],
-   "source": "카카오",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=38776": {
    "id": "https://news.hada.io/topic?id=38776",
    "title": "취약점 홍수는 40년간 쌓인 기술 부채다 [pdf]",
@@ -1127,51 +992,6 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 5,
-   "sent": true
-  },
-  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73321": {
-   "id": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73321",
-   "title": "Microsoft 제품 보안 업데이트 권고",
-   "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73321",
-   "published": "2026-12-11T00:00:00+09:00",
-   "summary": [
-    "Microsoft가 Internet Information Services(IIS)의 Improper Resolution of Path Equivalence 취약점(CVE-2026-105519)을 해결한 아웃오브밴드 보안 업데이트를 발표해, KISA가 영향받는 버전 사용자에게 최신 버전 업데이트를 권고했다.",
-    "영향 범위는 Windows 10 1607·1809·21H2·22H2, Windows 11 24H2·25H2·26H1·26H2(Hotpatch 포함), Windows Server 2016·2019·2022·2025 등 다수 빌드다. 예를 들어 Windows Server 2025는 26100.34034 미만, Windows 11 24H2는 26100.10251 미만이 영향 버전이다.",
-    "해결 버전 이상으로 업데이트해야 하며 세부 빌드 번호는 MSRC 공지와 NVD 정보를 함께 확인해야 한다. IIS를 운영하는 웹 서버 관리자는 우선 패치 대상으로 분류해 적용 일정을 잡는 것이 필요하다."
-   ],
-   "source": "KISA",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73320": {
-   "id": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73320",
-   "title": "GeoServer 제품 보안 업데이트 권고",
-   "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73320",
-   "published": "2026-12-11T00:00:00+09:00",
-   "summary": [
-    "GeoServer 개발팀이 5개 취약점을 해결한 보안 업데이트를 발표했고 KISA가 최신 버전 업데이트를 권고했다. 대상은 Code Injection(CVE-2026-120704), XML Injection(CVE-2026-120705), 신뢰되지 않은 데이터 역직렬화(CVE-2026-129242), 잘못된 권한 부여(CVE-2026-129243), 하드코딩된 암호화 키(CVE-2026-129245)다.",
-    "영향 버전은 2.27.7 미만, 2.28.0 이상 2.28.6 미만, 3.0.0 이상 3.0.2 미만이며 해결 버전은 각각 2.27.7, 2.28.6, 3.0.2 이상이다. 5개 취약점 모두 같은 버전 구간에 적용된다.",
-    "코드 인젝션과 역직렬화 취약점이 포함되어 있어 GeoServer를 외부에 노출한 환경은 우선 점검이 필요하다. 참고 사이트의 2026년 11월 23일 공지와 NVD 상세 정보에서 영향도를 확인하는 것이 좋다."
-   ],
-   "source": "KISA",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73319": {
-   "id": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73319",
-   "title": "Palo Alto Networks 제품 보안 업데이트 권고",
-   "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73319",
-   "published": "2026-12-11T00:00:00+09:00",
-   "summary": [
-    "Palo Alto Networks가 PAN-OS와 Prisma Access에서 발생한 Improper Verification of Cryptographic Signature 취약점(CVE-2026-0342)을 해결한 보안 업데이트를 발표했고 KISA가 최신 버전 적용을 권고했다.",
-    "영향 제품은 PAN-OS 10.2, 11.1, 11.2, 12.1, 12.2와 Prisma Access 10.2, 11.2, 12.1이다. 예를 들어 PAN-OS 12.1은 12.1.2 이상 12.1.4-h16 미만, 11.2는 11.2.0 이상 11.2.4-h26 미만 버전이 영향을 받는다.",
-    "일부 해결 버전은 제조사 공지 기준 2026년 12월 16일 배포 예정이므로 배포 일정을 미리 확인해야 한다. 방화벽과 VPN 게이트웨이를 운영하는 기관은 해결 버전 적용 전까지 임시 완화 조치를 검토해야 한다."
-   ],
-   "source": "KISA",
-   "cat": "security",
-   "score": 4,
    "sent": true
   },
   "https://news.hada.io/topic?id=38790": {
@@ -1798,21 +1618,6 @@
    "cat": null,
    "score": 0,
    "sent": false
-  },
-  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73323": {
-   "id": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73323",
-   "title": "Citrix 제품 보안 업데이트 권고",
-   "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73323",
-   "published": "2026-12-11T00:00:00+09:00",
-   "summary": [
-    "Citrix가 자사 제품의 취약점을 해결하는 보안 업데이트를 발표했으며, KISA는 영향을 받는 버전을 사용 중인 사용자에게 해결 방안에 따라 최신 버전으로 업데이트할 것을 권고했다. 본문 수집 상태가 불완전해 세부 영향 범위는 원문에서 확인된 항목에 한정된다.",
-    "NetScaler SVM에서 발생하는 Improper Authentication 취약점(CVE-2026-141110)과 NetScaler ADC·Gateway의 메모리 버퍼 범위 관련 취약점(CVE-2026-141111, 141112, 141116), Out-of-bounds Write 취약점(CVE-2026-141113, 141114, 141117, 141118, 141119), Out-of-bounds Read 취약점(CVE-2026-141120), Injection 취약점(CVE-2026-141121) 등이 확인됐다.",
-    "영향 버전은 SVM과 ADC·Gateway 모두 13.1-64.43 미만, 14.1-73.64 미만이며, FIPS/NDcPP 제품은 13.1-37.296 미만, FIPS 제품은 14.1-73.64 FIPS 미만으로 명시되어 있다. 해당 버전을 운영 중인 기관은 지정된 해결 버전 이상으로 즉시 업데이트하고 적용 여부를 점검해야 한다."
-   ],
-   "source": "KISA",
-   "cat": "security",
-   "score": 5,
-   "sent": true
   },
   "https://news.hada.io/topic?id=38801": {
    "id": "https://news.hada.io/topic?id=38801",
@@ -3145,19 +2950,6 @@
    "published": "2026-12-12T06:23:24+09:00",
    "summary": [
     "Article URL: https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/ Comments URL: https://news.ycombinator.com/item?id=50859459 Points: 115 # Comments: 31"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://simedw.com/2026/12/10/skiva-retro-console/": {
-   "id": "https://simedw.com/2026/12/10/skiva-retro-console/",
-   "title": "Show HN: I built a retro game console for my kids",
-   "link": "https://simedw.com/2026/12/10/skiva-retro-console/",
-   "published": "2026-12-10T23:04:33+09:00",
-   "summary": [
-    "Hi, built a retro game console where my kids can place NFC tokens onto the console to \"login\" and pick games. My first time 3D printing, a very cool experience. Comments URL: https://news.ycombinator.com/item?id=50838363 Points: 136 # Comments: 33"
    ],
    "source": "HN",
    "cat": null,
@@ -4770,6 +4562,117 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38914": {
+   "id": "https://news.hada.io/topic?id=38914",
+   "title": "전자기 결함 주입으로 스마트 홈 기기 펌웨어 추출하기",
+   "link": "https://news.hada.io/topic?id=38914",
+   "published": "2026-12-14T00:37:29+09:00",
+   "summary": [
+    "Bosch 스마트 홈 기기에 쓰인 EFM32 마이크로컨트롤러의 디버그 잠금을 우회해 펌웨어 전체를 추출하는 데 성공했다. 정상 절차로 잠금을 풀면 플래시 메모리와 SRAM 내용이 지워지기 때문에 기존 펌웨어를 보존할 수 없다는 점이 문제였다.",
+    "전자기 결함 주입(EM-FI)은 국소적으로 발생시킨 순간 자기장으로 집적회로 내부에 비트 반전 같은 오류를 일으키는 기법이다. 전자기 적합성(EMC) 시험 장비를 활용했지만 실험 변수가 많았고, 온도에 따라 동작 주파수가 달라 결함을 안정적으로 재현하기 어려웠다.",
+    "결함 주입으로 디버그 잠금이 일시적으로 풀렸고, 이 틈을 이용해 펌웨어 전체를 가져올 수 있었다. 본문이 중간에 끊겨 구체적인 주입 조건과 장치 수 등 세부 수치는 확인되지 않는다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38913": {
+   "id": "https://news.hada.io/topic?id=38913",
+   "title": "사라져 가는 화이트 크리스마스",
+   "link": "https://news.hada.io/topic?id=38913",
+   "published": "2026-12-14T00:34:29+09:00",
+   "summary": [
+    "2021~2025년 화이트 크리스마스를 맞은 도시 비율은 연평균 미국 16% , 독일, 오스트리아, 스위스 3개국 5% 에 그침",
+    "미국 28개 대도시권과 유럽 3개국 22개 도시의 1951년 이후 적설 기록 을 바탕으로 해마다 화이트 크리스마스를 맞은 도시 비율을 비교함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38912": {
+   "id": "https://news.hada.io/topic?id=38912",
+   "title": "미국인들은 의료비에 짓눌리는데, 헬스케어 기업 CEO들은 43억 달러 챙겨",
+   "link": "https://news.hada.io/topic?id=38912",
+   "published": "2026-12-13T23:32:33+09:00",
+   "summary": [
+    "2025 회계연도 미국 주요 헬스케어 기업 237곳의 CEO 평균 보수는 1,700만 달러 로 전년 대비 19% 증가 함",
+    "미국 헬스케어 기업 CEO 350명이 넘는 인원이 받은 보수는 총 43억 달러 로, 1억 달러 이상을 받은 CEO도 6명에 달함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38911": {
+   "id": "https://news.hada.io/topic?id=38911",
+   "title": "텍사스주에서 건설이 제안된 데이터센터 중 과반은 고객 없어",
+   "link": "https://news.hada.io/topic?id=38911",
+   "published": "2026-12-13T22:32:07+09:00",
+   "summary": [
+    "텍사스주에서 건설이 제안된 데이터센터 중 과반은 고객 없어"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38910": {
+   "id": "https://news.hada.io/topic?id=38910",
+   "title": "Show GN: BitChord - 아이폰·아이패드용 오픈소스 YouTube Music 클라이언트",
+   "link": "https://news.hada.io/topic?id=38910",
+   "published": "2026-12-13T22:21:24+09:00",
+   "summary": [
+    "안녕하세요. Bitchord 라는 안드로이드 유튜브 뮤직 클라이언트가 무척 탐나서 , 아이폰에서 쓰기 편하도록 개선한 포크를 만들어보았습니다. YouTube Music에서 곡을 검색하고 재생할 수 있고, 재생 위치에 맞춰 가사가 표시됩니다. 곡을 내려받아 오프라인에서 듣거나, 같은 앱에서 로컬 파일과 WebDAV에 있는 음악을 재생할 수도 있습니다. 이미 여러 IOS용 포크가 있지만 버그가 무척 많아서 직접 만들어보기로 결정하였습니다. 이 앱은 안드로이드 버전과 마찬가지로 애드온 기능 무손실 음악 등 여러 소스를 재생 할 수도 있습니다. 또한 싱크 가사 , AutoMix , 이퀄라이저 등 여러 기능들이 있습니다. iOS·iPadOS 18 이상에서 .IPA 파일을 받아 써볼 수 있습니다. 앱스토어 배포는 아…"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/": {
+   "id": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+   "title": "Cloudflare, 1월 2일 벨기에에서 1.1.1.1 DNS 서비스 중단",
+   "link": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+   "published": "2026-12-14T00:26:13+09:00",
+   "summary": [
+    "브뤼셀 상업법원은 DAZN, The 12th Player 등 권리자의 요청으로 저작권 침해 사이트 차단을 명령했고, 이행하지 않으면 하루 최대 10만 유로의 벌금을 부과하도록 했다. Cloudflare는 이에 따라 2027년 1월 2일부터 벨기에에서 공개 DNS 리졸버 1.1.1.1 서비스를 철수한다고 밝혔다.",
+    "Cloudflare는 2025년 3월 명령이 내려진 뒤 1년 넘게 전문가 보고서 등을 내며 이의를 제기했고, 독일·프랑스·포르투갈에서는 유사한 결정을 뒤집은 바 있다. 항소심이 끝나기 전에 벌금이 쌓일 예정이어서 서비스 철수가 벌금을 피할 유일한 방법이라고 설명했다.",
+    "철수로 벨기에 내 정부기관, 병원, 대학, 은행, 철도, 에너지 기업, EU 기관 등이 합법적인 사이트에 접속하지 못할 수 있다. 하드코딩된 DNS 설정을 쓰는 라우터, 온도조절기, 센서 같은 IoT 기기는 제조사가 설정을 업데이트하지 않으면 1월 2일 이후 동작하지 않을 수 있다.",
+    "같은 명령은 Google Public DNS(8.8.8.8)와 Cisco OpenDNS도 대상으로 한다. 앞서 비영리 DNS 업체 Quad9도 11월 24일 프랑스에서 스포츠 해적판 도메인 차단 명령을 받아 서비스를 중단했으며, 국가별 DNS 차단은 기술적으로 어렵고 개인정보 보호 원칙과 충돌한다고 주장했다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://iforgot.apple.com/": {
+   "id": "https://iforgot.apple.com/",
+   "title": "Apple's password reset is offline with error 503",
+   "link": "https://iforgot.apple.com/",
+   "published": "2026-12-13T21:37:27+09:00",
+   "summary": [
+    "Article URL: https://iforgot.apple.com/ Comments URL: https://news.ycombinator.com/item?id=50875702 Points: 113 # Comments: 43"
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 2,
+   "sent": false
+  },
+  "https://economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date": {
+   "id": "https://economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date",
+   "title": "Why JRR Tolkien never goes out of date",
+   "link": "https://economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date",
+   "published": "2026-12-13T08:24:58+09:00",
+   "summary": [
+    "Article URL: https://economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date Comments URL: https://news.ycombinator.com/item?id=50870982 Points: 112 # Comments: 243"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
    "sent": false
   }
  },
