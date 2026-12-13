@@ -1,134 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=38731": {
-   "id": "https://news.hada.io/topic?id=38731",
-   "title": "결국 지능 폭발은 2027년에 일어날 것으로 보임",
-   "link": "https://news.hada.io/topic?id=38731",
-   "published": "2026-12-10T18:39:51+09:00",
-   "summary": [
-    "AI Futures 연구진은 상당한 의도적 개발 감속이 없다는 조건에서 초인적 AI 연구자(SAR)가 2027년에 등장할 가능성이 높다 고 예측을 앞당김",
-    "가장 큰 근거는 Anthropic의 AI 연구개발 진전이 과거보다 약 2배 빨라졌다는 METR의 추정 이며, 가속분 중 약 80%가 AI 때문이라는 판단을 적용하면 AI 자체의 기여는 약 1.7배 가속 에 해당함"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38728": {
-   "id": "https://news.hada.io/topic?id=38728",
-   "title": "Neovim 0.13: 다중 커서, Remote-SSH, vim.async",
-   "link": "https://news.hada.io/topic?id=38728",
-   "published": "2026-12-10T18:03:11+09:00",
-   "summary": [
-    "Neovim 0.13 은 실행 중인 인스턴스 연결, 구조화된 비동기 실행, 사용자 동작을 재현하는 다중 커서를 중심으로 편집기와 플러그인 기능을 확장함",
-    ":connect 가 Nvim 인스턴스와 Remote-SSH 호스트를 자동 탐색하며, :detach! 를 사용하면 UI가 예기치 않게 닫혀도 편집기를 계속 실행하고 다시 접속할 수 있음"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38727": {
-   "id": "https://news.hada.io/topic?id=38727",
-   "title": "Android에서 iOS 27을 앱으로 실행하기",
-   "link": "https://news.hada.io/topic?id=38727",
-   "published": "2026-12-10T17:31:50+09:00",
-   "summary": [
-    "iDroid 는 Android의 일반 앱 안에서 iOS 펌웨어의 사용자 공간을 실행해 홈 화면까지 구동함. 루팅 없이 launchd, 약 200개 데몬, backboardd와 SpringBoard를 실행하며, 아직 개발 중임",
-    "CPU 에뮬레이션이나 하이퍼바이저 없이 arm64 CPU에서 펌웨어 코드를 직접 실행함. 작은 프로그램인 ikernel 이 XNU 커널을 대신해 시스템 호출과 Mach IPC 등을 처리함"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38726": {
-   "id": "https://news.hada.io/topic?id=38726",
-   "title": "Show GN: 흐름 - 사주 계산·풀이 API (만세력, 운 흐름, 궁합 등)",
-   "link": "https://news.hada.io/topic?id=38726",
-   "published": "2026-12-10T17:21:59+09:00",
-   "summary": [
-    "만세력은 월주를 절기로, 연주를 입춘 기준으로 계산하고 경계 시각을 엔진에서 명시적으로 처리합니다.",
-    "한국 서머타임 구간(1948-51, 1955-60, 1987-88)과 당시 표준 자오선 변화를 반영합니다."
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/": {
-   "id": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
-   "title": "Cisco, 실제 공격에 악용 중인 Secure Email Gateway 제로데이 경고",
-   "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
-   "published": "2026-12-10T18:44:22+09:00",
-   "summary": [
-    "Cisco는 Secure Email Gateway(SEG)의 AsyncOS에서 실제로 악용 중인 제로데이 취약점 CVE-2026-131530을 발표하고 긴급 패치를 요청했다. 이메일 헤더 파싱 로직의 보호 미비로 인해, 조작된 이메일의 SMTP 헤더에 숨긴 코드가 실행되어 root 권한 명령 실행으로 이어질 수 있다.",
-    "공격자는 인증 없이 낮은 복잡도로 공격할 수 있으며, Cisco는 개별적으로는 중간 수준인 결함들이 연결되면 root 권한 상승이 가능하다고 설명했다. 영향 대상은 Anti-Spam 엔진 3.13.3-118 이전 버전을 사용하는 SEG 배포본이다.",
-    "Cisco는 침해 지표(IOC)를 공개했으며, 침해 흔적을 지웠을 가능성이 있으므로 방화벽과 네트워크 로그를 교차 확인하라고 권고했다. 의심 장치 소유자에게는 자격 증명과 암호화 자료를 갱신하고 접근을 제한하라고 안내했다.",
-    "CISA는 이 취약점을 실제 악용 목록에 추가하고 BOD 26-04에 따라 연방 기관에 토요일까지 조치를 요구했다. Shadowserver는 인터넷에 노출된 Cisco SEG 인스턴스를 270개 이상으로 집계했으며, 이는 AsyncOS 제로데이가 반복되는 흐름의 최신 사례다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/": {
-   "id": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/",
-   "title": "Microsoft confirms Bluetooth issues after December Windows updates",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/",
-   "published": "2026-12-10T17:40:20+09:00",
-   "summary": [
-    "Microsoft has confirmed that this month's Windows 11 KB5135566 security update is causing Bluetooth issues that prevent users from making calls using hands-free devices. [...]"
-   ],
-   "source": "Bleeping",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/": {
-   "id": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/",
-   "title": "텍사스·메릴랜드, 실업급여 사이트 중단과 함께 사이버 공격 사실 확인",
-   "link": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/",
-   "published": "2026-12-10T17:01:11+09:00",
-   "summary": [
-    "텍사스 노동위원회(TWC)는 실업급여 포털과 여러 온라인 시스템이 지난주부터 중단된 원인이 사이버 사고라고 확인했다. 사고 직전 주민들은 계정이 밤사이 탈취되었다고 신고했으며, 메릴랜드 노동부도 실업 시스템 중단을 사이버 보안 사고 때문이라고 밝혔다.",
-    "TWC는 Texas Cyber Command, 주지사 사무실, 텍사스 정보자원부와 공동 대응 중이며 실업급여 지급은 계속된다고 밝혔다. 다만 계정 탈취와 사고의 연관성, 랜섬 요구 여부, 피해자 통보 방식은 확인하지 않았다.",
-    "미 노동부는 최소 17개 주의 실업 시스템이 공격받았다고 보고 형사 수사를 개시했으며, 그중 7개 주는 시스템을 오프라인으로 전환했다. 캔자스, 미주리, 뉴저지, 펜실베이니아, 사우스캐롤라이나, 사우스다코타, 위스콘신도 접속이 중단되거나 제한되었지만 모두 같은 사건인지는 불분명하다.",
-    "한 주 관계자는 AP통신에 공격이 금요일에 시작되었고 AI가 쓰였으며, 수급자의 이메일과 은행 정보가 비정상적으로 변경되었다고 전했다. 영국 DWP와 캐나다 등 다른 정부 서비스에서도 유사한 AI 기반 공격이 있었으므로, 실업급여 관련 계정 변경 알림을 강화하는 것이 중요하다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://huggingface.co/blog/qvac/transcribepsy2": {
-   "id": "https://huggingface.co/blog/qvac/transcribepsy2",
-   "title": "QVAC TranscribePsy2: 전화기부터 GPU까지 더 정확한 다국어 음성 인식",
-   "link": "https://huggingface.co/blog/qvac/transcribepsy2",
-   "published": "2026-12-10T18:18:08+09:00",
-   "summary": [
-    "이 글은 음성 인식(Automatic Speech Recognition) 모델 QVAC TranscribePsy2를 소개하는 허깅페이스 모델 페이지로, 제목에 따르면 다국어 음성 인식 정확도 향상과 전화기부터 GPU까지의 실행 범위를 강조한다.",
-    "페이지에 표시된 정보는 모델 규모 34B, 6일 전 업데이트, 다운로드 53.1k, 좋아요 1.03k가 전부다. 성능 수치와 지원 언어 목록은 본문에 없어 확인되지 않았다."
-   ],
-   "source": "HF",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://d2.naver.com/helloworld/7426315": {
-   "id": "https://d2.naver.com/helloworld/7426315",
-   "title": "Jetpack Compose 기반 커스텀 3D 캐러셀 개발기",
-   "link": "https://d2.naver.com/helloworld/7426315",
-   "published": "2026-12-10T17:26:57+09:00",
-   "summary": [
-    "드래그하는 동안 매 프레임 바뀌는 값을 '리컴포지션'(상태가 바뀌어 컴포저블 함수가 다시 실행되는 것) 없이 카드 여러 장에 전달하기",
-    "y축으로 기울인 카드를 눌렀더니 엉뚱한 카드가 열리는 '3D 터치 판정 버그'(Compose 1.7.0부터)"
-   ],
-   "source": "네이버D2",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://news.hada.io/topic?id=38734": {
    "id": "https://news.hada.io/topic?id=38734",
    "title": "Show GN: System Pattern Atlas - 시스템 패턴 사전",
@@ -356,19 +227,6 @@
    "score": 0,
    "sent": false
   },
-  "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/": {
-   "id": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/",
-   "title": "Apple tests locking iPhone apps over missed device payments",
-   "link": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/",
-   "published": "2026-12-10T19:00:28+09:00",
-   "summary": [
-    "Article URL: https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/ Comments URL: https://news.ycombinator.com/item?id=50835942 Points: 113 # Comments: 70"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://news.hada.io/topic?id=38749": {
    "id": "https://news.hada.io/topic?id=38749",
    "title": "Qwen-SVG - 시각, 언어, 오디오를 공통 코드 표현으로 생성",
@@ -482,34 +340,6 @@
     "네슬레는 영향을 받은 개인에게 직접 통지하겠다고 밝혔다. 아직 공격 주체, 영향받은 인원 수, 초기 침투 경로는 공개되지 않았으며, 이해관계자는 자격 증명이나 결제 정보를 요구하는 의심 연락에 주의해야 한다."
    ],
    "source": "Bleeping",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://flit.bike/stolen-ebike-recovery-the-flit-way/": {
-   "id": "https://flit.bike/stolen-ebike-recovery-the-flit-way/",
-   "title": "Stolen ebike recovery, the FLIT way",
-   "link": "https://flit.bike/stolen-ebike-recovery-the-flit-way/",
-   "published": "2026-12-10T18:37:38+09:00",
-   "summary": [
-    "Article URL: https://flit.bike/stolen-ebike-recovery-the-flit-way/ Comments URL: https://news.ycombinator.com/item?id=50835779 Points: 137 # Comments: 108"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/": {
-   "id": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
-   "title": "구글 WiFi 펙 6대 복구기, 7달러 케이블과 나사 조작으로 OpenWrt 설치",
-   "link": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
-   "published": "2026-12-10T17:34:00+09:00",
-   "summary": [
-    "단종된 Google WiFi 펙(모델 AC-1304, 코드명 Gale) 6대를 OpenWrt 메시 장비로 살리려는 시도였다. 첫 번째 장비는 kkestell 가이드대로 20분 만에 플래시됐지만, 나머지 5대는 부팅 후 보라색 LED 루프에 빠졌다.",
-    "포럼에서는 자동 업데이트된 펌웨어가 unsigned USB 부팅을 막는다며 CH341A SPI 프로그래머와 공개되지 않은 구형 coreboot 이미지가 필요하다고 봤다. 저자는 케이블을 구입해 시도했고, 실제 원인은 펌웨어에 flashrom이 없어 잠금 해제 플래그 설정 스크립트가 무동작으로 끝나는 문제였다.",
-    "해결책은 케이스를 열고 메인보드의 쓰기 방지 나사를 제거한 뒤, 디버그 UART로 chronos 셸에 접속해 enable_dev_usb_boot를 실행하는 것이다. 첫 장비는 반나절이 걸렸지만 이후에는 장비당 약 10분이면 충분했으며, 이 방법은 같은 문제를 겪는 중고 장비 사용자에게 실질적인 참고가 된다."
-   ],
-   "source": "HN",
    "cat": "security",
    "score": 3,
    "sent": true
@@ -1455,21 +1285,6 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 5,
-   "sent": true
-  },
-  "https://d2.naver.com/helloworld/3643442": {
-   "id": "https://d2.naver.com/helloworld/3643442",
-   "title": "에이전트, 개념부터 같이 정리해봐요 — 워크플로와 하네스, 도구",
-   "link": "https://d2.naver.com/helloworld/3643442",
-   "published": "2026-12-10T17:35:56+09:00",
-   "summary": [
-    "2025년부터 에이전트, 2026년부터 하네스라는 용어가 널리 쓰이지만 사람마다 개념이 달라 논의가 자주 어긋난다. 이 글은 워크플로와 에이전트를 구분하고, 하네스와 도구(MCP, A2A)를 공통 기준으로 정리하려는 목적을 밝힌다.",
-    "판단 기준은 다음 실행 순서를 누가 정하느냐다. 코드가 정하면 워크플로이고 모델이 관측에 따라 정하면 에이전트다. 워크플로는 결과가 일관되고 감사하기 쉽지만 잘못된 카테고리 선택을 스스로 바꾸지 못하고, 에이전트는 구매 내역 조회, 정책 검색, 되묻기 도구로 궤도를 수정하지만 비용과 디버깅을 미리 예측하기 어렵다.",
-    "에이전트의 실체는 종료 조건까지 도는 while 루프다. 모델이 도구 호출을 결정하면 하네스가 이를 실행해 결과를 컨텍스트에 추가하고, 도구 호출 없는 응답이 나오면 종료한다. 턴 상한과 오류 종료는 모델이 아닌 하네스가 정한 상한이며, 2022년 ReAct의 텍스트 규약은 현재 native tool calling으로 바뀌었다."
-   ],
-   "source": "네이버D2",
-   "cat": "ai",
-   "score": 4,
    "sent": true
   },
   "https://news.hada.io/topic?id=38786": {
@@ -3915,19 +3730,6 @@
    "score": 3,
    "sent": true
   },
-  "https://d2.naver.com/helloworld/0483461": {
-   "id": "https://d2.naver.com/helloworld/0483461",
-   "title": "Kubernetes에서 HBase WAL 저장소 고르기",
-   "link": "https://d2.naver.com/helloworld/0483461",
-   "published": "2026-12-10T17:23:50+09:00",
-   "summary": [
-    "이 글은 HBase를 Kubernetes에서 실행하기 위해 WAL(Write-Ahead Log) 저장소가 갖춰야 할 네 가지 조건을 정리하고, 이 조건으로 HDFS(Hadoop Distributed File System)와 JuiceFS를 비교해 WAL을 어디에 저장할지 정한 과정을 다룹니다. 결론은 HFile을 JuiceFS에, WAL을 WAL 전용 소규모 HDFS에 저장하는 구성입니다. AIDA(Advanced Interface for Data & AI)는 네이버의 사내 통합 데이터 플랫폼입니다. YARN(Yet Another Resource Negotiator)의 Docker 컨테이너 지원 기능으로 Hadoop 클러스터에서 HBase를 실행하는 방식으로, HBase 클러스터의 설치와 운영을 지원해 왔…"
-   ],
-   "source": "네이버D2",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://news.hada.io/topic?id=38849": {
    "id": "https://news.hada.io/topic?id=38849",
    "title": "Ask HN: AI를 배우기 위한 기술 서적으로 무엇이 좋을까요?",
@@ -5018,6 +4820,36 @@
     "C2도 같은 도메인을 사용하며, Roxwrapper는 APT41(Winnti) 산하 Earth Longzhi와 연관된 도구라 여러 중국계 운영자가 공유했을 가능성이 제기됐다. 공격자는 TAR.GZ 안에 ZIP을 넣어 Windows 탐색기 압축 해제 시 MoTW가 제거되고 SmartScreen 경고를 피하도록 한 것으로 의심된다."
    ],
    "source": "THN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38898": {
+   "id": "https://news.hada.io/topic?id=38898",
+   "title": "Seagate, 내년 HDD 생산분 전량 판매하고 추가 물량 가격 올려 수요 시험 중",
+   "link": "https://news.hada.io/topic?id=38898",
+   "published": "2026-12-13T16:32:37+09:00",
+   "summary": [
+    "Seagate는 내년에 생산할 수 있을 것으로 예상한 HDD 물량 전량 에 대해 고객과 공급량, 납품 일정, 가격을 확정함",
+    "분기 중 추가로 확보한 물량은 가격을 조금씩 올려 판매하고 있으나, 아직 고객이 받아들이는 가격 상한선 에 도달하지 않음"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210212": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210212",
+   "title": "[이슈 체크] 한ㆍ미 사이버안보 전략의 차이…美 이행 기한·제재 감면 명문화, 韓 세부 실행계획 과제",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210212",
+   "published": "2026-12-13T18:00:49+09:00",
+   "summary": [
+    "한국과 미국은 하루 간격으로 AI 시대 사이버 위협 대응을 위한 국가 사이버안보 정책을 발표했다. 한국 국가안보실은 12월 10일 '2026 국가 사이버안보 전략'을 공개했고, 미국 백악관은 12월 11일 국가안보 대통령 각서(NSPM-19) '초지능 시대의 미국 사이버보안 강화'를 발표했다. 양국 모두 AI 기반 사이버 방어 역량 강화와 국가주요기반시설 보호를 강조했지만, 구체적 이행 방식에서 차이를 보였다.",
+    "미국 NSPM-19는 연방 민간 행정기관에 각서 발표 후 30일 이내 인터넷에 노출된 IT·OT 자산을 식별해 지속 갱신되는 목록을 만들고, 가능하면 자동화 탐지 도구를 쓰도록 했다. 90일 이내 종합 위험평가와 인터넷 연결 불필요 항목 제거를 요구했고, 노후 시스템은 예산을 전제로 12개월 이내 제거 또는 교체하도록 했다. 국가주요기반시설 IT·OT 시스템은 90일 이내에 교체 또는 제로트러스트 적용 우선순위 계획을 마련해야 한다.",
+    "미국은 60일 이내 자발적 취약점·침해사고 신고 기업에 대해 선의의 신고에 따른 규제 불이익을 줄이고, 조건부 민사 제재 감면 정책을 마련하도록 했다. 다만 사기, 고의적 위법, 국가안보와 필수 서비스에 위협을 준 위반은 제외되며 법정 의무 신고 책임은 유지된다. 또한 연방 지원금을 최소 위험도 기반 보안 수칙 준수와 연계하도록 했다.",
+    "한국 전략은 전수조사, 공급망 보안 강화, AI 기반 위협 탐지 자동화, 국가 사이버보안 AI 모델 개발, 제로트러스트 확산을 담았지만 자산 식별 도구, 갱신 주기, 노후 교체 기한은 명시하지 않았다. 제재 감면이나 보안수준과 지원금의 직접 연계도 빠져 있어, 실무적으로는 후속 기본계획과 시행계획에서 이행 기한과 책임 체계가 구체화되는지가 관건이다."
+   ],
+   "source": "데일리시큐",
    "cat": "security",
    "score": 4,
    "sent": false
