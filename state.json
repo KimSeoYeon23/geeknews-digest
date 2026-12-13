@@ -1,183 +1,5 @@
 {
  "items": {
-  "https://www.dailysecu.com/news/articleView.html?idxno=210145": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210145",
-   "title": "AI스페라, 사이버 위협 인텔리전스 기술력으로 과기정통부 장관 표창 수상",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210145",
-   "published": "2026-12-10T14:52:53+09:00",
-   "summary": [
-    "AI스페라(대표 강병탁)가 지난 9일 서울 양재 엘타워에서 열린 ‘2026 정보보호산업인의 밤’에서 정보보호산업 발전 유공 단체 부문 과학기술정보통신부 장관 표창을 받았다.과학기술정보통신부와 한국정보보호산업협회(KISIA)가 주관한 이번 행사는 ‘정보보호산업이 만드는 모두가 안전한 AX 시대’를 주제로 열렸다. AI 시대 정보보호산업의 중요성을 알리고 산업계 종사자를 격려하기 위해 마련된 자리로, 산업 발전에 기여한 개인과 단체에 대한 시상이 진행됐다.AI스페라는 사이버 위협 인텔리전스 기반 독자 보안 기술 개발과 해외 시장 진출을"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 1,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210144": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210144",
-   "title": "SGA솔루션즈, 성평등가족부 ‘가족친화인증’ 획득",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210144",
-   "published": "2026-12-10T14:39:34+09:00",
-   "summary": [
-    "SGA솔루션즈(대표 최영철)가 성평등가족부가 주관하는 ‘2026년 가족친화인증’을 받았다고 10일 밝혔다. 인증 유효기간은 2029년 11월 30일까지 3년이다.가족친화인증은 자녀 출산과 양육 지원, 유연근무, 근로자 및 가족 지원 제도를 모범적으로 운영하는 기업과 공공기관에 성평등가족부가 심사를 거쳐 부여하는 제도다. 경영진의 리더십, 가족친화제도 실행 수준, 직장문화, 임직원 만족도 등을 종합적으로 평가한다.SGA솔루션즈가 가족친화경영에 주력하는 이유는 보안 원천기술 개발 기업이라는 사업 특성에 있다. 2002년 서버보안 기업"
-   ],
-   "source": "데일리시큐",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210143": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210143",
-   "title": "“공장 폐쇄망도 더 이상 안전지대 아니다”…국내 산업설비망서 랜섬웨어·이상 통신 발견",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210143",
-   "published": "2026-12-10T14:26:19+09:00",
-   "summary": [
-    "국내 제조기업과 산업시설의 운영기술(OT) 보안에 구조적 문제가 있다는 분석이 나왔다. 공장 설비망이 폐쇄망이라 안전하다고 여겨졌지만, 스마트팩토리, 산업용 IoT, 원격 유지보수로 외부 연결이 늘면서 공격 노출 가능성이 커졌다.",
-    "노조미 네트웍스가 국내 기업과 기관을 대상으로 한 기술검증(PoC)에서 설비 보안 관리 취약점과 비인가 통신 시도가 공통으로 발견됐다. 일부 설비망에서는 랜섬웨어를 포함한 악성코드도 확인됐다. 회사는 국내 OT 보안 수준이 글로벌 선도 기업보다 3년 이상 뒤처졌다고 자체 평가했다.",
-    "공통 취약점은 설비 자산 가시성 부족, 취약한 비밀번호 관리, 설비 간 비인가 및 이상 통신 세 가지다. 또 트리디움 나이아가라 프레임워크의 취약점 CVE-2025-3945를 노린 공격 시도도 실제 탐지됐다.",
-    "실무적으로는 정기적인 설비 보안 진단으로 PLC, HMI, SCADA 등 자산과 펌웨어 버전을 파악하고, 네트워크 분리와 협력사 접속 통제를 해야 한다. IT와 OT를 아우르는 위험 식별, 평가, 완화, 모니터링 체계 구축도 필요하다고 권고했다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210142": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210142",
-   "title": "안랩블록체인컴퍼니, 디지털자산 보호 위한 양자내성암호(PQC) 특허 2건 출원",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210142",
-   "published": "2026-12-10T14:20:31+09:00",
-   "summary": [
-    "안랩블록체인컴퍼니(ABC)가 디지털자산 커스터디와 지갑 서비스 보안을 강화하는 양자내성암호(PQC) 기술 특허 2건을 출원했다고 10일 밝혔다.주요국 정부와 글로벌 기업이 양자내성암호 전환을 서두르는 가운데, ABC는 양자컴퓨팅과 AI 기반 암호 분석 기술 발전에 따른 디지털자산 보안 위협에 대응하고자 이번 특허를 추진했다. 기존 전자서명 체계의 안전성이 흔들릴 상황에 대비해 양자내성암호를 실제 커스터디·지갑 서비스에 적용하고 기존 체계에서 유연하게 전환하는 기술을 개발했다.출원한 특허는 ‘양자내성 해시기반 분산 임계 디지털 서명"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 2,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210141": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210141",
-   "title": "싸이터, 선박 사이버보안 기술 ‘싸이터-TM’으로 과기정통부 장관상 수상",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210141",
-   "published": "2026-12-10T14:08:46+09:00",
-   "summary": [
-    "싸이터(CYTUR, 대표 조용현)가 지난 9일 서울 양재동 엘타워에서 열린 ‘2026 정보보호산업인의 밤’에서 선박 사이버위협 모델링 솔루션 ‘싸이터-TM’으로 우수 정보보호기술 분야 부총리 겸 과학기술정보통신부 장관상을 받았다고 10일 밝혔다.싸이터-TM은 선박을 건조하기 전 설계 단계에서 해킹 위험을 사전에 분석하는 솔루션이다. 선박 설계 데이터를 입력하면 항해·추진·화물 등 선내 시스템 간 연결 구조를 시각화하고, 공격자의 침투 지점과 내부 설비로의 이동 경로를 자동으로 도출한다. 선박을 구역별로 나누어 위험도를 점수로 산출하"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 1,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210140": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210140",
-   "title": "넥스원소프트, KB국민카드 금융서비스에 통합인증 ‘넥스비싸인’ 적용",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210140",
-   "published": "2026-12-10T13:51:30+09:00",
-   "summary": [
-    "넥스원소프트(대표 최덕훈)가 KB국민카드에 통합인증 서비스 넥스비싸인을 공급했다고 10일 밝혔다.넥스비싸인은 간편인증, 전자서명, 본인확인, 재외국민 본인확인 등을 지원하는 통합인증 플랫폼이다. 금융거래와 2차 인증, 회원가입 등 본인인증이 필요한 온라인 환경에 여러 인증서를 하나로 묶어 제공해 인증서 관리와 정산 업무를 단순화한다. 인증기관 확대로 금융결제원의 금융인증서는 물론 네이버, 카카오, 토스, 신한은행 등 주요 민간인증서를 한곳에서 지원한다.KB국민카드는 넥스비싸인을 도입해 카드발급, 전자동의, 신용정보조회, 맞춤 카드서"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 1,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210139": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210139",
-   "title": "중기부, AI 공급기업 선정 시 정보보안 평가 15% 반영 추진…NHN클라우드 이용 산하기관 4곳 점검",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210139",
-   "published": "2026-12-10T13:48:56+09:00",
-   "summary": [
-    "중소벤처기업부가 정부 지원사업에 참여하는 인공지능(AI) 솔루션 공급기업에 대한 정보보안 평가를 강화한다. AI 기술과 사업 수행 능력뿐 아니라 공급기업의 보안 역량을 선정 단계부터 평가해 해킹과 개인정보 유출 위험을 줄이겠다는 취지다.중기부는 10일 AI 공급기업에 대한 정보보안 강화 지침을 마련해 내년 1월부터 적용할 계획이라고 밝혔다.현재 검토 중인 주요 방안은 ▲AI 공급기업 선정 평가 시 정보보안 배점 15% 반영 ▲평가위원회 보안 전문가 참여 의무화 ▲정보보안 사전점검 체크리스트 마련 ▲AI 공급기업과 사업 수행기관 간"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 2,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210137": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210137",
-   "title": "아카마이, \"2027년 AI 비용 부담과 신종 위협이 아태지역 기업 인프라·보안 전략 바꾼다\"",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210137",
-   "published": "2026-12-10T13:42:43+09:00",
-   "summary": [
-    "아카마이 테크놀로지스(아카마이코리아 대표 이경준)가 아시아태평양(APAC) 지역 대상 ‘2027년 클라우드 및 보안 전망’을 발표하고, 기업의 AI 운영과 클라우드 투자, 비즈니스 보호 방식을 좌우할 일곱 가지 변화를 제시했다.고객 응대용 AI 애플리케이션과 내부 업무용 자율 에이전트 도입이 늘면서, 기업 경영진은 워크로드 배치 위치와 운영 비용 통제, 에이전트 권한 범위를 결정해야 하는 과제를 안게 됐다.클라우드 부문에서는 AI 경제성이 인프라 투자의 핵심 기준으로 자리 잡는다. AI 에이전트가 단일 작업을 수행할 때도 모델 호출"
-   ],
-   "source": "데일리시큐",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210138": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210138",
-   "title": "정부, 사이버보안 특화 AI에 1,200억원 규모 투자 추진…AI 보안 서비스 보급에 500억원",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210138",
-   "published": "2026-12-10T13:38:01+09:00",
-   "summary": [
-    "정부가 AI를 악용한 사이버 공격에 대응하고 국내 보안산업 경쟁력을 높이기 위해 2027년 총 1,200억원 규모의 사이버보안 특화 AI 모델 연계 사업을 추진한다. 학습데이터 확보, 모델 성능 검증, 현장 실증, AI 기반 보안 서비스 보급을 지원하는 것이 핵심이다.",
-    "예산은 AI 기반 서비스형 보안(AI-SECaaS) 보급 500억원, 사이버보안 데이터 확보·공급 450억원, AI 모델 고도화 및 실증 200억원, AI 모델 평가체계 구축 50억원으로 나뉜다. 데이터 사업은 주관기관과 참여기관을 포함해 10개사 이상 컨소시엄으로 신청해야 한다.",
-    "데이터 사업 신청 마감은 내년 1월 4일 오후 2시이며, 사업기간은 협약 체결일부터 내년 12월 31일까지다. 과기정통부와 KISA는 15일 서울 한국프레스센터에서 사업설명회를 열고 산학연 의견을 수렴한다.",
-    "개인정보와 기업 기밀 보호, 위협 탐지 정확도와 오탐률 검증 체계가 함께 마련돼야 한다는 지적도 있다. 국내 보안기업에는 신규 서비스 개발과 고객 확보 기회가 되며, 사업 성과는 데이터와 모델의 활용 범위에 달려 있다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210136": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210136",
-   "title": "국가안보실, AI 해킹 대응 국가 전략 공개…독자적 사이버보안 AI 모델 개발",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210136",
-   "published": "2026-12-10T13:30:37+09:00",
-   "summary": [
-    "정부가 AI를 악용한 해킹과 랜섬웨어, 가상자산 탈취 등 사이버 위협이 국가 경제와 안보를 위협하는 수준에 이르렀다고 보고, 10일 2026 국가 사이버안보 전략을 공개했다. 비전은 「국민 안심 사이버안보 기본사회 구현」이며 4대 목표와 12개 세부 과제를 담았다.",
-    "핵심은 글로벌 수준의 취약점 발굴과 방어 능력을 갖춘 국가 차원의 사이버보안 AI 모델 개발이다. AI 기반 위협 탐지와 대응 자동화로 공공 보안 운영을 혁신하고, AI 시스템의 전 수명주기 보안과 검증 인증제도 개선도 추진한다.",
-    "에너지, 통신, 금융, 교통, 보건, 데이터센터 등 핵심 기반시설의 디지털 자산을 전수조사하고, IT와 OT 전반의 공급망 보안을 강화한다. 공공기관의 보안규정 위반에 대한 징계를 강화하고 제로트러스트와 양자내성암호 적용도 확대한다.",
-    "다만 AI 모델 개발을 누가 주도할지, 예산 규모와 민간 참여 방식은 명시되지 않았다. 국가안보실은 후속으로 기본계획과 시행계획을 세우고 부처별 이행을 점검할 계획이라, 책임기관과 예산, 성과 기준이 구체화되는지가 관건이다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210135": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210135",
-   "title": "엔피코어, 인도네시아 마케팅 포럼 AMS서 AI 사칭 공격·계정 탈취 대응책 발표",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210135",
-   "published": "2026-12-10T13:07:13+09:00",
-   "summary": [
-    "엔피코어(대표 한승철)가 지난 9일 인도네시아 자카르타 시청 발라이 아궁에서 열린 제12회 아세안 마케팅 서밋(AMS)에 참가해 ‘사이버보안 최전선’을 주제로 강연했다.개막식에는 데프트리아노브 자카르타 주정부 지역개발계획청장 직무대행이 환영사를 했고, 젤다 울란 카르티카 인도네시아 외교장관 경제외교 담당 수석고문이 기조연설을 맡았다. 마케팅 학자 필립 코틀러와 공동 집필한 의 저자 크리스천 사카르도 연사로 나섰다.주최 측이 2022년부터 5년 연속 엔피코어를 초청한 배경에는"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 2,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210134": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210134",
-   "title": "[박나룡 보안칼럼] 지금의 한계, 정보보호의 새로운 전환점 필요",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210134",
-   "published": "2026-12-10T13:06:26+09:00",
-   "summary": [
-    "그야말로 다사다난했던 ‘26년을 뒤돌아보면 정보보호의 역할은 실패했다고 해도 과언이 아닌 상황이다. 수많은 사건 사고에서 드러나는 문제는 아직도 기본이 제대로 수립되지 않은 정보보호 현실에서 비롯되고 있기 때문이다. 접근통제, 인증, 모니터링 등 기본적인 부분들이 기존의 상황이나 인식 속에서 제대로 작동하지 않았던 경우가 많았다.딱 1년 전인 ’25년 12월 8일에 쓴 [공격과 보호의 격차가 커지고 있다]에서 해킹 사고의 빈도와 규모가 국내외를 막론하고 지속적으로 확대되고 있다고 진단했다. 단일 기업의 부주의로 보기에는 반복되는 양"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 2,
-   "sent": true
-  },
-  "https://toss.tech/article/challenge2026": {
-   "id": "https://toss.tech/article/challenge2026",
-   "title": "AI 시대, 디자이너의 역량을 평가하는 과제 만들기",
-   "link": "https://toss.tech/article/challenge2026",
-   "published": "2026-12-10T13:53:00+09:00",
-   "summary": [
-    "2026년 여름, 토스 디자인 챕터는 Product Designer Challenge 2026 을 열었어요. 경력이나 포트폴리오를 보지 않고 과제 하나로만 디자이너를 뽑는 채용 챌린지였어요. 과제는 '여러 사람의 일정을 조율하는 캘린더'를 만들어 실제로 써볼 수 있는 형태로 제출하는 거였죠. 600개의 서로 다른 캘린더가 모였고, 하나하나 직접 써보며 평가했어요. AI로 누구나 화면을 만들 수 있는 지금, 디자이너의 역량을 측정할 수 있는 과제는 어떤 모습이어야 할까요? 과제의 조건 하나하나에 저희가 지원자에게서 보고 싶었던 것을 담으려고 노력했어요. 이 글에서는 과제의 기획 과정에 대해 이야기해 보려고 해요. 과제 전형을 열었던 이유 토스 디자인 챕터는 역량 있는 디자이너를 어떻게 발굴할 수 있을지 늘 …"
-   ],
-   "source": "토스",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://news.hada.io/topic?id=38721": {
    "id": "https://news.hada.io/topic?id=38721",
    "title": ".NET Framework 취약점으로 인증되지 않은 공격자의 코드 실행 가능",
@@ -217,32 +39,6 @@
    "source": "THN",
    "cat": "security",
    "score": 5,
-   "sent": true
-  },
-  "https://github.com/tiann/iDroid": {
-   "id": "https://github.com/tiann/iDroid",
-   "title": "Run iOS 27 as an App on Android",
-   "link": "https://github.com/tiann/iDroid",
-   "published": "2026-12-10T13:39:10+09:00",
-   "summary": [
-    "Article URL: https://github.com/tiann/iDroid Comments URL: https://news.ycombinator.com/item?id=50833569 Points: 127 # Comments: 34"
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
-  "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf": {
-   "id": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-   "title": "US draft law that could restrict publication of open weights AI models [pdf]",
-   "link": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-   "published": "2026-12-10T13:24:35+09:00",
-   "summary": [
-    "Article URL: https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf Comments URL: https://news.ycombinator.com/item?id=50833479 Points: 230 # Comments: 143"
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 3,
    "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210156": {
@@ -5466,6 +5262,73 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38893": {
+   "id": "https://news.hada.io/topic?id=38893",
+   "title": "Show GN: a'log(에이로그) - 정리되지 않은 글을 AI가 다듬어주는 텍스트 기반 블로그 서비스",
+   "link": "https://news.hada.io/topic?id=38893",
+   "published": "2026-12-13T13:55:17+09:00",
+   "summary": [
+    "정리되지 않은 글을 AI가 다듬어주는 텍스트 기반 블로그를 만들었습니다. 평소 내 생각을 글로 남기고 싶은 욕구는 있지만, 정제된 글로 정리하는 것에 피로를 느껴 글 쓰기를 미루게 되는 점, 사람들의 이야기를 보고 싶지만 인스타나 유튜브 같은 플랫폼에 피로를 느꼈던 점에서 이 서비스를 만들게 되었습니다. 사람들이 생각을 공유할 때 부가적으로 생기는 비효율적인 요소가 최소화되기를 바라며 만들었습니다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38891": {
+   "id": "https://news.hada.io/topic?id=38891",
+   "title": "고양이 쓰다듬기 시뮬레이터",
+   "link": "https://news.hada.io/topic?id=38891",
+   "published": "2026-12-13T13:31:08+09:00",
+   "summary": [
+    "고양이의 머리나 등 을 따라 쓸면 해당 부위를 쓰다듬을 수 있음",
+    "꼬리에서 바깥쪽으로 쓸면 꼬리가 늘어남"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38890": {
+   "id": "https://news.hada.io/topic?id=38890",
+   "title": "QEMU가 당신의 시간을 낭비하고 있다",
+   "link": "https://news.hada.io/topic?id=38890",
+   "published": "2026-12-13T12:32:26+09:00",
+   "summary": [
+    "결정론적 가상 머신 Rewind 는 NixOS 테스트에서 게스트가 유휴 상태에 들어가면 가상 시계를 다음 타이머 시점으로 앞당겨 실행 시간을 단축함",
+    "NixOS 테스트 디렉터리의 파일 1,662개 중 1,424개 에 대기 작업이 있으며, 기존 QEMU 환경에서는 지정한 시간만큼 실제로 기다려야 함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage": {
+   "id": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
+   "title": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
+   "link": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
+   "published": "2026-12-13T10:05:38+09:00",
+   "summary": [
+    "Article URL: https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage Comments URL: https://news.ycombinator.com/item?id=50871734 Points: 131 # Comments: 90"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/": {
+   "id": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
+   "title": "Installing PWA just became way easier",
+   "link": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
+   "published": "2026-12-13T09:21:40+09:00",
+   "summary": [
+    "Article URL: https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/ Comments URL: https://news.ycombinator.com/item?id=50871407 Points: 124 # Comments: 39"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
    "sent": false
   }
  },
