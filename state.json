@@ -1,89 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=38734": {
-   "id": "https://news.hada.io/topic?id=38734",
-   "title": "Show GN: System Pattern Atlas - 시스템 패턴 사전",
-   "link": "https://news.hada.io/topic?id=38734",
-   "published": "2026-12-10T19:50:18+09:00",
-   "summary": [
-    "https://news.hada.io/topic?id=38052 ydj515님이 올리신 UI 패턴 사전을 보고, \"시스템 설계쪽에도 비슷한게 있으면 어떨까?\" 하는 생각이 들어서 작업해보았습니다. 엔지니어링 배경이 많지 않으신 분들이 AI를 활용해 작업을 할 때 만나는 다양한 기술적 어려움들을 해결하는데 도움이 되지 않을까 해요. 시스템 설계쪽의 다양한 요소들을 시각적으로 이해하고 싶으신 분들에게도 좋을 것 같습니다. 각 항목별로 간단한 애니메이션과 미리보기를 넣었고.. 문제 상황 -> 해결책 -> 한계 -> 다시 해결책 -> ... 과 같은 식으로, 어떤 …"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38733": {
-   "id": "https://news.hada.io/topic?id=38733",
-   "title": "Show GN: 컷레이어 - 스티커 칼선을 만들고 .ai로 저장하는 웹 편집기",
-   "link": "https://news.hada.io/topic?id=38733",
-   "published": "2026-12-10T19:27:51+09:00",
-   "summary": [
-    "동생이 스티커 도안의 재단선을 손으로 그리는 데 두 시간씩 걸리는 걸 보고 만들었습니다. PNG나 PDF를 열면 그림 둘레에 칼선이 생깁니다. 선과 그림 사이의 간격을 mm 단위로 조절하고, 점을 끌어서 선을 다듬을 수 있습니다. 투명 스티커에서 색 잉크 아래에 깔 흰색 인쇄 영역도 따로 만들 수 있습니다. 결과는 칼선·이미지·화이트·절단선을 레이어로 나눈 .ai 파일로 저장합니다. 처음에는 PNG를 .ai로 바꾸는 파이썬 스크립트였습니다. 지금은 Pyodide로 브라우저 안에서 같은 코드를 실행합니다. 그림은 서버로 전송하지 않습니다. PDF는 현재 첫 페이지만 읽습니다. …"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html": {
-   "id": "https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html",
-   "title": "The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It",
-   "link": "https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html",
-   "published": "2026-12-10T20:19:29+09:00",
-   "summary": [
-    "Your security team sees PowerShell running on an endpoint. It's a legitimate Windows utility, used every day by IT administrators. But this time, it could be an attacker. How would your team tell the difference? In Bitdefender's 2025 analysis of 700,000 incidents, living-off-the-land (LOTL) binaries appeared in 84% of attacks. Yet malicious activity represents only a tiny fraction of everyday"
-   ],
-   "source": "THN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html": {
-   "id": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
-   "title": "해커들이 가짜 CAPTCHA로 OpenCode AI 코딩 에이전트를 공격 도구로 바꿔",
-   "link": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
-   "published": "2026-12-10T19:45:54+09:00",
-   "summary": [
-    "마이크로소프트가 암호화폐 사용자를 노린 ClickFix 캠페인의 세부 내용을 공개했습니다. 가짜 reCAPTCHA 페이지(wln[.]ink)가 PowerShell 명령을 Windows 실행 창에 붙여넣도록 유도하며, 이 활동은 특정 위협 행위자에게 귀속되지 않았고 캠페인 시작 시점과 실제 침해 여부도 확인되지 않았습니다.",
-    "PowerShell 설치 스크립트(i.ps1)는 'PDF Viewer'로 위장한 Chromium 계열 브라우저 확장(ID kklpcoclpjjfiboodbmcpogicnanoopp)을 설치합니다. 이 확장은 쿠키, 최대 5,000건의 방문 기록, 스크린샷, 폼 데이터를 수집하고, 원격 JavaScript를 페이지에 삽입하며, WebSocket으로 명령을 받습니다. 또한 OpenCode 에이전트를 내려받아 run-ai.ps1로 공격자 프롬프트를 실행합니다.",
-    "서버 연결이 실패하면 저장소에 있는 prompt-default.json이 실행되어 시스템 정보와 Chrome·Edge 쿠키 데이터베이스를 ZIP으로 묶어 업로드하도록 설계되어 있습니다. 예약 작업이 설치 프로그램을 매시간 다시 실행해 지속성을 확보합니다.",
-    "실무적으로는 확장 프로그램만 삭제해서는 악성코드 지속성을 제거할 수 없습니다. 확장, AI 작업 실행기, 예약 작업을 모두 삭제한 뒤 브라우저 쿠키와 자격 증명 노출 여부를 점검해야 하며, 주 도메인은 2026년 9월 22일에 등록된 것으로 확인됩니다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/": {
-   "id": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/",
-   "title": "Microsoft fixes printing issues triggered by security updates",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/",
-   "published": "2026-12-10T19:52:26+09:00",
-   "summary": [
-    "Microsoft has fixed a known issue that breaks printing for documents with complex formatting after installing the November 2026 Windows security updates. [...]"
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 2,
-   "sent": true
-  },
-  "https://blog.cloudflare.com/1111-withdrawal-from-belgium/": {
-   "id": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
-   "title": "클라우드플레어, 벨기에에서 1.1.1.1 DNS 리졸버 강제 철수 결정",
-   "link": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
-   "published": "2026-12-10T19:10:33+09:00",
-   "summary": [
-    "벨기에 브뤼셀 상사법원이 DAZN과 The 12th Player의 요청으로 Cloudflare, Google, Cisco에 공용 DNS 리졸버를 통한 불법 사이트 차단을 명령했습니다. 불이행 시 하루 10만 유로의 벌금이 부과되며, 이 명령은 DNS 기반 차단 시도가 유럽 여러 나라에서 이어지는 흐름의 일부입니다.",
-    "Cloudflare는 2027년 1월 2일부터 벨기에에 지리적으로 위치한 IP 클라이언트에 대해 1.1.1.1 응답을 중단한다고 밝혔습니다. 차단을 적용하려면 서비스의 근본적인 변경이 필요하고 사실상 감당할 수 없다고 설명했으며, 항소를 진행하지만 소송 기간 동안 임시 철수는 불가피하다고 했습니다.",
-    "회사는 사용자가 DNS 설정을 미리 바꿀 수 있도록 사전에 고지했습니다. 이 조치는 벨기에 인터넷 이용자에게 접속 장애를 일으킬 수 있으며, 공용 DNS 차단은 해적 행위 억제 효과가 미미하면서도 안정적이고 프라이버시를 보호하는 리졸버를 시장에서 몰아낸다는 점에서 비판받고 있습니다.",
-    "Quad9도 최근 프랑스에서 같은 이유로 철수한 전례가 있어, 공용 리졸버 차단 명령이 확산될 경우 DNS 서비스 제공자의 선택지가 줄어들 수 있습니다. 실무 관점에서는 벨기에 기업과 개인이 대체 DNS 리졸버를 미리 준비해야 접속 중단을 피할 수 있습니다."
-   ],
-   "source": "HN",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
   "https://yozm.wishket.com/magazine/detail/4086": {
    "id": "https://yozm.wishket.com/magazine/detail/4086",
    "title": "코딩은 AI가, 그럼 개발자의 일은? 올리브영 CTO의 답",
@@ -128,47 +44,6 @@
    "score": 0,
    "sent": false
   },
-  "https://news.hada.io/topic?id=38737": {
-   "id": "https://news.hada.io/topic?id=38737",
-   "title": "Cloudflare, 벨기에에서 1.1.1.1 서비스 강제 철수",
-   "link": "https://news.hada.io/topic?id=38737",
-   "published": "2026-12-10T20:33:37+09:00",
-   "summary": [
-    "Cloudflare가 온라인 저작권 침해 차단을 요구한 법원 명령 에 따라 2027년 1월 2일부터 벨기에로 위치가 판정된 IP 주소에 1.1.1.1 DNS 서비스 를 중단함",
-    "법원은 공용 DNS 리졸버로 침해 의심 사이트를 차단하도록 명령하고, 불이행 시 하루 10만 유로 의 제재금을 부과함"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38736": {
-   "id": "https://news.hada.io/topic?id=38736",
-   "title": "Show GN: Is Anyone There? | 말없이 함께 앉아 있는 온라인 방",
-   "link": "https://news.hada.io/topic?id=38736",
-   "published": "2026-12-10T20:19:07+09:00",
-   "summary": [
-    "가끔은 대화하고 싶진 않은데 누군가 곁에 있으면 좋겠다는 생각이 들어서, 작은 온라인 방을 만들었습니다. 회원가입도 채팅도 없어요. 의자 하나를 골라 앉으면, 같은 시간에 들어온 사람들과 말없이 시간을 보낼 수 있습니다. 창밖 날씨가 바뀌고, 고양이 모모가 방을 돌아다녀요. 모모가 앉아 있거나 잠들어 있을 때는 쓰다듬을 수도 있어요. 잠깐 쉬고 싶을 때 들러서 앉아 보세요. 써 보신 소감도 편하게 남겨 주세요. https://isanyonethere.life"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38735": {
-   "id": "https://news.hada.io/topic?id=38735",
-   "title": "AI 코딩 에이전트를 위한 샌드박스와 권한 정책",
-   "link": "https://news.hada.io/topic?id=38735",
-   "published": "2026-12-10T20:13:54+09:00",
-   "summary": [
-    "승인 창은 피로 때문에 무너짐 에이전트는 2분에 도구 호출을 30번 할 수 있는데, 명령 하나를 제대로 검토하려면 15~20초가 걸림. 결국 읽지 않고 Enter를 누르게 됨",
-    "npm test 처럼 짧은 명령도 package.json 스크립트, 테스트 헬퍼, node_modules의 postinstall, 셸 환경 변수까지 함께 실행하므로 명령 문자열만 봐서는 판단할 수 없음"
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
   "https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/": {
    "id": "https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/",
    "title": "ChatGPT 웹과 Codex 장애 발생, OpenAI 수정 배포 중",
@@ -208,19 +83,6 @@
    "published": "2026-12-10T21:11:35+09:00",
    "summary": [
     "Article URL: https://hyperknot.com/blog/github-sponsors-fee-bug/ Comments URL: https://news.ycombinator.com/item?id=50837118 Points: 812 # Comments: 125"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://maccus.fr/en/theta-danish-social-network/": {
-   "id": "https://maccus.fr/en/theta-danish-social-network/",
-   "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
-   "link": "https://maccus.fr/en/theta-danish-social-network/",
-   "published": "2026-12-10T20:14:54+09:00",
-   "summary": [
-    "Article URL: https://maccus.fr/en/theta-danish-social-network/ Comments URL: https://news.ycombinator.com/item?id=50836606 Points: 326 # Comments: 156"
    ],
    "source": "HN",
    "cat": null,
@@ -2621,20 +2483,6 @@
    "score": 3,
    "sent": true
   },
-  "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/": {
-   "id": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
-   "title": "DeepSeek, 2,500억 달러 규모 IPO 검토… 2월 초 상장 신청 추진",
-   "link": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
-   "published": "2026-12-10T20:40:19+09:00",
-   "summary": [
-    "Reuters 보도에 따르면 DeepSeek은 약 2,500억 달러 기업가치를 목표로 IPO를 검토하고 있으며, 관계자들을 인용해 2027년 2월 초까지 상장 서류를 제출하는 방안을 추진 중이라고 전했다.",
-    "본문은 기사 링크와 HN 게시 지표만 포함하고 있어 세부 수치나 심사 일정은 확인되지 않는다. 다만 HN에서 301포인트, 댓글 373개를 기록해 관심도가 높았다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=38818": {
    "id": "https://news.hada.io/topic?id=38818",
    "title": "AI로 진짜 픽셀 아트 게임을 만드는 방법",
@@ -4852,6 +4700,107 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38903": {
+   "id": "https://news.hada.io/topic?id=38903",
+   "title": "네이버의 물류 투자는 주주 입장에서도 일자리 측면에서도 좋지 않습니다",
+   "link": "https://news.hada.io/topic?id=38903",
+   "published": "2026-12-13T19:17:42+09:00",
+   "summary": [
+    "네이버가 물류에 결국 손을 대는 듯 하더니 결국은 물류 자회사를 세웠음. 문제는 이게 주주 입장에서도 일자리 측면에서도 좋지 않다는 것입니다. 일단 주주 입장에서 보자면, 기업의 주가가 오르려면 아래의 조건 중 하나를 만족한다는 것을 시장에 보여야 합니다. 1 .사업해서 최대한 돈을 남기고, 남긴 돈으로 배당하거나, 혹은 자사주 매입 후 자사주 소각해서 주주 환원이 되고 그 액수도 꾸준히 늘 것이다. 2. 당장 1은 안되지만 회사의 성장성이 커서 언젠가는 1이 될 것이다. 쿠팡과 달리 내제화 수준이 느슨하지만, 어찌됬건 …"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38902": {
+   "id": "https://news.hada.io/topic?id=38902",
+   "title": "OpenAI, 매출 성장세가 크게 둔화한 것으로 알려져",
+   "link": "https://news.hada.io/topic?id=38902",
+   "published": "2026-12-13T18:32:53+09:00",
+   "summary": [
+    "OpenAI는 11월 기준 소비자 구독부터 기업 대상 판매까지 거의 모든 사업 부문에서 4분기 매출 목표를 밑돌았다. 공격적인 성장 계획을 세운 회사에게 매출 둔화는 중요한 신호다.",
+    "최근 출시한 GPT-6.2 Astra에 대한 반응이 저조했고, 비즈니스용 제품 매출은 내부 4분기 목표보다 42% 낮았다. 신규 모델이 기대만큼 수요를 끌어내지 못한 것으로 보인다.",
+    "GitHub, Jane Street, OpenRouter 등 주요 고객사가 OpenAI 기술에 대한 지출을 대폭 줄인 것으로 확인됐다. 기업 고객 이탈은 매출 기반 자체를 흔드는 요인이다.",
+    "연초 단행한 가격 인하도 매출 성장세를 둔화시킨 원인으로 지목됐다. 기업 도입 확대를 노리는 AI 업체라면 가격 정책과 모델 경쟁력을 함께 점검할 필요가 있음을 보여준다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38900": {
+   "id": "https://news.hada.io/topic?id=38900",
+   "title": "Chrome과 Edge, HTML `<install>` 태그로 PWA 설치 지원",
+   "link": "https://news.hada.io/topic?id=38900",
+   "published": "2026-12-13T17:33:38+09:00",
+   "summary": [
+    "Chrome과 Edge 158부터 Web Install API 를 기본 지원해 웹사이트에 PWA 설치 버튼을 손쉽게 추가할 수 있음",
+    "HTML에 <install></install> 한 줄 만 추가하면 브라우저가 제공하는 설치 버튼이 표시되며, navigator.install() 으로 직접 UI를 구현하는 것도 가능"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://safe-c-project.github.io/": {
+   "id": "https://safe-c-project.github.io/",
+   "title": "컴파일 타임에 검증되는 메모리 안전 C 및 C++",
+   "link": "https://safe-c-project.github.io/",
+   "published": "2026-12-13T14:21:47+09:00",
+   "summary": [
+    "C와 C++은 메모리 버그가 끊이지 않는 언어로, 기존에는 코드 리뷰와 개발자의 주의에 의존해 왔다. Safe C++는 컴파일러가 증명할 수 있는 C++ 부분집합만 허용하는 접근법이다.",
+    "raw new와 delete, 포인터 연산, 검증되지 않은 캐스트, 수명이 끝난 참조 사용 등을 제거하고, RAII, std::span 사용, 이동 후 사용 금지 같은 규칙을 컴파일러가 강제한다. 증명할 수 없는 코드는 오류로 처리되며 각 오류마다 수정 제안이 함께 제공된다.",
+    "규칙은 Lean으로 증명했으며 46개 규칙 전부 증명되었다고 밝혔다. 퍼징, NIST Juliet 테스트 스위트(8,330개 케이스 누락 없음), 실제 CVE 21건 차단 결과와 23개 라이브러리 포팅 사례를 근거로 제시한다.",
+    "CI에서 정적 검사로 실행하면 빌드나 컴파일러를 바꾸지 않고 오류 목록만 점진적으로 처리할 수 있다. C용 safecc도 _Owned, __counted_by 같은 소유권 주석을 매크로로 제공해 어떤 C 컴파일러에서도 빌드된다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md": {
+   "id": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
+   "title": "전자기 결함 주입으로 스마트홈 기기 펌웨어 추출하기",
+   "link": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
+   "published": "2026-12-13T13:34:55+09:00",
+   "summary": [
+    "Bosch Smart Home 기기의 EFM32 마이크로컨트롤러는 플래시 잠금 비트로 디버그 인터페이스가 잠겨 있으며, 잠금 해제 시 플래시와 SRAM 내용이 지워져 펌웨어 추출이 어렵다.",
+    "글쓴이는 2021년 LimitedResults가 공개한 방식을 따라 전자기 결함 주입(EM-FI)으로 보안 상태를 벗어나게 해 디버그 인터페이스를 다시 여는 공격을 재현하려 했다. 대상은 EFM32G210F128이며 SWD로 연결했다.",
+    "EM-FI는 타이밍, 프로브 위치, 펄스 진폭과 극성 등 파라미터 공간이 넓어 적절한 조건을 찾기 어렵다. 글은 고전압 EFT 펄스 발생기와 Langer BS 06DB-s를 활용하고 외부 트리거를 붙이는 방법을 설명한다.",
+    "본문이 일부만 확인되어 최종 추출 결과는 명확하지 않다. 다만 기존 EMC 장비를 개조해도 물리적 결함 주입이 현실적 위협이 될 수 있음을 보여, 임베디드 기기의 디버그 보호 설계를 재검토할 필요가 있다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.ycombinator.com/item?id=50872798": {
+   "id": "https://news.ycombinator.com/item?id=50872798",
+   "title": "Ask HN: What are you optimistic about?",
+   "link": "https://news.ycombinator.com/item?id=50872798",
+   "published": "2026-12-13T13:16:47+09:00",
+   "summary": [
+    "I’m trying to do a Brockman/edge.org (https://www.edge.org/annual-questions) style annual question series on HN. Link to the question on edge.org (https://www.edge.org/annual-question/what-are-you-optimistic-about) Comments URL: https://news.ycombinator.com/item?id=50872798 Points: 186 # Comments: 355"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://github.com/Pauli1Go/a12z-linux": {
+   "id": "https://github.com/Pauli1Go/a12z-linux",
+   "title": "Debian Linux on 2020 iPad Pro with A12Z SoC",
+   "link": "https://github.com/Pauli1Go/a12z-linux",
+   "published": "2026-12-13T05:33:39+09:00",
+   "summary": [
+    "Article URL: https://github.com/Pauli1Go/a12z-linux Comments URL: https://news.ycombinator.com/item?id=50869295 Points: 120 # Comments: 18"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
    "sent": false
   }
  },
