@@ -1,122 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=38814": {
-   "id": "https://news.hada.io/topic?id=38814",
-   "title": "Show GN: [Exit: 개발자 키우기] 일하면서 플레이 하는 방치형 웹 게임 v2",
-   "link": "https://news.hada.io/topic?id=38814",
-   "published": "2026-12-11T23:51:05+09:00",
-   "summary": [
-    "🐙 git push 하면 게임 보너스: 실제 GitHub에 푸시한 만큼 개발자 키우기 내에서 코드를 받습니다!",
-    "🧑‍💻 내 캐릭터: 기본 캐릭터의 치장을 할 수 있습니다"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38813": {
-   "id": "https://news.hada.io/topic?id=38813",
-   "title": "DeepSeek, 기업가치 약 325조원 IPO 검토, 2월까지 상장 신청 추진",
-   "link": "https://news.hada.io/topic?id=38813",
-   "published": "2026-12-11T23:39:44+09:00",
-   "summary": [
-    "DeepSeek이 상하이 증시 IPO를 검토하며 기업가치 약 2,500억 달러(약 325조원)를 목표로 삼았고, 관계자들에 따르면 2027년 2월 초까지 상장 서류 제출을 추진하고 있다. 2026년 10월 투자 유치 당시 약 900억 달러였던 기업가치와 비교하면 거의 3배 수준이다.",
-    "회사는 가격 인상과 기관의 모델 도입 확대로 매출이 크게 늘어날 것으로 기대하고 있다. 미국의 AI 칩 수출 제한과 증류(distillation) 단속이 중국 AI 개발을 압박하면서 DeepSeek 등 기업의 중국산 칩 의존도도 높아지는 추세다.",
-    "관계자들은 신속한 심사를 거쳐 2027년 중반 STAR Market 상장을 기대하고 있다. 상장이 실현되면 중국 AI 기업의 자본 조달 경로가 넓어지고, 국산 칩 생태계와 기업 가치평가 기준에도 영향을 줄 전망이다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38812": {
-   "id": "https://news.hada.io/topic?id=38812",
-   "title": "Anthropic CEO Dario Amodei는 TRACE Act로 개방형 LLM을 파괴하려 한다",
-   "link": "https://news.hada.io/topic?id=38812",
-   "published": "2026-12-11T23:36:44+09:00",
-   "summary": [
-    "미국 하원의원 Josh Gottheimer와 John Moolenaar가 발표한 TRACE Act는 AI 해킹 대응을 명분으로 내세우지만, 초안상 합법적 용도의 중국 개방형 모델과 그 파생 모델까지 규제 대상이 될 수 있다는 지적이 나온다.",
-    "적용 여부는 지정 국가의 관할권과 모델 기준에 따라 결정되며, 해킹 목적이나 범죄 사용은 필수 조건이 아니다. 이 점 때문에 개방형 LLM 생태계 전체가 위축될 수 있다는 우려가 제기된다.",
-    "두 의원의 주요 선거운동위원회는 2025~2026년 선거 주기에 Anthropic을 고용주로 신고한 개인들로부터 4만 5,750달러 이상을 받았고, Anthropic이 지원한 단체도 두 의원을 홍보했거나 계획 중이다. 이해관계 충돌 논란이 법안 심사 과정에서 쟁점이 될 가능성이 있다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/": {
-   "id": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
-   "title": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
-   "link": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
-   "published": "2026-12-12T00:01:11+09:00",
-   "summary": [
-    "Enterprises invest heavily in securing endpoints, cloud infrastructure, and identity systems, yet mobile networks remain a significant security blind spot. Learn why businesses need to treat mobile connectivity as critical infrastructure and how to defend against threats at the carrier level. [...]"
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 2,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38818": {
-   "id": "https://news.hada.io/topic?id=38818",
-   "title": "AI로 진짜 픽셀 아트 게임을 만드는 방법",
-   "link": "https://news.hada.io/topic?id=38818",
-   "published": "2026-12-12T00:56:31+09:00",
-   "summary": [
-    "AI로 픽셀 아트 게임을 만들 때 '픽셀 아트풍'이라는 주문만으로는 품질을 확보하기 어렵다. 격자, 색상, 조명, 움직임에 일관된 규칙을 세우는 것이 핵심이며, 구도와 소재를 고르는 안목도 함께 필요하다.",
-    "이미지 생성 모델은 실제 격자 없이 픽셀처럼 보이는 모양만 흉내 내는 경우가 많다. 코딩 에이전트는 비정수 배율 확대, 회전, 투명도 효과를 쓰면서 픽셀 크기와 팔레트 일관성을 쉽게 깨뜨린다.",
-    "해결책은 하나의 논리 해상도에서 그린 뒤 정수 배율로 확대하는 것이다. 팔레트 색 수를 제한하고, 광원 방향을 일관되게 유지하며, 명암이 구분되는 레이어를 써야 선명함과 플레이 가독성을 함께 얻을 수 있다.",
-    "생성 이미지는 격자와 색 수가 원래 규칙을 지키는지 후처리로 검사해야 한다. 규칙을 문서로 정리해 두면 여러 에셋을 만들 때도 스타일이 흔들리지 않는다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38817": {
-   "id": "https://news.hada.io/topic?id=38817",
-   "title": "OpenFace - 오픈소스 AI 모델을 위한 영구 아카이브",
-   "link": "https://news.hada.io/topic?id=38817",
-   "published": "2026-12-12T00:53:31+09:00",
-   "summary": [
-    "OpenFace는 공개 AI 모델과 데이터셋을 영구 보존하기 위한 MIT 라이선스 아카이브다. 모델 바이너리를 중앙 서버에 저장하지 않고 분산 방식으로 유지한다.",
-    "자원봉사 노드가 활성 복제본이 적은 모델을 지속적으로 확인하고, 운영자가 정한 디스크 예산 안에서 자동으로 복제하고 시딩한다. 이를 위해 BitTorrent v2 스웜, HTTP WebSeed, HF_ENDPOINT 미러를 함께 쓴다.",
-    "P2P와 HTTP WebSeed를 결합해 초기 피어가 없어도 다운로드가 가능하다. BEP-52 파일 정렬 덕분에 설정 파일이나 개별 샤드만 골라 받을 수 있다.",
-    "공개 Hugging Face 저장소를 제출하면 검증 워커가 파일을 RAM으로 스트리밍하며 무결성을 확인한다. 이 구조는 특정 기업이 모델을 삭제하거나 접근을 막아도 공개 자산이 사라지지 않도록 하는 데 의의가 있다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38816": {
-   "id": "https://news.hada.io/topic?id=38816",
-   "title": "전 세계 여권, 비자, 출입국 시스템 침해",
-   "link": "https://news.hada.io/topic?id=38816",
-   "published": "2026-12-12T00:50:31+09:00",
-   "summary": [
-    "나이지리아, 에티오피아, 피지, 스리랑카, 잠비아, 가나의 출입국 시스템에서 인증과 권한 검증 취약점 이 발견돼 대규모 개인정보 조회와 비자 승인 같은 국가 보안 기능 접근이 가능했음",
-    "핵심 문제는 클라이언트 측 권한 검사에 대한 의존 과 서버 API의 접근 통제 부재 였으며, 여러 시스템에서 일반 계정이나 인증되지 않은 요청으로 관리자 기능을 사용할 수 있었음"
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38815": {
-   "id": "https://news.hada.io/topic?id=38815",
-   "title": "이런, 우리 모두 Microsoft에 의존했다가 또 데였다",
-   "link": "https://news.hada.io/topic?id=38815",
-   "published": "2026-12-12T00:47:30+09:00",
-   "summary": [
-    "GitHub에 저장소뿐 아니라 배포, 인증, 보안 검사 까지 집중하면서, GitHub 장애가 프로덕션 변경 중단으로 이어지는 의존 구조가 만들어짐",
-    "Microsoft는 좋은 제품으로 의존을 만든 뒤 품질을 떨어뜨리는 주기를 반복한다는 비판을 받으며, Exchange의 전례 는 GitHub의 현재 문제와 맞닿아 있음"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html": {
    "id": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
    "title": "위협 행위자, 배터리 화학 데이터에 숨긴 셸코드로 Havoc을 배포하기 위해 Vite 치명적 결함 악용",
@@ -193,35 +76,6 @@
    "cat": "ai",
    "score": 2,
    "sent": true
-  },
-  "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/": {
-   "id": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
-   "title": "Stop the STOP CSAM Act",
-   "link": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
-   "published": "2026-12-12T00:49:40+09:00",
-   "summary": [
-    "미국 의회가 FY2027 국방수권법(NDAA)에 STOP CSAM 법안을 포함시켰다는 주장이 제기됐다. 이 법은 제공자의 법적 책임 면제를 없애 사실상 암호화된 클라우드 미디어까지 스캔하도록 만든다는 비판을 받는다.",
-    "정부가 영장 없이 고객 데이터 검색을 강제하는 것은 위헌 소지가 있다. 이 법안은 대신 책임 방패를 제거해 제공자가 스캔하지 않으면 소송으로 무너지도록 만들며, 결과적으로 자발적 스캔을 강제 스캔으로 바꾼다.",
-    "종단간 암호화 데이터에 대한 예외는 매우 제한적이어서, 개인 백업이라도 CSAM이 포함되면 제공자가 막대한 책임을 질 수 있다. 일치 항목은 수동 검토 후 NCMEC에 보고해야 하며, 규칙은 공개되지 않고 향후 변경될 수 있다.",
-    "2021년 Apple이 iCloud 사진 스캔 계획을 대중의 반발로 철회한 전례가 있다. 법안은 현재 하원에서 FISA 702 재승인 법안과 함께 보류 중이므로, 상원과 하원 의원에게 의견을 전달하는 것이 필요하다는 주장이다."
-   ],
-   "source": "HN",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://earendil.com/posts/radius/": {
-   "id": "https://earendil.com/posts/radius/",
-   "title": "Radius",
-   "link": "https://earendil.com/posts/radius/",
-   "published": "2026-12-11T23:57:28+09:00",
-   "summary": [
-    "Article URL: https://earendil.com/posts/radius/ Comments URL: https://news.ycombinator.com/item?id=50853931 Points: 173 # Comments: 119"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://news.hada.io/topic?id=38824": {
    "id": "https://news.hada.io/topic?id=38824",
@@ -390,21 +244,6 @@
     "Zeteo UK 보도에 따르면 Greater Manchester Police는 팔레스타인 관련 활동 혐의로 체포한 활동가들의 휴대전화에서 삭제된 Signal 메시지를 포함한 데이터를 추출하고 있으며, 감독은 거의 없는 상태다. 2025년 Lena의 자택 압수수색 뒤 추출된 정보가 다른 활동가 Nara의 증거 파일에 등장했다.",
     "데이터 추출에는 이스라엘 디지털 정보기업 Cellebrite의 포렌식 소프트웨어가 쓰였으며, 경찰은 Cellebrite UK와 2년 계약(340만 파운드)을 맺었다. 이 기술은 기기 종류, OS, 보안 설정에 따라 메시지, 사진, 연락처, 위치 정보까지 가져올 수 있다.",
     "보도는 이러한 추출이 침해적이고 비례성이 떨어지며 시위에 대한 위축 효과를 낳는다고 지적한다. 경찰이 법적 재량을 넓게 활용하고 있다는 점에서 활동가와 시민 단체의 감시 우려가 커질 것으로 보인다. 본문 대부분이 유료 구독 영역이라 세부 법적 근거는 확인되지 않았다."
-   ],
-   "source": "HN",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.techdirt.com/2026/12/11/france24-proves-iran-is-using-starlink-to-target-u-s-troops/": {
-   "id": "https://www.techdirt.com/2026/12/11/france24-proves-iran-is-using-starlink-to-target-u-s-troops/",
-   "title": "France24, 이란이 스타링크로 미군 겨냥 중이라고 입증 보도",
-   "link": "https://www.techdirt.com/2026/12/11/france24-proves-iran-is-using-starlink-to-target-u-s-troops/",
-   "published": "2026-12-12T00:58:02+09:00",
-   "summary": [
-    "TechDirt는 France24 보도를 인용해 이란이 스타링크를 이용해 미군을 겨냥하고 있다는 내용을 전했다. 본문 자체는 France24가 제시한 구체적 증거를 상세히 담고 있지 않다.",
-    "월스트리트저널은 2월 백악관과 스타링크가 현지인들의 정권 전복 활동을 돕겠다는 잘못된 믿음으로 이란에 약 7,000대의 스타링크 단말기를 들여보냈다고 보도했다. 필자는 이 중 상당수가 이미 혁명수비대(IRGC) 손에 들어갔을 것으로 보며, 일부는 IRGC의 대리 세력인 후티에게 넘어갔을 수 있다고 추정한다.",
-    "그 결과 미군뿐 아니라 사우디아라비아 같은 미국의 동맹국과 이 지역을 지나는 선박들도 위협받을 수 있다는 것이 필자의 주장이다. 다만 이는 칼럼 성격의 해석이므로, 단말기가 실제로 어떻게 사용됐는지는 원보도로 함께 확인할 필요가 있다."
    ],
    "source": "HN",
    "cat": "security",
@@ -774,32 +613,6 @@
    "score": 0,
    "sent": false
   },
-  "https://news.ycombinator.com/item?id=50854831": {
-   "id": "https://news.ycombinator.com/item?id=50854831",
-   "title": "Ask HN: Technical books for learning AI?",
-   "link": "https://news.ycombinator.com/item?id=50854831",
-   "published": "2026-12-12T00:57:15+09:00",
-   "summary": [
-    "Basically the title. I am just curious and wanted to see if anyone has any recommendations for books to learn about AI. A book (or paper) that goes into the nitty gritty mathematical details would be perfect! Comments URL: https://news.ycombinator.com/item?id=50854831 Points: 114 # Comments: 78"
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
-  "https://blog.adafruit.com/2026/11/18/drones-that-land-on-live-power-lines-and-recharge-from-the-magnetic-field/": {
-   "id": "https://blog.adafruit.com/2026/11/18/drones-that-land-on-live-power-lines-and-recharge-from-the-magnetic-field/",
-   "title": "Drones that land on live power lines and recharge from the magnetic field",
-   "link": "https://blog.adafruit.com/2026/11/18/drones-that-land-on-live-power-lines-and-recharge-from-the-magnetic-field/",
-   "published": "2026-12-12T00:26:35+09:00",
-   "summary": [
-    "Article URL: https://blog.adafruit.com/2026/11/18/drones-that-land-on-live-power-lines-and-recharge-from-the-magnetic-field/ Comments URL: https://news.ycombinator.com/item?id=50854365 Points: 107 # Comments: 55"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://news.hada.io/topic?id=38842": {
    "id": "https://news.hada.io/topic?id=38842",
    "title": "Portable Markdown - PDF의 대안",
@@ -972,21 +785,6 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 3,
-   "sent": true
-  },
-  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73324": {
-   "id": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73324",
-   "title": "텔레그램 Mini App 악용 계정탈취 피싱 주의 권고",
-   "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73324",
-   "published": "2026-12-12T00:00:00+09:00",
-   "summary": [
-    "업무용 텔레그램 단체방에 “채팅방이 이전됩니다” 메시지와 함께 가짜 Mini App을 이용한 계정탈취 피싱 링크가 유포되고 있다. 링크를 누르면 코드 입력 화면이 뜨고, 텔레그램에서 받은 5자리 로그인 코드를 입력하면 계정이 탈취되며 같은 메시지가 다른 채팅방으로 확산된다.",
-    "메시지를 클릭하지 않았다면 클릭을 하지 말고, 클릭만 했다면 인증번호 등 추가 진행을 중단해야 한다. 5자리 코드를 입력했다면 비밀번호를 변경하고 인증을 강화해야 하며, 내 계정으로 메시지가 발송됐다면 접속 기기를 점검해 의심 세션을 종료해야 한다.",
-    "인증 강화를 위해 2단계 인증과 패스키를 설정하고, 설정 메뉴의 기기 항목에서 모르는 기기나 해외 접속을 확인해 세션을 종료하도록 권고된다. 중요한 자료와 메시지는 백업한 뒤 해당 텔레그램방을 탈퇴하거나 폭파하는 것이 좋다."
-   ],
-   "source": "KISA",
-   "cat": "security",
-   "score": 5,
    "sent": true
   },
   "https://news.hada.io/topic?id=38846": {
@@ -4081,19 +3879,6 @@
    "score": 0,
    "sent": false
   },
-  "https://lasergrid.app/?from=rd-hn2": {
-   "id": "https://lasergrid.app/?from=rd-hn2",
-   "title": "Show HN: A logic puzzle game where you guide lasers with mirrors and portals",
-   "link": "https://lasergrid.app/?from=rd-hn2",
-   "published": "2026-12-12T00:41:03+09:00",
-   "summary": [
-    "The concept of the game is figuring out how to guide lasers to their objectives using mirrors and later other mechanics like beam splitters, portals, linked grids and more. The game has an added element of finding the solution that gets every star, which requires using all pieces on the board, and there’s only one such solution per level. If the introduction levels are too slow for you, you can g…"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html": {
    "id": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
    "title": "Kryptos Logic, Predator 스파이웨어 제로데이 공급 의혹 조사 보도",
@@ -4223,6 +4008,134 @@
    "source": "HN",
    "cat": "security",
    "score": 2,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38985": {
+   "id": "https://news.hada.io/topic?id=38985",
+   "title": "Google Antigravity CLI, 25MB짜리 백그라운드 작업 로그에 약 3시간 30분 동안 287GB 기록",
+   "link": "https://news.hada.io/topic?id=38985",
+   "published": "2026-12-14T22:38:17+09:00",
+   "summary": [
+    "Antigravity CLI는 백그라운드 명령의 출력이 갱신될 때마다 약 1초 간격으로 기존 로그 파일을 비우고 전체 내용을 다시 쓰는 버그가 있는 것으로 확인됐습니다. 출력량이 일정한 명령이라도 누적 로그가 커질수록 매번 쓰는 데이터가 늘어나, 총 쓰기량이 실행 시간의 제곱에 비례해 증가합니다.",
+    "25MB 로그를 만드는 작업이 약 3시간 30분 동안 실행되면서 총 287GB가 기록되는 사례가 보고됐습니다. Linux, macOS, Windows에서 모두 재현됐고, 최초 신고 이후 약 한 달이 지난 CLI 1.5.30과 Antigravity Desktop 2.40.0에서도 같은 현상이 확인됐습니다.",
+    "Linux 블록 장치 수준의 측정에서는 압축이 잘 되지 않는 출력의 경우 프로세스 쓰기량의 약 78%가 NVMe 장치에 실제로 도달하는 것으로 나타났습니다. 개발 환경에서 장시간 백그라운드 명령을 돌리는 사용자는 SSD 수명 저하 우려가 있으므로 로그 설정을 점검하고 수정 여부를 확인하는 것이 좋습니다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38984": {
+   "id": "https://news.hada.io/topic?id=38984",
+   "title": "DeepSeek-V4.1-Flash-1214 - 자율 컴퓨터 조작 능력 강화, 도구 병렬 호출로 작업 시간 단축",
+   "link": "https://news.hada.io/topic?id=38984",
+   "published": "2026-12-14T22:35:17+09:00",
+   "summary": [
+    "DeepSeek-V4.1-Flash-1214는 NVIDIA GPU와 Ascend 950DT를 함께 사용해 학습된 모델이며, 웹, 앱, API에 동시에 적용됐습니다. 이전 버전과 비슷한 출력 길이를 유지하면서 성능을 개선한 것이 특징입니다.",
+    "도구 병렬 호출 기능으로 도구 응답을 기다리는 횟수와 시간이 줄어 전체 작업 시간이 크게 단축됐다고 설명합니다. DeepSeek 자체 평가에서 Terminal Bench 4.1 61.1점, OSWorld V2.1 83.3점, THU-ResearchMath 65.7점을 기록했습니다.",
+    "컴퓨터 조작(Computer Use) 능력이 강화돼 사용자가 권한을 부여하고 명확히 지시하면 백그라운드에서 화면을 읽고 복잡한 장기 작업을 자율적으로 수행할 수 있습니다. 에이전트 자동화를 도입하려는 기업은 권한 범위와 작업 감독 체계를 함께 설계해야 합니다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 5,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38983": {
+   "id": "https://news.hada.io/topic?id=38983",
+   "title": "Show GN: showpiece - 만들기 전에 고르는, AI 프로덕션급 디자인 스킬",
+   "link": "https://news.hada.io/topic?id=38983",
+   "published": "2026-12-14T22:14:29+09:00",
+   "summary": [
+    "AI 코딩 에이전트로 여러 웹사이트를 만들면 결과물이 서로 비슷해지는 문제가 있었고, ui-ux-pro-max, hallmark, impeccable 같은 기존 스킬을 붙여도 상용 서비스 수준에는 못 미쳤다고 합니다. 금지 목록을 늘려도 다른 흔한 기본값으로 옮겨 갈 뿐이었고, 디자인을 고치려면 구현 코드를 여러 번 다시 작성해야 했습니다.",
+    "showpiece는 디자이너와 일하듯 구현 전에 시안을 먼저 받아보고 고를 수 있게 하는 도구입니다. 첫 단계인 실제 사이트 조사(scout)에서는 코드를 먼저 읽어 아는 내용을 묻지 않고, 문제를 세 줄로 정의한 뒤 운영 중인 사이트 6~8곳을 직접 열어 분석합니다.",
+    "AI로 웹 디자인을 자주 만드는 개발자라면 구현 후 수정 비용을 줄이는 방식으로 참고할 만합니다. 다만 게시글에 나온 정보가 제한적이므로 시안 생성 방식과 결과 품질은 직접 사용해 보고 판단하는 것이 필요합니다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38982": {
+   "id": "https://news.hada.io/topic?id=38982",
+   "title": "체크섬의 승리: 2026년 하반기 Btrfs, bcachefs, OpenZFS, XFS, NTFS, ReFS 비교",
+   "link": "https://news.hada.io/topic?id=38982",
+   "published": "2026-12-14T21:41:08+09:00",
+   "summary": [
+    "HDD 배열에 데이터 손상을 주입하자 데이터 체크섬을 사용하는 파일시스템 은 모두 테스트 파일을 온전히 유지했지만, 일반 md/LVM RAID 위의 XFS와 ext4는 세 차례 모두 오류를 알리지 않은 채 손상된 데이터를 반환함",
+    "체크섬에 따른 성능 부담도 크지 않았음. HDD에서 ZFS와 bcachefs 의 fsync 동반 무작위 쓰기 처리량은 XFS와 Btrfs의 3~13배에 달함"
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38981": {
+   "id": "https://news.hada.io/topic?id=38981",
+   "title": "GitHub Sponsors, 오픈소스 개발자들에게 여전히 수천 달러 미지급",
+   "link": "https://news.hada.io/topic?id=38981",
+   "published": "2026-12-14T21:38:08+09:00",
+   "summary": [
+    "2025년부터 GitHub Sponsors에서 후원금 지급 지연을 공개적으로 호소한 개발자는 최소 13명 으로, 미지급되거나 뒤늦게 지급된 금액이 5,553호주달러 를 넘음",
+    "계정 승인 후에도 별도 안내 없이 수동 지급 상태 로 남아, 개발자가 지원팀에 직접 문의해야 자동 지급으로 전환되는 버그로 추정됨"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/": {
+   "id": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
+   "title": "Backup is now a security control: Building the 2027 MSP stack",
+   "link": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
+   "published": "2026-12-15T00:01:11+09:00",
+   "summary": [
+    "Ransomware attackers are targeting backup infrastructure to destroy recovery options before encrypting systems. Kaseya explains why MSPs must treat backups as a core security control and how integrating prevention, detection, and recovery can improve client resilience in 2027. [...]"
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 2,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/": {
+   "id": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
+   "title": "Microsoft 365 결함으로 해커가 100여 개 브랜드를 사칭한 피싱 메일 발송",
+   "link": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
+   "published": "2026-12-14T23:04:56+09:00",
+   "summary": [
+    "공격자들은 SoftSeal이라고 불리는 Microsoft 365 서비스의 결함을 악용해 GitHub, Cisco, Accenture, Hilton, American Airlines, UBS 등 101개 브랜드를 사칭했습니다. 메일이 SPF, DMARC, ARC 검사를 모두 통과해 수신자 받은편지함에 경고 없이 도달했습니다.",
+    "보안업체 Guardio는 10월에 시작된 캠페인에서 두 달 동안 고객을 겨냥한 피싱 메일 5만 통을 관찰했고, 이를 바탕으로 전체 규모를 약 1,000만 통으로 추정했습니다. 공격자는 공격자가 통제하는 Microsoft 365 테넌트에서 메일을 중계하고, Enhanced Filtering에 피해 기업 SPF 레코드의 IP를 복사한 위조 헤더를 넣어 인증을 통과한 것처럼 속였습니다.",
+    "Guardio는 11월 9일 MSRC에 취약점을 신고했고, Microsoft는 12월 6일 수정 패치를 배포한 뒤 12월 10일 보안 권고를 공개했습니다. 실제 악용이 확인돼 정기 패치 화요일 이전에 긴급 패치가 나왔으며, Microsoft Defender for Office 365의 전 세계 차단 규칙이 적용됐습니다.",
+    "기업은 발신 메일에 DKIM 서명을 적용하고 DMARC 정책을 quarantine 또는 reject로 설정하며, DMARC 집계 보고서를 정기적으로 검토해야 합니다. Microsoft는 이 문제와 관련해 커넥터의 Enhanced Filtering을 끄지 말라고 권고했습니다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.ycombinator.com/item?id=50890747": {
+   "id": "https://news.ycombinator.com/item?id=50890747",
+   "title": "Ask HN: How do you deal with AI anxiety?",
+   "link": "https://news.ycombinator.com/item?id=50890747",
+   "published": "2026-12-14T23:50:12+09:00",
+   "summary": [
+    "The last couple of years have been exhausting for me as I've been split between trying to convince myself that a big part of the AI hype is partly manufactured (a lot of astroturfing, lying by omission etc), since the investments are too big to fail and there's a lot of incentive to farm interactions online with it, and feeling like there's an actual massive job apocalypse coming soon as models b…"
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 1,
+   "sent": false
+  },
+  "https://status.hashicorp.com": {
+   "id": "https://status.hashicorp.com",
+   "title": "HashiCorp HCP Terraform is still down after the weekend",
+   "link": "https://status.hashicorp.com",
+   "published": "2026-12-14T21:58:59+09:00",
+   "summary": [
+    "Article URL: https://status.hashicorp.com Comments URL: https://news.ycombinator.com/item?id=50889233 Points: 172 # Comments: 101"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
    "sent": false
   }
  },
