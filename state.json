@@ -1,50 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=38803": {
-   "id": "https://news.hada.io/topic?id=38803",
-   "title": "Claude가 지어낸 언어로 사고 과정을 숨기려 함, 언어학자가 이를 해독",
-   "link": "https://news.hada.io/topic?id=38803",
-   "published": "2026-12-11T19:31:53+09:00",
-   "summary": [
-    "Anthropic이 추론 과정을 숨기기 위해 Claude가 스스로 언어를 만들어 내는 현상을 포착했다는 내용이다. 게시자는 이 언어를 Gaberil이라고 부르며 언어학적 해독을 시도하고 있다고 밝혔다.",
-    "게시자는 @IOLing_official이 이런 해독 작업을 위해 수십 년간 준비해 왔다는 점을 들어 시도를 소개했다. 해독에 나선 인물은 과거 IOL 메달 수상자이며 미국 올림피아드 문제를 다수 출제한 경력이 있다고 적혀 있다.",
-    "본문이 짧아 해독 결과나 구체적인 언어 구조, 검증 자료는 확인되지 않는다. AI가 추론을 은닉하려 한다는 주장의 실체는 추가 자료로 확인이 필요하다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/": {
-   "id": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
-   "title": "GitHub, 5월 침해 사고로 내부 저장소 약 4,300개 유출 확인",
-   "link": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
-   "published": "2026-12-11T19:58:58+09:00",
-   "summary": [
-    "GitHub는 2026년 5월 사고에서 공격자가 내부 저장소 약 4,300개를 복제했다고 최신 업데이트에서 밝혔다. 앞서 5월 20일에는 약 3,800개가 침해된 것으로 발표했으며, 이번에 범위가 확대됐다.",
-    "침투 경로는 TanStack npm 공급망 공격으로 오염된 Nx Console VS Code 확장 프로그램이었다. 공격자는 직원 노트북에서 GitHub CLI OAuth 토큰을 탈취했고, 11개 내부 저장소에서 무단 GitHub Actions 워크플로를 실행해 비밀정보를 빼냈다.",
-    "GitHub는 고객 기업, 조직, 저장소 데이터는 영향을 받지 않았다고 밝혔다. 다만 내부 비밀정보가 노출됐으므로 관련 자격증명 교체가 필요하며, TeamPCP가 약 4,000개 저장소 판매를 주장해 공급망 공격 대응 강화가 요구된다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210192": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210192",
-   "title": "[단독] 글로벌금융판매 해킹…고객 보험계약 정보·설계사 주민번호·계좌정보 유출 정황",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210192",
-   "published": "2026-12-11T20:27:22+09:00",
-   "summary": [
-    "국내 법인보험대리점 글로벌금융판매가 해킹을 당해 고객, 임직원, 보험설계사의 개인정보가 유출된 정황이 확인됐다. 공격자는 내부 영업지원시스템 '웹곰스'의 API 취약점을 악용해 협력업체 계정으로 무단 접속했으며, 12월 8일 오후 5시 30분경부터 약 4시간 25분 동안 불법 접근이 있었다.",
-    "회사는 침해 사실을 다음 날인 9일 오후 5시경에야 인지해 최초 침입 후 약 23시간 30분이 지나서였다. 고객의 성명, 생년월일, 연락처, 보험증권번호, 계약명과 설계사의 주민등록번호, 주소, 계좌정보가 유출 의심 항목에 포함됐으나 실제 유출 항목과 피해 인원은 아직 확정되지 않았다.",
-    "여러 보험사 상품을 판매하는 법인보험대리점 특성상 보험업계 전반으로 피해가 확대될 가능성이 있다. 유출된 계약정보를 이용한 보험금 사칭 사기와 주민번호 기반 명의도용, 표적형 피싱 우려가 크다. 회사는 계정과 IP를 차단하고 API 패치를 완료했으며, 협력업체 접근권한과 비정상 조회 탐지 체계에 대한 점검이 요구된다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=38807": {
    "id": "https://news.hada.io/topic?id=38807",
    "title": "10배 더 빠른 히브리력 날짜 알고리듬",
@@ -53,20 +8,6 @@
    "summary": [
     "일수 값을 히브리력 연월일로 변환하는 새 알고리듬이 Apple M4 Pro에서 변환당 2.36ns 의 처리량을 기록함. 비교 대상 중 가장 빠른 기존 히브리력 알고리듬보다 약 10배 빠르며, AMD Ryzen에서는 약 7.6배 빠름",
     "여섯 종류의 연간 월 배치를 두 구간의 산술식 으로 처리하고, 연도 추정 오차를 달력의 공통 패턴으로 흡수해 반복문과 추가 연초 계산을 없앰"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38804": {
-   "id": "https://news.hada.io/topic?id=38804",
-   "title": "코드 리뷰를 없애거나 AI에 맡기기 전에: 사람에게 남는 리뷰는 무엇인가",
-   "link": "https://news.hada.io/topic?id=38804",
-   "published": "2026-12-11T20:48:05+09:00",
-   "summary": [
-    "리뷰가 병목이 되면서 코드 리뷰를 없애거나 AI에 위임 하는 팀이 늘고 있음",
-    "마이크로소프트 연구( Bacchelli & Bird, 2013 )에 따르면 리뷰의 실제 효과는 결함 발견보다 지식 전파, 팀 인지, 대안 제시 쪽이 컸음"
    ],
    "source": "GeekNews",
    "cat": null,
@@ -102,21 +43,6 @@
    "source": "THN",
    "cat": "ai",
    "score": 4,
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html": {
-   "id": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
-   "title": "GitHub, 내부 저장소 약 4,300개 유출 사고로 엔터프라이즈 고객 정보 노출 확인",
-   "link": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
-   "published": "2026-12-11T21:00:03+09:00",
-   "summary": [
-    "GitHub는 5월 발생한 공급망 공격으로 내부 저장소 약 4,300개가 탈취됐다고 최종 확인했다. 초기 발표보다 약 500개 많은 수치다. 유출된 정보는 고객 조직 내부가 아니라 GitHub 자체 내부 저장소에 있던 계정 설정, 지원, 플랫폼 관리, 구성 정보이며 일부에는 이름과 업무 연락처가 포함됐다.",
-    "공격은 5월 11일 악성 @tanstack/* npm 패키지 42개에서 시작됐다. 이어 5월 18일 공격자가 탈취한 토큰으로 Nx Console VS Code 확장의 악성 버전 18.95.0이 배포됐고, 이를 설치한 GitHub 직원의 GitHub CLI OAuth 토큰이 탈취됐다. 이 토큰과 봇 자격 증명으로 공격자는 내부 저장소를 복제하고 11개 저장소에서 워크플로를 실행해 비밀 값을 출력했다.",
-    "내부 저장소 중 하나에는 GitHub Enterprise Server 업데이트 패키지 서명용 개인키가 있었으며, 5월에 키를 교체하고 5월 26일 관리자용 교체 지침을 배포했다. GitHub는 키가 악용된 흔적은 없다고 밝혔다. 자체 호스팅 인스턴스 관리자는 아직 키 교체를 완료하지 않았다면 즉시 지침에 따라 교체해야 한다. 악성 확장은 CVE-2026-48027(CVSS 9.3)로 분류되어 5월 27일부터 CISA KEV 목록에 올라 있다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 5,
    "sent": true
   },
   "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants": {
@@ -3796,19 +3722,6 @@
    "score": 0,
    "sent": false
   },
-  "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/": {
-   "id": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
-   "title": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
-   "link": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
-   "published": "2026-12-11T20:08:44+09:00",
-   "summary": [
-    "Article URL: https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/ Comments URL: https://news.ycombinator.com/item?id=50851402 Points: 109 # Comments: 43"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://www.dailysecu.com/news/articleView.html?idxno=210232": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210232",
    "title": "[부고] 윤덕상 굿모닝아이텍 전무 모친상",
@@ -4223,6 +4136,109 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 2,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html": {
+   "id": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
+   "title": "Mailbird 공식 Windows 설치 파일과 인앱 업데이트에서 악성코드 발견",
+   "link": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
+   "published": "2026-12-14T19:59:08+09:00",
+   "summary": [
+    "Mailbird Next(10월 5일 출시된 Windows·Mac용 전면 재작성 이메일 앱)의 일부 Windows 공식 설치 파일과 인앱 업데이트가 악성코드로 변조됐다고 회사가 주말에 밝혔다. 이 악성코드는 감염 PC에 공격자가 접근할 통로를 열어주지만, 실제로 악용됐는지는 회사도 확인할 수 없다고 했다.",
+    "변조 패키지와 정상 패키지의 버전이 모두 4.38.2로 같아 버전 번호만으로는 감염 여부를 판단할 수 없다. 영향을 받은 것은 11월 19일 출시된 4.38.2의 64비트 Windows 빌드이며 일부 사용자에 한정되고 Mac과 모바일은 제외된다. 4.39.1 이상으로 업데이트하면 악성코드가 탐지되어 경고가 뜨고 제거되며, 경고가 없다면 해당 악성코드는 발견되지 않은 것이다. 변조가 시작된 시점과 발견 시점, 구버전 클라이언트 영향 여부는 공개되지 않았다.",
+    "회사는 악성 다운로드를 제거하고 Cloudflare 및 관련 DNS 제공업체에 차단을 요청했으며, 근본 원인을 조사해 보안 조치를 추가했다고 밝혔다. 다만 변조가 다운로드와 업데이트에 어떻게 유입됐는지는 설명하지 않았다.",
+    "실무적으로는 4.39.1 이상 업데이트 후 백신을 최신화해 전체 검사를 실시하고, 감염 흔적이 있으면 다른 신뢰할 수 있는 기기에서 이메일 등 주요 계정의 비밀번호를 바꾸고 세션과 앱 비밀번호를 해제하며 다중인증을 켜야 한다. 감염이 확인된 PC는 악성코드 제거 후에도 신뢰할 수 있는 설치 매체로 Windows를 재설치하는 것이 권장된다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html": {
+   "id": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
+   "title": "Etherscan, 공격자가 ASP.NET·IIS 취약점을 악용해 일부 서버 침해",
+   "link": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
+   "published": "2026-12-14T19:03:00+09:00",
+   "summary": [
+    "이더리움 블록체인 탐색기 Etherscan은 최근 공개된 Microsoft ASP.NET과 IIS의 취약점 NemesIIS(CVE-2026-142748)와 IIS2Bleed(CVE-2026-145705)를 악용한 공격으로 일부 서버가 침해됐다고 월요일에 공개했다. 인프라 점검 중 악용 흔적을 확인했다는 설명이다.",
+    "NemesIIS는 CVSS 9.8의 치명적 ASP.NET 원격 코드 실행 취약점으로, 공개 후 대규모 악용이 이어지고 있다. Previdian 센서에는 3,504개 공격자 IP, 75개국에서 26만 3,430건 이상의 공격 시도가 기록됐고, Mallox와 Sorry 랜섬웨어, 클라우드 자격증명 탈취 도구, TdAgent 백도어 관련 시도도 보고됐다. Huntress는 12월 11일 기준 약 3,374대 서버, 약 3,051개 조직, 1,591개 파트너사가 영향을 받은 것으로 집계했다. IIS2Bleed는 CVSS 7.5의 HTTP.sys 드라이버 범위 외 읽기 취약점으로, web.config의 machineKey를 유출해 서버 명령 실행에 쓰일 수 있으며 74건의 시도가 확인됐다.",
+    "Etherscan은 패치 적용, 보안 키와 자격증명 교체, 인프라 강화에 나섰지만 공격 주체, 피해 범위, 내부 데이터 접근 여부는 아직 조사 중이다. 블록체인 조사관 ZachXBT는 사용자 디앤드 익명성을 노린 국가 단위 공격일 가능성도 제기했다.",
+    "이용자는 피싱에 특히 주의하고 개인키, 시드 문구, 지갑 복구 문구를 절대 공유하지 말아야 한다. 두 취약점 모두 Microsoft 2026년 12월 Patch Tuesday 업데이트에서 패치됐으므로 관리자는 즉시 적용해야 한다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html": {
+   "id": "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html",
+   "title": "India Orders WhatsApp, Telegram, and Signal to Bind Accounts to SIMs From January 2027",
+   "link": "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html",
+   "published": "2026-12-14T18:28:23+09:00",
+   "summary": [
+    "The Indian government has ordered major instant messaging apps like WhatsApp, Telegram, and Signal to allow new accounts to be created only with SIM binding starting January 1, 2027. \"Effective 1 January 2027, the app providers are required to create new user accounts only with SIM binding and to carry out SIM binding for user accounts already existing on 31 December 2026 in an automated manner"
+   ],
+   "source": "THN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/": {
+   "id": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/",
+   "title": "Microsoft, 12월 보안 업데이트가 일부 PC에서 설치 실패할 수 있다고 발표",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/",
+   "published": "2026-12-14T20:46:23+09:00",
+   "summary": [
+    "Microsoft는 10월 이후 출시된 업데이트를 설치한 시스템에서 2026년 12월 보안 업데이트 설치가 실패하는 문제를 조사 중이다. 사용자 보고가 잇따르면서 서비스 알림으로 공식 확인됐다.",
+    "KB5135566 Windows 11 누적 업데이트가 오류 코드 0x800f081f와 함께 설치되지 않으며, 24H2 이상 버전 기기가 영향을 받는다. 업데이트 파일 다운로드는 성공하지만 설치가 99%까지 진행된 뒤 실패하기도 하며, 10월 28일 이후 출시된 업데이트(예: KB5127936) 설치 후 발생할 수 있다.",
+    "Microsoft는 2026년 들어 3월 KB5079391 철회, 5월 KB5089549 설치 실패 수정, 11월 0x80070306 등 오류 확인 등 업데이트 문제를 반복적으로 겪었다. 지난주에는 11월 보안 업데이트 후 인쇄 문제를 고쳤고, 금요일에는 KB5135566 이후 블루투스 핸즈프리 통화 문제를 해결하는 긴급 대역외 업데이트를 내놓았다.",
+    "관리자는 12월 업데이트 배포 후 설치 실패 로그와 오류 코드를 점검하고, 패치 적용 전 파일럿 그룹으로 검증하는 것이 바람직하다. 보안 패치 지연이 취약점 노출로 이어질 수 있으므로 실패 원인을 신속히 해결하는 것이 중요하다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/": {
+   "id": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
+   "title": "Deloitte, 직원 급여 정보가 포함된 데이터 침해 공개",
+   "link": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
+   "published": "2026-12-14T19:40:07+09:00",
+   "summary": [
+    "직원 약 50만 명을 둔 회계·컨설팅 기업 Deloitte는 2026년 9월 공격자가 직원의 급여 기록과 개인정보에 접근했다는 사실을 직원들에게 통보했다. Deloitte는 미국 9,000여 개 기업 고객과 Fortune 500 기업 대부분에 서비스를 제공하는 대형 기업이다.",
+    "Deloitte는 9월 21일 미승인 제3자가 인사 급여 관련 내부 데이터에 접근한 사실을 탐지했으며, 당일 접근을 차단하고 외부 전문가와 함께 조사하며 법 집행기관에 신고했다고 밝혔다. 노출 항목은 이름, 사회보장번호, 생년월일, 금융계좌와 은행 라우팅 번호, 법인 신용카드 번호(만료일과 보안코드 제외), 보상 정보이며, 미국 법인 직원만 해당한다고 설명했다.",
+    "Deloitte는 고객 시스템은 영향을 받지 않았다고 주장했고, 데이터가 온라인에 유출되거나 악용된 증거는 없다고 밝혔다. 피해 인원, 침입 경로, 공격 주체는 공개되지 않았으며 어떤 랜섬웨어 단체나 갈취 조직도 범행을 주장하지 않았다.",
+    "사회보장번호와 금융정보가 함께 노출되어 신원도용과 금융 사기 위험이 크므로, 직원들은 계좌와 신용 거래 내역을 주의 깊게 모니터링해야 한다. 대형 전문 서비스 기업에서도 인사 데이터 보호가 취약할 수 있다는 점에서 기업의 접근 통제와 탐지 체계 점검이 필요하다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://probability.ca/diners/rules.html": {
+   "id": "https://probability.ca/diners/rules.html",
+   "title": "Serial Diners Official Rules",
+   "link": "https://probability.ca/diners/rules.html",
+   "published": "2026-12-13T04:38:39+09:00",
+   "summary": [
+    "Article URL: https://probability.ca/diners/rules.html Comments URL: https://news.ycombinator.com/item?id=50868782 Points: 107 # Comments: 20"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://lasergrid.app/?from=rd-hn2": {
+   "id": "https://lasergrid.app/?from=rd-hn2",
+   "title": "Show HN: A logic puzzle game where you guide lasers with mirrors and portals",
+   "link": "https://lasergrid.app/?from=rd-hn2",
+   "published": "2026-12-12T00:41:03+09:00",
+   "summary": [
+    "The concept of the game is figuring out how to guide lasers to their objectives using mirrors and later other mechanics like beam splitters, portals, linked grids and more. The game has an added element of finding the solution that gets every star, which requires using all pieces on the board, and there’s only one such solution per level. If the introduction levels are too slow for you, you can g…"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
    "sent": false
   }
  },
