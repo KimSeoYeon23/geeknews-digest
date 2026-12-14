@@ -1,266 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=38790": {
-   "id": "https://news.hada.io/topic?id=38790",
-   "title": "Show GN: 수영단 - 레벨테스트로 시작 위치를 정해 주는 수능 영단어 앱",
-   "link": "https://news.hada.io/topic?id=38790",
-   "published": "2026-12-11T13:30:25+09:00",
-   "summary": [
-    "바로 써 보기",
-    "PC: 단어 페이지마다 맛보기 퀴즈가 있어 가입 없이 풀어 볼 수 있습니다. 기출 빈도순 목록: https://syd.leddicorp.app/words/top"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38789": {
-   "id": "https://news.hada.io/topic?id=38789",
-   "title": "Show GN: StayTab - 고정 키 매핑 macOS 앱 전환기 + Theme 커스터마이징",
-   "link": "https://news.hada.io/topic?id=38789",
-   "published": "2026-12-11T13:05:18+09:00",
-   "summary": [
-    "Always : 앱을 종료해도 순서와 자리를 유지합니다. 종료된 앱을 선택하면 그 자리에서 실행합니다.",
-    "Running now : 실행 중일 때만 별도 영역에 보이고, 종료하면 목록에서 빠집니다."
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html": {
-   "id": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
-   "title": "마이크로소프트, 실제 공격에 악용된 IIS 원격 코드 실행 취약점 긴급 패치",
-   "link": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
-   "published": "2026-12-11T14:03:54+09:00",
-   "summary": [
-    "마이크로소프트가 인터넷 정보 서비스(IIS)의 심각한 원격 코드 실행 취약점에 대해 정기 업데이트가 아닌 긴급 보안 업데이트를 배포했다. 해당 취약점은 이미 실제 공격에 악용되고 있는 것으로 확인됐다.",
-    "취약점은 CVE-2026-105519(CVSS 8.1)이며, 경로 동등성(path equivalence)을 잘못 처리해 발생한다. ASP.NET Forms 인증과 보호된 엔드포인트의 구성 기반 접근 제한이 함께 쓰일 때만 악용되며, 인증 없이 조작된 네트워크 요청만으로 접근 제한 우회, 정보 노출, 서비스 거부, 원격 코드 실행 등이 가능하다. 발견자로는 마이크로소프트 직원 2명과 Yangzheng Li가 기재됐다.",
-    "Censys에 따르면 IIS 호스트는 약 200만 개이며, Forms 인증으로 보이는 로그인 화면을 제공하는 호스트는 약 7만 2천 개로 추정된다. 관리자는 해당 Windows 및 Windows Server 업데이트를 즉시 적용하고 재시작을 마쳐야 하며, 위협 행위가 의심되면 ASP.NET 머신 키 노출 여부를 점검하고 침해된 키는 교체해야 한다. CISA는 이 취약점을 KEV 카탈로그에 추가하고 연방 기관에 12월 13일까지 조치를 요구했다. 같은 시기 CVSS 9.8의 ASP.NET 취약점 NemesIIS(CVE-2026-142748)도 대규모로 악용되고 있어, Huntress는 12월 10일 기준 3,247개 서버가 영향을 받았다고 관측했다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210181": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210181",
-   "title": "알뜰폰 잇단 해킹에 정부 긴급 대응…연내 민관 합동 모의해킹 착수",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210181",
-   "published": "2026-12-11T14:59:29+09:00",
-   "summary": [
-    "과학기술정보통신부는 알뜰폰 사업자의 해킹과 개인정보 유출 사고가 이어지자 11일 긴급 보안점검회의를 열었다. 회의에는 KISA, 한국알뜰통신사업자협회, 알뜰폰 사업자 21개사가 참석했다.",
-    "과기정통부는 전체 알뜰폰 사업자에게 정보보호 자체점검 체크리스트를 배포하고, 연내 KISA 모의해킹을 포함한 민관 합동 점검을 추진할 계획이다. 점검 항목은 사업자별 보안 취약점과 관리체계, 이용자 보호 관련 법적 의무 준수 여부다.",
-    "알뜰폰은 가입자 관리, 요금 청구, 본인확인 등에서 이용자 개인정보를 처리하므로, 시스템이 뚫리면 개인정보 유출을 넘어 명의도용 같은 2차 피해로 이어질 수 있다. 알뜰폰 사업자는 자체 체크리스트로 본인확인 연동 시스템과 관리 계정 접근 통제를 우선 점검하는 것이 좋다. 기사에는 구체적인 사고 건수나 피해 규모가 제시되지 않았다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210183": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210183",
-   "title": "AWS, 기업용 AI 지출 통제하는 베드록 게이트웨이-스마트 라우팅 공개",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210183",
-   "published": "2026-12-11T14:59:03+09:00",
-   "summary": [
-    "AWS는 re:Invent 2026에서 기업의 AI 비용을 통제하는 아마존 베드록 게이트웨이와 스마트 라우팅 기능을 제한된 프리뷰로 공개했다. 에이전트 도입이 늘면서 추론 양의 편차와 지출 급증 문제가 커졌다는 배경이다.",
-    "베드록 게이트웨이는 사용자, 그룹, IAM 역할별로 달러 기준 지출 한도를 설정해 한도에 도달하면 요청을 모델에 닿기 전에 차단하고 관리자에게 알림을 보낸다. 모든 한도 변경은 CloudTrail에 기록되며, Okta와 Microsoft Entra ID 연동, 여러 AWS 계정 공유, 외부 및 자체 호스팅 모델 지원이 가능하다. 스마트 라우팅은 요청의 복잡도와 비용·품질 목표를 평가해 같은 모델 계열 안에서 적절한 모델을 고르며, 초기 테스트에서 응답 품질을 유지하면서 추론 비용을 40~50% 낮췄다.",
-    "분데스리가는 질문 난이도에 따라 모델을 나눠 팬 컴패니언 서비스 비용을 35% 줄였고, 먼데이닷컴은 코딩과 문서 처리 비용을 평균 57% 절감했다. 2026년 10월 기준 베드록 활성 고객은 30만 명을 넘었다. 기업 AI 운영팀은 팀별 예산 한도와 모델 라우팅을 함께 설계하면 비용 통제 효과를 기대할 수 있다. 다만 두 기능은 프리뷰 단계라 도입 전 검증이 필요하다."
-   ],
-   "source": "데일리시큐",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210182": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210182",
-   "title": "가트너, 2027년 전 세계 기업용 스마트 로봇 매출 71.1조 원 전망",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210182",
-   "published": "2026-12-11T14:56:20+09:00",
-   "summary": [
-    "가트너(Gartner)가 2027년 전 세계 기업용 스마트 로봇 소프트웨어, 하드웨어 및 서비스 매출이 올해 420억 달러(약 55.3조 원)보다 28.6% 늘어난 540억 달러(약 71.1조 원)에 이를 것이라고 11일 발표했다.이선 차이(Ethan Cai) 가트너 수석 애널리스트는 “단일 기능 로봇 도입은 이어지겠지만 시장 내 입지는 매년 줄어들고 있다”며 “지난 3년간 다기능 로봇에 점유율을 내주고 있으며, 휴머노이드 로봇과 사족보행 로봇, 협동 로봇(Cobot)이 산업 전반의 운영 방식을 바꿀 것”이라고 말했다.다기능 로봇("
-   ],
-   "source": "데일리시큐",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210180": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210180",
-   "title": "시선AI, 일본 테크노블러드와 AI 코딩·보안 솔루션 공급 계약 체결",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210180",
-   "published": "2026-12-11T14:51:31+09:00",
-   "summary": [
-    "인공지능 기업 시선AI(대표 남운성)가 일본 IT 솔루션 기업 테크노블러드(회장 류일영)와 전략적 파트너십 및 솔루션 공급 계약을 맺고 일본 기업용 AI·보안 시장 진출에 나선다고 11일 밝혔다.이번 계약에 따라 양사는 시선AI의 폐쇄망 특화 AI 코딩 에이전트 '인트라젠엑스(IntraGenX)'와 얼굴인식 기반 지속인증 화면정보 보호 솔루션 '씨유온(SEEU ON)'을 일본 시장에 공급한다. 현지 영업과 마케팅을 공동 추진하며 판매와 확산에도 협력할 계획이다.테크노블러드는 일본 넷카페(PC방) 시장에서 90% 이상의 점유율을 보유"
-   ],
-   "source": "데일리시큐",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210179": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210179",
-   "title": "더존비즈온, 한국AI서비스학회 컨퍼런스서 기업용 AI 적용 방향 공유",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210179",
-   "published": "2026-12-11T14:46:09+09:00",
-   "summary": [
-    "더존비즈온(공동대표 이강수·지용구)이 11일 서울 강남구 한국과학기술회관에서 열린 ‘한국AI서비스학회 2026 학술대회 및 서비스강국코리아 2026 그랜드컨퍼런스’에 참여해 기업용 AI 적용 방향과 생태계 협력 사례를 소개했다.이번 행사는 한국AI서비스학회와 산업연구원(KIET), 서비스강국코리아가 ‘AI서비스 G1 대한민국’을 주제로 공동 주최했다. 학술·전략, 산업 초청, 학술논문 등 3개 트랙에서 학계와 산업계, 공공 부문 전문가들이 AI 서비스 이론과 현장 사례를 공유했다. 개회식에서는 AI서비스강국코리아 추진본부 발족식과"
-   ],
-   "source": "데일리시큐",
-   "cat": "ai",
-   "score": 1,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210178": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210178",
-   "title": "케이사인, 인공위성 통신 인프라 대상 양자내성암호 실증 성과 발표",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210178",
-   "published": "2026-12-11T14:42:09+09:00",
-   "summary": [
-    "케이사인(대표 구자동, 최현철)이 지난 9일 서울 시그니엘 서울에서 열린 ‘2026 양자내성암호 전환 성과공유회’에서 우주 분야 양자내성암호(PQC) 시범전환 사업 성과를 발표했다고 11일 밝혔다.이번 행사는 과학기술정보통신부가 주최하고 한국인터넷진흥원(KISA)이 주관했다. 올해 추진된 분야별 양자내성암호 시범전환 사업 결과와 적용 사례를 공유하기 위해 마련됐으며, 케이사인에서는 연구책임자인 송상헌 수석이 우주 분야의 ‘인공위성 통신 인프라’를 주제로 발표했다.케이사인은 올해 KISA의 ‘양자내성암호 시범전환 지원사업’ 우주 분야"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 2,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210177": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210177",
-   "title": "체크멀, ‘2026년 가족친화기업 인증’ 획득...일·가정 양립 문화 정착",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210177",
-   "published": "2026-12-11T14:38:02+09:00",
-   "summary": [
-    "체크멀(대표 김소정)이 성평등가족부로부터 ‘2026년 가족친화기업 인증’을 받았다고 11일 밝혔다.가족친화기업 인증은 근로자의 일과 가정생활 조화를 돕기 위해 관련 제도를 모범적으로 운영하는 기업과 기관을 심사해 부여하는 제도다. 체크멀은 한국경영인증원의 심사를 거쳐 제도 운영 현황과 구성원 지원 체계를 평가받았다. 지난 11월 고용노동부의 ‘일·생활 균형 우수기업’으로 선정된 데 이어 가족친화기업 인증까지 받으며 근무 환경 전반의 성과를 인정받았다.체크멀은 구성원의 생애주기와 생활 여건을 고려한 제도를 운영 중이다. 출산휴가와 육"
-   ],
-   "source": "데일리시큐",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210176": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210176",
-   "title": "대법원 비공개 판례 데이터 21건 유출…29명 성명·형선고 내역 노출",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210176",
-   "published": "2026-12-11T14:27:53+09:00",
-   "summary": [
-    "대법원 판례 검색 서비스에서 외부 이용자가 정상적이지 않은 우회 경로로 비공개 대상 판례 데이터를 열람해 개인정보가 유출되었다. 법원행정처는 10일 안내문을 통해 사고 사실을 밝혔다.",
-    "법원행정처는 지난 7일 오후 3시 57분경 사법정보공개포털 종합법률정보 판례 검색에서 이 사실을 확인했다. 유출된 데이터는 2025년 1월 9일부터 2026년 6월 25일까지 선고된 대법원 판례 21건이며, 여기에 포함된 29명의 성명과 1명의 형선고 내역이 노출되었다. 법원행정처는 시스템을 개선하고 열람자에게 데이터 삭제를 요청해 삭제 사실을 확인했다고 밝혔다.",
-    "반면 취약점의 구체적 내용, 최초 발생 시점, 열람 이용자 수, 외부 복제와 재유포 여부, 삭제 검증 방식은 공개하지 않았다. 판례와 성명이 결합되면 신원과 사건 사실이 드러날 수 있어 2차 피해 우려가 크다. 공개 대상과 비공개 대상을 나누는 접근통제 체계의 문제를 규명하는 것이 핵심 과제다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210175": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210175",
-   "title": "테이텀, ‘2026 정보보호산업인의 밤’서 과기정통부 장관 표창-장관상 동시 수상",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210175",
-   "published": "2026-12-11T14:20:31+09:00",
-   "summary": [
-    "테이텀(대표 양혁재)이 지난 9일 서울 양재동 엘타워에서 열린 ‘2026 정보보호산업인의 밤’에서 정보보호산업발전 유공 과학기술정보통신부 장관 표창과 우수 정보보호 기술 선정 장관상을 받았다고 11일 밝혔다.정보보호산업인의 밤은 과학기술정보통신부가 주최하고 한국정보보호산업협회(KISIA)가 주관하는 행사다. 한 해 동안 국내 정보보호산업 발전에 기여한 기업과 관계자를 격려하기 위해 마련됐으며, 올해 행사는 개회 선언, 환영사와 축사, 시상식, 만찬 순으로 진행됐다.테이텀은 이번 시상식에서 산업 발전 기여도와 보안 기술 경쟁력을 동시"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 1,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210174": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210174",
-   "title": "라온메타, 한국동물보건사협회와 AI 기반 가상실습 교육 협력 체결",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210174",
-   "published": "2026-12-11T14:06:29+09:00",
-   "summary": [
-    "라온시큐어 자회사 라온메타(대표 이순형)는 사단법인 한국동물보건사협회(협회장 김수연)와 AI 동물보건 가상실습 교육 콘텐츠 공동 개발 및 확산을 위한 업무협약을 맺었다고 11일 밝혔다.이번 협약은 동물보건사 양성에 필요한 임상실습의 현실적 한계를 AI와 확장현실(XR) 기반 가상실습 기술로 보완하기 위해 마련됐다. 양측은 라온메타의 AI·가상융합 실습 플랫폼 '메타데미'를 활용해 실무 역량을 높이는 콘텐츠를 공동 개발하고 교육 현장에 보급하기로 했다.동물보건사는 동물 간호와 진료 보조 업무를 수행하는 전문 인력이다. 실무 능력을 키"
-   ],
-   "source": "데일리시큐",
-   "cat": "ai",
-   "score": 1,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210173": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210173",
-   "title": "[단독] 더스트아이, 국내 화장품 쇼핑몰 해킹 정황 탐지...중국 해커 \"16만여 건 탈취\" 주장...AI 공격 도구 '아르텍스' 사용 추정",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210173",
-   "published": "2026-12-11T14:03:02+09:00",
-   "summary": [
-    "씨엔시큐리티의 위협 인텔리전스 플랫폼 더스트아이(DustEYE)가 국내 화장품 쇼핑몰 935(935.co.kr)를 겨냥한 해킹 의혹을 탐지했다. 해커는 텔레그램에서 회원정보 16만 4,622건과 평문 비밀번호, 관리자 계정 8개를 확보했다고 주장했다.",
-    "해커는 9월 18일 관리자 페이지 접근 권한을 판매한다는 게시물을 올리고, 회원정보와 주문내역을 조회하는 영상을 공개했다. 12월 10일에는 보고서를 공유했는데, 전체 공격 진행률 72%, 회원 데이터 확보 목표 달성률 82%로 적혀 있었다. 신분증과 통장 사진 저장 경로가 15,943명분에 해당한다고 주장했지만, 실제 유출 규모와 이미지 유출 여부는 확인되지 않았다.",
-    "보고서의 'fact#210', 'finding#154' 같은 식별자 구조가 중국산 AI 자동화 침투 도구 ARTEX와 유사하다는 분석이 있다. ARTEX는 여러 AI가 역할을 나눠 취약점 탐색과 도구 실행, 다음 작업 결정까지 수행하며, 크라우드스트라이크와 마이크로소프트도 이 도구의 악용 사례를 보고했다. 다만 실제 사용 도구와 모델은 특정되지 않았다. 쇼핑몰 운영사는 관리자 접속 기록과 DB 반출 이력을 점검하고 피해 여부를 공식 확인해야 한다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210172": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210172",
-   "title": "AI스페라, 2027년 병역지정업체 선정...AI·보안 인재 영입 본격화",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210172",
-   "published": "2026-12-11T13:52:54+09:00",
-   "summary": [
-    "AI스페라(대표 강병탁)가 병무청의 ‘2027년 병역지정업체(산업체)’에 선정됐다고 11일 밝혔다.산업기능요원 제도는 국가 산업 발전을 위해 일정 자격을 갖춘 병역의무자가 병역지정업체에서 근무하며 병역의무를 이행하는 제도다. AI스페라는 이번 선정을 계기로 AI와 사이버 보안 분야의 기술 인재를 확보하고 전문 인력 육성에 나설 계획이다.AI스페라는 자체 개발한 사이버 위협 인텔리전스 플랫폼 ‘크리미널 IP(Criminal IP)’를 중심으로 전 세계 인터넷상의 위협 데이터를 수집·분석해 기업과 기관의 위협 탐지와 대응을 돕고 있다."
-   ],
-   "source": "데일리시큐",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210171": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210171",
-   "title": "시큐리티스코어카드, 협력사 양자내성 암호 적용 여부 무료 점검 기능 공개",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210171",
-   "published": "2026-12-11T13:45:34+09:00",
-   "summary": [
-    "제3자 위험 관리(TPRM) 기업 시큐리티스코어카드(지사장 우청하)는 기업과 협력업체의 인터넷 공개 서비스가 양자내성 키 교환을 지원하는지 확인하는 ‘퀀텀 레디니스(Quantum Readiness)’ 신호를 출시했다고 11일 밝혔다. 이번 기능은 모든 시큐리티스코어카드 고객에게 추가 비용 없이 제공된다.퀀텀 레디니스 신호는 양자컴퓨터 보안 위협에 대비해 현재 운영 중인 암호화 통신 서비스의 양자내성 키 교환 지원 여부를 점검한다. 정부 기관이나 기업은 협력업체의 스코어카드를 열어 특정 인터넷 공개 서비스의 지원 상태를 살필 수 있다"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 2,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210170": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210170",
-   "title": "과기정통부-KISIA, ‘2026 S-개발자 보안개발 세미나’ 개최",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210170",
-   "published": "2026-12-11T13:37:29+09:00",
-   "summary": [
-    "과학기술정보통신부와 한국정보보호산업협회(KISIA)는 지난 9일 웨스틴 서울 파르나스에서 ‘2026 S-개발자 보안개발 세미나’를 열었다고 밝혔다.S-개발자는 과기정통부가 주최하고 KISIA가 주관하는 보안 소프트웨어(SW) 개발 전문인력 양성과정이다. 교육생들은 교육 기간 보안 SW와 모듈의 설계부터 개발까지 전 과정을 직접 수행한다.이번 세미나는 S-개발자 4기의 프로젝트 성과를 공유하고 AI·정보보호 분야의 기술 동향을 나누기 위해 열렸다. 현장에는 교육생과 강사, 멘토, 교수, 정보보호 분야에 관심 있는 대학생 등 100여"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 2,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210169": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210169",
-   "title": "박천오 피앤피시큐어 대표, 과기정통부 장관 표창 수상",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210169",
-   "published": "2026-12-11T13:20:46+09:00",
-   "summary": [
-    "피앤피시큐어는 박천오 대표가 ‘2026 정보보호산업인의 밤’ 행사에서 정보보호산업 발전에 기여한 공로로 과학기술정보통신부 장관 표창을 받았다고 11일 밝혔다.박 대표는 통합 접근제어 및 계정관리(Unified-IAM) 제품인 ‘디비세이퍼(DBSAFER)’를 중심으로 국내 접근제어 기술 발전을 이끌고, 변화하는 보안 위협에 맞춘 신기술 개발을 이어온 점을 인정받았다.DBSAFER는 데이터베이스와 서버 등 주요 정보시스템의 접근제어와 계정관리를 하나로 묶은 보안 솔루션이다. 사용자 계정과 권한, 접속 경로, 작업 이력을 단일 체계에서"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 1,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210168": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210168",
-   "title": "티오리 '진트' 팀, 글로벌 클라우드 해킹 대회 '제로데이 클라우드 2026' 3위",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210168",
-   "published": "2026-12-11T13:16:03+09:00",
-   "summary": [
-    "티오리의 AI 보안 플랫폼 진트(Xint) 팀이 Wiz가 주최한 글로벌 클라우드 해킹 대회 '제로데이 클라우드 2026'에서 최종 3위를 기록했다. 대회는 12월 9일부터 10일까지 이틀간 열렸고, 참가팀은 클라우드와 컨테이너 핵심 오픈소스의 미공개 취약점을 실시간으로 공격 시연해 점수를 얻었다.",
-    "진트 팀은 출전한 3개 인프라 항목의 공격 시연에 모두 성공해 총상금 7만 5천 달러(약 1억 원)를 확보했다. 첫날에는 Ubuntu 커널 취약점으로 컨테이너를 탈출해 호스트 관리자 권한을 얻었고, containerd 이미지 탈출도 성공했다. 대회 전 준비한 코드가 패치되는 변수가 있었지만 3시간 만에 새 취약점을 찾아 재구성했다. 둘째 날에는 NVIDIA Container Toolkit에서 GPU 컨테이너 경계를 넘어 호스트에서 임의 코드를 실행했다.",
-    "대회에서 발견된 취약점은 각 프로젝트 개발진에 전달되어 패치로 이어진다. containerd 취약점은 Docker 환경에서도 동일하게 작동해 클라우드 운영 전반에 영향을 줄 수 있다. 클라우드와 AI 인프라에 쓰이는 오픈소스를 점검하는 조직은 이 취약점들의 패치 적용 여부를 확인할 필요가 있다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=38798": {
    "id": "https://news.hada.io/topic?id=38798",
    "title": "AI가 암호를 깼다는 소식, 어떤 암호가 왜 위험한지 톺아보기",
@@ -317,47 +56,6 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38794": {
-   "id": "https://news.hada.io/topic?id=38794",
-   "title": "코드를 시각화하면 큰 도움이 됨",
-   "link": "https://news.hada.io/topic?id=38794",
-   "published": "2026-12-11T14:38:07+09:00",
-   "summary": [
-    "LLM의 장황한 코드 설명과 과도하게 상세한 아티팩트 대신, atlas 로 구성 요소와 관계를 시각화해 저장소 구조를 이해함",
-    "시각화는 시스템 사용자, 주요 앱, 외부 서비스를 컨테이너 로 나타내고, 이들이 통신하거나 상호작용하는 방식을 연결선으로 보여줌"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38793": {
-   "id": "https://news.hada.io/topic?id=38793",
-   "title": "미국 정부와 프런티어 AI 연구소들이 오픈웨이트 AI 모델 퇴출을 서두른다는 소문",
-   "link": "https://news.hada.io/topic?id=38793",
-   "published": "2026-12-11T14:35:06+09:00",
-   "summary": [
-    "Franz Bruckhoff는 미국 정부와 프런티어 AI 연구소들이 오픈웨이트 모델 퇴출을 추진한다는 소문 을 전함. 확인된 정책 발표가 아니라 통화 후 들은 내용과 개인적 추정에 기반한 게시물임",
-    "예상되는 규제 방식은 고객확인(KYC) 의무와 거액의 벌금 위협임. 들은 바에 따르면 Hugging Face와 GitHub 같은 배포 플랫폼이 먼저 영향을 받고 이후 제한이 연쇄적으로 이어질 수 있음"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38792": {
-   "id": "https://news.hada.io/topic?id=38792",
-   "title": "창작자가 AI로 만들었다고 밝힌 히트곡 8곡에 AI Music 탐지기를 돌려 봤습니다",
-   "link": "https://news.hada.io/topic?id=38792",
-   "published": "2026-12-11T14:33:11+09:00",
-   "summary": [
-    "2026년 가장 많이 재생된 AI 곡 가운데 일부는 AI 사용을 공개한 채 만들어졌습니다. 머무르(MEOMURU)의 “꿈꾸던 어른이 되었나요?”는 멜론 TOP 100 정상에 올랐고 SBS 인기가요 1위에도 올랐는데, 제작진은 기본 작곡과 노래를 Suno가 맡았다고 밝혔습니다. 조선힙합은 영상 설명란에 작곡가를 “Suno”로 표기합니다. Xania Monet의 창작자 Telisha Jones는 Suno로 음악을 생성한다고 밝혔습니다. 그래서 이런 곡 여덟 곡에 AI Music Index 탐지기(M19 H1)를 돌려 보았고, AI로 표시하지 않은 두 곡을 포함해 모든 점수를 여기에 공개합니다. 탐지기는 저희가 만들었고, 결과 중 두 가지는 저희에게 유리하지 않습니다. 이 글은 AI 사용이 이미 공개된 곡으로 …"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
    "sent": true
   },
   "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html": {
@@ -422,20 +120,6 @@
    "source": "Bleeping",
    "cat": "security",
    "score": 5,
-   "sent": true
-  },
-  "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html": {
-   "id": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-   "title": "오픈소스 AI 해커가 된 아들? 풍자 에세이가 HN에서 화제",
-   "link": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-   "published": "2026-12-11T14:00:21+09:00",
-   "summary": [
-    "Hacker News에 공유된 'Is Your Son an Open Source AI Hacker?'는 아들이 AI 모델을 몰래 내려받아 실행한 사실을 알게 된 아버지의 이야기를 풍자한 글이다. 글은 AI 안전 통제와 오픈소스 모델 사용에 대한 과도한 우려를 비꼬는 형식이다.",
-    "글에 달린 가상 설문에서는 오픈소스 AI가 두려운 이유로 '아무도 돈을 내지 않는다'가 58%로 가장 많이 선택됐다. 게시글은 247포인트와 댓글 42개를 기록했다."
-   ],
-   "source": "HN",
-   "cat": "security",
-   "score": 3,
    "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210188": {
@@ -4658,6 +4342,64 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 2,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38970": {
+   "id": "https://news.hada.io/topic?id=38970",
+   "title": "Opus와 Sonnet, 스킬에 명시된 규칙을 반복해서 위반",
+   "link": "https://news.hada.io/topic?id=38970",
+   "published": "2026-12-14T13:37:44+09:00",
+   "summary": [
+    "최상위 모델을 쓰는 코딩 에이전트에서는 Superpowers 같은 스킬을 빼고 결과를 검증하는 스크립트만 남기는 편이 낫다는 권고가 나왔습니다. Opus와 Sonnet이 스킬에 명시된 규칙을 반복해서 어기는 문제가 배경입니다.",
+    "42개 실제 이슈를 대상으로 한 Codex 벤치마크에서 Superpowers를 적용하자 Sol과 Terra의 해결률이 떨어졌고, 세 모델 모두 실행 시간과 비용이 늘었습니다. 반면 가장 성능이 낮은 Luna만 해결률이 27.4%에서 34.5%로 올랐습니다.",
+    "Hatamoto 개발 과정에서는 7주 동안 스킬 절차를 어겨 도구 호출이 차단된 사례가 3,787건에 달했습니다. 글은 테스트와 리뷰 결과를 스크립트로 검사하는 방식이 스킬 지시보다 안정적이라는 점을 실무 시사점으로 제시합니다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38969": {
+   "id": "https://news.hada.io/topic?id=38969",
+   "title": "젊은 시청자들, AI가 만든 콘텐츠에 빠르게 흥미를 잃고 있다",
+   "link": "https://news.hada.io/topic?id=38969",
+   "published": "2026-12-14T13:34:44+09:00",
+   "summary": [
+    "미국 알파세대와 Z세대는 2025년 5월부터 11월까지 6개월 사이 영화와 TV 제작에서 AI를 활용하는 11개 조사 항목 모두에서 거부감이 커짐",
+    "AI가 각본을 썼다는 사실을 알았을 때 시청 의향이 줄어든다는 응답이 늘어난다는 응답보다 13%p 더 많았음"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38968": {
+   "id": "https://news.hada.io/topic?id=38968",
+   "title": "Show GN: ocr-rs – Rust로 만든 로컬 AI OCR, 수식·표·차트 인식 및 MCP 지원",
+   "link": "https://news.hada.io/topic?id=38968",
+   "published": "2026-12-14T13:28:12+09:00",
+   "summary": [
+    "이미지와 PDF를 Markdown, HTML, 검색 가능한 PDF 등으로 변환하는 오픈소스 Windows OCR 프로그램 ocr-rs가 공개되었습니다. 기존 OCR 라이브러리는 Python 환경이나 별도 추론 서버 구성이 필요한 경우가 많아, 이를 줄이기 위해 개발되었습니다.",
+    "Rust와 GPUI로 만든 독립 실행형 데스크톱 앱이며, PaddleOCR-VL 1.8 기반 문서 인식과 PP-DocLayoutV4 레이아웃 분석, PP-OCRv6 텍스트 검출을 사용합니다. 한국어를 포함한 다국어와 일본어 세로쓰기를 인식하고, 수식은 LaTeX, 표는 Markdown으로 변환합니다.",
+    "차트 데이터 추출과 일부 차트 재구성도 지원하며, 제목에 따르면 MCP도 지원합니다. 서버 구성 없이 로컬에서 문서를 디지털화하려는 개발자나 연구자에게 유용한 도구입니다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://d2.naver.com/helloworld/3951194": {
+   "id": "https://d2.naver.com/helloworld/3951194",
+   "title": "실사 느낌 광고 영상 제작을 위한 harness MCP 기반 프롬프팅",
+   "link": "https://d2.naver.com/helloworld/3951194",
+   "published": "2026-12-14T13:33:37+09:00",
+   "summary": [
+    "네이버 사내 행사 NAVER Engineering Day 10th에서 발표된 세션으로, 실사에 가까운 AI 인물을 만들고 이를 활용해 긴 영상을 제작하는 프롬프트 작성 방법을 다룹니다.",
+    "목차는 실사 같은 AI 사진, MCP Registry, 시각적 프롬프팅, 광고 이미지와 영상 제작, K-pop 댄스 쇼츠 순서로 구성되어 있습니다. 본문 정보가 제한적이라 구체적인 수치나 도구 버전은 확인되지 않습니다."
+   ],
+   "source": "네이버D2",
+   "cat": "ai",
+   "score": 3,
    "sent": false
   }
  },
