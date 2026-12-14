@@ -1,76 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=38786": {
-   "id": "https://news.hada.io/topic?id=38786",
-   "title": "libexpat과 Sorona.xyz는 같은 팀이 아님",
-   "link": "https://news.hada.io/topic?id=38786",
-   "published": "2026-12-11T12:01:09+09:00",
-   "summary": [
-    "Sorona.xyz가 libexpat 등 오픈소스 프로젝트의 버그 바운티를 운영하지만, libexpat 측은 취약점을 Sorona가 아닌 해당 프로젝트에 직접 신고해 달라고 밝히며 두 조직이 같은 팀이 아님을 분명히 했다.",
-    "Sorona 약관에 따르면 제출 내용은 기밀로 취급되지 않으며, 영향받는 공급업체, 고객, 정보 파트너 등 제3자에게 공유하거나 판매될 수 있다. 공개 여부와 시점, 대상도 Sorona가 통제하며 제출자는 허용 없이 공개할 수 없다.",
-    "libexpat 측은 이런 조건 때문에 취약점이 프로젝트에 제때 전달된다는 보장이 없다고 판단했다. 보안 연구자는 버그 바운티 참여 전에 공유와 공개 조항을 확인하고, 오픈소스 취약점은 해당 프로젝트의 보안 채널로 제보하는 것이 안전하다."
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38785": {
-   "id": "https://news.hada.io/topic?id=38785",
-   "title": "넷북을 다시 만들어 주세요",
-   "link": "https://news.hada.io/topic?id=38785",
-   "published": "2026-12-11T11:32:57+09:00",
-   "summary": [
-    "태블릿과 경량 노트북이 넷북 시장을 대체했지만, 가방에 들어가는 크기에 제대로 된 키보드와 USB 포트 를 갖춘 작은 글쓰기용 노트북을 쓸 이용자도 있을 것으로 봄",
-    "Eee PC 는 작은 화면과 물리 키보드를 갖춰 이동 중 블로그 글을 쓰기에 만족스러웠던 기기이며, 원하는 것은 책상이나 주변기기 없이 꺼내 쓸 수 있는 비슷한 크기의 노트북임"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38784": {
-   "id": "https://news.hada.io/topic?id=38784",
-   "title": "Show GN: FloatWeb+ – 웹사이트를 떠 있는 창으로 (항상 위·반투명·클릭 통과, Windows/Android)",
-   "link": "https://news.hada.io/topic?id=38784",
-   "published": "2026-12-11T11:08:52+09:00",
-   "summary": [
-    "저장한 사이트마다 별도의 작은 창(WebView2), 창별 '항상 위에 표시'",
-    "창 투명도 + 클릭 통과: 클릭이 창을 지나 아래 앱으로 감 → 창 아래에서 바로 입력 가능"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38783": {
-   "id": "https://news.hada.io/topic?id=38783",
-   "title": "Show GN: commercial-license-skill - AI로 만든 앱, 배포 버튼 앞에서 멈춘 이야기",
-   "link": "https://news.hada.io/topic?id=38783",
-   "published": "2026-12-11T11:02:38+09:00",
-   "summary": [
-    "AI에게 앱을 만들어달라고 했다. 화면도 기능도 금방 나왔다. 배포 버튼만 누르면 끝인 줄 알았다. 그런데 의존성 목록을 열어보니 낯선 이름이 수십 개였다. MIT도 있고 Apache도 있고, GPL·AGPL도 섞여 있었다. 하나라도 팀 정책을 어기면 배포 권한이 사라져 계속 배포하는 것이 저작권 침해가 될 수 있다는 걸 그때 알았다. 실제 사례도 있다. 2024년 프랑스 법원은 GPL 위반에 86만 유로를 물렸고, 미국의 BusyBox 소송들은 소스 공개와 합의금으로 끝났다. 판매 금지까지 나온 사례도 있다. 법률 자문이 아니라, 배포 전에 확인하라는 이야기다. 그래서 배포 전에 꼭 실행하는 습관을 만들었다. commercial-license-skill 1.0.0은 프로젝트를 스캔해 팀 라이선스 정책에 …"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210167": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210167",
-   "title": "랜섬웨어 조직 메타인크립터, 국내 기업 2곳 해킹 주장…총 100만 달러 요구",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210167",
-   "published": "2026-12-11T12:44:44+09:00",
-   "summary": [
-    "랜섬웨어 조직 메타인크립터(MetaEncryptor)가 국내 기업 Gnsoft Co., Ltd.와 SM Information Co., Ltd.를 해킹했다고 주장하며 각각 50만 달러, 총 100만 달러를 요구한 것으로 확인됐다. 데일리시큐가 해외 위협 인텔리전스 플랫폼 랜섬룩과 다크아이 자료를 조사해 파악했다.",
-    "두 게시물에는 동일하게 12월 3일 날짜와 50만 달러 요구액이 적혀 있지만 이 날짜가 실제 침해일인지는 확인되지 않았다. SM Information은 12월 7일 다크아이에서도 피해 주장 게시물이 수집됐다.",
-    "실제 시스템 침해, 데이터 유출 규모, 랜섬웨어 감염 여부, 신고 여부는 확인되지 않았고 기업 측 공식 입장도 없다. 피해 주장 게시물은 공격자의 주장이라 독립적 증거가 아니므로 관련 기업과 관계기관의 확인이 필요하다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=38790": {
    "id": "https://news.hada.io/topic?id=38790",
    "title": "Show GN: 수영단 - 레벨테스트로 시작 위치를 정해 주는 수능 영단어 앱",
@@ -99,21 +28,6 @@
    "score": 0,
    "sent": false
   },
-  "https://news.hada.io/topic?id=38788": {
-   "id": "https://news.hada.io/topic?id=38788",
-   "title": "Grafana, 관측 가능성을 위한 오픈 웨이트 모델 공개",
-   "link": "https://news.hada.io/topic?id=38788",
-   "published": "2026-12-11T12:32:00+09:00",
-   "summary": [
-    "Grafana Labs가 대시보드 작성과 장애 조사를 수행하는 O11y-1 Flash와, AI 에이전트가 사용자 요청을 제대로 수행했는지 평가하는 Gavel-1 모델군을 공개했다. 관측 가능성 업무를 전문으로 하는 모델을 오픈 웨이트로 내놓은 사례다.",
-    "O11y-1 Flash는 Qwen3.8-27B를 Grafana 에이전트 작업 데이터로 미세 조정한 모델이며, 자체 인프라에서 실행할 수 있고 Apache 2.0 라이선스로 수정이 가능하다. 공개 벤치마크 o11y-bench에서 64개 과제 중 52개를 세 번 시도 모두 성공해 81.3%를 기록했고, 공식 순위표에 오른 Qwen3.8-27B 최고 점수 64.1%보다 높다.",
-    "Gavel-1은 에이전트 대화마다 실패, 부분 성공, 성공의 확률을 산출하는 평가 모델이다. 운영 환경의 AI 에이전트 품질을 자동으로 채점할 수 있어, 사내 모니터링 도구에 에이전트를 도입하려는 팀은 자체 인프라에서 두 모델을 함께 검토해 볼 만하다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
   "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html": {
    "id": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
    "title": "마이크로소프트, 실제 공격에 악용된 IIS 원격 코드 실행 취약점 긴급 패치",
@@ -127,21 +41,6 @@
    "source": "THN",
    "cat": "security",
    "score": 5,
-   "sent": true
-  },
-  "https://twitter.com/franzbruckhoff/status/2130839147124519241": {
-   "id": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
-   "title": "미국 정부와 프런티어 AI 기업들이 오픈 웨이트 AI 모델을 서둘러 차단하려 한다는 주장",
-   "link": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
-   "published": "2026-12-11T11:39:54+09:00",
-   "summary": [
-    "이 글은 Franz Bruckhoff의 소셜 게시물을 공유한 Hacker News 항목으로, 미국 정부와 프런티어 AI 기업들이 오픈 웨이트 모델을 제한하려 한다는 소문을 전한다. 원문은 확인되지 않은 루머를 근거로 한 주장이며, 법안이 통과되었다는 사실은 명시되지 않았다.",
-    "게시물은 배경으로 프런티어 기업들의 인프라 투자 부채 재융자 부담, 오픈 웨이트 모델이 사이버보안 연구에 쓰일 수 있다는 점, 국가별 주권 AI 구축 가능성을 들었다. 규제 방식으로는 Hugging Face와 GitHub 같은 배포 플랫폼에 KYC를 강제하고 막대한 벌금으로 위협하는 시나리오를 제시했다.",
-    "이 주장은 검증되지 않은 소문에 기반하므로 사실로 받아들이기 어렵다. 다만 실무자는 모델 가중치와 추론 도구의 의존 경로가 특정 플랫폼에 묶여 있지 않은지 점검하고, 규제 동향을 주시할 필요는 있다. 글에 언급된 모델 목록과 하드웨어 요구 사항도 출처가 명확하지 않다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 3,
    "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210181": {
@@ -4510,6 +4409,255 @@
    "source": "KISA",
    "cat": "security",
    "score": 5,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38967": {
+   "id": "https://news.hada.io/topic?id=38967",
+   "title": "OnePlus Pad 2 Pro에서 네이티브로 구동하는 macOS",
+   "link": "https://news.hada.io/topic?id=38967",
+   "published": "2026-12-14T12:37:59+09:00",
+   "summary": [
+    "XNU 커널 이 가상화 계층 없이 태블릿 하드웨어를 직접 제어해 macOS 27.3 개발자 베타를 실행하는 오픈소스 프로젝트임",
+    "Snapdragon 8 Elite 의 코어 8개를 모두 활용해 Apple M2와 M3 사이의 CPU 성능을 내며, Adreno 830 GPU로 하드웨어 그래픽 가속을 지원함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38966": {
+   "id": "https://news.hada.io/topic?id=38966",
+   "title": "Dropbear SSH 타이밍 유출로 ECDSA 개인 키 추출 가능 (CVE-2026-146431)",
+   "link": "https://news.hada.io/topic?id=38966",
+   "published": "2026-12-14T12:34:59+09:00",
+   "summary": [
+    "CVE-2026-146431은 경량 SSH 서버 Dropbear SSH에서 타이밍 정보가 유출되어 ECDSA 개인 키를 추출할 수 있는 취약점으로, 확인되는 정보는 제목에 담긴 내용이 전부다.",
+    "본문에는 제목과 같은 문장만 있어 영향받는 Dropbear 버전, 공격 조건, 패치 배포 여부는 확인되지 않는다.",
+    "개인 키가 노출되면 서버 신원이 위조될 위험이 있으므로 Dropbear를 쓰는 서버와 임베디드 장비 운영자는 업데이트 상태를 우선 점검하는 것이 바람직하다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38964": {
+   "id": "https://news.hada.io/topic?id=38964",
+   "title": "WithHuman: 코딩 에이전트 Tool Call을 실행 전 검증하는 오픈소스 보안 엔진",
+   "link": "https://news.hada.io/topic?id=38964",
+   "published": "2026-12-14T12:04:16+09:00",
+   "summary": [
+    "Claude Code, Codex, Cursor 같은 코딩 에이전트의 Tool Call이 사용자가 요청한 범위 안에 있는지 실행 전에 검사하고, 벗어나면 차단하는 오픈소스 보안 엔진이다. 라이선스는 MIT다.",
+    "웹 데모(withhuman.org/try)에서 설치 없이 Claude Code 세션을 실행해 어떤 호출이 왜 차단되는지 확인할 수 있으며, macOS에서는 brew로 바로 설치할 수 있다.",
+    "에이전트가 셸 명령이나 파일 수정 권한을 갖는 상황에서 요청 범위를 벗어난 동작을 사후 로그가 아니라 실행 전에 막을 수 있다는 점이 실무적 의미다. 본문에는 정책 상세나 성능 수치는 나와 있지 않다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38962": {
+   "id": "https://news.hada.io/topic?id=38962",
+   "title": "랍스터에 대한 고찰(2004) [PDF]",
+   "link": "https://news.hada.io/topic?id=38962",
+   "published": "2026-12-14T11:36:56+09:00",
+   "summary": [
+    "랍스터에 대한 고찰(2004) [PDF]"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38961": {
+   "id": "https://news.hada.io/topic?id=38961",
+   "title": "내가 Canonical을 떠나는 이유",
+   "link": "https://news.hada.io/topic?id=38961",
+   "published": "2026-12-14T11:33:56+09:00",
+   "summary": [
+    "Canonical에서 5년 반 동안 문서화를 총괄한 Daniele Procida가 2026년 12월 31일 퇴사 하고, 2027년에는 나미비아의 오픈소스 활동 에 전념할 계획임",
+    "재직 기간 전체 직원이 650명에서 1,650명으로 늘어나는 동안 문서화 팀은 4명에서 40명으로 성장 했으며, 채용 규모도 계속 확대되고 있음"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/": {
+   "id": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+   "title": "Young viewers are losing interest in AI-made content",
+   "link": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+   "published": "2026-12-14T10:37:28+09:00",
+   "summary": [
+    "Article URL: https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/ Comments URL: https://news.ycombinator.com/item?id=50883914 Points: 104 # Comments: 113"
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://nvd.nist.gov/vuln/detail/cve-2026-146431": {
+   "id": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
+   "title": "Dropbear SSH 타이밍 유출로 ECDSA 개인 키 추출 가능 (CVE-2026-146431, HN)",
+   "link": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
+   "published": "2026-12-14T09:31:21+09:00",
+   "summary": [
+    "Hacker News에 CVE-2026-146431 게시물이 올라와 Dropbear SSH의 타이밍 정보 유출로 ECDSA 개인 키를 추출할 수 있는 취약점이 공유됐다.",
+    "원문 링크는 NVD 취약점 상세 페이지이며, 게시 시점 기준 151포인트와 댓글 46개를 기록했다. 본문에는 공격 기법이나 영향 버전이 포함되지 않았다.",
+    "커뮤니티 반응이 적지 않은 만큼 Dropbear를 사용하는 장비 운영자는 NVD 정보와 벤더 패치 상태를 함께 확인하는 것이 좋다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://free.law/justice-initiatives/litigant-portal/": {
+   "id": "https://free.law/justice-initiatives/litigant-portal/",
+   "title": "A guide through civil court for people who show up alone",
+   "link": "https://free.law/justice-initiatives/litigant-portal/",
+   "published": "2026-12-13T13:08:35+09:00",
+   "summary": [
+    "Article URL: https://free.law/justice-initiatives/litigant-portal/ Comments URL: https://news.ycombinator.com/item?id=50872748 Points: 120 # Comments: 29"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/": {
+   "id": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
+   "title": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
+   "link": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
+   "published": "2026-12-11T20:08:44+09:00",
+   "summary": [
+    "Article URL: https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/ Comments URL: https://news.ycombinator.com/item?id=50851402 Points: 109 # Comments: 43"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210232": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210232",
+   "title": "[부고] 윤덕상 굿모닝아이텍 전무 모친상",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210232",
+   "published": "2026-12-14T12:05:10+09:00",
+   "summary": [
+    "윤덕상 굿모닝아이텍 모친상故 김영열 (96세) / 2026년 12월 13일 소천■모바일부고장 링크: 클릭■입관일: 2026년 12월 15일(화) 13시 00분■발인일: 2026년 12월 16일(수) 06시 30분■장례식장: 고려대학교 안암병원장례식장 301호■1차 장지: 서울추모공원■2차 장지: 이천호국원■아들: 윤덕상, 윤기상■며느리: 최혜옥, 박은주■딸: 윤종복, 윤종현, 윤종근, 윤미상■사위: 차병우, 강성석■손: 윤현명, 윤현승, 윤현영, 윤현서, 윤현지, 서광훈, 서신희, 차성헌, 차예송, 강혜현, 강건구, 송영빈, 송영진"
+   ],
+   "source": "데일리시큐",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210231": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210231",
+   "title": "KISIA, 2026년 ICT융합산업보안 인력양성 사업 성료…전문인재 538명 배출",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210231",
+   "published": "2026-12-14T11:43:45+09:00",
+   "summary": [
+    "한국정보보호산업협회(KISIA, 회장 김진수)가 과학기술정보통신부 주최로 추진한 ‘2026년 ICT융합산업보안 인력양성 사업’을 마무리했다. 인공지능(AI)과 클라우드, 소프트웨어(SW) 공급망 등 산업별 보안 교육을 통해 총 538명의 수료생을 배출했으며, 제로트러스트 보안 교육 신설과 대학생 연구 프로젝트 운영을 통해 실무 중심의 보안 인재 양성 기반을 확대했다.KISIA는 올해 4월부터 11월까지 AI, 클라우드, SW 공급망, 블록체인, 스마트 자동차, 제조, 홈가전, 의료 등 기존 8개 분야에 제로트러스트 보안을 추가해 총"
+   ],
+   "source": "데일리시큐",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210230": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210230",
+   "title": "S2W, AI 소스코드 재작성 공격에도 워터마크 탐지율 97.1%…국제 보안학회서 발표",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210230",
+   "published": "2026-12-14T11:40:07+09:00",
+   "summary": [
+    "S2W 황인욱 이사가 7일부터 11일(현지시간)까지 미국 로스앤젤레스에서 열린 IEEE ACSAC 2026에서 생성형 AI 시대의 소스코드 저작권 보호 연구 성과를 발표했다. AI 코딩 에이전트로 기존 코드를 재작성해 저작권 식별 정보를 지우는 문제가 새로운 보안 과제로 떠올랐기 때문이다.",
+    "연구진은 구조적 정규화와 LLM 기반 재작성을 결합한 워터마킹 기술 SWIFT를 제안했다. 기존 기술은 변수명 같은 표면 요소에 의존해 LLM 재작성만으로도 워터마크가 쉽게 제거됐다.",
+    "실제 소프트웨어 프로젝트 3개에서 LLM 기반 워터마크 제거 공격을 실험한 결과, 기존 기술의 탐지 정확도는 0%까지 떨어졌지만 SWIFT는 97.1% 이상을 유지했다. 기업의 소스코드 출처 확인, 지식재산권 보호, 라이선스 위반 조사에 활용될 가능성이 있다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210228": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210228",
+   "title": "안랩 이명수 팀장, AI 위협 분석·민관 공동 대응 공로 ‘한국인터넷진흥원장 표창’ 수상",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210228",
+   "published": "2026-12-14T11:35:39+09:00",
+   "summary": [
+    "안랩(대표 강석균)은 이명수 ASEC A-FIRST팀장이 지난 11일 서울 여의도 국회의원회관에서 열린 ‘제17회 시큐어코리아(SecureKorea) 2026 컨퍼런스’에서 한국인터넷진흥원(KISA) 원장 표창을 수상했다고 14일 밝혔다.이명수 팀장은 안랩의 침해사고 대응 및 위협 인텔리전스 전담 조직인 A-FIRST팀을 이끌며 국가배후 해킹과 랜섬웨어의 연계 정황을 분석하고, AI 기반 신종 사이버 위협에 대한 대응 정보를 제공한 공로를 인정받았다.특히 침해사고 현장에서 확보한 기술 분석 결과를 정부기관 및 민간기업과 공유해 공동"
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 2,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210227": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210227",
+   "title": "KX넥스지, 성평등가족부 ‘2026년 가족친화인증기업’ 선정",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210227",
+   "published": "2026-12-14T11:32:31+09:00",
+   "summary": [
+    "AI·양자 보안 플랫폼 기업 KX넥스지(대표 고태진)가 임직원의 일·가정 양립 지원과 가족친화적 기업문화 조성 노력을 인정받아 성평등가족부가 주관하는 ‘2026년 가족친화인증기업’에 선정됐다고 밝혔다.가족친화인증은 ‘가족친화 사회환경의 조성 촉진에 관한 법률’에 따라 가족친화제도를 모범적으로 운영하는 기업과 공공기관에 부여하는 국가 인증제도다. 출산 및 양육 지원, 일·가정 양립 지원제도, 가족친화적 직장문화 조성 등을 종합적으로 평가해 선정한다.KX넥스지는 임직원이 안정적인 환경에서 근무할 수 있도록 출산휴가, 육아휴직, 임신기"
+   ],
+   "source": "데일리시큐",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210226": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210226",
+   "title": "마이크로소프트, 2027년 AI 시대 7대 질문 공개…“AI 에이전트, 기업의 새로운 내부자”",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210226",
+   "published": "2026-12-14T11:27:42+09:00",
+   "summary": [
+    "마이크로소프트가 14일 '2027년을 향한 7가지 질문'을 공개하며, AI 산업의 논의가 성능에서 업무, 연구, 의료, 안전에 미치는 영향으로 이동할 것이라고 전망했다. 7개 분야는 AI 에이전트 보안, 업무 환경, 과학적 발견, 소프트웨어 개발, 의료 초지능, 연구 혁신, 사이버범죄 대응이다.",
+    "마이크로소프트는 AI 에이전트가 기업 내부 데이터와 애플리케이션에 접근하면서 조직의 '새로운 내부자'가 되고 있다고 분석했다. 신원·네트워크 접근 관리 부문 나딤 압도 부사장은 에이전트의 행동을 개별 작업마다 관찰하고 평가해야 한다고 강조했다.",
+    "깃허브에는 올해 개발자들의 코드 푸시가 약 180억 회에 달해 2024년과 2025년을 합친 것보다 많았다. 깃허브 COO 카일 데이글은 코드 생성량 증가가 소프트웨어 품질 향상을 보장하지 않는다고 지적했다.",
+    "사이버범죄 측면에서는 AI로 피싱 캠페인을 만들고 탈취 계정을 분석하던 구독형 서비스 이블토큰스가 무력화됐으며, 전 세계 10,000여 개 조직의 침해 계정 12,000여 개와 연관됐다. 기업은 에이전트 권한 관리, 행위 모니터링, 감사로그 확보를 새로운 보안 과제로 삼아야 한다."
+   ],
+   "source": "데일리시큐",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210225": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210225",
+   "title": "엑스게이트, 양자내성암호 전환 대응…‘SSL INSIDE’ 핵심 기술 특허 2건 출원",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210225",
+   "published": "2026-12-14T11:16:37+09:00",
+   "summary": [
+    "엑스게이트가 양자내성암호(PQC) 전환에 대비해 SSL 복호화 솔루션 'AXGATE SSL INSIDE'의 기술 경쟁력을 높이기 위해 지난 10월과 11월 핵심 특허 2건을 출원했다고 14일 밝혔다. 양자컴퓨터 발전으로 기존 공개키 암호체계가 위협받으면서 전환 과정의 보안 가시성 확보가 과제로 떠올랐다.",
+    "암호화 트래픽은 IPS, WAF, DLP 같은 보안 장비가 내부를 검사하지 못하는 사각지대를 만든다. SSL INSIDE는 암호화 트래픽을 복호화해 기존 보안 장비와 연동하는 방식으로 이 문제를 줄인다.",
+    "네트워크 앞단에 배치하는 구조라 대규모 교체 없이 TLS 1.3과 기존 암호 알고리즘에 양자내성암호를 결합한 하이브리드 PQC 환경에 대응할 수 있도록 설계됐다. 출원 특허는 선택적 복호화와 프록시 방식의 하이브리드 PQC 가시성 확보 기술이며, 회사 측은 기존 장비 활용으로 교체 비용과 운영 부담을 줄일 수 있다고 설명했다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210224": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210224",
+   "title": "포티넷, AI 에이전트·클라우드 보안 강화…서비스형 포티AI게이트 공개",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210224",
+   "published": "2026-12-14T11:09:01+09:00",
+   "summary": [
+    "포티넷이 AI 애플리케이션과 에이전트의 보안 위협에 대응하고 클라우드 환경의 보안 운영을 간소화하기 위한 신규 기능을 공개했다. AI 서비스의 데이터 유출과 접근 권한, 비용을 통제하는 동시에 기존 보안 체계로 탐지하기 어려운 지능형 자동화 공격까지 방어하는 데 초점을 맞췄다.포티넷은 최근 열린 ‘AWS 리인벤트 2026’에서 ▲서비스형 포티AI게이트 ▲포티앱섹 클라우드 트래픽 인텔리전스 ▲포티SASE와 아마존 VPC SSE 커넥트 연동 기능을 공개했다고 밝혔다.■ AI 에이전트 보안부터 데이터 유출·비용 통제까지서비스형 포티AI게"
+   ],
+   "source": "데일리시큐",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210223": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210223",
+   "title": "체크포인트, 가트너 이메일 보안 매직 쿼드런트 3년 연속 ‘리더’ 선정",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210223",
+   "published": "2026-12-14T11:02:06+09:00",
+   "summary": [
+    "글로벌 사이버보안 기업 체크포인트 소프트웨어 테크놀로지스가 ‘2026 가트너 매직 쿼드런트 이메일 보안 부문’에서 3년 연속 리더로 선정됐다고 14일 밝혔다.기업의 인공지능(AI) 어시스턴트 도입이 확대되면서 이메일 보안의 범위도 기존 사용자 보호에서 이메일을 읽고 정보를 처리하며 업무를 수행하는 AI 에이전트 보호까지 확대되고 있다. 체크포인트는 이러한 변화에 대응해 ‘예방 우선’ 보안 전략을 이메일과 협업 환경 전반에 적용하고 있다.체크포인트 이메일 보안 솔루션은 이메일 에이전트 하이재킹 보호 기능을 제공한다. 이메일에 삽입된"
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 2,
    "sent": false
   }
  },
