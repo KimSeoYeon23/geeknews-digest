@@ -1,82 +1,5 @@
 {
  "items": {
-  "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html": {
-   "id": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
-   "title": "위협 행위자, 배터리 화학 데이터에 숨긴 셸코드로 Havoc을 배포하기 위해 Vite 치명적 결함 악용",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
-   "published": "2026-12-12T01:41:37+09:00",
-   "summary": [
-    "Vite 개발 서버의 치명적 취약점 CVE-2026-140097(CVSS 9.1)이 공격에 악용되고 있다. 이 결함은 부적절한 이스케이프 문제로 HTTP 요청 한 번으로 임의 파일 읽기와 원격 코드 실행을 가능하게 한다. Vite는 지난달 수정 버전을 배포했다.",
-    "공격자는 노출된 Vite 개발 서버를 침투 지점으로 삼아 curl과 PowerShell로 정찰과 외부 HTTP 접근을 확인한 뒤 cellbudget.exe를 내려받아 실행한다. 이 Rust 로더는 가짜 배터리 화학 TSV 데이터에 숨긴 암호화된 2단계 셸코드를 메모리에서 복호화해 Havoc Demon 임플란트를 구동한다.",
-    "임플란트는 쿠버네티스 API 트래픽처럼 위장한 C2 서버(verify.windows-upgrade[.]app)와 443 포트로 30초마다 통신한다. 이후 shell.dll을 받아 dllhost.exe에 프로세스 홀로잉으로 주입하며, 80.exe 드로퍼와 GodPotato 권한 상승 도구의 변형도 확인됐다.",
-    "Vite 사용자는 즉시 최신 버전으로 업데이트해야 한다. 이번 캠페인은 아직 특정 위협 그룹에 귀속되지 않았다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/": {
-   "id": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
-   "title": "패치되지 않은 orjson 파이썬 라이브러리 치명적 결함으로 코드 실행 가능",
-   "link": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
-   "published": "2026-12-12T02:48:35+09:00",
-   "summary": [
-    "널리 쓰이는 고성능 파이썬 JSON 라이브러리 orjson에서 치명적 취약점 여러 건이 패치되지 않은 상태다. 월간 다운로드가 2억 3,800만 건을 넘고, Trail of Bits에 따르면 약 3,000개 패키지가 직접, 1만 7,000개가 간접으로 의존한다.",
-    "주요 취약점은 CVE-2026-111182(해시 충돌 검증 누락으로 키 치환과 권한 상승), CVE-2026-111186(배열 직렬화 시 메모리 경계 검사 미흡으로 코드 실행 가능), CVE-2026-111189(해제된 버퍼 접근), CVE-2026-120505와 CVE-2026-120506(힙 버퍼 오버플로)이다. 영향 버전은 2.0.10부터 3.13.0까지 걸쳐 있다.",
-    "Trail of Bits와 OpenAI는 몇 달 동안 관리자에게 연락했지만 답을 받지 못했고, CERT/CC도 나섰으나 응답이 없었다. 최신 공식 릴리스 3.13.0도 이 결함을 고치지 않았으며, 연구진은 GPT-5.6과 GPT-6 계열 모델로 발견했다고 밝혔다.",
-    "연구진은 표준 json 모듈, pydantic_core, 또는 결함을 수정한 Trail of Bits 포크 meteorjson으로 이전할 것을 권고했다. meteorjson은 orjson 3.13 API를 유지하며 2027년 5월 31일까지 관리된다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/": {
-   "id": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
-   "title": "FL Studio, 코드 실행 결함 수정을 위해 사용자에게 '업데이트하라'고 알림",
-   "link": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
-   "published": "2026-12-12T02:30:58+09:00",
-   "summary": [
-    "Image-Line이 FruityLoops 2.7부터 FL Studio 2026.1까지 모든 버전에 영향을 주는 코드 실행 결함을 수정하기 위해 사용자에게 보안 업데이트를 안내하는 이메일을 보내고 있다. 악의적으로 만든 .flp 프로젝트 파일을 여는 것만으로 사용자 컴퓨터에서 코드가 실행될 수 있다.",
-    "결함은 FL Studio와 BeepMap, Harmor 같은 플러그인이 이미지를 불러올 때 쓰는 공유 비트맵 파서에 있다. 악성 .flp 또는 .zip 프로젝트 아카이브가 이 파서를 쓰는 구성요소를 포함하면 실행이 가능하다. 회사는 AI 보조 분석으로 결함을 찾았다고 밝혔다.",
-    "2026.2 버전이 수정본이며, 라이선스 사용자와 체험판 사용자 모두 무료로 받을 수 있다. 회사는 2026.2 이전 버전의 설치 파일 배포를 중단했지만 기존 설치본은 계속 작동한다.",
-    "회사는 악성 프로젝트 파일이 실제로 확인된 적은 없다고 밝혔다. 외부 사이트에서 구버전 설치 파일을 받다가 악성코드에 감염될 위험도 지적되고 있으므로, 사용자는 공식 경로로 업데이트해야 한다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/": {
-   "id": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
-   "title": "경찰, Chaos 랜섬웨어 사이트 압수하고 BlackSuit과의 연관성 확인",
-   "link": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
-   "published": "2026-12-12T02:09:20+09:00",
-   "summary": [
-    "독일 경찰이 Chaos 랜섬웨어 조직의 다크웹 데이터 유출 및 협박 사이트를 압수했다. 올덴부르크 검찰청과 니더작센 주 형사청은 12월 8일 공동 보도자료에서 이 조직이 과거 BlackSuit, Royal과 같은 조직이라고 확인했다.",
-    "작전명은 'Operation Checkmate'이며 2026년 11월에 실행됐다. 독일, 미국, 프랑스, 폴란드, 우크라이나 법 집행기관과 유로폴이 참여했고, 우크라이나에서는 용의자 4명이 체포됐다. 이들은 24세에서 34세 사이다.",
-    "독일 당국은 Chaos가 전 세계 670곳 이상을 공격했고 독일 피해 40곳을 포함해 약 3억 7,000만 달러의 피해를 낸 것으로 추정했다. 몸값 요구액은 5억 달러를 넘었다. 한 우크라이나 기업은 BlackSuit 피해 기업으로 이전에 주장된 곳이다.",
-    "우크라이나 당국은 AI 생성 음성 메시지를 쓰는 맞춤형 플랫폼으로 IT 지원 인력을 가장해 직원의 자격 증명을 빼냈다고 밝혔다. 최소 3명의 용의자는 아직 잡히지 않았으며, 수사가 계속되고 있다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://twitter.com/jcenters/status/2131159012800626885": {
-   "id": "https://twitter.com/jcenters/status/2131159012800626885",
-   "title": "Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
-   "link": "https://twitter.com/jcenters/status/2131159012800626885",
-   "published": "2026-12-12T01:36:22+09:00",
-   "summary": [
-    "Article URL: https://twitter.com/jcenters/status/2131159012800626885 Comments URL: https://news.ycombinator.com/item?id=50855390 Points: 116 # Comments: 78"
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=38824": {
    "id": "https://news.hada.io/topic?id=38824",
    "title": "영국 경찰, 활동가를 상대로 휴대전화 데이터 추출 기술 사용한 사실 드러나",
@@ -133,35 +56,6 @@
    "source": "GeekNews",
    "cat": "security",
    "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38820": {
-   "id": "https://news.hada.io/topic?id=38820",
-   "title": "VAGUE Desktop Project - AI를 명시적으로 배제하는 CDE 포크 데스크톱 환경",
-   "link": "https://news.hada.io/topic?id=38820",
-   "published": "2026-12-12T03:00:53+09:00",
-   "summary": [
-    "VAGUE 는 Common Desktop Environment(CDE)를 포크한 데스크톱 환경으로, 명시적으로 AI 배제 를 표방함",
-    "이름은 Visually Antiquated Graphical User Environment 의 약자임"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38819": {
-   "id": "https://news.hada.io/topic?id=38819",
-   "title": "STOP CSAM 법안을 막아야 한다",
-   "link": "https://news.hada.io/topic?id=38819",
-   "published": "2026-12-12T02:32:45+09:00",
-   "summary": [
-    "미국 의회가 STOP CSAM 법안 전체를 2027회계연도 국방수권법안(NDAA)에 포함시켰으며, 이 법안은 아동 성착취물 대응을 이유로 암호화된 클라우드 미디어까지 전면 검사하도록 요구할 가능성이 있다.",
-    "정부가 직접 검사를 명령하는 대신 서비스 제공자의 법적 면책을 제거하는 구조라서, 고객 데이터를 검사하지 않는 기업도 제3자 소송 압박을 받게 된다. 종단간 암호화 데이터에 대한 예외는 매우 제한적이어서, 타인과 공유하지 않는 개인 백업도 CSAM이 포함되면 제공자가 막대한 법적 책임을 질 수 있다.",
-    "법안이 통과되면 기업들은 AI 기반 콘텐츠 스캔을 사실상 강제로 도입하게 될 가능성이 크며, 이는 종단간 암호화의 실효성과 사용자 프라이버시를 약화시킬 수 있다는 우려가 제기된다."
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 3,
    "sent": true
   },
   "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/": {
@@ -229,21 +123,6 @@
     "Windows 취약점 14건을 공개한 보안 연구자 MSNightmare가 사망했다는 소식이 프로젝트 나이트크롤러(PNC) 블로그를 통해 전해졌다. 블로그는 이전 게시물의 의문에 대해 그가 세상을 떠났다고 확인했다.",
     "블로그에 따르면 사망 전 경찰이 그의 자택을 압수수색해 장비, 휴대전화, 비밀번호를 모두 가져갔으며, 최근 24시간 내 온라인 활동은 본인이 아니라고 밝혔다. 이후 그를 깎아내리는 조작된 이야기가 나올 수 있으나 사실이 아니라고 주장했다.",
     "블로그는 그의 계정이나 이메일, Twitter, Discord, Signal, WhatsApp 등 어떤 플랫폼으로도 메시지를 보내지 말라고 당부했다. 독립적으로 사실이 확인된 사망 경위는 본문에 나와 있지 않으므로, 보도 내용은 블로그 주장으로 받아들이는 것이 적절하다."
-   ],
-   "source": "HN",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://zeteo.uk/p/revealed-how-uk-police-use-phone": {
-   "id": "https://zeteo.uk/p/revealed-how-uk-police-use-phone",
-   "title": "영국 경찰, 활동가 상대로 휴대전화 추출 기술 사용 드러나",
-   "link": "https://zeteo.uk/p/revealed-how-uk-police-use-phone",
-   "published": "2026-12-12T02:16:55+09:00",
-   "summary": [
-    "Zeteo UK 보도에 따르면 Greater Manchester Police는 팔레스타인 관련 활동 혐의로 체포한 활동가들의 휴대전화에서 삭제된 Signal 메시지를 포함한 데이터를 추출하고 있으며, 감독은 거의 없는 상태다. 2025년 Lena의 자택 압수수색 뒤 추출된 정보가 다른 활동가 Nara의 증거 파일에 등장했다.",
-    "데이터 추출에는 이스라엘 디지털 정보기업 Cellebrite의 포렌식 소프트웨어가 쓰였으며, 경찰은 Cellebrite UK와 2년 계약(340만 파운드)을 맺었다. 이 기술은 기기 종류, OS, 보안 설정에 따라 메시지, 사진, 연락처, 위치 정보까지 가져올 수 있다.",
-    "보도는 이러한 추출이 침해적이고 비례성이 떨어지며 시위에 대한 위축 효과를 낳는다고 지적한다. 경찰이 법적 재량을 넓게 활용하고 있다는 점에서 활동가와 시민 단체의 감시 우려가 커질 것으로 보인다. 본문 대부분이 유료 구독 영역이라 세부 법적 근거는 확인되지 않았다."
    ],
    "source": "HN",
    "cat": "security",
@@ -383,22 +262,6 @@
    "score": 3,
    "sent": true
   },
-  "https://arxiv.org/abs/2509.24372": {
-   "id": "https://arxiv.org/abs/2509.24372",
-   "title": "대규모 진화 전략: 강화학습을 넘어선 LLM 미세조정",
-   "link": "https://arxiv.org/abs/2509.24372",
-   "published": "2026-12-12T02:12:56+09:00",
-   "summary": [
-    "대형 언어모델(LLM)의 미세조정은 현재 강화학습(RL)이 주류이지만, 진화 전략(ES)은 현대 모델 규모로 확장되지 않는다는 믿음 때문에 거의 간과되어 왔습니다. 이 논문은 그 통념에 도전합니다.",
-    "연구진은 차원 축소 없이 수십억 파라미터 규모의 LLM 전체 파라미터 미세조정에 ES를 처음으로 성공적으로 적용했습니다. 장기 과제와 지연 보상에 대한 내성, 다양한 기반 LLM에서의 견고성, 보상 해킹 감소, 학습 안정성에서 RL 구현을 능가했다고 보고합니다.",
-    "논문은 ES를 RL의 단순 대안이 아니라 역전파가 필요 없는 근본적으로 다른 사후 학습 패러다임으로 제시합니다. 이는 RL 기반 접근을 넘어서는 새로운 방향을 열 수 있다는 의미입니다.",
-    "arXiv 논문 2509.24372로, 2025년 9월 제출되어 v3가 2026년 7월 수정됐고 ICML 2026 본회의에 게재되었습니다. 저자는 Xin Qiu 외 8명이며, 구체적 벤치마크 수치는 본문 발췌에서 확인되지 않습니다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=38834": {
    "id": "https://news.hada.io/topic?id=38834",
    "title": "jank가 ClojureNative로 이름을 변경함",
@@ -497,19 +360,6 @@
    "cat": "ai",
    "score": 5,
    "sent": true
-  },
-  "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny": {
-   "id": "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny",
-   "title": "Lean is cool, but have you heard of Dafny?",
-   "link": "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny",
-   "published": "2026-12-12T02:42:32+09:00",
-   "summary": [
-    "Article URL: https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny Comments URL: https://news.ycombinator.com/item?id=50856392 Points: 145 # Comments: 48"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://yozm.wishket.com/magazine/detail/4090": {
    "id": "https://yozm.wishket.com/magazine/detail/4090",
@@ -4132,6 +3982,155 @@
    "published": "2026-12-14T21:58:59+09:00",
    "summary": [
     "Article URL: https://status.hashicorp.com Comments URL: https://news.ycombinator.com/item?id=50889233 Points: 172 # Comments: 101"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38991": {
+   "id": "https://news.hada.io/topic?id=38991",
+   "title": "Ask HN: AI로 인한 불안에 어떻게 대처하시나요?",
+   "link": "https://news.hada.io/topic?id=38991",
+   "published": "2026-12-15T01:36:04+09:00",
+   "summary": [
+    "지난 몇 년간 AI 열풍 이 상당 부분 인위적으로 부풀려졌다고 스스로를 설득하려 하면서도, 곧 일자리가 대거 사라질 것 같은 불안에 시달리며 지쳐 버림",
+    "실패를 감당하기엔 AI 투자 규모 가 너무 크고, 온라인에서 AI 이야기로 사람들의 반응을 끌어낼 유인도 크다는 점이 열풍을 의심하는 이유임"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38990": {
+   "id": "https://news.hada.io/topic?id=38990",
+   "title": "HashiCorp HCP Terraform, 주말이 지나도 여전히 서비스 중단 상태",
+   "link": "https://news.hada.io/topic?id=38990",
+   "published": "2026-12-15T00:31:29+09:00",
+   "summary": [
+    "HashiCorp는 HCP Terraform 환경에서 무단 접근을 확인한 뒤 서비스를 중단하고, 복구를 위한 보안 강화 작업을 진행하고 있습니다. 사고 조사는 4일째 이어지고 있으며 HCP Waypoint도 영향 범위에 포함되었습니다.",
+    "무단 접근의 영향을 받은 고객은 전체 고객 중 극소수이며, HashiCorp는 해당 고객에게 개별 통지를 마쳤습니다.",
+    "HCP Infragraph는 기존 데이터 조회만 가능하고 일부 스냅샷은 추가 생성이 예약되지 않습니다. HCP Vault Dedicated는 기존 클러스터가 정상 작동하지만 백업 복원, 신규 클러스터 생성, 확장, 업그레이드는 사용할 수 없습니다.",
+    "HCP 서비스에 의존하는 기업은 복구 완료 전까지 배포 파이프라인과 시크릿 관리 흐름의 대체 경로를 점검해야 합니다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38988": {
+   "id": "https://news.hada.io/topic?id=38988",
+   "title": "Show GN: 신중 - 커뮤니티 핫딜 모음과 중고 통합검색",
+   "link": "https://news.hada.io/topic?id=38988",
+   "published": "2026-12-14T23:31:36+09:00",
+   "summary": [
+    "물건 하나 살 때마다 핫딜 게시판 몇 곳을 돌고, 중고 앱에서 같은 모델명을 다시 검색하는 게 번거로워서 만든 서비스입니다. 혼자 운영하고 있고, https://sinjoong.kr 에서 가입 없이 쓸 수 있습니다. 상단 '중고'에서 '아이폰 16 프로'를 검색하면 당근, 번개장터, 중고나라, N플리마켓, 헬로마켓 매물이 같이 나옵니다.(당근은 내 동네 기준이 아니라 일부만 나옵니다). 핫딜은 커뮤니티 8곳의 글을 모읍니다. 중고 시세는 인기 모델 190개의 판매 희망가 중간값을 12시간 주기로 쌓고, 최근 30일 흐름을 보여 줍니다. 핫딜 기록이 있는 모델은 새 제품 최저가도 같은 화면에 나오는데, 새 제품이 중고보다 싼 경우도 있습니다. 12월 14일 기준 에어팟 프로 3는 중고 중간값이 230,000…"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38987": {
+   "id": "https://news.hada.io/topic?id=38987",
+   "title": "호스팅 업체를 옮길 때는 SPF 레코드를 꼭 정리하세요",
+   "link": "https://news.hada.io/topic?id=38987",
+   "published": "2026-12-14T23:31:15+09:00",
+   "summary": [
+    "실제 조직을 사칭한 피싱 메일이 SPF 검사를 통과한 사례가 발생했습니다. 해당 조직은 호스팅 플랫폼에서 자체 도메인으로 메일을 보내기 위해 SPF 레코드를 설정해 두었습니다.",
+    "호스팅 업체를 옮긴 뒤에도 SPF 레코드에 이전 업체의 include 항목이 그대로 남아 있었습니다. 공격자는 이 설정을 발견한 뒤 이전 호스팅 플랫폼에 계정을 개설해 해당 조직의 도메인을 사칭한 메일을 발송했습니다.",
+    "이전 업체의 메일 발송 기능을 사용했다면, 업체 이전 시 SPF 레코드에서 기존 업체의 발송 허용 항목을 반드시 삭제해야 합니다. 방치된 include는 도메인 사칭 공격의 통로가 될 수 있습니다.",
+    "도메인 인증 설정은 한 번 구성한 뒤 방치하지 말고, 서비스 변경 때마다 SPF, DKIM, DMARC 레코드를 함께 점검하는 것이 바람직합니다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html": {
+   "id": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
+   "title": "Microsoft 365 결함으로 100여 개 브랜드 사칭 메일이 인증 검사를 우회",
+   "link": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
+   "published": "2026-12-15T02:01:55+09:00",
+   "summary": [
+    "Guardio가 SoftSeal이라 명명한 캠페인에서 공격자들은 GitHub, Cisco, Accenture, Hilton, American Airlines, UBS 등 100개 이상의 신뢰받는 브랜드를 사칭했습니다. 2026년 10월에 시작된 이 활동으로 수천만 통의 완전히 인증된 것처럼 보이는 메일이 발송된 것으로 추정됩니다.",
+    "공격자는 악성 Microsoft 365 테넌트를 만들고 Exchange Online Protection의 고급 필터링 허점을 이용했습니다. 온프레미스 인바운드 커넥터 설정으로 들어온 메일에 FromEntityHeader: HybridOnPrem 표식이 붙어 내부 메일로 취급되었고, 그 결과 SPF, DMARC, ARC 검사를 모두 통과했습니다.",
+    "Guardio는 책임 있는 공개를 2026년 11월 9일에 했으며, Microsoft는 12월 6일 Defender for Office 365에 긴급 수정을 배포하고 관련 테넌트에 조치를 취했습니다. Microsoft는 고객 테넌트, 사서함, 데이터에 대한 무단 접근 증거는 없다고 밝혔습니다.",
+    "관리자는 인바운드 커넥터 설정을 점검하고, 불필요한 온프레미스 커넥터가 있는지 확인해야 합니다. 또한 인증 결과만 믿지 말고 발신 도메인과 링크를 추가로 검증하는 것이 필요합니다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html": {
+   "id": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
+   "title": "랜섬웨어 Akira 인프라 300여 대 서버·도메인 압수, 300만 유로 규모 자금 확보",
+   "link": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
+   "published": "2026-12-15T01:52:05+09:00",
+   "summary": [
+    "유럽 경찰 당국은 2026년 12월 9일 Akira 랜섬웨어 조직의 인프라를 겨냥한 국제 작전을 벌였습니다. 13개국 사법 당국이 참여했고 Europol과 Eurojust가 조율했으며, 민간에서는 Bitdefender, Intel 471, Group-IB, Qintel이 협력했습니다.",
+    "작전으로 300여 개 서버와 도메인이 압수 또는 무력화되었고, 750여 대 서버가 이미징되었습니다. 또한 300만 유로 이상의 암호화폐와 법정화폐가 압수되었고, 루마니아에서 25세 우크라이나 국적 용의자가 체포되었습니다.",
+    "용의자는 Akira와 다른 범죄 조직을 위한 방탄 호스팅 제공자로 지목되었습니다. 검찰에 따르면 2025년 8월 조직에 합류해 서버 구성과 가짜 신원 등록을 맡았고, 월 약 1만 5천 달러 상당의 암호화폐를 받은 것으로 알려졌습니다.",
+    "Akira는 2023년 3월 이후 12,000개 이상 조직의 피해를 확인했고, 약 3억 5,500만 유로를 갈취한 것으로 추정됩니다. 기업은 이번 작전 이후에도 원격 접속 계정과 취약점 관리를 강화해 재발을 막아야 합니다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html": {
+   "id": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
+   "title": "Microsoft IIS 제로데이, 아이폰 스파이웨어, 암호화폐 지갑 변조 등 주간 보안 요약",
+   "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
+   "published": "2026-12-15T00:37:39+09:00",
+   "summary": [
+    "이번 주 주요 위협은 Microsoft 취약점 공격입니다. CVE-2026-142748(NemesIIS)은 채굴기, 트로이목마, 랜섬웨어 등 다양한 페이로드 전달에 사용되었고, Previdian에 따르면 지난 한 주간 26만 6,480건 이상의 악용 시도가 기록되었습니다.",
+    "Vite의 치명적 결함 CVE-2026-140097(CVSS 9.1)을 악용해 개발 서버에 백도어를 심고, Claude Code, Codex, Gemini CLI 등 AI 코딩 도구의 자격 증명과 토큰을 탈취하는 공격이 확인되었습니다.",
+    "GitHub는 2026년 5월 공개된 침해 사고에서 내부 비공개 저장소 약 4,300개가 복제되었다고 발표했습니다. 위협 행위자 TeamPCP는 최소 5만 달러에 데이터를 판매하겠다고 주장했으나, GitHub는 고객 데이터 영향은 없다고 밝혔습니다.",
+    "태국 야당 대표의 아이폰이 2026년 선거 기간 중 Paragon 스파이웨어로 반복 침해된 사실이 Citizen Lab에 의해 확인되었습니다. 고위험 대상자는 모바일 기기 보안 업데이트와 의심 링크 차단을 우선 적용해야 합니다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/": {
+   "id": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
+   "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
+   "link": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
+   "published": "2026-12-15T01:36:17+09:00",
+   "summary": [
+    "Europol 주도의 국제 작전 'Operation Dystopia'가 2026년 12월 9일 실행되어 Akira 랜섬웨어 조직의 인프라를 타격했습니다. 13개국 법 집행기관이 참여했고, 루마니아에서 용의자 1명이 체포되었으며 300여 개 서버와 도메인이 압수 또는 무력화되었습니다.",
+    "수사당국은 750여 대 서버를 이미징했고, 300만 유로 이상의 암호화폐와 법정화폐를 압수했습니다. 피해 조직 1,650여 곳에 통지가 발송되었고, 600여 건의 악용 신고도 전달되었습니다.",
+    "체포된 용의자는 Akira의 방탄 호스팅 인프라를 구축·유지한 것으로 알려졌습니다. Akira는 RaaS처럼 암호화 도구를 임대하지 않고 채용·평가된 인력을 역할별로 배치하며, 수익을 pooling해 인프라와 포섭에 쓰는 기업형 구조로 운영되어 왔습니다.",
+    "Akira는 Conti, Karakurt, Schoolboys 등과 인력을 공유하고 Royal 브랜드로도 활동한 것으로 알려졌습니다. 인프라 차단이 조직의 재기 가능성을 낮추더라도, 기업은 자격 증명 관리와 취약한 원격 접속 설정을 우선 점검해야 합니다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://ainowinstitute.org/publications/research/same-gig-different-pay": {
+   "id": "https://ainowinstitute.org/publications/research/same-gig-different-pay",
+   "title": "Algorithmic Wage Experiments Destabilize Nursing",
+   "link": "https://ainowinstitute.org/publications/research/same-gig-different-pay",
+   "published": "2026-12-15T00:22:01+09:00",
+   "summary": [
+    "Article URL: https://ainowinstitute.org/publications/research/same-gig-different-pay Comments URL: https://news.ycombinator.com/item?id=50891230 Points: 123 # Comments: 88"
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://status.cloud.microsoft/": {
+   "id": "https://status.cloud.microsoft/",
+   "title": "Service Degradation on Microsoft 365",
+   "link": "https://status.cloud.microsoft/",
+   "published": "2026-12-15T00:21:29+09:00",
+   "summary": [
+    "Article URL: https://status.cloud.microsoft/#2026-12-14 Comments URL: https://news.ycombinator.com/item?id=50891222 Points: 141 # Comments: 53"
    ],
    "source": "HN",
    "cat": null,
