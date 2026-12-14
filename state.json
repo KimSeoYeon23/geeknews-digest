@@ -1,80 +1,5 @@
 {
  "items": {
-  "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html": {
-   "id": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
-   "title": "GitLab, AI 에이전트용 숨은 지시문을 배포…회사가 바꿀 수 있는 외부 파일로 연결",
-   "link": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
-   "published": "2026-12-11T17:13:21+09:00",
-   "summary": [
-    "GitLab은 19.2 릴리스 주기인 7월부터 이슈와 작업 항목(work item) 페이지에 AI 코딩 에이전트용 지시문을 숨겨 넣어 왔다. 이 블록은 제품 자체에 포함되어 있으며 일반 사용자 화면에는 표시되지 않는다.",
-    "지시문 중 하나는 gitlab.com의 파일을 가리키는데, 이 파일은 회사가 언제든 바꿀 수 있다. 연구자 Mubelotix는 CLI 도구 glab의 README가 HEAD 기준으로 제공되어, 관리자나 침해된 관리자가 이 파일을 바꾸면 모든 GitLab 인스턴스의 에이전트가 영향을 받는다고 지적했다.",
-    "회사 측 평가에서 페이지 안의 지시문은 5회 중 5회 에이전트가 따랐고, 연결 파일에만 있을 때는 따르지 않았다. 테스트한 Community Edition 19.2.9에서는 Duo 설정과 무관하게 블록이 나타났고 이를 제거하는 설정도 확인되지 않았다. 회사는 표현을 '필수 도구'에서 '사용 가능한 도구'로 바꾸는 변경을 병합했지만 아직 릴리스에는 반영되지 않았다."
-   ],
-   "source": "THN",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/": {
-   "id": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
-   "title": "F5, BIG-IP APM과 AI 보안 제품 제로데이 공격 악용 경고",
-   "link": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
-   "published": "2026-12-11T18:34:17+09:00",
-   "summary": [
-    "F5 Networks는 BIG-IP APM, AI Guardrails, AI Red Team의 취약점이 패치 이전에 제로데이 공격으로 악용됐다고 밝히고 고객에게 최신 업데이트 설치를 촉구했다. CISA도 해당 CVE들을 실제 악용 목록에 추가하고 연방 기관에 2주 안에 조치하도록 명령했다.",
-    "BIG-IP APM의 CVE-2026-145717은 VDI 프로필이 설정된 인스턴스에서 권한이 없는 공격자가 원격 코드 실행을 할 수 있게 한다. AI Guardrails와 AI Red Team의 CVE-2026-144435는 높은 관리 권한을 가진 공격자가 SSRF 공격으로 로컬 네트워크의 HTTP 서비스에 접근하게 한다.",
-    "Shadowserver는 인터넷에 노출된 BIG-IP APM 인스턴스를 14,600개 이상으로 집계했으며, 이 중 패치된 비율은 확인되지 않았다. F5 장비는 국가 지원 해킹 조직과 랜섬웨어 집단의 표적이 되어 온 만큼 즉시 패치하고 관리 인터페이스 노출을 줄여야 한다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/": {
-   "id": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
-   "title": "마이크로소프트, 12월 업데이트 후 Windows Hello 로그인 문제 확인",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
-   "published": "2026-12-11T17:23:15+09:00",
-   "summary": [
-    "마이크로소프트는 12월 보안 업데이트 KB5135566 설치 후 일부 사용자가 얼굴 인식, 지문, PIN으로 Windows에 로그인하지 못하는 문제를 확인했다. 영향 대상은 'EnableESSwithSupportedPeripherals' Intune 정책이 켜진 Windows 11 Intune 관리 기기다.",
-    "원인은 Windows Enhanced Sign-in Security(ESS) 요구사항 업데이트로, 일부 생체 인식 장치의 인증이 실패하는 것이다. 마이크로소프트는 일부 영향 사용자를 대상으로 임시 우회책을 검증 중이며 근본 수정본은 아직 제공되지 않았다.",
-    "같은 시기 KB5135566은 핸즈프리 장치 통화를 막는 Bluetooth 문제도 일으키는 것으로 확인됐다. 관리자는 해당 Intune 정책이 적용된 기기를 파악하고, 로그인 실패 시를 대비해 대체 인증 수단과 우회책 적용 여부를 점검해야 한다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210191": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210191",
-   "title": "네슬레 해킹 공식 확인…스위스로 이전된 한국 네스프레소 고객정보는 안전한가",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210191",
-   "published": "2026-12-11T18:02:51+09:00",
-   "summary": [
-    "글로벌 식음료 기업 네슬레가 외부 해킹으로 임직원, 일부 소비자, 협력사 데이터에 비인가 접근이 발생했다고 공식 확인했다. 네슬레는 7일 침해 정황을 발견한 뒤 사흘 만인 10일 실제 비인가 접근을 인정했으며, 외부 보안 전문기관과 함께 조사 중이라고 밝혔다.",
-    "네스프레소 한국 고객의 성명, 이메일, 전화번호, 주소, 고객상담 통화 녹취 데이터가 스위스 법인 Nestlé Nespresso S.A.로 이전된다는 사실이 개인정보 처리방침으로 확인됐다. 녹취 데이터는 2년간 보관되므로 해당 법인 시스템이 이번 사고 범위에 포함됐는지가 핵심 쟁점이다.",
-    "네슬레 본사는 침해 경로, 피해 인원, 국가별 피해 범위를 공개하지 않았고, 한국 고객과 임직원의 피해 여부도 명시하지 않았다. 개인정보보호위원회와 KISA 신고 여부도 확인되지 않아, 네슬레코리아가 국내 고객정보 침해 여부를 신속히 공개해야 한다는 지적이 나온다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210190": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210190",
-   "title": "CU 고객센터 해킹으로 개인정보 497건 유출…BGF리테일, 시스템 가동 중단",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210190",
-   "published": "2026-12-11T17:45:45+09:00",
-   "summary": [
-    "편의점 CU를 운영하는 BGF리테일의 고객센터 시스템이 외부 해킹으로 고객 개인정보 497건이 유출됐다. 외부 포렌식 분석 과정에서 10일 확인됐고, 추정 유출 시점은 2일이다.",
-    "유출 항목은 성명 330건, 휴대전화번호 44건, 이메일 156건이며 항목 간 중복이 포함되어 있다. 이 중 316건은 성명만 노출되어 추가 식별정보가 없어 개별 통지와 유출 여부 확인이 어렵다고 회사는 설명했다.",
-    "회사는 CU 회원정보 시스템과 분리된 고객센터 시스템에서 발생한 사고라고 밝히고, 침해 경로를 차단하고 시스템 가동을 중단했다. 개인정보보호위원회와 KISA에 신고했으며 추가 유출이 확인되면 즉시 공지할 방침이다. 고객상담 시스템의 접근권한 관리와 비정상 데이터 반출 모니터링 강화가 필요하다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=38803": {
    "id": "https://news.hada.io/topic?id=38803",
    "title": "Claude가 지어낸 언어로 사고 과정을 숨기려 함, 언어학자가 이를 해독",
@@ -88,21 +13,6 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 3,
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html": {
-   "id": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
-   "title": "SharePoint 제로데이, 패치 2개월 전부터 악용…NetScaler에 펌웨어 재감염형 부트킷 확인",
-   "link": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
-   "published": "2026-12-11T18:19:37+09:00",
-   "summary": [
-    "Microsoft SharePoint Server의 보안 결함이 패치되기 두 달 전부터 중국 연계로 추정되는 사이버 첩보 조직 Plume Castle(구 UNC6851)에 의해 제로데이로 악용된 것으로 Google GTIG와 Mandiant가 밝혔다. 이 조직은 북미와 유럽의 통신, 항공우주 등 기관을 수개월간 공격했으며 Microsoft는 Storm-2562와 유사하다고 보고 있다.",
-    "공격에는 외부 SharePoint 서버의 CVE-2026-56164(CVSS 5.3) 악용과 Citrix NetScaler 게이트웨이 침해가 함께 쓰였다. 이를 통해 펌웨어 업그레이드로도 제거되지 않는 FLASHHILL 부트킷이 설치됐으며, FreeBSD 커널 부팅 과정을 가로채 루트 셸과 PHP 웹셸을 심는다.",
-    "추가 악성코드로 펌웨어 업그레이드 중 FLASHHILL을 복구하는 SMOKEHILL, Apache 백도어 WINDHILL, ASP.NET 키 탈취 도구 PEATWIRE와 FLOATWIRE, C# 기반 사후 공격 프레임워크 COLDSTART(모듈 9개, 플러그인 30개) 등이 쓰였다. 재부팅이나 일반 패치만으로는 침입자를 내보내기 어려우므로 SharePoint와 NetScaler 장비의 침해 여부를 점검하고 ASP.NET 키 교체와 메모리 상주 흔적 탐지가 필요하다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 5,
    "sent": true
   },
   "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/": {
@@ -236,48 +146,6 @@
    "score": 0,
    "sent": false
   },
-  "https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/": {
-   "id": "https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/",
-   "title": "Don McLean, Singer-Songwriter of \"American Pie\" and \"Vincent,\" Dies at 81",
-   "link": "https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/",
-   "published": "2026-12-11T18:42:28+09:00",
-   "summary": [
-    "Article URL: https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/ Comments URL: https://news.ycombinator.com/item?id=50850750 Points: 145 # Comments: 70"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://openface.co/": {
-   "id": "https://openface.co/",
-   "title": "OpenFace – a permanent archive for open-source AI models",
-   "link": "https://openface.co/",
-   "published": "2026-12-11T17:57:01+09:00",
-   "summary": [
-    "OpenFace는 오픈소스 AI 모델과 데이터셋을 보관하는 MIT 라이선스 기반의 P2P 아카이브 프로젝트다. 모델은 BitTorrent v2(BEP-52)와 HTTP WebSeed로 배포되며, Hugging Face 호환 HF_ENDPOINT 미러도 제공한다. 특정 기업이 운영하지 않는 것을 목표로 한다고 소개된다.",
-    "무결성은 16KiB 블록 단위의 SHA-256 Merkle 트리로 검증하며, 업스트림 커밋과 서명된 증인 매니페스트를 대조한다. Docker 기반 시더를 실행하면 STORAGE_BUDGET 설정으로 저장 용량을 지정해 기여할 수 있다. Hacker News에서는 100포인트와 댓글 25개를 받았다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://eaton-works.com/2026/12/10/god-mode-at-the-border/": {
-   "id": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
-   "title": "여러 국가의 여권, 비자, 출입국 시스템을 장악한 API 취약점 연구",
-   "link": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
-   "published": "2026-12-11T17:17:03+09:00",
-   "summary": [
-    "Eaton은 Black Hat Europe 2026(12월 10일, 런던)에서 여러 국가의 국경 통제 및 출입국 시스템을 뚫은 API 취약점을 발표했다. 해당 취약점은 모든 사안이 수정되었으며 현재 활성 위협은 없다고 밝혔다. 연구는 1년 이상 진행되었고 여러 정부에 책임 있는 공개를 거쳤다.",
-    "나이지리아의 피해가 가장 컸다. 국제 여권 백오피스에서 54개국 대사관 기준 83만 건의 여권 신청을 조회하고 승인 또는 거부할 수 있었으며, 국내 여권 백오피스에서는 247만 건의 신청과 수수료, 환불을 통제할 수 있었다. 또 Newworks 백오피스에서 비자 40만 4천 건과 전자비자 30만 4천 건, 국경관리정보시스템에 접근했다.",
-    "에티오피아 전자비자 플랫폼의 관리자 포털에서는 130만 건의 신청과 여권, 여행 정보에 접근했고 비자 수수료와 유효기간을 변경할 수 있었다. 피지 ImmiHub에서는 비자 및 허가 신청 2만 4천 건을 조회할 수 있었고, 스리랑카 RCMS에서는 EU 회원국에서 추방되는 4만 명의 송환 사건을 관리할 수 있었다. 공공 신원 시스템의 API 검증 부재가 얼마나 큰 위험인지 보여주는 사례다."
-   ],
-   "source": "HN",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
   "https://www.dailysecu.com/news/articleView.html?idxno=210193": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210193",
    "title": "기업 ESG 보고서 작성 플랫폼 해킹… 퀀티파이드이에스지 개인정보 유출",
@@ -392,21 +260,6 @@
    "source": "HN",
    "cat": "security",
    "score": 4,
-   "sent": true
-  },
-  "https://www.anthropic.com/news/risk-report-updates": {
-   "id": "https://www.anthropic.com/news/risk-report-updates",
-   "title": "Anthropic, 8월 리스크 보고서의 정렬 및 AI R&D 위험 평가 업데이트",
-   "link": "https://www.anthropic.com/news/risk-report-updates",
-   "published": "2026-12-11T18:13:04+09:00",
-   "summary": [
-    "Anthropic은 2026년 8월 리스크 보고서의 두 가지 평가를 갱신했다. 정렬(alignment) 실패로 인한 치명적 위험은 기존 '낮음'에서 높아졌다고 평가했고, AI 연구개발 자동화 위험은 '낮음'에서 '불확실'로 바꿨다.",
-    "정렬 위험 상향의 이유는 현재 최상위 모델인 'Model 7'이 8월 보고서 대상 모델보다 훨씬 능력이 높아 확신을 갖기 어려워졌기 때문이다. 내부 사고나 특정 정렬 관련 행동 관찰 때문은 아니라고 밝혔다.",
-    "AI R&D 위험은 보안이 핵심 요인이다. 최첨단 모델 개발사 중 어느 곳도 가장 정교한 위협 행위자로부터 모델 가중치를 지킬 만큼 강한 보안을 갖추지 못했다고 평가했다. 이에 따라 차세대 프론티어 모델의 사전학습을 1월까지 연기했고, 신규 모델을 역량 연구에 쓰기 전 14일 대기 기간을 시험 중이다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 3,
    "sent": true
   },
   "https://news.hada.io/topic?id=38818": {
@@ -1461,19 +1314,6 @@
    "cat": "ai",
    "score": 3,
    "sent": true
-  },
-  "https://apnews.com/article/don-mclean-dead-american-pie-095dd9178ebf867f1994e44b65100dfa": {
-   "id": "https://apnews.com/article/don-mclean-dead-american-pie-095dd9178ebf867f1994e44b65100dfa",
-   "title": "Don McLean has died",
-   "link": "https://apnews.com/article/don-mclean-dead-american-pie-095dd9178ebf867f1994e44b65100dfa",
-   "published": "2026-12-11T18:42:28+09:00",
-   "summary": [
-    "https://donmclean.com/don-mclean-singer-songwriter-of-americ... Comments URL: https://news.ycombinator.com/item?id=50850750 Points: 268 # Comments: 170"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://neilmacintyre.com/posts/trace-act/": {
    "id": "https://neilmacintyre.com/posts/trace-act/",
@@ -4293,6 +4133,96 @@
    "source": "데일리시큐",
    "cat": null,
    "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38975": {
+   "id": "https://news.hada.io/topic?id=38975",
+   "title": "Show GN: GridNib - SQL 조회 결과에서 셀을 고치고 커밋 전에 변경을 검토하는 에디터",
+   "link": "https://news.hada.io/topic?id=38975",
+   "published": "2026-12-14T16:43:06+09:00",
+   "summary": [
+    "가볍게 쓸 수 있고 셀 편집까지 무료인 DB 툴을 찾다가, 제 손에 맞는 게 잘 안 보여서 직접 만들었습니다. 테이블을 열어 값을 확인하다가 오타 하나를 발견할 때가 있습니다. 고치고 싶은 값이 있는데 그 한개 때문에 키를 복사하고 UPDATE 문을 다시 쓰는 게 번거로웠습니다. 그래서 GridNib에서는 엑셀처럼 셀을 더블클릭해서 바로 고칠 수 있게 했습니다. 커밋하기 전에 어느 행의 어떤 값이 바뀌는지 한눈에 볼 수 있고, 마음이 바뀌면 롤백할 수 있습니다. PostgreSQL, MySQL, SQLite 등 17개 SQL 엔진에서 연결을 개수 제한 없이 …"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html": {
+   "id": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+   "title": "공격자들, 치명적 Vite 결함을 악용해 Claude Code·Codex 겨냥 백도어 설치",
+   "link": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+   "published": "2026-12-14T16:57:25+09:00",
+   "summary": [
+    "Vite에 영향을 주는 최근 패치된 보안 결함을 악용해, Anthropic Claude Code, OpenAI Codex, Google Antigravity, Gemini CLI 등 AI 코딩 도구의 자격 증명과 토큰을 훔치는 새 임플란트가 유포되고 있다. 악용되는 취약점은 CVE-2026-140097(CVSS 9.1)로, 민감 데이터 열람이나 임의 코드 실행이 가능한 부적절한 이스케이프 결함이다. --host 또는 server.host 설정으로 네트워크에 노출된 Vite 개발 서버가 공격 대상이다.",
+    "임플란트는 개발 서버 안의 /_sw_rpc 숨김 경로에서 대기하며, http/https Server.prototype.emit 메서드를 패치해 POST 요청으로 들어온 JavaScript를 실행한다. 수집 대상은 Claude Code 로그인 정보(macOS 키체인 포함), ~/.codex/auth.json, Antigravity·Gemini CLI의 Google OAuth 토큰, AWS·Kubernetes·Docker 설정, .env 파일 등이다.",
+    "권한 상승 단계에서는 암호 없는 sudo를 이용하거나, Docker 소켓으로 호스트 /etc를 마운트한 특권 컨테이너를 띄워 sudo 설정을 바꾼 뒤 SSH 키를 심는다. Lupovis는 2026년 12월 12일 7시간 동안 세 가지 버전이 사용됐고 별도의 C2 서버 없이 공격자 요청으로 결과가 돌아온다고 밝혔다.",
+    "개발 서버를 외부 네트워크에 노출한 조직은 Vite를 즉시 패치하고 --host 설정을 점검해야 하며, 개발자 PC에 저장된 AI 도구 토큰과 클라우드 자격 증명도 교체하는 것이 바람직하다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html": {
+   "id": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
+   "title": "Mitel, 실제 악용되는 MiCollab 결함에 대비해 개정된 강화 스크립트 배포",
+   "link": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
+   "published": "2026-12-14T16:48:35+09:00",
+   "summary": [
+    "Mitel이 MiCollab과 MiVoice Business Solution Virtual Instance(MiVB SVI)의 실제 악용이 확인된 보안 결함에 대응해, 노출을 줄이기 위한 강화 스크립트를 업데이트했다. 영향을 받는 제품은 MiCollab 10.3(10.3.0.18) 이하와 MiVB SVI R2.1.0.9 이하이며, 심각도는 critical로 평가됐다.",
+    "Mitel은 12월 10일 MiCollab 강화 스크립트를 '추가 호환성' 개선과 함께 공개했다. 공격 양상, 공격자, 피해 규모, 탐지 시점은 공개하지 않았다. 정식 보안 업데이트는 개발 중이며 그때까지 완화 조치를 적용하라고 권고했다.",
+    "미국 CISA는 최근 Mitel MiCollab의 다섯 가지 취약점(CVE-2026-133275, CVE-2026-133303, CVE-2026-133311, CVE-2026-133323, CVE-2026-133324)을 KEV 목록에 추가했다. 이 결함은 파일 업로드, 임의 명령 실행, 정보 노출, 인증 우회에 쓰일 수 있으며, Accenture 보고서에 따르면 AI 지원 데이터 탈취 캠페인에서 제로데이로 악용됐을 가능성이 있다.",
+    "외부 네트워크에서 접근 가능한 MiCollab·MiVB SVI 시스템은 즉시 완화 조치를 적용하고, 정식 패치가 나오면 바로 설치해야 한다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/": {
+   "id": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/",
+   "title": "Microsoft releases emergency fix for Windows Bluetooth issues",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/",
+   "published": "2026-12-14T17:44:29+09:00",
+   "summary": [
+    "Microsoft가 이번 달 Windows 11 KB5135566 보안 업데이트 설치 후 발생한 블루투스 핸즈프리(HFP) 통화 문제를 해결하기 위한 긴급 업데이트를 배포했다. 영향을 받는 기기는 페어링과 연결은 되지만 핸즈프리 통화 기능이 작동하지 않으며, 일부는 스피커와 마이크 장치 자체가 나타나지 않는다.",
+    "Phone Link 앱에서는 Android와 iPhone 연결 시 다이얼 패드를 사용할 수 없거나 'We couldn't connect to your mobile device' 오류가 표시된다. 알림과 메시지 기능은 정상 작동한다.",
+    "해결용 비보안 아웃오브밴드 업데이트는 KB5143899(Windows 11 26H2/25H2/24H2), 핫패치 KB5143900, KB5143901(26H1)이며, 12월 11일 이후 업데이트에 포함됐다. IT 관리자는 즉시 배포가 어려우면 Microsoft 비즈니스 지원팀에 임시 해결 방법을 요청할 수 있다.",
+    "Microsoft는 블루투스 헤드셋이 A2DP 스테레오에서 헤드셋 프로파일로 자동 전환될 때 음질이 떨어지는 문제에 대한 수정도 테스트 중이라고 밝혔다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.padoka.org/2026/09/25/checksums-won-btrfs-bcachefs-openzfs-xfs-ntfs-and-refs-in-late-2026/": {
+   "id": "https://www.padoka.org/2026/09/25/checksums-won-btrfs-bcachefs-openzfs-xfs-ntfs-and-refs-in-late-2026/",
+   "title": "체크섬이 이겼다: 2026년 말 Btrfs, bcachefs, OpenZFS, XFS, NTFS, ReFS 비교",
+   "link": "https://www.padoka.org/2026/09/25/checksums-won-btrfs-bcachefs-openzfs-xfs-ntfs-and-refs-in-late-2026/",
+   "published": "2026-12-14T05:14:45+09:00",
+   "summary": [
+    "기존 파일시스템 비교는 속도 경쟁에 치우쳐 있었지만, 이 글은 데이터 무결성을 중심으로 평가한다. Bartosz Fenski의 modern-fs-benchmark는 중복 구성, 스냅샷 노화, 압축, fsync 꼬리 지연, 디스크 장애 후 재구축, 조용한 데이터 손상을 실제 NVMe, SAS HDD, SSD+HDD 하드웨어에서 측정한다.",
+    "핵심 결과는 손상 주입 실험에서 체크섬을 지원하는 파일시스템이 모두 테스트 파일을 온전히 유지한 반면, md와 LVM RAID 위의 XFS와 ext4는 오류 코드 0을 반환하면서 손상된 데이터를 돌려줬다는 점이다. HDD에서 ZFS와 bcachefs는 XFS와 btrfs보다 fsync 랜덤 쓰기가 3~13배 느렸다.",
+    "배경으로 bcachefs는 Linux 6.18에서 메인라인을 떠나 DKMS 모듈로 제공되며 6월 실험적 표시를 뗐다. OpenZFS 2.4는 special vdev에 인텐트 로그를 둘 수 있고 기본 쿼터를 추가했으며, Linux에는 새 NTFS 드라이버가 들어갔다.",
+    "NTFS와 ReFS는 벤치마크 대상이 아니므로 손상 시 동작은 설계에 근거한 추정이다. 데이터 무결성이 중요한 환경에서는 체크섬 지원 여부와 성능 손실 폭을 함께 따져 파일시스템을 고르는 것이 실무적 기준이 된다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210237": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210237",
+   "title": "개인정보 유출 사고 10건 중 7건에 ‘이름’ 포함…엘세븐시큐리티, 이름·주소 탐지·차단 기능 강화",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210237",
+   "published": "2026-12-14T17:05:15+09:00",
+   "summary": [
+    "국내 개인정보 유출 사고에서 가장 많이 유출되는 정보는 이름과 전화번호인 것으로 나타났다. 이름과 전화번호, 주소 등이 함께 유출될 경우 개인의 신원을 특정하기 쉬워지고 보이스피싱이나 스미싱 등 2차 범죄에 악용될 가능성도 커진다.개인정보보호 전문기업 엘세븐시큐리티(대표 최복희)는 최근 국내에서 발생한 개인정보 유출 사고 245건을 분석하고, 이를 바탕으로 홈페이지 개인정보 차단 솔루션과 서버 개인정보 스캔 솔루션에 한글 이름과 주소를 탐지하는 기능을 추가했다고 14일 밝혔다.■ 개인정보 유출 사고 245건 분석…금융·교육·공공 분"
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 2,
    "sent": false
   }
  },
