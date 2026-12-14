@@ -1,82 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=38828": {
-   "id": "https://news.hada.io/topic?id=38828",
-   "title": "Windows 제로데이 14건을 공개한 연구자 MSNightmare, 사망한 것으로 전해짐",
-   "link": "https://news.hada.io/topic?id=38828",
-   "published": "2026-12-12T06:36:46+09:00",
-   "summary": [
-    "Windows 제로데이 취약점 14건을 공개했던 연구자 MSNightmare의 사망 소식이 전해진 가운데, PNC Blog가 사망을 재확인하며 이를 둘러싼 논란을 다뤘습니다. 이 블로그는 앞선 게시물에 의문을 제기하는 이들이 있다고 밝혔습니다.",
-    "PNC Blog에 따르면 사망 전 경찰이 그의 거처를 급습해 모든 장비와 휴대전화, 비밀번호를 압수했습니다. 블로그는 게시 시점 기준 지난 24시간의 온라인 활동은 본인이 한 것이 아니라고 주장했습니다.",
-    "블로그는 앞으로 며칠에서 몇 주, 그 이상에 걸쳐 조작된 이야기와 비난이 나올 수 있다고 경고하며, 이런 의혹은 사실이 아니라 사망 직전 그의 명예를 훼손하려는 시도라고 반박했습니다.",
-    "이 계정들로 어떤 플랫폼에서도 메시지를 보내지 말라는 당부도 함께 나왔습니다. 세부 경위는 본문이 짧아 독립적으로 확인된 내용이 제한적입니다."
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38827": {
-   "id": "https://news.hada.io/topic?id=38827",
-   "title": "PQ-Proof 0.13.0: 「민간 양자내성암호 전환 가이드」 초안 25개 항목 대응표와 TLS 확인 추가",
-   "link": "https://news.hada.io/topic?id=38827",
-   "published": "2026-12-12T06:20:03+09:00",
-   "summary": [
-    "PQ-Proof는 PQC 전환 전후의 소스 트리를 같은 규칙으로 비교해 판정하고, 재계산 가능한 증적을 남기는 MIT 라이선스 오픈소스 도구이며 오프라인으로 동작합니다. 양자내성암호(PQC) 전환 점검 수단으로 쓰일 수 있습니다.",
-    "0.13.0 버전은 12월 9일 공개된 「민간 양자내성암호 전환 가이드」 초안의 25개 항목을 원문 쪽수와 함께 도구 동작에 맞춰 대응시켰습니다. 결과는 대응 4개, 부분 대응 20개, 공백 1개(암호 민첩성)입니다.",
-    "이 가이드는 초안이므로 확정판에서 내용이 바뀔 수 있습니다. 또한 어느 기관도 이 대응표를 검토하거나 보증하지 않았다고 명시되어 있어, 결과를 공식 적합성 판정으로 보기는 어렵습니다.",
-    "0.13.0에서는 TLS 점검 방식도 바뀌었습니다. 대상마다 하이브리드 그룹과 기존 그룹을 함께 제시하는 접속을 추가로 수행해 하이브리드 협상 여부를 확인합니다. 본문이 잘려 세부 판정 기준은 제한적으로만 확인됩니다."
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38826": {
-   "id": "https://news.hada.io/topic?id=38826",
-   "title": "암호학 연구자들의 성명",
-   "link": "https://news.hada.io/topic?id=38826",
-   "published": "2026-12-12T05:31:42+09:00",
-   "summary": [
-    "암호학 연구자들이 Anthropic과 OpenAI에 정책 변경을 요구하며, 오용 방지 장치를 좁은 범위에만 적용하고 연구 커뮤니티에 최첨단 모델 접근을 허용할 것을 촉구했습니다. AI 발전으로 암호 연구 환경이 달라졌다는 문제의식이 배경입니다.",
-    "두 회사는 AI 발전으로 디지털 인프라를 보호하는 일부 암호 기술의 약점이 드러났다고 밝혔습니다. 이에 따라 널리 쓰이는 암호 기술의 보안 조사에 자사 모델을 쓰는 데 새로운 제한을 도입했습니다.",
-    "연구자들은 취약점 탐색이 안전한 암호 기술을 설계하고 이를 쓰는 시스템을 보호하는 데 필수적이라고 주장합니다. 현재의 제한이 이 작업을 방해한다는 것이 핵심 논지입니다.",
-    "연구자들은 공격자가 다른 모델로도 같은 취약점을 찾을 수 있다고 지적합니다. 그래서 방어자만 제한받는 구조가 불균형을 낳는다는 점을 문제로 삼고 있으며, 본문이 짧아 구체적 취약점 사례는 확인되지 않습니다."
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/": {
-   "id": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
-   "title": "라이언에어, 결제 업체 침해로 승객 50만 명 개인정보 노출",
-   "link": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
-   "published": "2026-12-12T05:16:48+09:00",
-   "summary": [
-    "아일랜드 항공사 라이언에어는 제3자 결제 서비스 업체 APEXX의 데이터 침해로 약 50만 명 승객의 개인정보가 노출됐다고 밝혔습니다. 무단 접근은 2026년 12월 3일경 APEXX 데이터베이스에서 일어난 것으로 알려졌습니다.",
-    "노출된 정보는 이름, 연락처, 항공권 예약번호입니다. 회사는 결제 정보는 유출되지 않았다고 밝혔고, 자사 IT 시스템은 침해되지 않았다고 강조했습니다.",
-    "라이언에어는 APEXX를 통한 결제 처리를 중단했고, 영향을 받은 예약의 온라인 변경을 제한했습니다. 이름, 날짜, 시간, 노선 변경은 고객센터를 통해서만 가능하며, 수하물 추가와 좌석 예약은 온라인으로 가능합니다.",
-    "라이언에어는 아일랜드 정보보호위원회(DPC)에 사고를 신고했습니다. 이 정보로 승객을 사칭한 표적 피싱이 시도될 수 있어 링크 클릭이나 개인정보 요구에 주의하라고 경고했습니다. APEXX는 독립 보안 전문가가 격리를 확인했다고 밝혔습니다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://twitter.com/GergelyOrosz/status/2131474363119800642": {
-   "id": "https://twitter.com/GergelyOrosz/status/2131474363119800642",
-   "title": "IBM banning communications about HashiCorp incident",
-   "link": "https://twitter.com/GergelyOrosz/status/2131474363119800642",
-   "published": "2026-12-12T05:17:24+09:00",
-   "summary": [
-    "Article URL: https://twitter.com/GergelyOrosz/status/2131474363119800642 Comments URL: https://news.ycombinator.com/item?id=50858627 Points: 103 # Comments: 27"
-   ],
-   "source": "HN",
-   "cat": "security",
-   "score": 2,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=38834": {
    "id": "https://news.hada.io/topic?id=38834",
    "title": "jank가 ClojureNative로 이름을 변경함",
@@ -118,63 +41,6 @@
    "cat": null,
    "score": 0,
    "sent": false
-  },
-  "https://news.hada.io/topic?id=38830": {
-   "id": "https://news.hada.io/topic?id=38830",
-   "title": "Radius, Pi용 추론 서비스 정식 출시와 유료 멤버십 도입",
-   "link": "https://news.hada.io/topic?id=38830",
-   "published": "2026-12-12T06:42:46+09:00",
-   "summary": [
-    "Earendil이 Pi를 선택형 유료 서비스로 확장하는 Radius를 알파에서 정식 출시했다. 첫 제품 Radius Inference는 Pi 안에서 선별된 프런티어 및 오픈소스 언어, 이미지, 의사결정 모델을 제공한다.",
-    "Pi 네이티브 추론 계층을 통해 Pi 인터페이스에서 가상 모델, 라우팅 규칙, 사용 분석, 예산을 직접 설정할 수 있다. 멤버십은 월 15~195달러이며 지출 5달러당 무료 사용액 1달러를 주고, 종량제와 함께 쓸 수 있다.",
-    "조직별 예산과 가상 모델로 팀과 내부 에이전트의 지출을 관리할 수 있다. 본문이 중간에 끊겨 구성원 설정 변경 없이 모델을 교체하는 세부 방식은 확인되지 않는다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38829": {
-   "id": "https://news.hada.io/topic?id=38829",
-   "title": "France24, 이란이 Starlink로 미군을 겨냥하고 있음을 입증",
-   "link": "https://news.hada.io/topic?id=38829",
-   "published": "2026-12-12T06:39:46+09:00",
-   "summary": [
-    "France24 가 이란군의 Starlink 단말기 사용 사진을 공개함. 이란 혁명수비대(IRGC)가 미군을 겨냥하고 살해하는 데 서비스를 활용했다는 Washington Post 보도를 뒷받침하는 추가 증거임",
-    "미 국방부 는 이 문제를 내부적으로 논의해 왔으며, Elon Musk도 이를 알고 분노했다고 Washington Post가 전함. SpaceX와 Musk, 국방부는 공개적으로 사실을 반복 부인했다는 비판을 받음"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://portablemarkdown.com": {
-   "id": "https://portablemarkdown.com",
-   "title": "Portable Markdown – A PDF Alternative",
-   "link": "https://portablemarkdown.com",
-   "published": "2026-12-12T06:32:56+09:00",
-   "summary": [
-    "Article URL: https://portablemarkdown.com Comments URL: https://news.ycombinator.com/item?id=50859578 Points: 109 # Comments: 52"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence": {
-   "id": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-   "title": "GPT-6.3 Astra, Claude Fable 5.2에 1점 차 뒤져도 태스크당 비용은 약 4배 낮아",
-   "link": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-   "published": "2026-12-12T06:12:51+09:00",
-   "summary": [
-    "Artificial Analysis 지능 지수에서 GPT-6.3 Astra가 64점으로 2위를 차지해, 1위인 Claude Fable 5.2(65점)에 1점 뒤졌다. 272K 입력 토큰 이하 가격은 8달러/40달러로 GPT-6.2 Astra와 같다.",
-    "max 노력 수준에서 지능 지수 태스크당 비용은 6.13달러로 Claude Fable 5.2의 26.54달러보다 낮고, 출력 토큰은 약 6배 적다. Terminal-Bench-Science에서 83%로 1위, AA-Briefcase Elo는 1755로 비 Anthropic 모델 중 최고다.",
-    "다만 AA-Omniscience 환각률이 64%로 5점 올라 Claude Fable 5.2(59%)보다 높아, 모르는 질문에 자신 있게 틀린 답을 내는 경향이 커졌다. 새 persistent reasoning 모드는 최대 24시간 작업을 허용하며, 코딩 분야에서 이득이 가장 컸다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 5,
-   "sent": true
   },
   "https://yozm.wishket.com/magazine/detail/4090": {
    "id": "https://yozm.wishket.com/magazine/detail/4090",
@@ -265,19 +131,6 @@
    "score": 0,
    "sent": false
   },
-  "https://moreisdifferent.blog/p/detecting-random-number-generator": {
-   "id": "https://moreisdifferent.blog/p/detecting-random-number-generator",
-   "title": "Detecting unreported random number generation in scientific papers",
-   "link": "https://moreisdifferent.blog/p/detecting-random-number-generator",
-   "published": "2026-12-12T06:40:53+09:00",
-   "summary": [
-    "Article URL: https://moreisdifferent.blog/p/detecting-random-number-generator Comments URL: https://news.ycombinator.com/item?id=50859662 Points: 117 # Comments: 7"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://news.hada.io/topic?id=38842": {
    "id": "https://news.hada.io/topic?id=38842",
    "title": "Portable Markdown - PDF의 대안",
@@ -334,19 +187,6 @@
    "cat": "security",
    "score": 4,
    "sent": true
-  },
-  "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/": {
-   "id": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/",
-   "title": "A kind thing more people should do",
-   "link": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/",
-   "published": "2026-12-12T06:23:24+09:00",
-   "summary": [
-    "Article URL: https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/ Comments URL: https://news.ycombinator.com/item?id=50859459 Points: 115 # Comments: 31"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210195": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210195",
@@ -4172,6 +4012,160 @@
    "source": "HN",
    "cat": "ai",
    "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39003": {
+   "id": "https://news.hada.io/topic?id=39003",
+   "title": "미국 보안 기업 Kryptos Logic, 스파이웨어 Predator의 핵심 코드 공급",
+   "link": "https://news.hada.io/topic?id=39003",
+   "published": "2026-12-15T05:48:01+09:00",
+   "summary": [
+    "2017년 WannaCry 랜섬웨어 확산을 막는 데 기여한 Kryptos Logic 이 Intellexa의 스파이웨어 Predator에 필수적인 제로데이 익스플로잇 의 주요 공급업체였음이 법원 문서, 내부 기록, 소스 코드 분석을 통해 드러남",
+    "Intellexa의 익스플로잇 구매 담당자에 따르면 Google의 보안 패치로 주력 제품이 작동하지 않게 되자 2020년 Kryptos Logic과 iOS 및 Android 취약점 공급과 수익 배분 을 포함한 장기 협력에 합의함"
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39002": {
+   "id": "https://news.hada.io/topic?id=39002",
+   "title": "GPUI Kit 1.0 - Rust 데스크톱 UI 툴킷의 첫 안정 버전, 공식 GPUI를 기본 백엔드로 채택",
+   "link": "https://news.hada.io/topic?id=39002",
+   "published": "2026-12-15T05:45:01+09:00",
+   "summary": [
+    "Longbridge Pro의 컴포넌트 계층에서 출발한 GPUI Kit이 첫 안정 버전을 출시하고, 자체 공개 API에 시맨틱 버전 관리 를 적용해 1.x에서 호환성을 유지하기로 함",
+    "자체 관리하던 스냅샷 대신 Zed Industries의 공식 GPUI 0.3.0 을 기본으로 사용하며, 코드 변경 없이 Cargo 기능 설정만으로 성능 최적화 백엔드인 GPUI Fast 를 선택할 수 있음"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39001": {
+   "id": "https://news.hada.io/topic?id=39001",
+   "title": "Skydive - 음성이나 텍스트로 Mac을 조작하는 ChatGPT 인터페이스",
+   "link": "https://news.hada.io/topic?id=39001",
+   "published": "2026-12-15T05:42:01+09:00",
+   "summary": [
+    "OpenAI가 macOS용 ChatGPT 데스크톱 앱에 Skydive를 도입해, 사용자가 말하거나 입력한 지시에 따라 AI가 화면을 보면서 클릭, 텍스트 입력, 앱 탐색을 실시간으로 수행하도록 했다.",
+    "기존의 스크린샷 요청 방식을 데스크톱 전체의 실시간 영상 스트리밍으로 바꾸고, 음성도 모델에 직접 전달해 사용자가 요청을 끝내기 전부터 작업을 시작할 수 있다. OpenAI의 OSWorld 2.1 평가에서는 기존 ChatGPT 컴퓨터 사용 기능과 비슷한 정확도를 유지하면서 작업당 소요 시간을 11분에서 약 2분으로 줄여 5배 이상 빨라졌다.",
+    "마우스를 움직이면 언제든 사용자가 제어권을 되찾을 수 있다고 소개됐다. 다만 화면 전체를 실시간으로 모델에 전송하는 구조이므로, 민감한 정보가 화면에 노출될 때의 전송 범위와 권한 관리를 실무에서 점검할 필요가 있다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/": {
+   "id": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
+   "title": "Popup Maker 플러그인 알림 피드 오염, WordPress 사이트 백도어 유포",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
+   "published": "2026-12-15T06:56:54+09:00",
+   "summary": [
+    "공급망 공격자가 WordPress 플러그인 Popup Maker의 공식 알림 피드를 악용해 악성 JavaScript를 배포했다. 영향을 받은 버전은 Popup Maker Core 1.17.1부터 1.24.0까지이며, 설치 수는 약 60만 건으로 알려졌다.",
+    "공격자는 벤더가 관리하는 피드에 악성 전역 공지를 심었고, 관리자가 대시보드를 열면 JavaScript가 실행됐다. 이 스크립트는 look-alike 도메인 wpopupmakerr[.]com에서 내려받아 관리자의 인증 세션으로 'WP Uploads Manager'로 위장한 악성 플러그인을 설치·활성화했다.",
+    "악성 플러그인은 자격 증명 탈취, 숨겨진 관리자 계정 추가, PHP 코드 실행과 파일 관리 기능을 제공했다. 첫 업로드는 2026년 12월 13일 23:02 UTC에 발생했고, 1.25.0 업데이트만으로는 악성 플러그인과 관리자 계정이 제거되지 않으므로 캐시된 공지 삭제, 비정상 계정과 백도어 점검이 필요하다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/": {
+   "id": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
+   "title": "공식 Mailbird Windows 설치파일 변조, 악성코드 유포",
+   "link": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
+   "published": "2026-12-15T05:59:49+09:00",
+   "summary": [
+    "이메일 클라이언트 Mailbird의 공식 설치파일과 업데이트 패키지가 공급망 공격으로 변조되어, Windows 시스템에 대한 공격자 접근을 허용하는 악성코드가 배포됐다. 사고는 Mailbird Next 4.38.2 버전에만 해당하며, 벤더는 등록 사용자가 330만 명이라고 밝혔다.",
+    "변조된 Windows x64 설치 및 업데이트 패키지는 원본과 같은 버전 번호를 사용해 직접 다운로드와 앱 내 업데이트 모두 영향을 받을 수 있었다. 벤더는 악성코드가 광범위한 접근 권한을 제공하는 것으로 설명했으며, 실제 접근이나 데이터 탈취 여부는 확인되지 않았다고 밝혔다.",
+    "권장 조치는 4.39.1 버전으로 즉시 업그레이드, 최신 백신으로 전체 검사, 신뢰된 기기에서 비밀번호 변경과 세션 종료, MFA 활성화다. 중요 데이터를 다루는 경우 OS 재설치가 권고됐으며, 노출 기간과 초기 침투 경로는 공개되지 않았다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://ethanmarcotte.com/wrote/no-home/": {
+   "id": "https://ethanmarcotte.com/wrote/no-home/",
+   "title": "No home",
+   "link": "https://ethanmarcotte.com/wrote/no-home/",
+   "published": "2026-12-15T03:15:13+09:00",
+   "summary": [
+    "Article URL: https://ethanmarcotte.com/wrote/no-home/ Comments URL: https://news.ycombinator.com/item?id=50894248 Points: 202 # Comments: 73"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/": {
+   "id": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/",
+   "title": "I cut GTA Online loading times by 70% (2021)",
+   "link": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/",
+   "published": "2026-12-15T03:00:33+09:00",
+   "summary": [
+    "Article URL: https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/ Comments URL: https://news.ycombinator.com/item?id=50893962 Points: 177 # Comments: 64"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://github.com/gradiated/grad": {
+   "id": "https://github.com/gradiated/grad",
+   "title": "Grad – 개발자를 위한 오픈소스 post-training 스택",
+   "link": "https://github.com/gradiated/grad",
+   "published": "2026-12-15T02:25:06+09:00",
+   "summary": [
+    "개발팀은 6개월간 프로덕션 환경의 익명화된 LLM 트레이스로 작은 오픈 웨이트 모델을 학습시켜, 범위가 좁은 여러 작업에서 astra와 fable을 앞섰다고 밝혔다. 2년 동안 매주 트레이스를 검토해 AI 기능을 개선해 왔지만, 운영 중인 모델이 그 경험으로 학습하지 못하는 점이 문제였다.",
+    "논문 기반 post-training 기법은 실제 프로덕션 데이터에서 잘 작동하지 않는 경우가 많았다. 그래서 프로덕션 트레이스로 작은 모델을 학습하는 과정을 쉽게 만드는 Grad 저장소를 만들었고, 모델 라우터나 커스텀 의사결정 모델용 사전 구성된 학습 레시피를 제공한다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://huggingface.co/blog/ibm-research/programmatic-inference": {
+   "id": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+   "title": "Programmatic Inference: 자가 검증 프로그램으로 요청을 컴파일",
+   "link": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+   "published": "2026-12-15T06:49:44+09:00",
+   "summary": [
+    "언어 모델은 답의 실질적 내용은 맞혀도 단어 수 제한, 순서, 표 합계 같은 검증 가능한 요구사항을 놓칠 수 있다. 이런 오류의 검출과 재시도는 애플리케이션이나 에이전트 하네스가 맡아야 하는 부담이었다.",
+    "IBM Research의 Programmatic Inference(ProgInf)는 요청별 Python 프로그램을 생성하는 Program Generator와 모델 호출을 처리하는 Executor로 구성된다. Granite 4.1에서 생성기만 LoRA 어댑터로 학습했고, 실행기는 기본 모델을 그대로 사용하며, 프로그래밍은 Mellea 라이브러리로 구현했다.",
+    "7개 명령 수행 벤치마크에서 평균 점수가 3B는 4.7점, 8B는 5.3점 올랐다. 특히 ProgInf를 적용한 3B 모델(42.1점)은 직접 응답하는 8B 모델(41.0점)보다 높아, 실패한 검사 호출만 재시도하며 결과의 검증 근거와 추적 로그를 함께 제공하는 이점이 있다."
+   ],
+   "source": "HF",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://yozm.wishket.com/magazine/detail/4084": {
+   "id": "https://yozm.wishket.com/magazine/detail/4084",
+   "title": "AI로 쓴 글이 재미 없는 이유(책 4권으로 내 문체를 가르쳐보기)",
+   "link": "https://yozm.wishket.com/magazine/detail/4084",
+   "published": "2026-12-15T07:01:04.163076+09:00",
+   "summary": [
+    "AI 시대의 글쓰기 AI에게 글의 초안을 맡겨 보신 분들이라면 비슷한 경험이 있으실 것 같습니다. 맞춤법도 문제가 없고 구성도 깔끔하게 잡혀 나오는데 막상 읽어 보면 글의 맛이 없습니다. 개성이 없다고 이야기하는 편이 더 정확할 것 같은데, 잘 작성한 글인 것은 분명한데도 끝까지 읽게 되지 않고 읽고 나서도 내용이 잘 기억나지 않습니다. 저도 그런 초안을 여러 번 받아 보면서 왜 이런 일이 반복되는지 궁금했는데, 마침 2026년 7월 요즘IT 뉴스레터에서 이 문제를 정면으로 다루는 프로젝트를 하나 보게 되었습니다. 그 프로젝트는 AI가 생성한 한국어 문장에서 AI가 자주 사용하는 상투적인 표현 을 걷어내 주는 im-not-ai 라는 도구인데, 번역투나 글을 마무리할 때 습관처럼 붙이는 문구 같은 패턴 70…"
+   ],
+   "source": "요즘IT",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://yozm.wishket.com/magazine/detail/4081": {
+   "id": "https://yozm.wishket.com/magazine/detail/4081",
+   "title": "AI가 코드 짜는 시대, 내가 Rust를 고른 이유",
+   "link": "https://yozm.wishket.com/magazine/detail/4081",
+   "published": "2026-12-15T07:01:04.163076+09:00",
+   "summary": [
+    "AI 가 코드를 쓰는 시대가 됐다. 이제 언어를 고른다는 건 “어떤 언어가 빠른지”의 문제가 아니다. “누가 실수를 잡아 주는지”의 문제에 가깝다. 나는 Claude Code 와 Codex 같은 여러 AI 코딩 하네스를 병렬로 지휘하는 CLI 도구 brgr 을 Rust 로 개발하고 운영하고 있다. 2026년 9월 14일 첫 릴리스 이후 64일 동안 95번 릴리스했다 . 이 글은 Rust 입문서가 아니다. 왜 하필 Rust였는지, 그 선택이 뭘 가져왔고 뭘 치렀는지, 그리고 언제 Rust가 아닌지를 적는다. Rust가 새로 나온 언어도 아니다. 1.0이 나온 게 2015년이고, 벌써 10년이 넘었다. 그런데 왜 지금 Rust 얘기를 다시 하냐면, 코드를 쓰는 주체가 바뀌었기 때문이다. 예전에는 사람이 코드를…"
+   ],
+   "source": "요즘IT",
+   "cat": "ai",
+   "score": 2,
    "sent": false
   }
  },
