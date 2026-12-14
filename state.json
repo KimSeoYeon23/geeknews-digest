@@ -138,63 +138,6 @@
    "score": 5,
    "sent": true
   },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210187": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210187",
-   "title": "KISA, 화이트햇스쿨 4기 보안인재 412명 배출…누적 수료생 1,444명",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210187",
-   "published": "2026-12-11T15:20:21+09:00",
-   "summary": [
-    "한국인터넷진흥원(KISA)과 과학기술정보통신부가 인공지능(AI) 시대의 사이버 위협에 대응할 차세대 정보보호 전문인력 412명을 배출했다.KISA는 10일 판교 제2테크노밸리 메타버스허브 첨단공연장에서 차세대 보안 지도자 양성 과정인 화이트햇스쿨(Whitehat School) 제4기 졸업식을 개최했다.화이트햇스쿨은 2023년 시작된 중급 정보보호 전문인력 양성 과정이다. 만 26세 이하 미취업 청년 등을 대상으로 6개월간 정보보호 이론과 실무 프로젝트, 심화교육 등을 제공한다. 올해까지 누적 수료생은 1,444명이다.4기 교육생들은"
-   ],
-   "source": "데일리시큐",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210186": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210186",
-   "title": "전자금융·온투업체 40곳서 해킹 등 침해사고 47건…60억원 무단이체 피해",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210186",
-   "published": "2026-12-11T15:15:22+09:00",
-   "summary": [
-    "최근 두 달여간 전자금융업체 35곳과 온라인투자연계금융업체 5곳, 총 40곳에서 47건의 침해사고가 발생했고 약 60억원의 회사 자금이 무단 이체됐다. 이 중 8건은 관리자 계정 탈취로 자금이 빠져나간 사고다.",
-    "금융위원회는 10일 중소 금융회사 보안강화 간담회를 열고 관리자 계정 접속, 중요 정보 조회, 자금 이체에 이중인증을 의무화하고 IP 화이트리스트 접근통제를 적용하기로 했다. 해킹 피해는 경찰 신고 전이라도 금감원 신고 시 계좌를 즉시 동결하도록 절차를 개선한다.",
-    "금융당국이 6월부터 10개 금융회사를 대상으로 AI 기반 보안점검을 실시한 결과 458건의 취약점이 발견됐다. 내년 1분기까지 규정을 고쳐 외부 AI 서비스를 보안점검에 상시 쓸 수 있도록 망분리 규제를 완화할 계획이다.",
-    "금융보안원의 24시간 무상 보안관제와 금융사 간 위협정보 공유체계도 추진된다. 보안인력과 예산이 부족한 중소 금융회사는 기술적 보호조치와 함께 전문인력 확보가 필요하다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210185": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210185",
-   "title": "개인정보 유출 신고 1,019건 급증…개인정보위, 기업·기관 긴급 보안 기술지원 가동",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210185",
-   "published": "2026-12-11T15:07:17+09:00",
-   "summary": [
-    "개인정보 유출 사고가 급증하면서 개인정보보호위원회가 자체 보안 역량이 부족하거나 기술적 어려움을 겪는 기업과 기관을 대상으로 긴급 기술지원에 나섰다. 개인정보위는 10일 정부서울청사에서 개인정보 보호 관련 협회·단체 및 보안기업 관계자들과 '개인정보 유출 긴급대응 기술지원 협의회'를 열고 11일부터 지원체계를 본격 가동한다고 밝혔다.",
-    "올해 1월부터 10월까지 개인정보 유출 신고는 1,019건으로 집계되어 지난해 전체 신고 건수인 447건의 약 2.3배에 달했다. 개인정보위는 최근 사고 원인을 분석한 결과 인터넷에 노출된 시스템의 접근통제 미흡, 보안 취약점, 계정 및 접근키 탈취 등이 주요 위험 요인으로 확인됐다고 설명했다.",
-    "이에 따라 민간 보안 전문가들과 협력해 기업과 기관이 유출 예방에 필요한 기술적 보호조치를 이행하도록 지원할 방침이다. 개인정보위는 지난 11월 27일부터 유출 긴급대응 및 점검지원 체계를 가동해 왔으며, 이달부터 3개월간 공공·민간 부문의 보안조치 이행 상황을 집중 관리할 계획이다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210184": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210184",
-   "title": "레드햇, 포레스터 웨이브 인프라 자동화 플랫폼 부문 리더 선정",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210184",
-   "published": "2026-12-11T15:02:52+09:00",
-   "summary": [
-    "레드햇(Red Hat)은 시장조사기관 포레스터 리서치(Forrester Research)가 발표한 '포레스터 웨이브: 인프라 자동화 플랫폼, 2026년 4분기' 보고서에서 리더로 선정됐다고 11일 밝혔다.포레스터 리서치는 주요 인프라 자동화 플랫폼 기업 12곳을 대상으로 현재 제공 역량과 전략 두 개 부문의 총 26개 항목을 비교 분석했다. 레드햇은 이 가운데 17개 항목에서 만점을 받았다.현재 제공 역량 부문에서는 구성 관리, 오케스트레이션, 배포 옵션, 대시보드 및 보고, 인프라 탐색 및 상태 인식, 거버넌스 및 도구 접근, 도"
-   ],
-   "source": "데일리시큐",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://news.hada.io/topic?id=38801": {
    "id": "https://news.hada.io/topic?id=38801",
    "title": "Romacs: Rust로 구현한 Emacs, 180배 빨라지고 멀티스레드 지원",
@@ -281,19 +224,6 @@
    "source": "Bleeping",
    "cat": "security",
    "score": 3,
-   "sent": true
-  },
-  "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai": {
-   "id": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
-   "title": "How to Make Real Pixel Art Games with AI",
-   "link": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
-   "published": "2026-12-11T15:19:26+09:00",
-   "summary": [
-    "Article URL: https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai Comments URL: https://news.ycombinator.com/item?id=50849320 Points: 120 # Comments: 54"
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 2,
    "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210191": {
@@ -4400,6 +4330,68 @@
    "source": "네이버D2",
    "cat": "ai",
    "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=38971": {
+   "id": "https://news.hada.io/topic?id=38971",
+   "title": "창업자 주도 마케팅이 대중화되기 전, a16z의 전략",
+   "link": "https://news.hada.io/topic?id=38971",
+   "published": "2026-12-14T14:24:59+09:00",
+   "summary": [
+    "Andreessen Horowitz(a16z)는 벤처캐피털 업계가 마케팅을 꺼리던 2009년부터 창업자를 대상으로 투자사 자체를 제품처럼 마케팅 하고, 15년에 걸쳐 사내 미디어 조직을 구축함",
+    "펀드 출범 전부터 PR 전문가와 함께 언론 노출을 설계 했으며, 두 공동 창업자가 이미 쌓아둔 명성과 사업 실적이 전략의 신뢰도를 뒷받침함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210233": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210233",
+   "title": "‘본죽·본도시락’ 운영사 본아이에프, 랜섬웨어 공격 정황...주문·결제 시스템 장애",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210233",
+   "published": "2026-12-14T15:07:58+09:00",
+   "summary": [
+    "본죽과 본도시락을 운영하는 외식 프랜차이즈 본아이에프가 랜섬웨어 공격을 받아 자체 온라인 주문 서비스와 일부 가맹점의 주문·결제 시스템 운영에 차질을 빚고 있다. 외식 프랜차이즈는 주문과 결제가 매장 운영의 핵심이라 시스템 중단이 곧바로 영업 손실로 이어질 수 있는 구조다.",
+    "본그룹은 12월 12일 오후 11시경 외부로부터 랜섬웨어 공격을 받은 사실을 확인했으며, 추가 피해를 막기 위해 관련 서버를 전면 차단했다. 관계기관에 신고한 뒤 공격 경위와 피해 범위를 조사하고 있다.",
+    "본아이에프는 14일 자체 주문 애플리케이션 '본오더'에 '서버 장애로 인한 주문 불가 안내' 긴급 공지를 게시했다. 공개된 내용에는 감염 경로, 유출 여부, 랜섬 요구 여부가 포함되어 있지 않아 피해 규모는 아직 확인되지 않았다.",
+    "고객은 본오더 주문이 복구될 때까지 대체 주문 수단을 이용해야 하며, 가맹점은 결제 단말 상태를 점검할 필요가 있다. 외식 업계 전반에서도 서버 격리와 백업 복구 체계를 점검하는 계기로 삼을 만한 사례다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73327": {
+   "id": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73327",
+   "title": "SolarWinds 제품 보안 업데이트 권고",
+   "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73327",
+   "published": "2026-12-14T00:00:00+09:00",
+   "summary": [
+    "SolarWinds가 자사 Web Help Desk 제품의 취약점 3건을 해결하는 보안 업데이트를 발표했으며, KISA는 영향을 받는 사용자에게 최신 버전 업데이트를 권고했다. 해당 취약점은 공지 본문에서 확인되는 범위 안에서 정리하면 다음과 같다.",
+    "취약점은 CVE-2026-28333(Exposed Dangerous Method or Function), CVE-2026-28334(Code Injection), CVE-2026-127238(Improper Privilege Management) 세 건이다. 영향을 받는 버전은 Web Help Desk 2026.2.1 이하이며, 해결 버전은 2026.4 이상이다.",
+    "Code Injection 취약점은 공격자가 임의 코드를 삽입해 실행할 수 있어 가장 주의가 필요하다. 권한 관리 결함 취약점과 함께 고려하면 인증된 낮은 권한 사용자가 상위 기능에 접근할 가능성도 있어 우선 패치가 요구된다.",
+    "실무에서는 자산 목록에서 Web Help Desk 버전을 확인하고, 2026.4 이상으로 업그레이드한 뒤 SolarWinds 보안 권고문과 NVD 항목을 대조하는 것이 바람직하다. 외부 노출 서버라면 패치 전 접근 통제도 함께 점검해야 한다."
+   ],
+   "source": "KISA",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73326": {
+   "id": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73326",
+   "title": "Apache 제품 보안 업데이트 권고",
+   "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73326",
+   "published": "2026-12-14T00:00:00+09:00",
+   "summary": [
+    "Apache 재단이 자사 HTTP Server 제품에서 발생한 취약점을 해결한 보안 업데이트를 발표했고, KISA는 영향을 받는 버전 사용자에게 최신 버전 업데이트를 권고했다. 웹 서버는 외부 노출이 많아 신속한 대응이 필요한 제품이다.",
+    "확인된 취약점은 Use After Free(CVE-2026-130807), Missing Synchronization(CVE-2026-137827), NULL Pointer Dereference(CVE-2026-138782), Reachable Assertion(CVE-2026-141404) 네 건이다. 영향 버전은 2.4.17 이상부터 2.4.72 미만까지 다양하며, 해결 버전은 2.4.72 이상이다.",
+    "Use After Free와 NULL Pointer Dereference는 메모리 관련 결함으로 서비스 거부나 비정상 동작을 일으킬 수 있다. Missing Synchronization은 멀티스레드 환경에서 경쟁 상태를 유발할 수 있어 설정과 운영 환경에 따라 영향 범위가 달라진다.",
+    "운영 중인 Apache HTTP Server 버전을 확인해 2.4.72 이상으로 올리는 것이 우선이다. 업데이트 후에는 공식 공지와 취약점 페이지에서 적용 범위를 확인하고, 재시작 여부와 모듈 호환성도 함께 점검해야 한다."
+   ],
+   "source": "KISA",
+   "cat": "security",
+   "score": 5,
    "sent": false
   }
  },
