@@ -1,46 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=38869": {
-   "id": "https://news.hada.io/topic?id=38869",
-   "title": "수백 편의 논문이 난수로 생성한 숫자를 데이터로 보고함",
-   "link": "https://news.hada.io/topic?id=38869",
-   "published": "2026-12-13T06:01:53+09:00",
-   "summary": [
-    "Blacklight가 100만 편 이상 논문의 원자료 를 검사해, 측정 데이터로 제시한 수치가 난수 생성기 출력과 일치하는 논문 500편 을 공개함",
-    "탐지는 같은 시드에서 같은 수열을 만드는 난수 생성기의 재현성 을 이용하며, 논문에 명시한 시뮬레이션 등 정당한 사용 사례는 제외함"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38868": {
-   "id": "https://news.hada.io/topic?id=38868",
-   "title": "전류가 흐르는 전력선에 착륙해 자기장으로 충전하는 드론",
-   "link": "https://news.hada.io/topic?id=38868",
-   "published": "2026-12-13T05:42:34+09:00",
-   "summary": [
-    "전류가 흐르는 전력선에 착륙해 자기장으로 충전하는 드론"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38867": {
-   "id": "https://news.hada.io/topic?id=38867",
-   "title": "인간에게는 권리가 있다. 기계에는 없다",
-   "link": "https://news.hada.io/topic?id=38867",
-   "published": "2026-12-13T05:39:34+09:00",
-   "summary": [
-    "AI 기업이 규제 앞에서는 출력물의 표현의 자유 를 요구하면서 피해가 발생하면 기계의 행동이라며 책임을 피하는 이중적 태도를 끝내야 함",
-    "챗봇 출력은 사람이 직접 작성하거나 사용자에게 전달되기 전에 선택한 말과 다르며, 기계를 만들고 배포한 기업 이 그 결과에 책임져야 함"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=38877": {
    "id": "https://news.hada.io/topic?id=38877",
    "title": "우리가 사는 곳과 살지 않는 곳",
@@ -65,93 +24,6 @@
     "Asimov의 A Short History of Chemistry 처럼 특정 주제를 배우기 위한 책도 좋음"
    ],
    "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38875": {
-   "id": "https://news.hada.io/topic?id=38875",
-   "title": "남극해, 생물의 껍데기가 녹는 임계점에 접근",
-   "link": "https://news.hada.io/topic?id=38875",
-   "published": "2026-12-13T06:53:12+09:00",
-   "summary": [
-    "화석연료 연소에 따른 이산화탄소 증가로 남극해 산성화 가 진행 중이며, 현재 추세가 이어지면 2030년까지 일부 겨울철 해역에서 껍데기 구성 광물인 아라고나이트가 불포화 상태에 이를 수 있음",
-    "남극해는 강풍이 탄소가 풍부한 심층수 를 표면으로 끌어올리고, 차가운 바닷물이 대기 중 탄소를 더 많이 흡수해 특히 겨울철 산성화에 취약함"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38874": {
-   "id": "https://news.hada.io/topic?id=38874",
-   "title": "TensorFlow 2.22 출시, 향후 개발은 버그 수정과 의존성 업데이트 중심",
-   "link": "https://news.hada.io/topic?id=38874",
-   "published": "2026-12-13T06:50:11+09:00",
-   "summary": [
-    "Google이 TensorFlow 2.22를 출시하면서 앞으로 개발 자원을 치명적인 버그 수정과 의존성 업데이트에 집중하겠다는 방침을 재확인했다. 기능 확장보다는 기존 프로덕션 환경의 안정성 유지가 우선이라는 뜻이다.",
-    "이번 버전은 Python 3.14를 공식 지원하며, NVIDIA CUDA 13.0을 지원하는 별도 패키지 tensorflow-cuda13을 새로 추가했다. 사용자는 CUDA 버전에 맞는 패키지를 선택해 설치해야 한다.",
-    "보안 취약점과 치명적 버그에는 신속히 대응하고, 새로운 Python 버전 지원 등을 위해 필요할 때 마이너 및 패치 버전을 출시할 예정이다. 운영 중인 시스템은 패치 릴리스 주기를 주시해야 한다.",
-    "기존 프로덕션 환경은 현재 버전을 유지하며 안정적으로 운영할 수 있지만, 새로운 생성형 AI 프로젝트에는 Keras 3, JAX, TorchTPU 도입을 검토하라고 권장했다. 장기적으로 TensorFlow 기능 확장이 줄어드는 흐름을 고려한 기술 선택이 필요하다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38873": {
-   "id": "https://news.hada.io/topic?id=38873",
-   "title": "Show HN: P2P ‘인터넷’ 만들기",
-   "link": "https://news.hada.io/topic?id=38873",
-   "published": "2026-12-13T06:47:11+09:00",
-   "summary": [
-    "PlainWeb 은 중앙 서버 없이 검색 색인, 순위 산정, 검증, 도메인 할당을 노드에 분산하는 Rust 기반 웹 프로젝트임",
-    "공식 .plain 네임스페이스 의 내장 페이지와 참여자가 등록하는 비공식 사이트를 구분하며, 분산 검색과 도메인 등록을 기본 제공함"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38872": {
-   "id": "https://news.hada.io/topic?id=38872",
-   "title": "TableTop-Beamer: 테이블톱 보드게임의 분위기를 더하는 프로젝션 매핑",
-   "link": "https://news.hada.io/topic?id=38872",
-   "published": "2026-12-13T06:44:11+09:00",
-   "summary": [
-    "TableTop-Beamer 는 천장에 설치한 단초점 프로젝터로 보드 위에 경보, 불꽃, 침입자, 우주 배경 등을 투사하고, 휴대폰에서 방별로 효과를 실시간 제어하는 프로젝트임",
-    "브라우저 기반 제어 화면과 출력 화면 이 서버를 통해 동기화되며, 다각형으로 지정한 방과 여러 방을 묶은 클러스터에 애니메이션과 소리를 적용할 수 있음"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38870": {
-   "id": "https://news.hada.io/topic?id=38870",
-   "title": "MediaTek AP 드라이버 mt_wifi의 WPA2/WPA3 인증 우회 및 서비스 거부 취약점",
-   "link": "https://news.hada.io/topic?id=38870",
-   "published": "2026-12-13T06:41:11+09:00",
-   "summary": [
-    "MediaTek의 독점 AP 드라이버 mt_wifi에서 Wi-Fi 비밀번호 없이 인증을 우회하거나 세션 키를 복구하고, 라우터를 재부팅시킬 수 있는 취약점이 공개되었다. 가정용과 기업용 무선 장비 모두 영향을 받을 수 있는 중대한 문제다.",
-    "WPS 요소 처리와 인증 상태 잔존 문제를 이용하면 WPA3 전용 및 WPA2-PSK 네트워크에 접속할 수 있으며, 공격에 WPS가 활성화되어 있을 필요도 없다. WPA3 SAE에 쓰이는 32비트 난수 생성기의 전체 상태를 약 10초 만에 탐색해, 캡처한 로그인으로 비밀번호 없이 세션 키를 복구할 수 있다.",
-    "PMF 우회로 클라이언트 연결을 강제로 끊고, 인증 완료 전 평문 프레임을 주입해 라우터를 재부팅시키는 서비스 거부 공격도 가능하다고 보고되었다. 인증 전 단계에서 발생하는 문제라 공격 표면이 넓다.",
-    "MediaTek 드라이버를 사용하는 라우터와 AP 제품은 제조사의 펌웨어 업데이트를 즉시 확인하고 적용해야 한다. 업데이트가 없는 장비는 WPS 비활성화 등 임시 완화책을 검토하고, 신뢰할 수 없는 네트워크 환경에서의 노출을 줄이는 것이 바람직하다."
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://science.caseyhandmer.com/alzheimers/": {
-   "id": "https://science.caseyhandmer.com/alzheimers/",
-   "title": "I found re-used images in Alzheimer's papers",
-   "link": "https://science.caseyhandmer.com/alzheimers/",
-   "published": "2026-12-13T06:44:48+09:00",
-   "summary": [
-    "Article URL: https://science.caseyhandmer.com/alzheimers/ Comments URL: https://news.ycombinator.com/item?id=50870018 Points: 187 # Comments: 86"
-   ],
-   "source": "HN",
    "cat": null,
    "score": 0,
    "sent": false
@@ -314,32 +186,6 @@
    "cat": "ai",
    "score": 5,
    "sent": true
-  },
-  "https://www.tunbury.org/2026/12/02/zinc-fpga/": {
-   "id": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
-   "title": "Zinc: An OCaml Bytecode CPU on FPGA",
-   "link": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
-   "published": "2026-12-13T06:13:04+09:00",
-   "summary": [
-    "Article URL: https://www.tunbury.org/2026/12/02/zinc-fpga/ Comments URL: https://news.ycombinator.com/item?id=50869674 Points: 102 # Comments: 5"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://pet-the-cat.pages.dev/": {
-   "id": "https://pet-the-cat.pages.dev/",
-   "title": "Cat Petting Simulator",
-   "link": "https://pet-the-cat.pages.dev/",
-   "published": "2026-12-13T05:19:27+09:00",
-   "summary": [
-    "Article URL: https://pet-the-cat.pages.dev/ Comments URL: https://news.ycombinator.com/item?id=50869171 Points: 159 # Comments: 62"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210211": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210211",
@@ -566,19 +412,6 @@
    "published": "2026-12-13T13:16:47+09:00",
    "summary": [
     "I’m trying to do a Brockman/edge.org (https://www.edge.org/annual-questions) style annual question series on HN. Link to the question on edge.org (https://www.edge.org/annual-question/what-are-you-optimistic-about) Comments URL: https://news.ycombinator.com/item?id=50872798 Points: 186 # Comments: 355"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://github.com/Pauli1Go/a12z-linux": {
-   "id": "https://github.com/Pauli1Go/a12z-linux",
-   "title": "Debian Linux on 2020 iPad Pro with A12Z SoC",
-   "link": "https://github.com/Pauli1Go/a12z-linux",
-   "published": "2026-12-13T05:33:39+09:00",
-   "summary": [
-    "Article URL: https://github.com/Pauli1Go/a12z-linux Comments URL: https://news.ycombinator.com/item?id=50869295 Points: 120 # Comments: 18"
    ],
    "source": "HN",
    "cat": null,
@@ -1175,20 +1008,6 @@
    "cat": null,
    "score": 0,
    "sent": false
-  },
-  "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/": {
-   "id": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
-   "title": "AI 에이전트, 303개 모니터 모델의 개인 키로 HDMI HDCP 2.x 암호화를 뚫다",
-   "link": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
-   "published": "2026-12-13T06:18:38+09:00",
-   "summary": [
-    "원문 본문은 기사 링크와 Hacker News 메타정보만 포함하고 있어, AI 에이전트가 HDMI의 HDCP 2.x 암호화를 깨뜨렸다는 사실과 303개 모니터 모델의 개인 키가 사용되었다는 점 외의 세부 기술 내용은 확인할 수 없다.",
-    "해당 게시물은 Hacker News에서 190 포인트와 댓글 43개를 받았으며, 원문 기사는 mlq.ai에 게시되어 있다."
-   ],
-   "source": "HN",
-   "cat": "security",
-   "score": 4,
-   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210216": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210216",
@@ -4805,19 +4624,6 @@
    "score": 0,
    "sent": false
   },
-  "https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4": {
-   "id": "https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4",
-   "title": "Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island",
-   "link": "https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4",
-   "published": "2026-12-13T06:46:23+09:00",
-   "summary": [
-    "Article URL: https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4 Comments URL: https://news.ycombinator.com/item?id=50870037 Points: 122 # Comments: 39"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model": {
    "id": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
    "title": "NVIDIA Kumo-Labs 표 형식 언어 예측 모델, LLM에 표 데이터 인컨텍스트 학습 도입",
@@ -4936,6 +4742,177 @@
    "source": "HN",
    "cat": "ai",
    "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39069": {
+   "id": "https://news.hada.io/topic?id=39069",
+   "title": "ZRuby - Ruby와 Rails 코어 개발자가 Zig로 새롭게 구현하는 Ruby",
+   "link": "https://news.hada.io/topic?id=39069",
+   "published": "2026-12-16T05:37:32+09:00",
+   "summary": [
+    "Ruby와 Rails 코어 개발자인 Aaron Patterson(tenderlove) 이 Zig 로 개발 중인 새로운 Ruby 구현체",
+    "Ruby 4.1을 대상으로 일반적인 코드와 관용구는 최대한 호환하면서, 성능 향상과 구현 단순화를 위해 일부 동적 기능을 제한 하는 접근"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39068": {
+   "id": "https://news.hada.io/topic?id=39068",
+   "title": "OpenPilot 1.0 - 조향, 가속, 제동을 하나의 AI 모델로 통합한 오픈소스 운전 보조 시스템",
+   "link": "https://news.hada.io/topic?id=39068",
+   "published": "2026-12-16T05:34:32+09:00",
+   "summary": [
+    "comma.ai가 오픈소스 운전 보조 시스템 openpilot의 첫 알파 버전을 공개한 지 10년 만에 1.0을 출시했다. 조향, 가속, 제동을 하나의 엔드투엔드 AI 모델로 통합해 신호등 앞 정지, 차선 유지, 곡선 감속을 사람의 운전 방식에서 학습했다.",
+    "실제 운전 영상 1,000만 분으로 학습한 월드 모델 안에서 강화학습을 수행하고, 이를 경량 모델로 증류해 차량 내 기기에서 실행한다. 실험 기능이던 자동 속도 조절이 기본 활성화됐고, 운전 보조를 꺼도 졸음 감지와 경고는 계속 작동한다.",
+    "현대, 기아, 제네시스, Toyota, Ford 등 기존 차량에 적용되는 것으로 소개됐다. 본문이 중간에 끊겨 지원 차종의 세부 범위는 확인되지 않는다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 5,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39067": {
+   "id": "https://news.hada.io/topic?id=39067",
+   "title": "스페인 법원, Proton에 LaLiga의 요청에 따라 사이트 차단 명령",
+   "link": "https://news.hada.io/topic?id=39067",
+   "published": "2026-12-16T04:42:50+09:00",
+   "summary": [
+    "Proton VPN은 X를 통해 스페인 법원이 Proton에 사이트 차단 명령 을 내렸다고 밝힘",
+    "사이트 차단을 요청한 곳은 LaLiga 임"
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 2,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39066": {
+   "id": "https://news.hada.io/topic?id=39066",
+   "title": "뉴욕시 배송 보호 법안(Intro 518)에 반대하는 Amazon의 이메일 캠페인",
+   "link": "https://news.hada.io/topic?id=39066",
+   "published": "2026-12-16T04:39:50+09:00",
+   "summary": [
+    "Amazon은 뉴욕시 이용자들에게 자사가 미리 작성한 법안 반대 이메일 을 지역구 시의원에게 보내도록 요청함",
+    "앱 팝업은 뉴욕시의회가 주문당 최대 5달러 의 추가 비용을 부과할 수 있다고 경고함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39065": {
+   "id": "https://news.hada.io/topic?id=39065",
+   "title": "LLM 시대, Go 프로젝트가 기여자에게 요구하는 것",
+   "link": "https://news.hada.io/topic?id=39065",
+   "published": "2026-12-16T04:36:50+09:00",
+   "summary": [
+    "Go 프로젝트가 AI 사용 여부와 관계없이 기여자가 직접 검토하고 완전히 이해한 코드와 버그 보고서에 대해서만 리뷰를 요청하도록 하는 정책을 발표했다.",
+    "최근 3개월간 코드 변경 요청은 전년 동기 대비 2배 이상, 비정기 기여는 3배로 늘었지만 비정기 기여의 실제 반영률은 절반인 30%로 떨어졌다. 유지관리자의 리뷰 부담이 급증한 것이 배경이다.",
+    "코드 생성 비용이 급격히 낮아지면서 기여의 가치는 무엇을 구현했는지에서 왜 이 변경이 필요한지를 판단하는 능력으로 옮겨갔다. 기여자는 변경 코드의 모든 줄을 설명할 수 있어야 하며, AI 도구를 공동 저자로 기재할 수 없다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39064": {
+   "id": "https://news.hada.io/topic?id=39064",
+   "title": "OpenAI, 100만 달러 상금이 걸린 빌 추측 증명 논문 공개 [PDF]",
+   "link": "https://news.hada.io/topic?id=39064",
+   "published": "2026-12-16T03:31:29+09:00",
+   "summary": [
+    "OpenAI가 비공개 내부 AI 모델로 빌 추측(Beal's Conjecture)을 증명했다는 45쪽 분량의 논문을 공개했다. 이 추측은 페르마의 마지막 정리를 일반화한 정수론 난제다.",
+    "1993년 미국의 은행가이자 아마추어 수학자 Andrew Beal이 제안한 문제로, 증명하거나 반례를 찾는 사람에게 100만 달러 상금이 걸려 있다. 추측 내용은 x^a + y^b = z^c에서 지수가 모두 3 이상인 양의 정수라면 x, y, z에 공통 소인수가 존재한다는 것이다.",
+    "세 지수가 같은 경우를 적용하면 페르마의 마지막 정리에 대한 새로운 증명도 얻을 수 있다고 제시됐다. 계산 검증용 자료도 함께 공개됐으나, 외부 수학자의 독립 검증 결과는 본문에서 확인되지 않는다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/": {
+   "id": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+   "title": "Redsys 결제 게이트웨이 해킹, 신용카드 50만 장 노출 가능성",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+   "published": "2026-12-16T05:53:52+09:00",
+   "summary": [
+    "스페인 최대 전자결제 처리업체 Redsys는 e-커머스 결제 게이트웨이 일부가 침해돼 결제 카드 최대 50만 장의 데이터가 노출됐을 수 있다고 밝혔다. 11월 30일 탐지됐고 현재 무력화됐다고 설명했다. 이 회사는 가맹점 160만 곳, 연간 약 215억 건의 거래를 처리한다.",
+    "노출 가능 데이터는 카드번호, 만료일, CVV이며 카드 소유자 이름 노출 여부는 보도마다 엇갈린다. 초기 보도된 300만 장은 Redsys의 정정으로 전체 결제 수단의 0.34% 수준인 약 50만 장으로 조정됐다. 카드 정보를 직접 입력한 구매자만 영향을 받았고, 실물 매장, 단말기, Bizum, 저장된 카드 결제는 영향이 없다고 밝혔다.",
+    "공개가 늦어진 이유로 GDPR 제34조 3항 b호에 따른 개인 통지 면제를 들었으며, 금융·개인정보·사이버보안 당국에는 통보했다고 밝혔다. 소비자에게는 연말 쇼핑 기간 일회용 또는 가상 카드를 쓰고 은행 앱에서 즉시 동결할 수 있는 카드를 활용하라고 권고된다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://blog.comma.ai/openpilot1.0/": {
+   "id": "https://blog.comma.ai/openpilot1.0/",
+   "title": "openpilot 1.0: 영상 학습으로 주행을 익힌 오픈소스 자율주행 시스템",
+   "link": "https://blog.comma.ai/openpilot1.0/",
+   "published": "2026-12-16T04:14:36+09:00",
+   "summary": [
+    "openpilot 1.0은 '이 영상에서 사람은 어떻게 조향하고 가속하는가'라는 질문으로 학습했다. 신호등 정지, 차선 유지, 곡선 감속 규칙을 따로 작성하지 않고 1,000만 분의 사람 운전 데이터에서 스스로 익혔다고 소개했다.",
+    "운전 중 졸음 감지가 운전 보조가 꺼져 있어도 상시 작동하는 것이 새로 추가된 기능이다. 주의를 기울이는 운전자와 함께라면 해제 없이 수 시간 주행할 수 있다고 밝혔다.",
+    "335개 차종, 26개 브랜드를 지원하며 comma four 장치로 약 5분이면 설치할 수 있다고 한다. 조향은 2021년, 가속은 2022년 베타로 실제 사용자에게 제공되었고, 연구 자료와 코드는 공개돼 누구나 포크해 배포할 수 있다. NVIDIA 주행 벤치마크에서 NVIDIA Alpamayo, Qwen-Drive 등 오픈소스 모델보다 높은 성능을 보였다고 주장했다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.ycombinator.com/item?id=50908326": {
+   "id": "https://news.ycombinator.com/item?id=50908326",
+   "title": "Ask HN: Are you using your co-workers vibecoded tools?",
+   "link": "https://news.ycombinator.com/item?id=50908326",
+   "published": "2026-12-16T03:02:09+09:00",
+   "summary": [
+    "I'm probably not alone in sitting through lots of demos of vibecoded internal tools Things to automate certain repetitive workflows, etc... and every demo ends like \"here's where you can download it\" But something I've noticed is that it seems like everyone is making tools but no one is using anyone else's tools Just wondering has anyone else noticed this? I'm not exactly sure why that is the cas…"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://github.com/rfgplk/fibmalloc": {
+   "id": "https://github.com/rfgplk/fibmalloc",
+   "title": "Fibmalloc, the new fastest general-purpose memory allocator",
+   "link": "https://github.com/rfgplk/fibmalloc",
+   "published": "2026-12-16T02:26:23+09:00",
+   "summary": [
+    "Article URL: https://github.com/rfgplk/fibmalloc Comments URL: https://news.ycombinator.com/item?id=50907779 Points: 110 # Comments: 28"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://jo3-l.dev/posts/chonky-sdk/": {
+   "id": "https://jo3-l.dev/posts/chonky-sdk/",
+   "title": "Anthropic·OpenAI SDK가 Go 바이너리를 75MB 키운 이유",
+   "link": "https://jo3-l.dev/posts/chonky-sdk/",
+   "published": "2026-12-16T01:19:24+09:00",
+   "summary": [
+    "간단한 LLM API 호출만 하는 Go 프로젝트의 바이너리가 100MB를 넘었는데, 그중 75MB가 Anthropic과 OpenAI SDK에서 비롯됐다. 필요한 기능은 기본 호출뿐이었고, Anthropic SDK는 빌드에 2GB가 필요하다는 점도 지적한다.",
+    "원인은 Go 링커의 한계와 SDK 설계가 겹친 것이다. 리플렉션으로 메서드를 이름으로 조회하면 DCE가 전역에서 비활성화되는데, html/template이 임의 객체의 메서드를 리플렉션으로 접근하면서 약 500개의 OpenAI·Anthropic 서비스 메서드가 링크됐다.",
+    "html/template을 제거하자 Anthropic SDK는 25MB에서 8MB로, OpenAI SDK는 51MB에서 25MB로 줄었다. 그래도 자동 생성된 공용체(union) 타입 등 SDK 설계 선택이 남은 크기의 주된 원인이라 실무에서는 필요한 API만 직접 호출하거나 리플렉션 사용을 줄이는 방식이 고려된다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html": {
+   "id": "https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html",
+   "title": "Owl attacks persist outside Boston, despite capture of top suspect",
+   "link": "https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html",
+   "published": "2026-12-13T10:53:21+09:00",
+   "summary": [
+    "https://archive.ph/0H4c8 Comments URL: https://news.ycombinator.com/item?id=50872035 Points: 122 # Comments: 87"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
    "sent": false
   }
  },
