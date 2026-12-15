@@ -1,51 +1,5 @@
 {
  "items": {
-  "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf": {
-   "id": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-   "title": "ABC 추측(The abc conjecture) 논문 PDF",
-   "link": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-   "published": "2026-12-13T03:11:14+09:00",
-   "summary": [
-    "이 항목은 OpenAI의 math 저장소(preprints 폴더)에 올라온 'The abc conjecture' 논문 PDF 파일 페이지로, 날짜 표기상 2026년 12월 11일자 프리프린트이다. 해커뉴스(HN)에서 269포인트와 댓글 237개를 기록했다.",
-    "수집된 본문에는 GitHub 페이지 공통 문구와 저장소 파일 목록만 포함되어 있어 논문의 증명 방법, 주장 내용, 검증 결과는 확인되지 않는다. 파일 목록에는 README.md, build 폴더, paper.pdf가 있다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210209": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210209",
-   "title": "깃허브, 5월 해킹으로 복사된 내부 저장소 약 4,300개…초기 집계보다 500개 늘어",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210209",
-   "published": "2026-12-13T03:04:45+09:00",
-   "summary": [
-    "깃허브(GitHub)가 지난 5월 발생한 침해사고를 조사한 결과, 공격자가 복사한 회사 내부 저장소가 약 4,300개로 확인됐다. 지난 5월 공개한 초기 추산치 약 3,800개보다 500개가량 늘었다. 깃허브는 12월 10일 최종 조사 결과를 공개하고 영향이 확인된 기업 고객에게 개별 통지했다.",
-    "최초 침해는 5월 18일 깃허브 직원의 개발 환경에서 발생했다. 비주얼 스튜디오 코드용 확장 프로그램 'Nx Console'의 악성 버전 18.95.0을 통해 인증 토큰이 탈취됐고, 공격자는 이 토큰과 추가 확보한 자격증명으로 내부 저장소를 복사했다. 또한 내부 저장소 11곳에서 승인받지 않은 깃허브 액션스(GitHub Actions) 작업을 실행해 작업이 쓸 수 있는 비밀정보를 추출했다.",
-    "깃허브는 일부 실행 로그가 삭제됐지만 감사 기록으로 각 작업에 전달된 비밀정보를 추적했다고 밝혔다. 복사된 자료 검토에서는 내부 저장소 일부에 고객이 제공한 운영·행정 정보와 이름, 업무용 연락처가 포함돼 있었다. 다만 고객이 운영하는 조직이나 저장소에 접근한 증거는 발견되지 않았다.",
-    "국내 이용 기업은 깃허브에 등록한 보안 연락처로 개별 통지가 왔는지 확인해야 한다. 개발 도구 확장 프로그램의 신뢰성 검증과 자격증명, 토큰 교체, 액션스 비밀정보 접근 권한 점검이 실무적으로 필요하다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210208": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210208",
-   "title": "라이언에어 결제 위탁사 해킹…승객 약 50만 명 이름·예약번호 노출",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210208",
-   "published": "2026-12-13T03:01:07+09:00",
-   "summary": [
-    "유럽 저비용항공사 라이언에어(Ryanair)의 결제 처리 위탁업체 에이펙스(APEXX)가 해킹되면서 승객 약 50만 명의 개인정보가 노출됐다. 라이언에어는 12월 11일 이를 발표했고, 외부인이 에이펙스 데이터베이스에 접근한 시점은 12월 3일 전후로 전해졌다.",
-    "노출된 정보는 승객의 이름, 연락처, 항공편 예약번호다. 라이언에어는 자사 정보시스템에서는 침해가 없었고, 결제정보와 여권정보는 포함되지 않았다고 설명했다. 이 사고의 핵심은 항공사 본체가 아닌 외부 결제 위탁사의 보안 문제라는 점이다.",
-    "라이언에어는 에이펙스를 통한 결제 처리를 중지했고, 영향받은 예약의 온라인 변경을 일부 제한했다. 이름이나 비행 날짜, 시간, 노선 변경은 고객센터를 거치도록 해 노출된 예약번호를 악용한 일정 변경을 막았다.",
-    "실무적으로는 예약번호를 아는 제3자가 항공사를 사칭하는 이메일, 전화, 문자로 피싱을 시도할 수 있어 주의가 필요하다. 국내 여행객과 출장자는 환불이나 일정 변경 안내를 받으면 메시지 링크 대신 항공사 앱이나 기존 예약 채널에서 직접 확인하는 것이 안전하다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=38869": {
    "id": "https://news.hada.io/topic?id=38869",
    "title": "수백 편의 논문이 난수로 생성한 숫자를 데이터로 보고함",
@@ -85,35 +39,6 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 2,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38866": {
-   "id": "https://news.hada.io/topic?id=38866",
-   "title": "독일 식당, 할머니 집에 온 듯한 경험을 선사하다",
-   "link": "https://news.hada.io/topic?id=38866",
-   "published": "2026-12-13T04:37:37+09:00",
-   "summary": [
-    "독일 쾰른의 Omagerichte 는 고령 여성들이 직접 전통 가정식을 만들어, 현대적인 식당에서 할머니의 식탁에 다시 앉은 듯한 경험을 제공함",
-    "매일 다른 할머니가 자신이 아끼는 가족 요리를 준비하며, 저녁마다 주요리 한 가지 를 공동 테이블에서 함께 나눠 먹는 방식으로 운영함"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38865": {
-   "id": "https://news.hada.io/topic?id=38865",
-   "title": "OpenAI의 abc 추측 증명 [pdf]",
-   "link": "https://news.hada.io/topic?id=38865",
-   "published": "2026-12-13T04:34:37+09:00",
-   "summary": [
-    "본문이 제목과 동일하여 추가 정보가 제한적이다. 제목에 따르면 OpenAI가 abc 추측(abc conjecture)의 증명과 관련된 PDF 문서를 공유한 것으로 확인된다.",
-    "글 본문에는 증명의 구체적 내용, 사용된 모델, 검증 결과, 날짜 등 세부 정보가 포함되어 있지 않아 기술적 내용은 확인할 수 없다.",
-    "AI 기업이 수학 난제 해결에 관여했다는 점은 AI의 수학 추론 능력에 대한 관심을 보여주는 사례로 볼 수 있으나, 실제 검증 여부는 본문만으로 판단하기 어렵다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
    "sent": true
   },
   "https://news.hada.io/topic?id=38877": {
@@ -2392,19 +2317,6 @@
    "cat": "security",
    "score": 3,
    "sent": true
-  },
-  "https://probability.ca/diners/rules.html": {
-   "id": "https://probability.ca/diners/rules.html",
-   "title": "Serial Diners Official Rules",
-   "link": "https://probability.ca/diners/rules.html",
-   "published": "2026-12-13T04:38:39+09:00",
-   "summary": [
-    "Article URL: https://probability.ca/diners/rules.html Comments URL: https://news.ycombinator.com/item?id=50868782 Points: 107 # Comments: 20"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html": {
    "id": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
@@ -4932,6 +4844,96 @@
     "Hugging Face는 @huggingface/kernels의 WebGPU 커널 257개를 기반으로 삼았다. 설치는 npm의 @huggingface/diffusers@preview로 하며 현재 프리뷰 단계라 API가 바뀔 수 있어 버전을 고정하는 것이 권장된다. Chrome이나 Edge 같은 WebGPU 지원 브라우저가 필요하고, 첫 실행 때 수 GB의 가중치를 내려받아 캐시한다."
    ],
    "source": "HF",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39063": {
+   "id": "https://news.hada.io/topic?id=39063",
+   "title": "Ask HN: 점점 멍청해지는 걸 어떻게 막을 수 있을까요?",
+   "link": "https://news.hada.io/topic?id=39063",
+   "published": "2026-12-16T02:35:50+09:00",
+   "summary": [
+    "주니어 개발자로서 최근 AI 기술의 발전으로 생산성 이 크게 높아졌지만, 이 정도 성장은 당연히 기대되는 수준이기도 함",
+    "AI 로그 를 대충 훑고 넘어가고, 새로 접한 정보가 머리에 거의 남지 않음"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39062": {
+   "id": "https://news.hada.io/topic?id=39062",
+   "title": "보안 연구자, Apple이 응답하지 않자 iOS 제로데이 취약점 공개",
+   "link": "https://news.hada.io/topic?id=39062",
+   "published": "2026-12-16T01:31:24+09:00",
+   "summary": [
+    "연구자 Hotd0g은 Apple이 응답하지 않자 iOS 15.0부터 27.3(RC)까지 영향을 미치는 샌드박스 탈출 취약점을 패치되지 않은 상태로 공개했다. 공개 시점까지 수정이 이뤄지지 않아 사용자는 추가 보호 없이 위험에 노출된 상태였다.",
+    "핵심 결함은 단축어 앱의 실행과 동기화를 담당하는 siriactionsd 서비스에서 파일 북마크 접근 권한과 무결성 검증이 빠져 있다는 점이다. PhotosFileProvider의 경로 순회 취약점과 결합하면 iCloud 컨테이너를 넘어 다른 앱의 실제 데이터까지 읽고 쓸 수 있다.",
+    "접근 범위는 앱 컨테이너, 미디어, 라이브러리 영역의 mobile 사용자 소유 파일이며, Keychain, TCC, 실시간 건강 데이터는 제외된다. 기기 데이터 보호 경계가 우회될 수 있어 영향이 작지 않다.",
+    "실무적으로는 패치 릴리스가 나올 때까지 해당 버전 사용자의 위험을 인지하고, Apple 보안 공지를 주기적으로 확인하며 신속히 업데이트를 적용하는 것이 필요하다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/": {
+   "id": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+   "title": "AI 기반 공격, DEUTZ SerDia 업데이트를 조작해 정보 탈취 악성코드 배포",
+   "link": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+   "published": "2026-12-16T05:00:03+09:00",
+   "summary": [
+    "DEUTZ 엔진 진단 소프트웨어 SerDia의 업데이트 인프라가 공급망 공격으로 침해되어 수백 개 기업이 영향을 받았다. Microsoft는 정상 업데이트 서비스를 통해 1,000대 이상의 장치에 정보 탈취 악성코드가 전달되었다고 밝혔다.",
+    "공격자는 에이전틱 공격 프레임워크(ARTEX 계열로 추정)를 사용해 업데이트 채널 호스팅 서비스를 침투했다. 자격증명 수집 스크립트 7개 버전을 1시간 43분 안에 배포했으며, 브라우저, Windows, 클라우드, npm, SSH 키, VPN 설정 등을 수집 대상으로 삼았다.",
+    "악성코드는 Windows 시작프로그램에 항목을 추가해 지속성을 확보하고 VBScript, PowerShell, DLL을 사용했다. 수집 데이터는 침해된 업데이트 인프라의 PHP 엔드포인트로 HTTPS 전송되었으며, Field Effect는 12월 4일 같은 캠페인을 먼저 문서화했다.",
+    "영향을 받은 장치는 격리하고 검증된 릴리스가 나오기 전까지 DEUTZ 업데이터를 비활성화해야 한다. 또한 Windows 시작프로그램과 그룹 정책 위치의 악성 지속성 항목을 점검하고, 네트워크 로그로 데이터 유출 여부를 확인해야 한다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://twitter.com/ProtonVPN/status/2132843995231666445": {
+   "id": "https://twitter.com/ProtonVPN/status/2132843995231666445",
+   "title": "스페인 법원, Proton에 LaLiga 요청에 따른 사이트 차단 명령",
+   "link": "https://twitter.com/ProtonVPN/status/2132843995231666445",
+   "published": "2026-12-16T00:46:38+09:00",
+   "summary": [
+    "LaLiga는 10월 17일 발렌시아와 아틀레틱 경기 킥오프 14분 전, Proton에 217,080개 항목의 차단 목록을 전달했다. Proton은 항목당 검토 시간이 약 4밀리초에 불과했다고 밝혔다.",
+    "스페인 법원은 목록이 오류를 포함할 수 있다고 인정하면서도 요청된 모든 항목을 차단하라고 Proton에 명령했다. 원문은 짧은 트윗 형식이라 추가 세부 내용은 확인되지 않는다.",
+    "Proton은 이 결정에 항소했다. 검증이 부족한 대량 차단 요청이 VPN 서비스 운영과 이용자 접근에 미칠 수 있는 영향을 보여주는 사례다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://github.com/tenderlove/zruby": {
+   "id": "https://github.com/tenderlove/zruby",
+   "title": "ZRuby: A Ruby Implementation in Zig",
+   "link": "https://github.com/tenderlove/zruby",
+   "published": "2026-12-16T00:31:05+09:00",
+   "summary": [
+    "Article URL: https://github.com/tenderlove/zruby Comments URL: https://news.ycombinator.com/item?id=50906148 Points: 114 # Comments: 22"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://go.dev/blog/llm-era": {
+   "id": "https://go.dev/blog/llm-era",
+   "title": "LLM 시대의 Go 기여: 사람의 검토가 여전히 중요한 이유",
+   "link": "https://go.dev/blog/llm-era",
+   "published": "2026-12-15T23:53:47+09:00",
+   "summary": [
+    "2026년 초부터 공개 생성형 AI의 코드 생성 능력이 크게 향상되면서 오픈소스 프로젝트에 LLM 생성 기여가 급증했다. Go 프로젝트도 예외가 아니어서 유지보수자의 부담이 커지고 있다.",
+    "지난 3개월간 Go의 CL(변경 목록) 총수는 전년 같은 기간보다 두 배 이상 늘었고, 캐주얼 기여는 세 배가 되었다. 그러나 기여가 병합되는 비율은 절반으로 떨어져 약 30%에 머물렀다.",
+    "기여의 가치는 무엇을 제출했는지에서 그 기여가 왜 가치 있는지로 옮겨갔다. 보안, 금융, 의료, 산업 제어, 운영체제처럼 품질 기준이 엄격한 소프트웨어에는 사람의 검토가 필수적이다.",
+    "Go 팀은 단순성, 가독성, 장기 유지보수성을 핵심 가치로 보고 LLM에는 이를 판단할 능력이 부족하다고 설명한다. 따라서 Go 프로젝트는 최선의 엔지니어링 관행으로서 인간 검토를 유지한다는 입장이다."
+   ],
+   "source": "HN",
    "cat": "ai",
    "score": 3,
    "sent": false
