@@ -1,126 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=38864": {
-   "id": "https://news.hada.io/topic?id=38864",
-   "title": "Apple Store 직원들, 고객 동의 없이 자동 갱신 체험 구독에 가입시켰다는 의혹",
-   "link": "https://news.hada.io/topic?id=38864",
-   "published": "2026-12-13T01:33:54+09:00",
-   "summary": [
-    "일부 Apple Store 직원이 고객 대신 “Agree”를 눌러 자동 갱신 체험 구독에 가입시켰다는 의혹이 나옴. 직원과 고객의 제보 상당수는 검증되지 않았으며, 본사가 무단 가입을 명시적으로 지시했다는 증거는 확인되지 않음",
-    "매장의 Connect and Personalize 절차에서는 직원 기기에 구독 제안과 동의 버튼이 표시되고, 고객 계정의 유효한 기본 결제 수단을 가입에 바로 사용할 수 있음"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38863": {
-   "id": "https://news.hada.io/topic?id=38863",
-   "title": "Show GN: Qwen4-35B-A3B-KoCocoa-rsLoRA - Qwen4-35B-A3B 한국어·영어 특화 33MB 독립형 GGUF/PEFT LoRA 어댑터",
-   "link": "https://news.hada.io/topic?id=38863",
-   "published": "2026-12-13T01:12:14+09:00",
-   "summary": [
-    "Qwen4-35B-A3B에 한 줄(--lora)로 바로 붙여서 쓸 수 있는 33MB 크기의 한국어·영어 특화 rsLoRA 어댑터입니다. GGUF F16(33.05MB)과 PyTorch PEFT(66.1MB) 두 포맷을 함께 공개했고, Apache-2.0 라이선스입니다. 별도 머지나 재양자화 없이 이미 가지고 계신 Qwen4-35B-A3B 베이스(공식 BF16, Unsloth GGUF, ISTA-DASLab GSQ-RCO GGUF, 비검열 GGUF 등) 위에 llama.cpp, LM Studio, KoboldCpp, vLLM, transformers에서 그대로 올려 바로 테스트해 보실 수 있습니다. [만든 이유와 기존 방식과의 차이] Qwen4-35B-A3B는 로컬 MoE 모델 …"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/": {
-   "id": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
-   "title": "EVE Online 데이터 유출로 플레이어 캐릭터와 실제 신원이 연결될 위험",
-   "link": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
-   "published": "2026-12-13T02:50:56+09:00",
-   "summary": [
-    "아이슬란드 게임사 Fenris Creations(옛 CCP Games)는 MMORPG 'EVE Online' 플레이어 데이터 유출 사고를 공지했다. 공격자는 12월 5일 회사 웹사이트 한 곳에서 로그인 서비스용 내부 인증 자격증명을 탈취해 계정 정보를 수집했고, 회사는 4일 뒤인 12월 9일 이를 발견해 접근을 차단하고 자격증명을 교체했다.",
-    "유출 항목은 이메일 주소, 계정 사용자명, 캐릭터명, 실명, 생년월일이며 비밀번호와 결제 정보는 포함되지 않았다. 그러나 이 조합으로 같은 계정에 속한 캐릭터들을 묶고 각 캐릭터의 실제 인물을 특정할 수 있어, 회사는 캐릭터를 실제 신정보와 분리해 둔 플레이어는 그 연결이 이미 드러났다고 가정하라고 안내했다.",
-    "이 게임에서는 정체를 숨긴 부캐릭터('alt')로 적대 진영에 침투하거나 정보를 수집하는 전략이 흔해, 연결 노출은 수년간 쌓은 캐릭터 자산과 조직 내 작전에 직접적인 타격을 줄 수 있다. 플레이어들은 현실 괴롭힘 가능성도 우려하고 있다.",
-    "현재 데이터가 공개됐다는 증거는 없고 ISK 등 게임 내 자산이 탈취된 흔적도 확인되지 않았다. 다만 금전 요구 협박으로 데이터가 공개될 가능성이 남아 있으며, 공격자의 접촉 여부는 확인되지 않았다. 회사는 추가 보안 조치를 시행했다고 밝혔다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210207": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210207",
-   "title": "풀무원 해킹, 57만 명 개인정보 유출…공동현관 비밀번호도 5,800건",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210207",
-   "published": "2026-12-13T02:52:10+09:00",
-   "summary": [
-    "종합식품기업 풀무원의 온라인 쇼핑몰 샵풀무원이 해킹돼 고객 약 57만 명의 개인정보가 유출됐다. 공격자는 외부에서 시스템에 불법 접근했으며, 풀무원은 지난 9일 오후 8시 32분경 이를 확인했다고 12일 공지했다.",
-    "유출 규모는 일반 회원 약 16만2,000명, 선물하기 고객 약 1만4,000명, 휴면 회원 약 39만3,000명이다. 항목은 아이디, 암호화된 비밀번호, 이름, 전화번호, 이메일, 생년월일, 성별, 주소, 공동현관 비밀번호 등 9종이며, 공동현관 비밀번호는 약 5,800건 유출됐다.",
-    "공동현관 비밀번호가 이름·주소와 결합되면 무단 출입이나 택배기사 사칭 범죄에 악용될 수 있어 주거 안전 위협이 크다. 풀무원은 선물하기 배송정보에 공동현관 비밀번호를 등록한 고객에게 변경을 권고했고, 휴면 회원 비중이 약 69%에 달해 보관 기간과 파기 실태 점검도 필요하다.",
-    "풀무원은 침해 경로 차단, 증거 보전, 신규 서버 구성 등을 실시하고 개인정보보호위원회와 KISA에 신고했다. 최초 침투 경로와 공격 수법, 암호화 방식은 공개하지 않았으며, 고객에게는 동일 비밀번호를 쓰는 타 사이트 비밀번호 변경과 스미싱·보이스피싱 주의를 당부했다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210206": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210206",
-   "title": "명품 플랫폼 머스트잇, 개인 판매자 주민등록번호 4년 6개월간 노출 가능성…API 보안관리 허점",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210206",
-   "published": "2026-12-13T02:19:15+09:00",
-   "summary": [
-    "온라인 명품 거래 플랫폼 머스트잇(MUST'IT)에서 개인 판매자의 주민등록번호가 2022년 6월 20일부터 2026년 12월 8일까지 약 4년 6개월간 다른 이용자에게 조회될 수 있는 상태였다. 원인은 판매자 정보를 제공하는 API에서 개인정보 마스킹 처리가 누락된 것이다.",
-    "판매자가 가입 시 사업자등록번호 입력란에 저장한 주민등록번호가 API로 노출됐고, 일부 판매자는 대표자 휴대전화번호도 포함됐다. 회사는 12월 7일 판매자 제보로 이를 인지해 해당 정보 표시를 중단했고, 8일 API에서 주민등록번호 전달을 막고 외부 판매자 정보 조회 API를 삭제했다.",
-    "다른 이용자의 조회 기록은 확인되지 않았지만 일부 기간의 접속 기록이 없어 실제 유출 여부를 완전히 배제할 수 없다. 전체 피해 가능 판매자 수는 공개되지 않았으며, 회사는 10일 개인정보보호위원회에 신고하고 조회 사실이 확인되면 통지와 신용보호 서비스를 제공하겠다고 밝혔다.",
-    "외부 해킹이 아닌 개발·운영 과정의 보호 조치 누락 사고지만, 고유식별정보가 4년 넘게 외부에서 조회될 수 있었던 점은 API 접근통제와 보안 점검 체계의 근본적 문제를 보여준다. 판매자는 금융감독원 개인정보노출자 사고예방시스템과 엠세이퍼로 명의도용 여부를 점검해야 한다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210205": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210205",
-   "title": "극동대 해킹 여파…보안 점검 과정서 교내 인터넷·정보시스템 접속 장애",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210205",
-   "published": "2026-12-13T02:09:50+09:00",
-   "summary": [
-    "극동대학교가 해킹 피해 이후 보안 조치와 시스템 점검을 진행하는 과정에서 교내 유·무선 인터넷과 일부 정보시스템에 접속 장애가 발생했다. 장애는 10일 오후 6시부터 시작됐으며, 대학은 11일 오전 9시 57분 홈페이지 공지로 이를 알렸다.",
-    "앞서 데일리시큐는 10일 극동대의 해킹 피해 사실을 보도했고, 이번 공지로 침해사고 여파가 교내 정보시스템 운영까지 미쳤음이 확인됐다. 해킹의 구체적 수법과 피해 규모는 이번 기사에서 확인되지 않았다.",
-    "대학 측은 현재 시스템 점검을 진행 중이며 장애 범위와 정상화 시점은 공개하지 않았다. 교내 인터넷 중단은 학사 및 행정 업무 전반에 영향을 줄 수 있어, 정상화 일정과 추가 피해 여부에 대한 후속 공지가 필요하다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210204": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210204",
-   "title": "[단독] 언론중재위원회 전자신청시스템 해킹…OS 취약점 악용해 DB 접근",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210204",
-   "published": "2026-12-13T02:00:35+09:00",
-   "summary": [
-    "언론중재위원회의 전자신청시스템이 해킹돼 조정 신청인, 신청대리인, 피신청인의 개인정보가 유출됐을 가능성이 확인됐다. 유출 가능 정보에는 2026년 이후 사건의 주민등록증, 운전면허증, 여권, 가족관계증명서 사본 등 신분확인 문서까지 포함된다.",
-    "외부 공격자는 12월 10일 오전 1시 22분경 운영체제 취약점을 악용해 전자신청시스템 서버에 무단 접속했고, 악성 프로그램을 실행해 데이터베이스를 조회한 정황이 확인됐다. 위원회는 11일 오후 5시 38분에야 침해를 인지해 최초 의심 시점으로부터 약 40시간이 지났다.",
-    "위원회는 침해 계정과 공격 IP 대역을 차단하고 악성 파일을 격리했으며, 11일 취약점 패치를 완료하고 KISA에 신고했다. 실제 외부 유출 여부는 확인되지 않았고 악용된 취약점의 종류와 피해 규모는 공개되지 않았다. 민감한 사생활과 분쟁 경위가 담긴 문서 특성상 실제 유출 항목 확정과 추가 안내가 중요하다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210203": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210203",
-   "title": "행복ICT 해킹 피해 확대…세종로컬푸드 농가 개인정보·정산계좌 유출 등 공식 확인",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210203",
-   "published": "2026-12-13T01:50:00+09:00",
-   "summary": [
-    "세종로컬푸드의 회원·생산자 관리 시스템을 위탁 운영하는 재단법인 행복ICT가 해킹돼 농가의 개인정보와 농산물 판매대금 정산계좌 정보가 실제 유출된 것으로 확인됐다. 세종로컬푸드와 행복ICT는 11일 공동 명의로 추가 공지를 통해 이를 공식화했다.",
-    "양측은 12월 4일 발생한 유출 정황을 자체 분석해 8일 오후 9시 실제 유출을 확인했고, 11일 오후 4시경 홈페이지에 공개했다. 유출 항목은 농가 대표자 및 담당자의 이름, 생년월일, 전화번호, 주소, 은행명·계좌번호·예금주 등 정산계좌 정보, 사업자번호다. 행복ICT는 외부 보안관제기관의 통보로 비인가 접근을 파악했다.",
-    "정산계좌 정보는 관계자를 사칭해 계좌 변경을 유도하거나 허위 세금계산서 발행을 요청하는 금융사기에 악용될 수 있다. 행복ICT와 세종로컬푸드는 정산계좌 변경 요청 시 공식 전화로 확인하고, 입출금 알림 설정과 관리자 비밀번호 변경을 권고했다.",
-    "피해 농가 수와 전체 유출 건수, 공격 경로는 공개되지 않았고 일반 소비자 회원과 관리자 정보의 실제 유출 여부도 추가 확인이 필요하다. 다른 지역 로컬푸드 시스템에서도 추가 유출이 있었는지 점검해야 하며, 위탁 운영업체 한 곳의 침해가 여러 지역 유통망으로 번질 수 있다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
   "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf": {
    "id": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
    "title": "ABC 추측(The abc conjecture) 논문 PDF",
@@ -134,34 +13,6 @@
    "cat": "ai",
    "score": 3,
    "sent": true
-  },
-  "https://www.openwall.com/lists/oss-security/2026/12/12/5": {
-   "id": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
-   "title": "MediaTek mt_wifi AP 드라이버: WPA2/WPA3 인증 우회, SAE 키 복구, 인증 전 DoS 등",
-   "link": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
-   "published": "2026-12-13T02:42:47+09:00",
-   "summary": [
-    "mt_wifi는 MediaTek의 비공개 Wi-Fi 액세스 포인트 드라이버로, GL.iNet, ASUS, Xiaomi, TP-Link, Cudy 등 여러 공유기의 기본 펌웨어에 탑재돼 있다. 일반 공유기는 hostapd 대신 커널 안에서 인증, 4-way 핸드셰이크, SAE, WPS를 처리한다. 발표자는 GL.iNet GL-MT6000(펌웨어 4.11.4, mt_wifi 7.6.7.1)을 대상으로 무선 환경에서 시험했고, 사전 조율 없이 공개했다.",
-    "주요 취약점은 두 가지 인증 우회다. 첫째, 연결 요청에 WPS 벤더 요소(dd 04 00 50 f2 04)를 넣으면 RSN 요소 검증 없이 연결이 수락되며 WPS 활성화는 필요 없다. 이후 거부된 연결이 남긴 AKM으로 PMK가 32바이트 0인 핸드셰이크가 시작되고, ANonce가 jiffies 기반이라 32~40회 추측 만에 DHCP 임대까지 완료됐다고 한다. 둘째, 이전에 SAE 로그인했던 WPA3 클라이언트의 MAC 주소로 연결하면 SAE 교환 없이 수락된다.",
-    "추가로 WPA2에서 인증 완료 전 평문 데이터 프레임 주입이 가능하며, 이 중 WPA2 사례는 CVE-2025-20674(DEVCORE)로 식별됐다. 발표 본문은 수정 버전이 7.6.7.3이라고 언급하지만 잘려 있어 전체 영향 범위와 수정 현황은 확인되지 않는다. 실무적으로는 해당 펌웨어를 쓰는 공유기 관리자가 제조사 업데이트를 확인하거나, 지원되는 기기라면 OpenWrt와 오픈소스 mt76 드라이버로의 이전을 검토해야 한다."
-   ],
-   "source": "HN",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://github.com/McFredward/TableTop-Beamer": {
-   "id": "https://github.com/McFredward/TableTop-Beamer",
-   "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
-   "link": "https://github.com/McFredward/TableTop-Beamer",
-   "published": "2026-12-13T02:02:50+09:00",
-   "summary": [
-    "Article URL: https://github.com/McFredward/TableTop-Beamer Comments URL: https://news.ycombinator.com/item?id=50867196 Points: 131 # Comments: 24"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210209": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210209",
@@ -379,35 +230,6 @@
    "cat": null,
    "score": 0,
    "sent": false
-  },
-  "https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time": {
-   "id": "https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time",
-   "title": "QEMU is wasting your time",
-   "link": "https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time",
-   "published": "2026-12-13T02:52:08+09:00",
-   "summary": [
-    "Article URL: https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time Comments URL: https://news.ycombinator.com/item?id=50867684 Points: 125 # Comments: 55"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/": {
-   "id": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
-   "title": "Critical security update in Home Assistant 2026.12.2",
-   "link": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
-   "published": "2026-12-13T02:04:55+09:00",
-   "summary": [
-    "Home Assistant 2026.12.2에 치명적 보안 업데이트가 포함되었으며, 사용자는 즉시 업데이트해야 한다. 2026년 12월 10일 Trail of Bits가 Home Assistant가 JSON 처리에 쓰는 Python 라이브러리 orjson의 치명적 취약점을 공개했다.",
-    "취약점은 신뢰할 수 없는 데이터를 직렬화할 때 임의 코드 실행이 가능하고, 신뢰할 수 없는 JSON을 파싱할 때 공격자가 애플리케이션이 읽는 내용을 바꿀 수 있다는 것이다. 현재 악용 증거는 확인되지 않았다.",
-    "Home Assistant OS는 설정의 업데이트 확인 메뉴에서, 컨테이너 사용자는 컨테이너를 2026.12.2로 갱신하면 된다. Nabu Casa는 예방 조치로 2026.12.1 이하 버전의 Home Assistant Link 원격 접속을 비활성화했고, 2026.12.2 적용 후 정상 복구된다.",
-    "원격 접속이 막혀 외부에서 집의 기기를 제어할 수 없다면 Nabu Casa 계정 페이지에서 임시로 재활성화할 수 있으며, 이 경우 즉시 업데이트를 진행해야 한다. Music Assistant와 ESPHome 사용자도 해당 프로젝트를 함께 업데이트해야 하며, 수정본은 Trail of Bits의 포크인 meteorjson으로 orjson을 대체했다."
-   ],
-   "source": "HN",
-   "cat": "security",
-   "score": 5,
-   "sent": true
   },
   "https://news.hada.io/topic?id=38882": {
    "id": "https://news.hada.io/topic?id=38882",
@@ -4895,6 +4717,219 @@
     "Gradium은 서버나 네트워크 없이 동작하는 Phonon 음성합성 모델의 소형 버전 3종을 오픈소스로 공개했다. 기존 31M 파라미터 모델은 마이크로컨트롤러, 웨어러블, 브라우저 등 소형 기기에 크다는 요구에 따른 것이다.",
     "공개 모델은 Phonon 4.5M(9개 내장 음성, q8 기준 11.5MB), Phonon 6.8M(음성 디자인 또는 복제 가능, 14.6MB), Phonon 13M(22.1MB, q8 기준)이다. 코덱은 10.3M에서 2.7M 파라미터로 줄였고, 전체 정밀도 기준으로는 21.9~39.3MB다.",
     "어려운 문장(숫자, 날짜, 통화, 이름) 단어 오류율은 Phonon 13M이 1.83%로 기존 31M의 2.08%보다 낮았다. 블라인드 청취 테스트 152회 중 89회에서 13M이 선호됐으며, 임베디드 음성 합성 적용 범위를 넓히는 의미가 있다."
+   ],
+   "source": "HF",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39061": {
+   "id": "https://news.hada.io/topic?id=39061",
+   "title": "“NDA 시대는 끝났다” 압박에 한발 물러선 기술 기업들",
+   "link": "https://news.hada.io/topic?id=39061",
+   "published": "2026-12-16T00:44:12+09:00",
+   "summary": [
+    "미국 대형 기술 기업들이 주정부와 연방정부의 압박으로 데이터센터 개발 과정에서 정부 관계자와 맺던 비밀유지계약 (NDA)을 잇달아 폐지하고 있음",
+    "데이터센터 개발에 대한 반발 여론이 커지면서 미국 여러 주가 공무원의 NDA 체결을 금지 하고 있음"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39060": {
+   "id": "https://news.hada.io/topic?id=39060",
+   "title": "WebAssembly 활용 방식 다시 따져보기",
+   "link": "https://news.hada.io/topic?id=39060",
+   "published": "2026-12-16T00:41:12+09:00",
+   "summary": [
+    "AI가 WebAssembly 개발에 필요한 툴체인 설정과 외부 함수 인터페이스(FFI) 바인딩 작업 의 부담을 크게 줄이는 동시에, 빠르고 이식성 높은 샌드박스에 대한 수요를 키움",
+    "브라우저 성능 최적화 외에도 이식성 이 큰 강점으로, Google은 Sheets 계산 엔진부터 내부 멀티플랫폼 프레임워크까지 WebAssembly를 적용함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39059": {
+   "id": "https://news.hada.io/topic?id=39059",
+   "title": "고엽제 Agent Orange 노출, 베트남전 참전 군인의 골수형성이상증후군 발병 가능성 증가와 연관",
+   "link": "https://news.hada.io/topic?id=39059",
+   "published": "2026-12-16T00:38:12+09:00",
+   "summary": [
+    "베트남전 참전 군인 30만 명 이상을 대상으로 한 연구에서 Agent Orange 노출을 보고한 군인은 그렇지 않은 군인보다 골수형성이상증후군(MDS) 발병 오즈(odds)가 약 30% 높았음",
+    "미국 보훈부의 Million Veteran Program 데이터를 활용해 MDS 발병자 353명과 대조군 1,343명을 비교한 결과, 나이, 성별, 인종, 민족, 흡연 이력을 보정한 뒤에도 연관성이 유지됨"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39057": {
+   "id": "https://news.hada.io/topic?id=39057",
+   "title": "NIST P-256 키를 겨냥한 세제곱근 공격",
+   "link": "https://news.hada.io/topic?id=39057",
+   "published": "2026-12-16T00:01:43+09:00",
+   "summary": [
+    "AI가 임의의 NIST P-256 키를 타원곡선 연산 2⁸⁶회로 깨는 장비 설계를 찾았다는 소문이 퍼졌지만, 키당 연산 횟수가 같은 장비 설계는 이미 2012년 논문에 나와 있었던 내용이다.",
+    "2012년 설계는 장비 구축에 2¹⁷⁰회의 연산이 필요하고 저장 공간과 공격 소요 시간도 현실적으로 감당할 수 없어 실제 공격에는 쓸 수 없다. 키 하나당 연산 횟수만으로는 공격의 실효성을 판단할 수 없으며, 기존 공격 장비는 하드웨어 비용과 구축·지연 시간이 더 짧다.",
+    "NSA의 모호한 정보 공개가 추측과 공포를 키웠지만, 확인된 근거 없이 P-256 암호가 즉시 무력화된다고 보기는 어렵다. 실무에서는 근거 없는 소문에 휘둘리기보다 검증된 설계와 비용 분석을 기준으로 암호 전환 계획을 세우는 것이 합리적이다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39055": {
+   "id": "https://news.hada.io/topic?id=39055",
+   "title": "x2c - C와 Lisp 사이에서 슈퍼 베이비가 태어난다면?",
+   "link": "https://news.hada.io/topic?id=39055",
+   "published": "2026-12-15T23:50:13+09:00",
+   "summary": [
+    "x2c 는 C의 타입, 메모리 레이아웃, 헤더, 라이브러리, ABI, 개발 도구를 그대로 활용하면서 반복 코드를 줄이는 C의 상위 집합 으로, C 코드로 컴파일됨",
+    "정적/동적 타입, 가변/불변 데이터, 컴파일 타임/런타임 실행, 관리형/비관리형 메모리를 선택할 수 있어 언어를 바꾸지 않고 프로그래밍 패러다임을 전환 할 수 있음"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html": {
+   "id": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+   "title": "bex 저장소 공급망 공격, 운영 비밀정보를 공개 GitHub Actions 로그로 유출",
+   "link": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+   "published": "2026-12-16T01:22:43+09:00",
+   "summary": [
+    "Socket과 StepSecurity 등 보안 연구진은 오픈소스 셀프호스팅 배포 플랫폼 bex-co/bex 저장소를 겨냥한 공급망 공격을 확인했다. 공격자는 유지관리자 계정 정보(puncsky)로 악성 커밋을 PR이나 리뷰 없이 main 브랜치에 직접 푸시했으며, 약 2시간 30분 동안 3단계에 걸쳐 진행되었다.",
+    "1단계는 scripts/fetch-app-kubeconfig.sh 등 스크립트를 바꿔 실행 환경과 프로덕션 kubeconfig를 외부 서버(109.238.87.4:46001)로 전송했다. 2단계는 외부 연결 없이 kubectl get secrets 결과를 인코딩해 공개 빌드 로그에 출력하고, 프로젝트의 로그 마스킹 도구 public_log.py를 수정해 값이 가려지지 않게 했다.",
+    "3단계는 조직의 GitHub App(bex-co[bot]) 권한으로 비밀정보를 출력하는 워크플로를 임시 브랜치에 올렸으나 실행 기록이 없어 실패한 것으로 보인다. 그러나 1, 2단계는 main에서 신뢰된 워크플로로 돌아가 보호 환경의 운영 비밀정보 제한을 우회했으므로, 해당 워크플로가 접근할 수 있었던 모든 비밀값을 노출된 것으로 간주하고 교체해야 하며, CI 로그에서 EXFILB64:: 문자열과 긴 Base64 값을 검색해야 한다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html": {
+   "id": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
+   "title": "서명 결함으로 비트코인 Taproot 개인키 678개 복구, 약 103 BTC 위험 노출",
+   "link": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
+   "published": "2026-12-16T01:10:25+09:00",
+   "summary": [
+    "연구진은 확인되지 않은 서명 소프트웨어가 만든 서명에서 규칙적인 패턴이 발견되어 Taproot 개인키 678개를 복구할 수 있었다고 밝혔다. 이 키들은 8월 기준 약 102.83 BTC를 보유하고 있었으며, 연구진은 키를 사용하거나 공개하지 않았다.",
+    "원인은 일회용 난수인 nonce에 있다. 연구진은 약 3억 1천만 개의 Taproot 서명을 분석해, 2022년 이후 678개 키가 만든 202,103개 서명에서 nonce의 하위 6비트가 모두 0인 것을 찾았고, 서명 약 52개면 키를 복구하기에 충분했다. BIP340 표준을 제대로 따르지 않은 소프트웨어가 원인으로 추정된다.",
+    "Ledger는 펌웨어 2.6.0 이전 버전의 Bitcoin 앱과 다른 앱 7종에 영향이 있다고 알리고 수정본을 배포했으며, 기술 보고서에서 Ledger OS의 cx_bn_rng() 난수 함수를 원인으로 지목했다. 다만 복구된 키가 Ledger 기기에서 만들어졌는지는 확인되지 않았다. 연구 전체에서는 7개 출처 약 107억 개 서명으로 41만 여 개 키를 복구했고, 자금이 남아 있던 일부 지갑 소유자는 연락이 어려워 실제 위험이 계속 남아 있다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/": {
+   "id": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
+   "title": "피싱 키트 Hostile Harbor, 자동화 공격으로 Microsoft 365 계정 2,800개 탈취",
+   "link": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
+   "published": "2026-12-16T01:18:25+09:00",
+   "summary": [
+    "Huntress는 AitM(중간자) 방식 피싱 키트 Hostile Harbor가 265개 조직의 Microsoft 365 계정 2,800여 개를 자동으로 탈취하는 데 사용된 것을 확인했다. 9월에 탐지되었으나 일부 활동은 2월부터 이어졌다는 보고가 있다.",
+    "공격자는 이전에 침해된 업체 연락처를 통해 송장이나 전자서명 요청 메일을 보냈고, SendGrid, Google, Smartsheet, OneDrive, Microsoft 인증 플랫폼을 악용해 탐지를 피했다. 피싱 페이지는 Cloudflare Turnstile과 IP 필터링으로 연구자와 스캐너를 걸러내며, 주거용 프록시로 자격 증명을 중계해 위치 기반 조건부 액세스 차단을 우회했다.",
+    "MFA 승인 토큰을 가로챈 뒤 공격자는 NO_DEVICE라는 이름의 TOTP 인증기를 등록해 비밀번호 재설정과 세션 취소 후에도 접근을 유지했다. 등록은 18초 만에 끝났고, 자동 탈취 경로는 관측 사례의 약 80%에서 쓰였다. 조직은 FIDO2 키나 패스키 같은 피싱 저항성 MFA를 도입하고, 인증기 등록과 OAuth 앱을 감시하며, 침해 확인 시 모든 세션을 폐기해야 한다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/": {
+   "id": "https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/",
+   "title": "Amazon’s email campaign against NYC’s Intro 518, the Delivery Protection Act",
+   "link": "https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/",
+   "published": "2026-12-16T01:28:08+09:00",
+   "summary": [
+    "Article URL: https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/ Comments URL: https://news.ycombinator.com/item?id=50906896 Points: 107 # Comments: 49"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://github.com/lostfnm/hotd0g": {
+   "id": "https://github.com/lostfnm/hotd0g",
+   "title": "연구자, Apple 무응답 후 iOS 제로데이 공개… 샌드박스 탈출 'hotd0g'",
+   "link": "https://github.com/lostfnm/hotd0g",
+   "published": "2026-12-16T01:03:32+09:00",
+   "summary": [
+    "연구자가 공개한 hotd0g는 iOS 15.0부터 27.3 RC까지 영향을 주는 샌드박스 탈출 취약점으로, 글 작성 시점에 패치되지 않은 제로데이다. 연구자는 Apple에 알린 뒤 응답이 없어 세부 내용을 공개했다고 밝힌 것으로 보인다.",
+    "취약점은 siriactionsd의 VoiceShortcuts XPC 서비스(com.apple.siri.VoiceShortcuts.xpc)에서 시작된다. resolveBookmarkData:completion: 메서드는 호출 앱의 VCAccessSpecifier 권한 검사(allowFileBookmarksAccess)를 생략해, 임의 북마크를 해석해 샌드박스 확장 URL을 얻을 수 있다.",
+    "여기에 PhotosFileProvider의 다른 결함을 연쇄 활용해 mobile 권한으로 /private/var/mobile/Containers, Media, Library 아래 파일을 읽고 쓸 수 있게 된다. 키체인, TCC, 실시간 건강 데이터는 제외된다. 앱 샌드박스가 무력화되므로 사용자 기기의 개인 데이터가 노출될 수 있어, 패치 전까지 신뢰할 수 없는 앱 설치를 피하는 것이 좋다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://news.ycombinator.com/item?id=50906074": {
+   "id": "https://news.ycombinator.com/item?id=50906074",
+   "title": "Ask HN: How do I stop getting dumber",
+   "link": "https://news.ycombinator.com/item?id=50906074",
+   "published": "2026-12-16T00:26:14+09:00",
+   "summary": [
+    "I'm a junior dev, and my productivity has gone crazy with new AI developments, but it's also just expected growth. How do I make sure I'm not just a human proxy for my agents and can actually learn and grow the correct skills I need to stay in this field or just become smarter in general. I find myself glazing past AI logs and not really retianing any new information Comments URL: https://news.yc…"
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 1,
+   "sent": false
+  },
+  "https://www.twardoch.com/download/polishhowto/index.html": {
+   "id": "https://www.twardoch.com/download/polishhowto/index.html",
+   "title": "Polish Diacritics: How To?",
+   "link": "https://www.twardoch.com/download/polishhowto/index.html",
+   "published": "2026-12-14T18:21:01+09:00",
+   "summary": [
+    "Article URL: https://www.twardoch.com/download/polishhowto/index.html Comments URL: https://news.ycombinator.com/item?id=50887502 Points: 104 # Comments: 60"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4": {
+   "id": "https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4",
+   "title": "Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island",
+   "link": "https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4",
+   "published": "2026-12-13T06:46:23+09:00",
+   "summary": [
+    "Article URL: https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4 Comments URL: https://news.ycombinator.com/item?id=50870037 Points: 122 # Comments: 39"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model": {
+   "id": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+   "title": "NVIDIA Kumo-Labs 표 형식 언어 예측 모델, LLM에 표 데이터 인컨텍스트 학습 도입",
+   "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+   "published": "2026-12-16T03:00:53+09:00",
+   "summary": [
+    "NVIDIA Kumo-Labs TLP(Tabular Language Prediction)는 표 데이터를 입력 모달리티로 다루는 멀티모달 LLM이다. 표 형식 데이터는 결제, 청구, 주문, 환자 기록 등 운영 데이터의 상당 부분을 차지하지만, 기존 LLM은 행을 텍스트로 바꾸는 과정에서 구조가 훼손되고 컨텍스트 창을 빨리 소모하는 문제가 있었다.",
+    "구조는 LLaVA 같은 시각-언어 모델에서 착안했다. NVIDIA Kumo Tabular 표 기반 모델(TFM)이 라벨이 달린 행과 질의 행을 읽고, 학습된 프로젝터가 그 표현을 몇 개의 토큰으로 바꿔 Nemotron 3 Nano LLM의 토큰 임베딩 공간에 넣는다. 열 설명과 작업 설명을 함께 제공하면 정확한 예측에 필요한 예시 행 수가 줄었다고 보고되었다.",
+    "모델은 합성 데이터만으로 사전 학습되었으며, OpenMDW-1.1 라이선스의 오픈소스 라이브러리로 상업적 사용이 가능하다. 가중치는 Hugging Face에, 코드는 GitHub의 NVIDIA structured-data-models 저장소에 공개되어 있다. 도메인 지식을 프롬프트로 직접 전달해 소수 예시만으로 예측하려는 실무자에게 활용 가치가 있다."
+   ],
+   "source": "HF",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://huggingface.co/blog/diffusersjs": {
+   "id": "https://huggingface.co/blog/diffusersjs",
+   "title": "Diffusers.js 공개, 브라우저에서 이미지·영상·음악 생성을 로컬로 실행",
+   "link": "https://huggingface.co/blog/diffusersjs",
+   "published": "2026-12-15T09:00:00+09:00",
+   "summary": [
+    "Hugging Face가 공개한 Diffusers.js는 확산 모델을 브라우저 안에서 로컬로 실행하는 JavaScript 라이브러리다. 서버나 API 키 없이 WebGPU 기반 GPU에서 동작하므로 프롬프트와 생성물이 기기 밖으로 나가지 않는다는 점이 핵심이다.",
+    "지원 모델은 8개 계열이다. 이미지는 Qwen-Image 2.1, FLUX.3 Klein, Ideogram 4.6, DreamLite, Bonsai Image, Kandinsky ImageSR 2.0, 영상은 Wan 2.1, 음악은 ACE-Step 1.5를 지원한다. safetensors, GGUF, MLX, bitsandbytes NF4 형식을 변환 없이 Hub에서 바로 불러오며, from_pretrained, LoRA, 스케줄러, CPU 오프로드 API를 제공한다.",
+    "Hugging Face는 @huggingface/kernels의 WebGPU 커널 257개를 기반으로 삼았다. 설치는 npm의 @huggingface/diffusers@preview로 하며 현재 프리뷰 단계라 API가 바뀔 수 있어 버전을 고정하는 것이 권장된다. Chrome이나 Edge 같은 WebGPU 지원 브라우저가 필요하고, 첫 실행 때 수 GB의 가중치를 내려받아 캐시한다."
    ],
    "source": "HF",
    "cat": "ai",
