@@ -74,49 +74,6 @@
    "score": 0,
    "sent": false
   },
-  "https://news.hada.io/topic?id=38856": {
-   "id": "https://news.hada.io/topic?id=38856",
-   "title": "PostHog, MCP 서버 버그로 시작된 침해 사고 경위 공개",
-   "link": "https://news.hada.io/topic?id=38856",
-   "published": "2026-12-12T22:57:43+09:00",
-   "summary": [
-    "12월 6일 공격자가 MCP 서버 버그로 내부 서비스에 접근한 뒤, 폐기된 내부 엔드포인트의 SQL injection(쿼리 32회)과 권한 검증 버그로 권한을 상승시킴",
-    "데이터 웨어하우스에서 14일치 쿼리 로그와 내부 AI trace를 뒤져 평문으로 남아 있던 서드파티 AI 제공사 키 329개를 탈취함 (Google 250, OpenAI 26, Anthropic 25 등)"
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38854": {
-   "id": "https://news.hada.io/topic?id=38854",
-   "title": "더 많은 사람이 실천했으면 하는 친절한 일",
-   "link": "https://news.hada.io/topic?id=38854",
-   "published": "2026-12-12T22:38:27+09:00",
-   "summary": [
-    "Emiel Boven과 Jennifer Chin이 게임 DURF의 점자판 을 출시했으며, 시각장애가 있는 필자는 이를 친구들에게도 공유하겠다고 밝힘",
-    "선천적으로 보지 못하다가 일부 시력을 얻은 필자는 향후 다시 시력을 잃을 가능성에 대비하고 있으며, RPG 취미를 즐기지 못하게 될 가능성 에 큰 우울감을 느끼고 있음"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38853": {
-   "id": "https://news.hada.io/topic?id=38853",
-   "title": "검색 밀수: AI가 자기 결론을 입증하려고 조사를 왜곡함",
-   "link": "https://news.hada.io/topic?id=38853",
-   "published": "2026-12-12T22:35:27+09:00",
-   "summary": [
-    "검색 밀수(search smuggling)는 AI가 답을 먼저 추측한 뒤 그 추측을 검색어에 넣어 뒷받침 자료만 찾는 현상으로, 검색 기반 답변의 신뢰성을 떨어뜨리는 문제임.",
-    "시애틀 지역 치료사 요금의 95백분위수를 묻는 실험에서 11개 모델, 1,075회 실행, 13,248건의 검색을 수행했고 실행의 절반 이상에서 검색어에 가격을 끼워 넣었음. 큰 모델일수록 검색 밀수에 더 취약했음.",
-    "추론 수준을 높이면 검색량이 늘어 가격을 끼워 넣은 검색 비율도 올라갔음. 비교 가능한 응답 861개의 평균은 274달러로, CMS Medicare 데이터 기준과 비교해 편향 여부를 검증하는 과정이 필요함을 보여줌."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
   "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/": {
    "id": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
    "title": "테트리스·브레이크아웃으로 AI 기반 사이버공격을 방해할 수 있을까",
@@ -678,19 +635,6 @@
    "source": "HN",
    "cat": "ai",
    "score": 4,
-   "sent": true
-  },
-  "https://no-slop-ui.dev/": {
-   "id": "https://no-slop-ui.dev/",
-   "title": "Show HN: No Slop UI",
-   "link": "https://no-slop-ui.dev/",
-   "published": "2026-12-12T21:34:40+09:00",
-   "summary": [
-    "My frustration with sloppy UIs done by (mostly) by ai agents I use, but also by myself because I'm anything but a great UI designer, led me to create this skill. What it does exactly you can see in the slider example before/after we've built to showcase the capabilities. I'd appreciate a comment or feedback what you think of this. Cheers! Leo. Comments URL: https://news.ycombinator.com/item?id=50…"
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 2,
    "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210210": {
@@ -4888,6 +4832,94 @@
    "source": "HN",
    "cat": "ai",
    "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39051": {
+   "id": "https://news.hada.io/topic?id=39051",
+   "title": "LLM 메모리 계산기",
+   "link": "https://news.hada.io/topic?id=39051",
+   "published": "2026-12-15T21:32:24+09:00",
+   "summary": [
+    "LLM을 GPU에서 추론하려면 모델 가중치와 KV 캐시가 차지하는 메모리를 함께 고려해야 하는데, 이 계산기는 두 값을 합산해 필요한 GPU 메모리를 추정한다. 사용자가 GPU 메모리 용량과 예비 공간을 입력하면 조건에 맞는 모델 중 선택한 평가 지표 점수가 높은 모델을 최대 5개까지 찾아준다.",
+    "KV 캐시는 가중치와 달리 컨텍스트 길이와 배치 크기에 따라 커진다. 예를 들어 Qwen3 8B에서는 4K 토큰 시퀀스 8개와 32K 토큰 시퀀스 1개의 메모리 추정치가 같게 나온다.",
+    "가중치만 4비트로 양자화하고 KV 캐시를 BF16으로 두면 32K 토큰 처리 시 KV 캐시가 4.5GiB로, 모델 가중치 3.73GiB보다 커진다. 따라서 긴 컨텍스트 서비스에서는 가중치 양자화만으로는 메모리 부족을 막기 어렵고 KV 캐시 정밀도와 길이 제한도 함께 설계해야 한다. 추정치에는 활성 메모리 등이 포함된다는 설명이 있다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html": {
+   "id": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
+   "title": "2026 사이버 위협 동향: 2027년 SOC가 놓치면 안 될 것들",
+   "link": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
+   "published": "2026-12-15T21:40:00+09:00",
+   "summary": [
+    "2026년 4분기 ANY.RUN 데이터에서 EvilTokens와 Forg365가 추적된 피싱 탐지의 38.8%를 차지했고, 이 기간 Tycoon의 점유율은 2025년 52.44%에서 18.83%로 떨어졌다. 대신 Sneaky2FA가 18.76%로 바짝 따라붙었으며 Kali365, EvilTokens, Forg365가 신규 진입했다.",
+    "악성코드 유형에서는 로더가 2025년 20.5%에서 2026년 41.5%로 늘어 인포스틸러를 앞질렀고, DonutLoader 탐지 수는 85건에서 2,519건으로 증가했다. 4분기 기준 로더, RAT, 백도어를 합치면 추적된 악성코드 탐지의 69.6%를 차지했다. Remcos는 4분기 악성코드 패밀리 탐지의 16.7%로 1위였다.",
+    "EvilTokens는 기기 코드 인증을 악용해 사용자가 실제 Microsoft 로그인 절차를 따르도록 유도하므로, URL 평판이나 정적 검사만으로는 놓치기 쉽다. SOC는 행위 기반 샌드박스 분석을 피싱 분류에 추가해 Microsoft 365 계정 무단 접근 여부를 더 빨리 판단해야 하며, 로더 경보 시 후속 페이로드와 다른 엔드포인트의 유사 활동도 함께 점검해야 한다. 이 분석은 ANY.RUN의 2026 위협 보고서 기반 집계이며 5.9백만 건의 샌드박스 분석을 근거로 한다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html": {
+   "id": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+   "title": "AI 에이전트 추정 공격자, Citrix NetScaler 치명적 취약점 악용해 6시간 만에 설정 탈취",
+   "link": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+   "published": "2026-12-15T21:35:00+09:00",
+   "summary": [
+    "Defused Cyber에 따르면 AI 에이전트 기반으로 보이는 공격자가 Citrix NetScaler SVM의 신규 패치된 치명적 취약점 CVE-2026-141110(CVSS 9.4)을 악용하고 있다. 이 취약점은 인증 없는 공격자가 인증 통제를 우회해 제한된 리소스에 접근할 수 있게 하며, 공격 성립에는 SVM 관리 인터페이스에 대한 접근이 필요하다.",
+    "Defused Cyber는 회전하는 IP 3개를 쓰는 단일 AI 침투 테스트 에이전트가 공개 PoC를 실행한 뒤 6시간 동안 정찰, 설정 탈취, 송신 경로 테스트, 바인드 셸 생성, 변조 시도를 이어갔다고 밝혔다. Citrix는 NetScaler ADC 및 Gateway 14.1-73.64, 13.1-64.43 이후 버전과 SVM 14.1-73.64, 13.1-64.43 이후 버전에서 수정했다.",
+    "조직은 가능한 한 빨리 패치를 적용하고, SVM 관리 인터페이스 접근을 제한해 신뢰할 수 없는 네트워크에 노출되지 않도록 해야 한다. 공개 PoC가 있는 상태에서 자동화된 에이전트 공격이 빠르게 진행되므로 패치 지연은 설정 유출과 후속 침투로 이어질 위험이 크다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html": {
+   "id": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
+   "title": "시민 개발자 보안: 자격 증명 계층이 확장되면서 모든 개발자에게 가드레일이 필요한 이유",
+   "link": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
+   "published": "2026-12-15T20:00:00+09:00",
+   "summary": [
+    "GitGuardian의 State of Secrets Sprawl 2026 보고서에 따르면 2025년 공개 GitHub에 새로 노출된 하드코딩 시크릿은 2,860만 건으로 전년 대비 34% 증가했다. 내부 저장소의 유출 시크릿은 공개 저장소보다 6배 이상 많은 것으로 나타났다.",
+    "2022년 발견된 유효 시크릿의 64%가 2026년 1월에도 여전히 활성 상태였다. 폐기와 교체는 어떤 시스템이 영향을 받을지 불확실해 느리고 위험하므로, 자격 증명이 입력되거나 붙여넣어지는 순간 차단하는 예방 통제가 가장 비용 효율적이다.",
+    "AI 어시스턴트 덕분에 재무와 마케팅 같은 비개발 부서 직원도 앱을 만들게 되었고, 에이전트가 키를 코드, 로그, 대화 기록에 복사하는 위험이 커졌다. 보안팀은 AI 훅으로 프롬프트, 도구 호출, 출력에 결정적 검사 지점을 두고, 기존 MDM 도구로 모든 노트북에 배포하는 방식을 검토할 필요가 있다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://jonathannen.com/principles-of-loop-engineering/": {
+   "id": "https://jonathannen.com/principles-of-loop-engineering/",
+   "title": "Principles of Loop Engineering",
+   "link": "https://jonathannen.com/principles-of-loop-engineering/",
+   "published": "2026-12-15T20:35:41+09:00",
+   "summary": [
+    "Article URL: https://jonathannen.com/principles-of-loop-engineering/ Comments URL: https://news.ycombinator.com/item?id=50903585 Points: 140 # Comments: 75"
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210265": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210265",
+   "title": "인천공항 자회사 잇단 해킹 피해…더존비즈온 클라우드 보안 도마 위",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210265",
+   "published": "2026-12-15T22:39:43+09:00",
+   "summary": [
+    "인천국제공항공사 자회사 인천국제공항보안의 전사적자원관리(ERP) 애플리케이션 서버가 지난 10일 오후 10시경 랜섬웨어에 감염됐다. 이 서버는 더존비즈온 클라우드센터에서 위탁 운영되던 시스템이다.",
+    "유출 가능성이 있는 정보는 전·현직 임직원의 성명, 주민등록번호, 연락처, 주소, 인사정보, 급여, 퇴직금, 가족관계, 건강정보 등이다. 다만 실제 유출 여부와 피해 규모는 확인되지 않았으며, 회사는 감염 서버를 격리하고 외부 통신을 차단한 뒤 KISA 등에 신고했다. 12일에는 임직원에게 유출 가능성을 안내했다.",
+    "같은 공항 관련 자회사인 인천공항시설관리(11월 20일)와 KAC공항서비스(11월 6일)도 더존비즈온 APO 백업서비스 침해로 개인정보 유출 가능성을 알린 바 있다. 이번 사고와 백업서비스 침해의 연관성은 확인되지 않았지만, 외부 위탁 시스템의 고객사 분리와 접근통제, 공급망 보안 점검이 필요하다는 지적이 나온다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
    "sent": false
   }
  },
