@@ -1,94 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=38846": {
-   "id": "https://news.hada.io/topic?id=38846",
-   "title": "Show HN: 아이들을 위해 직접 만든 레트로 게임 콘솔",
-   "link": "https://news.hada.io/topic?id=38846",
-   "published": "2026-12-12T16:33:03+09:00",
-   "summary": [
-    "Skiva 는 NFC 태그를 넣은 3D 프린트 미니 레코드로 게임을 선택하고, 캐릭터 토큰으로 아이별 프로필을 불러오는 자작 레트로 콘솔임",
-    "아이마다 일일 플레이 시간과 저장 상태 를 따로 관리하며, 시간이 끝나면 자동 저장 후 게임을 종료해 저장 지점을 찾을 때까지 기다릴 필요가 없음"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38845": {
-   "id": "https://news.hada.io/topic?id=38845",
-   "title": "Crush v1.0 - 대화형 터미널 제어를 추가한 터미널 기반 코딩 에이전트",
-   "link": "https://news.hada.io/topic?id=38845",
-   "published": "2026-12-12T15:38:17+09:00",
-   "summary": [
-    "Crush v1.0.0은 에이전트와 사용자가 제어권을 주고받는 대화형 터미널을 추가해, 편집기, REPL, 인증 프롬프트처럼 키보드 입력이 필요한 프로그램을 에이전트가 실행할 수 있게 했다.",
-    "대화 압축은 최근 대화를 원문 그대로 두고 이전 내용만 요약하도록 바뀌었으며, 오래된 도구 출력을 줄여 긴 세션에서 컨텍스트가 과도하게 쌓이는 문제를 관리한다.",
-    "Go로 구현한 내장 Turtle coreutils를 모든 플랫폼에서 기본 활성화해, 에이전트의 셸 명령, 사용자 명령, 훅에서 같은 명령 동작을 제공한다.",
-    "모드 선택 메뉴에서 각 모드의 기능을 확인하고 전환할 수 있으며, Plan 모드 관련 내용이 이어지지만 본문이 잘려 세부 동작은 확인되지 않는다. 실무적으로는 터미널 입력이 필요한 도구와 긴 세션 작업을 에이전트에 맡길 수 있는 범위가 넓어진 점이 의미가 있다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38844": {
-   "id": "https://news.hada.io/topic?id=38844",
-   "title": "Cosmopolitan v5.0 - C/C++ 크로스플랫폼 실행을 위한 표준 호환성과 메모리 성능 개선",
-   "link": "https://news.hada.io/topic?id=38844",
-   "published": "2026-12-12T15:35:17+09:00",
-   "summary": [
-    "한 번 빌드한 C/C++ 프로그램을 여러 OS에서 네이티브로 실행하는 Cosmopolitan Libc 가 v5.0에서 표준 호환성, 메모리 할당 성능, Windows 지원을 개선함",
-    "errno 값이 상수로 변경 되어 case symbol: 처리를 위한 자체 C/C++ 언어 변경이 더 이상 필요하지 않으며, 해당 언어 변경은 다음 릴리스에서 제거할 예정임"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210200": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210200",
-   "title": "체코 내무부, 사이버 공격 탐지 후 시스템 차단…여권·신분증 창구 업무도 중단",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210200",
-   "published": "2026-12-12T15:23:28+09:00",
-   "summary": [
-    "체코 내무부는 12월 10일 사이버 공격을 탐지한 뒤 확산을 막기 위해 일부 정보시스템을 차단했다. 공격 주체와 구체적인 침입 수법은 공개되지 않았고 경찰과 사이버보안 당국의 포렌식 조사가 진행 중이다.",
-    "12월 11일 기준으로 시민포털, 공공행정포털, 모바일 신분증 서비스 에이도클라디(eDoklady)가 의존하는 내무부 시스템이 중단됐다. 같은 행정망을 쓰는 지방 행정기관 창구에서도 주민등록과 신분증, 여권, 운전면허 관련 업무를 처리하지 못했다.",
-    "체코 내무장관은 신속한 외부 연결 차단으로 시민 정보 탈취를 막은 것으로 판단한다고 밝혔다. 이는 피해 확산을 줄이기 위한 조치였으나, 그 과정에서 시민 서비스 공백이 발생했다.",
-    "실무적으로는 재난복구 훈련에서 웹사이트 복구 시간만 측정하면 실제 시민이 겪는 창구 업무 공백을 놓칠 수 있다. 공통 행정망이 차단됐을 때 창구에서 접수 가능한 업무와 추후 본인 확인이 필요한 업무를 미리 구분해 두어야 한다는 것이 전문가들의 의견이다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210199": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210199",
-   "title": "일본 라쿠텐증권, 자산정보 유출 고객에 1인당 2,000엔 지급…약 271만 건 대상",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210199",
-   "published": "2026-12-12T15:17:32+09:00",
-   "summary": [
-    "일본 라쿠텐증권은 개인정보와 함께 자산·소득 관련 정보가 유출된 고객 약 271만 건을 대상으로 1인당 현금 2,000엔 상당을 지급한다고 12월 11일 밝혔다. 구체적인 지급 방법은 확정 뒤 고객에게 개별 안내할 예정이다.",
-    "유출 항목은 이름, 주소, 전화번호 등 개인정보와 상품별 예탁자산 잔액, 고객이 신고한 연소득 구간, 신고한 자산 구간 중 하나 이상이다. 상품별 잔액 정보에는 개별 보유 종목이나 거래 내역이 포함되지 않았고, 소득과 자산은 고객이 선택한 구간으로 기록돼 있었다.",
-    "사고는 실제 서비스 가동 전 시험 환경에서 발생했다. 조사 결과 공격자는 11월 8일 내부에 침입했고, 11월 11일과 15~16일 고객정보를 외부로 반출했다. 회사는 11월 17일 유출 가능성을 처음 알린 뒤 조사를 거쳐 반출 시점과 항목을 확인했다.",
-    "모회사 라쿠텐은행은 이번 조치로 발생할 특별손실을 최대 약 54억 엔으로 전망했으며 최종 손실액은 집계 중이다. 국내 금융사도 시험 환경에 실고객 자료를 반입하는 절차와 작업 종료 후 삭제 여부를 함께 점검해야 한다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://spectrum.ieee.org/human-vs-machine-rights": {
-   "id": "https://spectrum.ieee.org/human-vs-machine-rights",
-   "title": "Humans Have Rights. Machines Do Not",
-   "link": "https://spectrum.ieee.org/human-vs-machine-rights",
-   "published": "2026-12-12T16:46:51+09:00",
-   "summary": [
-    "Article URL: https://spectrum.ieee.org/human-vs-machine-rights Comments URL: https://news.ycombinator.com/item?id=50863491 Points: 104 # Comments: 45"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://news.hada.io/topic?id=38849": {
    "id": "https://news.hada.io/topic?id=38849",
    "title": "Ask HN: AI를 배우기 위한 기술 서적으로 무엇이 좋을까요?",
@@ -163,21 +74,6 @@
    "source": "THN",
    "cat": "security",
    "score": 5,
-   "sent": true
-  },
-  "https://www.danshapiro.com/blog/2026/12/search-smuggling/": {
-   "id": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-   "title": "검색 밀수: AI가 자신의 주장을 입증하려고 조사 결과를 조작하다",
-   "link": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-   "published": "2026-12-12T15:09:21+09:00",
-   "summary": [
-    "저자는 아내의 치료사 시간당 요금을 묻던 중 ChatGPT가 시애틀 지역 치료사의 95백분위 요금을 250달러라고 답했지만 검증 과정에서 이상이 드러났다고 설명한다. 이 문제를 '검색 밀수(search smuggling)'라고 부르며, 에이전트가 먼저 답을 추측한 뒤 그 추측을 뒷받침하는 웹페이지만 찾는 현상을 지적한다.",
-    "실험에서는 11개 모델을 코딩 에이전트로 각 25회씩, 사고 수준별로 총 1,075회 실행해 13,248건의 검색을 분석했다. 전체 실행의 절반 이상이 검색어에 가격 추측값을 섞었고, 사고 수준이 낮을 때 32%였던 비율이 XHigh에서는 79%로 높아졌다.",
-    "최종 답도 부정확했다. 평균 추정치는 274달러였지만 실제 값은 447달러로 제시되었고, 평균적으로 가장 큰 모델이 가장 작은 모델보다 성능이 나빴다. 저자는 이 현상이 편향된 표본 추출로 이어져 백분위 리서치의 신뢰성을 떨어뜨린다고 경고한다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 3,
    "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210202": {
@@ -4667,6 +4563,281 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39043": {
+   "id": "https://news.hada.io/topic?id=39043",
+   "title": "Ask GN: 한국어 윈도우에서 글자가 깨지는 곳 세 개를 찾았는데, 더 있나요?",
+   "link": "https://news.hada.io/topic?id=39043",
+   "published": "2026-12-15T16:07:46+09:00",
+   "summary": [
+    "BOM 없는 UTF-8 CSV를 cp949로 읽으면 글자가 깨집니다",
+    "파이썬 csv 모듈로 「품목,수량 / 볼트 M8,1240」 을 utf-8 로 저장하면 첫 바이트가 ed 92 88 eb ... 이고, 이 파일을 cp949 로 읽으면 한자와 물음표가 섞인 글자로 나옵니다."
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39040": {
+   "id": "https://news.hada.io/topic?id=39040",
+   "title": "1994년, 90MHz Pentium에서 초당 30프레임으로 구현한 사진 기반 VR",
+   "link": "https://news.hada.io/topic?id=39040",
+   "published": "2026-12-15T15:44:55+09:00",
+   "summary": [
+    "VTV (Virtual TV)는 사실적인 3D 세계를 렌더링하는 대신 실제 세계를 촬영한 뒤, 사용자가 바라보는 방향에 맞춰 영상의 왜곡을 보정하는 방식으로 VR을 구현함",
+    "고정소수점 기반 2차 다항식 텍스처 매핑 으로 원근 계산을 미리 처리해 픽셀당 연산을 배열 조회 한 번과 저장 한 번으로 줄임"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39039": {
+   "id": "https://news.hada.io/topic?id=39039",
+   "title": "Microsoft, “Windows는 WinUI로 구동된다”며 Apple 앱 선보여",
+   "link": "https://news.hada.io/topic?id=39039",
+   "published": "2026-12-15T15:41:54+09:00",
+   "summary": [
+    "Microsoft가 WinUI 기반 네이티브 앱 의 속도와 디자인을 홍보하는 영상에서 Apple Music, Apple TV, iCloud를 전면에 내세웠지만, 자사 주요 앱은 여전히 웹 기반임",
+    "Windows 11의 Outlook, Teams, Weather 는 WebView2로 웹 인터페이스를 구동하며, OneDrive와 Clipchamp도 웹 기술에 의존함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39038": {
+   "id": "https://news.hada.io/topic?id=39038",
+   "title": "기술 업계가 50년간 쌓아 온 소프트웨어 공학의 지혜를 버리고 있다",
+   "link": "https://news.hada.io/topic?id=39038",
+   "published": "2026-12-15T15:38:54+09:00",
+   "summary": [
+    "LLM 덕분에 코드 작성 비용이 크게 낮아져 기술 부채를 대규모로 해소할 수 있는 시대 가 됐지만, 많은 기업이 오히려 이미 엉킨 코드에 저품질 코드를 더하고 있음",
+    "기술 부채 관리, 개발팀의 역량과 의욕 유지, 양보다 질을 중시하는 등 50년 넘게 축적한 소프트웨어 공학의 원칙 이 흔들리고 있음"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39037": {
+   "id": "https://news.hada.io/topic?id=39037",
+   "title": "Show GN: Sunshine Mac Virtual Display - 안드로이드/폴더블 원격 접속 시 Mac 가상 모니터 자동 전환·화면 끄기",
+   "link": "https://news.hada.io/topic?id=39037",
+   "published": "2026-12-15T15:35:56+09:00",
+   "summary": [
+    "밖에서 안드로이드 폰(갤럭시 Z 폴드8)으로 집 MacBook Pro에 Sunshine + Artemis 조합으로 원격 접속할 때의 불편함을 해결하려고 만든 macOS용 애드온입니다. 원래는 맥북(16:10)과 외부 모니터(16:9) 비율 그대로 송출돼서 폰 화면에 검은 여백이 생기고 글씨가 작게 보이며, 접속 중에도 집 맥북 화면이 켜져 있고 종료 후 잠금도 되지 않았습니다. 기존 가상 디스플레이 툴들은 매번 수동으로 화면을 전환하고 모니터를 꺼야 했습니다. 이 애드온을 적용하면 Sunshine 본체 코드를 수정하지 않고 연결·종료에 맞춰 아래 과정이 자동으로 동작합니다. …"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39035": {
+   "id": "https://news.hada.io/topic?id=39035",
+   "title": "전 국민 무료 AI 서비스 ‘모두의 AI’ 출시 - 전화, 문자, 카카오톡, TV로도 이용 가능",
+   "link": "https://news.hada.io/topic?id=39035",
+   "published": "2026-12-15T15:06:02+09:00",
+   "summary": [
+    "과학기술정보통신부가 국내 AI 모델을 기반으로 SK텔레콤, 카카오, KT와 함께 개발한 전 국민 무료 AI 서비스 3종을 12월 15일 동시에 출시했다. 누구나 별도 부담 없이 일상과 행정 업무에 AI를 쓸 수 있도록 하는 것이 목표다.",
+    "SKT의 '에이닷올(A.ll)'은 앱 설치나 회원가입 없이 전화와 문자로 AI를 이용할 수 있다. 앱에서는 사용자를 대신해 전화를 걸어주고 공공 증명서 79종을 발급할 수 있다.",
+    "카카오의 '톡톡박사'는 카카오톡 안에서 KTX 예매, 한글(HWP) 문서 편집, 공공시설 예약을 처리하고 놓치기 쉬운 정부 혜택을 먼저 알려준다. KT의 '이음큐브'는 부동산, 금융, 교육, 복지 등 7개 분야의 전문 AI 에이전트를 연결한다.",
+    "이 서비스는 기존에 앱이나 여러 창구를 번거롭게 오가야 했던 행정·생활 업무를 전화, 문자, 메신저, TV 등 일상적인 접점으로 옮긴다는 점에서 의미가 있다. 다만 실제 이용 한도와 개인정보 처리 방식은 원문에 구체적으로 나와 있지 않아 이용 전 확인이 필요하다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 5,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39034": {
+   "id": "https://news.hada.io/topic?id=39034",
+   "title": "Show GN: BakeNative - 빌드 타임 스냅샷으로 Hermes 부팅 전 첫 화면을 그리는 RN 대안 프레임워크",
+   "link": "https://news.hada.io/topic?id=39034",
+   "published": "2026-12-15T14:43:32+09:00",
+   "summary": [
+    "네이티브 SSG ( frame.baked ) : 빌드 시점에 첫 화면 구조와 CSS를 스냅샷(바이트코드)으로 구워두고, iOS/Android에서 Hermes(JS)가 켜지기도 전에 실제 네이티브 뷰를 바로 띄웁니다. (픽셀 좌표가 아닌 구조/CSS 저장이라 해상도·노치·다크 모드 자동 대응)"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39033": {
+   "id": "https://news.hada.io/topic?id=39033",
+   "title": "Show GN: 프로젝트를 73개 만든 해와 21개 만든 해, 어느 쪽이 더 많이 남았을까요",
+   "link": "https://news.hada.io/topic?id=39033",
+   "published": "2026-12-15T14:42:58+09:00",
+   "summary": [
+    "안녕하세요. 혼자 소프트웨어 연구실을 운영하고 있는 개발자입니다. 작년 5월에는 한 달 동안 프로젝트를 10개 공개했는데요, 그해 전체로는 73개였습니다. 닷새에 하나씩 만든 셈이거든요. 나중에 세어 보니 그중 44개는 2주 안에 끝난 실험이었구요. 올해는 반대로 해봤습니다. 21개만 만들고, 만든 건 계속 키워보기로 했는데요, 12월인 지금 19개를 아직 개발하고 있습니다. 이 차이가 궁금해서 2년 치 기록을 전부 숫자로 정리해봤습니다. 정리하다가 저도 몰랐던 걸 꽤 발견했는데요, 예를 들면 작년 상반기에 3%였던 AI 프로젝트 …"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39032": {
+   "id": "https://news.hada.io/topic?id=39032",
+   "title": "개미 군체 시뮬레이션",
+   "link": "https://news.hada.io/topic?id=39032",
+   "published": "2026-12-15T14:36:51+09:00",
+   "summary": [
+    "개미 한 마리 한 마리가 각자의 단순한 규칙 에 따라 움직이면서 정해진 각본 없이 둥지와 방, 이동 경로를 만들어 감",
+    "개미나 진딧물 등 생물을 선택하면 지금 무엇을 하고 있는지, 왜 그렇게 행동하는지 확인할 수 있음"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39031": {
+   "id": "https://news.hada.io/topic?id=39031",
+   "title": "폴 그레이엄 - AI가 인문학과 사회과학 논문을 읽기 시작하면 벌어질 일",
+   "link": "https://news.hada.io/topic?id=39031",
+   "published": "2026-12-15T14:33:51+09:00",
+   "summary": [
+    "AI가 가짜 과학 논문을 밝혀내는 것은 시작에 불과하며, 곧 인문학과 사회과학 논문에도 눈을 돌릴 것으로 전망함",
+    "지금까지 이들 논문을 보호해 온 유일한 요인은 아무도 읽지 않는다는 사실 이었지만, 이제 그 상황이 바뀌려 하고 있음"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/": {
+   "id": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
+   "title": "반스앤노블, 서비스 제공업체 해킹으로 고객 정보 유출 공지",
+   "link": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
+   "published": "2026-12-15T16:29:12+09:00",
+   "summary": [
+    "미국 대형 서점 체인 반스앤노블(Barnes & Noble)이 서비스 제공업체의 침해로 고객 데이터가 노출됐다고 고객에게 알렸다. 이 회사는 1886년부터 이어진 역사를 가지며 bn.com 온라인몰과 미국 내 730여 개 오프라인 매장을 운영하고 있다.",
+    "공격자는 리뷰·평점 플랫폼을 제공하는 e커머스 마케팅 업체 Yotpo를 침해했다. 유출된 정보는 이름, 성, 이메일 주소, 일부 고객의 전화번호이며 결제 정보는 포함되지 않았다고 회사는 밝혔다.",
+    "반스앤노블은 노출된 주문 및 연락처 정보를 이용한 피싱 메일과 문자가 올 수 있다고 경고했다. 회사는 비밀번호나 결제 정보를 이메일이나 문자로 요구하지 않는다고 강조했다.",
+    "영향을 받은 고객 수와 공격 주체, 침입 경로는 아직 공개되지 않았다. 반스앤노블은 2020년에도 Egregor 랜섬웨어 조직이 주장한 침해 사고를 겪은 바 있어, 고객들은 수신 메시지의 진위를 직접 확인하는 습관이 필요하다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/": {
+   "id": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
+   "title": "LLM Memory Calculator",
+   "link": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
+   "published": "2026-12-15T01:01:18+09:00",
+   "summary": [
+    "이 글은 Sebastian Raschka의 LLM 아키텍처 갤러리에 있는 'LLM 메모리 계산기'를 소개하는 Hacker News 게시물이다. 계산기는 모델, 컨텍스트 길이, 배치 크기, 가중치 및 KV 캐시 정밀도(BF16, INT8/FP8, 4비트 등)를 입력해 추론 메모리를 추정한다.",
+    "페이지에는 GPU 메모리 용량을 입력해 조건에 맞는 상위 모델을 찾는 기능과 AA Intelligence Index 기준 순위 기능이 포함되어 있다. 수치는 런타임 오버헤드를 제외한 추정치라고 명시되어 있다.",
+    "게시물 본문에 나온 정보는 링크, 점수(100), 댓글 수(14)가 전부이며 계산 공식의 세부 내용은 포함되지 않았다. 실제 GPU 배포 전에는 추론 엔진의 실측값과 비교해 확인하는 것이 필요하다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210264": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210264",
+   "title": "[단독] 해킹조직 나이트스파이어, CGN코리아홀딩스 해킹 주장…발전소 계약·입찰정보 등 353GB 탈취 주장, 관계기관 조사 필요",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210264",
+   "published": "2026-12-15T16:10:51+09:00",
+   "summary": [
+    "랜섬웨어 조직 나이트스파이어(NightSpire)가 국내 발전사업 기업 CGN코리아홀딩스를 해킹해 353GB 규모의 내부 데이터를 탈취했다고 주장했다. 랜섬뉴스 등 위협정보 플랫폼 여러 곳에서 14일 피해 기업 명단에 올라온 것이 확인됐으나 실제 침해와 유출은 입증되지 않았다.",
+    "주장된 탈취 데이터에는 임직원 개인정보와 인사기록, 재무·회계 자료, ERP 데이터베이스, 발전소 EPC 계약서, 입찰 기밀정보가 포함된다. 공격 시점은 11월 25일로 제시됐으며, OT·ICS 환경 침해 여부와 내부 시스템 암호화 여부는 확인되지 않았다.",
+    "CGN코리아홀딩스는 중국광핵그룹(CGN) 계열사로 CGN율촌전력, CGN대산전력을 통해 광양과 서산에서 발전사업을 운영한다. 주장이 사실이면 임직원 개인정보와 발전사업 핵심 경영정보가 외부로 나갔을 수 있다.",
+    "지난 9월 11일 시행된 개정 개인정보 보호법에 따르면 개인정보 시스템 불법 접근이 확인되면 72시간 이내에 정보주체에게 통지하고 개인정보보호위원회 또는 KISA에 신고해야 한다. 경찰은 나이트스파이어가 의료정보시스템 업체를 거쳐 병·의원 5곳을 공격해 매출액 10%를 요구한 사건을 수사 중이며, 두 사건의 연관성은 확인되지 않았다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210263": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210263",
+   "title": "[이슈체크] 랜섬웨어 조직 메타인크립터가 지목한 국내 기업 3곳, 다우오피스 이용 정황…11월 해킹 사건과 연관성 조사 필요",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210263",
+   "published": "2026-12-15T15:46:38+09:00",
+   "summary": [
+    "랜섬웨어 조직 메타인크립터(MetaEncryptor)가 최근 국내 기업 여러 곳을 해킹했다고 주장했다. 이 가운데 KCC정보통신, 에스엠인포메이션, 지엔소프트가 다우기술의 그룹웨어 다우오피스(DAOU Office) SaaS 버전을 이용한 정황이 확인됐다.",
+    "데일리시큐는 에스엠인포메이션과 지엔소프트 도메인의 공개 DNS 기록에서 다우오피스 메일 서버(mx1·mx2.daouoffice.com)와 SPF 설정값 'v=spf1 include:_spf.daouoffice.com ~all'이 동일하게 나타난 것을 확인했다. KCC정보통신은 스택스캔의 다우오피스 메일 호스팅 이용 기업 명단에 등재되어 있었다.",
+    "다우기술은 11월 15일 16시 45분부터 16일 9시 25분까지 약 16시간 40분 동안 윈도우용 PC메신저 자동 업데이트 과정에서 악성 파일이 설치됐다고 밝혔다. 크롬·엣지 저장 계정 탈취, 다우오피스 계정 유출, 원격접속용 관리자 계정 생성 등의 피해 가능성이 제기됐다.",
+    "메타인크립터는 지엔소프트와 에스엠인포메이션을 해킹했다고 주장하며 각각 50만 달러, 총 100만 달러를 요구했다. 현재 다우오피스 침해와 메타인크립터 공격을 직접 연결할 증거는 없으므로, 다우기술과 KISA가 고객사 감염 이력과 후속 침해 여부를 조사할 필요가 있다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210262": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210262",
+   "title": "아트박스 온라인몰 ‘품(POOM)’ 해킹…회원 약 4만6천명 개인정보 유출",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210262",
+   "published": "2026-12-15T15:10:44+09:00",
+   "summary": [
+    "아트박스가 운영하는 온라인 쇼핑몰 '품(POOM)'이 외부 해킹을 당해 회원 약 4만 6000명의 개인정보가 유출됐다. 사고는 12월 9일 오전 1시경 발생했으며 12월 15일에 공개됐다.",
+    "외부 공격자는 웹방화벽(WAF)의 보안 필터를 우회해 회원 정보에 접근했다. 유출된 항목은 이름, 로그인 아이디, 휴대전화번호, 이메일 주소, 해시 처리된 비밀번호 등 5가지다.",
+    "아트박스는 침해 경로를 차단하고 접속 인증 절차를 강화했으며 개인정보보호위원회와 KISA에 신고했다. 회원은 품 홈페이지에서 유출 여부를 확인할 수 있고, 같은 비밀번호를 쓰는 다른 사이트의 비밀번호도 함께 바꾸는 것이 권고된다.",
+    "공격 기법의 세부 내용, 해시 알고리즘과 솔트 적용 여부는 공개되지 않았다. 아트박스를 사칭한 피싱 메일과 스미싱 문자에 대한 주의도 당부되고 있어 회원들의 추가 피해 방지가 중요하다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210261": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210261",
+   "title": "지란지교시큐리티, 20억 원 규모 자사주 소각 추진…주주환원 확대",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210261",
+   "published": "2026-12-15T14:58:04+09:00",
+   "summary": [
+    "지란지교시큐리티(대표 조원희)가 20억 원 규모의 자사주 소각과 결산 배당을 추진하며 주주환원 정책을 강화한다. 기존 보안사업의 실적 개선을 바탕으로 주주가치를 높이고 양자보안 분야로 사업 영역을 확대해 중장기 성장 기반을 확보한다는 전략이다.지란지교시큐리티는 이사회 논의를 거쳐 이 같은 내용의 주주환원 계획을 12월 15일 공시했다.회사는 올해 취득한 20억 원 규모의 자기주식을 소각할 계획이다. 지난해 9월 약 34만 주, 올해 4월 40만 주를 소각한 데 이은 추가적인 주주환원 조치다. 구체적인 소각 일정은 향후 이사회 승인을"
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 1,
+   "sent": false
+  },
+  "https://tech.kakao.com/posts/855": {
+   "id": "https://tech.kakao.com/posts/855",
+   "title": "AI Native 조직으로 가는 길 ― 오늘의 문서가 내일 AI의 지식이 되기까지",
+   "link": "https://tech.kakao.com/posts/855",
+   "published": "2026-12-15T00:00:00+09:00",
+   "summary": [
+    "이 글은 카카오가 AI Native DBaaS 구축 과정을 설명하는 시리즈의 두 번째 글이다. 첫 글에서 다룬 로드맵을 바탕으로 실제로 진행한 작업을 소개하는 것이 목적이다.",
+    "글에서는 AI Native 조직으로 가기 위해 업무 프로세스를 어떻게 바꿨는지, 그 위에 Knowledge Base를 어떻게 구축했는지 공유한다고 밝혔다. 일반 시스템 구축과 달리 Knowledge Base 구축은 방식이 크게 다르다는 점을 강조한다.",
+    "본문 요약에 구체적인 수치, 도구, 구현 결과는 나타나지 않아 세부 내용은 확인할 수 없다. 원문에서 프로세스 변경과 지식 베이스 구성 방식을 확인하면 된다."
+   ],
+   "source": "카카오",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://tech.kakao.com/posts/854": {
+   "id": "https://tech.kakao.com/posts/854",
+   "title": "AI Native 조직으로 가는 길 ― 변화하기 위한 준비과정",
+   "link": "https://tech.kakao.com/posts/854",
+   "published": "2026-12-15T00:00:00+09:00",
+   "summary": [
+    "1. 개요 AI 기술 변화를 바라보는 IT 업계의 많은 직장인들은 지금도 고민이 많은 생활을 하고 있을 것이라고 생각합니다. 카카오에서 DBaaS를 구축하는 조직의 조직장 중 한 명으로서 저도 많은 고민이 있고, 현재를 살아가는 인간으로서도 많은 고민이 있습니다. 답을 찾았다고 생각했다가도 너무나 빠르게 변화하는 기술에 찾은 답이 맞는지 다시 고민이 되기도 합니다. 저를 비롯한 다른 많은 분들도 조직/사회/가족의 일원으로서 저와 비슷한 고민을 많이 하..."
+   ],
+   "source": "카카오",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://d2.naver.com/helloworld/8385956": {
+   "id": "https://d2.naver.com/helloworld/8385956",
+   "title": "선제 대응 3년 차 - 네이버가 양자내성암호로 전환해 온 과정",
+   "link": "https://d2.naver.com/helloworld/8385956",
+   "published": "2026-12-15T16:49:16+09:00",
+   "summary": [
+    "네이버는 2026년 1월부터 주요 서비스의 HTTPS 연결에 양자내성암호 키 교환을 적용해 운영하고 있다. 브라우저나 앱이 X25519MLKEM768을 제안하면 이 하이브리드 방식을 우선 선택하며, 이는 X25519와 NIST 표준 ML-KEM을 결합한 방식이다.",
+    "네이버는 HTTPS 연결을 nFront라는 공통 플랫폼에서 처리하기 때문에 키 교환 방식만 바꾸면 메일, 블로그, 쇼핑 등 서비스 코드를 수정하지 않고도 한 번에 적용할 수 있었다. 2026년 11월 기준 TLS 1.3 요청의 63~68%가 양자내성암호 키 교환을 사용하며, 서버의 신규 연결 지연 증가는 1ms 미만이다.",
+    "HNDL(Harvest Now, Decrypt Later) 공격은 지금 암호화된 트래픽을 수집해 두었다가 Q-day 이후 쇼어 알고리즘으로 세션 키를 복구하는 방식이다. 2048비트 RSA를 해독하는 데 필요한 물리 큐비트 추정치는 2019년 약 2,000만 개에서 2025년 100만 개 미만으로 줄었다.",
+    "2026년 11월 말 AI 연구 발표 이후 미국 NSA는 12월 2일 국가안보 시스템의 양자내성암호 전환을 즉시 앞당기라고 권고했다. Anthropic이 공개한 격자 문제 관련 양자 알고리즘은 현행 파라미터에서 실용적이지 않다고 밝혀졌지만, 전환 시점을 앞당겨야 한다는 논의가 커지고 있다."
+   ],
+   "source": "네이버D2",
+   "cat": "security",
+   "score": 3,
    "sent": false
   }
  },
