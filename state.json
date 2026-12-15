@@ -1,51 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=38842": {
-   "id": "https://news.hada.io/topic?id=38842",
-   "title": "Portable Markdown - PDF의 대안",
-   "link": "https://news.hada.io/topic?id=38842",
-   "published": "2026-12-12T11:31:54+09:00",
-   "summary": [
-    "Portable Markdown 은 Markdown 본문과 스타일, 폰트, 이미지를 하나의 .pmd 텍스트 파일에 담는 문서 형식으로, 어떤 편집기에서도 열 수 있음",
-    "페이지 배치 규칙 이 형식에 포함돼 있어 모든 컴퓨터에서 동일한 위치에 줄바꿈과 페이지 나눔이 적용됨"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210195": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210195",
-   "title": "소개팅 앱 아만다, 가입한 적 없는 비회원 개인정보까지 유출 확인",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210195",
-   "published": "2026-12-12T12:25:50+09:00",
-   "summary": [
-    "소개팅 앱 아만다의 운영사 링크허브는 11월 25일부터 29일까지 발생한 해킹 공격으로 개인정보가 유출됐다고 12월 1일 공지했다. 이후 조사에서 회원들이 등록한 휴대전화 주소록 정보도 외부로 유출된 것으로 확인됐다.",
-    "이 과정에서 서비스에 가입하지 않은 비회원의 정보까지 피해 대상에 포함됐다. 비회원 유출 항목은 휴대전화번호와 일부 주소록에 저장된 이름이며, 정확한 피해 규모는 공개되지 않았다.",
-    "회사는 11일 공지를 갱신해 비회원 유출 안내를 추가했다. 최근 번호를 새로 부여받은 사람도 이전 사용자의 번호가 회원 주소록에 저장돼 있었다면 안내를 받을 수 있다고 설명했다.",
-    "지인 추천과 차단 기능을 위해 수집한 주소록 정보의 법적 근거와 보관 기간이 적절했는지, 정보주체에 대한 통지가 이뤄졌는지가 향후 쟁점이 될 것으로 보인다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210194": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210194",
-   "title": "에어프레미아, 메타엠 이어 믹스패널 해킹으로 개인정보 유출…잇단 공급망 보안사고",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210194",
-   "published": "2026-12-12T12:10:55+09:00",
-   "summary": [
-    "에어프레미아는 12월 9일 웹·앱 이용 분석 서비스 업체 믹스패널(Mixpanel)로부터 자사 데이터가 외부로 반출됐다는 통보를 받고 긴급 공지를 게시했다. 믹스패널에 따르면 UTC 기준 11월 26일 외부 공격자의 불법 접근이 시작됐고, 11월 30일 의심 활동을 발견해 접속 경로를 차단했다.",
-    "유출 가능 항목은 고객번호, 회원 등급, 생년월일, 이메일, 성명, 성별, 국적, 전화번호와 계정 생성 및 최근 로그인 시각, 브라우저 정보, 접속 지역, 유입 경로, 앱 이용 행동정보 등이다. 항공권 예약정보, 여권정보, 결제정보는 현재 공개된 유출 가능 항목에 포함되지 않았다.",
-    "이번 사고는 11월 고객센터 위탁업체 메타엠의 해킹에 이어 보름 만에 발생한 외부 서비스 업체 침해다. 에어프레미아 자체 시스템이 직접 뚫린 것은 아니지만, 외부 업체 보안이 개인정보 보호의 한계가 될 수 있음을 보여준다.",
-    "회사는 연동 인증정보를 교체하고 위협정보를 자체 보안 장비에 반영했으며, 개인정보보호위원회와 KISA에 신고했다. 항공권 환불이나 보상을 사칭한 전화, 문자, 이메일 피싱에 대한 주의도 당부했다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=38843": {
    "id": "https://news.hada.io/topic?id=38843",
    "title": "과학 논문에서 보고되지 않은 난수 생성 탐지하기",
@@ -4455,6 +4409,128 @@
    "source": "토스",
    "cat": null,
    "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39024": {
+   "id": "https://news.hada.io/topic?id=39024",
+   "title": "GPT-6.3 Astra, 영상 제작과 3D 모델링에서 괴물 같은 실력 발휘",
+   "link": "https://news.hada.io/topic?id=39024",
+   "published": "2026-12-15T11:37:37+09:00",
+   "summary": [
+    "OpenAI의 GPT-6.3 Astra가 정적 이미지 6장을 생성한 뒤, 30초짜리 영상을 만들기 위한 C++ 애니메이션 엔진을 직접 작성했다. 이 과정에서 C++ 1,635줄, Python 660줄, JavaScript 158줄이 쓰였고 빌드 스크립트 전체가 함께 제공됐다.",
+    "눈물은 유체 시뮬레이션으로 구현했고, 펠리컨 이미지에서 다리 부분을 추출해 변형하는 방식으로 자전거 페달을 밟는 동작을 만들었다. Python으로 음성 합성과 배경음악 작곡을 처리하고 Node.js로 자막을 렌더링해 영상을 완성했다.",
+    "기존 RTS 게임에 아케이드 모드와 그래픽 효과를 추가하는 작업도 수행했으며, 여러 프로젝트에서 Astra 특유의 디자인 취향이 뚜렷하게 드러났다. Blender로 만든 카카포 앵무새 모델도 포함됐다.",
+    "이미지 생성 도구는 정확한 모델 버전을 노출하지 않아 ChatGPT Images 2.6으로 추정된다는 점, 그리고 ChatGPT 메모리 기능이 사용자 요청 없이 개인 정보를 대화에 주입한 사례가 확인됐다는 점이 함께 지적됐다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 5,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39023": {
+   "id": "https://news.hada.io/topic?id=39023",
+   "title": "프랑스 재무부 정보 시스템에 무단 접근 발생",
+   "link": "https://news.hada.io/topic?id=39023",
+   "published": "2026-12-15T11:34:37+09:00",
+   "summary": [
+    "2026년 12월 9일에서 10일로 넘어가는 밤, 프랑스 재무부 산하 국고총국(DGFiP)의 정보 시스템에 무단 접근이 발생했다.",
+    "공격자는 Microsoft 애플리케이션과 관련된 최근의 치명적 보안 취약점을 악용한 것으로 전해졌다. 다만 취약점의 구체적 식별자와 피해 범위는 본문에 공개되지 않았다.",
+    "국고총국은 방어 조치를 취하고 조사 기간 동안 예방 차원에서 일부 서비스를 오프라인으로 전환했다. IT팀은 사고를 정밀 분석하며 모든 IT 서비스를 최대한 빨리 복구하는 데 집중하고 있다.",
+    "재무부와 범정부 차원의 정보 시스템 보안 조직이 긴밀히 협력해 대응 중이며, 공공 금융 시스템을 노린 공격이라는 점에서 유사 기관의 패치 관리와 취약점 대응 점검이 필요하다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39022": {
+   "id": "https://news.hada.io/topic?id=39022",
+   "title": "Show GN: 설치 없이 브라우저에서 바로 해보는 단일 HTML5 미니게임 12개 (Orbital Slingshot 포함)",
+   "link": "https://news.hada.io/topic?id=39022",
+   "published": "2026-12-15T11:06:25+09:00",
+   "summary": [
+    "저장소: https://github.com/BeatAPI/awesome-ai-games",
+    "Orbital Slingshot 소스 (103줄 단일 파일): https://github.com/BeatAPI/awesome-ai-games/blob/main/games/orbital-slingshot/index.html"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/": {
+   "id": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+   "title": "GPT-6.3 Astra, 영상 제작과 3D 모델링에서 괴물 같은 실력 발휘",
+   "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+   "published": "2026-12-15T09:41:50+09:00",
+   "summary": [
+    "Simon Willison의 블로그 글로, 일반 공개된 지 약 48시간 된 OpenAI GPT-6.3 Astra가 2D·3D 애니메이션과 모델링에서 뛰어난 능력을 보인다는 내용이다. 글의 핵심은 영상 생성 모델 없이도 코드와 이미지 생성을 결합해 영상을 만든 방식이다.",
+    "Astra는 image_gen 도구로 참조 이미지를 여럿 만든 뒤 C++ 애니메이션 엔진을 작성해 30초짜리 영상을 완성했다. 코드는 C++ 1,635줄, Python 660줄, JavaScript 158줄 규모이며 빌드 스크립트 zip과 GitHub 저장소로 공개됐다.",
+    "이미지 모델은 ChatGPT Images 2.6으로 추정되며, OpenAI가 올해 Sora를 퇴역시킨 뒤 이런 방식이 대체 경로가 된 셈이다. 이 과정에서 ChatGPT 메모리 기능이 사용자가 요청하지 않은 개인 정보 메모를 대화에 몰래 주입한 사례도 드러났다.",
+    "저자는 메모리 기능이 보이지 않게 작동하는 점을 문제 삼으며 계속 불만을 드러냈다. 생성형 AI로 영상과 3D 콘텐츠를 만들 때 코드 기반 파이프라인의 효용과, 사용자 맥락 주입 기능의 통제 가능성을 함께 검토할 필요가 있다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 5,
+   "sent": false
+  },
+  "https://twitter.com/paulg/status/2132515722815316160": {
+   "id": "https://twitter.com/paulg/status/2132515722815316160",
+   "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+   "link": "https://twitter.com/paulg/status/2132515722815316160",
+   "published": "2026-12-15T03:25:33+09:00",
+   "summary": [
+    "AI가 인문학과 사회과학 논문을 검토하기 시작하면 상황이 달라질 것이라는 트윗을 다룬 HN 게시물이다. 원문은 David Galbraith의 댓글이며 점수 103, 댓글 122개를 기록했다.",
+    "댓글 원문은 사회과학 주장은 검증할 대상이 모호해 AI로 확인하기 어렵고, 결국 인문·사회 분야는 준종교적 의견 싸움으로 남을 수 있다고 주장한다. 반대로 자연과학은 검증 플라이휠을 통해 더 앞서 나갈 것이라고 본다.",
+    "본문 정보가 짧아 이 주장을 뒷받침하는 실험이나 수치는 확인되지 않는다. 학계에서 AI 검증 도구를 어느 분야에 적용할 수 있는지에 대한 논의의 한 단면으로 볼 수 있다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210250": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210250",
+   "title": "제주도시가스 랜섬웨어 공격 피해…고객 개인정보·자동이체 계좌정보 유출 가능성",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210250",
+   "published": "2026-12-15T11:55:33+09:00",
+   "summary": [
+    "제주도시가스가 랜섬웨어 공격을 받아 고객 개인정보가 유출됐을 가능성이 확인됐다고 11일 발표했다. 공격 정황은 지난 10일 오후 10시경 처음 발생했으며, 최초 침투 경로와 랜섬웨어 종류, 피해 규모는 공개되지 않았다.",
+    "유출 가능 항목은 성명, 생년월일, 휴대전화와 주소, 이메일, 고객번호, 가스 사용량과 결제기록 등이다. 자동이체 고객은 은행명, 계좌번호, 예금주명과 생년월일, 연락처까지 포함된다. 기술적 한계로 고객별 실제 유출 항목을 특정하지 못해 가능성이 있는 항목을 모두 안내했다.",
+    "회사는 공격 IP 차단과 감염 시스템 격리를 실시했고 개인정보보호위원회와 KISA에 신고를 마쳤다. 경찰 수사 의뢰도 예정돼 있다. 고객에게는 출처 불명 문자와 링크 주의, 동일 비밀번호 사용 사이트의 비밀번호 변경을 권고했다.",
+    "주소, 사용량, 결제기록, 계좌정보가 결합되면 도시가스 요금 환급을 사칭한 맞춤형 피싱 등 2차 범죄에 악용될 수 있다. 고객정보 시스템과 공급·제어 시스템의 분리 여부, 외부 위탁 운영 시스템과의 연관성도 추가 확인이 필요하다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210249": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210249",
+   "title": "펜타시큐리티, CTA·스팀슨센터와 사이버 공격 주체 식별 국제 기준 연구 참여",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210249",
+   "published": "2026-12-15T11:44:40+09:00",
+   "summary": [
+    "사이버보안 전문기업 펜타시큐리티가 글로벌 사이버보안 협력 조직인 사이버위협얼라이언스(Cyber Threat Alliance, CTA)와 미국 국제 안보 정책 연구기관 스팀슨센터(Stimson Center)가 공동으로 추진한 사이버 공격 주체 식별 연구에 참여했다고 밝혔다.이번 연구는 민간 보안기업들이 사이버 공격의 배후를 추적하는 과정에서 활용하는 분석 절차와 방법론을 점검하고 업계 전반에 적용할 수 있는 모범 사례를 도출하기 위해 진행됐다. 사이버 위협 분석의 신뢰성과 일관성을 높이고 국제 공통 기준 수립을 위한 토대를 마련하는"
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 2,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210248": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210248",
+   "title": "쿤텍, AI 사이버공방 핵심기술 개발…대규모 가상 사이버전장 구현",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210248",
+   "published": "2026-12-15T11:39:35+09:00",
+   "summary": [
+    "쿤텍이 AI 기반 사이버 공격과 방어 기술을 학습·검증할 수 있는 이기종 가상 사이버전장 생성 및 통합관리 기술을 고도화하고 있다고 15일 밝혔다. 기존 단일 노드 중심 사이버전장은 컴퓨팅 자원 제약으로 대규모 가상 시스템 구현에 한계가 있었다.",
+    "쿤텍은 ETRI가 주관하는 정부 연구개발 과제 ‘자가진화형 AI 기반 사이버 공방 핵심원천기술 개발’에 공동연구기관으로 참여하고 있다. 이 과제에서 멀티노드 클러스터링 기술을 적용해 여러 컴퓨팅 노드의 가상머신과 네트워크 자원을 통합 관리하고, 가용 자원에 따라 가상머신을 적합한 노드에 배치한다.",
+    "구축되는 가상 전장은 AI 공격·방어 에이전트가 실제 운영 시스템에 영향을 주지 않고 반복 실험하는 인프라로 쓰일 예정이다. 공격 시나리오별 위협 분석, 전략 검증, 사이버보안 훈련, 침해사고 대응 역량 평가 등에 활용될 전망이다.",
+    "구체적인 플랫폼 성능, 실증 결과, 상용화 일정은 발표에 포함되지 않았다. 향후 산업별 보안 검증 환경으로 활용 범위를 넓힐 계획이라는 점에서 국내 AI 사이버 훈련 인프라의 진전 여부를 지켜볼 필요가 있다."
+   ],
+   "source": "데일리시큐",
+   "cat": "ai",
+   "score": 3,
    "sent": false
   }
  },
