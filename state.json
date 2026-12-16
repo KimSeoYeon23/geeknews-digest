@@ -29,20 +29,6 @@
    "score": 0,
    "sent": false
   },
-  "https://news.hada.io/topic?id=38912": {
-   "id": "https://news.hada.io/topic?id=38912",
-   "title": "미국인들은 의료비에 짓눌리는데, 헬스케어 기업 CEO들은 43억 달러 챙겨",
-   "link": "https://news.hada.io/topic?id=38912",
-   "published": "2026-12-13T23:32:33+09:00",
-   "summary": [
-    "2025 회계연도 미국 주요 헬스케어 기업 237곳의 CEO 평균 보수는 1,700만 달러 로 전년 대비 19% 증가 함",
-    "미국 헬스케어 기업 CEO 350명이 넘는 인원이 받은 보수는 총 43억 달러 로, 1억 달러 이상을 받은 CEO도 6명에 달함"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/": {
    "id": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
    "title": "Cloudflare, 1월 2일 벨기에에서 1.1.1.1 DNS 서비스 중단",
@@ -130,32 +116,6 @@
    "score": 0,
    "sent": false
   },
-  "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/": {
-   "id": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
-   "title": "First Steps on a New Server",
-   "link": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
-   "published": "2026-12-13T23:28:14+09:00",
-   "summary": [
-    "Article URL: https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/ Comments URL: https://news.ycombinator.com/item?id=50876802 Points: 180 # Comments: 94"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/": {
-   "id": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
-   "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
-   "link": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
-   "published": "2026-12-13T23:14:38+09:00",
-   "summary": [
-    "Article URL: https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/ Comments URL: https://news.ycombinator.com/item?id=50876644 Points: 152 # Comments: 71"
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=38922": {
    "id": "https://news.hada.io/topic?id=38922",
    "title": "A12Z SoC를 탑재한 2020년형 iPad Pro에서 Debian Linux 구동",
@@ -211,21 +171,6 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 4,
-   "sent": true
-  },
-  "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md": {
-   "id": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
-   "title": "오픈 웨이트 모델을 위한 결정적 BitTorrent 인포해시",
-   "link": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
-   "published": "2026-12-13T23:26:20+09:00",
-   "summary": [
-    "오픈 웨이트 AI 모델을 누구나 무료로 받을 수 있도록 BitTorrent로 배포하려는 시도다. 원문은 GitHub의 pirateface_cli 저장소에 있는 PACKING_SPEC.md 문서이며, 제목상 결정적 인포해시 생성 방식을 다룬다.",
-    "문서는 Canonical Packing Standard (v1)이라는 패킹 표준을 정의한다. uv tool install pirateface로 설치한 뒤 pirateface seed --budget 10GiB 명령으로 예산을 지정해 시딩하도록 안내한다.",
-    "Hacker News에서 160 포인트와 댓글 30개를 받았다. 추출된 본문에는 해시 계산의 세부 규격이 포함되어 있지 않아 이 요약에서는 다루지 않았다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 3,
    "sent": true
   },
   "https://news.hada.io/topic?id=38929": {
@@ -876,21 +821,6 @@
    "score": 3,
    "sent": true
   },
-  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73325": {
-   "id": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73325",
-   "title": "최근 침해사고 급증에 따른 기업 보안점검 권고",
-   "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73325",
-   "published": "2026-12-14T00:00:00+09:00",
-   "summary": [
-    "KISA 보호나라&KrCERT/CC 알림마당에 ‘최근 침해사고 급증에 따른 기업 보안점검 권고’ 보안공지가 게시됐다. 키워드에는 침해사고, 해킹, 보안점검이 달려 있다.",
-    "본문에서 확인되는 구체적 내용은 제한적이다. 같은 게시판의 이전 글로 ‘텔레그램 Mini App 악용 계정탈취 피싱 주의 권고’가 연결돼 있다.",
-    "세부 점검 항목과 대상 범위는 본문에 나타나지 않아 확인된 사실만 정리했다."
-   ],
-   "source": "KISA",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=38967": {
    "id": "https://news.hada.io/topic?id=38967",
    "title": "OnePlus Pad 2 Pro에서 네이티브로 구동하는 macOS",
@@ -1198,38 +1128,6 @@
     "고객은 본오더 주문이 복구될 때까지 대체 주문 수단을 이용해야 하며, 가맹점은 결제 단말 상태를 점검할 필요가 있다. 외식 업계 전반에서도 서버 격리와 백업 복구 체계를 점검하는 계기로 삼을 만한 사례다."
    ],
    "source": "데일리시큐",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73327": {
-   "id": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73327",
-   "title": "SolarWinds 제품 보안 업데이트 권고",
-   "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73327",
-   "published": "2026-12-14T00:00:00+09:00",
-   "summary": [
-    "SolarWinds가 자사 Web Help Desk 제품의 취약점 3건을 해결하는 보안 업데이트를 발표했으며, KISA는 영향을 받는 사용자에게 최신 버전 업데이트를 권고했다. 해당 취약점은 공지 본문에서 확인되는 범위 안에서 정리하면 다음과 같다.",
-    "취약점은 CVE-2026-28333(Exposed Dangerous Method or Function), CVE-2026-28334(Code Injection), CVE-2026-127238(Improper Privilege Management) 세 건이다. 영향을 받는 버전은 Web Help Desk 2026.2.1 이하이며, 해결 버전은 2026.4 이상이다.",
-    "Code Injection 취약점은 공격자가 임의 코드를 삽입해 실행할 수 있어 가장 주의가 필요하다. 권한 관리 결함 취약점과 함께 고려하면 인증된 낮은 권한 사용자가 상위 기능에 접근할 가능성도 있어 우선 패치가 요구된다.",
-    "실무에서는 자산 목록에서 Web Help Desk 버전을 확인하고, 2026.4 이상으로 업그레이드한 뒤 SolarWinds 보안 권고문과 NVD 항목을 대조하는 것이 바람직하다. 외부 노출 서버라면 패치 전 접근 통제도 함께 점검해야 한다."
-   ],
-   "source": "KISA",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73326": {
-   "id": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73326",
-   "title": "Apache 제품 보안 업데이트 권고",
-   "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73326",
-   "published": "2026-12-14T00:00:00+09:00",
-   "summary": [
-    "Apache 재단이 자사 HTTP Server 제품에서 발생한 취약점을 해결한 보안 업데이트를 발표했고, KISA는 영향을 받는 버전 사용자에게 최신 버전 업데이트를 권고했다. 웹 서버는 외부 노출이 많아 신속한 대응이 필요한 제품이다.",
-    "확인된 취약점은 Use After Free(CVE-2026-130807), Missing Synchronization(CVE-2026-137827), NULL Pointer Dereference(CVE-2026-138782), Reachable Assertion(CVE-2026-141404) 네 건이다. 영향 버전은 2.4.17 이상부터 2.4.72 미만까지 다양하며, 해결 버전은 2.4.72 이상이다.",
-    "Use After Free와 NULL Pointer Dereference는 메모리 관련 결함으로 서비스 거부나 비정상 동작을 일으킬 수 있다. Missing Synchronization은 멀티스레드 환경에서 경쟁 상태를 유발할 수 있어 설정과 운영 환경에 따라 영향 범위가 달라진다.",
-    "운영 중인 Apache HTTP Server 버전을 확인해 2.4.72 이상으로 올리는 것이 우선이다. 업데이트 후에는 공식 공지와 취약점 페이지에서 적용 범위를 확인하고, 재시작 여부와 모듈 호환성도 함께 점검해야 한다."
-   ],
-   "source": "KISA",
    "cat": "security",
    "score": 5,
    "sent": true
@@ -5466,6 +5364,173 @@
    "source": "Bleeping",
    "cat": null,
    "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39121": {
+   "id": "https://news.hada.io/topic?id=39121",
+   "title": "LLM을 활용한 무손실 압축, 훨씬 빨라지다",
+   "link": "https://news.hada.io/topic?id=39121",
+   "published": "2026-12-16T23:50:31+09:00",
+   "summary": [
+    "Voyage AI가 소형 언어 모델과 압축 엔진을 함께 최적화한 무손실 텍스트 압축 패키지 ilogs를 오픈소스로 공개했다. 에이전트 로그와 위키백과를 섞은 자체 벤치마크에서 H100 GPU 한 대로 전통적 압축기 중 압축률이 가장 높은 paq8px -8보다 26배 빠르고 압축률은 1.4배 높았다고 밝혔다.",
+    "Qwen3 모델을 28개 층에서 13개 층으로 줄였고, 반복되는 명령어의 출력을 미리 예측해 GPU가 한 번에 검증하는 추측 기반 압축 해제 방식을 도입했다. 이 구조가 속도 향상의 핵심으로 보인다.",
+    "정수 연산을 사용해 기기 간 계산 결과 차이를 없앴고, 그 결과 Linux GPU 서버와 Mac 노트북에서 바이트 단위까지 동일한 결과를 얻었다. 압축과 해제가 서로 다른 환경에서도 정확히 맞아야 하는 무손실 압축에서 실무적으로 중요한 부분이다. 다만 본문이 잘려 있어 세부 구현과 공개 범위는 확인되지 않는다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39120": {
+   "id": "https://news.hada.io/topic?id=39120",
+   "title": "TRM Labs 보고서: 북한이 2026년 전 세계 암호화폐 탈취액의 83% 차지",
+   "link": "https://news.hada.io/topic?id=39120",
+   "published": "2026-12-16T23:47:31+09:00",
+   "summary": [
+    "블록체인 분석 기업 TRM Labs에 따르면 2026년 북한 해커들의 암호화폐 탈취액은 전년의 4배를 넘어 사상 최대인 74억 달러를 기록했고, 전 세계 암호화폐 탈취의 83%를 차지했다.",
+    "피해 급증의 주원인은 10월 Binance에서 발생한 63억 6,000만 달러 규모 탈취 사건이다. FBI는 북한 정부 지원 해커의 소행으로 판단했지만 북한은 이를 부인했다.",
+    "해커들은 Binance의 온라인 지갑 송금 승인 시스템을 침해한 것으로 보이며 대부분의 탈취가 20분 만에 이뤄졌다. Binance 사건을 제외해도 북한의 탈취액은 약 10억 5,000만 달러로 나머지 전 세계 피해액의 40%에 해당한다. 거래소의 송금 승인 체계 보안이 핵심 위험으로 떠올랐다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39119": {
+   "id": "https://news.hada.io/topic?id=39119",
+   "title": "L[1/2] 시간에 타원곡선 이산로그 구하기",
+   "link": "https://news.hada.io/topic?id=39119",
+   "published": "2026-12-16T23:44:30+09:00",
+   "summary": [
+    "유한체 위의 타원곡선 이산로그 문제에서 점의 위수나 소인수분해 정보 없이 해를 구하거나 해가 없음을 판정하는 결정론적 알고리듬이 제안됐다. 이산로그 문제는 공개키 암호의 안전성 기반이므로 계산 복잡도 변화는 암호 설계에 직접 영향을 준다.",
+    "사전 공개 논문에는 단일 테이프 결정론적 계산 모델에서 최악의 경우 시간 복잡도가 L_q[1/2, √12]임을 보이는 증명이 담겨 있다. 자릿수 벡터로 이루어진 구면 위에서 타원 네트 가중치를 합산하고, 이를 격자 가우스 합으로 환원해 해를 분리한다.",
+    "상수를 특정하지 않은 기존 결과는 Lean 4로 전체 계산 기계를 검증했지만, √12 상수를 적용한 새 알고리듬은 일부 논리가 아직 검증 중인 것으로 보인다. 본문이 일부 잘려 있어 검증 범위와 실제 실행 시간은 확인할 수 없다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39118": {
+   "id": "https://news.hada.io/topic?id=39118",
+   "title": "러트닉, 지난해 한미 정상회담 앞두고 삼성 지분 15% 요구",
+   "link": "https://news.hada.io/topic?id=39118",
+   "published": "2026-12-16T23:41:30+09:00",
+   "summary": [
+    "러트닉, 지난해 한미 정상회담 앞두고 삼성 지분 15% 요구"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 1,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39117": {
+   "id": "https://news.hada.io/topic?id=39117",
+   "title": "Show GN: spring-dev-mcp - Spring Boot의 N+1 쿼리와 설정 출처 조회를 위한 내장형 MCP 스타터",
+   "link": "https://news.hada.io/topic?id=39117",
+   "published": "2026-12-16T23:30:53+09:00",
+   "summary": [
+    "로컬에서 실행 중인 Spring Boot 애플리케이션 내부에 MCP 엔드포인트를 내장해, Claude Desktop이나 Gemini CLI 같은 로컬 AI 클라이언트가 API별 SQL 실행 내역과 프로퍼티 최종 적용 출처를 직접 조회할 수 있게 만든 개발 전용 스타터를 직접 개발해 Maven Central( 0.1.0 )에 배포했습니다. 깃을 클론해 포함된 예제 앱( ./gradlew :sample-app:bootRun )을 띄우거나, 기존 프로젝트의 build.gradle 에 developmentOnly 'io.github.wonseokchoi0709:spring-dev-mcp-starter:0.1.0' 을 추가하고 application-local.yml 에 dev.mcp.enabled: true 를 설…"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html": {
+   "id": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+   "title": "Redis 엔지니어 두 명의 GitHub 계정 탈취, Linux 패키지 서명 키 노린 공격",
+   "link": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+   "published": "2026-12-16T21:54:08+09:00",
+   "summary": [
+    "공격자는 Redis 엔지니어 두 명의 GitHub 계정으로 Redis 코드 저장소 9곳에 비밀 정보를 빼내는 워크플로를 밀어 넣었다. 두 보안 업체에 따르면 27개 커밋이 약 15분 사이에 올라왔고, 그중 26개가 비밀값을 출력하거나 저장소에 되쓰는 워크플로였다.",
+    "주요 노출 경로는 부하 테스트 도구 memtier_benchmark의 12월 8일 릴리스다. 이 도구의 Build 환경은 packages.redis.io APT 인덱스의 서명 키를 불러왔고, 브랜치 제한과 승인 절차가 없어 임시 브랜치의 작업으로도 키에 접근할 수 있었다.",
+    "Aikido Security에 따르면 노출 가능했던 비밀값에는 AWS 키, GitHub App 개인 키 두 개, jsonpath_rs 게시 토큰, OpenAI와 Claude Code 토큰이 포함된다. 외부 서버로 전송된 흔적은 없고 변조된 릴리스도 확인되지 않았으나, 실제 비밀값 탈취 여부는 확정되지 않았다. 본문이 잘려 Redis 사용자에 대한 권고 내용은 확인할 수 없다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/": {
+   "id": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
+   "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
+   "link": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
+   "published": "2026-12-17T00:00:10+09:00",
+   "summary": [
+    "As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime visibility, continuous vulnerability intelligence, and container hardening can help teams prioritize remediation. [...]"
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 2,
+   "sent": false
+  },
+  "https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b": {
+   "id": "https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b",
+   "title": "Lutnick Demanded a 15% Stake in Samsung Before Last Year's U.S.-S.Korea Summit",
+   "link": "https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b",
+   "published": "2026-12-16T21:26:54+09:00",
+   "summary": [
+    "Article URL: https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b Comments URL: https://news.ycombinator.com/item?id=50918608 Points: 237 # Comments: 225"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://cloud-lab-lovis.vercel.app": {
+   "id": "https://cloud-lab-lovis.vercel.app",
+   "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+   "link": "https://cloud-lab-lovis.vercel.app",
+   "published": "2026-12-16T19:14:21+09:00",
+   "summary": [
+    "Article URL: https://cloud-lab-lovis.vercel.app Comments URL: https://news.ycombinator.com/item?id=50917360 Points: 279 # Comments: 51"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/": {
+   "id": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/",
+   "title": "보고서: 2026년 전 세계 암호화폐 탈취의 83%는 북한 소행",
+   "link": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/",
+   "published": "2026-12-16T18:09:48+09:00",
+   "summary": [
+    "원문 본문에는 기사 링크와 Hacker News 게시 정보만 있어 세부 내용은 확인되지 않는다. 제목에 따르면 보고서는 2026년 전 세계 암호화폐 탈취의 83%를 북한이 차지했다고 주장한다.",
+    "해당 글은 Hacker News에서 추천 192점과 댓글 119개를 받았다. 수치의 산정 근거와 집계 방법은 본문에 없어 추가 확인이 필요하다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://yozm.wishket.com/magazine/detail/4097": {
+   "id": "https://yozm.wishket.com/magazine/detail/4097",
+   "title": "진짜 기업 현장의 AX는 어떨까? FDE 해커톤 ‘포워드톤’의 하루",
+   "link": "https://yozm.wishket.com/magazine/detail/4097",
+   "published": "2026-12-17T00:17:12.699761+09:00",
+   "summary": [
+    "제출 마감을 앞둔 포워드톤 행사장 <출처: 요즘IT> FDE가 풀어야 하는 진짜 현장은 어떨까요? 가상으로 만든 데이터와 환경, 정해진 로직대로 굴러가는 에이전트로는 현실을 온전히 알 수 없습니다. 실제 회사에는 문서에 적히지 않은 사정이 있고, 무엇이 진짜 문제인지는 담당자에게 물어봐야 겨우 드러나곤 하죠. 그래서 진짜 기업, 그 기업의 진짜 담당자, 진짜 비즈니스 데이터로 굴리는 문제에 대한 열망이 더 커진 걸 느끼곤 했습니다. 행사장에 선 포워드톤 2026 X배너 <출처: 요즘IT> 요즘IT는 올해 FDE 해커톤들을 비교 하고, 국내 FDE 공고와 현황을 조사하며 FDE라는 일을 꾸준히 다뤄 왔는데요. 그럴수록 FDE의 일을 직접 겪어 볼 자리가 부족하다는 생각이 커졌습니다. 흔한 교육 과제는 가명의…"
+   ],
+   "source": "요즘IT",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://yozm.wishket.com/magazine/detail/4088": {
+   "id": "https://yozm.wishket.com/magazine/detail/4088",
+   "title": "비개발자가 LLM 위키 만들어 콘텐츠 기획에 쓰기까지",
+   "link": "https://yozm.wishket.com/magazine/detail/4088",
+   "published": "2026-12-17T00:17:12.699761+09:00",
+   "summary": [
+    "2026년 4월 OpenAI 창립 멤버 안드레이 카파시가 RAG 대신 지식을 미리 정리해 저장하고 계속 갱신하는 LLM 위키 개념을 제안했다. 이는 답변에서 나온 통찰을 다시 저장해 지식을 쌓아 가는 개인 지식 베이스 구축 방식이다.",
+    "글쓴이는 개발 지식이 없는 비개발자 입장에서 옵시디언 볼트를 세팅하고, 벨로그에 올라온 가이드를 따라 LLM 위키를 만들었다. 클로드 코드 CLI는 Node.js 설치 후 npm install -g @anthropic-ai/claude-code 명령으로 설치했고, 유료 구독이 필요하다고 밝혔다.",
+    "초기 설정에서는 작동 규칙 파일 CLAUDE.md를 만들고, 원본을 모으는 raw 폴더와 정리된 지식을 담는 wiki 폴더를 생성했다. 이후 /ingest, /tag, /lint 명령으로 지식 소화, 라벨링, 정리를 자동화했다. 본문이 잘려 있어 이후 활용 결과는 확인되지 않는다."
+   ],
+   "source": "요즘IT",
+   "cat": "ai",
+   "score": 3,
    "sent": false
   }
  },
