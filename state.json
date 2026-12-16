@@ -1,46 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=38936": {
-   "id": "https://news.hada.io/topic?id=38936",
-   "title": "Show GN: CodeVibe 2.0 - 여러 AI 코딩 에이전트가 함께 개발하고 서로의 코드를 리뷰하는 도구",
-   "link": "https://news.hada.io/topic?id=38936",
-   "published": "2026-12-14T07:47:46+09:00",
-   "summary": [
-    "작업 인계가 작동하지 않았던 날 7월 2일, Codex의 사용량 한도가 소진됐습니다. 그날만큼은 그게 바로 저희가 바라던 일이었습니다. 당시 저희는 CodeVibe 2.0의 초기 버전을 테스트하고 있었습니다. Codex가 사용량 한도에 도달하는 순간, Claude Code가 작업을 이어받도록 만들어 놓았습니다. 그런데 아무 일도 일어나지 않았습니다. 저는 Claude Code, Codex CLI, Antigravity를 함께 사용해 CodeVibe를 개발하고 있습니다. 이 중 하나가 사용량 한도에 도달하면, 다른 터미널을 열고 작업을 계속할 수 있습니다. 하지만 그때마다 가 …"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38935": {
-   "id": "https://news.hada.io/topic?id=38935",
-   "title": "Rust에는 탈중앙화가 필요하다",
-   "link": "https://news.hada.io/topic?id=38935",
-   "published": "2026-12-14T07:42:14+09:00",
-   "summary": [
-    "Rust 언어의 상호운용성은 유지하되, 공식 컴파일러에 변경을 반영하지 않고도 새 기능을 실험할 수 있도록 툴체인 포크 를 장려해야 함",
-    "소수에게 의사결정이 집중돼 있으며, 2023년에 제출된 Rust 언어 RFC의 절반 가까이가 3년 넘게 결정을 기다리고 있음"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38934": {
-   "id": "https://news.hada.io/topic?id=38934",
-   "title": "Ask HN: 2026년 최고의 팟캐스트는 무엇인가요?",
-   "link": "https://news.hada.io/topic?id=38934",
-   "published": "2026-12-14T07:39:14+09:00",
-   "summary": [
-    "개인적으로 2026년 최고의 팟캐스트 로 8개를 꼽음",
-    "TBPN 과 World War II with Tom Hanks 가 목록에 있음"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://news.hada.io/topic?id=38960": {
    "id": "https://news.hada.io/topic?id=38960",
    "title": "Show GN: EIMIBOOK – 글이 쓰이던 과정을 기록하고 재생하는 3D 서고",
@@ -5760,6 +5719,53 @@
    "source": "HN",
    "cat": "security",
    "score": 4,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/": {
+   "id": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+   "title": "명품 시계 오메가, 고객 개인정보 유출 사고 공개",
+   "link": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+   "published": "2026-12-17T07:32:21+09:00",
+   "summary": [
+    "스위스 명품 시계 브랜드 오메가(OMEGA)는 제3자 구성요소의 취약점을 통해 해커가 고객 개인정보에 접근했다고 발표했다. 해당 모듈은 자사 온라인 스토어와 결제 업체를 연결하던 부분이며, 2017년부터 2021년 사이 주문 고객의 정보가 노출됐다.",
+    "노출 가능 정보는 이름, 이메일 주소, 전화번호, 구매 금액이며, 회사는 결제카드 정보, 은행 계좌, 비밀번호는 유출되지 않았다고 확인했다. 침해를 발견한 뒤 회사는 온라인 스토어를 중단하고 취약점을 수정했다.",
+    "회사는 노출된 정보가 피싱 공격에 악용될 위험이 가장 크다고 경고하며, 의심스러운 링크 클릭과 미인증 발신자에게 개인·결제 정보 제공을 피하라고 권고했다. 또한 MyOmega 계정의 의심 활동을 점검하고, 같은 자격증명을 쓰는 다른 계정의 비밀번호도 변경하라고 안내했다.",
+    "현재까지 공격 주체를 자처한 위협 그룹은 확인되지 않았다. 영향받은 고객 수, 침해 발생 시점, 미국 외 국가 포함 여부는 공개되지 않았다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html": {
+   "id": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+   "title": "Alpöge–Anon–Claude가 제외한 41개 이후의 추가 정리들",
+   "link": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+   "published": "2026-12-17T04:15:05+09:00",
+   "summary": [
+    "Hacker News에 올라온 링크로, 원문은 math.mit.edu의 Alpöge–Anon–Claude 프로젝트 페이지 'further' 항목이다. 제목에 따르면 앞서 41개를 제외한 이후의 추가 정리들이 주제다.",
+    "본문에는 페이지 URL과 HN 게시 지표만 포함되어 있어 정리의 증명 내용이나 세부 사항은 확인되지 않는다.",
+    "HN 기준 게시글은 106 포인트와 댓글 50개를 기록했다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210289": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210289",
+   "title": "[긴급] 시스코 VPN 최고 위험도 취약점 CVSS 10.0…국내 기업·기관 긴급 패치 및 조사 필요",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210289",
+   "published": "2026-12-17T07:34:49+09:00",
+   "summary": [
+    "시스코 시큐어 방화벽 ASA와 FTD 소프트웨어에서 인증 없이 루트 권한으로 임의 코드를 실행할 수 있는 원격 코드 실행 취약점(CVE-2026-131524, CVSS 10.0)이 공개됐다. SSL VPN을 활성화했거나 IKEv2 원격접속 VPN 클라이언트 서비스를 운영하는 장비가 대상이며, 영향 버전은 ASA 133개와 FTD 60개다.",
+    "시스코는 지난 11월 이 취약점이 실제 공격에 악용된 사실을 확인했으나 공격 조직, 피해 규모, 최초 공격 시점은 밝히지 않았다. 보안 업데이트는 9월 16일 이미 배포됐지만 개별 CVE와 권고문은 12월 16일에야 공개됐다.",
+    "같은 날 SSL VPN 관련 취약점 4종도 함께 공개됐다. CVE-2026-131525(CVSS 7.4)는 인증 우회, CVE-2026-131527(6.8)은 인증 과정 가로채기, CVE-2026-131526과 CVE-2026-131529(5.3)는 MFA 방해와 VPN 세션 탈취가 가능하며, 시큐어 FMC는 이 5종의 영향을 받지 않는다.",
+    "우회 방법이 없어 ASA 9.20.4.54 등 버전별 긴급 패치를 즉시 적용해야 하며, FTD 7.4.13과 7.6.11 정식 업데이트는 2027년 1월 출시 예정이다. 패치 이전에 외부 노출된 장비는 VPN 접속 기록과 관리자 계정 변경 이력을 분석해 침해 여부를 점검해야 한다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 5,
    "sent": false
   }
  },
