@@ -1,106 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=38882": {
-   "id": "https://news.hada.io/topic?id=38882",
-   "title": "Home Assistant 2026.12.2 긴급 보안 업데이트",
-   "link": "https://news.hada.io/topic?id=38882",
-   "published": "2026-12-13T10:32:37+09:00",
-   "summary": [
-    "Home Assistant가 JSON 처리에 쓰는 Python 라이브러리 orjson에서 심각한 보안 취약점이 발견되어 2026.12.2 버전으로 즉시 업데이트할 것을 권고했습니다. 이 취약점은 신뢰할 수 없는 데이터를 직렬화할 때 임의 코드 실행이 가능하고, 신뢰할 수 없는 JSON을 파싱할 때 공격자가 애플리케이션이 읽는 내용을 조작할 수 있게 합니다.",
-    "현재까지 Home Assistant 인스턴스에서 이 취약점이 실제로 악용된 증거는 확인되지 않았습니다. 다만 Nabu Casa는 예방 조치로 2026.12.1 이하 버전의 Home Assistant Link 원격 접속을 차단했습니다.",
-    "실무적으로는 Home Assistant와 Link 원격 접속을 사용하는 환경이라면 2026.12.2 이상으로 업데이트해야 합니다. 업데이트 후에는 원격 접속이 정상적으로 다시 이용 가능해집니다."
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38881": {
-   "id": "https://news.hada.io/topic?id=38881",
-   "title": "Mason - Postgres의 집계 쿼리를 빠르게 처리하는 컬럼형 읽기 복제본",
-   "link": "https://news.hada.io/topic?id=38881",
-   "published": "2026-12-13T09:30:02+09:00",
-   "summary": [
-    "Postgres에서 필요한 데이터만 복제해 DuckDB의 컬럼형 저장소 에 담고, 대시보드와 리포트의 집계 쿼리를 복제본에서 처리함",
-    "월별 매출처럼 많은 행을 집계할 때 쿼리에 필요한 열만 읽어 처리 속도를 높임"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38880": {
-   "id": "https://news.hada.io/topic?id=38880",
-   "title": "하드웨어 비용 급등이 2027년 이후 Wikimedia 커뮤니티에 미칠 영향",
-   "link": "https://news.hada.io/topic?id=38880",
-   "published": "2026-12-13T09:09:06+09:00",
-   "summary": [
-    "AI 데이터센터 확산으로 주요 부품의 공급 부족이 이어지면서 Wikimedia 재단의 하드웨어 비용이 2025년 12월 이후 3배 로 늘었으며, 단기간에 완화될 조짐이 없음",
-    "자체 서버 약 2,500대를 운영하는 재단의 연간 하드웨어 구매 비용은 기존 400만~500만 달러에서 이번 회계연도 1,300만 달러 로 늘어남"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38879": {
-   "id": "https://news.hada.io/topic?id=38879",
-   "title": "Rex와 Superlogical에 대한 Zellij의 입장",
-   "link": "https://news.hada.io/topic?id=38879",
-   "published": "2026-12-13T09:06:07+09:00",
-   "summary": [
-    "Zellij는 Superlogical의 폐쇄형 터미널 멀티플렉서 Rex 가 기존 도구를 대체할 만큼 근본적으로 새로운 아키텍처를 갖췄다는 개발진의 주장에 반박함",
-    "Rex의 알림 프로토콜 OSC 7501 과 모바일 사용성 개선은 높이 평가하지만, 클라이언트별 화면 처리와 이중 파싱 문제 해결에는 이미 선례가 있음"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210210": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210210",
-   "title": "식약처, 공공데이터 API서 개인정보 118건 유출…민간 플랫폼으로까지 확산",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210210",
-   "published": "2026-12-13T10:44:05+09:00",
-   "summary": [
-    "식품의약품안전처가 공공데이터 개방 과정에서 개인정보 118건을 유출한 사실이 확인되었습니다. 유출된 정보는 성명과 소속 등이며, 오픈API를 통해 민간 플랫폼에 전달되어 외부에 공개되었습니다.",
-    "식약처는 8일 식의약데이터포털의 의료제품 행정처분 정보에서 처분사유에 개인정보가 포함된 사실을 발견했다고 밝혔습니다. 사고 인지 직후 위반내용 항목을 삭제하고 민간 플랫폼에 공개된 개인정보를 비공개 처리했습니다.",
-    "다만 개인정보가 최초 노출된 시점과 노출 기간, 민간 플랫폼의 전체 규모, 수집된 데이터의 회수 여부는 공개되지 않았습니다. 식약처는 보이스피싱과 파밍 등 2차 피해 가능성을 경고하며 출처가 불분명한 문자, 이메일과 개인·금융정보 입력 요구에 주의할 것을 당부했습니다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://yozm.wishket.com/magazine/detail/4080": {
-   "id": "https://yozm.wishket.com/magazine/detail/4080",
-   "title": "클로드 MCP vs 직접 만든 에이전트, AI 영상 제작 비교",
-   "link": "https://yozm.wishket.com/magazine/detail/4080",
-   "published": "2026-12-13T10:57:45.410322+09:00",
-   "summary": [
-    "1년 전에는 Sora 2, Veo 3.1, Kling 2.5로 10초 안팎의 영상을 만드는 것이 놀라운 수준이었으나, OpenAI는 2026년 3월 Sora 앱 서비스를 종료했습니다. 바이트댄스의 Seedance 2.5로는 30초 길이의 호흡 긴 스토리텔링이 가능해졌고, 중국 숏드라마 플랫폼 홍궈에서는 AI 숏드라마가 누적 조회수 66억 회를 기록했습니다.",
-    "글은 뮤직비디오와 숏드라마를 실제로 만들어 두 가지 방식을 비교합니다. 첫 번째는 구글 안티그래비티로 영상과 음악 API를 직접 연결한 에이전트 방식으로, 초당 0.05~0.4달러 비용이 들어 30초 영상 한 편에 1만 원이 조금 넘게 듭니다.",
-    "두 번째는 클로드 코드에 힉스필드, Kling, Suno를 MCP나 스킬로 연결하는 방식입니다. Kling 4.0은 30초 1080p 영상에 112.5크레딧, Seedance 2.5는 480크레딧이 들었고, Suno는 공식 MCP가 없어 중계 플랫폼을 거쳐 약 80원이 추가로 들었습니다.",
-    "본문은 두 방식의 차이가 영상 품질보다 쓰임새에 있다고 정리하며, 에이전트 방식은 정해진 포맷의 반복 제작에, MCP 방식은 대화로 세부 조정하는 작업에 적합하다는 점을 시사합니다."
-   ],
-   "source": "요즘IT",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://yozm.wishket.com/magazine/detail/4079": {
-   "id": "https://yozm.wishket.com/magazine/detail/4079",
-   "title": "클로드 코드로 토스 미니앱을 혼자 출시하며 놓친 4가지",
-   "link": "https://yozm.wishket.com/magazine/detail/4079",
-   "published": "2026-12-13T10:57:45.410322+09:00",
-   "summary": [
-    "토스 미니앱을 혼자 내 보기로 한 이유 토스 미니앱은 토스 앱 안에서 돌아가는 작은 앱입니다. 외부 개발자가 앱인토스라는 플랫폼에서 만들어 올리면, 사용자는 따로 설치하지 않고 토스 안에서 바로 열어 씁니다. 토스 홈 추천을 타고 퍼지기도 합니다. 2025년 10월 토스 보도자료에 따르면, 게임 미니앱 ‘용사단 키우기’는 입점 한 달 반 만에 누적 이용자 80만 명을 모았습니다. 저는 간단한 게임을 가볍게 하나 만들어 내놓고, 광고 수익까지 이어지는지 확인해 보고 싶었어요. 앱인토스가 거기에 잘 맞았습니다. 실패했을 때 광고를 보고 이어 하는 보상형 광고가 게임에 자연스럽게 붙고, 익숙한 웹 기술로 만들 수 있었거든요. 그렇게 만든 게임은 카드를 뒤집어 같은 동물 짝을 찾는 기억력 게임입니다. 제한 시간 …"
-   ],
-   "source": "요즘IT",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=38885": {
    "id": "https://news.hada.io/topic?id=38885",
    "title": "Acorn Computers 공동 창업자 Chris Curry, 향년 80세로 별세",
@@ -184,32 +83,6 @@
     "NixOS 테스트 디렉터리의 파일 1,662개 중 1,424개 에 대기 작업이 있으며, 기존 QEMU 환경에서는 지정한 시간만큼 실제로 기다려야 함"
    ],
    "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage": {
-   "id": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
-   "title": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
-   "link": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
-   "published": "2026-12-13T10:05:38+09:00",
-   "summary": [
-    "Article URL: https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage Comments URL: https://news.ycombinator.com/item?id=50871734 Points: 131 # Comments: 90"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/": {
-   "id": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
-   "title": "Installing PWA just became way easier",
-   "link": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
-   "published": "2026-12-13T09:21:40+09:00",
-   "summary": [
-    "Article URL: https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/ Comments URL: https://news.ycombinator.com/item?id=50871407 Points: 124 # Comments: 39"
-   ],
-   "source": "HN",
    "cat": null,
    "score": 0,
    "sent": false
@@ -425,19 +298,6 @@
    "published": "2026-12-13T13:45:00+09:00",
    "summary": [
     "Article URL: https://github.com/rokartur/rscode Comments URL: https://news.ycombinator.com/item?id=50872936 Points: 118 # Comments: 83"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/": {
-   "id": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/",
-   "title": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
-   "link": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/",
-   "published": "2026-12-13T10:03:29+09:00",
-   "summary": [
-    "Article URL: https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/ Comments URL: https://news.ycombinator.com/item?id=50871717 Points: 104 # Comments: 16"
    ],
    "source": "HN",
    "cat": null,
@@ -4833,19 +4693,6 @@
    "score": 3,
    "sent": true
   },
-  "https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html": {
-   "id": "https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html",
-   "title": "Owl attacks persist outside Boston, despite capture of top suspect",
-   "link": "https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html",
-   "published": "2026-12-13T10:53:21+09:00",
-   "summary": [
-    "https://archive.ph/0H4c8 Comments URL: https://news.ycombinator.com/item?id=50872035 Points: 122 # Comments: 87"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://news.hada.io/topic?id=39076": {
    "id": "https://news.hada.io/topic?id=39076",
    "title": "Fibmalloc, 새롭게 등장한 가장 빠른 범용 메모리 할당기",
@@ -5059,6 +4906,195 @@
    "cat": "security",
    "score": 2,
    "sent": true
+  },
+  "https://news.hada.io/topic?id=39085": {
+   "id": "https://news.hada.io/topic?id=39085",
+   "title": "CI 속도를 3배 높인 방법",
+   "link": "https://news.hada.io/topic?id=39085",
+   "published": "2026-12-16T10:00:04+09:00",
+   "summary": [
+    "Glass 개발팀은 두 달 만에 전체 CI 빌드 시간을 6분에서 1분 50초로 단축 했으며, 프론트엔드만 변경하면 약 50초 만에 모든 검사 결과를 받음",
+    "한 달치 실행 기록을 분석해 오래 걸리는 테스트 파일을 쪼개고, 테스트를 여러 머신에 분산하고, 독립적인 작업을 병렬화하는 것만으로 빌드 시간을 절반으로 단축"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39083": {
+   "id": "https://news.hada.io/topic?id=39083",
+   "title": "AI 시대의 보안 전략 - 취약점을 하나씩 고치는 것보다 유형 자체를 없애는 게 더 쉬워졌다",
+   "link": "https://news.hada.io/topic?id=39083",
+   "published": "2026-12-16T09:50:02+09:00",
+   "summary": [
+    "《Staff Engineer》의 저자이자 Imprint CTO인 Will Larson은 AI의 발전으로 개별 취약점을 모두 수정하는 것보다 특정 유형의 취약점 자체를 설계로 없애는 게 더 쉬워졌다 고 봄",
+    "AI로 공격 비용이 낮아지고 공격 대상도 확대되고 있지만, 방어자 역시 같은 기술을 활용할 수 있고 자사 시스템 전반의 코드와 인프라 구성에 접근할 수 있다는 이점이 있음"
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39082": {
+   "id": "https://news.hada.io/topic?id=39082",
+   "title": "메이커의 시간표, 에이전트의 시간표 - AI로 코딩은 빨라졌는데 왜 더 바빠졌을까?",
+   "link": "https://news.hada.io/topic?id=39082",
+   "published": "2026-12-16T09:41:01+09:00",
+   "summary": [
+    "AI 코딩 도구로 코드 작성은 빨라졌지만, 여러 작업을 동시에 열어두고 사람의 개입 시점을 기다리며 하루를 잘게 쪼개 쓰는 ‘에이전트의 시간표’가 새로운 업무 리듬으로 등장했다는 문제 제기다.",
+    "같은 코드베이스에서 엔지니어 수백 명의 PR 수천 개를 전년과 비교했더니, 이미 7개 이상의 PR을 열어둔 상태에서 새로 만든 PR의 비중이 1.5%에서 30%로 급증했다. 한 엔지니어는 최대 30개의 PR을 동시에 진행하기도 했다.",
+    "개별 사례에서 PR이 가장 오래 머문 단계는 작성자의 후속 작업을 기다리는 초안 상태였다. 병합된 PR 수와 코드 줄 수는 함께 늘었지만, 리뷰와 맥락 전환 비용이 병목으로 쌓이는 구조가 드러났다.",
+    "실무적으로는 에이전트를 많이 띄우는 것만으로 생산성이 오르지 않으며, 사람의 검토 능력과 전환 비용을 관리하는 것이 팀 운영의 핵심 과제가 된다는 시사점을 준다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39081": {
+   "id": "https://news.hada.io/topic?id=39081",
+   "title": "ACE Music V1 Flash - 노트북에서 최대 10분짜리 노래를 생성하는 AI 모델",
+   "link": "https://news.hada.io/topic?id=39081",
+   "published": "2026-12-16T09:40:02+09:00",
+   "summary": [
+    "개인용 컴퓨터에서 실행할 수 있도록 최적화된 음악 생성 모델이다. 텍스트 설명과 가사만 입력하면 완성된 노래를 만들 수 있다.",
+    "한국어를 포함한 30개 언어의 보컬과 연주곡을 지원하며, 최대 10분 길이의 48kHz 스테레오 음악을 생성한다. 곡 전체가 끝나기를 기다리지 않고 생성되는 음악을 실시간으로 들을 수 있다.",
+    "개발팀 측정 기준으로 첫 소리가 나오기까지 RTX 5090에서 4.4초, M5 Max에서 10.7초가 걸린다. 멜로디와 코드는 ABC 표기법 악보로 먼저 생성되어 사용자가 수정한 뒤 음악으로 완성하는 흐름이다.",
+    "기존 곡을 입력해 커버곡을 만드는 기능도 소개되어 있다. 로컬에서 돌아가는 모델이라 클라우드 사용료와 데이터 전송 부담 없이 창작 도구로 활용할 여지가 크다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39079": {
+   "id": "https://news.hada.io/topic?id=39079",
+   "title": "Clipy - 버그를 화면 녹화로 보여주면 AI 코딩 에이전트가 이해하는 도구",
+   "link": "https://news.hada.io/topic?id=39079",
+   "published": "2026-12-16T09:30:02+09:00",
+   "summary": [
+    "버그를 말로 설명하면서 화면을 녹화하면, AI 코딩 에이전트가 분석할 수 있는 형태로 자동 변환해 주는 오픈소스 화면 녹화 도구다. 텍스트만으로 재현이 어려운 UI 문제를 전달하는 데 초점을 둔다.",
+    "음성을 텍스트로 변환하고 마우스 클릭, 화면 강조, 그림 등을 기준으로 주요 장면과 스크린샷을 추출한다. 음성 전사와 장면 추출은 로컬에서 처리하며 Apple 음성 인식, Parakeet, Whisper를 활용한다.",
+    "녹화 링크나 파일을 Claude Code, Codex, Cursor 등에 전달해 버그 분석이나 UI 수정을 요청할 수 있으며, MCP 서버를 통해 여러 AI 클라이언트와 연동된다. 회원가입 없이 볼 수 있는 공유 링크로 대화 내용, 요약, 주요 장면을 함께 제공한다.",
+    "재현 절차를 글로 정리하는 시간을 줄여 QA와 개발자 사이의 전달 비용을 낮출 수 있다. 다만 화면이 그대로 녹화되므로 민감한 정보가 포함되지 않도록 공유 링크 관리에 주의가 필요하다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39078": {
+   "id": "https://news.hada.io/topic?id=39078",
+   "title": "MNT Research의 AI 정책",
+   "link": "https://news.hada.io/topic?id=39078",
+   "published": "2026-12-16T09:08:23+09:00",
+   "summary": [
+    "MNT Research는 오픈소스 소프트웨어와 하드웨어 기여물에 생성형 AI나 대규모 언어 모델 (LLM)이 만든 내용을 일부라도 넣지 말 것을 요청함",
+    "무리하게 생산성을 높이기보다 커뮤니티와 함께 기술의 작동 원리를 이해하는 일 과 사람 간의 신뢰 를 더 중요하게 여김"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39077": {
+   "id": "https://news.hada.io/topic?id=39077",
+   "title": "Oracle VirtualBox, 막을 내릴 조짐",
+   "link": "https://news.hada.io/topic?id=39077",
+   "published": "2026-12-16T09:05:23+09:00",
+   "summary": [
+    "Oracle의 오픈소스 가상화 소프트웨어 VirtualBox 에서 핵심 개발자들이 잇따라 퇴사하고 개발 활동이 급감함",
+    "9월 말 부터 커밋이 급격히 줄었으며, 이후에는 주로 한 명이 번들 라이브러리 업데이트 등 기본 유지보수 작업을 맡고 있음"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://openintelligence.foundation/protect-open-models/": {
+   "id": "https://openintelligence.foundation/protect-open-models/",
+   "title": "오픈 모델 보호를 위한 미국 의회 공개서한 및 청원",
+   "link": "https://openintelligence.foundation/protect-open-models/",
+   "published": "2026-12-16T09:36:57+09:00",
+   "summary": [
+    "오픈 모델의 공개 생태계를 보호해 달라는 공개 서한과 청원이 미국 의회를 대상으로 게시되었으며, 원문은 openintelligence.foundation에 올라와 있다.",
+    "Hacker News에서 212 포인트와 댓글 72개를 얻으며 관심을 모았다.",
+    "본문에는 청원의 구체적인 요구사항과 법안 내용이 포함되어 있지 않아 세부 쟁점은 확인되지 않는다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.youtube.com/watch?v=1Lka-hNXP74": {
+   "id": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+   "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+   "link": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+   "published": "2026-12-16T09:26:59+09:00",
+   "summary": [
+    "Article URL: https://www.youtube.com/watch?v=1Lka-hNXP74 Comments URL: https://news.ycombinator.com/item?id=50912948 Points: 126 # Comments: 26"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/": {
+   "id": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+   "title": "Gemini Decision 2: 최첨단 의사결정 모델",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+   "published": "2026-12-16T07:07:20+09:00",
+   "summary": [
+    "Gemini Decision 2는 의사결정을 목적으로 한 프런티어 모델로 소개되었으며, Artificial Analysis의 평가 페이지가 함께 공유되었다.",
+    "Hacker News에서 181 포인트와 댓글 62개를 얻었다.",
+    "본문에는 모델의 구체적인 성능 수치나 기술 사양이 확인되지 않아 세부 내용은 알 수 없다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://docs.fly.io/sprites/sprites-2/overview": {
+   "id": "https://docs.fly.io/sprites/sprites-2/overview",
+   "title": "Sprites 2",
+   "link": "https://docs.fly.io/sprites/sprites-2/overview",
+   "published": "2026-12-16T01:32:53+09:00",
+   "summary": [
+    "Article URL: https://docs.fly.io/sprites/sprites-2/overview Comments URL: https://news.ycombinator.com/item?id=50906969 Points: 107 # Comments: 74"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210271": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210271",
+   "title": "스틸리언-신한금융지주, AX 시대 금융보안 인재 양성 맞손…실전형 보안 역량 강화",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210271",
+   "published": "2026-12-16T10:00:41+09:00",
+   "summary": [
+    "AI 보안 전문기업 스틸리언(대표 박찬암)이 신한금융지주와 손잡고 인공지능 전환(AX) 시대에 대응할 금융보안 전문인재 양성에 나선다. 금융권에 특화된 보안 연구부터 실무 교육훈련, 채용 연계, 주요 금융 서비스 취약점 점검까지 협력 범위를 확대한다.스틸리언은 지난 15일 서울 중구 신한금융지주 본사에서 박찬암 스틸리언 대표와 최혁재 신한금융지주 AX·디지털부문장 등이 참석한 가운데 ‘금융보안 인재 육성을 위한 업무협약(MOU)’을 체결했다고 16일 밝혔다.이번 협약은 금융권의 AI 도입이 가속화되고 AI를 활용한 사이버 공격이 고"
+   ],
+   "source": "데일리시큐",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://toss.tech/article/webrtc-video-verification": {
+   "id": "https://toss.tech/article/webrtc-video-verification",
+   "title": "은행 망 안에서 WebRTC로 영상 인증 시스템 만들기",
+   "link": "https://toss.tech/article/webrtc-video-verification",
+   "published": "2026-12-16T10:00:00+09:00",
+   "summary": [
+    "은행 상담원은 전화 문의 때 고객 본인 여부를 영상으로 확인하는 영상 인증 업무를 수행한다. 토스뱅크는 이를 자체 시스템 ‘헬프밋’으로 직접 구축해 평일 하루 220~260건을 처리하고 있으며, 상담 화면과 흐름을 자사 일정에 맞추고 상담 화면 안에서 영상을 보기 위해 내재화했다.",
+    "요구사항은 고객 영상만 한 방향으로 받고 녹화와 화면 캡처를 상담 이력에 남기는 것이었다. 은행 망은 외부, 서비스, 내부 구간으로 나뉘어 구간마다 방화벽 신청과 보안 검토가 필요했고, 녹화 누락 금지, 외부 미디어 서버에 녹화 파일 미보관, 통신망 무관 연결, 무중단 배포의 네 가지 조건을 지켜야 했다.",
+    "P2P 방식으로는 녹화를 상담원 브라우저에 맡겨야 해서 불가능했기에 SFU(Selective Forwarding Unit) 방식의 미디어 서버를 도입했다. 오픈소스 두 후보 중 붙일 구성 요소가 적은 쪽을 골랐고, 미디어 서버는 서비스 구간 VM에, 녹화기는 내부에 두었다. Kubernetes는 ICE 후보로 실제 주소를 알려야 하는 WebRTC 특성상 제외했다.",
+    "기본 설정으로는 상담원 연결이 실패했는데, 중계 기능이 외부용 주소로 SFU를 찾으려다 생긴 문제였고 내부용 주소 후보를 함께 알리도록 바꿔 해결했다. TCP 포트를 비워 두면 기본 포트가 채워진다는 점도 소스에서 확인했으며, 이후 설정 변경은 실제로 알려지는 후보 목록으로 검증하는 방식을 택했다."
+   ],
+   "source": "토스",
+   "cat": "security",
+   "score": 3,
+   "sent": false
   }
  },
  "last_sent": "2026-12-16"
