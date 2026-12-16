@@ -1,51 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=38885": {
-   "id": "https://news.hada.io/topic?id=38885",
-   "title": "Acorn Computers 공동 창업자 Chris Curry, 향년 80세로 별세",
-   "link": "https://news.hada.io/topic?id=38885",
-   "published": "2026-12-13T11:39:38+09:00",
-   "summary": [
-    "BBC Micro 를 개발해 영국 학생 한 세대가 IT를 처음 접하는 데 기여한 Chris Curry가 80세로 별세함",
-    "Curry는 1978년 12월 영국 케임브리지에서 Hermann Hauser, Andy Hopper와 함께 Acorn Computers 를 설립함"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38884": {
-   "id": "https://news.hada.io/topic?id=38884",
-   "title": "OpenAI의 확장 리만 가설 증명, Lean 검증 통과",
-   "link": "https://news.hada.io/topic?id=38884",
-   "published": "2026-12-13T11:36:38+09:00",
-   "summary": [
-    "OpenAI가 제출한 리만 가설(RH), 일반화 리만 가설(GRH), 확장 리만 가설(ERH)과 헤케 및 아르틴 L-함수 관련 정리를 포함해 총 5개 결과가 Lean 형식 검증을 통과했다. 수학 증명을 기계적으로 검증한 사례라는 점에서 의미가 있다.",
-    "검증 대상은 Mathlib 위에 작성된 1,081개 모듈, 199,784줄의 Lean 코드이며, 네트워크가 차단된 샌드박스에서 빌드해 검증했다. 증명에 쓰인 Mathlib와 의존성 패키지는 별도로 준비한 원본과 바이트 단위로 일치하는 것으로 확인됐다.",
-    "5개 정리 모두 Lean의 기본 공리 3개에만 의존하며, 기본 커널과 강화된 검증용 커널에서 모두 확인됐다. 또한 con-leche, con-ron, nanoda, lean4lean 등 여러 검증기에서도 증명이 확인되어 단일 검증기 오류 가능성을 줄였다.",
-    "대규모 수학 증명을 독립적인 여러 검증기로 교차 확인한 사례로, 형식 검증의 신뢰도를 높이는 참고점이 된다. 다만 본문이 중간에서 끊겨 검증 과정의 나머지 세부 결과는 확인되지 않는다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 5,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210211": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210211",
-   "title": "보이저엑스, 12일 개인정보 유출 추가 공지…현금영수증 발급정보까지 유출",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210211",
-   "published": "2026-12-13T11:49:52+09:00",
-   "summary": [
-    "AI 기업 보이저엑스가 운영하는 손글씨 글꼴 제작 서비스 온글잎(Ownglyph)의 개인정보 유출 피해가 추가로 확인됐다. 홈페이지 이용자 외에도 2023년 갤럭시 S23 출시 행사와 와디즈 펀딩으로 글꼴을 제작한 일부 이용자가 대상에 포함됐다.",
-    "보이저엑스는 10일 최초 공지에 이어 12일 추가 안내문을 게시했다. 유출 가능 항목은 이름, 이메일 주소, 전화번호, 생년월일, 현금영수증 발급정보(휴대전화번호 또는 사업자등록번호)이며, 실제 항목은 이용자가 입력한 정보에 따라 다르다.",
-    "회사는 접속 기록 분석 결과 위 항목 외 정보 유출은 확인되지 않았다고 밝혔다. 글꼴 파일에는 연락처, 생년월일, 현금영수증 정보가 없다며 기존 공지 내용을 정정했고, 전체 피해 인원은 공개하지 않았다.",
-    "회사는 글꼴을 공동 저작물로 보고 저작권자 정보를 글꼴과 함께 보관했으며, 현금영수증 정보도 데이터베이스에 함께 저장돼 있었다. 외부인의 목적은 글꼴 파일 수집으로 추정되며, 외부 접근을 차단하고 다운로드 외 기능 접근을 막은 뒤 개인정보보호위원회에 신고했다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=38893": {
    "id": "https://news.hada.io/topic?id=38893",
    "title": "Show GN: a'log(에이로그) - 정리되지 않은 글을 AI가 다듬어주는 텍스트 기반 블로그 서비스",
@@ -67,20 +21,6 @@
    "summary": [
     "고양이의 머리나 등 을 따라 쓸면 해당 부위를 쓰다듬을 수 있음",
     "꼬리에서 바깥쪽으로 쓸면 꼬리가 늘어남"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38890": {
-   "id": "https://news.hada.io/topic?id=38890",
-   "title": "QEMU가 당신의 시간을 낭비하고 있다",
-   "link": "https://news.hada.io/topic?id=38890",
-   "published": "2026-12-13T12:32:26+09:00",
-   "summary": [
-    "결정론적 가상 머신 Rewind 는 NixOS 테스트에서 게스트가 유휴 상태에 들어가면 가상 시계를 다음 타이머 시점으로 앞당겨 실행 시간을 단축함",
-    "NixOS 테스트 디렉터리의 파일 1,662개 중 1,424개 에 대기 작업이 있으며, 기존 QEMU 환경에서는 지정한 시간만큼 실제로 기다려야 함"
    ],
    "source": "GeekNews",
    "cat": null,
@@ -1193,21 +1133,6 @@
    "cat": null,
    "score": 0,
    "sent": false
-  },
-  "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models": {
-   "id": "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models",
-   "title": "Opus와 Sonnet이 스킬에 적힌 규칙을 계속 어긴다",
-   "link": "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models",
-   "published": "2026-12-13T12:53:26+09:00",
-   "summary": [
-    "Randal Olson은 실제 이슈 42건을 Codex에서 3개 모델로 각각 플러그인을 쓰거나 쓰지 않은 조건으로 실행했다. 대상은 Longtail-SWE 어려운 분할 30건과 SWE-bench-Live 12건이다. 글쓴이는 프런티어 모델을 쓴다면 Superpowers 같은 스킬을 제거하고 결과를 검증하는 체크만 남기라고 권한다.",
-    "Superpowers를 설치하자 Sol의 해결률은 65.5%에서 54.8%로 떨어졌고 이슈당 중앙값 비용은 $0.75에서 $2.19로 뛰었다. Terra는 56.0%에서 53.6%로 낮아졌고, 가장 약한 Luna만 27.4%에서 34.5%로 개선됐다.",
-    "글쓴이의 /pipeline 환경에서는 Opus와 Sonnet이 7주간 스킬에 적힌 프로세스 규칙을 3,787번 어기고 도구 호출이 차단됐다. 배포 게이트는 종료 코드로 판단해 869회 실행을 사람 승인 없이 승인했다. 다만 벤치마크는 이슈 하나를 고치는 좁은 과제이므로 기능 배포 전체로 일반화하기는 어렵다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210222": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210222",
@@ -5094,6 +5019,231 @@
    "source": "토스",
    "cat": "security",
    "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39094": {
+   "id": "https://news.hada.io/topic?id=39094",
+   "title": "RTINGS, TV 펌웨어에서 자사 이름을 명시하고 테스트 때만 성능을 높이는 코드 발견 [영상]",
+   "link": "https://news.hada.io/topic?id=39094",
+   "published": "2026-12-16T11:32:46+09:00",
+   "summary": [
+    "RTINGS가 LG, Samsung, TCL, Hisense TV 펌웨어에서 자사 테스트를 참조하는 코드를 발견했고, 테스트 패턴을 인식해 성능을 바꾸는 방식이 제조사마다 다르게 나타났다는 점이 핵심이다.",
+    "LG G6는 RTINGS의 저더(judder) 테스트 패턴을 인식해 프레임 표시 간격을 고르게 조정했지만, 검은 배경을 아주 어두운 회색으로만 바꾸자 개선 효과가 사라졌다. 테스트 화면만 알아보는 식의 최적화였음을 보여준다.",
+    "반면 Samsung은 실제 25fps 영상에서도 같은 저더 문제를 해결해 실사용 개선으로 이어졌다. 다만 본문이 중간에 끊겨 HDR 밝기와 화이트 밸런스 측정 등 나머지 항목의 세부 내용은 확인되지 않는다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39093": {
+   "id": "https://news.hada.io/topic?id=39093",
+   "title": "Show GN: 러스트로 크로미움을 변환하는 프로젝트",
+   "link": "https://news.hada.io/topic?id=39093",
+   "published": "2026-12-16T11:02:18+09:00",
+   "summary": [
+    "기존 브라우저들의 과도한 메모리 점유율과 불필요한 백그라운드 AI/추적 기능을 덜어내기 위해 만든 크로미움 포크를 공개합니다. 주요 변경점: • 메모리 & 리소스 다이어트: V8 semi-space 축소(32MB → 16MB), bfcache 페이지 제한(6 → 2), Warm spare renderer 및 온디바이스 AI 모델 비활성화 • Chromium 내장 Rust 기능 활성화: RustyJpegFeature, HttpChunkedDecoderInRust, RustBrotliInNet, PdfEnableFontations 등 메모리 안전한 Rust 구현체 기본 활성화 • Blink DOM 최적화: textContent 및 compareDocumentPosition …"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39092": {
+   "id": "https://news.hada.io/topic?id=39092",
+   "title": "미국 의회에 보내는 공개서한과 공개 청원: 오픈소스와 오픈웨이트 AI 보호 촉구",
+   "link": "https://news.hada.io/topic?id=39092",
+   "published": "2026-12-16T10:41:18+09:00",
+   "summary": [
+    "연구자, 엔지니어, 기업가, 교육자 등이 미국 의회에 공개서한과 공개 청원을 보내 오픈소스와 오픈웨이트 AI를 보호할 것을 촉구하고, 현재 발의된 TRACE Act에 반대하고 있다.",
+    "초당적으로 발의된 TRACE Act(H.R. 11301)는 온라인 플랫폼이 지정된 외국산 AI 모델과 그 파생 모델의 업로드·다운로드 기록에 이용자 신원을 연결해 보관하도록 요구한다.",
+    "소스 코드와 익명 표현을 보호한 판례에 비춰 신원 등록 의무가 미국 수정헌법 제1조에 위배될 소지가 있으나, AI 모델 가중치의 헌법적 지위는 아직 확정되지 않았다. 개방형 AI의 독립 연구와 저비용 첨단 기술 이용이 위축될 수 있다는 우려가 제기된다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39091": {
+   "id": "https://news.hada.io/topic?id=39091",
+   "title": "Gemini Decision 2 - 멀티모달 입력과 긴 문맥을 더 빠르고 정확하게 평가하는 의사결정 모델",
+   "link": "https://news.hada.io/topic?id=39091",
+   "published": "2026-12-16T10:38:18+09:00",
+   "summary": [
+    "Google은 생성형 모델과 달리 하나의 입력에 대해 수백 개의 질문을 한 번에 평가해 선택지별 확률 점수를 반환하는 의사결정 모델 Gemini Decision 2를 출시했다. 텍스트, 이미지, 오디오, 동영상, PDF를 직접 처리하며 Google AI Studio와 Gemini for business에서 공개됐다.",
+    "Artificial Analysis Decision Index에서 이전 모델보다 13점 오른 79점으로 공동 1위를 기록했고, API 전체 지연 시간은 120~170ms로 줄었다. 최대 256K 토큰 분량의 긴 문맥을 처리할 수 있다.",
+    "문서 검토, 이미지와 동영상 판별, 에이전트의 도구 선택 등 분류형 판단 작업에 적합해 실무 자동화 파이프라인에 활용하기 좋다. 다만 본문이 끊겨 세부 가격과 학습 데이터 정보는 확인되지 않는다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39090": {
+   "id": "https://news.hada.io/topic?id=39090",
+   "title": "네이버 AI 에이전트 서비스, 버드 출시",
+   "link": "https://news.hada.io/topic?id=39090",
+   "published": "2026-12-16T10:34:28+09:00",
+   "summary": [
+    "네이버가 개발해 공개한 AI 에이전트 서비스 「버드」가 출시됐다.",
+    "공개 대기열에 등록하거나 초대장을 통해 회원가입할 수 있으며, 순차적으로 이용이 열린다.",
+    "서비스 안내 URL은 bird.naver.com과 네이버 도움말 페이지에서 확인할 수 있다. 본문에는 기능과 요금 등 구체 정보가 없어 추가 내용은 확인되지 않는다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39088": {
+   "id": "https://news.hada.io/topic?id=39088",
+   "title": "AI 에이전트 시대, 버티컬 AI의 진짜 해자는 무엇인가?",
+   "link": "https://news.hada.io/topic?id=39088",
+   "published": "2026-12-16T10:30:02+09:00",
+   "summary": [
+    "AI 에이전트가 제품 개발과 데이터 이전에 드는 시간을 크게 줄이면서, 기능 선점과 플랫폼 종속 처럼 한 번 구축해 두면 오래 유지되던 경쟁 우위가 약해지고 있음",
+    "Podium은 경쟁사 ServiceTitan에서 고객을 이전하는 데 걸리는 시간을 에이전트 도입으로 3~4개월에서 평균 1개월 로 단축했으며, 대형 고객 한 곳은 3일 만에 이전을 완료함"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/": {
+   "id": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+   "title": "AI was cheap until we couldn't work without it",
+   "link": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+   "published": "2026-12-16T06:57:34+09:00",
+   "summary": [
+    "Article URL: https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/ Comments URL: https://news.ycombinator.com/item?id=50911359 Points: 117 # Comments: 166"
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://github.com/cleett/amda": {
+   "id": "https://github.com/cleett/amda",
+   "title": "ROCm 없이 AMD GPU에서 CUDA 바이너리 실행하는 순수 Rust 런타임 AMDA",
+   "link": "https://github.com/cleett/amda",
+   "published": "2026-12-16T00:21:50+09:00",
+   "summary": [
+    "CUDA 바이너리를 수정하지 않고 AMD GPU에서 돌리기 위해 ROCm, nvcc, 외부 크레이트 없이 동작하는 런타임 AMDA를 공개했다. 10.04MiB 규모로 Linux /dev/kfd와 HSA AQL 큐에 직접 접근하며, 기존 HIP→CLR→ROCr 스택(10~25GB)을 대체하는 것을 목표로 한다.",
+    "CUDA 12/13.5, cuBLAS, cuBLASLt, NCCL, NVML 호환 shim을 제공하고 CDNA(gfx908, gfx90a, gfx942 MI300X, MI325X, gfx950)와 RDNA2/3/3.5/4 GPU를 지원한다. llama.cpp에서 Qwen2.5-0.5B 디코드 1,007.3 tok/s(1.28배), Qwen2.5-7B에서 1.12~1.28배 빠르다고 보고했다.",
+    "MI325X에서 BF16 GEMM 834.1 TFLOP/s, FP8 1,488.5 TFLOP/s로 hipBLASLt와 거의 동등한 수준이다. 벤치마크는 제작자 측 보고이므로 독립 검증이 필요하며, 본문이 잘려 있어 일부 지원 범위는 확인되지 않는다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.ycombinator.com/item?id=50905886": {
+   "id": "https://news.ycombinator.com/item?id=50905886",
+   "title": "Show HN: Dedalus Machines – Putting the E back in EC2",
+   "link": "https://news.ycombinator.com/item?id=50905886",
+   "published": "2026-12-16T00:10:39+09:00",
+   "summary": [
+    "When I was young and naïve, I was in love with AWS Lambda. Only billed when it's used. Super cheap when billed. Then I got older, lost the rosy glasses, and started asking it for things. No root access? Fine, I'll live. No Docker? Really?? Nothing can run longer than 15 minutes? Seriously!? I can't even write a file outside /tmp? Come on! And keeping that file around until tomorrow takes a VPC, a…"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210278": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210278",
+   "title": "지란지교소프트, 임직원이 만든 이모티콘 157개 ‘오피스챗’ 정식 탑재",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210278",
+   "published": "2026-12-16T12:52:17+09:00",
+   "summary": [
+    "지란지교소프트(대표 박승애, 유병완)는 자사의 기업용 메신저 ‘오피스챗’에 임직원과 자녀가 직접 제작한 이모티콘 6종 157개를 정식 탑재했다고 밝혔다.오피스챗은 지란지교소프트의 업무 협업 플랫폼 ‘오피스넥스트’에 포함된 메신저다. 고객사 사용자는 지난 12월 3일 진행된 업데이트를 통해 별도의 다운로드 없이 PC와 모바일에서 새로운 이모티콘을 사용할 수 있다.이번 이모티콘은 지란지교 그룹 임직원과 자녀를 대상으로 진행한 ‘지란티콘 공모전’에서 선정됐다. 손그림과 AI를 활용해 직장생활에서 자주 사용하는 표현을 캐릭터로 제작하는 방"
+   ],
+   "source": "데일리시큐",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210277": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210277",
+   "title": "피앤피시큐어·엔플러스랩, 공공 N2SF 시장 공동 공략…데이터 등급 기반 보안 자동화 추진",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210277",
+   "published": "2026-12-16T12:49:39+09:00",
+   "summary": [
+    "통합 접근제어 및 계정관리 전문기업 피앤피시큐어(대표 박천오)는 데이터 등급 분류·보안 컨설팅 전문기업 엔플러스랩(대표 이철호)과 국가망보안체계(N2SF) 기반 차세대 보안 사업 협력을 위한 업무협약(MOU)을 체결했다고 16일 밝혔다.이번 협약은 공공기관의 N2SF 도입 수요에 대응하기 위해 피앤피시큐어의 자산·데이터 식별 및 통합 접근제어 기술과 엔플러스랩의 데이터 등급 분류 기술을 결합하는 데 목적이 있다.N2SF는 업무정보와 정보시스템을 기밀(C)·민감(S)·공개(O) 등급으로 분류하고, 데이터 중요도와 위험 수준에 따라 차"
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 2,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210276": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210276",
+   "title": "잉카인터넷 ‘타키온 CDR 2.0’, GS인증 1등급 획득…문서 기반 위협 차단",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210276",
+   "published": "2026-12-16T12:47:03+09:00",
+   "summary": [
+    "정보보안 전문기업 잉카인터넷(대표 주영흠)은 첨부파일 악성코드 대응 솔루션 ‘타키온 CDR 2.0(TACHYON CDR 2.0)’이 한국정보통신기술협회(TTA)로부터 소프트웨어 품질 인증인 GS(Good Software)인증 1등급을 획득했다고 16일 밝혔다.GS인증은 소프트웨어진흥법에 근거한 국가 인증제도로, 국제표준을 기반으로 소프트웨어의 기능 적합성, 성능 효율성, 신뢰성, 보안성, 유지보수성 등을 평가한다. 잉카인터넷은 이번 인증을 기반으로 공공·금융 시장 공급 확대에 나설 계획이다.타키온 CDR 2.0은 콘텐츠 무해화(CD"
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 2,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210275": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210275",
+   "title": "인젠트, ‘AI·SW 기업 ESG 경영 대상’ 과기정통부 장관상 수상",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210275",
+   "published": "2026-12-16T12:38:26+09:00",
+   "summary": [
+    "AI·데이터 플랫폼 전문기업 인젠트(대표 이형배)는 한국인공지능·소프트웨어산업협회(KOSA)가 주최한 ‘제3회 AI·SW 기업 ESG 경영 대상’에서 중기업 부문 대상인 부총리 겸 과학기술정보통신부 장관상을 수상했다고 16일 밝혔다.시상식은 지난 15일 서울 서초구 플렌티컨벤션에서 열린 ‘2026 KOSA 회원 송년의 밤’에서 진행됐다.AI·SW 기업 ESG 경영 대상은 인공지능·소프트웨어 산업의 지속가능경영 문화를 확산하고 ESG 우수 실천 기업을 발굴하기 위해 마련됐다. ESG 경영 진단 결과와 심의를 바탕으로 총 11개 기업을"
+   ],
+   "source": "데일리시큐",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210274": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210274",
+   "title": "금융보안원, 중소금융사 380곳 보안 지원 본격화…이달부터 24시간 관제 착수",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210274",
+   "published": "2026-12-16T12:33:43+09:00",
+   "summary": [
+    "AI 기반 해킹 공격이 고도화되면서 보안 인력과 예산이 부족한 중소금융사의 침해사고 위험이 커지고 있다. 최근 결제대행(PG)사 침해로 가맹점 예치금이 무단 이체되는 등 금전 피해가 소비자와 소상공인에게 직접 전해지고 있다.",
+    "금융보안원은 전자금융거래법상 안전성 확보조치 의무 대상과 온투업자, 가상자산사업자 중 가입하지 않은 380곳을 보안 역량에 따라 A·B·C 3개 그룹으로 나눠 지원한다. A그룹에는 웹로그 보안관제 방식으로 24시간 365일 실시간 관제를 제공하며, 이달부터 전자금융업자에 대해 우선 적용한다.",
+    "A·B그룹은 AI 기반 웹 취약점 점검을 연 1회 받고, 판교 사옥 전용 점검실에서 소스코드 취약점 점검도 할 수 있다. 긴급 위협정보는 카카오톡과 문자로 즉시 전달되며, 금융권 버그바운티 참여 대상도 확대된다.",
+    "이번 지원은 금융위원회 정책의 후속 조치로, 중소금융사 침해가 금융권 전반으로 번지는 것을 막는 것이 목적이다. 수요조사 후 순차적으로 진행된다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210273": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210273",
+   "title": "수산아이앤티 ‘eSafe AI’, 인공지능 제품·서비스 확인서 획득…공공 AI 보안 시장 공략",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210273",
+   "published": "2026-12-16T12:29:28+09:00",
+   "summary": [
+    "종합 정보보호 전문기업 수산아이앤티(대표 정은아)는 생성형 AI 보안 게이트웨이 솔루션 ‘이세이프 AI(eSafe AI)’가 인공지능 제품·서비스 확인서를 획득했다고 16일 밝혔다.인공지능 제품·서비스 확인 제도는 인공지능기본법에 근거해 한국인공지능·소프트웨어산업협회(KOSA)가 운영하는 제도로, 제품과 서비스에 구현된 AI 기술의 학습·추론 특성과 핵심 기능에 대한 기여도 등을 심사해 AI 기술의 실질적인 적용 여부를 확인한다.이번 확인서 획득으로 수산아이앤티는 eSafe AI의 기술 적용 역량을 공식적으로 인정받았다. 다수공급자"
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 2,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210272": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210272",
+   "title": "나이스정보통신, 16일 지역화폐 카드정보 유출 의심 공지…7개 지자체 1만3516건 조사",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210272",
+   "published": "2026-12-16T12:23:31+09:00",
+   "summary": [
+    "나이스정보통신이 운영하는 지역화폐 관리 시스템에서 12일 오후 10시경 비정상 접근이 확인됐고, 내부 서버에서 카드정보가 담긴 압축파일이 발견됐다. 전국 7개 지자체 지역화폐 카드정보 1만3516건이 유출됐을 가능성이 제기됐다.",
+    "대상은 대전, 충남 공주, 경북 구미·청도, 전북 김제·부안, 제주 등이며, 대전 온통대전 카드정보가 1만2259건(90.7%)으로 가장 많다. 이 중 카드번호만 있는 경우 1만1931건, 유효기간까지 286건, 보안코드(CVC)까지 42건이다.",
+    "나이스정보통신은 도용 위험이 큰 이용자 328명에게 문자와 전화로 카드 재발급을 권고했고, 김제시는 삼성제휴 선불카드 18건을 일시 정지했다. 현재까지 외부 전송 흔적이나 부정사용 피해는 확인되지 않았다.",
+    "CVC가 내부 서버에 어떻게 저장되었는지, 압축파일 생성 경위와 암호화 여부는 아직 규명되지 않았다. 이용자는 공식 홈페이지와 온통대전 앱에서 조회할 수 있으며, 회사는 카드정보를 문자나 전화로 요구하지 않는다고 안내했다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 5,
    "sent": false
   }
  },
