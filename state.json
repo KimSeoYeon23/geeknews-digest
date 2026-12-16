@@ -1,77 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=38929": {
-   "id": "https://news.hada.io/topic?id=38929",
-   "title": "Ptolemy - Apple Silicon용 3D 가속 Mac OS 9 및 Mac OS X 에뮬레이터",
-   "link": "https://news.hada.io/topic?id=38929",
-   "published": "2026-12-14T05:44:58+09:00",
-   "summary": [
-    "Ptolemy 1.0 베타 6 에서 Mac OS 9.2.2의 독립 부팅을 지원하며, PowerPC용 Mac OS X 10.0부터 Leopard 10.5까지 원본 시스템을 수정하지 않고 실행 가능",
-    "자체 개발한 Epicycle 이 커널과 드라이버를 포함한 PowerPC 코드를 ARM64로 변환하고, Hypervisor.framework를 통해 Mac의 CPU 코어에서 실행함"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38928": {
-   "id": "https://news.hada.io/topic?id=38928",
-   "title": "Show HN: 보정 설정이 잠긴 IKEA 공기질 측정기, 센서의 I²C 버스에 직접 값을 써서 고치기",
-   "link": "https://news.hada.io/topic?id=38928",
-   "published": "2026-12-14T05:41:58+09:00",
-   "summary": [
-    "ALPSTUGA ESPHome 은 IKEA 공기질 측정기에 ESP32-C3 보드를 추가해 Home Assistant에서 온도 오차를 보정하고 CO₂ 센서를 재교정할 수 있는 프로젝트",
-    "IKEA 펌웨어가 사용하지 않는 온도 보정 슬롯 에 값을 기록해 기기 화면과 Matter, Home Assistant에 모두 보정된 온도가 표시됨"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38927": {
-   "id": "https://news.hada.io/topic?id=38927",
-   "title": "샤누엘 추측을 증명했다는 OpenAI의 주장 [PDF]",
-   "link": "https://news.hada.io/topic?id=38927",
-   "published": "2026-12-14T05:38:58+09:00",
-   "summary": [
-    "제공된 원문은 제목과 요약 문장이 같은 한 줄뿐이며, 'OpenAI가 샤누엘 추측을 증명했다고 주장했다'는 내용이 PDF 링크 형태로 소개되어 있다.",
-    "증명의 구체적 내용, 검증 여부, 발표 날짜 등은 본문에 없어 확인할 수 없다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38926": {
-   "id": "https://news.hada.io/topic?id=38926",
-   "title": "realloc보다 나은 방법이 있다",
-   "link": "https://news.hada.io/topic?id=38926",
-   "published": "2026-12-14T05:02:12+09:00",
-   "summary": [
-    "realloc 처럼 메모리를 옮길 때 데이터까지 복사하는 대신, 제자리 크기 조절만 시도하는 API 를 두면 실패 시 처리 방식을 호출자가 선택할 수 있음",
-    "해시 테이블은 확장할 때 항목을 다시 배치해야 하므로, 새 메모리에 직접 재해싱하면 realloc 의 불필요한 메모리 복사 를 피할 수 있음"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210216": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210216",
-   "title": "[이슈 분석] AI 해킹 도구 ‘아르텍스’ 전 세계 2,500대 서버서 탐지…한국에도 344대, 스텔스몰 추적",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210216",
-   "published": "2026-12-14T06:15:01+09:00",
-   "summary": [
-    "인공지능 기반 자율 침투 테스트 프레임워크 아르텍스(ARTEX)가 국경을 넘는 사이버 공격 인프라로 악용되고 있으며, 스텔스몰이 최근 3개월간 추적한 결과 한국, 일본, 독일, 싱가포르 등 7개국에서 약 2,500대의 서버를 탐지했다.",
-    "한국에서는 12월 13일 기준 344대가 식별되었고(전체의 약 13.8%), 이 중 136대는 최근 48시간 이내 관측되었으며, 서버 2대에서는 3개국을 대상으로 한 공격 기록 또는 탈취 데이터가 발견되었다.",
-    "일부 아르텍스 서버에서는 코발트 스트라이크, 슬리버 등 기존 C2 프레임워크가 함께 운영된 흔적과 금융, 정부, 교육, 핵심 인프라를 겨냥한 침해 흔적이 확인되었다. 다만 NHN클라우드 광주 리전 침해사고와 관련해 아르텍스 사용은 공식 확인되지 않았다.",
-    "AI가 공격 대상 탐색부터 취약점 분석, 침투, 보고까지 자동화하면서 공격 속도와 규모가 커졌으므로, 보안 담당자는 스텔스몰이 공개한 8787번 포트 등 관련 포트의 통신 이력을 방화벽과 SIEM에서 점검해야 한다. 대시보드 정보는 AI가 실시간 생성한 데이터이므로 교차 검증이 필요하다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=38936": {
    "id": "https://news.hada.io/topic?id=38936",
    "title": "Show GN: CodeVibe 2.0 - 여러 AI 코딩 에이전트가 함께 개발하고 서로의 코드를 리뷰하는 도구",
@@ -112,51 +40,6 @@
    "cat": null,
    "score": 0,
    "sent": false
-  },
-  "https://news.hada.io/topic?id=38932": {
-   "id": "https://news.hada.io/topic?id=38932",
-   "title": "Vulkan 1.4를 지원하는 M4 Mac용 Gravity Linux 출시, M5용 알파도 출시 임박",
-   "link": "https://news.hada.io/topic?id=38932",
-   "published": "2026-12-14T06:46:17+09:00",
-   "summary": [
-    "Apple Silicon Mac용 Fedora 리믹스인 Gravity Linux 가 모든 M4 계열 Mac과 MacBook Neo용 알파 버전을 출시했으며, 데스크톱 환경은 KDE, GNOME, Sway 중 선택할 수 있음",
-    "GPU 드라이버에 Vulkan 1.4와 D3D12 지원을 추가해 최신 AAA 게임 대부분을 원활하게 실행할 수 있으며, 자체 테스트에서 M4 Mac mini로 Elden Ring을 1080p에서 40~45fps로 구동함"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38931": {
-   "id": "https://news.hada.io/topic?id=38931",
-   "title": "AI 에이전트, 모니터 303개 모델의 펌웨어에서 추출한 키로 HDMI의 HDCP 2.x 암호화 해제",
-   "link": "https://news.hada.io/topic?id=38931",
-   "published": "2026-12-14T06:43:16+09:00",
-   "summary": [
-    "Vector 35 연구원 Xusheng Li가 AI 에이전트를 활용해 공개된 모니터 펌웨어 814개를 분석하고, HDCP 2.x 개인 키 12개를 추출했습니다. HDCP는 HDMI 영상 콘텐츠를 보호하는 암호화 기술이라, 키 노출은 콘텐츠 보호 체계 전체의 신뢰를 흔드는 문제입니다.",
-    "에이전트는 중고 스마트폰을 루팅해 16바이트 공통 비밀값 LC128을 복구했고, 이 값이 모니터 펌웨어 627개에서도 동일하게 발견됐습니다. FPGA에 직접 구현한 HDCP 2.x 수신기에서 추출한 키 12개 모두 인증을 통과했고, Netflix 4K 영상까지 복호화하는 데 성공했습니다.",
-    "Samsung과 Pixio의 시판 모니터에서도 노출된 키가 실제로 사용되고 있음이 확인됐으며, Pixio는 펌웨어 다운로드를 중단했습니다. 여러 제조사에 걸쳐 공통 비밀값이 재사용되고 있어 영향 범위가 넓으며, 제조사별 키 관리와 펌웨어 보안 점검이 시급한 상황입니다."
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38930": {
-   "id": "https://news.hada.io/topic?id=38930",
-   "title": "AI는 15일마다 공개 인터넷 전체 분량의 텍스트를 쓰고 있다",
-   "link": "https://news.hada.io/topic?id=38930",
-   "published": "2026-12-14T06:40:16+09:00",
-   "summary": [
-    "2026년 한 해 동안 LLM이 생성하는 출력 토큰은 약 1경 4,650조 개로, 인류가 지금까지 축적한 디지털 텍스트 전체 추정량인 8,700조 개를 넘어설 전망입니다. AI가 만들어내는 텍스트의 규모가 기존 인류 기록의 총량을 추월하는 시점을 보여주는 수치입니다.",
-    "토큰 지출액, 주요 사업자의 처리량 공개 자료, 외부 기관 추정치를 교차 검토한 결과, 입력과 캐시된 토큰을 제외한 출력 토큰 비중은 전체 처리량의 약 6.5%로 추정됩니다. 여러 출처를 대조한 추정치이므로 단일 수치로 확정된 값은 아닙니다.",
-    "검색엔진에 색인된 공개 웹 텍스트는 약 602조 토큰이며, LLM이 평균 15일마다 이 분량에 해당하는 텍스트를 생성하는 셈입니다. 다만 생성량이 실제로 웹에 게시된 양을 뜻하지는 않으므로 해석에 주의가 필요합니다.",
-    "가장 큰 불확실성은 중국의 토큰 사용량과 공개되지 않은 처리량 데이터에 있습니다. 이 때문에 전체 추정치는 범위를 두고 읽어야 하며, 정책이나 시장 분석에 쓸 때는 데이터 출처의 한계를 함께 고려해야 합니다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
   },
   "https://news.hada.io/topic?id=38960": {
    "id": "https://news.hada.io/topic?id=38960",
@@ -392,19 +275,6 @@
    "published": "2026-12-14T08:31:19+09:00",
    "summary": [
     "Article URL: https://vurt.org/articles/leaving-canonical/ Comments URL: https://news.ycombinator.com/item?id=50882876 Points: 132 # Comments: 27"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md": {
-   "id": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
-   "title": "Native macOS on OnePlus Pad 2 Pro",
-   "link": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
-   "published": "2026-12-14T06:00:41+09:00",
-   "summary": [
-    "Article URL: https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md Comments URL: https://news.ycombinator.com/item?id=50881180 Points: 114 # Comments: 46"
    ],
    "source": "HN",
    "cat": null,
@@ -960,22 +830,6 @@
     "Microsoft는 블루투스 헤드셋이 A2DP 스테레오에서 헤드셋 프로파일로 자동 전환될 때 음질이 떨어지는 문제에 대한 수정도 테스트 중이라고 밝혔다."
    ],
    "source": "Bleeping",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.padoka.org/2026/09/25/checksums-won-btrfs-bcachefs-openzfs-xfs-ntfs-and-refs-in-late-2026/": {
-   "id": "https://www.padoka.org/2026/09/25/checksums-won-btrfs-bcachefs-openzfs-xfs-ntfs-and-refs-in-late-2026/",
-   "title": "체크섬이 이겼다: 2026년 말 Btrfs, bcachefs, OpenZFS, XFS, NTFS, ReFS 비교",
-   "link": "https://www.padoka.org/2026/09/25/checksums-won-btrfs-bcachefs-openzfs-xfs-ntfs-and-refs-in-late-2026/",
-   "published": "2026-12-14T05:14:45+09:00",
-   "summary": [
-    "기존 파일시스템 비교는 속도 경쟁에 치우쳐 있었지만, 이 글은 데이터 무결성을 중심으로 평가한다. Bartosz Fenski의 modern-fs-benchmark는 중복 구성, 스냅샷 노화, 압축, fsync 꼬리 지연, 디스크 장애 후 재구축, 조용한 데이터 손상을 실제 NVMe, SAS HDD, SSD+HDD 하드웨어에서 측정한다.",
-    "핵심 결과는 손상 주입 실험에서 체크섬을 지원하는 파일시스템이 모두 테스트 파일을 온전히 유지한 반면, md와 LVM RAID 위의 XFS와 ext4는 오류 코드 0을 반환하면서 손상된 데이터를 돌려줬다는 점이다. HDD에서 ZFS와 bcachefs는 XFS와 btrfs보다 fsync 랜덤 쓰기가 3~13배 느렸다.",
-    "배경으로 bcachefs는 Linux 6.18에서 메인라인을 떠나 DKMS 모듈로 제공되며 6월 실험적 표시를 뗐다. OpenZFS 2.4는 special vdev에 인텐트 로그를 둘 수 있고 기본 쿼터를 추가했으며, Linux에는 새 NTFS 드라이버가 들어갔다.",
-    "NTFS와 ReFS는 벤치마크 대상이 아니므로 손상 시 동작은 설계에 근거한 추정이다. 데이터 무결성이 중요한 환경에서는 체크섬 지원 여부와 성능 손실 폭을 함께 따져 파일시스템을 고르는 것이 실무적 기준이 된다."
-   ],
-   "source": "HN",
    "cat": "security",
    "score": 3,
    "sent": true
@@ -5658,6 +5512,254 @@
    "source": "요즘IT",
    "cat": "ai",
    "score": 2,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39138": {
+   "id": "https://news.hada.io/topic?id=39138",
+   "title": "절대반지 - 형식 검증을 마친 TLS 구현이 자유 소프트웨어에 던지는 딜레마",
+   "link": "https://news.hada.io/topic?id=39138",
+   "published": "2026-12-17T06:02:19+09:00",
+   "summary": [
+    "TLS 구현을 형식적으로 검증해 정확성을 증명한 코드는 쓰기 좋지만, 사실상 극소수 주체만 다시 빌드하고 증명을 갱신할 수 있어 자유 소프트웨어의 지속성이 우려된다는 문제 제기다. 어셈블리 코드와 증명은 사람이 직접 작성하지 않았고, 명세에 담긴 증명된 정리가 실질적인 소스 코드 역할을 한다.",
+    "명세를 바꾼 뒤 코드를 다시 생성하고 증명을 갱신하려면 막대한 연산 자원을 가진 소수 기업이나 기관에 의존해야 한다. 기존에 쓰이던 TLS 구현은 유지보수가 끊겼다가 바이브 코딩 방식으로 다시 관리되기 시작했다.",
+    "LLM으로 출처를 추적하기 어려운 코드가 만들어지면서 라이선스 준수 여부를 확인하기가 더 어려워졌다. 오픈소스 생태계에서 검증 가능한 코드의 재현성과 커뮤니티 통제권을 어떻게 확보할지가 실무적 과제로 남는다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39137": {
+   "id": "https://news.hada.io/topic?id=39137",
+   "title": "이 가중치는 나를 설레게 하지 않는다 - 가중치를 지워 LLM 미세 조정하기",
+   "link": "https://news.hada.io/topic?id=39137",
+   "published": "2026-12-17T05:54:03+09:00",
+   "summary": [
+    "삭제 튜닝은 LLM의 게이트 가중치 일부를 0으로 만드는 것만으로 모델 동작을 조정하는 기법이다. 기존 미세 조정처럼 새 가중치를 더하지 않고 기존 가중치를 지운다는 점에서 차별화된다.",
+    "Lu 등의 연구에서는 전체 가중치의 0.05% 미만을 삭제해 기존 미세 조정 방식보다 작은 어댑터로도 기반 모델의 기존 능력을 더 잘 보존했다. Liquid의 LFM3-1.7B로 진행한 Wordle 실험에서 삭제 튜닝은 정답률 81%, 전체 미세 조정 69%, LoRA 68%를 기록했다.",
+    "다만 삭제 튜닝의 효과는 학습 데이터에 포함된 단어에만 나타났다. 권장 학습률에서는 세 방식 모두 기존 벤치마크 성능을 유지했지만, 학습률을 높이면 삭제 튜닝도 성능이 떨어져 일반화와 학습률 설정에 주의가 필요하다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39136": {
+   "id": "https://news.hada.io/topic?id=39136",
+   "title": "RTX 4090 두 장으로 샤워용 물을 데우고 AI를 실행하는 월 799달러짜리 온수기",
+   "link": "https://news.hada.io/topic?id=39136",
+   "published": "2026-12-17T05:51:03+09:00",
+   "summary": [
+    "Superheat는 AI 연산 과정에서 나오는 GPU 폐열로 가정용 온수를 만드는 I2C 시제품을 공개했다. 열 활용과 AI 연산을 한 장비로 묶은 것이 핵심 아이디어다.",
+    "RTX 4090 두 장에서 발생한 열이 냉각수와 열교환기를 거쳐 50갤런 물탱크로 전달되며, 수온이 최대 60°C까지 올라간다. 사용자는 로컬에서 자체 AI 모델을 실행하거나 Superheat의 GPU 임대 마켓플레이스로 수익을 낼 수 있다.",
+    "회사는 GPU 임대로 월 최대 600달러를 벌어 실질 임대료를 월 199달러까지 낮출 수 있다고 추산하지만 수익은 보장되지 않는다. 최대 수익을 내더라도 임대료로 연간 2,388달러를 부담해야 하며, 전기요금 등 추가 비용을 고려하면 경제성 검토가 필수다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39135": {
+   "id": "https://news.hada.io/topic?id=39135",
+   "title": "신형 DeepSeek Flash, Requesty 코딩 벤치마크에서 Sonnet 5.5, GPT-6 Astra와 동률, 비용 효율은 앞서",
+   "link": "https://news.hada.io/topic?id=39135",
+   "published": "2026-12-17T05:48:03+09:00",
+   "summary": [
+    "DeepSeek V4.1 Flash 1214는 Requesty의 실제 Go 백엔드 작업 129개 중 113개(87.6%)를 해결해 Claude Sonnet 5.5, GPT-6 Astra와 함께 36개 모델 중 공동 4위를 기록했다. 평가는 실무형 코딩 작업 해결률을 기준으로 이뤄졌다.",
+    "해결한 작업당 비용은 0.13달러로 상위 10개 모델 중 가장 저렴했으며, 1~3위 모델은 같은 기준으로 7.7~30배 비쌌다. 이전 버전 1017 대비 해결률은 약 15%p 올랐고, 특히 xhard 난이도에서는 46.7%에서 83.3%로 크게 개선됐다.",
+    "1214는 파일을 읽거나 계획을 세우는 횟수를 줄이고 명령어 실행을 43% 더 많이 했으며, 해결 작업의 턴 수 중앙값은 26회에서 22회로 줄었다. 비용 대비 성능을 중시하는 팀에게는 상위권 모델을 대체할 현실적인 선택지가 될 수 있다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39134": {
+   "id": "https://news.hada.io/topic?id=39134",
+   "title": "Anna's Archive의 끝",
+   "link": "https://news.hada.io/topic?id=39134",
+   "published": "2026-12-17T05:45:03+09:00",
+   "summary": [
+    "Anna's Archive 운영팀이 서버와 데이터에 접근할 수 없게 돼 서비스가 종료될 가능성이 큼",
+    "자원봉사자와 소수 기업이 데이터 대부분을 백업 해 뒀으며, 운영팀은 장기 보존 방안을 모색할 예정임"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39133": {
+   "id": "https://news.hada.io/topic?id=39133",
+   "title": "MacKenzie Scott, Feeding America에 10억 달러 기부",
+   "link": "https://news.hada.io/topic?id=39133",
+   "published": "2026-12-17T04:54:56+09:00",
+   "summary": [
+    "MacKenzie Scott이 미국의 기아 문제 해결을 위해 기부한 총 10억 7,500만 달러 는 Feeding America 설립 이래 최대 규모임",
+    "네트워크 소속 푸드뱅크 중 자격 요건을 충족하는 곳에 용도 제한 없이 10억 달러 를 지원하고, 전국 조직에 별도로 7,500만 달러 를 기부함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39132": {
+   "id": "https://news.hada.io/topic?id=39132",
+   "title": "AI는 효과적인 문제 해결에 관한 수십 년간의 연구 결과를 거스른다",
+   "link": "https://news.hada.io/topic?id=39132",
+   "published": "2026-12-17T04:51:56+09:00",
+   "summary": [
+    "50년 넘게 이어진 연구에 따르면 대부분의 문제에서 가장 어려운 단계는 풀어야 할 문제를 찾고 정의하는 일 이지만, 현재 AI 모델은 이미 명확히 정의된 문제를 풀도록 훈련됨",
+    "미술과 분자생물학 연구에서는 주어진 문제를 곧바로 풀기보다 문제를 새롭게 구성하거나 가설 자체를 탐색 한 참가자들이 더 나은 결과를 얻음"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39131": {
+   "id": "https://news.hada.io/topic?id=39131",
+   "title": "유닉스 동적 링커를 C 라이브러리에서 분리하기",
+   "link": "https://news.hada.io/topic?id=39131",
+   "published": "2026-12-17T04:48:56+09:00",
+   "summary": [
+    "애플리케이션이 자체 로더를 사용하면서도 시스템의 C 라이브러리(libc)를 그대로 쓸 수 있도록 16개 공통 함수로 구성된 공개 인터페이스 를 설계함",
+    "로더가 라이브러리 로딩, 심볼 해석, 스레드 로컬 저장소(TLS) 관리 를 맡고, libc가 나머지를 담당해 코드 중복과 내부 자료구조 공유를 줄임"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39130": {
+   "id": "https://news.hada.io/topic?id=39130",
+   "title": "히브리어 위키백과의 팔레스타인인 지우기",
+   "link": "https://news.hada.io/topic?id=39130",
+   "published": "2026-12-17T04:45:55+09:00",
+   "summary": [
+    "히브리어 위키백과의 20여 년간 편집 기록 을 분석한 연구에서 팔레스타인인의 역사를 지우고 이스라엘의 국제법 위반을 축소하는 편집이 반복적으로 확인됨",
+    "‘팔레스타인인’을 ‘아랍인’으로 바꾸고 , 이스라엘 마을의 역사를 다룬 문서 144개에서 과거 그 땅에 존재했던 팔레스타인 마을의 기록을 삭제함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/": {
+   "id": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+   "title": "Hostelworld, 예약 정보와 연락처가 노출된 데이터 유출 사고",
+   "link": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+   "published": "2026-12-17T06:37:40+09:00",
+   "summary": [
+    "온라인 숙소 예약 플랫폼 Hostelworld가 공격자가 IT 시스템의 취약점을 악용해 고객 예약 정보에 접근한 데이터 유출 사고를 고객에게 알리고 있다. 사고는 12월 10일 발생했고, 해당 숙소들에는 이메일로 먼저 통보됐다.",
+    "노출된 정보는 이름, 이메일 주소, 전화번호, 예약 날짜, 예약 숙소이며 비밀번호, 프로필 사진, 활동 데이터, 결제 정보, 은행 정보는 노출되지 않았다고 회사는 밝혔다. 취약점은 식별 후 몇 시간 내에 해결됐고, 회사는 아일랜드 개인정보 감독기구에 신고하고 모니터링을 강화했다.",
+    "12월 12일부터 여행 일정을 언급하며 예약 확인을 가장한 WhatsApp 피싱 메시지가 확산됐다. 피해가 우려되는 이용자는 카드 또는 은행 정보를 입력했다면 즉시 은행에 연락해 카드를 정지해야 하며, 영향받은 고객 수와 노출 기간은 아직 공개되지 않았다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/": {
+   "id": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+   "title": "Resy 예약 서비스, 보안 사고 이후 서비스 중단",
+   "link": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+   "published": "2026-12-17T05:46:03+09:00",
+   "summary": [
+    "레스토랑 예약 서비스 Resy는 수요일 의심스러운 시스템 활동을 조사하는 과정에서 예약 서비스가 7시간 넘게 중단됐다고 확인했다. Resy는 2019년 아메리칸 익스프레스가 인수한 서비스로, 25,000곳 이상의 식당과 와이너리 예약을 지원한다.",
+    "중단은 Resy 앱, resy.com, 레스토랑이 테이블을 관리하는 ResyOS 전체에 영향을 줬다. 로그인, 계정 관리, 예약 기능이 막혔고 예약 위젯과 Reserve with Google 연동 등 27개 구성 요소에서 주요 장애가 보고됐다.",
+    "Tock 서비스는 정상 운영됐다. 회사는 오전 5시 56분 업데이트에서는 보안 사고를 언급하지 않았으며, 공격 범위와 유출 여부는 확인되지 않았다. 레스토랑 이용자와 운영자는 예약 확인을 다른 경로로 준비하는 것이 좋다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/": {
+   "id": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+   "title": "해커, 치명적 FortiWeb 취약점으로 악성 관리자 계정 생성 중",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+   "published": "2026-12-17T05:42:34+09:00",
+   "summary": [
+    "Fortinet FortiWeb 관리 GUI의 인증 우회 취약점 CVE-2026-142383이 공격에 악용되고 있다. CVSS 점수는 9.8이며, 경로 혼동(CWE-22) 문제로 원격의 미인증 공격자가 관리자 권한으로 요청을 실행할 수 있다.",
+    "영향 버전은 FortiWeb 8.0.2~8.0.5, 7.6.5~7.6.9, 7.4.10~7.4.13, 7.2.12이며, 각각 8.0.6, 7.6.10, 7.4.14, 7.2.13 이상으로 패치해야 한다. Fortinet은 12월 9일 취약점을 공개하고 패치했으며, Lava Security는 12월 13일경 공개된 PoC 이후 12월 15일부터 공격을 관측했다고 밝혔다.",
+    "공격자는 허니팟에서 악성 관리자 계정을 만들어 패치 후에도 지속 접근을 유지했고, 설정 백업을 탈취해 관리자 비밀번호 해시, 다른 서비스 자격 증명, 웹사이트 TLS 개인키를 얻었다. 패치만으로는 기존 악성 계정이 제거되지 않으므로 관리자 계정 점검, 관리 인터페이스 접근 제한, 자격 증명 교체가 필요하다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/": {
+   "id": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+   "title": "Gemini Live 1 및 Gemini Live Duplex 1 발표",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+   "published": "2026-12-17T05:07:25+09:00",
+   "summary": [
+    "Google 블로그에서 Gemini Live 1과 Gemini Live Duplex 1을 소개하는 글이 Hacker News에 공유됐고 125점을 얻었으며 댓글은 44개다. 본문은 웹페이지 스타일 코드만 수집되어 구체적인 기능과 성능 수치는 확인되지 않는다.",
+    "제목으로 보아 실시간 음성 대화를 다루는 Gemini Live 모델 계열의 발표로 보이나, 확인된 세부 사양은 없다. 자세한 내용은 원문에서 직접 확인해야 한다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.ownyourphone.org/": {
+   "id": "https://www.ownyourphone.org/",
+   "title": "Own Your Phone Initiative",
+   "link": "https://www.ownyourphone.org/",
+   "published": "2026-12-17T04:58:25+09:00",
+   "summary": [
+    "Article URL: https://www.ownyourphone.org/ Comments URL: https://news.ycombinator.com/item?id=50925154 Points: 296 # Comments: 77"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://governor.mo.gov/press-releases/archive/governor-kehoe-signs-executive-order-declaring-state-emergency-further": {
+   "id": "https://governor.mo.gov/press-releases/archive/governor-kehoe-signs-executive-order-declaring-state-emergency-further",
+   "title": "미주리 주지사, 점증하는 사이버 위협에 비상사태 선포",
+   "link": "https://governor.mo.gov/press-releases/archive/governor-kehoe-signs-executive-order-declaring-state-emergency-further",
+   "published": "2026-12-17T04:22:42+09:00",
+   "summary": [
+    "미주리 주지사 Mike Kehoe는 최근 공공과 민간 네트워크에 영향을 준 AI 기반 사이버보안 사고를 이유로 행정명령 26-23을 발동해 비상사태를 선포했다. 명령은 주 사이버보안실이 중요 사이버 인프라를 방어할 모든 단계와 자원을 검토하도록 지시한다.",
+    "행정명령은 주 정보시스템, 통합 네트워크, 주 데이터센터를 보호하는 데 필요한 모든 조치를 사이버보안실에 권한으로 부여하고, 모든 주 기관이 지원하고 의심스러운 사고를 보고하도록 요구한다. 주 시스템에서 최근 데이터 유출은 없었다고 밝혔다.",
+    "실업보험 시스템 UInteract에서 의심스러운 접근 시도가 탐지돼 일부 기능과 링크가 비활성화됐으며, 노동부가 사이버보안실과 보안 강화를 진행 중이다. 행정명령은 즉시 발효되어 2027년 3월 31일까지 유효하다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/": {
+   "id": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+   "title": "'허용 안 함'을 눌러도 iOS 앱이 카메라에 접근하는 권한 우회 취약점",
+   "link": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+   "published": "2026-12-17T04:19:40+09:00",
+   "summary": [
+    "Hacker News에 공유된 분석은 iOS 카메라 권한 프롬프트에서 사용자가 '허용 안 함'을 눌러도 앱이 실시간 카메라 프레임을 받을 수 있는 문제를 다룬다. 취약점은 CVE-2026-86990으로 식별됐고, Apple은 2026년 10월 26일 iOS 및 iPadOS 27.2, 26.7.2, 18.7.11, macOS 27.2, 26.7.2, visionOS 27.2에서 수정했다.",
+    "원인은 비공개 CMCapture 프레임워크의 FigCaptureSourceServerCopySourceForToken 함수다. 이 함수는 소스 토큰만 입력으로 받아 모든 앱의 소스가 있는 전역 목록에서 첫 일치 항목을 반환하며, 요청 앱이 소스 소유자인지 확인하지 않는다.",
+    "PoC 앱은 카메라 권한이 거부된 상태에서 권한이 허용된 Measure 앱의 카메라 소스 토큰을 시도해 실시간 프레임을 얻었고, 권한은 계속 거부로 표시됐다. 카메라 권한 판단이 소스 소유자 검증 없이 토큰에만 의존하므로, 샌드박스 앱도 우회 가능성이 있어 최신 OS 업데이트 적용이 필요하다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://redis.io/blog/security-incident-redis-development-systems-122026/": {
+   "id": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+   "title": "Redis, 보안 사고 확인: 26개 고객 데이터베이스의 백업 8.4MB 유출",
+   "link": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+   "published": "2026-12-17T03:45:47+09:00",
+   "summary": [
+    "배경: Redis는 2026년 12월 14일 공격자가 탈취한 GitHub 토큰으로 Redis 공개 및 내부 저장소에 악성 워크플로를 추가해 개발·테스트 시스템에 무단 코드를 실행한 사실을 공개했다. 공격자는 앞서 12월 13일 소프트웨어 테스트 결과를 관리하는 서비스에 접근해 저장된 자격 증명을 읽었다.",
+    "핵심 내용: 공격자는 제3자 서비스를 통해 구매한 엔트리급 Redis 데이터베이스 26개의 백업 데이터 8.4MB를 Redis 관리형 스토리지에서 가져갔다. 내부 저장소에서는 일부 자격 증명이 작업 출력과 파일에 노출되었고, Redis Search, RedisJSON, Redis Time Series 기능을 제공하는 공개 저장소 9곳에서 GitHub Actions를 비활성화했다.",
+    "대응 및 영향: Redis는 GitHub 토큰을 폐기하고 백업 저장소 접근 키를 비활성화했으며, APT·RPM 패키지 서명 키를 교체해 AWS KMS에서 서명하도록 바꿨다. 현재까지 패키지와 컨테이너 이미지 변조는 확인되지 않았지만 릴리스 검토는 계속 진행 중이다.",
+    "실무 시사점: 클라이언트 라이브러리는 영향을 받지 않았다고 밝혔다. packages.redis.io에서 Redis를 설치하거나 업데이트하는 경우 이전 서명 키를 제거하고 새 키를 설정한 뒤 다음 설치나 업데이트를 진행해야 하며, 자체 환경의 자격 증명도 점검하는 것이 좋다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 4,
    "sent": false
   }
  },
