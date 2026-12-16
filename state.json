@@ -1,76 +1,5 @@
 {
  "items": {
-  "https://yozm.wishket.com/magazine/detail/4086": {
-   "id": "https://yozm.wishket.com/magazine/detail/4086",
-   "title": "코딩은 AI가, 그럼 개발자의 일은? 올리브영 CTO의 답",
-   "link": "https://yozm.wishket.com/magazine/detail/4086",
-   "published": "2026-12-14T01:01:07.291818+09:00",
-   "summary": [
-    "CJ올리브영은 여러 팀의 코드에 같은 패치를 넣으려면 팀마다 미팅과 설명을 거쳐 최소 일주일이 걸리는 구조적 문제를 안고 있었다. 특히 6개월 넘게 우선순위에 밀려 미뤄지던 SDK 패치가 당일 내 배포가 필요해지면서 이 문제가 드러났다.",
-    "한 개발자가 각 팀에 코드에서 고칠 곳을 찾는 프롬프트와 결과를 검증하는 프롬프트를 나눠 주는 방식으로 대응해, 미팅 없이 6시간 만에 패치를 끝냈다. 마지막 단계에서는 QA가 실제 동작을 확인했다.",
-    "김환 테크플랫폼센터장(CTO)은 구현과 팀 간 협의가 줄어든 만큼 문제를 정의하고 맥락을 이해해 끝까지 결과를 내는 일이 개발자에게 더 중요해졌다고 말한다. 올리브영은 내부 시스템의 90% 이상을 직접 개발하고, FDE와 AI 과제 중심 채용, 신입 공채를 이어 가고 있다.",
-    "AI가 코드 작성과 테스트 자동화를 빠르게 하면서 QA와 SRE의 검증 부담은 오히려 커졌다. 테스트 케이스 실행은 자동화하되 최종 승인은 사람이 맡는 방향으로 바뀌고 있다."
-   ],
-   "source": "요즘IT",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38918": {
-   "id": "https://news.hada.io/topic?id=38918",
-   "title": "Zinc: FPGA에 구현한 OCaml 바이트코드 CPU",
-   "link": "https://news.hada.io/topic?id=38918",
-   "published": "2026-12-14T02:46:36+09:00",
-   "summary": [
-    "Digilent Nexys A7-100T 보드에 OCaml 바이트코드를 직접 실행하는 CPU를 구현해, 개발 12일 만에 OCaml 5.5.2 대화형 환경 (톱레벨)을 수정 없이 구동함",
-    "CPU 자체를 OCaml 기반 하드웨어 설계 라이브러리 Hardcaml 로 작성하고, ocamlrund 의 실행 상태와 시뮬레이션 결과를 명령어마다 비교해 검증함"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38917": {
-   "id": "https://news.hada.io/topic?id=38917",
-   "title": "RSCode - Rust로 구현한 VS Code 클론",
-   "link": "https://news.hada.io/topic?id=38917",
-   "published": "2026-12-14T02:43:36+09:00",
-   "summary": [
-    "VS Code 1.150.0의 워크벤치, 편집기, 서비스를 Rust와 GPUI 기반 네이티브 앱 으로 재구현하고 기존 UI와 조작 방식을 유지함",
-    "기존 VS Code 확장 프로그램은 Bun에서 구동하는 VS Code 자체 확장 호스트 를 통해 수정 없이 실행할 수 있음"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38916": {
-   "id": "https://news.hada.io/topic?id=38916",
-   "title": "새 서버에서 가장 먼저 할 일",
-   "link": "https://news.hada.io/topic?id=38916",
-   "published": "2026-12-14T02:40:36+09:00",
-   "summary": [
-    "지난 10년간 여러 업체의 서버 수십 대를 사용하며 다듬은 개인용 초기 설정 체크리스트 로, Debian 설치부터 HTTPS 접속 확인까지 이어짐",
-    "서버용 배포판은 안정적이고 지원 기간이 긴 Debian 을 선호하며, 향후 파티션별 용량 수요를 예측하기 어려워 루트 파일 시스템 하나 를 크게 구성함"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38915": {
-   "id": "https://news.hada.io/topic?id=38915",
-   "title": "Apple 계정 비밀번호 재설정 서비스, 503 오류로 이용 불가",
-   "link": "https://news.hada.io/topic?id=38915",
-   "published": "2026-12-14T01:31:54+09:00",
-   "summary": [
-    "Apple 계정 비밀번호 재설정 서비스, 503 오류로 이용 불가"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://news.hada.io/topic?id=38922": {
    "id": "https://news.hada.io/topic?id=38922",
    "title": "A12Z SoC를 탑재한 2020년형 iPad Pro에서 Debian Linux 구동",
@@ -5542,6 +5471,224 @@
    "source": "HF",
    "cat": "ai",
    "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39127": {
+   "id": "https://news.hada.io/topic?id=39127",
+   "title": "Micron과 Apple, 미국산 메모리 협력 확대에 약 11조원 약정",
+   "link": "https://news.hada.io/topic?id=39127",
+   "published": "2026-12-17T02:44:54+09:00",
+   "summary": [
+    "Micron과 Apple이 약 85억 달러($8.5b) 의 자금을 직접 약정하고, Apple이 자체 설계한 5G 셀룰러 모뎀 에 들어갈 메모리를 공동 개발하기로 함",
+    "약정액에는 Micron의 버지니아주 매너서스 공장 에서 생산하는 메모리 구매 비용이 포함됨"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39126": {
+   "id": "https://news.hada.io/topic?id=39126",
+   "title": "Google, FTC와 10억 달러에 합의하고 학교에 검색 AI 모드 해제 권한 부여",
+   "link": "https://news.hada.io/topic?id=39126",
+   "published": "2026-12-17T02:41:54+09:00",
+   "summary": [
+    "Google이 부모 동의 없이 13세 미만 아동에게 Gemini를 제공하고 아동 온라인 개인정보 보호법(COPPA)을 위반한 혐의로 미국 연방거래위원회(FTC)와 10억 달러 규모의 합의를 맺었습니다.",
+    "합의에 따라 전 세계 유치원부터 고등학교까지(K-12) 학교 관리자는 AI 개요, AI 모드, Google Lens가 빠진 검색 버전을 선택할 수 있게 됩니다. 기존에는 학생 계정에서 Gemini를 꺼도 Google 검색에 내장된 AI 기능은 끌 수 없었습니다.",
+    "부모는 자녀 보호 앱 Family Link에서 같은 검색 설정을 적용하고 Gemini를 비활성화할 수 있게 됩니다. 아동 데이터를 다루는 교육 현장과 가정 모두에서 AI 기능을 통제할 수 있는 범위가 넓어지는 사례입니다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39125": {
+   "id": "https://news.hada.io/topic?id=39125",
+   "title": "Gemini Titanium - 취약점 탐지부터 패치, 침투 테스트까지 수행하는 Google의 사이버 보안 AI 모델",
+   "link": "https://news.hada.io/topic?id=39125",
+   "published": "2026-12-17T02:38:54+09:00",
+   "summary": [
+    "Google이 범용 AI 모델로는 안전하게 제공하기 어려운 고난도 보안 테스트를 수행하도록 설계한 Gemini Titanium 을 공개하고, 일부 내부 팀과 승인된 파트너에 배포하기 시작함",
+    "취약점 탐지, 악용 가능성 검증, 침투 테스트, 패치에 더해 기존 Gemini 모델이 별도로 학습하지 않았던 리버스 엔지니어링, 기업 보안 운영, AI 레드팀 테스트 까지 7개 영역을 지원함"
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39123": {
+   "id": "https://news.hada.io/topic?id=39123",
+   "title": "Ubiquiti, 원격 관리 플랫폼 UniFi Remote와 하드웨어 KVM 공개",
+   "link": "https://news.hada.io/topic?id=39123",
+   "published": "2026-12-17T01:32:07+09:00",
+   "summary": [
+    "UniFi Remote 는 화면 공유, 원격 데스크톱, 하드웨어 KVM을 Site Manager에 통합해 클라이언트 기기 모니터링부터 직접 제어까지 지원함",
+    "UniFi Endpoint 사용자는 별도 애플리케이션 설치 없이 관리자와 화면을 공유하고 원격 기술 지원을 받을 수 있음"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39122": {
+   "id": "https://news.hada.io/topic?id=39122",
+   "title": "병원 폐쇄로 환자들이 더 나은 병원으로 옮겨가면서 사망률 낮아져",
+   "link": "https://news.hada.io/topic?id=39122",
+   "published": "2026-12-17T00:32:02+09:00",
+   "summary": [
+    "병원 폐쇄로 많은 환자가 진료 수준이 서로 다른 병원으로 이동하는 현상을 활용해 병원 의료 질 지표의 타당성 을 검증함",
+    "20년 넘게 축적된 Medicare 보험 청구 데이터에서 흔한 질환 5가지로 입원한 환자 3,000만 명 이상 의 기록을 분석함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html": {
+   "id": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+   "title": "독일 BSI, Keenadu 백도어를 이용해 감염 안드로이드 기기에 직접 경고 표시",
+   "link": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+   "published": "2026-12-17T02:00:55+09:00",
+   "summary": [
+    "저가 태블릿의 펌웨어와 사전 설치 앱에 공장 단계부터 심어진 백도어 Keenadu에 감염된 안드로이드 기기에 대해, 독일 연방정보보안청(BSI)이 화면 경고를 띄우기 시작했습니다. 이전에는 BSI가 기기에서 직접 사용자에게 경고한 적이 없습니다.",
+    "BSI는 BSI법 제16조에 따라 독일 인터넷 사업자에게 감염 기기와 공격자 제어 서버 사이 트래픽을 BSI 서버로 우회시키는 싱크홀(sinkhole) 조치를 명령했습니다. 연방 개인정보보호위원(BfDI)이 승인했고 Deutsche Telekom Security가 운영을 지원합니다.",
+    "이 기법은 2024년 12월 BADBOX 대응에서도 사용되어 독일 내 최소 3만 대 기기를 차단한 바 있습니다. Keenadu는 Kaspersky가 2월에 공개했으며 Zygote 프로세스에 주입되어 기기 전체를 장악할 수 있고, 현재는 주로 광고 사기와 검색 리디렉션에 쓰입니다.",
+    "경고 자체는 기기 문제를 해결하지 않으므로 깨끗한 펌웨어 업데이트가 필요합니다. 업데이트 전까지 감염 기기는 비밀번호 입력이나 금융 거래 등 민감한 용도로 쓰지 않는 것이 권고됩니다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html": {
+   "id": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+   "title": "해커, Julia 프로그래밍 언어 CI 시스템 침투해 AWS 키와 PyPI 토큰 탈취",
+   "link": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+   "published": "2026-12-17T01:56:17+09:00",
+   "summary": [
+    "Julia 프로젝트의 지속적 통합(CI) 시스템에서 공격자가 AWS 액세스 키 4개, PyPI 게시 토큰 2개 등 실사용 중인 비밀정보를 탈취했다고 관리자들이 공개했습니다. 이는 올해 두 번째 CI 비밀정보 유출 사고입니다.",
+    "원인은 5월 사고 때 노출된 봉인 키(sealing key)가 생태계 전체 비밀정보에 재사용되었고, SciML 벤치마크 저장소 출력물을 통해 다시 유출된 것입니다. 프로젝트는 6월 11일 모든 CI 서비스를 중단했고 7월 3일까지 서명 비밀정보를 교체했습니다.",
+    "탈취 목록에는 SSH 배포 키, Cloudflare R2 액세스 키, 패키지 서버 로그용 HLL 키도 포함됩니다. AWS 키로는 154~205회 API 호출이 시도됐지만 대부분 실패했고, PyPI 토큰(enzyme-ad, enzyme-jax)은 사용 흔적이 없습니다.",
+    "프로젝트는 설치 아티팩트를 변조하거나 악성 패키지를 배포한 증거는 찾지 못했습니다. 다만 로그 공백 때문에 패키지 서버 접근 로그 탈취 가능성은 배제할 수 없어, Julia 사용자는 현재 별도 조치가 필요 없다고 보지만 의존성 점검은 권장됩니다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html": {
+   "id": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
+   "title": "공격자가 승인한 PC에서만 실행되는 새 Rust 백도어 Pendlock, 탐지 회피",
+   "link": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
+   "published": "2026-12-17T00:16:11+09:00",
+   "summary": [
+    "Bitdefender는 운영자가 승인한 기기에서만 실행되는 Rust 백도어 Pendlock을 공개했습니다. 영국과 이탈리아 조직의 침해 사례에서 확인됐으며, 2026년 10월에 처음 탐지됐습니다.",
+    "스테이저가 호스트를 지문으로 식별한 뒤 서버가 'pending' 상태로 대기시키고, 승인되어야만 본 임플란트를 받습니다. 임플란트는 스테이저가 보고한 컴퓨터 이름으로 잠겨 있어 다른 기기에 복사하면 즉시 종료됩니다. 이는 환경 키잉(environmental keying) 기법으로, 샌드박스 탐지와 해시 기반 탐지를 모두 어렵게 합니다.",
+    "Kaspersky는 Pendlock을 공갈 조직 AuditTeam과 연결된 C++ 원격접근 트로이목마 OpsAgent의 Rust 재작성 버전으로 분석했습니다. 캠페인은 2026년 1월 시작되어 러시아, 이탈리아, 필리핀, 홍콩, 세네갈, 핀란드, 중국 등 수십 개 기관을 노렸습니다.",
+    "OpsAgent-rs는 파일 관리, 프로세스 주입, 권한 상승, 키로깅, 화면 캡처, 네트워크 피벗 기능을 갖추고 있으며 C&C 도메인으로 Amazon CloudFront 서브도메인을 사용합니다. 보안팀은 엔드포인트 보호 설정과 승인되지 않은 Rust 바이너리 탐지 규칙을 점검할 필요가 있습니다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/": {
+   "id": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
+   "title": "RandReaper UEFI 와이퍼, Windows CHKDSK로 위장해 드라이브 삭제",
+   "link": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
+   "published": "2026-12-17T01:46:07+09:00",
+   "summary": [
+    "ESET은 2026년 3월 이스라엘 기업을 상대로 배포된 Rust 기반 UEFI 와이퍼 RandReaper를 상세 분석했습니다. 이 악성코드는 고정 및 이동식 드라이브를 지우도록 설계되었습니다.",
+    "UEFI 시스템에서는 정상 부트로더를 교체해 Windows 시작 전에 와이퍼가 실행되도록 하고, 구형 BIOS에서는 MBR을 파괴 메시지 코드로 바꿉니다. 실행 중에는 가짜 CHKDSK 화면을 띄워 정상적인 디스크 검사처럼 보이게 하며, 바탕화면은 히브리어 메시지로 바꿉니다.",
+    "데이터 삭제는 CPU의 RDRAND 명령으로 생성한 난수를 덮어쓰는 방식이며, RDRAND를 지원하지 않으면 삭제를 하지 않습니다. 설치 프로그램의 파일 핸들 처리 오류로 EFI 시스템 파티션 설치에 실패해 공격자가 와이퍼를 수동으로 배치한 것으로 보입니다.",
+    "서명되지 않은 와이퍼는 Secure Boot에 의해 차단되며, ESET은 Secure Boot 우회 취약점 악용 증거를 찾지 못했습니다. 권고 사항은 Secure Boot 활성화, 펌웨어 업데이트, 지원 종료 하드웨어 교체, 부트 체인과 EFI 파티션 변경 모니터링입니다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.allstate.com/serviceupdate": {
+   "id": "https://www.allstate.com/serviceupdate",
+   "title": "Allstate has been attacked almost continuously by AI tools",
+   "link": "https://www.allstate.com/serviceupdate",
+   "published": "2026-12-17T01:22:03+09:00",
+   "summary": [
+    "Allstate는 2026년 12월 15일 서비스 공지에서 수주 동안 AI 도구를 이용한 사이버 공격이 거의 지속적으로 발생했다고 밝혔습니다. 이에 대응하는 과정에서 운영체제를 순차적으로 차단하는 롤링 정전이 있었고 일부 고객 서비스에 영향을 줬습니다.",
+    "회사는 보험금 청구와 고객 서비스를 위해 운영 백업 계획을 가동했고, 연체 수수료를 환불하고 만료된 보험 계약을 복구했습니다. 공격으로 추가 피해를 입은 고객에게는 손실을 보상하겠다고 밝혔습니다.",
+    "개인정보 접근 여부에 대해서는 확인 중이며, 민감 정보가 접근된 것으로 판단되면 개별 지원을 제공하겠다고 했습니다. 회사는 향후에도 사이버 위협이 증가할 것으로 보고 시스템을 계속 보호하겠다고 밝혔습니다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/": {
+   "id": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "title": "Gemini Titanium 발표: 최상위 사이버 방어용 모델",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "published": "2026-12-17T01:03:28+09:00",
+   "summary": [
+    "Google 블로그는 최첨단 사이버 방어를 위한 Gemini Titanium을 소개하는 글을 게시했습니다. 본문 추출 결과에는 페이지 스타일 코드만 포함되어 있습니다.",
+    "성능 수치, 출시 일정, 접근 조건 등 구체적 내용은 확인되지 않습니다. 세부 내용은 원문 페이지에서 직접 확인하는 것이 정확합니다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/": {
+   "id": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+   "title": "Google, FTC 합의로 10억 달러 지급하고 학교의 AI 모드 거부 허용",
+   "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+   "published": "2026-12-17T00:54:59+09:00",
+   "summary": [
+    "Reuters 기사 제목에 따르면 Google이 FTC 합의의 일환으로 10억 달러를 지급하고, 학교가 AI 모드를 거부(opt out)할 수 있도록 하는 내용입니다.",
+    "본문은 메타데이터만 제공되어 합의 세부 조건이나 적용 범위는 확인되지 않습니다. 앞선 Google 합의 관련 기사의 내용과 함께 보면 아동 및 학생 대상 AI 기능 통제 강화가 핵심입니다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://github.com/saadkamal/opensky": {
+   "id": "https://github.com/saadkamal/opensky",
+   "title": "Opensky: OpenAI Skydive의 오픈소스 대안",
+   "link": "https://github.com/saadkamal/opensky",
+   "published": "2026-12-17T00:19:06+09:00",
+   "summary": [
+    "GitHub 저장소 opensky는 macOS, Windows, Linux에서 동작하는 OpenAI Skydive의 오픈소스 대안으로 소개되었습니다. 음성 또는 텍스트로 데스크톱을 제어하는 기능을 제공합니다.",
+    "ChatGPT 또는 Gemini Live와 연동해 사용할 수 있고, Ollama와 Whisper를 이용하면 오프라인으로도 실행할 수 있다고 설명합니다. 본문 추출이 불완전해 세부 아키텍처와 라이선스는 확인되지 않습니다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/": {
+   "id": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+   "title": "Micron and Apple expand partnership with American-made memory",
+   "link": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+   "published": "2026-12-16T23:29:14+09:00",
+   "summary": [
+    "Article URL: https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/ Comments URL: https://news.ycombinator.com/item?id=50920167 Points: 224 # Comments: 84"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://arxiv.org/abs/2612.23815": {
+   "id": "https://arxiv.org/abs/2612.23815",
+   "title": "Decoupling the Unix Dynamic Linker from the C Library",
+   "link": "https://arxiv.org/abs/2612.23815",
+   "published": "2026-12-16T23:01:47+09:00",
+   "summary": [
+    "Article URL: https://arxiv.org/abs/2612.23815 Comments URL: https://news.ycombinator.com/item?id=50919789 Points: 140 # Comments: 46"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
    "sent": false
   }
  },
