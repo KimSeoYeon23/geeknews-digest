@@ -1,32 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=38893": {
-   "id": "https://news.hada.io/topic?id=38893",
-   "title": "Show GN: a'log(에이로그) - 정리되지 않은 글을 AI가 다듬어주는 텍스트 기반 블로그 서비스",
-   "link": "https://news.hada.io/topic?id=38893",
-   "published": "2026-12-13T13:55:17+09:00",
-   "summary": [
-    "정리되지 않은 글을 AI가 다듬어주는 텍스트 기반 블로그를 만들었습니다. 평소 내 생각을 글로 남기고 싶은 욕구는 있지만, 정제된 글로 정리하는 것에 피로를 느껴 글 쓰기를 미루게 되는 점, 사람들의 이야기를 보고 싶지만 인스타나 유튜브 같은 플랫폼에 피로를 느꼈던 점에서 이 서비스를 만들게 되었습니다. 사람들이 생각을 공유할 때 부가적으로 생기는 비효율적인 요소가 최소화되기를 바라며 만들었습니다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38891": {
-   "id": "https://news.hada.io/topic?id=38891",
-   "title": "고양이 쓰다듬기 시뮬레이터",
-   "link": "https://news.hada.io/topic?id=38891",
-   "published": "2026-12-13T13:31:08+09:00",
-   "summary": [
-    "고양이의 머리나 등 을 따라 쓸면 해당 부위를 쓰다듬을 수 있음",
-    "꼬리에서 바깥쪽으로 쓸면 꼬리가 늘어남"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://news.hada.io/topic?id=38895": {
    "id": "https://news.hada.io/topic?id=38895",
    "title": "Show HN: No Slop UI - Claude Code와 Codex용 무료 UI 디자인 스킬",
@@ -130,51 +103,6 @@
    "score": 0,
    "sent": false
   },
-  "https://safe-c-project.github.io/": {
-   "id": "https://safe-c-project.github.io/",
-   "title": "컴파일 타임에 검증되는 메모리 안전 C 및 C++",
-   "link": "https://safe-c-project.github.io/",
-   "published": "2026-12-13T14:21:47+09:00",
-   "summary": [
-    "C와 C++은 메모리 버그가 끊이지 않는 언어로, 기존에는 코드 리뷰와 개발자의 주의에 의존해 왔다. Safe C++는 컴파일러가 증명할 수 있는 C++ 부분집합만 허용하는 접근법이다.",
-    "raw new와 delete, 포인터 연산, 검증되지 않은 캐스트, 수명이 끝난 참조 사용 등을 제거하고, RAII, std::span 사용, 이동 후 사용 금지 같은 규칙을 컴파일러가 강제한다. 증명할 수 없는 코드는 오류로 처리되며 각 오류마다 수정 제안이 함께 제공된다.",
-    "규칙은 Lean으로 증명했으며 46개 규칙 전부 증명되었다고 밝혔다. 퍼징, NIST Juliet 테스트 스위트(8,330개 케이스 누락 없음), 실제 CVE 21건 차단 결과와 23개 라이브러리 포팅 사례를 근거로 제시한다.",
-    "CI에서 정적 검사로 실행하면 빌드나 컴파일러를 바꾸지 않고 오류 목록만 점진적으로 처리할 수 있다. C용 safecc도 _Owned, __counted_by 같은 소유권 주석을 매크로로 제공해 어떤 C 컴파일러에서도 빌드된다."
-   ],
-   "source": "HN",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md": {
-   "id": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
-   "title": "전자기 결함 주입으로 스마트홈 기기 펌웨어 추출하기",
-   "link": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
-   "published": "2026-12-13T13:34:55+09:00",
-   "summary": [
-    "Bosch Smart Home 기기의 EFM32 마이크로컨트롤러는 플래시 잠금 비트로 디버그 인터페이스가 잠겨 있으며, 잠금 해제 시 플래시와 SRAM 내용이 지워져 펌웨어 추출이 어렵다.",
-    "글쓴이는 2021년 LimitedResults가 공개한 방식을 따라 전자기 결함 주입(EM-FI)으로 보안 상태를 벗어나게 해 디버그 인터페이스를 다시 여는 공격을 재현하려 했다. 대상은 EFM32G210F128이며 SWD로 연결했다.",
-    "EM-FI는 타이밍, 프로브 위치, 펄스 진폭과 극성 등 파라미터 공간이 넓어 적절한 조건을 찾기 어렵다. 글은 고전압 EFT 펄스 발생기와 Langer BS 06DB-s를 활용하고 외부 트리거를 붙이는 방법을 설명한다.",
-    "본문이 일부만 확인되어 최종 추출 결과는 명확하지 않다. 다만 기존 EMC 장비를 개조해도 물리적 결함 주입이 현실적 위협이 될 수 있음을 보여, 임베디드 기기의 디버그 보호 설계를 재검토할 필요가 있다."
-   ],
-   "source": "HN",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.ycombinator.com/item?id=50872798": {
-   "id": "https://news.ycombinator.com/item?id=50872798",
-   "title": "Ask HN: What are you optimistic about?",
-   "link": "https://news.ycombinator.com/item?id=50872798",
-   "published": "2026-12-13T13:16:47+09:00",
-   "summary": [
-    "I’m trying to do a Brockman/edge.org (https://www.edge.org/annual-questions) style annual question series on HN. Link to the question on edge.org (https://www.edge.org/annual-question/what-are-you-optimistic-about) Comments URL: https://news.ycombinator.com/item?id=50872798 Points: 186 # Comments: 355"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://news.hada.io/topic?id=38909": {
    "id": "https://news.hada.io/topic?id=38909",
    "title": "Ask HN: 여러분은 무엇에 대해 낙관하고 있나요?",
@@ -225,19 +153,6 @@
    "published": "2026-12-13T19:33:27+09:00",
    "summary": [
     "Article URL: https://www.adriankrebs.ch/blog/white-christmas/ Comments URL: https://news.ycombinator.com/item?id=50874752 Points: 101 # Comments: 60"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://github.com/rokartur/rscode": {
-   "id": "https://github.com/rokartur/rscode",
-   "title": "RScode: A VSCode Clone in Rust",
-   "link": "https://github.com/rokartur/rscode",
-   "published": "2026-12-13T13:45:00+09:00",
-   "summary": [
-    "Article URL: https://github.com/rokartur/rscode Comments URL: https://news.ycombinator.com/item?id=50872936 Points: 118 # Comments: 83"
    ],
    "source": "HN",
    "cat": null,
@@ -1346,19 +1261,6 @@
    "cat": "security",
    "score": 5,
    "sent": true
-  },
-  "https://free.law/justice-initiatives/litigant-portal/": {
-   "id": "https://free.law/justice-initiatives/litigant-portal/",
-   "title": "A guide through civil court for people who show up alone",
-   "link": "https://free.law/justice-initiatives/litigant-portal/",
-   "published": "2026-12-13T13:08:35+09:00",
-   "summary": [
-    "Article URL: https://free.law/justice-initiatives/litigant-portal/ Comments URL: https://news.ycombinator.com/item?id=50872748 Points: 120 # Comments: 29"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210232": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210232",
@@ -5244,6 +5146,182 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 5,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39100": {
+   "id": "https://news.hada.io/topic?id=39100",
+   "title": "Show HN: AMDA - ROCm 없이 AMD GPU에서 CUDA 바이너리를 실행하는 10MB 순수 Rust 런타임",
+   "link": "https://news.hada.io/topic?id=39100",
+   "published": "2026-12-16T14:32:41+09:00",
+   "summary": [
+    "AMDA는 Linux의 /dev/kfd 에 직접 접근 해 기존 10~25GB 규모의 ROCm 스택을 대체하며, Rust 표준 라이브러리만으로 구현한 코어 런타임의 크기는 10.04MiB 임",
+    "CUDA 12/13.5, cuBLAS, cuBLASLt, NCCL, NVML 호환 라이브러리를 통해 기존 CUDA 바이너리를 수정하지 않고 AMD의 CDNA 및 RDNA2~4 GPU에서 실행할 수 있음"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39096": {
+   "id": "https://news.hada.io/topic?id=39096",
+   "title": "AI 없이는 일할 수 없게 되기 전까지 AI는 저렴했다",
+   "link": "https://news.hada.io/topic?id=39096",
+   "published": "2026-12-16T13:36:16+09:00",
+   "summary": [
+    "AI 서비스가 여러 기능의 사용 한도를 통합하고 연산량에 따라 사용량을 차감 하면서, 월 구독료가 그대로여도 같은 업무를 처리하는 비용은 달라질 수 있음",
+    "OpenAI의 컴퓨터 조작 에이전트 Skydive 는 기본 제공량을 소진한 뒤 최고 속도로 사용하면 미국 App Store 크레딧 가격 기준 분당 18~20달러 가 들 수 있음"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39095": {
+   "id": "https://news.hada.io/topic?id=39095",
+   "title": "브라질 Nubank, AI 에이전트용 MCP 서버 제공 예정",
+   "link": "https://news.hada.io/topic?id=39095",
+   "published": "2026-12-16T12:32:52+09:00",
+   "summary": [
+    "브라질 핀테크 Nubank가 AI 에이전트가 자사 계좌에 접근할 수 있도록 MCP(Model Context Protocol) 서버를 제공할 예정이다. 사용자는 ChatGPT, Claude, Grok 등 MCP를 지원하는 AI 봇과 연결해 대화로 계좌 및 카드 정보를 조회할 수 있다.",
+    "AI는 온라인 쇼핑몰에서 Pix 결제를 요청만 준비하며, 설정한 건별·일일 한도 이내라도 모든 결제는 사용자가 Nubank 앱에서 직접 승인해야 한다. 초기에는 온라인 쇼핑몰의 Pix 결제만 지원하고 개인 간 송금, 카드 결제, 대출 신청은 제외된다.",
+    "이용 가능 여부는 요금제와 플랫폼에 따라 달라지며, 출시 대상은 브라질 내 Nubank 개인 고객이다. 금융 계정을 AI에 연결하는 구조이므로 결제 승인 단계를 사용자에게 남긴 설계가 핵심 보안 장치로 보인다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/": {
+   "id": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
+   "title": "피싱 키트 'Hostile Harbor', 자동화 공격으로 Microsoft 365 계정 2,800여 개 탈취",
+   "link": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
+   "published": "2026-12-16T01:18:25+09:00",
+   "summary": [
+    "Hostile Harbor는 공격자 중간자(AitM) 방식의 피싱 키트로, 265개 조직에서 Microsoft 365 계정 2,800개 이상을 자동으로 탈취하는 데 쓰였다. 공격 과정에서 지속적 접근 권한 확보까지 18초 만에 완료된 사례가 확인됐다.",
+    "공격은 이미 침해된 비즈니스 연락처에서 보낸 송장, 전자서명 요청, 문서 공유 알림 메일로 시작된다. 링크는 SendGrid, Google, Smartsheet, OneDrive, Microsoft 인증 플랫폼 등 정상 서비스를 경유해 보안 경고를 피한다.",
+    "공격자는 자신의 Microsoft 테넌트에 애플리케이션 11개를 등록해 정상 인증 URL을 만들었고, 피싱 페이지는 Cloudflare Turnstile과 IP 필터링으로 연구자와 스캐너를 걸러냈다. 자격 증명은 피해자 지역의 주거용 프록시로 중계되어 위치 기반 조건부 액세스를 우회했다.",
+    "MFA 승인 후 얻은 토큰으로 'NO_DEVICE'라는 공격자 TOTP 인증기를 등록해 비밀번호 재설정과 세션 취소 후에도 접근을 유지했다. Huntress는 FIDO2 보안 키와 패스키 같은 피싱 저항형 MFA, 조건부 액세스 정책, OAuth 앱 제한을 권고하며, 예상치 못한 인증기 등록과 동일 데이터센터 IP의 다중 로그인 등을 모니터링하라고 조언했다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210284": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210284",
+   "title": "효성에프엠에스 해킹 여파 확산…테이블오더 업체 메뉴잇 고객정보 유출",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210284",
+   "published": "2026-12-16T14:55:37+09:00",
+   "summary": [
+    "자동이체·전자결제 기업 효성에프엠에스(효성FMS)의 해킹 사고로 고객사인 테이블오더 업체 메뉴잇(MENUIT)의 고객 개인정보가 유출됐다. 사고는 11월 28일 효성FMS와 연동된 프로그램의 접근 정보가 외부에 노출되며 비정상 시스템 접근이 발생하면서 시작됐다.",
+    "유출 대상은 메뉴잇 서비스 이용료를 자동이체 또는 카드 정기결제로 내는 고객이며, 성명, 전화번호, 일부 이메일과 주소, 일부 마스킹된 은행 계좌번호와 신용카드 번호가 포함된다. 전체 피해 고객 수와 고객별 세부 항목은 아직 확인 중이다.",
+    "메뉴잇은 12월 4일 효성FMS로부터 통보를 받기 전에 관리 화면의 고객정보를 이미 삭제했다. 12월 7일 받은 회원 ID 목록은 자사 전산에 식별 정보가 없어 피해 고객을 특정하기 어려운 상황이다.",
+    "이번 사례는 개인정보 처리 위탁업체의 침해가 고객사로 번질 때 피해자 식별과 개별 통지가 지연될 수 있음을 보여준다. 위탁업체 보안 관리와 함께 침해 시 피해 고객을 신속히 식별하고 통지하는 대응 체계가 중요하다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210283": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210283",
+   "title": "스마일게이트 내부 시스템 해킹…이용자 이메일·회원번호 유출 확인",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210283",
+   "published": "2026-12-16T14:45:31+09:00",
+   "summary": [
+    "국내 게임사 스마일게이트는 외부 공격자가 내부 시스템에 비인가 접근해 일부 이용자의 개인정보를 조회한 사실을 확인했다. 확인 시점은 12월 13일이며, 16일 이를 공개했다.",
+    "현재까지 유출이 확인된 정보는 이용자 이메일 주소와 회원번호다. 회사는 인지 직후 공격에 사용된 IP를 차단하고 해당 시스템의 외부 접근을 막는 긴급 보안 조치를 실시했다.",
+    "전체 피해 이용자 수, 침투 경로, 피해 서비스 범위, 관계기관 신고 여부는 공개되지 않았다. 이메일과 회원번호만 유출됐더라도 계정을 노린 피싱이나 스미싱 위험이 있어 이용자의 주의가 필요하다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210282": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210282",
+   "title": "메가존클라우드, 美 싱귤래리티 퀀텀과 맞손…국내 양자컴퓨팅 실증 기반 구축",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210282",
+   "published": "2026-12-16T13:15:41+09:00",
+   "summary": [
+    "AI·클라우드·보안 전문기업 메가존클라우드(대표 염동훈)는 미국 양자기술 기업 싱귤래리티 퀀텀(Singularity Quantum)과 양자컴퓨팅 및 양자 AI 분야 상호협력을 위한 업무협약(MOU)을 체결했다고 16일 밝혔다.양사는 ▲양자컴퓨팅 하드웨어·알고리즘·소프트웨어 및 양자 AI 공동 연구개발 ▲양자처리장치(QPU)·양자 에뮬레이터 인프라 구축 및 운영 ▲국내외 정부 R&D 및 실증 사업 공동 참여 ▲전문인력 양성 및 기술 교류 등을 추진한다.특히 양자컴퓨팅 실증 인프라를 단계적으로 구축하고 제조·금융·제약 등 산업 분야를"
+   ],
+   "source": "데일리시큐",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210281": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210281",
+   "title": "KOSA, 민관합동 SW모니터링단 총회 개최…불공정 관행 개선 우수위원 6명 표창",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210281",
+   "published": "2026-12-16T13:13:53+09:00",
+   "summary": [
+    "한국인공지능·소프트웨어산업협회(회장 조준희, 이하 KOSA)는 과학기술정보통신부, 정보통신산업진흥원(NIPA)과 함께 지난 15일 서울 양재 엘타워에서 ‘민관합동 소프트웨어(SW)모니터링단 총회’를 개최하고 공정거래 정착과 산업 발전에 기여한 우수위원 6명에게 과기정통부 장관상을 수여했다.2014년 12월 출범한 민관합동 SW모니터링단은 소프트웨어 산업의 불공정 관행 개선과 기업 애로 해소를 위한 민간 주도의 신고 접수·처리 창구다. 산업계·학계·법조계 전문가 253명이 참여하고 있으며, 자문 변호사를 통한 법률 지원과 현장 중심의"
+   ],
+   "source": "데일리시큐",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210280": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210280",
+   "title": "국방혁신기술보안협회·세종대, 2027년 2월 ‘K-RMF 실무형 전문교육’ 개설",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210280",
+   "published": "2026-12-16T13:10:25+09:00",
+   "summary": [
+    "국방혁신기술보안협회가 세종대학교와 공동으로 2027년 2월부터 국방 분야 사이버 위험관리체계(K-RMF) 실무형 전문교육 과정을 개설하고 1기 교육생을 모집한다.이번 교육은 방산·IT 기업과 군의 K-RMF 업무 담당자들이 실제 사업 현장에서 필요한 보안계획서 작성과 보안통제항목 선정, 보안평가 및 시스템 인가 대응 역량을 확보할 수 있도록 마련됐다.대학교수와 방산 체계업체 K-RMF 실무자, 국군방첩사령부 평가 경험자 등 현장 전문가들이 강사진으로 참여하며, 실습도구(DIMP)를 활용해 단계별 산출물을 직접 작성하는 방식으로 진행"
+   ],
+   "source": "데일리시큐",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210279": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210279",
+   "title": "새 안드로이드 기기도 안심 못 한다…사전 설치 악성코드 감염 탐지 2배 이상 증가",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210279",
+   "published": "2026-12-16T13:04:16+09:00",
+   "summary": [
+    "제조와 유통 과정에서 악성코드가 미리 설치된 안드로이드 기기가 빠르게 늘고 있다. 사용자가 앱을 설치하지 않아도 구매 단계에서 개인정보 탈취와 원격 제어 위협에 노출될 수 있다.",
+    "카스퍼스키는 2025년 11월부터 2026년 10월까지 사전 설치 악성코드 감염 기기의 월간 탐지 수가 2배 이상 증가했으며, 2026년 8월에는 약 91만 8,000대로 최고치를 기록했다고 밝혔다. 주요 경로는 저가·위조 하드웨어 백도어, 침해된 펌웨어 공급, 감염된 오픈소스 구성요소 사용 세 가지다.",
+    "2026년 1~10월 탐지 사례의 88%는 트리아다(Triada)와 키나두(Keenadu)에 집중됐다. 트리아다는 문자와 통화를 가로채고 자격 증명을 빼내며, 키나두는 22만 대 이상에서 탐지됐고 C2 연결 약 2.5개월 뒤 활성화되는 지연 실행 기능을 갖췄다.",
+    "시스템 권한으로 동작해 공장 초기화로도 제거가 어려울 수 있어, 기업은 기기 도입 단계에서 펌웨어 무결성과 공급업체 신뢰성을 검증하고 MDM과 감염 기기 격리 체계를 갖춰야 한다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73328": {
+   "id": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73328",
+   "title": "IIS NET 취약점 보안점검 권고",
+   "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73328",
+   "published": "2026-12-16T00:00:00+09:00",
+   "summary": [
+    "KISA 보호나라와 KrCERT/CC가 IIS NET 관련 취약점에 대한 보안 점검을 권고하는 보안공지다.",
+    "본문 추출 결과에는 취약점의 구체적 내용, 영향받는 버전, 대응 방법이 포함되어 있지 않아 세부 사항을 확인할 수 없다.",
+    "해당 제품을 운영하는 기관은 KISA 보안공지 원문에서 영향 범위와 패치 정보를 직접 확인하는 것이 필요하다."
+   ],
+   "source": "KISA",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://toss.tech/article/securities-ml-platform": {
+   "id": "https://toss.tech/article/securities-ml-platform",
+   "title": "더 빠르고 안전하게: 토스증권 셀프서비스 ML 플랫폼 구축기",
+   "link": "https://toss.tech/article/securities-ml-platform",
+   "published": "2026-12-16T14:07:00+09:00",
+   "summary": [
+    "토스증권 ML 팀은 모델 실험 환경 생성과 서비스 배포가 소수 플랫폼 엔지니어에게 몰려 대기 시간이 길어지자, 사용자가 직접 실행하는 사내 ML 플랫폼 MLHub를 구축했다. LLM 확산으로 PoC와 서비스가 늘면서 기존 방식으로는 요청을 감당할 수 없었다.",
+    "초기에는 잘못된 Kubernetes 설정으로 서빙이 대기 상태에 머물렀고, 공용 네임스페이스의 서빙 소유자를 파악하기 어려웠으며, 서비스 출시 전 모델이 몇 주째 GPU를 점유하는 문제가 있었다. 가이드와 공지만으로는 해결이 어려웠다.",
+    "플랫폼은 Kubeflow를 온프레미스 운영 클러스터에 도입했다. 클라우드 ML 플랫폼은 망분리 환경의 개인정보 처리 조건에 맞지 않았고, 자체 개발은 인력상 어려웠다. Kubeflow 내장 Istio는 설치하지 않고 사내 SSO로 인증을 적용했다.",
+    "사용자마다 Profile로 전용 네임스페이스를 부여해 리소스 추적과 회수의 기본 단위를 만들었다. 사용자는 화면에서 이미지와 GPU를 골라 노트북을 생성하고, 그 결과 2026년 10월 사용자의 라이브 서빙 배포·수정·재시작은 94건으로 플랫폼팀 직접 처리 45건보다 많아졌다."
+   ],
+   "source": "토스",
+   "cat": "ai",
+   "score": 3,
    "sent": false
   }
  },
