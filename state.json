@@ -1,62 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=38922": {
-   "id": "https://news.hada.io/topic?id=38922",
-   "title": "A12Z SoC를 탑재한 2020년형 iPad Pro에서 Debian Linux 구동",
-   "link": "https://news.hada.io/topic?id=38922",
-   "published": "2026-12-14T03:52:09+09:00",
-   "summary": [
-    "11인치 iPad Pro 2세대에서 iPadOS를 그대로 유지하면서 내부 저장장치의 이미지 파일로 Debian 13과 GNOME 을 구동함",
-    "Linux로 부팅할 때마다 외부 RP2350 보드 와 부트 ROM 익스플로잇이 필요하며, 개발자 환경에서 시도당 성공률은 약 60%임"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38921": {
-   "id": "https://news.hada.io/topic?id=38921",
-   "title": "J. R. R. 톨킨의 작품이 세월이 흘러도 빛바래지 않는 이유",
-   "link": "https://news.hada.io/topic?id=38921",
-   "published": "2026-12-14T03:49:09+09:00",
-   "summary": [
-    "J. R. R. 톨킨의 작품이 세월이 흘러도 빛바래지 않는 이유"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38920": {
-   "id": "https://news.hada.io/topic?id=38920",
-   "title": "극심한 더위 속에서 모의 피부 온도를 면 원단보다 최대 12°C 낮춘 기능성 원단",
-   "link": "https://news.hada.io/topic?id=38920",
-   "published": "2026-12-14T03:46:08+09:00",
-   "summary": [
-    "킹압둘라과학기술대학교(KAUST) 연구진이 전기 없이 피부 온도를 낮추면서 땀에 젖은 옷에서 세균 증식을 억제하는 Anti-B 원단 을 개발함",
-    "천연 항균 소재인 키토산 과 발수성 플라스틱인 폴리옥시메틸렌 사이의 수소 결합을 이용해 고분자 광섬유 자체에 항균 기능을 구현함"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38919": {
-   "id": "https://news.hada.io/topic?id=38919",
-   "title": "오래된 Echo Dot에 말을 걸어 고향을 144km² 규모의 오픈 월드로 만들었다",
-   "link": "https://news.hada.io/topic?id=38919",
-   "published": "2026-12-14T03:43:08+09:00",
-   "summary": [
-    "폴란드 고향 마을을 3주 만에 144km² 규모의 3D 오픈 월드 게임으로 구현했으며, 게임이나 3D 모델 제작 경험이 없던 개발자가 만들었다. 결과물에서는 플레이어가 체코 국경 너머까지 탐험할 수 있다.",
-    "10년 된 Echo Dot과 Mac Studio를 연결한 음성 비서 Jarvis로 게임 대부분을 만들었고, OpenClaw가 대화를 관리하고 Codex가 구현을 맡았다. 음성 명령을 중심으로 개발 흐름을 이어간 점이 핵심이다.",
-    "OpenStreetMap과 라이다 데이터를 결합하고 Blender와 Three.js로 3D 세계를 구현했으며, 지도에 없는 시설은 공공 조달 포털에서 설계도를 찾아 반영했다.",
-    "GPT-6.2 Astra가 Chrome에서 수 시간씩 자율적으로 게임을 테스트하고 건물을 수정했다고 소개된다. 공개 지리 데이터와 AI 에이전트를 조합해 개인도 대규모 3D 월드를 만들 수 있음을 보여준다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=38929": {
    "id": "https://news.hada.io/topic?id=38929",
    "title": "Ptolemy - Apple Silicon용 3D 가속 Mac OS 9 및 Mac OS X 에뮬레이터",
@@ -109,92 +52,6 @@
     "해시 테이블은 확장할 때 항목을 다시 배치해야 하므로, 새 메모리에 직접 재해싱하면 realloc 의 불필요한 메모리 복사 를 피할 수 있음"
    ],
    "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38925": {
-   "id": "https://news.hada.io/topic?id=38925",
-   "title": "옛 인터넷은 어떤 모습이었고 왜 더 나았을까?",
-   "link": "https://news.hada.io/topic?id=38925",
-   "published": "2026-12-14T04:43:21+09:00",
-   "summary": [
-    "1990년대 후반부터 2000년대까지의 웹에는 독립 게시판과 개인 홈페이지가 넘쳐났고, 다른 블로그를 통해 새로운 블로그를 발견했으며, 검색 엔진의 목적은 사용자를 다른 사이트로 보내는 것 이었음",
-    "자신의 도메인으로 온라인 정체성을 소유하고 데이터를 경쟁 서비스로 자유롭게 옮길 수 있어 특정 서비스를 떠나는 비용이 낮았음"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38924": {
-   "id": "https://news.hada.io/topic?id=38924",
-   "title": "S-Transistors, 그래핀 트랜지스터 파일럿 라인 웨이퍼 수율 99.86% 발표",
-   "link": "https://news.hada.io/topic?id=38924",
-   "published": "2026-12-14T04:40:21+09:00",
-   "summary": [
-    "S-Transistors가 150mm 웨이퍼에 제조한 그래핀 기반 조셉슨 전계효과 트랜지스터(JoFET) 2,178개 중 2,175개가 상온 전기 검사를 통과함",
-    "99.86% 수율 은 상온 웨이퍼 프로빙 결과로, 밀리켈빈 온도에서 초전도 특성을 검증한 결과는 아님"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38923": {
-   "id": "https://news.hada.io/topic?id=38923",
-   "title": "오픈 웨이트 모델을 위한 결정론적 BitTorrent 인포해시",
-   "link": "https://news.hada.io/topic?id=38923",
-   "published": "2026-12-14T04:37:20+09:00",
-   "summary": [
-    "기존 BitTorrent 명세는 조각 크기, 파일 순서, 패딩 방식에 선택의 여지가 있어 같은 모델 파일이라도 도구에 따라 인포해시가 달라지고 스웜이 분리되는 문제가 있다.",
-    "Canonical Packing Standard v1은 서로 다른 도구가 같은 모델 폴더에서 동일한 토렌트를 만들도록 패키징 규칙을 표준화하며, 항상 v1과 v2를 결합한 하이브리드 토렌트를 사용한다.",
-    "경로 구성요소별 UTF-8 바이트 정렬 순서와 전체 파일 크기에 따른 조각 크기 계산법을 고정하고, v1은 패딩 포함 파일 스트림을 조각별 SHA-1로, v2는 파일별 16 KiB 블록 기반 SHA-256 해싱을 사용한다.",
-    "이를 통해 오픈 웨이트 모델 배포에서 피어 간 스웜을 하나로 유지하고 무결성 검증 결과를 도구 간에 일치시킬 수 있다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://gravitylinux.org/blog/m4-release/": {
-   "id": "https://gravitylinux.org/blog/m4-release/",
-   "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
-   "link": "https://gravitylinux.org/blog/m4-release/",
-   "published": "2026-12-14T04:39:58+09:00",
-   "summary": [
-    "Article URL: https://gravitylinux.org/blog/m4-release/ Comments URL: https://news.ycombinator.com/item?id=50880229 Points: 166 # Comments: 54"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.sid.ai/research/llm-output-vs-human-text": {
-   "id": "https://www.sid.ai/research/llm-output-vs-human-text",
-   "title": "AI가 2주마다 공개 인터넷 분량의 텍스트를 생성하고 있다",
-   "link": "https://www.sid.ai/research/llm-output-vs-human-text",
-   "published": "2026-12-14T04:06:06+09:00",
-   "summary": [
-    "SID Research는 2026년 12월 기준 LLM이 생성한 출력 토큰이 웹 공개 텍스트, 개인 메시지와 이메일, 로컬 문서, 클라우드 파일을 포함한 인간의 디지털 텍스트 총량의 약 1.7배에 이른다고 추정했다.",
-    "2026년 한 해 LLM이 생성한 출력 토큰은 2026년 2월 초에 이미 색인된 공개 웹의 텍스트 토큰 총량을 넘어섰으며, 이후 약 15일마다 공개 웹 분량에 해당하는 텍스트를 생성한 셈이라고 분석했다.",
-    "이 추정은 2024년 인구 증가와 인터넷 연결성 기반 추정치를 외삽한 것이며, AI 생성 텍스트가 인간 측 데이터에 섞여 있을 가능성이 있어도 교차 시점은 보수적이라고 밝혔다.",
-    "같은 속도가 이어지면 2028년에는 간격이 1~2일로 줄어들 것으로 전망되며, 이는 웹 데이터 품질과 AI 학습 데이터 오염 문제에 직접적인 시사점을 준다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/": {
-   "id": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
-   "title": "Google Fi adds Verizon as a second 5G network",
-   "link": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
-   "published": "2026-12-14T03:56:23+09:00",
-   "summary": [
-    "https://www.reddit.com/r/GoogleFi/comments/1xt0uqi/fis_new_n... https://arstechnica.com/google/2026/11/google-fi-adds-suppor... Comments URL: https://news.ycombinator.com/item?id=50879762 Points: 100 # Comments: 66"
-   ],
-   "source": "HN",
    "cat": null,
    "score": 0,
    "sent": false
@@ -300,45 +157,6 @@
    "cat": "ai",
    "score": 3,
    "sent": true
-  },
-  "https://news.ycombinator.com/item?id=50880426": {
-   "id": "https://news.ycombinator.com/item?id=50880426",
-   "title": "Ask HN: What are you working on? (December 2026)",
-   "link": "https://news.ycombinator.com/item?id=50880426",
-   "published": "2026-12-14T04:58:37+09:00",
-   "summary": [
-    "What are you working on? What have you been curious about lately? Comments URL: https://news.ycombinator.com/item?id=50880426 Points: 113 # Comments: 413"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://azure.status.microsoft/en-us/status": {
-   "id": "https://azure.status.microsoft/en-us/status",
-   "title": "Global Azure Outage",
-   "link": "https://azure.status.microsoft/en-us/status",
-   "published": "2026-12-14T04:57:19+09:00",
-   "summary": [
-    "Article URL: https://azure.status.microsoft/en-us/status Comments URL: https://news.ycombinator.com/item?id=50880412 Points: 138 # Comments: 26"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.columbia.edu/~col8/lobsterarticle.pdf": {
-   "id": "https://www.columbia.edu/~col8/lobsterarticle.pdf",
-   "title": "Consider the Lobster (2004) [pdf]",
-   "link": "https://www.columbia.edu/~col8/lobsterarticle.pdf",
-   "published": "2026-12-14T03:50:14+09:00",
-   "summary": [
-    "Article URL: https://www.columbia.edu/~col8/lobsterarticle.pdf Comments URL: https://news.ycombinator.com/item?id=50879699 Points: 102 # Comments: 28"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://news.hada.io/topic?id=38960": {
    "id": "https://news.hada.io/topic?id=38960",
@@ -5433,19 +5251,6 @@
    "score": 0,
    "sent": false
   },
-  "https://johncarlosbaez.wordpress.com/2026/12/13/new-number-theory-results/": {
-   "id": "https://johncarlosbaez.wordpress.com/2026/12/13/new-number-theory-results/",
-   "title": "New Number Theory Results",
-   "link": "https://johncarlosbaez.wordpress.com/2026/12/13/new-number-theory-results/",
-   "published": "2026-12-14T04:37:06+09:00",
-   "summary": [
-    "Article URL: https://johncarlosbaez.wordpress.com/2026/12/13/new-number-theory-results/ Comments URL: https://news.ycombinator.com/item?id=50880194 Points: 103 # Comments: 34"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security": {
    "id": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
    "title": "Hugging Face Memo Series",
@@ -5689,6 +5494,170 @@
    "source": "HN",
    "cat": null,
    "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39129": {
+   "id": "https://news.hada.io/topic?id=39129",
+   "title": "Allstate, AI 도구를 이용한 공격을 거의 끊임없이 받아",
+   "link": "https://news.hada.io/topic?id=39129",
+   "published": "2026-12-17T03:38:23+09:00",
+   "summary": [
+    "Allstate는 지난 수 주간 시스템 침입이나 마비를 노리도록 설계된 AI 도구에 의한 공격을 거의 끊임없이 받아 왔다.",
+    "사이버 방어를 강화하는 과정에서 고객 서비스 지원 시스템을 포함한 업무 시스템을 순차적으로 중단해야 했고, 보험금 청구와 고객 서비스 업무에는 비상 운영 계획을 가동했다.",
+    "서비스 중단과 무관하게 연체료를 취소하고 만료된 보험 계약을 복원했으며, 공격으로 인한 추가 손실도 보상할 예정이다. 다만 공격자가 고객의 민감 정보에 접근했는지는 밝히지 않았다.",
+    "보험사 같은 금융 기업도 AI 기반 공격의 직접 표적이 되고 있어, 고객 데이터 노출 여부를 점검하고 사고 대응 계획을 재검토할 필요가 있다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39128": {
+   "id": "https://news.hada.io/topic?id=39128",
+   "title": "Opensky - OpenAI Skydive의 오픈소스 대안",
+   "link": "https://news.hada.io/topic?id=39128",
+   "published": "2026-12-17T03:35:23+09:00",
+   "summary": [
+    "Opensky는 OpenAI Skydive에 대응하는 오픈소스 대안으로, macOS, Windows, Linux에서 음성이나 텍스트 명령으로 데스크톱을 제어하는 무료 AI 에이전트다.",
+    "여러 창을 오가며 앱을 실행하고, 버튼을 찾아 클릭하거나 스크롤하고, 텍스트를 입력할 수 있다.",
+    "ChatGPT, Gemini Live 같은 클라우드 모델을 연결할 수 있고, Ollama와 Whisper를 조합하면 화면 분석과 음성 제어를 완전히 오프라인으로 실행할 수 있다.",
+    "기본 명령은 계정이나 API 키 없이 로컬에서 처리되며, 활성 창의 버튼 위치를 표시할 때 새 스크린샷을 모델에 보내지 않아도 된다. 화면 데이터의 외부 전송을 줄이려는 조직에 유용한 선택지가 된다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html": {
+   "id": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+   "title": "Linux 커널 'Dirty Wrap' 취약점, 비특권 사용자가 root 권한 획득 가능",
+   "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+   "published": "2026-12-17T04:26:51+09:00",
+   "summary": [
+    "Linux 커널의 kTLS 영역에서 발견된 'Dirty Wrap' 취약점(CVE-2026-145930)은 로컬에서 코드를 실행할 수 있는 비특권 사용자가 root 권한을 얻게 한다. 해당 코드는 2018년 12월부터 존재했다.",
+    "공개된 익스플로잇은 Ubuntu, Debian, Red Hat Enterprise Linux, Fedora 등 6개 배포판 계열의 기본 설정에서 root 획득을 확인했다. Docker 컨테이너에서도 kTLS 모듈이 적재된 호스트라면 호스트 root로 탈출할 수 있다고 보고되었다.",
+    "공격자는 파일을 읽기만 해도 커널이 메모리 내 페이지 캐시를 덮어쓰게 만들 수 있다. /bin/su 캐시를 조작하면 다음 su 실행이 root 셸이 되며, 디스크상 파일은 변하지 않아 재부팅 전까지 디스크 무결성 점검으로 탐지되기 어렵다.",
+    "2024년 CVE-2024-0646 수정이 불완전했던 탓에 이 결함이 남아 있었다. Copy Fail, Dirty Frag 계열의 완화책은 이 취약점을 막지 못하므로 커널 패치를 우선 적용해야 하며, 공격 사례는 아직 보고되지 않았다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html": {
+   "id": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+   "title": "Cisco ASA·FTD 방화벽, 실제 악용되는 CVSS 10.0 VPN 원격 코드 실행 취약점 공개",
+   "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+   "published": "2026-12-17T03:49:03+09:00",
+   "summary": [
+    "Cisco Secure Firewall ASA와 FTD 소프트웨어의 VPN 웹 서버에서 내부 버퍼 처리 결함(CVE-2026-131524, CVSS 10.0)이 발견되었고, 실제 공격에 악용되고 있다고 Cisco가 밝혔다.",
+    "인증 없이 원격에서 공격할 수 있으며 장비를 중단시키거나 root 권한으로 코드를 실행할 수 있다. Cisco는 11월에 악용을 처음 인지했지만, 수정 사항은 9월 16일 보안 강화 릴리스에 이미 포함되어 있었다.",
+    "ASA 9.16.1 이상 133개 릴리스, FTD 7.0.0 이상 60개 릴리스가 영향을 받으며 Secure FMC는 영향이 없다. CISA는 이 취약점을 KEV 목록에 추가하고 연방 기관에 토요일까지 패치를 요구했다.",
+    "같은 날 공개된 SSL VPN 취약점 4건(최고 CVE-2026-131525, 7.4)은 9월 릴리스에 포함되지 않아 별도 업데이트가 필요하다. 패치 후에도 이미 악용된 흔적이 있는지 점검해야 한다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/": {
+   "id": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+   "title": "Cisco, ASA·FTD 방화벽의 최고 심각도 취약점이 실제 공격에 악용되고 있다고 경고",
+   "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+   "published": "2026-12-17T04:04:36+09:00",
+   "summary": [
+    "Cisco는 Secure Firewall ASA와 FTD 소프트웨어의 최고 심각도 원격 코드 실행 취약점 CVE-2026-131524(CVSS 10.0)가 실제 공격에 악용되고 있다고 경고했다. 장비 장악까지 가능하다고 설명했다.",
+    "공격자는 조작된 HTTP 요청을 보내 VPN 웹 서버에서 장비를 중단시키거나 root 권한으로 임의 코드를 실행할 수 있다. IKEv2 원격 접속 VPN의 client-services나 SSL VPN이 켜져 있으면 영향을 받는다.",
+    "관리자는 show running-config 명령으로 crypto ikev2 enable 또는 webvpn enable 설정을 확인할 수 있다. Cisco는 11월에 악용을 인지했으나 공격 주체, 규모, 시작 시점, 침해 여부는 공개하지 않았다.",
+    "우회 방법은 없으며 최신 고정 릴리스로 업그레이드해야 한다. 9월 보안 강화 릴리스에 수정 사항이 포함되어 있지만, SSL VPN 별도 권고에 있는 다른 취약점까지 막으려면 해당 권고의 릴리스로 올리는 것이 권장된다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/": {
+   "id": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
+   "title": "24년 묵은 Oracle 데이터베이스 'Oracle24Shell' 취약점, 원격에서 명령 실행 가능",
+   "link": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
+   "published": "2026-12-17T03:15:05+09:00",
+   "summary": [
+    "Oracle Database 기본 설정에 24년간 숨어 있던 인증 전 원격 코드 실행 취약점 Oracle24Shell(CVE-2026-127507, CVSS 9.8)이 확인되었다. 공격에 성공하면 oracle 계정 권한으로 운영체제 명령을 실행할 수 있다.",
+    "취약점은 Oracle XML DB(XDB)의 HTTP 처리 과정에서 조작된 Authorization 헤더로 정수 언더플로가 발생해 범위를 벗어난 메모리 쓰기가 일어나는 문제다. Oracle Database 9.2.0.1(2002년)부터 존재했고, 최신 Oracle Database Free 23.26.3.0 Linux에서도 시연되었다.",
+    "TCP 8080 또는 1521 포트가 기본 설정에서 열려 있고 XDB 서비스명이 예측 가능한 기본값이라 공격 난도가 낮다고 평가된다. 현재 동작하는 공개 PoC는 확인되지 않았다.",
+    "Oracle은 19.33, 23.26.4 이상 또는 21.x 지점의 2026년 12월 보안 업데이트 적용을 권고한다. 즉시 패치할 수 없다면 1521 포트 접근을 신뢰된 클라이언트로 제한하고 사용하지 않는 XDB HTTP 접근을 차단해야 한다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://annas-archive.gl/": {
+   "id": "https://annas-archive.gl/",
+   "title": "The End of Anna's Archive",
+   "link": "https://annas-archive.gl/",
+   "published": "2026-12-17T03:58:40+09:00",
+   "summary": [
+    "Article URL: https://annas-archive.gl/ Comments URL: https://news.ycombinator.com/item?id=50924202 Points: 414 # Comments: 76"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark": {
+   "id": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+   "title": "DeepSeek V4.1 Flash 1214, 자체 코딩 벤치마크에서 상위권 진입",
+   "link": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+   "published": "2026-12-17T01:53:55+09:00",
+   "summary": [
+    "Requesty가 자체 구축한 코딩 벤치마크(Go 백엔드 실제 변경 기반 129개 과제)에서 DeepSeek V4.1 Flash 1214는 113개를 해결해 87.6%를 기록했고, 36개 모델 중 공동 4위에 올랐다.",
+    "전체 실행 비용은 14.86달러로 과제당 0.13달러였다. 상위 3개 모델은 해결 과제당 비용이 7.7배에서 30배 높았으며, 이전 버전 1017보다 15%포인트 높아졌다.",
+    "차이는 어려운 과제에서 크게 나타났다. xhard 과제 해결률은 46.7%에서 83.3%로 올랐고, xtreme 과제는 28%에서 56%로 올랐다. 쉬운 과제는 두 버전 모두 93%로 같았다.",
+    "다만 이는 한 기업이 자체 하네스와 과제로 측정한 결과이며 공식 독립 벤치마크가 아니다. 실제 도입 시에는 자사 코드베이스로 재검증할 필요가 있다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html": {
+   "id": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
+   "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
+   "link": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
+   "published": "2026-12-17T01:24:50+09:00",
+   "summary": [
+    "Article URL: https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html Comments URL: https://news.ycombinator.com/item?id=50921838 Points: 132 # Comments: 138"
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://www.fast.ai/posts/2026-12-09-problem-finding/": {
+   "id": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+   "title": "AI undermines decades of research on effective problem solving",
+   "link": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+   "published": "2026-12-17T01:23:17+09:00",
+   "summary": [
+    "Article URL: https://www.fast.ai/posts/2026-12-09-problem-finding/ Comments URL: https://news.ycombinator.com/item?id=50921804 Points: 169 # Comments: 75"
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://yozm.wishket.com/magazine/detail/4086": {
+   "id": "https://yozm.wishket.com/magazine/detail/4086",
+   "title": "코딩은 AI가, 그럼 개발자의 일은? 올리브영 CTO의 답",
+   "link": "https://yozm.wishket.com/magazine/detail/4086",
+   "published": "2026-12-17T05:01:11.176293+09:00",
+   "summary": [
+    "*이 글은 CJ올리브영과 함께 요즘IT 브랜디드 콘텐츠로 제작했습니다. 올리브영 CTO 김환이 말하는 문제 정의, FDE, 그리고 주니어를 계속 뽑는 이유 큰 조직에서 여러 팀의 코드에 같은 패치를 넣으려면, 팀마다 미팅을 잡아 설명하고 질문에 답하는 데만 최소 일주일이 걸립니다. CJ올리브영에서는 최근 팀마다 우선순위에 밀려 6개월 넘게 미뤄지던 SDK 패치를 그날 안에 내보내야 하는 일이 생겼습니다. 이 일을 미팅 없이 6시간 만에 끝냈습니다. 한 개발자가 각 팀에 고칠 곳을 찾는 프롬프트와 검증 프롬프트를 나눠 준 덕분입니다. 김환 CJ올리브영 테크플랫폼센터장 (CTO) 은 개발자가 하던 일이 이렇게 빨라진 만큼, 지금은 “풀어야 할 문제를 무엇으로 정의하고 어떻게 접근하는지가 훨씬 더 중요해졌다”고…"
+   ],
+   "source": "요즘IT",
+   "cat": "ai",
+   "score": 2,
    "sent": false
   }
  },
