@@ -1,21 +1,5 @@
 {
  "items": {
-  "https://www.dailysecu.com/news/articleView.html?idxno=210212": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210212",
-   "title": "[이슈 체크] 한ㆍ미 사이버안보 전략의 차이…美 이행 기한·제재 감면 명문화, 韓 세부 실행계획 과제",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210212",
-   "published": "2026-12-13T18:00:49+09:00",
-   "summary": [
-    "한국과 미국은 하루 간격으로 AI 시대 사이버 위협 대응을 위한 국가 사이버안보 정책을 발표했다. 한국 국가안보실은 12월 10일 '2026 국가 사이버안보 전략'을 공개했고, 미국 백악관은 12월 11일 국가안보 대통령 각서(NSPM-19) '초지능 시대의 미국 사이버보안 강화'를 발표했다. 양국 모두 AI 기반 사이버 방어 역량 강화와 국가주요기반시설 보호를 강조했지만, 구체적 이행 방식에서 차이를 보였다.",
-    "미국 NSPM-19는 연방 민간 행정기관에 각서 발표 후 30일 이내 인터넷에 노출된 IT·OT 자산을 식별해 지속 갱신되는 목록을 만들고, 가능하면 자동화 탐지 도구를 쓰도록 했다. 90일 이내 종합 위험평가와 인터넷 연결 불필요 항목 제거를 요구했고, 노후 시스템은 예산을 전제로 12개월 이내 제거 또는 교체하도록 했다. 국가주요기반시설 IT·OT 시스템은 90일 이내에 교체 또는 제로트러스트 적용 우선순위 계획을 마련해야 한다.",
-    "미국은 60일 이내 자발적 취약점·침해사고 신고 기업에 대해 선의의 신고에 따른 규제 불이익을 줄이고, 조건부 민사 제재 감면 정책을 마련하도록 했다. 다만 사기, 고의적 위법, 국가안보와 필수 서비스에 위협을 준 위반은 제외되며 법정 의무 신고 책임은 유지된다. 또한 연방 지원금을 최소 위험도 기반 보안 수칙 준수와 연계하도록 했다.",
-    "한국 전략은 전수조사, 공급망 보안 강화, AI 기반 위협 탐지 자동화, 국가 사이버보안 AI 모델 개발, 제로트러스트 확산을 담았지만 자산 식별 도구, 갱신 주기, 노후 교체 기한은 명시하지 않았다. 제재 감면이나 보안수준과 지원금의 직접 연계도 빠져 있어, 실무적으로는 후속 기본계획과 시행계획에서 이행 기한과 책임 체계가 구체화되는지가 관건이다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=38903": {
    "id": "https://news.hada.io/topic?id=38903",
    "title": "네이버의 물류 투자는 주주 입장에서도 일자리 측면에서도 좋지 않습니다",
@@ -23,36 +7,6 @@
    "published": "2026-12-13T19:17:42+09:00",
    "summary": [
     "네이버가 물류에 결국 손을 대는 듯 하더니 결국은 물류 자회사를 세웠음. 문제는 이게 주주 입장에서도 일자리 측면에서도 좋지 않다는 것입니다. 일단 주주 입장에서 보자면, 기업의 주가가 오르려면 아래의 조건 중 하나를 만족한다는 것을 시장에 보여야 합니다. 1 .사업해서 최대한 돈을 남기고, 남긴 돈으로 배당하거나, 혹은 자사주 매입 후 자사주 소각해서 주주 환원이 되고 그 액수도 꾸준히 늘 것이다. 2. 당장 1은 안되지만 회사의 성장성이 커서 언젠가는 1이 될 것이다. 쿠팡과 달리 내제화 수준이 느슨하지만, 어찌됬건 …"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38902": {
-   "id": "https://news.hada.io/topic?id=38902",
-   "title": "OpenAI, 매출 성장세가 크게 둔화한 것으로 알려져",
-   "link": "https://news.hada.io/topic?id=38902",
-   "published": "2026-12-13T18:32:53+09:00",
-   "summary": [
-    "OpenAI는 11월 기준 소비자 구독부터 기업 대상 판매까지 거의 모든 사업 부문에서 4분기 매출 목표를 밑돌았다. 공격적인 성장 계획을 세운 회사에게 매출 둔화는 중요한 신호다.",
-    "최근 출시한 GPT-6.2 Astra에 대한 반응이 저조했고, 비즈니스용 제품 매출은 내부 4분기 목표보다 42% 낮았다. 신규 모델이 기대만큼 수요를 끌어내지 못한 것으로 보인다.",
-    "GitHub, Jane Street, OpenRouter 등 주요 고객사가 OpenAI 기술에 대한 지출을 대폭 줄인 것으로 확인됐다. 기업 고객 이탈은 매출 기반 자체를 흔드는 요인이다.",
-    "연초 단행한 가격 인하도 매출 성장세를 둔화시킨 원인으로 지목됐다. 기업 도입 확대를 노리는 AI 업체라면 가격 정책과 모델 경쟁력을 함께 점검할 필요가 있음을 보여준다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38900": {
-   "id": "https://news.hada.io/topic?id=38900",
-   "title": "Chrome과 Edge, HTML `<install>` 태그로 PWA 설치 지원",
-   "link": "https://news.hada.io/topic?id=38900",
-   "published": "2026-12-13T17:33:38+09:00",
-   "summary": [
-    "Chrome과 Edge 158부터 Web Install API 를 기본 지원해 웹사이트에 PWA 설치 버튼을 손쉽게 추가할 수 있음",
-    "HTML에 <install></install> 한 줄 만 추가하면 브라우저가 제공하는 설치 버튼이 표시되며, navigator.install() 으로 직접 UI를 구현하는 것도 가능"
    ],
    "source": "GeekNews",
    "cat": null,
@@ -5366,6 +5320,128 @@
    "source": "KISA",
    "cat": "security",
    "score": 5,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39107": {
+   "id": "https://news.hada.io/topic?id=39107",
+   "title": "Show GN: BtoB-GoGo - 글로벌 100개 항로 표준 운임·오차 범위 비교 및 체화료·디텐션 계산기",
+   "link": "https://news.hada.io/topic?id=39107",
+   "published": "2026-12-16T18:27:57+09:00",
+   "summary": [
+    "100개 글로벌 항로(해상 86·항공 7·철도 7) 기준 운임 계산기 및 대체 출발항·도착항, 해상↔항공·철도 전환 비교",
+    "150개 글로벌 선사·항공사·포워더·철도 운영사 디렉터리 및 얼라이언스·정시율 정보"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39106": {
+   "id": "https://news.hada.io/topic?id=39106",
+   "title": "apfmt: 표현력이 풍부한 Rust 포매터",
+   "link": "https://news.hada.io/topic?id=39106",
+   "published": "2026-12-16T18:06:50+09:00",
+   "summary": [
+    "apfmt 는 코드의 각 부분을 순서대로 포매팅하는 대신, 여러 레이아웃의 전체 비용을 비교 해 더 나은 배치를 선택하는 실험적 Rust 포매터임",
+    "Rust 포매팅 규칙과 레이아웃 선택을 분리하고, 중간 언어 Doc 과 파레토 프런티어 를 활용해 기하급수적으로 늘어나는 후보를 효율적으로 처리함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39105": {
+   "id": "https://news.hada.io/topic?id=39105",
+   "title": "AI 공격 도구, 기술 부채에 마진콜을 걸다",
+   "link": "https://news.hada.io/topic?id=39105",
+   "published": "2026-12-16T17:39:31+09:00",
+   "summary": [
+    "AI 기반 자율 공격 도구가 제로데이 취약점보다 조직이 오랫동안 방치한 보안 허점을 빠르게 찾아내면서 미국 기업과 정부 기관에서 데이터 유출과 서비스 장애가 잇따르고 있다.",
+    "ARTEX 같은 도구는 여러 AI 에이전트가 사소한 설정 오류, 알려진 취약점, 노출된 인증 정보를 찾아 서로 연결하는 방식으로 관리자 권한까지 확보한다. Hunt Intelligence는 이런 방식의 공격 대상 현황을 분석했다.",
+    "취약점 탐색과 악용이 자동화되면서 자금과 인력이 부족한 공격 조직도 과거에는 어려웠던 규모로 여러 침투 작전을 동시에 수행할 수 있게 되었다.",
+    "실무적으로는 설정 점검, 패치 관리, 인증 정보 노출 여부 확인처럼 기본적인 위생 관리가 방어의 핵심이 되었다는 점이 시사된다. 본문이 짧아 세부 수치는 확인되지 않았다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39104": {
+   "id": "https://news.hada.io/topic?id=39104",
+   "title": "자랑하려는 건 아니지만, 교실에서 휴대폰 문제를 해결했습니다",
+   "link": "https://news.hada.io/topic?id=39104",
+   "published": "2026-12-16T17:36:31+09:00",
+   "summary": [
+    "한 중학교 교사가 자기 휴대폰부터 교실 앞 보관함에 넣고 학생들에게도 함께 해보자고 권하자 자발적으로 휴대폰을 맡기는 학생이 크게 늘어남",
+    "휴대폰 사용을 학생 자율에 맡기거나 보관함 이용을 강제하려는 시도 는 효과가 없었고, 뇌와 중독에 관한 설명을 몇 년간 반복해도 마찬가지였음"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html": {
+   "id": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
+   "title": "신규 RandReaper UEFI 와이퍼, 이스라엘 방산 연계 기업 대상 디스크 데이터 파괴",
+   "link": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
+   "published": "2026-12-16T16:14:09+09:00",
+   "summary": [
+    "ESET에 따르면 이란 연계로 추정되는 신규 위협 그룹이 2026년 3월 말 군사 관련 이력이 있는 이스라엘 건설·기기 제조 기업을 공격했으며, 이 그룹은 Rusty Boots로 추적된다.",
+    "공격에는 Rust로 작성된 UEFI 와이퍼 RandReaper가 사용되었다. 이 악성코드는 RDRAND 명령으로 생성한 난수로 모든 블록 장치를 덮어써 시스템을 복구 불가능하게 만들며, RDRAND를 지원하지 않는 CPU에서는 데이터를 지우지 않는다.",
+    "레거시 BIOS 환경에서는 PhysicalDrive0을 0으로 덮어쓰고 MBR을 변조해 재부팅 시 파괴 메시지를 띄운다. 서명되지 않은 바이너리이므로 UEFI 보안 부팅이 정상 작동하면 차단되지만, 공격자가 이를 우회한 정황은 확인되지 않았다.",
+    "초기 침투 경로와 실행 방식은 밝혀지지 않았다. ESET은 구현상의 결함과 설치 프로그램의 미검증 흔적을 근거로 비교적 정교하지 않은 작전으로 평가하면서도, 부트 단계 공격의 파괴력은 여전히 위험하다고 경고했다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/": {
+   "id": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
+   "title": "올스테이트, 서비스 장애의 원인으로 AI 기반 사이버 공격 지목",
+   "link": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
+   "published": "2026-12-16T18:34:00+09:00",
+   "summary": [
+    "미국의 대형 손해보험사 올스테이트는 11월 중순부터 발생한 서비스 장애가 인공지능 기반 사이버 공격 때문이라고 SEC 제출 문서에서 밝혔다.",
+    "회사는 11월 18일 기술 환경에서 의심스러운 활동을 탐지한 뒤 일부 애플리케이션과 시스템을 오프라인으로 전환하고 특정 시스템 접근을 중단했다. 이로 인해 고객 서비스, 대리점 지원, 신규 영업이 일시적으로 차질을 빚었다.",
+    "12월 1일 기준 대부분의 고객 지원 서비스는 복구되었지만 일부 앱과 시스템은 여전히 오프라인 상태다. 회사는 법 집행기관과 규제 당국에 신고했고, 외부 포렌식 전문가와 함께 피해 범위를 조사 중이라고 밝혔다.",
+    "공격자의 침투 여부, 고객 정보 노출 여부, 배후 공격 조직은 아직 확인되지 않았다. 올스테이트는 서비스 중단으로 인한 고객 손실을 보상하고 연체료 부과와 보장 중단을 하지 않겠다고 밝혔으며, 최근 MetLife와 Principal Financial 등 보험사 공격이 이어지고 있어 업계 전반의 주의가 요구된다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/": {
+   "id": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+   "title": "CISA 경고: 랜섬웨어 조직, VMware 인증 우회 취약점 악용 중",
+   "link": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+   "published": "2026-12-16T17:29:14+09:00",
+   "summary": [
+    "CISA는 랜섬웨어 조직이 VMware Tools의 인증 우회 취약점 CVE-2023-20867을 실제로 악용하고 있다고 밝히고, 이를 known exploited vulnerabilities 목록에서 랜섬웨어 캠페인 연계 항목으로 갱신했다.",
+    "이 취약점은 vgauth 모듈에 존재하며 ESXi 루트 권한을 가진 공격자만 악용할 수 있다. 공격 시 호스트에서 게스트 간 작업의 인증이 실패하도록 만들어 게스트 가상머신의 기밀성과 무결성을 해칠 수 있다.",
+    "중국계 사이버 간첩 그룹 UNC3886은 이 취약점을 vCenter Server의 중대 취약점 CVE-2023-34048과 연계해 2021년 말부터 제로데이 공격에 사용했으며, VirtualPita와 VirtualPie 백도어를 ESXi 호스트에 배포했다.",
+    "CISA는 2021년 11월 이후 VMware 취약점 37건을 실제 공격에 악용된 것으로 분류했으며 이 중 12건은 랜섬웨어에 사용되었다. 패치 적용이 우선이며, 패치가 불가능하면 제품 사용 중단이 권고된다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210287": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210287",
+   "title": "[단독] 다크웹에 '국내 대형 물류 운송 기업 배송정보 1천만건 판매’ 게시물 등장…진위 여부 파악 필요",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210287",
+   "published": "2026-12-16T17:28:11+09:00",
+   "summary": [
+    "씨엔시큐리티 더스트아이는 해외 해킹 포럼에 국내 대형 종합물류기업의 택배 배송정보 1,000만건을 400달러에 판매한다는 게시물이 올라온 것을 2026년 12월 16일 탐지했다. 게시자는 'modder'라는 닉네임을 사용했다.",
+    "공개된 샘플에는 발송인과 수취인의 이름, 휴대전화번호, 이메일, 상세주소, 운송장번호, 배송 요금, 반품 사유 등이 포함되어 있었다. 샘플 접수 기간은 2026년 10월 15일부터 19일까지였다. 그러나 실제 유출 여부와 데이터 진위는 확인되지 않았다.",
+    "게시자는 최근 일본우정국, 도쿄해상, 요도바시카메라 등 여러 기업의 데이터 판매 글을 올렸다. 요도바시카메라는 12월 14일 외부 연계 시스템의 비인가 접근으로 고객 이메일 1,043만2,119건이 유출되었다고 발표했으나 모더와의 직접 연관성은 확인되지 않았다.",
+    "해당 기업은 KISA 신고 후 샘플이 자사 데이터와 일치하지 않는다고 확인했다. 개정 개인정보 보호법에 따라 유출 의심 시 72시간 내 통지가 필요하고, 정보통신망법상 침해사고는 24시간 내 신고해야 하므로 협력업체와 외부 API까지 점검이 요구된다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
    "sent": false
   }
  },
