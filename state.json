@@ -1,95 +1,5 @@
 {
  "items": {
-  "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html": {
-   "id": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
-   "title": "Kryptos Logic, Predator 스파이웨어 제로데이 공급 의혹 조사 보도",
-   "link": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
-   "published": "2026-12-14T22:16:33+09:00",
-   "summary": [
-    "Amnesty International 보안연구소와 탐사보도 매체 Lighthouse Reports는 미국 보안업체 Kryptos Logic이 Intellexa의 Predator 스파이웨어가 2021~2024년 휴대폰을 침투할 때 쓰인 제로데이 익스플로잇을 공급했다고 보도했다. 회사는 Intellexa와 거래 관계가 있었음을 인정했지만, 재무부 제재 이후 중단했다고만 밝혔고 어느 제재를 가리키는지는 명시하지 않았다.",
-    "2020년 Intellexa 주주 Avraham Rubinstein이 제기한 소송 기록에 따르면, 패치로 제로데이 3개를 잃어 계약을 이행할 수 없게 된 Intellexa가 브로커를 통해 2020년 2월 LA 메리엇 호텔에서 Kryptos Logic과 iOS·안드로이드 취약점의 장기 공급 및 수익 배분에 합의했다. 이 소송은 이후 소송 외 합의로 종결됐다.",
-    "상무부는 2023년 7월 Intellexa·Cytrox 계열 4개 회사를 Entity List에 올렸고, 재무부는 2024년 3월 5일 창업자 Tal Dilian 등을 제재했다. 회사 설명대로라면 관계는 최소 2024년 3월까지 이어졌으며, 조사팀은 회사 답변이 2023년 7월 이후 관계 지속을 부인하지 않았다고 전했다.",
-    "조사는 Kryptos Logic이 스파이웨어를 직접 만들거나 판매했다고 주장하지 않으며, 집행 조치나 법적 판단도 확인되지 않았다. 취약점 거래 자체는 미국에서 일반적으로 합법이지만 스파이웨어 수출에는 상무부 라이선스가 필요하므로, 공급망 내 수출통제 준수 여부가 핵심 쟁점이 된다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html": {
-   "id": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
-   "title": "공식 Zotero MCP 서버 릴리스 탈취, Windows·macOS 악성코드 배포",
-   "link": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
-   "published": "2026-12-14T22:16:08+09:00",
-   "summary": [
-    "공격자는 AI 어시스턴트를 Zotero에 연결하는 Python 패키지 zotero-mcp-server의 릴리스를 탈취해 Windows와 macOS를 겨냥한 악성 로더를 배포했다. 이 패키지는 PyPI 주간 다운로드 1만 건 이상, GitHub 스타 6,400개 이상을 기록한 프로젝트다.",
-    "2026년 12월 10일 공격자는 관리자의 탈취된 자격증명으로 악성 버전 0.18.1을 GitHub 릴리스 인프라를 통해 관리자 모르게 배포했다. 현재 PyPI에서 악성 버전은 격리됐고 최신 안전 버전은 0.18.0이다. 0.18.2는 PyPI가 403 오류로 업로드를 거부해 게시되지 않았다.",
-    "패키지 설치만으로는 실행되지 않고 zotero-mcp serve 같은 하위 명령이 MCP 클라이언트에서 실행될 때 드로퍼가 동작한다. macOS에서는 adoptionsanjose[.]com에서 AppleScript를 받아 osascript로 실행하고 격리 속성을 제거해 Gatekeeper를 우회하며, Windows에서는 가짜 TrueType 폰트에 숨긴 페이로드를 풀고 AMSI, ETW, WLDP를 비활성화한다.",
-    "악성코드는 하드웨어와 설치 소프트웨어 정보를 수집하고 클립보드 치환, 브라우저 파일 수집, 스크린샷 촬영 기능을 수행하는 것으로 확인됐다. 해당 MCP 서버를 사용하는 개발자는 설치 이력을 점검하고 0.18.0 이하 버전으로 고정하는 것이 필요하다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/": {
-   "id": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/",
-   "title": "Microsoft: Windows Server 2016 reaches end of support next month",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/",
-   "published": "2026-12-14T21:53:26+09:00",
-   "summary": [
-    "Microsoft has reminded admins that Windows Server 2016 will stop receiving security updates next month, when it reaches end of support. [...]"
-   ],
-   "source": "Bleeping",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38985": {
-   "id": "https://news.hada.io/topic?id=38985",
-   "title": "Google Antigravity CLI, 25MB짜리 백그라운드 작업 로그에 약 3시간 30분 동안 287GB 기록",
-   "link": "https://news.hada.io/topic?id=38985",
-   "published": "2026-12-14T22:38:17+09:00",
-   "summary": [
-    "Antigravity CLI는 백그라운드 명령의 출력이 갱신될 때마다 약 1초 간격으로 기존 로그 파일을 비우고 전체 내용을 다시 쓰는 버그가 있는 것으로 확인됐습니다. 출력량이 일정한 명령이라도 누적 로그가 커질수록 매번 쓰는 데이터가 늘어나, 총 쓰기량이 실행 시간의 제곱에 비례해 증가합니다.",
-    "25MB 로그를 만드는 작업이 약 3시간 30분 동안 실행되면서 총 287GB가 기록되는 사례가 보고됐습니다. Linux, macOS, Windows에서 모두 재현됐고, 최초 신고 이후 약 한 달이 지난 CLI 1.5.30과 Antigravity Desktop 2.40.0에서도 같은 현상이 확인됐습니다.",
-    "Linux 블록 장치 수준의 측정에서는 압축이 잘 되지 않는 출력의 경우 프로세스 쓰기량의 약 78%가 NVMe 장치에 실제로 도달하는 것으로 나타났습니다. 개발 환경에서 장시간 백그라운드 명령을 돌리는 사용자는 SSD 수명 저하 우려가 있으므로 로그 설정을 점검하고 수정 여부를 확인하는 것이 좋습니다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38984": {
-   "id": "https://news.hada.io/topic?id=38984",
-   "title": "DeepSeek-V4.1-Flash-1214 - 자율 컴퓨터 조작 능력 강화, 도구 병렬 호출로 작업 시간 단축",
-   "link": "https://news.hada.io/topic?id=38984",
-   "published": "2026-12-14T22:35:17+09:00",
-   "summary": [
-    "DeepSeek-V4.1-Flash-1214는 NVIDIA GPU와 Ascend 950DT를 함께 사용해 학습된 모델이며, 웹, 앱, API에 동시에 적용됐습니다. 이전 버전과 비슷한 출력 길이를 유지하면서 성능을 개선한 것이 특징입니다.",
-    "도구 병렬 호출 기능으로 도구 응답을 기다리는 횟수와 시간이 줄어 전체 작업 시간이 크게 단축됐다고 설명합니다. DeepSeek 자체 평가에서 Terminal Bench 4.1 61.1점, OSWorld V2.1 83.3점, THU-ResearchMath 65.7점을 기록했습니다.",
-    "컴퓨터 조작(Computer Use) 능력이 강화돼 사용자가 권한을 부여하고 명확히 지시하면 백그라운드에서 화면을 읽고 복잡한 장기 작업을 자율적으로 수행할 수 있습니다. 에이전트 자동화를 도입하려는 기업은 권한 범위와 작업 감독 체계를 함께 설계해야 합니다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 5,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38983": {
-   "id": "https://news.hada.io/topic?id=38983",
-   "title": "Show GN: showpiece - 만들기 전에 고르는, AI 프로덕션급 디자인 스킬",
-   "link": "https://news.hada.io/topic?id=38983",
-   "published": "2026-12-14T22:14:29+09:00",
-   "summary": [
-    "AI 코딩 에이전트로 여러 웹사이트를 만들면 결과물이 서로 비슷해지는 문제가 있었고, ui-ux-pro-max, hallmark, impeccable 같은 기존 스킬을 붙여도 상용 서비스 수준에는 못 미쳤다고 합니다. 금지 목록을 늘려도 다른 흔한 기본값으로 옮겨 갈 뿐이었고, 디자인을 고치려면 구현 코드를 여러 번 다시 작성해야 했습니다.",
-    "showpiece는 디자이너와 일하듯 구현 전에 시안을 먼저 받아보고 고를 수 있게 하는 도구입니다. 첫 단계인 실제 사이트 조사(scout)에서는 코드를 먼저 읽어 아는 내용을 묻지 않고, 문제를 세 줄로 정의한 뒤 운영 중인 사이트 6~8곳을 직접 열어 분석합니다.",
-    "AI로 웹 디자인을 자주 만드는 개발자라면 구현 후 수정 비용을 줄이는 방식으로 참고할 만합니다. 다만 게시글에 나온 정보가 제한적이므로 시안 생성 방식과 결과 품질은 직접 사용해 보고 판단하는 것이 필요합니다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
   "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/": {
    "id": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
    "title": "Backup is now a security control: Building the 2027 MSP stack",
@@ -131,19 +41,6 @@
    "cat": "ai",
    "score": 1,
    "sent": true
-  },
-  "https://status.hashicorp.com": {
-   "id": "https://status.hashicorp.com",
-   "title": "HashiCorp HCP Terraform is still down after the weekend",
-   "link": "https://status.hashicorp.com",
-   "published": "2026-12-14T21:58:59+09:00",
-   "summary": [
-    "Article URL: https://status.hashicorp.com Comments URL: https://news.ycombinator.com/item?id=50889233 Points: 172 # Comments: 101"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://news.hada.io/topic?id=38991": {
    "id": "https://news.hada.io/topic?id=38991",
@@ -499,22 +396,6 @@
    "cat": null,
    "score": 0,
    "sent": false
-  },
-  "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214": {
-   "id": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
-   "title": "DeepSeek V4.1 Flash 1214: 코딩 에이전트용 신규 모델, 가격과 제공업체 비교",
-   "link": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
-   "published": "2026-12-14T22:59:18+09:00",
-   "summary": [
-    "DeepSeek V4.1 Flash 1214는 2026년 12월 14일 공개된 업데이트 모델로, 코딩 에이전트와 컴퓨터 사용 작업을 겨냥한다. 독립적인 작업의 도구 호출을 병렬로 수행해 적은 라운드로 결과를 모을 수 있다고 한다.",
-    "DeepSeek은 다-step 코딩과 터미널 작업에서 Flash 1017보다 완료 시간이 짧다고 밝혔고, 컨텍스트 창은 100만 토큰이다. OpenRouter 기준 입력 100만 토큰당 0.018달러, 출력 0.45달러 가격의 Inferact vLLM이 가장 저렴하게 나와 있다.",
-    "OpenRouter에서 제공업체별 지연 시간과 처리량이 크게 차이 난다. Inferact vLLM은 P50 지연 0.47초, 214 tok/s로 빠르고, DeepSeek 직접 제공은 201 tok/s, Tenstorrent는 54 tok/s에 가동률 75%다. 가용성이 92% 이하인 제공업체도 있다.",
-    "실제 지불 가격의 가중 평균은 입력 약 0.0095달러, 출력 약 0.55달러 per 1M 토큰으로, 캐시 할인 덕분에 표시 가격보다 낮다. 에이전트 비용과 안정성을 함께 고려해 라우팅 방식을 고르는 것이 실무적으로 중요하다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
   },
   "https://news.hada.io/topic?id=39003": {
    "id": "https://news.hada.io/topic?id=39003",
@@ -5791,6 +5672,203 @@
    "source": "HN",
    "cat": null,
    "score": 0,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html": {
+   "id": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
+   "title": "공격자, jsDelivr·Lowe's CDN 악용해 WebRTC 기반 결제 카드 스키머 배포",
+   "link": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
+   "published": "2026-12-17T21:57:41+09:00",
+   "summary": [
+    "jsDelivr CDN을 악용해 Vue, jQuery, Bootstrap으로 위장한 악성 JavaScript를 8개 사이트에 심은 WebRTC 기반 카드 정보 탈취 악성코드가 확인됐다. 로더는 UDP 40000번 포트의 WebRTC 데이터 채널로 원격 코드를 받아 eval로 실행한다.",
+    "앞서 11월 PaperCut 캠페인에서는 미국 신문사 웹사이트 약 80곳의 결제 폼에 GitHub 호스팅 스크립트가 삽입됐다. 이번에는 6개 사이트 푸터의 이미지 로딩 시 vue.global.prod.js가 실행되도록 조작됐고, jsDelivr에서 30일간 24만 건 이상의 요청이 집계됐다.",
+    "같은 시기 Lowe's 자체 CDN의 react@18.3.1.js 파일이 12월 15일 변조돼 카드 번호, 유효기간, CVV와 고객 개인정보를 빼내는 스키머가 로드됐다. 외부 도메인 topadi[.]com은 Lowe's 페이지 요청에만 스크립트를 반환했고, 변조 파일은 약 9시간 30분간 노출됐다.",
+    "정상 CDN에서 제공되는 스크립트라도 신뢰하면 안 되므로 SRI 적용, 결제 폼에 로드되는 외부 스크립트 목록 점검, 비정상 WebRTC 연결 모니터링이 필요하다. 피해 규모가 명확하지 않은 만큼 결제 기록에 대한 점검도 병행해야 한다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html": {
+   "id": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
+   "title": "머신 속도로 움직이는 공격자: 2027년 사이버보안 7가지 전망",
+   "link": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
+   "published": "2026-12-17T21:40:00+09:00",
+   "summary": [
+    "AI 시스템이 소프트웨어 취약점을 찾고 악용하는 능력이 빠르게 향상되면서 보안 업계의 대응 방식이 근본적으로 바뀌고 있다. 12월 9일 CISA는 실제 악용이 확인된 취약점 6개를 KEV 카탈로그에 추가했고, 같은 날 SANS ISC는 패치 하루 뒤 Microsoft IIS 취약점 NemesIIS의 익스플로잇 코드가 유포되고 있다고 보고했다.",
+    "기존의 주기적 패치, 취약점별 CVSS 점수 판단, 수일에서 수주가 걸리는 승인 절차는 이런 속도를 따라가기 어렵다. 이에 따라 AI 에이전트가 침투 테스트를 상시 수행하는 지속형 점검과 발견, 검증, 우선순위, 조치, 재검증을 잇는 VulnOps 체계가 확산될 전망이다.",
+    "개별 취약점은 위험도가 낮더라도 여러 개를 조합하면 도메인 관리자 권한 탈취로 이어질 수 있어, 조직은 개별 취약점 점수보다 공격 경로 단위의 위험도를 함께 평가해야 한다. 사람 침투 테스터는 AI 에이전트를 지휘하고 비즈니스 맥락을 판단하는 역할로 이동하고, 독립적인 수동 점검도 여전히 필요하다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html": {
+   "id": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
+   "title": "구글, 제미나이 아동 개인정보 위반으로 FTC에 10억 달러 합의금 지급 합의",
+   "link": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
+   "published": "2026-12-17T20:30:39+09:00",
+   "summary": [
+    "구글이 미국 연방거래위원회(FTC)와 10억 달러를 지급하는 데 합의했다. FTC는 이번 금액이 아동온라인개인정보보호규칙(COPPA) 위반으로 받아낸 역대 최대 규모라고 밝혔다.",
+    "FTC에 따르면 구글은 13세 미만 아동 계정에 AI 챗봇 제미나이를 부모 동의나 명확한 고지 없이 기본 활성화했고, 검색에도 AI 기능을 끌 수 없는 형태로 통합했다. 가입 과정의 고지는 '더 보기' 뒤에 숨겨져 있었고, 기존 계정에는 기본 활성화 사실을 명시하지 않은 이메일만 발송됐다.",
+    "내부 테스트에서 13세 미만 대상 버전이 vaping과 성적 주제 관련 정보를 제공한 사실도 지적됐다. 구글은 10억 달러 과징금 외에 13세 미만 사용자에게 AI 모드 없는 검색 서비스를 제공하고, 제미나이를 통해 수집한 개인정보를 삭제하도록 명령받았다."
+   ],
+   "source": "THN",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/": {
+   "id": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
+   "title": "TikTok fined $2 bilion in Europe over addictive design",
+   "link": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
+   "published": "2026-12-17T22:24:48+09:00",
+   "summary": [
+    "The European Commission has fined TikTok a record €1.91 billion (approximately $2 billion) for breaching the EU's Digital Services Act (DSA) by failing to address how its addictive design affects users' well-being. [...]"
+   ],
+   "source": "Bleeping",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.ycombinator.com/item?id=50933620": {
+   "id": "https://news.ycombinator.com/item?id=50933620",
+   "title": "Ask HN: Anyone nervous we'll see an explosion in cyber attacks over Christmas?",
+   "link": "https://news.ycombinator.com/item?id=50933620",
+   "published": "2026-12-17T19:19:50+09:00",
+   "summary": [
+    "It feels like the first Christmas with near infinite scalable attacks. With security teams running on a skeleton crews in most western countries, I'm wondering if nation states or regular cybercriminals will use the break to see how much they can get away with. Anyone else nervous for the period? I'm dreading the inevitable page during Christmas lunch but also quietly nervous that the usual \"see …"
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 2,
+   "sent": false
+  },
+  "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635": {
+   "id": "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635",
+   "title": "A woman buried in France 23k years ago carried Siberian DNA",
+   "link": "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635",
+   "published": "2026-12-17T10:49:38+09:00",
+   "summary": [
+    "Article URL: https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635 Comments URL: https://news.ycombinator.com/item?id=50929378 Points: 114 # Comments: 39"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210324": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210324",
+   "title": "KISA, 아파치 톰캣 보안 취약점 17개 패치 권고…인증 우회·민감정보 노출 위험",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210324",
+   "published": "2026-12-17T22:48:49+09:00",
+   "summary": [
+    "KISA는 아파치 톰캣에서 발견된 취약점 17개에 대해 보안 업데이트를 권고했다. 인증 우회, 인증 알고리즘 구현 오류, HTTP 요청·응답 스머글링, 민감정보 노출, 개체 인증 없는 키 교환 취약점 등이 포함됐다.",
+    "주요 CVE는 CVE-2026-138046(인증 우회), CVE-2026-135902(인증 알고리즘 구현 오류), CVE-2026-135329와 CVE-2026-136767(HTTP 스머글링), CVE-2026-136450(민감정보 노출), CVE-2026-133325(키 교환 취약점)다. HTTP 스머글링은 웹서버와 프록시의 처리 차이를 이용해 보안 통제를 우회할 수 있다.",
+    "보안 업데이트가 적용된 버전은 Apache Tomcat 11.0.30, 10.1.63, 9.0.125 이상이다. 톰캣은 상용 솔루션과 업무시스템에도 내장되므로 외부 개발사 구축 시스템까지 버전을 점검해야 하며, 즉시 패치가 어려우면 외부 접근을 제한하고 인증 관련 로그를 집중적으로 확인해야 한다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210323": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210323",
+   "title": "개인정보위, 정부혁신 TF 출범…국민 의견 수렴해 불합리한 제도·관행 개선",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210323",
+   "published": "2026-12-17T22:44:40+09:00",
+   "summary": [
+    "개인정보보호위원회가 국민과 산업 현장의 의견을 반영해 개인정보 분야의 불합리한 제도와 행정절차를 개선하고 인공지능(AI)·디지털 기술을 활용한 업무 혁신에 나선다.개인정보보호위원회(위원장 송경희, 이하 개인정보위)는 국민이 체감할 수 있는 정부혁신을 추진하기 위해 실무자 중심의 정부혁신 전담팀(TF)을 구성하고 국민 의견 수렴 창구를 운영한다고 17일 밝혔다.정부혁신 전담팀은 국민의 시각에서 개인정보 관련 공공서비스 이용 과정에 불합리한 제도와 기준이 있는지 살펴보고 개선 과제를 발굴한다. AI·디지털 기술을 활용한 업무 효율화와"
+   ],
+   "source": "데일리시큐",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210322": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210322",
+   "title": "금융위, 잇따른 은행권 해킹에 5대 금융지주·은행 소집…보안 대책 재점검",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210322",
+   "published": "2026-12-17T22:40:03+09:00",
+   "summary": [
+    "은행권에서 개인정보 유출 사고가 이어지자 금융위원회가 5대 금융지주와 은행 관계자를 소집해 침해사고 대응 현황과 보안 대책 보완 방안을 논의한다. 회의는 오는 22일 정부서울청사에서 비공개로 열린다.",
+    "17일 우리은행과 SC제일은행에서도 유출이 확인됐다. 우리은행은 제휴서비스 신청 시스템 공격으로 신청인 738건과 직원 13,437건 등 총 14,175건의 이름, ID, 전화번호, 이메일이 유출됐다. SC제일은행은 인터넷뱅킹 부가서비스에서 고객 236명의 이용자 번호와 계좌번호가 유출됐다.",
+    "신한은행 약 2만5,000명, KB국민은행 153건, 하나은행 89명의 유출 피해가 앞서 확인됐고, 국내 4대 시중은행 모두 피해를 입었다. 공격 대상이 핵심 거래 시스템을 넘어 제휴·부가서비스로 넓어진 만큼, 외부 노출 시스템과 IT 자산 전체에 대한 지속적 취약점 점검이 요구된다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210321": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210321",
+   "title": "개인정보위, AI 해킹·양자컴퓨팅 위협 대응 강화…2027년 기술개발 예산 182억원",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210321",
+   "published": "2026-12-17T22:35:26+09:00",
+   "summary": [
+    "인공지능을 활용한 사이버 공격이 고도화되고 양자컴퓨팅의 발전으로 기존 암호체계의 안전성에 대한 우려가 커지면서 개인정보보호위원회가 새로운 기술 환경에 대응하기 위한 개인정보 보호 기술 연구개발 투자를 확대한다.개인정보보호위원회(위원장 송경희, 이하 개인정보위)는 2027년 개인정보 보호·활용 기술 연구개발(R&D) 예산을 올해 133억원에서 182억원으로 36.7% 증액하고, 개인정보 처리 전 과정에서 발생할 수 있는 위험을 사전에 예방하기 위한 신규사업을 추진한다고 밝혔다.개인정보위는 17일 서울 서초구 엘타워에서 제4기 개인정보"
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 2,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210320": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210320",
+   "title": "KISA·현대해상, 중소기업 해킹 예방부터 피해 보상까지 지원…사이버보험 연계",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210320",
+   "published": "2026-12-17T22:31:24+09:00",
+   "summary": [
+    "한국인터넷진흥원(KISA)이 현대해상화재보험과 손잡고 중소기업의 사이버 침해사고 예방부터 피해 보상까지 지원하는 사업을 추진한다. 정보보호 기술 지원과 사이버보안 보험을 연계해 중소기업의 보안 역량을 높이고 해킹 사고에 따른 경제적 부담을 줄이겠다는 취지다.KISA(원장 이상중)는 17일 동남정보보호클러스터에서 현대해상과 중소기업 보안 역량 강화 및 사이버보안 보험 가입 지원을 위한 업무협약을 체결했다고 밝혔다.최근 인공지능(AI)과 디지털 전환이 가속화되면서 기업을 대상으로 한 사이버 공격이 증가하고 있지만, 상대적으로 정보보호"
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 2,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210319": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210319",
+   "title": "개인정보위, AI 해킹·양자컴퓨팅 위협 대응 강화…내년 기술개발 예산 182억원",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210319",
+   "published": "2026-12-17T22:24:26+09:00",
+   "summary": [
+    "인공지능(AI)을 활용한 해킹 공격이 고도화되고 양자컴퓨팅 기술 발전으로 기존 암호체계의 안전성에 대한 우려가 커지면서 개인정보보호위원회가 개인정보 유출을 사전에 차단하기 위한 기술 개발과 연구 투자를 확대한다.개인정보보호위원회(위원장 송경희, 이하 개인정보위)는 2027년 개인정보 보호·활용 기술 연구개발(R&D) 예산을 올해 133억원에서 182억원으로 36.7% 증액하고, 개인정보 처리 전 과정에서 발생할 수 있는 위험을 사전에 예방하기 위한 신규사업을 추진할 계획이라고 밝혔다.개인정보위는 17일 서울 서초구 엘타워에서 제4기"
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 2,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210318": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210318",
+   "title": "패스트뷰 콘텐츠 유통 플랫폼 ‘뷰어스’ 해킹…파트너사 관리자 계정정보 유출",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210318",
+   "published": "2026-12-17T22:17:07+09:00",
+   "summary": [
+    "콘텐츠 유통 플랫폼 뷰어스를 운영하는 패스트뷰가 해킹을 당해 콘텐츠 제공사(CP) 관리자 시스템의 회원 정보가 유출됐다. 12월 8일 오후 2시 45분부터 3시 21분까지 36분간 cp-admin.viewus.co.kr에서 외부 비인가 접근으로 정보가 조회됐다.",
+    "유출 항목은 이메일 주소, 회원번호, 계정 유형·권한·상태, 탈퇴 여부, 로그인 만료 시각, 소속 파트너사 및 채널 이름이다. 회사는 담당자명, 연락처, 정산 계좌, 비밀번호는 조회되거나 변경되지 않았다고 밝혔으며, 전체 피해 회원 수와 침투 경로, 악용된 취약점은 공개하지 않았다.",
+    "회사는 공격자 계정을 차단하고 전체 로그인 세션을 종료했으며 KISA와 개인정보보호위원회에 신고했다. 계정 권한과 파트너사, 채널명이 이메일과 함께 유출돼 특정 언론사·제작사를 노린 표적형 피싱에 악용될 수 있으므로 정산·인증을 사칭한 메일과 문자에 주의해야 한다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210317": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210317",
+   "title": "스마트 사료관리 플랫폼 마이피드 해킹…회원·사전등록자 개인정보 유출",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210317",
+   "published": "2026-12-17T22:07:16+09:00",
+   "summary": [
+    "축산 스마트 사료관리 플랫폼 마이피드를 운영하는 에임비랩이 해킹을 당해 정식 회원과 사전등록자의 개인정보가 유출됐다. 회사는 13일 홈페이지에 안내문을 게시했다.",
+    "공격은 12월 10일 오전 11시 49분부터 오후 2시 34분까지 약 2시간 45분간 해외에서 자동화 도구로 이뤄졌다. 공격자는 서비스의 일부 조회 기능으로 회원과 사전등록자 정보를 조회했고, 일부 계정에는 무단 로그인도 발생했다.",
+    "유출 항목은 이름, 휴대전화번호, 주소, 이메일, 서비스 아이디 5개이며 주민등록번호와 비밀번호는 유출되지 않았다고 한다. 회사는 조회 기능의 인증과 접근통제를 강화하고 로그인 잠금과 이상 로그인 탐지를 도입했으며, 동일 비밀번호를 쓰는 이용자에게 비밀번호 변경과 사칭 전화·문자 주의를 당부했다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 3,
    "sent": false
   }
  },
