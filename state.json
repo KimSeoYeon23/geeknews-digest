@@ -1,290 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=38960": {
-   "id": "https://news.hada.io/topic?id=38960",
-   "title": "Show GN: EIMIBOOK – 글이 쓰이던 과정을 기록하고 재생하는 3D 서고",
-   "link": "https://news.hada.io/topic?id=38960",
-   "published": "2026-12-14T10:54:02+09:00",
-   "summary": [
-    "에디터에서 글을 쓰면 입력·삭제·멈춤이 모두 기록되고, 읽는 사람에게는 그 글이 쓰인 그대로 다시 써지는 모습으로 보여요.",
-    "재생 화면에는 총 집필 시간, 삭제·퇴고율, 오래 멈춘 자리(고뇌) 표시가 함께 나와요."
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38958": {
-   "id": "https://news.hada.io/topic?id=38958",
-   "title": "좋은 개발 도구에는 만든 사람의 개성이 묻어난다",
-   "link": "https://news.hada.io/topic?id=38958",
-   "published": "2026-12-14T10:40:02+09:00",
-   "summary": [
-    "Ghostty와 Rex 같은 좋은 개발 도구 는 작업을 방해하지 않으면서도, 사용자가 원하는 작업 방식이 구체화될수록 이를 뒷받침하는 기능이 이미 갖춰져 있어 만든 사람의 안목 이 드러남",
-    "AI와 함께 진행하는 프로젝트가 늘면서 여러 터미널 세션 중 어느 세션에 왜 개입해야 하는지 파악하기 어려워지고, 기기를 바꿀 때마다 미완료 작업을 확인해야 했음"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38957": {
-   "id": "https://news.hada.io/topic?id=38957",
-   "title": "BMDS(Bare Metal Do Stuff) - ESP32-P4 보드를 개인용 컴퓨터로 만드는 운영체제",
-   "link": "https://news.hada.io/topic?id=38957",
-   "published": "2026-12-14T10:31:36+09:00",
-   "summary": [
-    "360MHz 듀얼 코어 RISC-V 기반의 Olimex ESP32-P4-PC에 모니터와 키보드, 마우스, SD 카드를 연결하면 데스크톱, 셸, 파일 관리자, 개발 환경을 갖춘 독립형 PC로 사용할 수 있음",
-    "Linux가 아닌 DOS식 단일 사용자 모델 을 지향하며, FreeRTOS 커널 위에 드라이버부터 윈도우 시스템, 프로그램 로더, 안정적인 C 인터페이스까지 자체 구현함"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38955": {
-   "id": "https://news.hada.io/topic?id=38955",
-   "title": "데이터로 작성하는 테스트 - AI가 생성한 코드가 의도대로 동작하는지 검증하는 방법",
-   "link": "https://news.hada.io/topic?id=38955",
-   "published": "2026-12-14T10:30:02+09:00",
-   "summary": [
-    "Thoughtworks 개발자 26명을 인터뷰한 결과 AI 코딩 에이전트를 적극 쓰는 개발자 전원이 기존 테스트를 그다지 신뢰하지 않는다고 답했다. AI가 기능을 추가하면서 기존 코드와 테스트를 함께 고치면, 사람이 처음 검토한 테스트가 여전히 올바른 동작을 검증하는지 확신하기 어려워진다.",
-    "AI가 구현을 맡을수록 개발자의 역할은 원하는 동작을 정의하는 고객 쪽에 가까워지므로, 인수 테스트를 사람과 AI 사이의 핵심 계약으로 삼아야 한다고 제안한다. 초기 상태, 입력, 기대 결과를 표나 도메인 특화 언어(DSL)로 작성해 실행 코드와 분리하면 사람이 검토하기 쉬워진다.",
-    "실무적으로는 AI가 만든 변경분을 테스트 정의 단계에서 먼저 확인하고, 테스트 자체가 바뀔 때 이를 별도 검토 항목으로 관리하는 절차가 필요하다는 시사점이 있다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38954": {
-   "id": "https://news.hada.io/topic?id=38954",
-   "title": "CSS Wrapped 2026 - 올해 Chrome에 추가된 CSS, HTML, UI 기능 33가지",
-   "link": "https://news.hada.io/topic?id=38954",
-   "published": "2026-12-14T10:20:02+09:00",
-   "summary": [
-    "Google Chrome 팀이 매년 공개하는 웹 플랫폼 기능 연말 결산으로, 2026년에 도입된 주요 기능 33가지 를 5개 분야로 나눠 소개",
-    "text-fit 으로 컨테이너 너비에 맞춰 글자 크기를 자동 조절하고, contrast-color() 로 배경색에 따라 가독성이 높은 글자색을 자동 선택"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38952": {
-   "id": "https://news.hada.io/topic?id=38952",
-   "title": "모든 에이전트 하네스에 빠져 있는 것 - 모든 것을 플러그인으로",
-   "link": "https://news.hada.io/topic?id=38952",
-   "published": "2026-12-14T10:10:02+09:00",
-   "summary": [
-    "에이전트 하네스(실행 상태 유지, 도구 실행, 컨텍스트 관리를 맡는 헤드리스 런타임)의 모든 구성 요소를 플러그인으로 만들자는 주장이다. 이렇게 하면 기존 플러그인과 독립적으로 새 기능을 추가하거나 교체할 수 있다.",
-    "글은 지금 만드는 하네스 기능의 절반이 모델 발전으로 쓸모없어질 수 있다고 본다. 예로 몇 주간 개발한 컨텍스트 압축 로직도 1,000만 토큰 컨텍스트 창이 등장하면 불필요해질 수 있다고 든다.",
-    "따라서 설계 결정을 바꾸는 비용을 낮게 유지해야 모델이 발전할 때마다 아키텍처를 다시 짜지 않고 플러그인만 교체할 수 있다는 점이 실무적 시사점이다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38948": {
-   "id": "https://news.hada.io/topic?id=38948",
-   "title": "스콧 갤러웨이의 10년간 예측을 돌아보며 - 132개 예측 중 얼마나 맞혔을까?",
-   "link": "https://news.hada.io/topic?id=38948",
-   "published": "2026-12-14T09:40:02+09:00",
-   "summary": [
-    "스콧 갤러웨이와 Prof G Media 연구팀이 지난 10년간 내놓은 132개 예측을 다시 채점한 결과, 적중률은 52% 로 부분 적중과 아직 실현되지 않은 예측까지 포함하면 73%",
-    "인간의 행동과 습관에 기반한 기업의 흥망 예측에는 강했지만, 정치처럼 자신의 희망이 개입하기 쉬운 분야에는 약했음"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38947": {
-   "id": "https://news.hada.io/topic?id=38947",
-   "title": "Ask HN: 요즘 어떤 일을 하고 계신가요? (2026년 12월)",
-   "link": "https://news.hada.io/topic?id=38947",
-   "published": "2026-12-14T09:39:44+09:00",
-   "summary": [
-    "현재 어떤 작업이나 프로젝트 를 진행하고 있는지 궁금함",
-    "최근 어떤 주제에 호기심 을 느끼고 있는지도 궁금함"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38946": {
-   "id": "https://news.hada.io/topic?id=38946",
-   "title": "Google Magenta RealTime 3 - 사람의 연주를 들으며 실시간으로 반주하는 AI",
-   "link": "https://news.hada.io/topic?id=38946",
-   "published": "2026-12-14T09:37:02+09:00",
-   "summary": [
-    "Google DeepMind가 공개한 Magenta RealTime 3은 23억 파라미터 규모의 음악 생성 모델로, 사람의 연주에 맞춰 실시간으로 반주를 생성한다. 기타나 피아노를 연주하거나 마이크에 멜로디를 흥얼거리기만 해도 AI와 즉흥 연주를 할 수 있다.",
-    "연주 중 템포나 코드가 바뀌면 AI 반주도 그에 맞춰 변하며, 실시간으로 들어오는 모든 오디오를 입력으로 활용한다. 베이스나 드럼 등 AI가 맡을 역할을 고르고 텍스트나 참고 음원으로 스타일을 지정할 수 있다.",
-    "320ms 뒤의 음악을 미리 예측해 오디오 처리와 모델 추론에 따른 지연을 보완하고 박자를 맞춘다. 48kHz 스테레오 오디오를 생성하므로, 실시간 협연 도구나 음악 교육 분야에서 활용 가능성이 있다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38945": {
-   "id": "https://news.hada.io/topic?id=38945",
-   "title": "숏드라마의 진화 - 웹소설 광고에서 AI 제작까지, 결국 돈은 플랫폼이 번다",
-   "link": "https://news.hada.io/topic?id=38945",
-   "published": "2026-12-14T09:30:02+09:00",
-   "summary": [
-    "중국의 숏드라마는 웹소설 앱 설치를 유도하던 1분짜리 광고 에서 시작해, 8년 만에 시장 규모 1,000억 위안, 시청자 8억 명을 넘어선 거대 산업으로 성장",
-    "광고업계의 전환율 최적화 기법이 드라마 제작에 그대로 적용돼, 3초마다 반전, 10초마다 새로운 정보 , 8~12회차에 첫 결제를 유도하는 서사 공식이 탄생"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38944": {
-   "id": "https://news.hada.io/topic?id=38944",
-   "title": "PhoneBox - 안 쓰는 안드로이드폰을 PC용 모니터링 대시보드와 터치 컨트롤러로",
-   "link": "https://news.hada.io/topic?id=38944",
-   "published": "2026-12-14T09:27:02+09:00",
-   "summary": [
-    "안드로이드 폰을 PC 모니터링 화면이나 Elgato Stream Deck 같은 터치 컨트롤러 로 활용하는 오픈소스 앱",
-    "브라우저 기반 비주얼 편집기에서 163개 위젯과 33개 템플릿 을 조합해 원하는 화면 구성"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38943": {
-   "id": "https://news.hada.io/topic?id=38943",
-   "title": "토마스 툰구즈의 2027년 AI 시장 전망 12가지",
-   "link": "https://news.hada.io/topic?id=38943",
-   "published": "2026-12-14T09:20:03+09:00",
-   "summary": [
-    "Theory Ventures의 Tomasz Tunguz는 지난해 자신의 예측 12개를 자체 채점해 12점 만점에 9.3점을 기록했다고 밝히고, 2027년 AI 시장에 대한 새 예측 12가지를 공개했다.",
-    "기업의 AI 보안용 토큰 지출이 코딩 에이전트 지출을 앞지르고, 지식재산 유출 우려로 자체 모델과 인프라를 확보하는 기업 AI 주권이 주요 흐름으로 떠오른다고 본다. 빅테크의 자체 반도체 확산으로 NVIDIA의 신규 AI GPU 매출 점유율은 50%로 떨어지지만, AI 학습과 추론 수요 증가로 GPU 임대료는 두 배로 오를 전망이다.",
-    "미국의 공개 가중치 모델이 중국을 추월하고 연말에는 스마트폰에서 Claude Fable 5.2급 모델이 돌아갈 것으로 예측했다. 기업은 보안 예산 배분과 자체 AI 인프라 투자 계획을 이 흐름에 맞춰 점검할 필요가 있다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38942": {
-   "id": "https://news.hada.io/topic?id=38942",
-   "title": "bcachefs - 이제 파일시스템 전체가 Rust로",
-   "link": "https://news.hada.io/topic?id=38942",
-   "published": "2026-12-14T09:03:07+09:00",
-   "summary": [
-    "bcachefs가 외부에서 가져온 호환 코드(shim)를 제외하고 C 코드를 모두 Rust로 전환 했으며, 전환 후 코드 정리도 대부분 마침",
-    "전환과 집중 테스트 과정에서 여러 버그를 발견했으며, Rust의 타입 시스템 덕분에 일부 논리 오류는 코드로 표현하는 것 자체가 불가능해짐"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210222": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210222",
-   "title": "티사이언티픽 ‘호크아이’, GS인증 1등급 획득…AI 데이터센터 시장 공략",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210222",
-   "published": "2026-12-14T10:53:26+09:00",
-   "summary": [
-    "티사이언티픽이 AI 기반 인프라 관제·대응 플랫폼 ‘호크아이(HawkEye)’로 소프트웨어 품질 인증인 GS 인증 1등급을 획득했다고 14일 밝혔다. 티사이언티픽은 이번 인증을 기반으로 공공기관과 기업 대상 제품 공급을 확대하고 AI 데이터센터(AIDC) 시장 공략에 나설 계획이다.GS인증은 국제표준에 따라 소프트웨어의 기능 적합성, 성능 효율성, 신뢰성, 보안성 등을 종합적으로 시험·평가하는 국가 인증제도다. 지난 11월 정식 출시된 호크아이는 이번에 최고 등급인 1등급을 획득했다.호크아이는 서버와 네트워크 상태, 로그, 보안 이"
-   ],
-   "source": "데일리시큐",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210221": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210221",
-   "title": "Z세대는 SNS·AI, 베이비붐 세대는 검색·이메일…온라인 쇼핑 사기도 세대별로 진화",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210221",
-   "published": "2026-12-14T10:49:44+09:00",
-   "summary": [
-    "카스퍼스키가 지난 8월 미국과 한국을 제외한 18개국 온라인 쇼핑 이용자 7,200명을 조사한 결과, 세대별로 할인 정보를 찾는 경로가 뚜렷하게 달랐다. 할인 정보를 소셜미디어와 인플루언서로 얻는 비율은 Z세대 48%, 밀레니얼 세대 45%로 전체 평균 41%를 웃돌았다.",
-    "사이버 범죄자는 틱톡과 인스타그램에서 AI 생성 콘텐츠와 딥페이크로 존재하지 않는 상품을 광고하거나 저가 공산품을 보내는 방식으로 결제를 유도한다. 61세 이상 베이비붐 세대는 검색엔진(38%)과 쇼핑몰 직접 방문(39%)을 선호하며, 가짜 쇼핑몰과 피싱 이메일에 노출될 위험이 있다.",
-    "카스퍼스키는 판매자 계정 개설 시점과 이름 변경 이력을 확인하고, 직접 송금 대신 구매자 보호 결제를 이용하라고 권고했다. 채널을 피하기보다 판매자 신뢰성, 웹사이트 주소, 결제 방식을 확인하는 습관이 핵심이라는 점이 실무 시사점이다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210220": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210220",
-   "title": "노르마, 취약계층 영유아 위한 수면조끼 만들기 봉사활동 진행",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210220",
-   "published": "2026-12-14T10:37:37+09:00",
-   "summary": [
-    "양자 컴퓨팅 인프라 전문기업 노르마(대표 정현철)는 지난 10일 본사에서 임직원들이 참여한 가운데 취약계층 영유아를 위한 수면조끼 만들기 캠페인 ‘아가야 사랑해!’를 진행했다고 밝혔다.이번 캠페인은 연말을 맞아 취약계층 영유아들이 따뜻하고 건강하게 겨울을 보낼 수 있도록 지원하기 위해 마련됐다. 임직원들이 직접 제작한 수면조끼는 사단법인 더함께새희망을 통해 미혼모 및 한부모 가정 등의 영유아에게 전달될 예정이다.노르마는 임직원들이 함께 수면조끼를 만드는 과정에서 나눔의 가치를 공유하고 동료 간 소통과 유대감을 높이는 계기가 됐다고"
-   ],
-   "source": "데일리시큐",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210219": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210219",
-   "title": "스패로우, ‘GITEX GLOBAL 2026’ 참가…중동·아프리카 SW 공급망 보안 시장 공략",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210219",
-   "published": "2026-12-14T10:30:42+09:00",
-   "summary": [
-    "애플리케이션 보안 전문기업 스패로우(대표 장일수)가 지난 8일부터 11일까지 아랍에미리트(UAE) 두바이에서 열린 ‘자이텍스 글로벌 2026(GITEX GLOBAL 2026)’에 참가해 소프트웨어(SW) 공급망 보안 기술을 선보이고 중동·아프리카 시장 확대에 나섰다.자이텍스는 세계 각국의 기술기업과 정부기관, 투자자들이 참여해 인공지능(AI), 사이버보안 등 주요 기술 동향을 공유하고 사업 협력을 모색하는 중동 최대 정보통신기술(ICT) 전시회다.스패로우는 정보통신산업진흥원(NIPA) 공동관에 부스를 마련하고 SW 개발 단계부터 보"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 2,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210218": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210218",
-   "title": "누리랩, ‘미노스 클라우드 매니저’ 출시…데이터 탈취형 랜섬웨어 대응 강화",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210218",
-   "published": "2026-12-14T10:24:49+09:00",
-   "summary": [
-    "AI 보안 기업 누리랩이 클라우드 기반 엔드포인트 관리 솔루션 ‘미노스 클라우드 매니저(MINOSS Cloud Manager, MCM)’를 출시했다. 개별 PC에 설치된 ‘미노스 안티랜섬’을 클라우드에서 통합 관리하며, 보안 정책 일괄 배포, 엔드포인트별 보안 현황 모니터링, 감사기록 보존, 위협 알림 기능을 제공한다.",
-    "랜섬웨어가 파일 암호화를 넘어 데이터 탈취와 유출 협박으로 고도화되자, 미노스 안티랜섬에 데이터유출방지와 접근제어 기능이 추가됐다. 데이터유출방지는 포트스캔과 대량 데이터 송신 행위를 탐지해 차단하고, 접근제어는 허용되지 않은 프로세스의 중요 파일 접근을 막는다.",
-    "이 업데이트는 암호화 없이 데이터만 빼내 금전을 요구하는 노웨어 랜섬웨어에도 대응하기 위한 것이다. 백업으로 복구할 수 있는 암호화 피해와 달리 유출된 데이터는 회수가 어려우므로, 탈취 단계에서 탐지하는 것이 중요하다는 점을 강조한다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210217": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210217",
-   "title": "라라스윗 개인정보 유출…배송지 주소·공동현관 출입 비밀번호까지 노출",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210217",
-   "published": "2026-12-14T09:34:49+09:00",
-   "summary": [
-    "저당 아이스크림 브랜드 라라스윗이 11월 10일 이후 주문 고객의 배송 정보가 담긴 파일 링크를 12월 10일 오후 5시 30분경 다른 고객 1명에게 이메일로 잘못 보내는 사고가 발생했다. 회사는 12월 11일 오전 9시경 해당 고객의 제보로 사실을 확인하고 12월 11일 홈페이지에 공지했다.",
-    "유출 항목은 수령인 이름, 휴대전화번호, 배송지 주소, 주문내역, 배송메시지이며 일부 배송메시지에는 공동현관 출입 비밀번호가 포함됐다. 주민등록번호, 로그인 비밀번호, 카드번호, 계좌번호는 제외됐다. 회사는 외부 해킹이 아닌 내부 관리 미흡이라고 설명했다.",
-    "라라스윗은 파일 링크 접근을 차단하고 삭제를 요청했으며 KISA에 신고했다. 피해 고객에게 1만원 적립금을 지급하고 공동현관 비밀번호 변경을 권고했다. 다만 전체 피해 규모와 실제 열람 여부는 공개되지 않아 추가 확인이 필요하다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210189": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210189",
-   "title": "시옷, AI 기반 내부자 위험 관리 솔루션 ‘기억에이아이’ 출시",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210189",
-   "published": "2026-12-14T09:30:00+09:00",
-   "summary": [
-    "시옷이 기업 내부의 데이터 이동과 사용자 행위를 AI로 분석해 정보 유출 징후를 찾는 내부자 위험 관리(IRM) 솔루션 ‘기억에이아이(GIYOK.AI)’를 출시했다. 클라우드, 협업 플랫폼, 생성형 AI 확산으로 차단 중심의 기존 보안만으로는 정상 업무와 위험 행위를 구분하기 어려워졌다는 배경이 있다.",
-    "네트워크, USB, 이메일, 인쇄, 생성형 AI 등 여러 경로의 이동 이력을 수집하고, AI 기반 사용자 및 개체 행위 분석(AI-UEBA)으로 사용자별 정상 패턴의 기준선을 만든다. 대량 다운로드, 외부 메일 전송 증가, USB 사용 증가처럼 개별로는 정상 같은 행위를 시간 흐름에 따라 묶어 누적 위험도를 산출한다.",
-    "2025년 국정감사 자료에 따르면 최근 5년간 산업기술 해외 유출 피해는 23조 2,700억 원이며, 경찰 적발 120건 중 58.3%가 중소기업 관련이었다. 시옷은 2027년 1월 CES 2027에서 제품을 공개하고, 전문 보안 인력이 부족한 중소·중견기업의 기술 보호를 지원할 계획이다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=38967": {
    "id": "https://news.hada.io/topic?id=38967",
    "title": "OnePlus Pad 2 Pro에서 네이티브로 구동하는 macOS",
@@ -355,34 +70,6 @@
    "cat": null,
    "score": 0,
    "sent": false
-  },
-  "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/": {
-   "id": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
-   "title": "Young viewers are losing interest in AI-made content",
-   "link": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
-   "published": "2026-12-14T10:37:28+09:00",
-   "summary": [
-    "Article URL: https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/ Comments URL: https://news.ycombinator.com/item?id=50883914 Points: 104 # Comments: 113"
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
-  "https://nvd.nist.gov/vuln/detail/cve-2026-146431": {
-   "id": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
-   "title": "Dropbear SSH 타이밍 유출로 ECDSA 개인 키 추출 가능 (CVE-2026-146431, HN)",
-   "link": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
-   "published": "2026-12-14T09:31:21+09:00",
-   "summary": [
-    "Hacker News에 CVE-2026-146431 게시물이 올라와 Dropbear SSH의 타이밍 정보 유출로 ECDSA 개인 키를 추출할 수 있는 취약점이 공유됐다.",
-    "원문 링크는 NVD 취약점 상세 페이지이며, 게시 시점 기준 151포인트와 댓글 46개를 기록했다. 본문에는 공격 기법이나 영향 버전이 포함되지 않았다.",
-    "커뮤니티 반응이 적지 않은 만큼 Dropbear를 사용하는 장비 운영자는 NVD 정보와 벤더 패치 상태를 함께 확인하는 것이 좋다."
-   ],
-   "source": "HN",
-   "cat": "security",
-   "score": 5,
-   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210232": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210232",
@@ -932,32 +619,6 @@
    "source": "HN",
    "cat": "ai",
    "score": 3,
-   "sent": true
-  },
-  "https://colo.to/vtv.html": {
-   "id": "https://colo.to/vtv.html",
-   "title": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
-   "link": "https://colo.to/vtv.html",
-   "published": "2026-12-14T09:45:48+09:00",
-   "summary": [
-    "Article URL: https://colo.to/vtv.html Comments URL: https://news.ycombinator.com/item?id=50883499 Points: 102 # Comments: 14"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/": {
-   "id": "https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/",
-   "title": "Be sure to clean up your SPF records when moving hosts",
-   "link": "https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/",
-   "published": "2026-12-14T09:33:06+09:00",
-   "summary": [
-    "Article URL: https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/ Comments URL: https://news.ycombinator.com/item?id=50883376 Points: 130 # Comments: 36"
-   ],
-   "source": "HN",
-   "cat": "security",
-   "score": 2,
    "sent": true
   },
   "https://news.hada.io/topic?id=38985": {
@@ -5825,6 +5486,283 @@
    "cat": "security",
    "score": 4,
    "sent": true
+  },
+  "https://news.hada.io/topic?id=39152": {
+   "id": "https://news.hada.io/topic?id=39152",
+   "title": "Show GN: ArachneControl – 로그인된 내 브라우저로 수집하는 셀프호스트 수집기 (클릭 레시피 · MCP 에이전트)",
+   "link": "https://news.hada.io/topic?id=39152",
+   "published": "2026-12-17T10:06:14+09:00",
+   "summary": [
+    "이미 로그인된 내 브라우저가 수집을 대신하는 셀프호스트 수집기 ArachneControl은 로그인 벽, 타겟 부하와 차단, 크롤러 재배포라는 세 가지 문제를 설계로 푼다고 소개됐다. 로그인 벽은 내 세션(쿠키)을 그대로 사용해 넘고, 서버가 타겟에 직접 요청하지 않고 사람이 보는 페이지에서 읽기만 해 부하와 차단 위험을 줄인다.",
+    "수집할 대상과 방법은 서버가 실행 시점에 내려보내므로, 북마크릿을 한 번 등록하면 이후 수집 로직 변경은 서버만 고치면 된다. 클라이언트를 다시 배포하지 않아도 된다는 점이 핵심 설계다.",
+    "사용 방식으로는 보이는 목록 모으기가 소개되었고, 사이트 탭에서 호스트와 셀렉터를 지정하는 구조다. 본문이 중간에 끊겨 있어 클릭 레시피와 MCP 에이전트 연동의 세부 동작은 확인되지 않는다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39150": {
+   "id": "https://news.hada.io/topic?id=39150",
+   "title": "AI 시대, 현장 배치 엔지니어(FDE)의 채용 공고가 400% 증가한 이유",
+   "link": "https://news.hada.io/topic?id=39150",
+   "published": "2026-12-17T10:00:03+09:00",
+   "summary": [
+    "고객과 직접 일하며 문제 발견부터 제품 설계, 개발, 배포까지 책임지는 현장 배치 엔지니어(FDE) 의 채용 공고가 1년간 400% 증가해 전 세계 약 1,500개에 달함",
+    "Lenny's Podcast에서 기업가치 30억 달러 규모의 AI 스타트업 Serval 의 초기 FDE인 Jack Gaul이 직무의 성장 배경과 실제 업무 방식을 소개"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39149": {
+   "id": "https://news.hada.io/topic?id=39149",
+   "title": "풀 리퀘스트를 없애고 장점만 남기기",
+   "link": "https://news.hada.io/topic?id=39149",
+   "published": "2026-12-17T09:50:02+09:00",
+   "summary": [
+    "Zed가 개발한 AI 코딩 협업 도구 Delta 팀은 GitHub에 공개한 오픈소스 저장소를 제외하고 수개월째 풀 리퀘스트(PR) 없이 협업 중",
+    "기존 PR 절차에서 가장 가치 있는 동료와 변경 사항을 논의하고, 자동 검사를 통과하면 병합하는 두 단계 만 남김"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39148": {
+   "id": "https://news.hada.io/topic?id=39148",
+   "title": "네가 Claude로 뽑아낸 그 빌어먹을 결과물은 보고 싶지 않다",
+   "link": "https://news.hada.io/topic?id=39148",
+   "published": "2026-12-17T09:41:03+09:00",
+   "summary": [
+    "사람들이 Claude로 써서 보내는 장문의 글 이 감당할 수 없을 만큼 쏟아지고 있음",
+    "프롬프트 한두 문장 을 써서 보냈다고 전문가가 되거나 남에게 도움이 되는 건 아님"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 1,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39147": {
+   "id": "https://news.hada.io/topic?id=39147",
+   "title": "LlamaIndex OCRia Nano 1.5 - GPU 없이 CPU에서 실행하는 3,200만 파라미터 문서 인식 모델",
+   "link": "https://news.hada.io/topic?id=39147",
+   "published": "2026-12-17T09:40:02+09:00",
+   "summary": [
+    "GPU 없이 일반 CPU에서 PDF와 스캔 문서를 처리하려는 수요를 겨냥한 초경량 문서 파싱 모델 OCRia Nano 1.5가 공개됐다. 파라미터는 약 3,200만 개 규모다.",
+    "문자 영역 감지와 인식을 담당하는 OCR 모델에 표와 문서 레이아웃을 분석하는 LayoutNet을 결합했다. 한국어, 중국어, 일본어 인식을 위해 518만 파라미터의 별도 CJK 모델을 포함하며, PDF 내장 텍스트와 OCR 결과를 병합해 위치 정보가 담긴 Markdown이나 JSON으로 변환한다.",
+    "개발팀 벤치마크에서 16 vCPU, 32GiB 메모리 환경 기준 초당 26.4페이지를 처리했다고 밝혔다. ONNX 기반으로 Windows, macOS, Linux에서 실행된다. 수치가 자체 측정이므로 실제 문서 종류별 성능은 직접 측정해 확인하는 것이 필요하다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39146": {
+   "id": "https://news.hada.io/topic?id=39146",
+   "title": "Show GN: AST diff 확장과 서브에이전트를 지원하는 Rust 터미널 AI 코딩 에이전트",
+   "link": "https://news.hada.io/topic?id=39146",
+   "published": "2026-12-17T09:34:59+09:00",
+   "summary": [
+    "Rust로 만든 터미널 AI 코딩 에이전트로, 메인 코딩 도구의 사이드킥으로 리뷰나 웹 리서치에 쓰거나 메인 모델 토큰이 떨어졌을 때 대안으로 쓸 수 있도록 설계됐다. 브라우저 복붙 없이 TUI 안에서 작업이 가능하다는 점이 특징이다.",
+    "deepseek이나 strata(qwen) 같은 OpenAI 호환 API를 지원하며, AST diff 확장과 여러 서브에이전트(브라우저 제어 포함)를 사용할 수 있다. 서로 다른 모델을 섞어 오케스트레이션하는 구조도 갖췄다.",
+    "Rust로 구현되어 가볍고 빠르며, 사용자가 직접 AI가 쓸 도구를 설계하고 테스트할 수 있다. 다만 본문이 짧아 보안 검증 절차 등 세부 내용은 확인되지 않는다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39145": {
+   "id": "https://news.hada.io/topic?id=39145",
+   "title": "Sculta - AI 에이전트를 위한 1.7MB짜리 3D 모델링 엔진",
+   "link": "https://news.hada.io/topic?id=39145",
+   "published": "2026-12-17T09:30:02+09:00",
+   "summary": [
+    "AI 에이전트가 3D 모델을 생성하고, 검증하고, 수정하는 과정 을 자동화할 수 있도록 처음부터 Rust로 구현한 오픈소스 엔진",
+    "기존에는 Blender를 설치하고 Python API( bpy )로 수십 줄의 코드를 작성해야 했던 작업을 간결한 선언형 언어 Sculta-Pipe 로 처리 box(4, 2, 0.4) | cut(cyl(0.5, 1)) | bevel(vertical, 0.12) 한 줄로 직사각형 판을 만들고, 중앙에 구멍을 뚫고, 수직 모서리를 깎을 수 있음"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/": {
+   "id": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+   "title": "미 법무부, AI 해킹 확산 속 사이버 공격 피해 확인",
+   "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+   "published": "2026-12-17T10:34:34+09:00",
+   "summary": [
+    "미국 법무부(DOJ)는 비상 통신 시스템이 AI 기반 사이버 공격으로 침해되어 데이터 유출 조사를 진행 중이라고 확인했다. 공격자는 Microsoft IIS의 클래식 ASP.NET에 있는 원격 코드 실행 취약점 NemesIIS(CVE-2026-142748)를 악용했으며, 인증 없이 악성 HTTP 요청 한 번으로 코드 실행이 가능하다. Microsoft는 12월 8일 패치를 배포했다.",
+    "Gambit Security가 AI 펜테스트 프레임워크 ARTEX의 로그가 외부에 노출된 것을 계기로 침해를 발견했다. 로그상 정부 직원의 전화번호와 문자 메시지가 담긴 데이터베이스에 접근한 정황이 있고, 연방 법 집행 인력 정보도 탈취됐다는 내용이 포브스 보도로 전해졌다. DOJ는 이미 폐기 예정이던 레거시 시스템이며 현재 오프라인 상태이고 큰 서비스 장애는 없다고 밝혔다.",
+    "SOCRadar는 96개 기관에서 공격이 성공했고 92개 서버에 150개의 웹셸이 설치되었으며 38개 호스트에서 SYSTEM 권한이 획득됐다고 분석했다. Huntress는 최소 3,066개 기관의 3,395개 서버가 영향을 받았다고 보고했고, Infrawatch는 81개 미국 정부 서버가 13시간 이내에 침해됐다고 밝혔다. Reuters는 NASA, 에너지부, 국립공원관리청, 특허청 등 약 80개 정부 기관이 피해를 입었다고 전했다. IIS 패치 적용과 웹셸 점검이 시급하다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://news.ycombinator.com/item?id=50927980": {
+   "id": "https://news.ycombinator.com/item?id=50927980",
+   "title": "캐나다 C-22 법안 통과, 프라이버시 침해 우려에 기업 철수 잇따라",
+   "link": "https://news.ycombinator.com/item?id=50927980",
+   "published": "2026-12-17T08:44:46+09:00",
+   "summary": [
+    "캐나다시민자유협회(CCLA)에 따르면 C-22 법안은 정부가 메시징 앱, 스마트홈 기기, 노트북, 휴대폰 등 모든 디지털 서비스에 사법적 허가 없이 감시 도구를 넣도록 명령할 수 있게 한다. 기업은 모든 사용자의 위치, 교류 상대, 사용 앱을 추적해 최대 6개월간 보관해야 할 수 있고, 이러한 의무는 비밀리에 부과될 수 있다.",
+    "같은 날 정부는 AI 기반 사이버 공격으로 핵심 기업과 기반시설이 마비될 수 있다며 시민들에게 현금과 생필품을 비축하라고 권고했다. 법안은 야당 전원의 반대 속에 통과됐다.",
+    "캐나다 VPN 업체 Windscribe는 이 법에 따르지 않겠다며 캐나다에서 철수한다고 발표했다. 사용자 프라이버시에 직접 영향을 주는 법 개정이므로, 캐나다 기반 서비스 이용자와 기업은 데이터 보관 정책과 대체 수단을 점검해야 한다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.ycombinator.com/item?id=50927814": {
+   "id": "https://news.ycombinator.com/item?id=50927814",
+   "title": "I don't want your goddamn Claude output",
+   "link": "https://news.ycombinator.com/item?id=50927814",
+   "published": "2026-12-17T08:28:40+09:00",
+   "summary": [
+    "Jesus H Christ the number of people bombarding me with walls of text generated by their Claude is burying me alive. No, the fact that you were able to string together a sentence or two and send it as a prompt does not make you an expert or useful at anything. I don’t want to see your fucking Claude output like you’re some two year-old proudly pointing to your poo poo in the toilet. “Does this mak…"
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 1,
+   "sent": false
+  },
+  "https://dev.meta.ai/models/muse-ember": {
+   "id": "https://dev.meta.ai/models/muse-ember",
+   "title": "Meta 경량 멀티모달 모델 Muse Ember 1.1 출시",
+   "link": "https://dev.meta.ai/models/muse-ember",
+   "published": "2026-12-17T05:31:53+09:00",
+   "summary": [
+    "Meta가 대량의 에이전트 작업에 맞춘 가장 작고 비용 효율적인 멀티모달 모델 Muse Ember 1.1을 공개했다. 코드 수정, 도구 호출, 문서 추출을 병렬로 빠르게 처리하도록 설계됐으며 텍스트, 이미지, 오디오, 비디오를 기본으로 처리한다.",
+    "벤치마크에서 Muse Ember 1.1(max)은 AutomationBench-AA 42.2, Terminal-Bench 4.1-AA 54.0, Coding Agent Index-AA 46, OSWorld 2.1 75.7(partial)을 기록했다. 이전 버전 1.0(max)의 AutomationBench-AA 37.8, Terminal-Bench 41.9와 비교해 향상됐다고 밝혔다.",
+    "Cloudflare는 꼬리 지연 시간이 비교 모델보다 최대 30% 빠르다고 평가했고, You.com은 코딩 과제 p95 지연 2.2초로 오픈 웨이트 모델보다 4배에서 13배 빠르며 출력 토큰은 36~48% 적었다고 밝혔다. 대형 모델과 조합해 서브에이전트로 쓰는 구성이 실무 적용의 핵심으로 제시된다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.php.net/archive/2026.php": {
+   "id": "https://www.php.net/archive/2026.php",
+   "title": "Upcoming Critical PHP Security Release",
+   "link": "https://www.php.net/archive/2026.php",
+   "published": "2026-12-17T04:56:01+09:00",
+   "summary": [
+    "PHP 8.5.12, 8.4.27, 8.3.36, 8.2.35 보안 릴리스가 예고됐으며, 인증 없이 원격 코드 실행이 가능한 치명적 취약점 두 개를 수정한다. 웹 요청을 처리하는 모든 PHP 설치가 대상이며, PHP-FPM, Apache mod_php, php-cgi, FrankenPHP, LiteSpeed가 포함된다.",
+    "CVE-2026-109618은 메모리 부족(OOM) 처리 중 내부 요청 데이터가 부분 초기화된 상태에서 정리 과정이 잘못된 데이터를 유효하다고 판단하는 결함이다. CVE-2026-109619는 메모리 해제 후에도 요청 소유 내부 상태가 남아 같은 워커의 다음 요청이 이를 사용하는 결함이다. mod_php에서는 애플리케이션 코드가 실행되기 전 요청만으로 공격이 가능한 것이 확인되어 위험이 가장 크다.",
+    "즉시 업데이트가 권장되며, 임시 완화책으로 OOM 경로에는 memory_limit=-1과 post_max_size 제한, 세션 경로에는 session.upload_progress.enabled=0 설정과 워커 재시작이 제시됐다. PHP 8.1 이하는 더 이상 업데이트되지 않으며 7.4, 8.0, 8.1용 소스 백포트가 제공된다. 완화책만으로는 안전하지 않다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://sebastian.io/blog/tracking-ios-storage-system-data": {
+   "id": "https://sebastian.io/blog/tracking-ios-storage-system-data",
+   "title": "What's using all my System Data on iOS?",
+   "link": "https://sebastian.io/blog/tracking-ios-storage-system-data",
+   "published": "2026-12-17T01:00:10+09:00",
+   "summary": [
+    "Article URL: https://sebastian.io/blog/tracking-ios-storage-system-data Comments URL: https://news.ycombinator.com/item?id=50921498 Points: 108 # Comments: 37"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210296": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210296",
+   "title": "광안이앤씨 해킹 사고 발생…주민등록번호·계좌번호 등 개인정보 유출 가능성",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210296",
+   "published": "2026-12-17T10:54:59+09:00",
+   "summary": [
+    "전기·정보통신 공사업체 광안이앤씨가 외부 해킹으로 주민등록번호, 계좌번호, 연락처, 이메일 등 개인정보가 유출됐을 가능성이 확인됐다. 회사는 지난 8일 홈페이지와 업무 시스템에 대한 외부 불법 접근 정황을 확인했다고 공지했다.",
+    "회사는 침입 경로를 차단하고 관련 계정의 보안 조치를 진행했으며, 관계기관에 신고하고 전문기관과 함께 침해 원인을 조사하고 있다. 동일 비밀번호를 쓰는 외부 서비스의 비밀번호 변경도 권고했다.",
+    "실제 유출 여부, 피해 인원, 공격 경로는 아직 확인되지 않았다. 주민등록번호와 금융계좌 정보가 포함되어 있어 명의도용, 금융기관 사칭, 보이스피싱 등 2차 피해 우려가 크므로 관련 안내에 주의해야 한다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210295": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210295",
+   "title": "퓨쳐시스템, 라닉스와 양자보안 협력…SW·HW 융합으로 차세대 보안시장 공략",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210295",
+   "published": "2026-12-17T10:18:12+09:00",
+   "summary": [
+    "네트워크 보안 전문기업 퓨쳐시스템(대표 정원규)이 보안 반도체 전문기업 라닉스와 손잡고 소프트웨어와 하드웨어를 결합한 차세대 양자보안 제품 개발에 나선다.퓨쳐시스템은 라닉스와 양자내성암호(PQC) 및 하드웨어 기반 보안 기술을 활용한 차세대 네트워크 보안 제품 공동 사업화를 위한 업무협약(MOU)을 체결했다고 밝혔다.이번 협약은 퓨쳐시스템의 소프트웨어 기반 양자내성암호 기술에 라닉스의 보안 반도체 기술을 결합해 암호연산과 암호키 보호 역량을 강화하고, 고객의 보안 요구 수준에 따른 제품 선택의 폭을 넓히기 위해 마련됐다.미국 국립표"
+   ],
+   "source": "데일리시큐",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210294": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210294",
+   "title": "VMware Tools 인증 우회 취약점, 랜섬웨어 공격에도 악용…가상머신 보안 주의",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210294",
+   "published": "2026-12-17T09:47:37+09:00",
+   "summary": [
+    "기존 사이버 첩보 활동에 쓰였던 VMware Tools 인증 우회 취약점 CVE-2023-20867(CVSS 3.9)이 랜섬웨어 캠페인에도 악용된 것으로 CISA가 12월 15일 KEV 목록에서 분류를 갱신했다. 해당 취약점은 2023년 6월 13일 처음 공개됐다.",
+    "공격자는 먼저 ESXi 호스트의 root 권한을 확보해야 하며, 이후 취약한 VMware Tools가 설치된 가상머신에서 인증 절차를 우회해 일부 작업을 수행할 수 있다. CVSS 점수는 낮지만 가상화 인프라 침투 후 개별 가상머신으로 공격 범위를 넓히는 데 활용될 수 있다.",
+    "수정 버전은 VMware Tools 12.2.5와 리눅스용 10.3.26이다. CISA는 랜섬웨어 조직명과 피해 규모는 공개하지 않았다. ESXi 호스트 업데이트와 함께 가상머신 내 VMware Tools 버전을 점검하고, 관리자 계정 통제와 관리 네트워크 분리, 비정상 작업 모니터링을 병행해야 한다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210293": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210293",
+   "title": "8년간 숨어 있던 리눅스 커널 취약점…일반 사용자도 최고 관리자 권한 획득 가능",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210293",
+   "published": "2026-12-17T09:40:31+09:00",
+   "summary": [
+    "일반 사용자 권한의 공격자가 root 권한을 얻을 수 있는 리눅스 커널 취약점 '더티 랩(Dirty Wrap)'이 공개됐다. CVE-2026-145930으로 식별됐고 CVSS 점수는 7.8점이다. 다수 사용자가 서버를 공유하는 클라우드, 호스팅, 개발 환경에서 특히 위험하다.",
+    "취약점은 암호화 통신을 처리하는 kTLS 모듈에서 발견됐으며, 읽기 권한만 있는 파일의 메모리상 데이터를 변조할 수 있다. 취약 코드는 2018년 12월 출시된 커널 4.20부터 포함되어 약 8년간 존재했다. 특정 환경에서는 컨테이너 내부 공격자가 호스트에 접근할 가능성도 보고됐다.",
+    "커널 개발진은 14일 6.1.195, 6.6.165, 6.12.122, 6.18.68, 7.3.9 안정판에 패치를 반영했다. 현재까지 실제 악용 사례는 확인되지 않았으나, 배포판별 패치 방식이 달라 커널 버전만으로 판단하지 말고 재부팅 후 실행 커널을 확인해야 한다. 클라우드, 웹호스팅, 공용 개발서버, 컨테이너 운영 기업은 우선 적용이 필요하다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210292": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210292",
+   "title": "VMware v센터 인증 우회 취약점 실제 악용…공격자, 관리자 계정 만들고 서명키 탈취",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210292",
+   "published": "2026-12-17T09:28:32+09:00",
+   "summary": [
+    "CISA가 12월 15일 브로드컴 VMware vCenter 서버의 인증 우회 취약점(CVE-2026-123903)을 실제 악용 취약점 목록(KEV)에 등록했다. 패치 공개(11월 24일) 닷새 뒤인 11월 29일, 인터넷에 노출된 미패치 장비에서 공격이 관측됐다.",
+    "취약점은 SSO 사용자 계정과 권한을 관리하는 VMware 디렉터리 서비스에 있으며 CVSS 3.1 기준 9.8점이다. 네트워크로 접근한 공격자는 계정이나 비밀번호 없이 인증을 우회해 관리자 권한을 얻을 수 있다.",
+    "하이브프로가 분석한 vCenter 8.0.0 장비에서 공격자는 통합인증 관리자 계정을 새로 만들고 토큰 서명용 개인키를 탈취했다. 이 키로 정상 사용자처럼 토큰을 위조할 수 있으나, 위조 토큰의 실제 사용은 확인되지 않았다.",
+    "수정판은 vCenter 8.0 U3m, 9.0.2.0300, 9.1.2와 VCF 5.2.5이며, 7.0은 연장지원 계약 고객만 패치를 받을 수 있다. 패치 전 노출된 장비는 계정 생성·권한 변경 기록과 서명키 접근 흔적을 점검해야 하며, 패치만으로는 기존에 만든 계정과 유출된 키의 악용을 막을 수 없다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210291": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210291",
+   "title": "구글, 사이버보안 AI ‘제미나이 티타늄’ 공개…48시간 만에 제로데이 100건 이상 발견",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210291",
+   "published": "2026-12-17T09:11:38+09:00",
+   "summary": [
+    "구글이 사이버 방어에 특화된 AI 모델 '제미나이 티타늄(Gemini Titanium)'을 공개했다. 취약점 탐지, 악용 가능성 검증, 패치를 지원하며 초기 테스트에서 48시간 만에 제로데이 취약점 100건 이상을 발견했다.",
+    "벤치마크에서 SEC-bench Pro pass@1 92.2%로 업계 최고 수준을 기록했고, ExploitBench PLUS 임의 코드 실행(ACE) 성공률은 63.5%, ExploitBench V8은 100%였다. CWE-bench v2 패치 성능도 업계 최고 수준이라고 밝혔다.",
+    "크롬 보안팀, 위즈, 맨디언트, 구글 섹옵스 등 내부 조직이 운영 규모 시스템에서 테스트했고, 외부 보안 연구자 5곳이 참여했다. 다만 발견된 취약점의 피해 대상, 심각도, 패치 완료 여부는 공개되지 않았다.",
+    "접근은 페어윈드 비컨 파트너(핵심 인프라 운영기관, 우방국 정부, 공인 보안기업)로 제한된다. 간접 프롬프트 인젝션 공격 성공률(ASR@15)은 0.3%로 기존 제미나이 4 네온 대비 7분의 1 이하이며, 코드멘더와 위즈 레드 에이전트에도 적용될 예정이다."
+   ],
+   "source": "데일리시큐",
+   "cat": "ai",
+   "score": 5,
+   "sent": false
   }
  },
  "last_sent": "2026-12-17"
