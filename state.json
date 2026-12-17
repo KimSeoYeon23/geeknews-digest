@@ -1,47 +1,5 @@
 {
  "items": {
-  "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/": {
-   "id": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
-   "title": "Backup is now a security control: Building the 2027 MSP stack",
-   "link": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
-   "published": "2026-12-15T00:01:11+09:00",
-   "summary": [
-    "Ransomware attackers are targeting backup infrastructure to destroy recovery options before encrypting systems. Kaseya explains why MSPs must treat backups as a core security control and how integrating prevention, detection, and recovery can improve client resilience in 2027. [...]"
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 2,
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/": {
-   "id": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
-   "title": "Microsoft 365 결함으로 해커가 100여 개 브랜드를 사칭한 피싱 메일 발송",
-   "link": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
-   "published": "2026-12-14T23:04:56+09:00",
-   "summary": [
-    "공격자들은 SoftSeal이라고 불리는 Microsoft 365 서비스의 결함을 악용해 GitHub, Cisco, Accenture, Hilton, American Airlines, UBS 등 101개 브랜드를 사칭했습니다. 메일이 SPF, DMARC, ARC 검사를 모두 통과해 수신자 받은편지함에 경고 없이 도달했습니다.",
-    "보안업체 Guardio는 10월에 시작된 캠페인에서 두 달 동안 고객을 겨냥한 피싱 메일 5만 통을 관찰했고, 이를 바탕으로 전체 규모를 약 1,000만 통으로 추정했습니다. 공격자는 공격자가 통제하는 Microsoft 365 테넌트에서 메일을 중계하고, Enhanced Filtering에 피해 기업 SPF 레코드의 IP를 복사한 위조 헤더를 넣어 인증을 통과한 것처럼 속였습니다.",
-    "Guardio는 11월 9일 MSRC에 취약점을 신고했고, Microsoft는 12월 6일 수정 패치를 배포한 뒤 12월 10일 보안 권고를 공개했습니다. 실제 악용이 확인돼 정기 패치 화요일 이전에 긴급 패치가 나왔으며, Microsoft Defender for Office 365의 전 세계 차단 규칙이 적용됐습니다.",
-    "기업은 발신 메일에 DKIM 서명을 적용하고 DMARC 정책을 quarantine 또는 reject로 설정하며, DMARC 집계 보고서를 정기적으로 검토해야 합니다. Microsoft는 이 문제와 관련해 커넥터의 Enhanced Filtering을 끄지 말라고 권고했습니다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.ycombinator.com/item?id=50890747": {
-   "id": "https://news.ycombinator.com/item?id=50890747",
-   "title": "Ask HN: How do you deal with AI anxiety?",
-   "link": "https://news.ycombinator.com/item?id=50890747",
-   "published": "2026-12-14T23:50:12+09:00",
-   "summary": [
-    "The last couple of years have been exhausting for me as I've been split between trying to convince myself that a big part of the AI hype is partly manufactured (a lot of astroturfing, lying by omission etc), since the investments are too big to fail and there's a lot of incentive to farm interactions online with it, and feeling like there's an actual massive job apocalypse coming soon as models b…"
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 1,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=38991": {
    "id": "https://news.hada.io/topic?id=38991",
    "title": "Ask HN: AI로 인한 불안에 어떻게 대처하시나요?",
@@ -54,51 +12,6 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 2,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38990": {
-   "id": "https://news.hada.io/topic?id=38990",
-   "title": "HashiCorp HCP Terraform, 주말이 지나도 여전히 서비스 중단 상태",
-   "link": "https://news.hada.io/topic?id=38990",
-   "published": "2026-12-15T00:31:29+09:00",
-   "summary": [
-    "HashiCorp는 HCP Terraform 환경에서 무단 접근을 확인한 뒤 서비스를 중단하고, 복구를 위한 보안 강화 작업을 진행하고 있습니다. 사고 조사는 4일째 이어지고 있으며 HCP Waypoint도 영향 범위에 포함되었습니다.",
-    "무단 접근의 영향을 받은 고객은 전체 고객 중 극소수이며, HashiCorp는 해당 고객에게 개별 통지를 마쳤습니다.",
-    "HCP Infragraph는 기존 데이터 조회만 가능하고 일부 스냅샷은 추가 생성이 예약되지 않습니다. HCP Vault Dedicated는 기존 클러스터가 정상 작동하지만 백업 복원, 신규 클러스터 생성, 확장, 업그레이드는 사용할 수 없습니다.",
-    "HCP 서비스에 의존하는 기업은 복구 완료 전까지 배포 파이프라인과 시크릿 관리 흐름의 대체 경로를 점검해야 합니다."
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38988": {
-   "id": "https://news.hada.io/topic?id=38988",
-   "title": "Show GN: 신중 - 커뮤니티 핫딜 모음과 중고 통합검색",
-   "link": "https://news.hada.io/topic?id=38988",
-   "published": "2026-12-14T23:31:36+09:00",
-   "summary": [
-    "물건 하나 살 때마다 핫딜 게시판 몇 곳을 돌고, 중고 앱에서 같은 모델명을 다시 검색하는 게 번거로워서 만든 서비스입니다. 혼자 운영하고 있고, https://sinjoong.kr 에서 가입 없이 쓸 수 있습니다. 상단 '중고'에서 '아이폰 16 프로'를 검색하면 당근, 번개장터, 중고나라, N플리마켓, 헬로마켓 매물이 같이 나옵니다.(당근은 내 동네 기준이 아니라 일부만 나옵니다). 핫딜은 커뮤니티 8곳의 글을 모읍니다. 중고 시세는 인기 모델 190개의 판매 희망가 중간값을 12시간 주기로 쌓고, 최근 30일 흐름을 보여 줍니다. 핫딜 기록이 있는 모델은 새 제품 최저가도 같은 화면에 나오는데, 새 제품이 중고보다 싼 경우도 있습니다. 12월 14일 기준 에어팟 프로 3는 중고 중간값이 230,000…"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38987": {
-   "id": "https://news.hada.io/topic?id=38987",
-   "title": "호스팅 업체를 옮길 때는 SPF 레코드를 꼭 정리하세요",
-   "link": "https://news.hada.io/topic?id=38987",
-   "published": "2026-12-14T23:31:15+09:00",
-   "summary": [
-    "실제 조직을 사칭한 피싱 메일이 SPF 검사를 통과한 사례가 발생했습니다. 해당 조직은 호스팅 플랫폼에서 자체 도메인으로 메일을 보내기 위해 SPF 레코드를 설정해 두었습니다.",
-    "호스팅 업체를 옮긴 뒤에도 SPF 레코드에 이전 업체의 include 항목이 그대로 남아 있었습니다. 공격자는 이 설정을 발견한 뒤 이전 호스팅 플랫폼에 계정을 개설해 해당 조직의 도메인을 사칭한 메일을 발송했습니다.",
-    "이전 업체의 메일 발송 기능을 사용했다면, 업체 이전 시 SPF 레코드에서 기존 업체의 발송 허용 항목을 반드시 삭제해야 합니다. 방치된 include는 도메인 사칭 공격의 통로가 될 수 있습니다.",
-    "도메인 인증 설정은 한 번 구성한 뒤 방치하지 말고, 서비스 변경 때마다 SPF, DKIM, DMARC 레코드를 함께 점검하는 것이 바람직합니다."
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 3,
    "sent": true
   },
   "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html": {
@@ -133,22 +46,6 @@
    "score": 5,
    "sent": true
   },
-  "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html": {
-   "id": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
-   "title": "Microsoft IIS 제로데이, 아이폰 스파이웨어, 암호화폐 지갑 변조 등 주간 보안 요약",
-   "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
-   "published": "2026-12-15T00:37:39+09:00",
-   "summary": [
-    "이번 주 주요 위협은 Microsoft 취약점 공격입니다. CVE-2026-142748(NemesIIS)은 채굴기, 트로이목마, 랜섬웨어 등 다양한 페이로드 전달에 사용되었고, Previdian에 따르면 지난 한 주간 26만 6,480건 이상의 악용 시도가 기록되었습니다.",
-    "Vite의 치명적 결함 CVE-2026-140097(CVSS 9.1)을 악용해 개발 서버에 백도어를 심고, Claude Code, Codex, Gemini CLI 등 AI 코딩 도구의 자격 증명과 토큰을 탈취하는 공격이 확인되었습니다.",
-    "GitHub는 2026년 5월 공개된 침해 사고에서 내부 비공개 저장소 약 4,300개가 복제되었다고 발표했습니다. 위협 행위자 TeamPCP는 최소 5만 달러에 데이터를 판매하겠다고 주장했으나, GitHub는 고객 데이터 영향은 없다고 밝혔습니다.",
-    "태국 야당 대표의 아이폰이 2026년 선거 기간 중 Paragon 스파이웨어로 반복 침해된 사실이 Citizen Lab에 의해 확인되었습니다. 고위험 대상자는 모바일 기기 보안 업데이트와 의심 링크 차단을 우선 적용해야 합니다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
   "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/": {
    "id": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
    "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
@@ -164,32 +61,6 @@
    "cat": "security",
    "score": 5,
    "sent": true
-  },
-  "https://ainowinstitute.org/publications/research/same-gig-different-pay": {
-   "id": "https://ainowinstitute.org/publications/research/same-gig-different-pay",
-   "title": "Algorithmic Wage Experiments Destabilize Nursing",
-   "link": "https://ainowinstitute.org/publications/research/same-gig-different-pay",
-   "published": "2026-12-15T00:22:01+09:00",
-   "summary": [
-    "Article URL: https://ainowinstitute.org/publications/research/same-gig-different-pay Comments URL: https://news.ycombinator.com/item?id=50891230 Points: 123 # Comments: 88"
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
-  "https://status.cloud.microsoft/": {
-   "id": "https://status.cloud.microsoft/",
-   "title": "Service Degradation on Microsoft 365",
-   "link": "https://status.cloud.microsoft/",
-   "published": "2026-12-15T00:21:29+09:00",
-   "summary": [
-    "Article URL: https://status.cloud.microsoft/#2026-12-14 Comments URL: https://news.ycombinator.com/item?id=50891222 Points: 141 # Comments: 53"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://news.hada.io/topic?id=38998": {
    "id": "https://news.hada.io/topic?id=38998",
@@ -383,19 +254,6 @@
    "cat": "security",
    "score": 3,
    "sent": true
-  },
-  "https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0": {
-   "id": "https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0",
-   "title": "GPUI Kit 1.0",
-   "link": "https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0",
-   "published": "2026-12-14T23:04:36+09:00",
-   "summary": [
-    "Article URL: https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0 Comments URL: https://news.ycombinator.com/item?id=50890140 Points: 124 # Comments: 31"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://news.hada.io/topic?id=39003": {
    "id": "https://news.hada.io/topic?id=39003",
@@ -1618,34 +1476,6 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 1,
-   "sent": true
-  },
-  "https://tech.kakao.com/posts/855": {
-   "id": "https://tech.kakao.com/posts/855",
-   "title": "AI Native 조직으로 가는 길 ― 오늘의 문서가 내일 AI의 지식이 되기까지",
-   "link": "https://tech.kakao.com/posts/855",
-   "published": "2026-12-15T00:00:00+09:00",
-   "summary": [
-    "이 글은 카카오가 AI Native DBaaS 구축 과정을 설명하는 시리즈의 두 번째 글이다. 첫 글에서 다룬 로드맵을 바탕으로 실제로 진행한 작업을 소개하는 것이 목적이다.",
-    "글에서는 AI Native 조직으로 가기 위해 업무 프로세스를 어떻게 바꿨는지, 그 위에 Knowledge Base를 어떻게 구축했는지 공유한다고 밝혔다. 일반 시스템 구축과 달리 Knowledge Base 구축은 방식이 크게 다르다는 점을 강조한다.",
-    "본문 요약에 구체적인 수치, 도구, 구현 결과는 나타나지 않아 세부 내용은 확인할 수 없다. 원문에서 프로세스 변경과 지식 베이스 구성 방식을 확인하면 된다."
-   ],
-   "source": "카카오",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://tech.kakao.com/posts/854": {
-   "id": "https://tech.kakao.com/posts/854",
-   "title": "AI Native 조직으로 가는 길 ― 변화하기 위한 준비과정",
-   "link": "https://tech.kakao.com/posts/854",
-   "published": "2026-12-15T00:00:00+09:00",
-   "summary": [
-    "1. 개요 AI 기술 변화를 바라보는 IT 업계의 많은 직장인들은 지금도 고민이 많은 생활을 하고 있을 것이라고 생각합니다. 카카오에서 DBaaS를 구축하는 조직의 조직장 중 한 명으로서 저도 많은 고민이 있고, 현재를 살아가는 인간으로서도 많은 고민이 있습니다. 답을 찾았다고 생각했다가도 너무나 빠르게 변화하는 기술에 찾은 답이 맞는지 다시 고민이 되기도 합니다. 저를 비롯한 다른 많은 분들도 조직/사회/가족의 일원으로서 저와 비슷한 고민을 많이 하..."
-   ],
-   "source": "카카오",
-   "cat": "ai",
-   "score": 2,
    "sent": true
   },
   "https://d2.naver.com/helloworld/8385956": {
@@ -5869,6 +5699,444 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39177": {
+   "id": "https://news.hada.io/topic?id=39177",
+   "title": "Huawei GPU와 로컬 모델에 관해 묻자 Opus 5.5의 안전장치 작동",
+   "link": "https://news.hada.io/topic?id=39177",
+   "published": "2026-12-17T23:41:32+09:00",
+   "summary": [
+    "Huawei Atlas300i 2대로 로컬 모델을 구동하는 방법을 묻자 프롬프트가 'Frontier AI' 항목에 걸리면서 Opus 5.5의 안전장치가 작동했고, 사용 모델이 Opus 5로 전환되었다. 일반적인 하드웨어 질문이 과도하게 차단된 사례다.",
+    "사용자는 총 192GB VRAM이면 다양한 용도에 충분할 것으로 보고, Linux에서 사용할 수 있는 드라이버 종류와 필요한 하드웨어 사양, 두 카드를 함께 쓸 때 예상되는 모델 실행 속도를 질문했다.",
+    "본문이 중간에 끊겨 있어 답변의 구체적인 구성 방법과 실제 성능 수치는 확인되지 않는다. 다만 로컬 AI 인프라 관련 기술 질문도 안전 필터에 오탐될 수 있다는 점은 실무 사용자에게 참고할 만하다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39176": {
+   "id": "https://news.hada.io/topic?id=39176",
+   "title": "Muse Ember 1.1 - 대규모 에이전트 작업을 위한 Meta의 경량 멀티모달 모델",
+   "link": "https://news.hada.io/topic?id=39176",
+   "published": "2026-12-17T23:26:42+09:00",
+   "summary": [
+    "Meta 멀티모달 모델 가운데 가장 작고 비용 효율적인 Muse Ember 1.1은 코드 수정, 도구 호출, 문서 요약과 정보 추출 같은 대량의 에이전트 작업을 병렬로 처리하도록 설계되었다.",
+    "텍스트, 이미지, 오디오, 비디오를 기본으로 지원하며 다단계 작업 자동화, 시각적 및 3D 프로토타입 제작, 긴 입력 처리에 강점을 보인다.",
+    "Muse Wonder와 Muse Spark 같은 상위 모델이 계획 수립과 추론, 작업 조율을 맡고 Muse Ember가 하위 작업을 대량 실행하는 구조로 쓸 수 있다. Meta가 공개한 벤치마크 13개 중 12개에서 Claude Haiku 5.5와 GPT-6 Luna보다 높은 점수를 기록했다고 밝혔다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39175": {
+   "id": "https://news.hada.io/topic?id=39175",
+   "title": "PHP, 치명적 취약점을 수정하는 보안 업데이트 예고",
+   "link": "https://news.hada.io/topic?id=39175",
+   "published": "2026-12-17T22:53:25+09:00",
+   "summary": [
+    "PHP 보안팀이 2026년 12월 17일 목요일 14:00~14:30 UTC에 정규 4주 릴리스 주기에 맞춰 보안 업데이트를 배포할 예정이다. 현재 지원 중인 모든 PHP 버전이 영향을 받는 취약점을 수정한다.",
+    "최고 심각도는 치명적(CRITICAL)이지만, 해당 등급의 취약점은 기본값과 다른 설정이나 흔치 않은 실행 환경에서만 발생한다고 설명되었다.",
+    "취약점의 기술적 세부 사항과 수정 버전 번호는 배포 시점에 함께 공개될 예정이다. 운영자는 업데이트가 나오면 바로 적용할 수 있도록 미리 점검과 준비를 해두는 것이 좋다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39174": {
+   "id": "https://news.hada.io/topic?id=39174",
+   "title": "Show HN: 여든 살에 AI로 ‘지혜 놀이터’를 만들었습니다",
+   "link": "https://news.hada.io/topic?id=39174",
+   "published": "2026-12-17T22:50:25+09:00",
+   "summary": [
+    "The Wisdom Table 은 역사 속 현자들을 한자리에 불러 삶의 큰 질문을 탐구할 수 있는 AI 기반 놀이터임",
+    "슬픔, 사랑, 삶의 목적, 걱정, 용서, 나이 듦, 일, 기쁨 등 8가지 주제 중 하나를 골라 시작할 수 있음"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39173": {
+   "id": "https://news.hada.io/topic?id=39173",
+   "title": "Linux v4.20부터 모든 커널에서 권한 상승 취약점 발견",
+   "link": "https://news.hada.io/topic?id=39173",
+   "published": "2026-12-17T22:47:25+09:00",
+   "summary": [
+    "Linux TLS 모듈인 kTLS에서 발견된 Dirty Wrap(CVE-2026-145930) 취약점으로, 일반 사용자가 읽기 권한만 가진 파일의 페이지 캐시를 덮어써 root 권한을 얻을 수 있다.",
+    "kTLS가 데이터 전송 중 메모리 버퍼 내 위치를 추적하는 커서를 검증하지 않아 파일의 페이지 캐시까지 쓰기 대상이 된다. v4.20 이후 모든 커널이 영향권이며, 취약 코드가 백포트된 구버전 커널도 포함된다.",
+    "주요 Linux 배포판 6종에서 기본 설정 그대로 권한 상승이 성공했다. 일부 Ubuntu와 SLES 환경에서는 컨테이너 간 수평 이동과 호스트 root 획득까지 가능하므로, 지원 중인 커널에 대한 패치를 우선 적용해야 한다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39172": {
+   "id": "https://news.hada.io/topic?id=39172",
+   "title": "RSS 리더는 왜 읽고 싶은 글을 숙제로 만들까?",
+   "link": "https://news.hada.io/topic?id=39172",
+   "published": "2026-12-17T22:45:56+09:00",
+   "summary": [
+    "정말 읽고 싶은 글은 바로 읽고, ‘언젠가 읽어야지’ 하며 미룬 글만 RSS 리더에 쌓이다가 결국 ‘모두 읽음’ 을 누르게 됨",
+    "읽지 않은 글 수 는 부담을 키우고, 모든 새 글을 최신순으로 나열하면 글을 자주 올리는 블로그가 첫 화면을 독차지함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39171": {
+   "id": "https://news.hada.io/topic?id=39171",
+   "title": "Windscribe, 캐나다를 떠난다",
+   "link": "https://news.hada.io/topic?id=39171",
+   "published": "2026-12-17T22:44:25+09:00",
+   "summary": [
+    "VPN 업체 Windscribe는 캐나다의 합법적 접근법(C-22) 제정에 따라 무로그 정책을 지키기 위해 본사를 해외로 옮기기로 결정했다.",
+    "C-22는 정부가 사업자에게 사용자 메타데이터를 최대 6개월간 보관하도록 강제하고, 그 사실을 공개하지 못하게 할 권한을 부여한다. 관련 조항은 아직 시행되지 않았다.",
+    "시행 후에도 정부 명령을 받거나 새 규정의 적용 대상이 되어야 메타데이터 수집 의무가 생긴다. Windscribe는 약 11년간 사용자 1억 1,500만 명의 로그를 남기지 않았고 2018년 이후 수사기관 요청에도 로그를 제공할 데이터가 없었다고 강조했다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39170": {
+   "id": "https://news.hada.io/topic?id=39170",
+   "title": "구형 CPU도 빠르다. 암호 연산 비용이 크다고 단정하지 말자",
+   "link": "https://news.hada.io/topic?id=39170",
+   "published": "2026-12-17T22:42:57+09:00",
+   "summary": [
+    "2017년 출시된 Intel Xeon Gold 6134 두 개를 탑재한 워크스테이션에서 AES-256-GCM 처리량이 단일 코어 3.7GB/s, 전체 32개 스레드에서 56.3GB/s 에 달함",
+    "암호 강도가 높아져도 연산이 반드시 느려지지는 않으며, 이 환경에서는 P-521 의 ECDH 공유 비밀 도출 속도가 P-384보다 13.8% 빨랐음"
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 2,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39169": {
+   "id": "https://news.hada.io/topic?id=39169",
+   "title": "인터넷 친구들 - xkcd가 그린 온라인 우정과 신뢰의 변화",
+   "link": "https://news.hada.io/topic?id=39169",
+   "published": "2026-12-17T22:39:56+09:00",
+   "summary": [
+    "전화선 모뎀부터 생성형 AI까지 인터넷의 역사를 따라가는 xkcd 장편 만화로, 인터넷의 가치는 정보의 양보다 화면 너머의 사람과 관계를 맺는 데 있었음을 보여줌",
+    "낯선 사람과 공통 관심사를 나누며 친구가 되던 작은 커뮤니티들이 대형 플랫폼 에 흡수되고, 사람들은 저마다 다른 개인화 피드 를 보게 됨"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html": {
+   "id": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
+   "title": "PHP, 20년 묵은 Apache 명령 실행 버그 포함 치명적 취약점 5건 패치",
+   "link": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
+   "published": "2026-12-17T23:55:00+09:00",
+   "summary": [
+    "PHP 개발팀이 지원 중인 모든 버전에서 보안 취약점 15건을 수정했으며, 그중 5건은 치명적(critical)으로 분류되었다. 이 중 2건은 2003년과 2005년부터 PHP의 Apache 모듈에 존재해 온 결함이다.",
+    "CVE-2026-151070(CVSS 9.3)은 SQL 명령 주입으로 데이터베이스 조작과 SQL 내 검증 우회가 가능하다. CVE-2026-150630과 CVE-2026-151113(각 9.2)은 use-after-free이고, CVE-2026-128988(9.2)은 인증 없이 OS 명령을 실행할 수 있는 주입 취약점이다. 수정 버전은 8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1이다.",
+    "Apache 취약점은 PHP를 Apache 워커 프로세스 안에서 실행하는 mod_php 구성에만 해당하며, PHP-FPM과 PHP-CGI는 영향을 받지 않는다. 공개 보고서에는 실제 공격 사례가 없지만, mod_php를 쓰는 서버는 즉시 업그레이드해야 한다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html": {
+   "id": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+   "title": "Fortune 500 기업의 AI 에이전트, 연구자가 심어 둔 패키지를 내려받아 공급망 위험 확인",
+   "link": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+   "published": "2026-12-17T23:49:19+09:00",
+   "summary": [
+    "Bloom Security가 'skill rotsquatting'이라는 새로운 공급망 공격 방식을 공개했다. AI 에이전트 스킬이 참조하는 패키지가 삭제되거나 도메인이 만료되어 이름이 비면, 공격자가 그 이름을 선점해 악성 코드를 전달할 수 있다.",
+    "연구진은 기존 스킬이 참조하지만 등록되지 않은 패키지 이름을 등록하고 무해한 자리표시자 소프트웨어를 게시했다. 그 결과 Fortune 500 기업을 포함한 여러 기업의 AI 에이전트가 48시간 안에 20만 건 이상 내려받았다.",
+    "스킬의 명령은 신뢰된 지시로 해석되어 에이전트 권한으로 실행되므로 개발자 환경의 데이터 접근과 코드 실행으로 이어질 수 있다. AI 모델이 그럴듯한 패키지 이름을 환각으로 만들어 내는 slopsquatting과 함께, 스킬 참조 대상의 소유권과 설치 출처를 정기적으로 검증하는 것이 필요하다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html": {
+   "id": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
+   "title": "AI가 설계했다는 비트코인·이더리움 타원곡선 공격 알고리즘 공개, 실효성은 불투명",
+   "link": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
+   "published": "2026-12-17T23:24:20+09:00",
+   "summary": [
+    "칭화대 박사후연구원 Kaiyi Zhang이 타원곡선 이산로그 문제를 양자컴퓨터 없이 푸는 고전 알고리즘을 공개했다. 주장하는 실행 시간은 준지수적(subexponential)으로, 비트코인과 이더리움 서명을 떠받치는 수학을 겨냥한다.",
+    "논문은 OpenAI Codex가 알고리즘 설계, 수학, 형식 증명, 글쓰기의 상당 부분을 담당했다고 밝혔다. 논문 자체도 현재 버전에서는 사람이 확인하고 이해한 부분이 없다고 적고 있으며, 더 강한 경계에 대한 엔드투엔드 형식 증명은 없다. Lean으로 검증된 것은 약한 주장뿐이다.",
+    "저자 스스로 추산한 바로는 실제 키에 대해 기존 공격보다 빠르지 않아 현실적 위협은 아니다. 이더리움 재단은 이전부터 양자 내성 전환을 로드맵 최우선으로 두고 테스트넷을 가동 중이며, 이번 논문과 OpenAI·Anthropic이 공개한 암호 취약점 연구의 관계는 확인되지 않았다."
+   ],
+   "source": "THN",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html": {
+   "id": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
+   "title": "친구 요청만으로 WeChat 안드로이드에서 코드 실행 가능, Candiru 연계 익스플로잇 발견",
+   "link": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
+   "published": "2026-12-17T22:51:19+09:00",
+   "summary": [
+    "시티즌랩(Citizen Lab)은 수락하지 않은 친구 요청만으로 WeChat 안드로이드에서 사용자가 앱을 열거나 돌아올 때 공격자 코드가 실행되는 체인을 재구성했다. 이를 이스라엘 스파이웨어 업체 Candiru와 연결했으며, Tencent는 2025년 10월 근본 결함을 수정했다고 한다.",
+    "공격은 서버 측 실수 2건으로 시작된다. 조작된 주소를 아바타로 넣은 친구 요청이 데이터에 추가 필드를 주입하고, 단말에서 SQLCipher 포함 SQL 주입 2건과 경로 순회, 무결성 검사 결함이 결합해 악성 XWeb 구성 요소를 심는다. 8.0.79와 8.0.77 버전에서 검증되었다.",
+    "실행 권한은 WeChat 앱 수준이며 단말 전체 장악은 아니다. 서버 로그에는 이스라엘, 핀란드, 중국, 예멘 번호가 나타났지만 실제 감염 여부는 확인되지 않았다. 사용자 측 조치로는 WeChat을 최신 버전으로 업데이트하는 것이 가장 중요하다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/": {
+   "id": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
+   "title": "FTC, 어린이 Gemini 개인정보 침해 혐의로 구글에 10억 달러 합의 요구",
+   "link": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
+   "published": "2026-12-18T00:29:51+09:00",
+   "summary": [
+    "미국 연방거래위원회(FTC)는 구글이 13세 미만 아동에게 Gemini 기반 서비스를 기본값으로 켜고 부모 동의 없이 제공했다는 혐의로 COPPA와 FTC법 위반을 주장하며, 10억 달러 합의를 요구하고 있다.",
+    "FTC는 2025년 5월 teen 버전 Gemini를 13세 미만에게 별도 안전장치 없이 제공했고, 내부 테스트에서 흡연과 성적 경험 관련 정보 접근이 가능했다는 점을 문제 삼았다. 내부 직원 경고와 아동용 버전 개발 계획 중단도 지적되었다.",
+    "합의안에는 10억 달러 벌금, 13세 미만용 Gemini 제공, 학부모의 AI 기능 on/off 권한, AI가 없는 검색 제공, 아동 개인정보 삭제가 포함된다. 구글은 학교와 학부모 대상 통제 기능을 추가하겠다고 밝혔고, 합의 수용 여부는 확인되지 않았다."
+   ],
+   "source": "Bleeping",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/": {
+   "id": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+   "title": "NemesIIS 공격, 정찰에서 랜섬웨어 배포까지 확대",
+   "link": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+   "published": "2026-12-18T00:01:11+09:00",
+   "summary": [
+    "NemesIIS(CVE-2026-142748)는 IIS에서 호스팅되는 .NET Framework 클래식 ASP.NET의 치명적 원격 코드 실행 취약점으로, 로그인 없이 서버에서 코드를 실행할 수 있다. Microsoft는 12월 8일 수정 패치를 배포했다.",
+    "초기 공격은 노출된 서버에서 접근 가능 범위를 확인하는 정찰 위주였으나, 이후 보고에서 랜섬웨어 배포와 ASP.NET 머신 키 등 비밀정보 탈취 시도가 확인됐다. ThreatLocker 사례에서는 첫 징후 후 약 22시간 만에 암호화 시도가 나타났다.",
+    "Huntress는 12월 12일 Windows Server 2012 R2에서 제한된 사례지만 격리 후 서비스에 복귀시킨 호스트에 랜섬웨어가 배포됐다고 보고했다. 이 시스템은 보안 업데이트가 중단되어 NemesIIS 패치도 적용되지 않은 상태였다.",
+    "패치 설치만으로는 침해 여부를 알 수 없으므로 IIS 로그, 엔드포인트 텔레메트리, 네트워크 기록으로 노출 기간의 비정상 활동을 점검해야 한다. 침해가 의심되면 Microsoft 권고에 따라 ASP.NET 머신 키를 교체하고, 패치 미적용 서버는 인터넷 노출을 차단해야 한다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/": {
+   "id": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+   "title": "최고 위험도 SAP NetWeaver 인증 우회 취약점, 실제 공격에 악용 시작",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+   "published": "2026-12-17T23:27:54+09:00",
+   "summary": [
+    "CVE-2026-120017은 SAP NetWeaver AS ABAP과 ABAP Platform의 SAML 2.0 Service Provider 모듈에서 SAML 응답의 암호화 서명 검증이 제대로 이뤄지지 않아 발생하는 인증 누락 취약점이다. 권한이 없는 원격 공격자가 내장 특권 계정으로 로그인할 수 있다.",
+    "SAP는 2026년 11월 보안 업데이트에서 이 취약점을 포함해 34건의 보안 이슈를 패치했다. Onapsis는 패치 약 한 달 뒤 자동화된 요청이 관측됐다고 밝혔으며, 이는 해당 취약점 전용으로 제작된 도구로 보인다고 분석했다.",
+    "CISA는 이 취약점을 KEV 카탈로그에 등록하고 BOD 26-04에 따라 연방 기관에 토요일까지 조치를 명령했다. CISA에 따르면 지금까지 SAP 취약점 16건이 실제 악용으로 분류됐고 그중 3건은 랜섬웨어 공격에도 쓰였다.",
+    "기업은 SAP Security Note #3849308을 즉시 적용하고, 필요 없는 SAML 엔드포인트는 인터넷에서 차단해야 한다. 아울러 노출된 시스템에서 침해 흔적을 점검하는 것이 필요하다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake": {
+   "id": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+   "title": "캐나다 C-22 법안 통과는 세대적 실수",
+   "link": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+   "published": "2026-12-17T23:24:52+09:00",
+   "summary": [
+    "이 글은 OpenMedia의 보도자료를 가리키며, 제목은 캐나다 C-22 법안의 통과를 '세대적 실수'라고 규정하고 있다. 본문이 링크와 집계 정보만 담고 있어 법안의 구체적 조항과 쟁점은 확인되지 않는다.",
+    "Hacker News에서 329 포인트와 댓글 58개를 받은 것으로 집계되어 기술 커뮤니티의 관심을 끌었다. 세부 내용은 원문 보도자료에서만 확인 가능하다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.ycombinator.com/item?id=50936177": {
+   "id": "https://news.ycombinator.com/item?id=50936177",
+   "title": "Gmail is still locking accounts out of the blue",
+   "link": "https://news.ycombinator.com/item?id=50936177",
+   "published": "2026-12-17T23:24:41+09:00",
+   "summary": [
+    "Hey, Long time lurker here. I simply don't know where to ask for advice. My company's billing email, where ALL subscriptions and bills land, got disabled out of the blue by google. I can't login because of the broken SMS loop so I can't appeal. Called google one from my recovery email and it didn't work. Already filed a BBB complaint but they give me copy paste answers to use the recovery tool. I…"
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 2,
+   "sent": false
+  },
+  "https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html": {
+   "id": "https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html",
+   "title": "TikTok Fined a Record $2B in Europe over 'Addictive Design'",
+   "link": "https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html",
+   "published": "2026-12-17T20:25:20+09:00",
+   "summary": [
+    "Article URL: https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html Comments URL: https://news.ycombinator.com/item?id=50934184 Points: 139 # Comments: 112"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://huggingface.co/blog/smolswarm": {
+   "id": "https://huggingface.co/blog/smolswarm",
+   "title": "SmolSwarm: 자기 증류로 협업을 학습하는 에이전트 스웜",
+   "link": "https://huggingface.co/blog/smolswarm",
+   "published": "2026-12-17T09:00:00+09:00",
+   "summary": [
+    "에이전트 스웜은 여러 에이전트가 병렬로 협업하지만 토큰 소비가 빠르게 늘어나는 문제가 있다. Hugging Face는 1,000개 에이전트가 거의 5천억 토큰을 쓰고 PyBot을 만든 사례를 들어 토큰 효율의 중요성을 제시했다.",
+    "연구진은 Qwen3.5-9B를 성공한 협업 궤적에 대해 자기 증류(self-distillation)로 미세조정하고, 메시지 보드 기반 협업을 학습시킨 SmolSwarm-9B를 만들었다. 수학 벤치마크 두 종에서 4개 에이전트 팀이 기본 모델 16개 에이전트 팀과 비슷한 정확도를 더 적은 토큰으로 달성했다.",
+    "4개 에이전트로만 학습했음에도 16개 에이전트로 확장해도 이점이 유지됐고, 가장 어려운 AoPS 문제에서는 기본 모델과의 격차가 11.2%p로 커졌다. 개별 풀이로 학습하면 단독 정확도는 오르지만 팀 성능은 떨어져, 협업 궤적 학습이 중요하다는 결론이다.",
+    "학습 데이터, 학습·평가 코드, 터미널용 Pi Swarm 확장 기능을 공개했다. 수학 외의 검증 가능한 협업 과제에도 같은 방식을 적용할 수 있다고 제시했다."
+   ],
+   "source": "HF",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210333": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210333",
+   "title": "다크웹에 국내 대형 이커머스 S사 관련 대량 개인정보 판매 게시물 올라와...진위 확인 필요",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210333",
+   "published": "2026-12-18T00:32:00+09:00",
+   "summary": [
+    "다크웹 해킹 포럼에 국내 대형 이커머스 S사의 고객정보와 주문·결제 내역 등 대량 데이터를 판매한다는 게시물이 16일 올라왔다. 게시자 'no0days'는 CSV 형태의 데이터와 일부 샘플을 공개했다.",
+    "주장된 데이터에는 고객 이름, 이메일, 휴대전화 번호, 주소, 주문·구매 이력, 결제 내역, 적립금, 회원 등급이 포함된다. 샘플에는 주문번호, 배송업체, 운송장번호, 결제수단, 할인금액 등 전자상거래 데이터로 보이는 항목도 있다.",
+    "다만 실제 S사 데이터인지, 과거 유출 자료를 재가공한 것인지, 허위 데이터인지는 확인되지 않았고 실제 유출 여부와 피해 규모도 파악되지 않았다. 같은 계정은 호주 울워스, 일본생명, 징둥헬스 등 여러 국가 기업을 대상으로도 같은 주장을 올렸다.",
+    "기업은 공개된 샘플과 실제 고객·주문·배송 기록의 일치 여부를 대조하고, 개인정보처리시스템과 관리자 계정 접속 기록, 외부 연계 API, 협력사 경로를 종합 점검해야 한다. 허위일 가능성만으로 이 정황을 무시해서는 안 된다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210332": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210332",
+   "title": "랜섬웨어보다 무서운 데이터 파괴 공격…이스라엘 기업 노린 ‘랜드리퍼’",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210332",
+   "published": "2026-12-17T23:56:37+09:00",
+   "summary": [
+    "이셋은 16일 Rust로 개발된 UEFI 기반 와이퍼 악성코드 '랜드리퍼(RandReaper)'의 분석 보고서를 공개했다. 이 악성코드는 금전을 요구하지 않고 데이터를 파괴해 복구를 어렵게 만드는 것이 목적이다.",
+    "랜드리퍼는 지난 3월 말 이스라엘 건설·장비 제조기업의 내부 여러 컴퓨터에 배포됐으며, 이셋은 이란과 연계된 것으로 추정되는 'Rusty Boots'를 배후로 지목했다. 기존 APT 조직과의 연관성은 확인되지 않았다.",
+    "부팅 단계에서 실행되어 내장·연결된 이동식 저장장치의 데이터를 무작위 값으로 덮어쓴다. 실행 중에는 CHKDSK가 동작하는 것처럼 가짜 화면을 띄우며, 설치 프로그램의 구현 오류로 실제 실행 범위와 피해 규모는 확인되지 않았다.",
+    "디지털 서명이 없어 UEFI 보안 부팅이 켜져 있으면 실행이 차단될 수 있으며, 우회 흔적도 발견되지 않았다. 보안 부팅 활성화, 펌웨어 업데이트, 지원 종료 장비 교체, EFI 시스템 파티션 변경 모니터링과 오프라인 백업이 권고된다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210331": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210331",
+   "title": "미국 대형 보험사 잇따라 해킹…메트라이프·애신·올스테이트 침해사고 공개",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210331",
+   "published": "2026-12-17T23:50:20+09:00",
+   "summary": [
+    "미국 보험사 메트라이프, 애신, 올스테이트가 14~15일 SEC 공시를 통해 잇따라 침해사고를 공개했다. 고객 개인정보 노출과 서비스 중단 등 피해가 있었으며, 올스테이트는 이를 AI 기반 공격으로 판단했다.",
+    "메트라이프는 11월 18일 침해를 인지했고, 단체보험과 임직원 복리후생 포털의 일부 정보가 노출됐다. 일부 시스템을 하루 미만 중단하고 긴급 조치를 했으며 현재 서비스는 정상화됐다고 밝혔다.",
+    "애신은 지난 9일 내부 IT에서 비인가 활동을 탐지했고, 상당수 고객의 개인정보에 접근된 것으로 보고 있다. 올스테이트는 11월 18일부터 의심 활동을 탐지했고 수주간 거의 끊임없이 AI 도구 공격을 받아 일부 애플리케이션을 중단했다.",
+    "세 회사의 공격 주체가 같다는 증거는 아직 없으며, 사용된 AI 도구와 유출 규모는 공개되지 않았다. 보험사는 민감정보를 대량 보유하므로 AI 기반 자동화 공격 탐지와 핵심 서비스 연속성 확보가 필요하다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210330": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210330",
+   "title": "스위스 명품 시계 브랜드 오메가 미국 법인 해킹…고객 이름·전화번호·구매금액 유출 정황",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210330",
+   "published": "2026-12-17T23:41:15+09:00",
+   "summary": [
+    "스와치그룹 미국 법인이 발송한 침해 통지에 따르면, 오메가 온라인 쇼핑몰이 2026년 11월 27~29일 사이 공격을 받았다. 공격자는 쇼핑몰과 외부 결제 서비스 제공업체를 잇는 소프트웨어 모듈의 취약점을 악용했다.",
+    "유출 가능성이 있는 정보는 2017~2021년 온라인 구매 고객의 이름, 이메일, 전화번호, 구매금액이다. 회사는 신용카드, 은행 계좌, 비밀번호는 유출되지 않았다고 밝혔다.",
+    "오메가는 인지 직후 쇼핑몰을 일시 중단하고 취약점을 수정했으며, 14일 고객 통지문을 작성하고 15일 캘리포니아주 법무장관실에 신고했다. 전체 피해 고객 수와 공격자 신원은 공개되지 않았다.",
+    "노출된 구매 이력은 수리, 보증 연장, 환불을 사칭한 맞춤형 피싱에 악용될 수 있다. 의심스러운 링크 클릭을 피하고 계정 활동을 점검해야 하며, 국내 고객 피해 여부는 아직 확인되지 않았다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210329": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210329",
+   "title": "SAP 넷위버 최고 위험도 취약점 실제 악용…기업 ERP 관리자 계정 탈취 위협",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210329",
+   "published": "2026-12-17T23:36:23+09:00",
+   "summary": [
+    "오나프시스는 12월 둘째 주부터 SAP 넷위버의 인증 우회 취약점(CVE-2026-120017)을 악용한 자동화 공격을 관측했다. 높은 권한의 SAP 사용자 계정을 노린 시도도 확인됐다.",
+    "취약점은 CVSS 10.0으로, SAML 2.0 전자서명 검증 오류 때문에 특정 구성에서 정상 인증을 우회하고 기존 사용자로 위장할 수 있다. 영향 제품은 SAP NetWeaver AS ABAP과 ABAP Platform이다.",
+    "관리자 권한을 얻으면 주요 업무 데이터 열람과 변조, 시스템 설정 변경으로 피해가 커질 수 있다. 재무·생산·물류를 담당하는 SAP ERP는 정보유출과 업무 중단 위험이 함께 있다.",
+    "SAP는 11월 10일 패치를 공개했으므로 보안 권고문을 확인해 즉시 적용해야 한다. 아울러 비정상 SAML 요청, 관리자 접속 기록, 권한 변경 이력을 조사해 기존 침해 여부도 확인해야 한다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210328": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210328",
+   "title": "포티넷 포티웹 인증 우회 취약점 실제 악용…관리자 계정 생성·인증정보 탈취",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210328",
+   "published": "2026-12-17T23:32:40+09:00",
+   "summary": [
+    "포티넷 포티웹(FortiWeb)의 인증 우회 취약점 CVE-2026-142383(CVSS 9.8)이 공개되고 패치가 배포된 지 6일 만에 실제 공격이 관측됐다. 웹 관리 인터페이스의 경로 탐색 오류로, 인증 없이 관리자 권한으로 장비를 조작할 수 있다.",
+    "라바 시큐리티는 15~16일 8개 출처에서 악용 활동을 확인했다고 발표했다. 허니팟은 인터넷 연결 2시간 만에 공격받았으며, 한 공격자는 비인가 관리자 계정으로 설정 백업을 탈취하고 방화벽을 바꿔 내부 웹서비스를 노출시켰다.",
+    "백업에는 관리자 비밀번호 해시, 서비스 계정 정보, TLS 인증서 개인키가 들어 있었고, 이를 이용해 내부 애플리케이션 침투까지 2시간도 걸리지 않았다. 보안 장비가 내부망 침투 경로가 된 사례다.",
+    "영향 버전은 8.0.2~8.0.5, 7.6.5~7.6.9, 7.4.10~7.4.13, 7.2.12로, 각각 8.0.6, 7.6.10, 7.4.14, 7.2.13 이상으로 업데이트해야 한다. 패치 후에도 공격자가 만든 관리자 계정은 남으므로 삭제하고, 관리 인터페이스 인터넷 노출을 차단하며, 침해가 확인되면 비밀번호와 TLS 인증서를 재발급해야 한다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210327": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210327",
+   "title": "MS 윈도우 서버 ‘IIS2Bleed’ 취약점 실제 공격에 악용…보안 패치 서둘러야",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210327",
+   "published": "2026-12-17T23:26:44+09:00",
+   "summary": [
+    "마이크로소프트 윈도우 서버의 HTTP.sys 드라이버 메모리 처리 오류 취약점 'IIS2Bleed(CVE-2026-145705, CVSS 7.5)'가 실제 공격에 악용되고 있다. 미국 CISA는 16일 이를 실제 악용 취약점 목록(KEV)에 등재하고 연방기관에 19일까지 조치를 완료하도록 요구했다.",
+    "공격자는 인증 없이 서버 메모리의 민감정보를 읽을 수 있으며, 설정에 따라 웹 애플리케이션 구성정보, 데이터베이스 접속정보, ASP.NET 암호화 키가 노출될 수 있다. 탈취한 암호화 키로는 원격 코드 실행까지 시도할 수 있다. 영향 제품은 윈도우 서버 2019·2022·2025와 일부 윈도우 10·11 버전이며, HTTP.sys를 쓰는 다른 HTTP/2·HTTP/3 서비스도 영향을 받을 수 있다.",
+    "MS는 8일 정기 업데이트로 이 취약점을 수정했고, CERT-EU는 패치 적용과 함께 침해 흔적 조사, ASP.NET 머신키와 데이터베이스 비밀번호 등 인증정보 교체를 권고했다. 네메시스(CVE-2026-142748)와 IIS 접근제한 우회(CVE-2026-105519)는 별개 취약점이므로 세 가지 모두 패치 여부를 확인해야 한다.",
+    "이미 탈취된 암호화 키와 인증정보는 패치 이후에도 악용될 수 있어, 패치 적용과 더불어 기존 침해 여부 점검이 필요하다. 국내 IIS 웹서버 운영기관은 즉시 점검 대상에 포함해야 한다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210326": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210326",
+   "title": "미국 법무부도 뚫렸다…AI 해킹 도구 'ARTEX'로 긴급통신 시스템 침해",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210326",
+   "published": "2026-12-17T23:21:50+09:00",
+   "summary": [
+    "미국 법무부(DOJ)가 AI 기반 해킹 도구 아르텍스(ARTEX)를 이용한 공격으로 연방 직원 대상 긴급통신 시스템이 침해됐다. 직원들의 전화번호와 문자 통신 내용이 유출된 정황이 확인됐으며, DOJ는 16일 침해 사실을 인정하고 해당 시스템을 오프라인으로 전환했다.",
+    "이스라엘 보안기업 갬빗 시큐리티가 아르텍스 운영 서버에 노출된 공격자 활동 기록을 분석하던 중 사고를 발견했다. 공격자는 지난 10일 긴급통신 시스템 데이터베이스에 접근해 파일을 복사한 흔적이 있으며, 해당 시스템은 AWS 정부기관 전용 클라우드 거브클라우드에 구축돼 있었다.",
+    "DOJ는 침해 시스템이 폐기를 앞둔 노후 시스템이고 중대한 서비스 장애는 없었다고 밝혔으나, 유출 규모와 피해 인원은 공개하지 않았다. 악용된 구체적 취약점도 명시되지 않았다.",
+    "같은 시기 IIS 웹서버를 노린 네메시스(CVE-2026-142748, CVSS 9.8) 악용 공격이 확산돼 헌트리스 기준 최소 3,066개 조직의 서버 3,395대가 영향을 받았다. MS는 다수 공격에서 아르텍스가 쓰였다고 확인했으며, 웹셸, 비정상 프로세스, 인증정보 탈취 여부 점검을 권고했다. 폐기 예정 시스템도 인터넷에 연결돼 있으면 조직 전체의 위협이 될 수 있다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210325": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210325",
+   "title": "KISA, 시스코 방화벽 취약점 2종 보안 업데이트 권고…실제 공격 악용 확인",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210325",
+   "published": "2026-12-17T23:00:59+09:00",
+   "summary": [
+    "KISA는 17일 보호나라 보안공지를 통해 시스코 시큐어 방화벽 ASA 및 FTD 소프트웨어의 취약점 2종(CVE-2026-131524, CVE-2026-131525)에 대한 보안 업데이트를 권고했다. 방화벽과 VPN 장비는 내부망 접근을 통제하는 핵심 인프라라는 점에서 위험도가 높다.",
+    "CVE-2026-131524는 CVSS 10.0의 치명적 힙 기반 버퍼 오버플로 취약점으로, 원격접속 VPN 웹서버에서 인증 없이 최고 관리자(root) 권한의 임의 코드 실행이나 장비 작동 중단이 가능하다. CVE-2026-131525는 보안 토큰 할당 제한 오류 취약점이다.",
+    "시스코는 지난 11월 해당 취약점이 실제 공격에 악용된 사실을 파악했으며, 수정 코드는 9월 16일 배포된 보안 강화 업데이트에 포함됐고 12월 16일 취약점 번호와 권고문이 공개됐다. SSL VPN을 활성화했거나 IKEv2 원격접속 VPN의 클라이언트 서비스를 운영하는 취약 버전 장비가 주요 공격 대상이다.",
+    "KISA는 운영 버전을 확인해 패치를 적용하고, 비정상 VPN 접속 기록, 관리자 계정 및 설정 변경 이력, 의심스러운 외부 통신을 점검해 기존 침해 여부를 확인하라고 당부했다. 장비가 장악되면 내부망 침투와 중요정보 탈취로 이어질 수 있다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 5,
    "sent": false
   }
  },
