@@ -45,22 +45,6 @@
    "score": 0,
    "sent": false
   },
-  "https://api-docs.deepseek.com/zh-cn/updates/": {
-   "id": "https://api-docs.deepseek.com/zh-cn/updates/",
-   "title": "DeepSeek-V4.1-Flash-1214 업데이트 출시",
-   "link": "https://api-docs.deepseek.com/zh-cn/updates/",
-   "published": "2026-12-14T21:40:17+09:00",
-   "summary": [
-    "DeepSeek는 2026년 12월 14일 V4.1 Flash를 최신판 DeepSeek-V4.1-Flash-1214로 갱신했다고 발표했다. 엔비디아와 Ascend 950DT GPU로 공동 훈련했으며, API 호출 방식과 가격은 그대로 두고 deepseek-flash 이름으로 최신 모델에 접근할 수 있다.",
-    "1017 버전 대비 Terminal Bench 4.1 61.1, OSWorld V2.1 83.3, THU-ResearchMath 65.7 등 주요 벤치마크가 향상됐다고 밝혔다. 병렬 도구 호출로 도구 응답을 기다리는 횟수를 줄여 출력 길이는 비슷하게 유지하면서 종단 간 작업 시간을 단축했다고 설명했다.",
-    "컴퓨터 사용(Computer Use) 기능이 강화되어 권한을 받은 모델이 화면을 읽고 조작하며, DeepSeek Harness, Codex, Claude Code, OpenCode 등 프레임워크에서 호출할 수 있다. 10월 이후 API에는 웹 검색, 파일 입력, 링크 읽기 도구와 Search, Fetch, OCR, ASR, TTS 독립 API가 추가됐다.",
-    "공식 문서는 안전 검수 파라미터를 켜면 기본 위험 차단이 적용되지만, 대외 서비스 제공자는 콘텐츠 안전 심사, 대규모 모델 등록, AI 표시 의무를 져야 한다고 명시했다. 벤치마크 수치는 특정 하네스 기준이므로 독립 검증 전 비교 시 주의가 필요하다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=38985": {
    "id": "https://news.hada.io/topic?id=38985",
    "title": "Google Antigravity CLI, 25MB짜리 백그라운드 작업 로그에 약 3시간 30분 동안 287GB 기록",
@@ -105,34 +89,6 @@
    "cat": "ai",
    "score": 3,
    "sent": true
-  },
-  "https://news.hada.io/topic?id=38982": {
-   "id": "https://news.hada.io/topic?id=38982",
-   "title": "체크섬의 승리: 2026년 하반기 Btrfs, bcachefs, OpenZFS, XFS, NTFS, ReFS 비교",
-   "link": "https://news.hada.io/topic?id=38982",
-   "published": "2026-12-14T21:41:08+09:00",
-   "summary": [
-    "HDD 배열에 데이터 손상을 주입하자 데이터 체크섬을 사용하는 파일시스템 은 모두 테스트 파일을 온전히 유지했지만, 일반 md/LVM RAID 위의 XFS와 ext4는 세 차례 모두 오류를 알리지 않은 채 손상된 데이터를 반환함",
-    "체크섬에 따른 성능 부담도 크지 않았음. HDD에서 ZFS와 bcachefs 의 fsync 동반 무작위 쓰기 처리량은 XFS와 Btrfs의 3~13배에 달함"
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38981": {
-   "id": "https://news.hada.io/topic?id=38981",
-   "title": "GitHub Sponsors, 오픈소스 개발자들에게 여전히 수천 달러 미지급",
-   "link": "https://news.hada.io/topic?id=38981",
-   "published": "2026-12-14T21:38:08+09:00",
-   "summary": [
-    "2025년부터 GitHub Sponsors에서 후원금 지급 지연을 공개적으로 호소한 개발자는 최소 13명 으로, 미지급되거나 뒤늦게 지급된 금액이 5,553호주달러 를 넘음",
-    "계정 승인 후에도 별도 안내 없이 수동 지급 상태 로 남아, 개발자가 지원팀에 직접 문의해야 자동 지급으로 전환되는 버그로 추정됨"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/": {
    "id": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
@@ -5807,6 +5763,32 @@
     "토스뱅크는 은행 업무를 인터넷만으로 할 수 있게 만들어 왔어요. 계좌를 만들고, 상품에 가입하고, 본인을 인증하고, 서명하는 일을 지점에 가지 않고 앱에서 끝내게 했죠. 그런데 은행을 운영해 보니 종이 서류로만 처리하는 업무가 여전히 많았어요. 고객이 내는 서류도 있고, 법원을 비롯한 외부 기관이 보내는 서류도 많았어요. 기관이 보내는 서류는 은행이 형식도, 보내는 방법도 정할 수 없어요. 종이 서류가 들어오면 사람이 하는 일이 많아요. 서류를 받고, 여러 건이 한 묶음으로 왔으면 건별로 나누고, 서류를 읽으면서 필요한 값을 업무 시스템에 옮겨 적어 야 해요. 인터넷 은행이라면 이 일은 사람이 아니라 시스템이 해야 한다고 생각했어요. 그래서 받고, 나누고, 옮겨 적는 일은 시스템이 하고, 사람은 마지막에 …"
    ],
    "source": "토스",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/": {
+   "id": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
+   "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
+   "published": "2026-12-17T21:21:42+09:00",
+   "summary": [
+    "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]"
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 2,
+   "sent": false
+  },
+  "https://www.freebsd.org/releases/15.2R/relnotes/": {
+   "id": "https://www.freebsd.org/releases/15.2R/relnotes/",
+   "title": "FreeBSD 15.2",
+   "link": "https://www.freebsd.org/releases/15.2R/relnotes/",
+   "published": "2026-12-15T13:20:48+09:00",
+   "summary": [
+    "Article URL: https://www.freebsd.org/releases/15.2R/relnotes/ Comments URL: https://news.ycombinator.com/item?id=50900902 Points: 143 # Comments: 41"
+   ],
+   "source": "HN",
    "cat": null,
    "score": 0,
    "sent": false
