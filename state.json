@@ -1,34 +1,5 @@
 {
  "items": {
-  "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/": {
-   "id": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/",
-   "title": "Microsoft releases emergency fix for Windows Bluetooth issues",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/",
-   "published": "2026-12-14T17:44:29+09:00",
-   "summary": [
-    "Microsoft가 이번 달 Windows 11 KB5135566 보안 업데이트 설치 후 발생한 블루투스 핸즈프리(HFP) 통화 문제를 해결하기 위한 긴급 업데이트를 배포했다. 영향을 받는 기기는 페어링과 연결은 되지만 핸즈프리 통화 기능이 작동하지 않으며, 일부는 스피커와 마이크 장치 자체가 나타나지 않는다.",
-    "Phone Link 앱에서는 Android와 iPhone 연결 시 다이얼 패드를 사용할 수 없거나 'We couldn't connect to your mobile device' 오류가 표시된다. 알림과 메시지 기능은 정상 작동한다.",
-    "해결용 비보안 아웃오브밴드 업데이트는 KB5143899(Windows 11 26H2/25H2/24H2), 핫패치 KB5143900, KB5143901(26H1)이며, 12월 11일 이후 업데이트에 포함됐다. IT 관리자는 즉시 배포가 어려우면 Microsoft 비즈니스 지원팀에 임시 해결 방법을 요청할 수 있다.",
-    "Microsoft는 블루투스 헤드셋이 A2DP 스테레오에서 헤드셋 프로파일로 자동 전환될 때 음질이 떨어지는 문제에 대한 수정도 테스트 중이라고 밝혔다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210237": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210237",
-   "title": "개인정보 유출 사고 10건 중 7건에 ‘이름’ 포함…엘세븐시큐리티, 이름·주소 탐지·차단 기능 강화",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210237",
-   "published": "2026-12-14T17:05:15+09:00",
-   "summary": [
-    "국내 개인정보 유출 사고에서 가장 많이 유출되는 정보는 이름과 전화번호인 것으로 나타났다. 이름과 전화번호, 주소 등이 함께 유출될 경우 개인의 신원을 특정하기 쉬워지고 보이스피싱이나 스미싱 등 2차 범죄에 악용될 가능성도 커진다.개인정보보호 전문기업 엘세븐시큐리티(대표 최복희)는 최근 국내에서 발생한 개인정보 유출 사고 245건을 분석하고, 이를 바탕으로 홈페이지 개인정보 차단 솔루션과 서버 개인정보 스캔 솔루션에 한글 이름과 주소를 탐지하는 기능을 추가했다고 14일 밝혔다.■ 개인정보 유출 사고 245건 분석…금융·교육·공공 분"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 2,
-   "sent": true
-  },
   "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html": {
    "id": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
    "title": "Mailbird 공식 Windows 설치 파일과 인앱 업데이트에서 악성코드 발견",
@@ -60,19 +31,6 @@
    "cat": "security",
    "score": 5,
    "sent": true
-  },
-  "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html": {
-   "id": "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html",
-   "title": "India Orders WhatsApp, Telegram, and Signal to Bind Accounts to SIMs From January 2027",
-   "link": "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html",
-   "published": "2026-12-14T18:28:23+09:00",
-   "summary": [
-    "The Indian government has ordered major instant messaging apps like WhatsApp, Telegram, and Signal to allow new accounts to be created only with SIM binding starting January 1, 2027. \"Effective 1 January 2027, the app providers are required to create new user accounts only with SIM binding and to carry out SIM binding for user accounts already existing on 31 December 2026 in an automated manner"
-   ],
-   "source": "THN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/": {
    "id": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/",
@@ -2553,19 +2511,6 @@
    "cat": "ai",
    "score": 1,
    "sent": true
-  },
-  "https://www.twardoch.com/download/polishhowto/index.html": {
-   "id": "https://www.twardoch.com/download/polishhowto/index.html",
-   "title": "Polish Diacritics: How To?",
-   "link": "https://www.twardoch.com/download/polishhowto/index.html",
-   "published": "2026-12-14T18:21:01+09:00",
-   "summary": [
-    "Article URL: https://www.twardoch.com/download/polishhowto/index.html Comments URL: https://news.ycombinator.com/item?id=50887502 Points: 104 # Comments: 60"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model": {
    "id": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
@@ -5772,6 +5717,149 @@
    "source": "KISA",
    "cat": "security",
    "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39160": {
+   "id": "https://news.hada.io/topic?id=39160",
+   "title": "Show GN: A Tiny Cup - 로그인 없는 초대장으로 친구를 불러 드립 커피를 내려 주는 펠트 가상 카페",
+   "link": "https://news.hada.io/topic?id=39160",
+   "published": "2026-12-17T17:29:01+09:00",
+   "summary": [
+    "A Tiny Cup은 펠트로 만든 가상 카페에서 드립 커피를 내리고 주고받는 웹 서비스입니다. https://atinycup.app 에 접속해 테이블을 열면 바리스타가 되고, 열린 테이블에 앉으면 손님이 됩니다. 로그인이나 설치는 필요 없습니다. 손님이 메뉴판에서 원두를 고르면, 바리스타가 필터를 놓고 원두를 담고 물을 부어 커피를 내립니다. 내린 커피는 잔에 나누어 손님에게 건넵니다. 테이블을 열고 공유하기 버튼으로 초대장을 보내면, 받는 사람은 설치나 가입 없이 바로 참여할 수 있습니다. 테이블 하나에는 바리스타 한 명과 손님 두 명까지 앉을 수 있고, 초대한 손님만 들어오는 비공개 테이블도 열 수 있습니다. 만든 이유 …"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39159": {
+   "id": "https://news.hada.io/topic?id=39159",
+   "title": "Show GN: AI를 활용해 1인 개발로 만든 iOS 게임 '워딩'을 소개합니다. 지난 12월 15일 출시했습니다.",
+   "link": "https://news.hada.io/topic?id=39159",
+   "published": "2026-12-17T17:03:37+09:00",
+   "summary": [
+    "규칙은 한 줄입니다. 보드에 놓인 상대 단어를 향해 뜻이 가까운 단어를 입력해 쏘면, 그 단어를 내 것으로 뺏어옵니다. 예를 들어 상대의 '얼음' 옆에 '빙하'를 치면 얼음과 눈까지 한 번에 넘어오는 식이라, 9대5로 지고 있다가 마지막 한 수로 판이 뒤집히기도 합니다. 꼬맨틀처럼 임베딩으로 의미 유사도를 재는 방식을 1대1 대전으로 만들면 어떨까 해서 시작했습니다. 만들면서 제일 오래 걸린 건 판정의 납득 가능성이었습니다. 임베딩 계산으로는 가까운데 사람 직관으로는 먼 단어가 있고, '눈'처럼 뜻이 여러 개인 단어는 …"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html": {
+   "id": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
+   "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
+   "link": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
+   "published": "2026-12-17T17:47:35+09:00",
+   "summary": [
+    "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. UTC. \"These releases are part of PHP's regular four-week release cycle and will address security vulnerabilities affecting all supported PHP versions,\" the"
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html": {
+   "id": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+   "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+   "published": "2026-12-17T17:36:28+09:00",
+   "summary": [
+    "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday. The appliances filter an organization's email. The company has released a patch and said it has \"identified exploitation activity affecting a limited number of ESG appliances.\" The flaw, tracked"
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html": {
+   "id": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
+   "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
+   "link": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
+   "published": "2026-12-17T17:30:11+09:00",
+   "summary": [
+    "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia, as well as consultancies, law firms, and advisory institutions that work with them. The activity, observed by Proofpoint between November 2025 and September 2026, revolves"
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html": {
+   "id": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+   "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+   "link": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+   "published": "2026-12-17T17:01:26+09:00",
+   "summary": [
+    "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident. Files copied from the system's databases are believed to include employees' phone numbers and text communications. The department has taken the system offline and says it was already being retired. \"The incident that"
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/": {
+   "id": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
+   "title": "New GhostBroker Android malware uses 133 exploits to root devices",
+   "link": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
+   "published": "2026-12-17T19:00:00+09:00",
+   "summary": [
+    "A new Android malware called GhostBroker, distributed through a fraudulent investment platform, is packing more than 100 exploits to root devices. [...]"
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/": {
+   "id": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/",
+   "title": "Reflections on xkcd's “Internet Friends”",
+   "link": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/",
+   "published": "2026-12-17T14:55:27+09:00",
+   "summary": [
+    "Article URL: https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/ Comments URL: https://news.ycombinator.com/item?id=50931374 Points: 134 # Comments: 72"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210316": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210316",
+   "title": "[신간] 'Thinking OS'…AI 시대, 인간은 무엇을 스스로 생각해야 하는가",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210316",
+   "published": "2026-12-17T17:35:35+09:00",
+   "summary": [
+    "생성형 인공지능(AI)이 보고서를 작성하고 복잡한 문제의 해답까지 제시하는 시대, 인간에게 필요한 사고 능력은 무엇일까.김효민 저자의 신간 'Thinking OS'는 AI가 인간의 지적 활동을 빠르게 대체하는 상황에서 우리가 기계에 맡길 수 있는 일과 반드시 자신의 것으로 남겨야 할 사고의 영역을 탐구한 책이다.저자는 AI가 논리적이고 설득력 있는 결과물을 만들어 내면서 결과물만으로는 인간이 실제로 얼마나 깊이 사고했는지 판단하기 어려운 시대가 됐다고 설명한다. 매끄러운 설명을 읽고 이해했다고 느끼는 것과 그 내용을 자신의 언어로"
+   ],
+   "source": "데일리시큐",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210315": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210315",
+   "title": "티머니모빌리티도 해킹…결제내역 8만6,734건·가맹점·임직원 정보 유출",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210315",
+   "published": "2026-12-17T17:19:20+09:00",
+   "summary": [
+    "티머니모빌리티가 해킹 공격을 받아 고객 결제내역과 가맹점 및 내부 임직원 정보가 유출되는 사고가 발생했다. 침해 대상은 가맹점 결제내역 조회와 정산 업무에 사용되는 전자지급결제대행(PG) 관리자웹으로 확인됐다.티머니모빌리티는 17일 공식 입장을 통해 지난 14일 내부 업무용 시스템인 PG 관리자웹에 대한 외부 침해사고를 인지하고 공격 접근 경로 차단과 해당 시스템 운영 중지 등 긴급 보안 조치를 실시했다고 밝혔다.◇결제내역 8만6734건 유출…실제 개인정보 유출 인원은 조사 필요티머니모빌리티가 현재까지 확인한 유출 정보는 ▲고객 결"
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210314": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210314",
+   "title": "AI 학습 플랫폼 콴다 해킹…9,490명 개인정보 유출, AI 튜터 대화 내용까지 노출",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210314",
+   "published": "2026-12-17T17:12:58+09:00",
+   "summary": [
+    "AI 학습 플랫폼 콴다(QANDA)를 운영하는 매스프레소(대표 이종흔)가 해킹 공격을 받아 회원 9490명의 개인정보가 유출됐다. 학생과 보호자의 연락처뿐 아니라 학교·학년, 시험지 이미지, AI 튜터 대화 내용, 과외 수업 기록, 로그인 토큰 등 광범위한 정보가 공격자에게 노출된 것으로 확인됐다.매스프레소는 17일 ‘콴다 회원 개인정보 유출 안내’를 통해 외부 공격자가 지난 5일부터 14일까지 콴다 시스템의 여러 보안 취약점을 악용해 회원 개인정보를 조회했다고 밝혔다.회사는 현재까지 확인된 피해 회원 외에도 개인정보 유출 정황이"
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 5,
    "sent": false
   }
  },
