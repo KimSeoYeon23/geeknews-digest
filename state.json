@@ -1,83 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=38998": {
-   "id": "https://news.hada.io/topic?id=38998",
-   "title": "Gemini Agent - 하나의 대화에서 여러 작업을 맡기고 필요한 알림을 받는 AI 비서",
-   "link": "https://news.hada.io/topic?id=38998",
-   "published": "2026-12-15T04:41:33+09:00",
-   "summary": [
-    "기존 AI 비서는 대화 한 번에 한 가지 작업을 처리하는 경우가 많았다. Google의 새 Gemini Agent는 하나의 대화 안에서 질문, 장기 계획, 백그라운드 작업을 함께 처리하도록 설계되었다.",
-    "모바일에서는 음성 대화와 카메라·화면 공유로 작업을 맡길 수 있고, 통화를 끊은 뒤에도 작업이 계속된다. Gmail과 Google Calendar를 바탕으로 맞춤 아침 브리핑을 제공하며, 일정 충돌, 미납 요금, 긴급 이메일을 선제적으로 알려준다.",
-    "사용자는 작업 진행 상황을 실시간으로 확인하고 중간에 개입할 수 있다. 메시지 전송, 일정 변경, 예약, 결제 전에는 반드시 사용자 확인을 받도록 되어 있어 자동 실행의 위험을 줄였다.",
-    "여러 앱과 웹을 오가는 에이전트형 비서가 일상 업무에 쓰이기 시작했다는 점에서 의미가 크다. 실무적으로는 에이전트에 부여하는 권한 범위와 최종 확인 절차를 점검할 필요가 있다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38997": {
-   "id": "https://news.hada.io/topic?id=38997",
-   "title": "미 의회에 전하세요: 개방형 AI 모델 이용자 신원 확인에 반대합니다",
-   "link": "https://news.hada.io/topic?id=38997",
-   "published": "2026-12-15T04:38:33+09:00",
-   "summary": [
-    "미국 하원에 발의된 TRACE Act(H.R. 11301)는 특정 개방형 AI 모델을 다운로드하기 전에 개인정보 등록을 의무화하는 법안이며, 현재 법률로 제정되지 않은 상태다.",
-    "모델 호스팅 사이트는 다운로드하는 사람의 이름, 국가, 소속, 인증된 이메일과 전화번호를 수집해야 하고, 개인 업로더는 정부 발급 신분증을 제출해야 한다. 다운로드 기록과 IP 주소도 보관해야 한다.",
-    "규제 대상 외국 기관의 모델을 파인튜닝, 병합, 양자화해 만든 파생 모델까지 적용 대상에 포함되어, 미국 개발자가 만든 버전도 규제를 받을 수 있다. 소규모 호스팅 서비스도 대형 서비스와 같은 의무를 지게 된다.",
-    "연구자와 커뮤니티가 모델을 공유하고 연구하는 과정에도 신원 확인이 필요해져 익명 연구와 오픈소스 생태계에 위축 효과가 우려된다. 법안 통과 전에 의견을 전달하는 것이 중요하다."
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38996": {
-   "id": "https://news.hada.io/topic?id=38996",
-   "title": "Arm, Jon의 명령어 집합 아키텍처 참조 사이트 계속 운영 허가",
-   "link": "https://news.hada.io/topic?id=38996",
-   "published": "2026-12-15T04:35:33+09:00",
-   "summary": [
-    "사이트 삭제 통지 를 받았던 Jon이 Arm의 허가를 받아 명령어 집합 아키텍처 참조 사이트를 계속 운영할 수 있게 됨",
-    "삭제 통지 소식에 커뮤니티가 큰 관심을 보인 덕분에 Jon이 Arm 담당자와 직접 연락할 수 있었음"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/": {
-   "id": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
-   "title": "Python fastcore 치명적 결함, 공개 후 5개월째 패치되지 않아",
-   "link": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
-   "published": "2026-12-15T04:32:22+09:00",
-   "summary": [
-    "널리 쓰이는 Python 라이브러리 fastcore에서 치명적인 경로 순회 취약점이 발견되었다. 연구자 Rahul Karne이 2026년 7월 20일 VulnCheck에 비공개 제보했지만, 9월 26일 익스플로잇 코드가 공개된 뒤에도 패치되지 않은 상태다.",
-    "취약점은 CVE-2026-65320으로, fastcore.xtras 모듈의 아카이브 추출 기능에 존재한다. 조작된 TAR 파일로 지정된 추출 디렉터리 밖에 파일을 쓸 수 있어 임의 파일 변조, 설정 변경, 임의 코드 실행, 서비스 거부로 이어질 수 있다.",
-    "NVD는 영향 범위를 2.2.44까지로 기재했지만, 연구자는 최신 버전 2.3.20을 포함한 이후 모든 릴리스에도 같은 취약 구현이 남아 있다고 확인했다. PoC는 Windows에서 fastcore 2.1.3과 Python 3.10.11 환경에서 성공했으며, 2.2.30에서도 재현되었다.",
-    "월간 다운로드가 1,900만 건을 넘고 Google Colab, Kaggle, fast.ai 등에서 의존성으로 쓰이므로 영향 범위가 넓다. 현재 공격 사례는 확인되지 않았지만 간접 의존성이라 탐지가 어려우니, 신뢰할 수 없는 TAR 입력 처리 여부를 점검해야 한다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://openai.com/index/meet-skydive/": {
-   "id": "https://openai.com/index/meet-skydive/",
-   "title": "Skydive: OpenAI의 음성·텍스트 기반 컴퓨터 제어 인터페이스",
-   "link": "https://openai.com/index/meet-skydive/",
-   "published": "2026-12-15T04:02:44+09:00",
-   "summary": [
-    "OpenAI가 Skydive를 공개했다. 사용자가 음성이나 텍스트로 원하는 작업을 말하면 컴퓨터 화면을 보고 클릭, 입력, 앱 탐색을 실시간으로 수행하는 새로운 인터페이스다. 기존 ChatGPT의 컴퓨터 사용 기능보다 10배 이상 빠르다고 밝혔다.",
-    "2026년 12월 14일부터 macOS용 ChatGPT 데스크톱 앱에서 제공되며, 유럽경제지역, 영국, 스위스를 제외한 Pro 사용자와 전 세계 Business Premium 사용자가 대상이다. Windows 지원과 해당 지역 Pro 사용자 확대는 추후 예정되어 있다.",
-    "작업 중 화면 위에 그래픽과 주석을 띄워 설명할 수 있고, 사용자가 중간에 방향을 바꾸거나 즉시 중단할 수 있다. 속도와 정확도는 GPT-6 모델 계열의 컴퓨터 사용 기술 발전에 기반한다고 설명했다.",
-    "사용량은 ChatGPT와 Codex 한도에서 차감된다. Pro 100은 주 5시간, Pro 200은 주 10시간, Pro 500 기본 속도는 주 25시간 정도 쓸 수 있다. 화면 자동 조작이 실무에 들어오므로 권한과 중단 방식을 익혀두는 것이 좋다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=39003": {
    "id": "https://news.hada.io/topic?id=39003",
    "title": "미국 보안 기업 Kryptos Logic, 스파이웨어 Predator의 핵심 코드 공급",
@@ -248,32 +170,6 @@
    "source": "HN",
    "cat": "security",
    "score": 4,
-   "sent": true
-  },
-  "https://rfd.shared.oxide.computer/rfd/0801": {
-   "id": "https://rfd.shared.oxide.computer/rfd/0801",
-   "title": "Technical Review at Oxide",
-   "link": "https://rfd.shared.oxide.computer/rfd/0801",
-   "published": "2026-12-15T04:25:33+09:00",
-   "summary": [
-    "Article URL: https://rfd.shared.oxide.computer/rfd/0801 Comments URL: https://news.ycombinator.com/item?id=50895419 Points: 105 # Comments: 31"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://mrlokans.work/posts/towards-a-more-secure-local-environment/": {
-   "id": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
-   "title": "I got hacked and now treat local security with more care",
-   "link": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
-   "published": "2026-12-15T04:14:50+09:00",
-   "summary": [
-    "Article URL: https://mrlokans.work/posts/towards-a-more-secure-local-environment/ Comments URL: https://news.ycombinator.com/item?id=50895210 Points: 129 # Comments: 45"
-   ],
-   "source": "HN",
-   "cat": "security",
-   "score": 2,
    "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210240": {
@@ -6147,6 +6043,139 @@
    "source": "HN",
    "cat": null,
    "score": 0,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html": {
+   "id": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+   "title": "ThreatsDay: 18초 계정 탈취, AI 기반 은행 해킹, 100여 개 치명적 취약점 외 17건",
+   "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+   "published": "2026-12-18T03:55:47+09:00",
+   "summary": [
+    "공격자가 계정을 빼앗는 데 걸리는 시간이 수 초에 불과하고, 취약한 서버를 찾는 일은 대량 스캔 싸움이 되었으며, AI가 반복 작업을 맡아 침투를 돕고 있습니다. 이번 주 사례 상당수는 새로운 기술이 아니라 오래된 취약점과 가짜 다운로드, 노출된 의료 기록에 기대고 있습니다.",
+    "Huntress는 AitM(중간자) 피싱 키트 'Hostile Harbor'로 286개 신원, 265개 파트너 기관에서 2,890건 이상의 로그인이 성공했다고 밝혔습니다. 이 키트는 탈취한 세션 토큰만 훔치지 않고, 첫 로그인 후 약 18초 안에 Microsoft My Sign-Ins 앱을 열어 공격자가 관리하는 인증 수단을 등록하므로 비밀번호를 재설정해도 BEC 경로가 남습니다.",
+    "Plesk는 CVSS 8.7의 취약점(CVE-2026-138268)을 수정했습니다. 데이터베이스가 연결된 구독 사용자가 권한 밖의 서버 파일에 접근할 수 있어 서버 전체 장악으로 이어질 수 있으며, 18.0.83.1과 18.0.82.7 버전에서 패치되었습니다.",
+    "CERT-EU는 연말 연휴 동안 필요 없는 시스템을 끄거나 인터넷에서 분리하라고 권고했습니다. 또한 조치 권한을 가진 당직 팀을 두고 의심 활동을 지체 없이 침해 대응 팀에 보고하라고 강조했습니다. AI 기반의 자동화 침투가 늘어나는 상황에서 인력이 적은 기간의 방어 공백을 줄이기 위한 조치입니다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/": {
+   "id": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+   "title": "Redis 보안 침해로 고객 데이터베이스 백업 유출",
+   "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+   "published": "2026-12-18T04:24:00+09:00",
+   "summary": [
+    "Redis는 공격자가 개발 및 소프트웨어 릴리스 인프라에 무단 접근했다고 공개했습니다. 최초 침해는 12월 13일에 발생했고, 다음 날 공격자가 GitHub 토큰을 탈취해 Redis 공개 및 내부 저장소에 악성 워크플로를 추가했습니다.",
+    "Redis는 내부 저장소에서 워크플로가 실행되어 일부 자격 증명이 노출되었고, 엔트리급 데이터베이스 26개의 백업 약 8.4MB가 탈취되었다고 밝혔습니다. 악성 워크플로 파일은 RedisJSON, Redis Search, Redis Time Series 등 공개 저장소 9곳에서 확인되었습니다.",
+    "StepSecurity에 따르면 공격자는 침해된 엔지니어링 계정 2개를 사용했고, 한 계정으로 15분 만에 9개 저장소에 커밋 27건을 올렸습니다. 악성 워크플로는 APT 저장소 패키지 서명용 개인키에 접근 가능한 빌드 환경을 노렸으며, Redis는 서명 키를 교체하고 사용자에게 기존 키 제거와 새 키 설정을 요구했습니다.",
+    "Redis는 패키지나 컨테이너 이미지 변조는 아직 확인되지 않았고 공식 클라이언트 라이브러리도 영향을 받지 않았다고 밝혔습니다. 다만 12월 14일 이후 설치 또는 업데이트한 사용자는 Redis 안내에 따라 점검해야 하며, 빌드 및 릴리스 자격 증명 유출은 공급망 보안에 대한 우려를 키웁니다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://mistral.ai/news/mistral-5/": {
+   "id": "https://mistral.ai/news/mistral-5/",
+   "title": "Mistral 5 Nano와 Flash 공개",
+   "link": "https://mistral.ai/news/mistral-5/",
+   "published": "2026-12-18T03:33:57+09:00",
+   "summary": [
+    "Mistral AI가 Nvidia와 협력해 개발한 오픈 웨이트 모델 Mistral 5 Nano와 Flash의 프리뷰를 12월 17일에 공개했습니다. Nano는 파라미터 95B(활성 7B)로 단일 NVIDIA Hopper GPU에서 실행할 수 있다고 소개되었고, Flash는 422B(활성 24B) 규모입니다.",
+    "Flash는 AA Intelligence Index에서 40.4점을 받아 DeepSeek, GLM, Qwen의 최신 모델과 비슷한 성능을 낸다고 밝혔습니다. Nano와 Flash는 공개 가중치 모델 상위 5위 안에 두 개가 들었다는 설명입니다.",
+    "두 모델은 사이버 방어와 취약점 패치 테스트에서 강점을 보이며, 악성 작업 거부율도 업계 최고 수준이라고 합니다. 자사 데이터센터나 VPC에 직접 호스팅할 수 있어 민감 데이터를 다루는 기업에게 실용적인 선택지가 될 수 있습니다.",
+    "이 글은 아직 프리뷰 단계이며 추가 개선이 예고되어 있습니다. 1조 파라미터를 넘는 대형 모델과 비교해 효율성을 강조하는 발표이므로, 실제 기업 환경의 성능과 라이선스 조건은 직접 검증해 보는 것이 좋습니다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.terra.security/blog/1leak-1password-autofill-leak": {
+   "id": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+   "title": "1Password 자동완성 기능이 이름, 이메일, 카드 번호 일부를 유출",
+   "link": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+   "published": "2026-12-18T02:43:42+09:00",
+   "summary": [
+    "보안 연구원 Oren Yomtov는 1Password 자동완성 메뉴가 볼트가 잠금 해제된 상태에서 방문한 모든 웹페이지에 사용자 이름, 이메일 주소, 저장된 카드의 앞뒤 4자리를 노출했다고 밝혔습니다. 페이지는 이 과정을 숨겨진 필드와 메뉴 뒤에서 백그라운드로 실행할 수 있었습니다.",
+    "공격 방식은 페이지가 자동완성 메뉴 자체는 읽지 못하지만, 메뉴의 높이를 측정할 수 있다는 점을 이용했습니다. 페이지는 입력 필드에 추측 문자열을 쓰고 메뉴가 남아 있는지 확인하는 과정을 한 글자씩 반복했으며, 테스트 볼트에서 카드 3개의 숫자와 이메일 주소를 약 30초 안에 추출했습니다.",
+    "1Password는 버전 8.12.48.25에서 카드 숫자 노출을, 8.12.50.20에서 이름 노출을 수정했습니다. 그러나 이메일 주소는 기본 설정에서 여전히 노출되며, 사용자는 확장 프로그램을 업데이트하고 자동완성 제안에서 이메일과 사용자 이름 표시를 끄는 것이 좋습니다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://1password.com/blog/security-incident-technical-analysis-nov-2026": {
+   "id": "https://1password.com/blog/security-incident-technical-analysis-nov-2026",
+   "title": "2026년 11월 보안 사고의 기술 분석",
+   "link": "https://1password.com/blog/security-incident-technical-analysis-nov-2026",
+   "published": "2026-12-18T02:40:40+09:00",
+   "summary": [
+    "1Password가 2026년 11월 발생한 보안 사고에 대한 기술 분석 글을 공개했다는 사실이 확인됩니다. 원문 본문이 제공되지 않아 사고의 원인, 피해 범위, 대응 내용은 본 요약에서 확인할 수 없습니다.",
+    "해당 글은 Hacker News에서 137포인트를 얻고 댓글 111개가 달렸을 만큼 관심을 받았습니다. 사고 세부 내용은 원문과 1Password 공식 공지를 통해 확인하는 것이 정확합니다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://xkcd.com/3338/": {
+   "id": "https://xkcd.com/3338/",
+   "title": "Internet Friends",
+   "link": "https://xkcd.com/3338/",
+   "published": "2026-12-17T03:53:47+09:00",
+   "summary": [
+    "Related: Reflections on xkcd's “Internet Friends” - https://news.ycombinator.com/item?id=50931374 Comments URL: https://news.ycombinator.com/item?id=50924121 Points: 820 # Comments: 182"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://huggingface.co/blog/allenai/molmo3-vllm": {
+   "id": "https://huggingface.co/blog/allenai/molmo3-vllm",
+   "title": "Molmo 3용 vLLM에 세그멘테이션과 텍스트 없는 포인팅 추가",
+   "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
+   "published": "2026-12-18T04:24:18+09:00",
+   "summary": [
+    "Ai2는 Molmo 2의 후속 비전 언어 모델 Molmo 3를 발표했으며, 이 모델은 어텐션 기반 포인팅 헤드와 세그멘테이션 헤드로 점과 마스크를 생성합니다. 기존 VLM은 'x=64.2, y=45.2' 같은 좌표를 텍스트로 출력해 비효율적이라는 것이 이 방식의 출발점입니다.",
+    "Molmo 3는 이미지를 14x14 영역 단위 서브패치, 28x28 패치, 3.5x3.5픽셀 위치 키 16개 등 세 단계 세분성으로 나누고, <|PATCH|>, <|SUBPATCH|>, <|LOCATION|> 토큰으로 거친 좌표에서 세밀한 좌표로 단계적으로 지정합니다. 세그멘테이션은 <|MASK|> 토큰을 사용합니다.",
+    "글쓴이는 vLLM이 이런 모델 구조 변경을 기본적으로 지원하지 않아 여러 우회 방법을 적용해 구성 요소를 파이프라인에 넣었다고 설명합니다. 추론 엔진의 구조가 모델 설계를 얼마나 제약하는지 보여주는 사례이며, 관련 vLLM 플러그인이 함께 공개되었습니다."
+   ],
+   "source": "HF",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://yozm.wishket.com/magazine/detail/4101": {
+   "id": "https://yozm.wishket.com/magazine/detail/4101",
+   "title": "피클부터 버드까지, 요즘 쏟아지는 AI 에이전트 6개 총정리",
+   "link": "https://yozm.wishket.com/magazine/detail/4101",
+   "published": "2026-12-18T05:01:15.582030+09:00",
+   "summary": [
+    "피클, 닷츠, 뮤즈, 클로드 듀엣, 제미나이 에이전트, 네이버 버드 등 2025년 12월 국내에 공개되었거나 출시된 AI 에이전트 여섯 개를 비교한 특집 기사입니다. 챗봇과 달리 에이전트는 메일, 캘린더, 쇼핑몰에 연결되어 예약과 주문을 직접 처리하며, 결제나 메일 발송은 모두 사용자 승인을 거치도록 설계되어 있습니다.",
+    "와이즈앱·리테일 추정으로 12월 15일 하루 이용자는 피클 약 150만 명, 뮤즈 약 58만 명, 클로드 듀엣 약 13만 명입니다. 피클은 전화 대행이 강점이지만 KTX 예매에 약 20분이 걸리고 스마트스토어 상품 재고 상태를 잘못 보고한 사례가 있었습니다.",
+    "닷츠는 챗GPT 플러스 이상 요금제에서 쓸 수 있고, 올리브영, 무신사, 쿠팡 등 8개 플랫폼과 연동됩니다. 뮤즈는 인스타그램 등 메타 계정과 자동 연결되며 기본 기능은 무료이고 유료 요금제는 월 20달러와 월 100달러 두 가지입니다. 통신 3사와 네이버가 일부 에이전트 접근을 제한한 점도 확인해야 합니다."
+   ],
+   "source": "요즘IT",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://yozm.wishket.com/magazine/detail/4093": {
+   "id": "https://yozm.wishket.com/magazine/detail/4093",
+   "title": "[인터뷰] 현직 FDE는 왜 FDE 커뮤니티를 만들었을까?",
+   "link": "https://yozm.wishket.com/magazine/detail/4093",
+   "published": "2026-12-18T05:01:15.582030+09:00",
+   "summary": [
+    "편집자 주 : 요즘IT는 고객 현장에 들어가 일하는 FDE(Forward Deployed Engineer)가 실제로 무엇을 하고, 어떤 고민을 안고 일하는지 기록하고 있습니다. 이번 인터뷰의 인터뷰이인 강동현 FDE는 요즘IT를 운영하는 위시켓의 AIDP 소속이며, 그가 운영하는 커뮤니티 비욘드디플로이는 요즘IT와 함께 ‘ 국내 FDE 현황 조사 2026 ’을 기획했습니다. 이번 인터뷰에 등장하는 고객사와 커뮤니티 구성원의 사례는 익명으로 다뤘습니다. “FDE가 뭔가요?”, “제가 하던 일도 FDE인가요?” 약 600여 명이 모인 FDE 커뮤니티 ‘비욘드디플로이’ 채팅 방에서 가장 자주 올라오는 질문입니다. 2026년 올해만 해도 FDE를 새로 뽑거나, 기존 인력을 FDE로 키우려는 기업은 점점 늘고 있는…"
+   ],
+   "source": "요즘IT",
+   "cat": "ai",
+   "score": 2,
    "sent": false
   }
  },
