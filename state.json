@@ -1,77 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=38970": {
-   "id": "https://news.hada.io/topic?id=38970",
-   "title": "Opus와 Sonnet, 스킬에 명시된 규칙을 반복해서 위반",
-   "link": "https://news.hada.io/topic?id=38970",
-   "published": "2026-12-14T13:37:44+09:00",
-   "summary": [
-    "최상위 모델을 쓰는 코딩 에이전트에서는 Superpowers 같은 스킬을 빼고 결과를 검증하는 스크립트만 남기는 편이 낫다는 권고가 나왔습니다. Opus와 Sonnet이 스킬에 명시된 규칙을 반복해서 어기는 문제가 배경입니다.",
-    "42개 실제 이슈를 대상으로 한 Codex 벤치마크에서 Superpowers를 적용하자 Sol과 Terra의 해결률이 떨어졌고, 세 모델 모두 실행 시간과 비용이 늘었습니다. 반면 가장 성능이 낮은 Luna만 해결률이 27.4%에서 34.5%로 올랐습니다.",
-    "Hatamoto 개발 과정에서는 7주 동안 스킬 절차를 어겨 도구 호출이 차단된 사례가 3,787건에 달했습니다. 글은 테스트와 리뷰 결과를 스크립트로 검사하는 방식이 스킬 지시보다 안정적이라는 점을 실무 시사점으로 제시합니다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38969": {
-   "id": "https://news.hada.io/topic?id=38969",
-   "title": "젊은 시청자들, AI가 만든 콘텐츠에 빠르게 흥미를 잃고 있다",
-   "link": "https://news.hada.io/topic?id=38969",
-   "published": "2026-12-14T13:34:44+09:00",
-   "summary": [
-    "미국 알파세대와 Z세대는 2025년 5월부터 11월까지 6개월 사이 영화와 TV 제작에서 AI를 활용하는 11개 조사 항목 모두에서 거부감이 커짐",
-    "AI가 각본을 썼다는 사실을 알았을 때 시청 의향이 줄어든다는 응답이 늘어난다는 응답보다 13%p 더 많았음"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38968": {
-   "id": "https://news.hada.io/topic?id=38968",
-   "title": "Show GN: ocr-rs – Rust로 만든 로컬 AI OCR, 수식·표·차트 인식 및 MCP 지원",
-   "link": "https://news.hada.io/topic?id=38968",
-   "published": "2026-12-14T13:28:12+09:00",
-   "summary": [
-    "이미지와 PDF를 Markdown, HTML, 검색 가능한 PDF 등으로 변환하는 오픈소스 Windows OCR 프로그램 ocr-rs가 공개되었습니다. 기존 OCR 라이브러리는 Python 환경이나 별도 추론 서버 구성이 필요한 경우가 많아, 이를 줄이기 위해 개발되었습니다.",
-    "Rust와 GPUI로 만든 독립 실행형 데스크톱 앱이며, PaddleOCR-VL 1.8 기반 문서 인식과 PP-DocLayoutV4 레이아웃 분석, PP-OCRv6 텍스트 검출을 사용합니다. 한국어를 포함한 다국어와 일본어 세로쓰기를 인식하고, 수식은 LaTeX, 표는 Markdown으로 변환합니다.",
-    "차트 데이터 추출과 일부 차트 재구성도 지원하며, 제목에 따르면 MCP도 지원합니다. 서버 구성 없이 로컬에서 문서를 디지털화하려는 개발자나 연구자에게 유용한 도구입니다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://d2.naver.com/helloworld/3951194": {
-   "id": "https://d2.naver.com/helloworld/3951194",
-   "title": "실사 느낌 광고 영상 제작을 위한 harness MCP 기반 프롬프팅",
-   "link": "https://d2.naver.com/helloworld/3951194",
-   "published": "2026-12-14T13:33:37+09:00",
-   "summary": [
-    "네이버 사내 행사 NAVER Engineering Day 10th에서 발표된 세션으로, 실사에 가까운 AI 인물을 만들고 이를 활용해 긴 영상을 제작하는 프롬프트 작성 방법을 다룹니다.",
-    "목차는 실사 같은 AI 사진, MCP Registry, 시각적 프롬프팅, 광고 이미지와 영상 제작, K-pop 댄스 쇼츠 순서로 구성되어 있습니다. 본문 정보가 제한적이라 구체적인 수치나 도구 버전은 확인되지 않습니다."
-   ],
-   "source": "네이버D2",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38971": {
-   "id": "https://news.hada.io/topic?id=38971",
-   "title": "창업자 주도 마케팅이 대중화되기 전, a16z의 전략",
-   "link": "https://news.hada.io/topic?id=38971",
-   "published": "2026-12-14T14:24:59+09:00",
-   "summary": [
-    "Andreessen Horowitz(a16z)는 벤처캐피털 업계가 마케팅을 꺼리던 2009년부터 창업자를 대상으로 투자사 자체를 제품처럼 마케팅 하고, 15년에 걸쳐 사내 미디어 조직을 구축함",
-    "펀드 출범 전부터 PR 전문가와 함께 언론 노출을 설계 했으며, 두 공동 창업자가 이미 쌓아둔 명성과 사업 실적이 전략의 신뢰도를 뒷받침함"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://www.dailysecu.com/news/articleView.html?idxno=210233": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210233",
    "title": "‘본죽·본도시락’ 운영사 본아이에프, 랜섬웨어 공격 정황...주문·결제 시스템 장애",
@@ -5689,6 +5617,215 @@
    "source": "KISA",
    "cat": "security",
    "score": 5,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39156": {
+   "id": "https://news.hada.io/topic?id=39156",
+   "title": "Show GN: 드리프트 도전장 - 링크 하나로 친구 고스트와 겨루는 원버튼 레이싱 게임",
+   "link": "https://news.hada.io/topic?id=39156",
+   "published": "2026-12-17T13:48:34+09:00",
+   "summary": [
+    "원버튼 드리프트 레이싱 게임을 직접 만들었습니다. 누르고 있으면 차가 돌고, 떼면 직진하는 게 조작 전부이고, 한 판에 10초 정도 걸립니다. 가입이나 설치 없이 PC·모바일 브라우저에서 바로 해보실 수 있습니다. 한 판 끝나고 '도전장 보내기'를 누르면 링크가 하나 만들어지고, 받은 사람은 같은 트랙에서 보낸 사람의 주행을 고스트로 보면서 겨룹니다. 받은 사람이 기록 깨고 다시 보내면 링크에 데이터가 계속 붙어서, 단톡방 안에서 10명까지 순위표가 만들어집니다. 서버나 계정 없이 링크 하나로만 돌아갑니다. 친구한테 기록 자랑을 링크로 하고 싶었는데 서버까지 붙이기는 귀찮아서 그냥 링크 안에 기록을 다 박아 넣었습니다. 정확히는 기록 시간 대신 '몇 번째 프레임에 눌렀다 뗐는지'만 들어가고, 링크를 연 사…"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39155": {
+   "id": "https://news.hada.io/topic?id=39155",
+   "title": "Tell HN: 캐나다에서 사생활 보호를 무너뜨리는 법안 C-22가 막 통과됐고, 기업들이 떠나고 있습니다",
+   "link": "https://news.hada.io/topic?id=39155",
+   "published": "2026-12-17T13:01:18+09:00",
+   "summary": [
+    "Canadian Civil Liberties Association에 따르면, 정부는 법원 허가 없이 모든 디지털 서비스 제공업체에 제품에 감시 도구를 내장하도록 명령할 수 있음",
+    "기업은 모든 사람의 위치, 교류 상대, 사용 앱을 추적하고 해당 기록을 최대 6개월간 보관 하도록 강제받을 수 있으며, 이런 의무는 비밀리에 부과될 수 있음"
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39154": {
+   "id": "https://news.hada.io/topic?id=39154",
+   "title": "Show GN: BrowserDo·Embiody 0.9 – AI 에이전트 전용 브라우저",
+   "link": "https://news.hada.io/topic?id=39154",
+   "published": "2026-12-17T12:44:44+09:00",
+   "summary": [
+    "AI 탭 백그라운드 전"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.pgbouncer.org/changelog.html": {
+   "id": "https://www.pgbouncer.org/changelog.html",
+   "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+   "link": "https://www.pgbouncer.org/changelog.html",
+   "published": "2026-12-17T10:12:08+09:00",
+   "summary": [
+    "Article URL: https://www.pgbouncer.org/changelog.html#pgbouncer-126x Comments URL: https://news.ycombinator.com/item?id=50928992 Points: 105 # Comments: 12"
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210311": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210311",
+   "title": "시놀로지, AI 시대 엔터프라이즈 데이터 인프라 전략 제시...영상보안 시장 공략",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210311",
+   "published": "2026-12-17T14:25:25+09:00",
+   "summary": [
+    "시놀로지가 17일 서울 삼성동 그랜드 인터컨티넨탈 서울 파르나스에서 기자간담회를 열고 국내 기업의 데이터 보호 현황과 AI 시대 데이터 인프라 전략을 발표했다.이날 시놀로지는 데이터 저장·관리, 데이터 보호, 비즈니스 생산성, 영상보안 등 네 가지 영역을 중심으로 한 인프라 재설계 방향을 제시했으며, 영상보안 제품군을 넓혀 국내 시장 공략을 강화하겠다고 밝혔다.올해 시놀로지의 한국 시장 매출은 전년 동기 대비 30% 가까이 늘었다. 기업용 데이터 인프라 수요가 증가하면서 엔터프라이즈 모델 매출이 35% 성장해 실적을 견인했고, 영상"
+   ],
+   "source": "데일리시큐",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210310": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210310",
+   "title": "HPE, 구축부터 복구까지 아우르는 소버린 클라우드 제어 기능 강화",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210310",
+   "published": "2026-12-17T14:21:11+09:00",
+   "summary": [
+    "휴렛팩커드 엔터프라이즈(HPE)가 규제 대상 기업과 정부 기관, 서비스 제공업체를 위한 새로운 소버린 클라우드 기능을 17일 발표했다. 정해진 지리적·운영상 경계 안에서 인프라를 현대화하고 클라우드 서비스를 제공하며, 퍼블릭 클라우드와 온프레미스 전반의 비용을 관리하도록 돕는다.소버린 클라우드 요건은 시스템 접근 주체부터 운영 텔레메트리 데이터 저장 위치, 장애 발생 시 핵심 서비스 복구 방식까지 워크로드 전 과정에 걸친다. HPE는 이런 요소를 일상적인 클라우드 운영에 반영해 변화하는 규제와 비즈니스 환경에 유연하게 대응할 수 있"
+   ],
+   "source": "데일리시큐",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210309": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210309",
+   "title": "코오롱베니트-SAS코리아, 파트너 기술지원 내재화·공동 영업으로 AI 분석 시장 공략",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210309",
+   "published": "2026-12-17T14:15:22+09:00",
+   "summary": [
+    "코오롱베니트가 지난 15일 서울 양재 엘타워에서 SAS코리아와 'SAS Partner Day 2026'을 열었다. 국내 SAS 파트너사에 2027년 운영 정책과 협업 방향을 공유하고 한 해 성과를 격려하는 자리로 세션 발표, 디너 네트워킹, 파트너 시상식 순으로 진행됐다.코오롱베니트는 SAS 총판으로서 엔터프라이즈 데이터·AI 플랫폼 'SAS Viya'의 컨설팅, 설치, 기술지원, 운영 안정화 전반을 맡는다. SAS Viya는 데이터 관리, 분석, 머신러닝, 모델 관리, 시각화를 한 환경에서 처리한다. 여기에 내부 데이터와 외부 지"
+   ],
+   "source": "데일리시큐",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210308": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210308",
+   "title": "이재영 퍼스널에이아이 대표, 2026 블록체인 산업진흥 유공 KISA 원장 표창 수상",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210308",
+   "published": "2026-12-17T14:09:37+09:00",
+   "summary": [
+    "이재영 퍼스널에이아이 대표가 2026년 블록체인 산업진흥 유공포상 개인 부문에서 한국인터넷진흥원(KISA) 원장 표창을 받았다. 시상식은 지난 11월 25일 서울 코엑스에서 열린 2026 블록체인 진흥주간 개회식에서 진행됐다.과학기술정보통신부가 주최하고 KISA와 정보통신기획평가원이 공동 주관한 이번 행사는 블록체인, AI, 디지털자산을 주제로 한 발표와 기업 전시로 꾸려졌다. 블록체인 산업진흥 유공포상은 산업 발전에 기여한 개인과 단체를 선정해 수여한다.퍼스널에이아이는 개인 데이터 서비스 '마이디(my:D)'와 기업용 서비스 '마"
+   ],
+   "source": "데일리시큐",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210307": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210307",
+   "title": "벨로크, 포스코그룹에 방화벽 정책관리 솔루션 FOCS 공급",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210307",
+   "published": "2026-12-17T14:05:18+09:00",
+   "summary": [
+    "융합보안 전문기업 벨로크가 방화벽 정책관리 솔루션 FOCS(Firewall policy Orchestration Center System)를 포스코그룹에 공급한다고 17일 밝혔다.벨로크는 포스코 포항·광양제철소와 포스코DX 등 주요 사업장에 FOCS를 구축하고 운용을 진행 중이다. 대규모 제조기업은 본사와 여러 생산 거점, 공정망, 업무 시스템이 복잡하게 얽혀 있어 네트워크 보안 정책을 일관되게 관리해야 한다. 생산설비와 업무 시스템이 연결된 산업 환경에서는 방화벽 정책 변경과 적용 과정에서 생길 수 있는 보안 위험을 체계적으로 통"
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 2,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210306": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210306",
+   "title": "SDT, 한양대서 GPU·QPU 하이브리드 양자컴퓨팅 실습 교육 진행",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210306",
+   "published": "2026-12-17T14:00:07+09:00",
+   "summary": [
+    "SDT가 한양대학교 양자-AI 융합혁신 연구센터, 한양양자연구원(HY-IQQ)과 함께 양자컴퓨팅 실습 교육 프로그램 'QuREKA·CUDA-Q Academy'를 마쳤다고 17일 밝혔다.지난 1일과 8일 두 차례 한양대 백남학술정보관에서 열린 이번 교육에는 학생과 연구원, 교수들이 참여했다. 참가자들은 개인 노트북으로 회당 약 2시간씩 직접 코드를 작성하고 결과를 분석했다. 실제 연구와 산업 현장에서 양자컴퓨터를 쓰려면 GPU나 고성능컴퓨팅(HPC)을 결합한 하이브리드 환경이 필요하다.이번 과정은 GPU 기반 고전 연산과 양자처리장치"
+   ],
+   "source": "데일리시큐",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210305": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210305",
+   "title": "[오픈AI 패널토론] AI 해킹 시대 생존 전략…선제적 취약점 점검부터 사이버 회복탄력성까지",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210305",
+   "published": "2026-12-17T13:55:33+09:00",
+   "summary": [
+    "AI가 사이버 공격의 속도와 규모를 근본적으로 바꾸고 있는 가운데 국내 기업들도 AI 기반 방어 체계 구축을 서둘러야 한다는 목소리가 높아지고 있다. 기술 도입에 그치지 않고 취약점 발견부터 검증, 패치 적용, 재점검까지 업무 전반을 개선하는 한편 경영진의 적극적인 의사결정과 전문 인력 확보가 병행돼야 한다는 것이다.17일 오픈AI(OpenAI) 기자간담회에서 진행된 패널토론에는 박용규 한국인터넷진흥원(KISA) 디지털위협대응본부장, 노광빈 삼성SDS 상무, 권헌영 고려대학교 정보보호대학원 교수가 참석해 올해 사이버 위협 환경의 변"
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210304": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210304",
+   "title": "에이아이브, 분산 GPU 클라우드 'Air Cloud' SOC 2 Type I 취득",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210304",
+   "published": "2026-12-17T13:49:12+09:00",
+   "summary": [
+    "분산 GPU 클라우드 전문기업 에이아이브(AIEEV)가 AI 인프라 플랫폼 Air Cloud(에어클라우드)의 SOC 2 Type I 보고서를 지난 11월 30일 발급받았다고 17일 밝혔다. 국내외 기업 고객이 플랫폼 도입 전 요구하는 공급사 보안 검토에 대응할 객관적인 근거를 마련했다.Air Cloud는 여러 거점에 분산된 GPU를 하나의 클라우드로 연결해 기업이 AI 추론 등에 쓰도록 지원하는 플랫폼이다. 분산 GPU 환경을 실제 서비스에 투입하려면 가격과 성능 외에도 시스템 접근 권한 부여 및 회수 절차, 장애나 사고 발생 시"
+   ],
+   "source": "데일리시큐",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210303": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210303",
+   "title": "윈스테크넷-딥포인트, 앤트로픽 CVP 심사 통과...AI 보안 검증·방어 권한 확보",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210303",
+   "published": "2026-12-17T13:43:16+09:00",
+   "summary": [
+    "윈스테크넷과 AI 위협 탐지·대응 자회사 딥포인트가 글로벌 AI 기업 앤트로픽(Anthropic)의 사이버보안 검증 프로그램(CVP) 심사를 통과했다.CVP는 앤트로픽이 사이버보안 분야 전문성과 활용 목적을 심사해 관련 조직에 고도화된 AI 모델 활용 권한을 부여하는 프로그램이다. 이번 통과로 윈스테크넷은 레드팀(Red Team), 딥포인트는 방어(Defense) 권한을 각각 얻었다.지난 8일 레드팀 권한을 확보한 윈스테크넷은 AI 기반 보안제품 검증과 사이버 위협 대응 기술 연구개발에 속도를 낸다. 공개된 위협 사례와 신규 취약점"
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210302": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210302",
+   "title": "[현장] 제이슨 권 오픈AI CSO “방어자의 시간 빠르게 줄어들고 있다…AI 사이버 방어 실전 도입 서둘러야”",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210302",
+   "published": "2026-12-17T13:33:09+09:00",
+   "summary": [
+    "“방어자의 시간은 아직 열려 있습니다. 그러나 그 시간은 빠르게 줄어들고 있습니다.”AI가 소프트웨어 취약점을 찾아내고 분석하는 시간을 획기적으로 단축하면서 사이버보안의 공격과 방어 방식이 근본적으로 바뀌고 있다. 보안전문가들이 AI를 활용해 취약점을 찾아 수정하는 속도가 빨라진 만큼 공격자 역시 더욱 강력해진 AI를 손에 넣고 있다. 이러한 변화 속에서 방어자가 기술적 우위를 확보할 수 있는 시간을 얼마나 효과적으로 활용하느냐가 중요해졌다.제이슨 권(Jason Kwon) 오픈AI(OpenAI) 최고전략책임자(CSO)는 17일 서울"
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210301": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210301",
+   "title": "그룹아이비, 13개국 아키라 랜섬웨어 합동 수사 지원...서버 300개 차단",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210301",
+   "published": "2026-12-17T13:28:02+09:00",
+   "summary": [
+    "그룹아이비가 13개국이 참여한 아키라(Akira) 랜섬웨어 대응 국제 공조 작전 '오퍼레이션 디스토피아'를 지원했다고 17일 밝혔다.유럽형사경찰기구(유로폴)와 유럽사법협력기구(유로저스트) 조율로 지난 9일 진행된 이번 작전에는 핀란드, 프랑스, 독일, 이탈리아, 일본, 네덜란드, 폴란드, 루마니아, 싱가포르, 스웨덴, 스위스, 영국, 미국 등 13개국 수사기관과 사법 당국이 참여했다. 작전 결과 루마니아에서 아키라 등 사이버 범죄 조직에 불법 호스팅 서비스를 제공한 혐의를 받는 인물이 체포됐다. 범죄에 쓰인 서버와 도메인 300개"
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://tech.kakao.com/posts/856": {
+   "id": "https://tech.kakao.com/posts/856",
+   "title": "지갑 속에 남는 행사, AI 에이전트와 만든 if(kakao)26 디지털카드",
+   "link": "https://tech.kakao.com/posts/856",
+   "published": "2026-12-17T00:00:00+09:00",
+   "summary": [
+    "카카오 참가자 플랫폼에서 if(kakao)26 디지털카드의 기획·운영·QA를 맡았던 jay.now입니다. 지난해 if(kakao)25에서 디지털카드는 현장에서 한 장 발급받는 체크인 겸 입장권이었습니다. 올해 if(kakao)26에서는 이것이 입장권부터 세션 참석, 네트워킹, 경품 교환까지, 행사의 모든 참여가 카카오톡 지갑에 남는 경험으로 확장됐습니다. 디지털카드는 여러 조직이 함께 만든 결과물입니다. 카드 플랫폼과 기획 지원은 지갑서비스 스쿼드가 맡..."
+   ],
+   "source": "카카오",
+   "cat": "ai",
+   "score": 2,
    "sent": false
   }
  },
