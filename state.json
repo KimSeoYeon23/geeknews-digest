@@ -1,148 +1,5 @@
 {
  "items": {
-  "https://www.dailysecu.com/news/articleView.html?idxno=210233": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210233",
-   "title": "‘본죽·본도시락’ 운영사 본아이에프, 랜섬웨어 공격 정황...주문·결제 시스템 장애",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210233",
-   "published": "2026-12-14T15:07:58+09:00",
-   "summary": [
-    "본죽과 본도시락을 운영하는 외식 프랜차이즈 본아이에프가 랜섬웨어 공격을 받아 자체 온라인 주문 서비스와 일부 가맹점의 주문·결제 시스템 운영에 차질을 빚고 있다. 외식 프랜차이즈는 주문과 결제가 매장 운영의 핵심이라 시스템 중단이 곧바로 영업 손실로 이어질 수 있는 구조다.",
-    "본그룹은 12월 12일 오후 11시경 외부로부터 랜섬웨어 공격을 받은 사실을 확인했으며, 추가 피해를 막기 위해 관련 서버를 전면 차단했다. 관계기관에 신고한 뒤 공격 경위와 피해 범위를 조사하고 있다.",
-    "본아이에프는 14일 자체 주문 애플리케이션 '본오더'에 '서버 장애로 인한 주문 불가 안내' 긴급 공지를 게시했다. 공개된 내용에는 감염 경로, 유출 여부, 랜섬 요구 여부가 포함되어 있지 않아 피해 규모는 아직 확인되지 않았다.",
-    "고객은 본오더 주문이 복구될 때까지 대체 주문 수단을 이용해야 하며, 가맹점은 결제 단말 상태를 점검할 필요가 있다. 외식 업계 전반에서도 서버 격리와 백업 복구 체계를 점검하는 계기로 삼을 만한 사례다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38974": {
-   "id": "https://news.hada.io/topic?id=38974",
-   "title": "Show GN: 에이전트 26개로 1인 회사를 굴리며 쓴 Claude Code 한국어 가이드 7편 (설치·권한 모드·hooks·서브에이...",
-   "link": "https://news.hada.io/topic?id=38974",
-   "published": "2026-12-14T16:02:44+09:00",
-   "summary": [
-    "12월 4일 아침, 블로그 글 배포를 맡긴 Claude Code 에이전트가 글을 다 써 놓고 빌드 직전에 멈춰 있었습니다. 빌드 스크립트 안에 사이트 문의용 개인 메일 주소가 있었고, 저희가 깔아 둔 개인정보 지킴이 플러그인이 그 파일을 실행하는 명령을 막은 것이었습니다. 실패를 알리는 메일 스크립트에도 같은 주소가 있어서 실패 메일도 못 보냈습니다. 주소를 공용 주소로 바꿔 10곳을 고친 뒤에야 배포가 다시 돌았습니다. 저희는 사람 한 명이 결재만 하고, 기획·코드·배포·스토어 제출은 Claude Code 서브에이전트 26개가 나눠 맡는 1인 앱 스튜디오입니다. 그렇게 굴리면서 실제로 쓴 설정을 한국어 가이드 7편으로 정리했습니다. 각 글은 공식 문서(code.claude.com/docs)와 한 줄씩 대…"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=38973": {
-   "id": "https://news.hada.io/topic?id=38973",
-   "title": "변호사 없이 혼자 민사소송에 나서는 사람들을 위한 안내서",
-   "link": "https://news.hada.io/topic?id=38973",
-   "published": "2026-12-14T15:33:08+09:00",
-   "summary": [
-    "Free Law Project가 변호사 없는 소송 당사자의 사건 파악부터 서류 준비, 기한 관리까지 돕는 Litigant Portal 을 미국 4개 주의 법원과 함께 개발하고 있음",
-    "미국 주 법원의 민사사건 중 적어도 한쪽 당사자에게 변호사가 없는 사건이 75%를 넘으며 , 기한을 놓치거나 잘못된 양식을 쓰면 재판 결과가 달라질 수 있음"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38972": {
-   "id": "https://news.hada.io/topic?id=38972",
-   "title": "Show GN: personal-harness-kit - AI 코딩 에이전트가 내 규칙을 제때 기억하게 하는 개인 하네스 공개합니다.",
-   "link": "https://news.hada.io/topic?id=38972",
-   "published": "2026-12-14T15:21:06+09:00",
-   "summary": [
-    "24년 차 게임 기획자가 실제로 쓰는 AI 코딩 하네스에서 개인정보와 회사 자료를 걷어 낸 공개판 personal-harness-kit을 내놓았습니다. 규칙을 정리해 AI 코딩 에이전트에 기억시키는 것이 목적입니다.",
-    "배경으로, 게임 기획은 규칙이 핵심인데 규칙 파일이 5만 자를 넘자 주입 상한인 6천 자에서 잘려 뒤쪽 약 89%가 AI에게 한 번도 전달되지 않는 경우가 많았습니다.",
-    "해결 방식으로는 규칙을 더 늘리지 않고, 규칙 하나를 파일 하나(atom)로 나눈 뒤 매 요청마다 정규식이 맞는 atom을 점수 순으로 최대 3개 골라 프롬프트 앞에 먼저 넣는 구조로 바꿨습니다.",
-    "실무적으로는 필요한 규칙만 필요한 순간에 주입하면 컨텍스트 상한 안에서 규칙이 누락되는 문제를 줄일 수 있다는 점을 보여줍니다. 본문이 중간에서 끊겨 있어 atom의 세부 구조와 적용 결과 수치는 확인되지 않습니다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210236": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210236",
-   "title": "데일리시큐, ‘2027 제로트러스트 & 사이버 회복력 컨퍼런스(ZTR 2027)’ 개최…참가기업 모집",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210236",
-   "published": "2026-12-14T16:04:50+09:00",
-   "summary": [
-    "데일리시큐가 2027년 6월 15일(화) 서울 한국과학기술회관 국제회의실에서 ‘2027 제로트러스트 & 사이버 회복력 컨퍼런스(ZTR 2027)’를 개최하고 관련 보안 기술과 솔루션을 소개할 참가기업을 모집한다.최근 기업과 기관을 대상으로 한 사이버공격은 단순한 정보유출을 넘어 생산시설 가동 중단, 핵심 업무시스템 마비, 백업 데이터 파괴 등 조직의 존립을 위협하는 수준으로 확대되고 있다.공격자의 내부 침투 가능성을 전제로 사용자와 기기, 애플리케이션의 접근을 지속적으로 검증하는 제로트러스트(Zero Trust)와 침해사고 발생 시"
-   ],
-   "source": "데일리시큐",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210235": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210235",
-   "title": "국내 최대 사이버위협·침해사고대응 인텔리전스 컨퍼런스 ‘K-CTI 2027’ 개최…참가기업 모집",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210235",
-   "published": "2026-12-14T16:01:19+09:00",
-   "summary": [
-    "데일리시큐가 2027년 4월 28일(수) 서울 삼성동 코엑스 3층 컨퍼런스룸 E 전관 및 로비에서 ‘제14회 대한민국 사이버위협·침해사고대응 인텔리전스 컨퍼런스(K-CTI 2027)’를 개최하고 강연 및 전시 참가기업을 모집한다.인공지능을 활용한 공격 자동화와 랜섬웨어, 지능형 지속위협(APT), 소프트웨어 공급망 공격 등 사이버위협이 빠르게 진화하고 있다. 공격자가 취약점을 발견하고 실제 침투에 활용하기까지 걸리는 시간이 짧아지면서 기존의 사후 대응 중심 보안체계에서 벗어나 위협을 선제적으로 식별하고 대응하는 역량의 중요성이 커지"
-   ],
-   "source": "데일리시큐",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210234": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210234",
-   "title": "2027년 상반기 최대 보안 컨퍼런스, 제15회 정보보호&데이터 보안 컨퍼런스 ‘ISDP 2027’ 개최…참가기업 모집",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210234",
-   "published": "2026-12-14T15:57:41+09:00",
-   "summary": [
-    "데일리시큐가 오는 2027년 2월 26일(금) 서울 삼성동 코엑스 3층 컨퍼런스룸 E 전관(1~7) 및 로비에서 상반기 최대 정보보안 컨퍼런스 ‘제15회 정보보호&데이터 보안 컨퍼런스 및 전시회(ISDP 2027)’를 개최한다. 이와 함께 최신 정보보호 기술과 솔루션을 소개할 강연 및 전시 참가기업을 모집한다.최근 인공지능(AI)을 활용한 사이버공격이 고도화되고 기업과 공공기관을 대상으로 한 대규모 개인정보 유출 및 랜섬웨어 사고가 잇따르면서 정보보호 체계 전반을 재점검해야 할 필요성이 커지고 있다. 특히 데이터 보호와 접근권한 관"
-   ],
-   "source": "데일리시큐",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38975": {
-   "id": "https://news.hada.io/topic?id=38975",
-   "title": "Show GN: GridNib - SQL 조회 결과에서 셀을 고치고 커밋 전에 변경을 검토하는 에디터",
-   "link": "https://news.hada.io/topic?id=38975",
-   "published": "2026-12-14T16:43:06+09:00",
-   "summary": [
-    "가볍게 쓸 수 있고 셀 편집까지 무료인 DB 툴을 찾다가, 제 손에 맞는 게 잘 안 보여서 직접 만들었습니다. 테이블을 열어 값을 확인하다가 오타 하나를 발견할 때가 있습니다. 고치고 싶은 값이 있는데 그 한개 때문에 키를 복사하고 UPDATE 문을 다시 쓰는 게 번거로웠습니다. 그래서 GridNib에서는 엑셀처럼 셀을 더블클릭해서 바로 고칠 수 있게 했습니다. 커밋하기 전에 어느 행의 어떤 값이 바뀌는지 한눈에 볼 수 있고, 마음이 바뀌면 롤백할 수 있습니다. PostgreSQL, MySQL, SQLite 등 17개 SQL 엔진에서 연결을 개수 제한 없이 …"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html": {
-   "id": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
-   "title": "공격자들, 치명적 Vite 결함을 악용해 Claude Code·Codex 겨냥 백도어 설치",
-   "link": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
-   "published": "2026-12-14T16:57:25+09:00",
-   "summary": [
-    "Vite에 영향을 주는 최근 패치된 보안 결함을 악용해, Anthropic Claude Code, OpenAI Codex, Google Antigravity, Gemini CLI 등 AI 코딩 도구의 자격 증명과 토큰을 훔치는 새 임플란트가 유포되고 있다. 악용되는 취약점은 CVE-2026-140097(CVSS 9.1)로, 민감 데이터 열람이나 임의 코드 실행이 가능한 부적절한 이스케이프 결함이다. --host 또는 server.host 설정으로 네트워크에 노출된 Vite 개발 서버가 공격 대상이다.",
-    "임플란트는 개발 서버 안의 /_sw_rpc 숨김 경로에서 대기하며, http/https Server.prototype.emit 메서드를 패치해 POST 요청으로 들어온 JavaScript를 실행한다. 수집 대상은 Claude Code 로그인 정보(macOS 키체인 포함), ~/.codex/auth.json, Antigravity·Gemini CLI의 Google OAuth 토큰, AWS·Kubernetes·Docker 설정, .env 파일 등이다.",
-    "권한 상승 단계에서는 암호 없는 sudo를 이용하거나, Docker 소켓으로 호스트 /etc를 마운트한 특권 컨테이너를 띄워 sudo 설정을 바꾼 뒤 SSH 키를 심는다. Lupovis는 2026년 12월 12일 7시간 동안 세 가지 버전이 사용됐고 별도의 C2 서버 없이 공격자 요청으로 결과가 돌아온다고 밝혔다.",
-    "개발 서버를 외부 네트워크에 노출한 조직은 Vite를 즉시 패치하고 --host 설정을 점검해야 하며, 개발자 PC에 저장된 AI 도구 토큰과 클라우드 자격 증명도 교체하는 것이 바람직하다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html": {
-   "id": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
-   "title": "Mitel, 실제 악용되는 MiCollab 결함에 대비해 개정된 강화 스크립트 배포",
-   "link": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
-   "published": "2026-12-14T16:48:35+09:00",
-   "summary": [
-    "Mitel이 MiCollab과 MiVoice Business Solution Virtual Instance(MiVB SVI)의 실제 악용이 확인된 보안 결함에 대응해, 노출을 줄이기 위한 강화 스크립트를 업데이트했다. 영향을 받는 제품은 MiCollab 10.3(10.3.0.18) 이하와 MiVB SVI R2.1.0.9 이하이며, 심각도는 critical로 평가됐다.",
-    "Mitel은 12월 10일 MiCollab 강화 스크립트를 '추가 호환성' 개선과 함께 공개했다. 공격 양상, 공격자, 피해 규모, 탐지 시점은 공개하지 않았다. 정식 보안 업데이트는 개발 중이며 그때까지 완화 조치를 적용하라고 권고했다.",
-    "미국 CISA는 최근 Mitel MiCollab의 다섯 가지 취약점(CVE-2026-133275, CVE-2026-133303, CVE-2026-133311, CVE-2026-133323, CVE-2026-133324)을 KEV 목록에 추가했다. 이 결함은 파일 업로드, 임의 명령 실행, 정보 노출, 인증 우회에 쓰일 수 있으며, Accenture 보고서에 따르면 AI 지원 데이터 탈취 캠페인에서 제로데이로 악용됐을 가능성이 있다.",
-    "외부 네트워크에서 접근 가능한 MiCollab·MiVB SVI 시스템은 즉시 완화 조치를 적용하고, 정식 패치가 나오면 바로 설치해야 한다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
   "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/": {
    "id": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/",
    "title": "Microsoft releases emergency fix for Windows Bluetooth issues",
@@ -5855,6 +5712,66 @@
    "source": "데일리시큐",
    "cat": "ai",
    "score": 2,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39157": {
+   "id": "https://news.hada.io/topic?id=39157",
+   "title": "가장 쓰라린 교훈 (The Bitterest Lesson)",
+   "link": "https://news.hada.io/topic?id=39157",
+   "published": "2026-12-17T15:17:23+09:00",
+   "summary": [
+    "리치 서튼의 '쓰라린 교훈'은 사람이 설계한 정교한 알고리즘보다 더 많은 연산량을 활용하는 범용적 접근법이 결국 승리한다는 원칙이다. 저자는 이를 확장해 머신러닝에서 중요한 순서를 올바른 과제 선택, 데이터, 연산량, 알고리즘 순으로 제시한다.",
+    "저자에 따르면 과제가 잘못 설정되면 학습이 아무리 성공적으로 이루어져도 모델은 쓸모없을 수 있다. 과제 정의가 성능의 방향을 결정하므로 알고리즘 최적화보다 문제 설정을 먼저 점검해야 한다는 뜻이다.",
+    "InstructGPT 개발 사례가 이를 뒷받침한다. 올바른 과제와 데이터, 단순한 알고리즘, 적은 연산량만으로 GPT-3보다 100배 이상 작은 모델이 GPT-3의 지시 수행 성능을 압도했다고 소개된다. 실무자는 모델 규모 경쟁보다 과제와 데이터 설계에 투자하는 것이 효율적일 수 있다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html": {
+   "id": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+   "title": "Drupal, 실제 공격이 확인된 JSON:API 치명적 취약점 경고 - 제한 데이터 노출 위험",
+   "link": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+   "published": "2026-12-17T16:14:15+09:00",
+   "summary": [
+    "Drupal 보안팀은 코어 JSON:API 모듈의 치명적 취약점이 실제 공격에 악용되고 있다고 밝혔다. 취약점은 CVE-2026-154269로 추적되며, 접근 권한 검사가 불충분해 로그인 없이 제한된 사이트 데이터를 열람할 수 있다. 프로젝트 자체 심각도 기준 17/25로 평가됐고, 정보 노출로 분류되었으며 데이터 변경이나 코드 실행, 사이트 장악은 확인되지 않았다.",
+    "영향 범위는 JSON:API 모듈이 설치된 사이트에 한정된다. 수정 버전은 Drupal 12.0.1, 11.5.1, 11.4.15이며, 이미 지원이 끝난 Drupal 10은 예외적으로 10.6.24가 배포됐다. 공격 시작 시점, 공격받은 사이트 수, 유출된 데이터 규모는 아직 공개되지 않았다.",
+    "업데이트가 어려우면 모듈을 제거할 수 있지만, 디커플드 프런트엔드 등 모듈에 의존하는 기능이 중단되므로 사전 확인이 필요하다. Drupal 10 패치 적용 후 깊게 중첩된 JSON:API 요청에서 HTTP 500 오류나 응답 지연이 생길 수 있어 11.4.15 이상 이전이 권고된다. 또한 meta.omitted 출력은 jsonapi.debug: true 설정 시에만 나타나도록 제한됐으며, 운영 사이트에서는 이 설정을 켜지 말아야 한다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html": {
+   "id": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+   "title": "공격자, 패치 후에도 살아남는 관리자 백도어 심기 위해 FortiWeb 치명적 취약점 악용",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+   "published": "2026-12-17T14:16:22+09:00",
+   "summary": [
+    "Fortinet FortiWeb GUI 구성 요소의 경로 순회 취약점(CVE-2026-142383, CVSS 9.8)이 실제 공격에 악용되고 있다. 인증되지 않은 원격 공격자가 인증을 우회해 관리자 권한으로 임의 요청을 실행할 수 있으며, 영향 버전은 8.0.2~8.0.5, 7.6.5~7.6.9, 7.4.10~7.4.13, 7.2.12이다.",
+    "Lava Security에 따르면 2026년 12월 15일 허니팟에서 첫 공격 징후가 탐지됐다. 공격자는 취약점으로 백도어 관리자 계정을 만든 뒤, 하루 뒤 이 계정으로 로그인해 두 시간 이내에 설정을 탈취하고 저장된 비밀번호를 복구했으며, WAF 뒤편 내부 애플리케이션에 접근했다. 다른 공격 IP는 2시간 30분 이상 머물며 설정 백업을 내려받고 내부 관리 콘솔에 120회 이상 비밀번호 대입을 시도했다.",
+    "미국 CISA는 이 취약점을 KEV 목록에 추가했고 연방 민간 기관은 2026년 12월 19일까지 패치를 적용해야 한다. 업데이트는 취약점을 막지만 이미 심어진 백도어 계정은 제거하지 않으므로, 관리 인터페이스를 인터넷에서 분리하고 침해지표가 발견되면 비밀번호 등 시크릿을 교체해야 한다. 같은 시기 Cisco ASA/FTD에서도 CVSS 10.0 취약점(CVE-2026-131524)이 악용되고 있어 함께 점검이 필요하다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73331": {
+   "id": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73331",
+   "title": "Cisco 제품 보안 업데이트 권고",
+   "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73331",
+   "published": "2026-12-17T00:00:00+09:00",
+   "summary": [
+    "Cisco는 자사 제품의 취약점을 해결한 보안 업데이트를 발표했고, 영향을 받는 버전을 사용하는 이용자에게 최신 버전으로의 업데이트를 권고한다. 대상은 Secure Firewall ASA와 Secure Firewall Threat Defense(FTD)다.",
+    "CVE-2026-131524는 힙 기반 버퍼 오버플로 취약점이며, ASA 9.16 (9.16.4.103 미만)은 9.16.4.103, FTD 7.4 (7.4.8 미만)는 7.4.8, FTD 10.0 (10.0.2 미만)은 10.0.2로 업데이트해야 한다. CVE-2026-131525는 보안 토큰 할당 제한 미흡 취약점으로, ASA 9.20(9.20.4.54 미만)은 9.20.4.54, ASA 9.22(9.22.3.50 미만)는 9.22.3.50, FTD 7.4는 7.4.13 또는 7.4.12-HZ-3 핫픽스, FTD 7.6은 7.6.11 또는 7.6.10-ES-1 핫픽스로 대응한다.",
+    "일부 구버전은 해결 버전이 없어 상위 버전으로 마이그레이션해야 하며, 세부 버전별 조치는 Cisco 보안 권고 원문을 기준으로 적용해야 한다. 문의는 한국인터넷진흥원 사이버민원센터(국번없이 118)로 가능하다."
+   ],
+   "source": "KISA",
+   "cat": "security",
+   "score": 4,
    "sent": false
   }
  },
