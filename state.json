@@ -1,93 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=39003": {
-   "id": "https://news.hada.io/topic?id=39003",
-   "title": "미국 보안 기업 Kryptos Logic, 스파이웨어 Predator의 핵심 코드 공급",
-   "link": "https://news.hada.io/topic?id=39003",
-   "published": "2026-12-15T05:48:01+09:00",
-   "summary": [
-    "2017년 WannaCry 랜섬웨어 확산을 막는 데 기여한 Kryptos Logic 이 Intellexa의 스파이웨어 Predator에 필수적인 제로데이 익스플로잇 의 주요 공급업체였음이 법원 문서, 내부 기록, 소스 코드 분석을 통해 드러남",
-    "Intellexa의 익스플로잇 구매 담당자에 따르면 Google의 보안 패치로 주력 제품이 작동하지 않게 되자 2020년 Kryptos Logic과 iOS 및 Android 취약점 공급과 수익 배분 을 포함한 장기 협력에 합의함"
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39002": {
-   "id": "https://news.hada.io/topic?id=39002",
-   "title": "GPUI Kit 1.0 - Rust 데스크톱 UI 툴킷의 첫 안정 버전, 공식 GPUI를 기본 백엔드로 채택",
-   "link": "https://news.hada.io/topic?id=39002",
-   "published": "2026-12-15T05:45:01+09:00",
-   "summary": [
-    "Longbridge Pro의 컴포넌트 계층에서 출발한 GPUI Kit이 첫 안정 버전을 출시하고, 자체 공개 API에 시맨틱 버전 관리 를 적용해 1.x에서 호환성을 유지하기로 함",
-    "자체 관리하던 스냅샷 대신 Zed Industries의 공식 GPUI 0.3.0 을 기본으로 사용하며, 코드 변경 없이 Cargo 기능 설정만으로 성능 최적화 백엔드인 GPUI Fast 를 선택할 수 있음"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=39001": {
-   "id": "https://news.hada.io/topic?id=39001",
-   "title": "Skydive - 음성이나 텍스트로 Mac을 조작하는 ChatGPT 인터페이스",
-   "link": "https://news.hada.io/topic?id=39001",
-   "published": "2026-12-15T05:42:01+09:00",
-   "summary": [
-    "OpenAI가 macOS용 ChatGPT 데스크톱 앱에 Skydive를 도입해, 사용자가 말하거나 입력한 지시에 따라 AI가 화면을 보면서 클릭, 텍스트 입력, 앱 탐색을 실시간으로 수행하도록 했다.",
-    "기존의 스크린샷 요청 방식을 데스크톱 전체의 실시간 영상 스트리밍으로 바꾸고, 음성도 모델에 직접 전달해 사용자가 요청을 끝내기 전부터 작업을 시작할 수 있다. OpenAI의 OSWorld 2.1 평가에서는 기존 ChatGPT 컴퓨터 사용 기능과 비슷한 정확도를 유지하면서 작업당 소요 시간을 11분에서 약 2분으로 줄여 5배 이상 빨라졌다.",
-    "마우스를 움직이면 언제든 사용자가 제어권을 되찾을 수 있다고 소개됐다. 다만 화면 전체를 실시간으로 모델에 전송하는 구조이므로, 민감한 정보가 화면에 노출될 때의 전송 범위와 권한 관리를 실무에서 점검할 필요가 있다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 5,
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/": {
-   "id": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
-   "title": "Popup Maker 플러그인 알림 피드 오염, WordPress 사이트 백도어 유포",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
-   "published": "2026-12-15T06:56:54+09:00",
-   "summary": [
-    "공급망 공격자가 WordPress 플러그인 Popup Maker의 공식 알림 피드를 악용해 악성 JavaScript를 배포했다. 영향을 받은 버전은 Popup Maker Core 1.17.1부터 1.24.0까지이며, 설치 수는 약 60만 건으로 알려졌다.",
-    "공격자는 벤더가 관리하는 피드에 악성 전역 공지를 심었고, 관리자가 대시보드를 열면 JavaScript가 실행됐다. 이 스크립트는 look-alike 도메인 wpopupmakerr[.]com에서 내려받아 관리자의 인증 세션으로 'WP Uploads Manager'로 위장한 악성 플러그인을 설치·활성화했다.",
-    "악성 플러그인은 자격 증명 탈취, 숨겨진 관리자 계정 추가, PHP 코드 실행과 파일 관리 기능을 제공했다. 첫 업로드는 2026년 12월 13일 23:02 UTC에 발생했고, 1.25.0 업데이트만으로는 악성 플러그인과 관리자 계정이 제거되지 않으므로 캐시된 공지 삭제, 비정상 계정과 백도어 점검이 필요하다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/": {
-   "id": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
-   "title": "공식 Mailbird Windows 설치파일 변조, 악성코드 유포",
-   "link": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
-   "published": "2026-12-15T05:59:49+09:00",
-   "summary": [
-    "이메일 클라이언트 Mailbird의 공식 설치파일과 업데이트 패키지가 공급망 공격으로 변조되어, Windows 시스템에 대한 공격자 접근을 허용하는 악성코드가 배포됐다. 사고는 Mailbird Next 4.38.2 버전에만 해당하며, 벤더는 등록 사용자가 330만 명이라고 밝혔다.",
-    "변조된 Windows x64 설치 및 업데이트 패키지는 원본과 같은 버전 번호를 사용해 직접 다운로드와 앱 내 업데이트 모두 영향을 받을 수 있었다. 벤더는 악성코드가 광범위한 접근 권한을 제공하는 것으로 설명했으며, 실제 접근이나 데이터 탈취 여부는 확인되지 않았다고 밝혔다.",
-    "권장 조치는 4.39.1 버전으로 즉시 업그레이드, 최신 백신으로 전체 검사, 신뢰된 기기에서 비밀번호 변경과 세션 종료, MFA 활성화다. 중요 데이터를 다루는 경우 OS 재설치가 권고됐으며, 노출 기간과 초기 침투 경로는 공개되지 않았다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://huggingface.co/blog/ibm-research/programmatic-inference": {
-   "id": "https://huggingface.co/blog/ibm-research/programmatic-inference",
-   "title": "Programmatic Inference: 자가 검증 프로그램으로 요청을 컴파일",
-   "link": "https://huggingface.co/blog/ibm-research/programmatic-inference",
-   "published": "2026-12-15T06:49:44+09:00",
-   "summary": [
-    "언어 모델은 답의 실질적 내용은 맞혀도 단어 수 제한, 순서, 표 합계 같은 검증 가능한 요구사항을 놓칠 수 있다. 이런 오류의 검출과 재시도는 애플리케이션이나 에이전트 하네스가 맡아야 하는 부담이었다.",
-    "IBM Research의 Programmatic Inference(ProgInf)는 요청별 Python 프로그램을 생성하는 Program Generator와 모델 호출을 처리하는 Executor로 구성된다. Granite 4.1에서 생성기만 LoRA 어댑터로 학습했고, 실행기는 기본 모델을 그대로 사용하며, 프로그래밍은 Mellea 라이브러리로 구현했다.",
-    "7개 명령 수행 벤치마크에서 평균 점수가 3B는 4.7점, 8B는 5.3점 올랐다. 특히 ProgInf를 적용한 3B 모델(42.1점)은 직접 응답하는 8B 모델(41.0점)보다 높아, 실패한 검사 호출만 재시도하며 결과의 검증 근거와 추적 로그를 함께 제공하는 이점이 있다."
-   ],
-   "source": "HF",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
   "https://yozm.wishket.com/magazine/detail/4084": {
    "id": "https://yozm.wishket.com/magazine/detail/4084",
    "title": "AI로 쓴 글이 재미 없는 이유(책 4권으로 내 문체를 가르쳐보기)",
@@ -127,49 +39,6 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 5,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39005": {
-   "id": "https://news.hada.io/topic?id=39005",
-   "title": "GTA Online 로딩 시간을 70% 줄였다 (2021)",
-   "link": "https://news.hada.io/topic?id=39005",
-   "published": "2026-12-15T06:38:16+09:00",
-   "summary": [
-    "GTA Online의 로딩 과정을 분석한 결과, 디스크나 네트워크가 아니라 CPU 코어 하나를 4분간 점유하는 두 가지 병목 을 발견함",
-    "약 6만 3,000개 아이템이 담긴 10MB JSON 파일 을 파싱하면서 strlen 이 남은 문자열의 길이를 반복해서 계산하고 있었음"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=39004": {
-   "id": "https://news.hada.io/topic?id=39004",
-   "title": "집이 없다 - 내 컴퓨터조차 안심하고 쓰기 어려운 이유",
-   "link": "https://news.hada.io/topic?id=39004",
-   "published": "2026-12-15T06:35:16+09:00",
-   "summary": [
-    "웹사이트 디자인 작업 중 갑자기 나타난 창에서 마이크 아이콘 이 파랗게 빛나 녹음을 의심했지만, 확인 결과 실제로 녹음 중은 아니었음",
-    "작업이 끊긴 것보다 더 불안했던 건 음성 데이터 가 어디에 저장되고 누가 접근할 수 있는지, AI 모델 학습이나 목소리 복제에 쓰일지 알 수 없다는 점이었음"
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 2,
-   "sent": true
-  },
-  "https://github.com/ds-kimi/keytremor": {
-   "id": "https://github.com/ds-kimi/keytremor",
-   "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
-   "link": "https://github.com/ds-kimi/keytremor",
-   "published": "2026-12-15T05:43:21+09:00",
-   "summary": [
-    "Apple Silicon 맥북 내장 모션 센서(가속도계와 자이로스코프)가 키 입력 때 생기는 미세한 진동을 기록하며, 일반 앱이 권한 요청 없이 800Hz로 읽을 수 있다는 점을 이용한 연구 도구 keytremor가 공개됐다. 이 도구는 작은 신경망을 학습해 진동만으로 타이핑 내용을 복원한다.",
-    "저장소에 따르면 학습 기기에서 보지 않은 타이핑 세션에서 문자의 87.9%를 진동만으로 복원했고, 첫 시도 정답률은 68%다. 키 누름 시점을 알고 있다는 조건이 붙으며, 센서만으로 복원하면 정확도는 39% 수준이다. 맥OS 26에서 루트 권한이나 개인정보 설정 변경 없이 동작하며, 테스트는 MacBook Air M5와 macOS 26.6.2에서 이뤄졌다.",
-    "이는 키로거나 마이크 없이도 입력 내용이 유출될 수 있음을 보여주는 사례로, 센서 접근을 제한하는 플랫폼 차원의 대응이 필요하다는 논의로 이어진다. 개인 맥북 사용자는 민감한 입력이 많은 환경에서 이런 측면 채널 위험을 인지해 두는 것이 좋다."
-   ],
-   "source": "HN",
-   "cat": "security",
-   "score": 4,
    "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210240": {
@@ -405,34 +274,6 @@
    "cat": "ai",
    "score": 4,
    "sent": true
-  },
-  "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/": {
-   "id": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
-   "title": "프랑스 재무부 정보시스템 무단 접근",
-   "link": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
-   "published": "2026-12-15T06:12:33+09:00",
-   "summary": [
-    "프랑스 경제재무부 보도자료에 따르면 재무총국(Direction générale du Trésor)의 정보시스템에 대한 부당한 접근 사건이 공개됐다. 원문 본문이 제공되지 않아 공격 경로, 피해 범위, 유출 데이터 여부는 확인되지 않았다.",
-    "해당 소식은 해커뉴스(HN)에서 127포인트, 댓글 27개를 기록하며 공유됐다. 국가 재무 시스템을 겨냥한 침해라는 점에서 관심이 높다.",
-    "공공기관 재무 시스템의 침해 사례인 만큼, 유사한 환경을 운영하는 기관은 계정 접근 권한과 로그 모니터링 상태를 점검할 필요가 있다. 세부 내용은 공식 보도자료에서 확인해야 한다."
-   ],
-   "source": "HN",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://antcolonysimulation.com/": {
-   "id": "https://antcolonysimulation.com/",
-   "title": "Ant Colony Simulation",
-   "link": "https://antcolonysimulation.com/",
-   "published": "2026-12-15T05:04:48+09:00",
-   "summary": [
-    "Article URL: https://antcolonysimulation.com/ Comments URL: https://news.ycombinator.com/item?id=50896194 Points: 115 # Comments: 29"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210247": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210247",
@@ -4163,19 +4004,6 @@
    "score": 0,
    "sent": false
   },
-  "https://a.wholelottanothing.org/neither-snow-nor-rain-nor-heat-nor-gloom-of-night-becoming-a-mail-carrier/": {
-   "id": "https://a.wholelottanothing.org/neither-snow-nor-rain-nor-heat-nor-gloom-of-night-becoming-a-mail-carrier/",
-   "title": "Neither snow nor rain nor heat nor gloom of night: becoming a mail carrier",
-   "link": "https://a.wholelottanothing.org/neither-snow-nor-rain-nor-heat-nor-gloom-of-night-becoming-a-mail-carrier/",
-   "published": "2026-12-15T06:31:35+09:00",
-   "summary": [
-    "Article URL: https://a.wholelottanothing.org/neither-snow-nor-rain-nor-heat-nor-gloom-of-night-becoming-a-mail-carrier/ Comments URL: https://news.ycombinator.com/item?id=50897442 Points: 109 # Comments: 28"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://www.dailysecu.com/news/articleView.html?idxno=210290": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210290",
    "title": "기업 교육 플랫폼 겟스마트 해킹…외부 클라우드 접근 키 유출로 회원정보 탈취",
@@ -6176,6 +6004,173 @@
    "source": "요즘IT",
    "cat": "ai",
    "score": 2,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39191": {
+   "id": "https://news.hada.io/topic?id=39191",
+   "title": "Mistral 5 Nano와 Flash - 자체 인프라에서 실행할 수 있는 오픈 웨이트 AI 모델 프리뷰 공개",
+   "link": "https://news.hada.io/topic?id=39191",
+   "published": "2026-12-18T05:32:36+09:00",
+   "summary": [
+    "Mistral이 NVIDIA, Nemotron Coalition과 공동 개발한 Mistral 5 Nano와 Flash 를 공개함. 기존 최상위 오픈 모델보다 적은 매개변수로 두 모델 모두 Artificial Analysis 지능 지수에서 오픈 웨이트 모델 상위 5위 에 진입함",
+    "Nano 는 전체 매개변수 950억 개 중 70억 개를 활성화하며, 평균적인 최상위 모델의 약 1/10 크기로 NVIDIA Hopper GPU 한 대 에서 실행 가능함"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 5,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39190": {
+   "id": "https://news.hada.io/topic?id=39190",
+   "title": "Claude Conjectures - Claude와 과학자들이 함께 발굴한 생물학 연구 아이디어 수백 건을 담은 공개 카...",
+   "link": "https://news.hada.io/topic?id=39190",
+   "published": "2026-12-18T04:41:25+09:00",
+   "summary": [
+    "Anthropic은 Claude 에이전트와 공개 유전체 데이터를 두 달간 분석해 잠재적 발견 수만 건을 얻었고, 그중 유망한 수백 건을 선별해 공개했다. 수천 개의 에이전트가 역할을 나눠 자율적으로 탐색했다.",
+    "다른 에이전트들이 비판적 검토, 분석 재현, 문헌 조사를 수행한 뒤 과학자들이 연구 아이디어를 다듬는 다단계 검증 구조를 거쳤다. 후보에는 염기를 한 번에 8개씩 읽는 유전 암호, 인간 뇌에서 활성화되지만 알려지지 않았던 유전자, 자연 존재 유전자 편집 도구 등이 포함됐다.",
+    "각 후보는 근거가 충분한 추측일 뿐 실험으로 확증되지 않았다. 따라서 실무에서는 AI가 만든 가설을 연구의 출발점으로 삼되, 실험실 검증이 필수라는 점을 유념해야 한다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39189": {
+   "id": "https://news.hada.io/topic?id=39189",
+   "title": "Google, Gemini 약관 위반이 의심된다며 우리 GCP 프로젝트 전체 정지",
+   "link": "https://news.hada.io/topic?id=39189",
+   "published": "2026-12-18T04:38:25+09:00",
+   "summary": [
+    "Google이 구체적 위반 행위를 밝히지 않은 채 Canarics의 GCP 프로젝트 전체를 정지시켜, Gemini뿐 아니라 데이터베이스, 로그인, 웹사이트, 비밀 키 접근이 모두 막혔다.",
+    "이로 인해 주차장 차단기를 열어주는 AI 음성 에이전트가 새벽 1시 57분부터 오전 8시 12분까지 멈춰 운전자 전화에 응답하지 못했다.",
+    "회사는 모든 전화를 Azure로 전환하고 Firestore 에뮬레이터를 운영 환경에 투입해 72분 만에 전화 서비스를 복구했다. 다만 프로젝트 접근이 막혀 Firestore 시점 복구도 쓸 수 없었으므로, 백업을 같은 프로젝트 밖에 두어야 할 필요성을 보여준다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39188": {
+   "id": "https://news.hada.io/topic?id=39188",
+   "title": "Spotify, 아티스트에게 돈을 주지 않고 음악을 유통하는 곳이 또 있다는 사실에 충격",
+   "link": "https://news.hada.io/topic?id=39188",
+   "published": "2026-12-18T03:39:34+09:00",
+   "summary": [
+    "Spotify, 아티스트에게 돈을 주지 않고 음악을 유통하는 곳이 또 있다는 사실에 충격"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39187": {
+   "id": "https://news.hada.io/topic?id=39187",
+   "title": "Mistral 5 Flash와 Nano 출시, Flash는 100만 토큰 컨텍스트 지원",
+   "link": "https://news.hada.io/topic?id=39187",
+   "published": "2026-12-18T03:36:33+09:00",
+   "summary": [
+    "Mistral AI가 자사 API에 Mistral 5 Flash(식별자 mistral-5-0-flash)와 Mistral 5 Nano(mistral-5-0-nano) 모델을 추가했다.",
+    "Flash는 100만 토큰 컨텍스트 윈도우를 갖추고 도구 사용과 이미지 입력을 지원하며, 활성 파라미터는 240억 개로 알려졌다. Nano의 활성 파라미터는 70억 개이며, 두 모델 모두 MXFP4 양자화를 사용한다.",
+    "공식 발표나 벤치마크 공개 없이 토렌트 링크로도 두 모델이 배포되어, 성능과 라이선스 조건은 아직 공식적으로 확인되지 않았다. 도입 전 자체 평가와 약관 확인이 필요하다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html": {
+   "id": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+   "title": "Node.js 26 JSON.parse 결함, 인증 없이 원격 코드 실행 가능성",
+   "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+   "published": "2026-12-18T04:48:21+09:00",
+   "summary": [
+    "Node.js 26에 내장된 JSON.parse() 함수의 치명적 결함으로, 인증 없이 JSON을 보낼 수 있는 원격 공격자가 애플리케이션을 중단시킬 수 있다. 프로젝트 보안팀은 비공개 보고된 익스플로잇으로 서버에서 코드가 실행되는 것도 재현했다.",
+    "CVE-2026-143945로 추적되며 V8 엔진의 메모리 손상 버그다. 깊게 중첩된 잘못된 JSON에서 해제된 메모리가 재사용되는 use-after-free가 발생하며, 26.15.0 이전의 모든 26.x 버전이 영향을 받고 CVSS 9.8점이다. Node.js 22와 24는 영향을 받지 않는다.",
+    "현재 공개된 공격 흔적은 없으나 26.15.1 이상으로 업그레이드하고 모든 프로세스를 재시작해야 한다. 원격 코드 실행은 nginx 같은 리버스 프록시 없이 직접 노출된 특정 조건에서만 입증됐지만, 그 외 환경에서도 프로세스 충돌 공격은 가능하다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/": {
+   "id": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+   "title": "Booking.com, 제3자 신원 확인 서비스 유출로 신분증 데이터 노출 우려",
+   "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+   "published": "2026-12-18T05:19:23+09:00",
+   "summary": [
+    "Booking.com은 신원 확인 절차를 맡긴 제3자 서비스 업체의 침해로 신분증 정보, 신분 확인 이미지, 검증 결과 등 민감한 개인정보가 노출됐을 수 있다고 알렸다.",
+    "회사는 자체 시스템은 영향을 받지 않았다고 밝혔으며, 업체 이름, 노출된 신분증 종류, 피해 인원, 침해 시점은 아직 공개되지 않았다. 같은 날 Hostelworld도 예약 및 연락처 정보 유출을 발표했다.",
+    "이용자는 이메일, 전화, 문자로 개인정보나 송금을 요구하는 피싱에 주의하고, 계정별 고유 비밀번호 사용과 금융·카드 명세 점검이 권고된다. 신분증 정보가 노출된 경우 재발급 등 추가 보호 조치를 고려해야 한다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://go.dev/doc/go1.28": {
+   "id": "https://go.dev/doc/go1.28",
+   "title": "Go 1.28 Release Candidate is released",
+   "link": "https://go.dev/doc/go1.28",
+   "published": "2026-12-18T02:08:18+09:00",
+   "summary": [
+    "Article URL: https://go.dev/doc/go1.28 Comments URL: https://news.ycombinator.com/item?id=50938897 Points: 128 # Comments: 56"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt": {
+   "id": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
+   "title": "UK House of Lords to be replaced with elected Senate",
+   "link": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
+   "published": "2026-12-17T21:12:01+09:00",
+   "summary": [
+    "Article URL: https://www.bbc.co.uk/news/live/c6n4e8gd77yrt Comments URL: https://news.ycombinator.com/item?id=50934614 Points: 143 # Comments: 129"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://thijs.net/posts/epstein-files-unshredded": {
+   "id": "https://thijs.net/posts/epstein-files-unshredded",
+   "title": "Unshredding the Epstein Files",
+   "link": "https://thijs.net/posts/epstein-files-unshredded",
+   "published": "2026-12-17T13:44:07+09:00",
+   "summary": [
+    "https://jmail.world/jshred Comments URL: https://news.ycombinator.com/item?id=50930817 Points: 240 # Comments: 60"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.seroundtable.com/google-search-login-30-results-42783.html": {
+   "id": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
+   "title": "Google Search now forcing login after 30 results",
+   "link": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
+   "published": "2026-12-17T09:17:40+09:00",
+   "summary": [
+    "Article URL: https://www.seroundtable.com/google-search-login-30-results-42783.html Comments URL: https://news.ycombinator.com/item?id=50928360 Points: 181 # Comments: 115"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://healeycodes.com/evolving-a-coding-font-for-astigmatism": {
+   "id": "https://healeycodes.com/evolving-a-coding-font-for-astigmatism",
+   "title": "Evolving a Coding Font for Astigmatism",
+   "link": "https://healeycodes.com/evolving-a-coding-font-for-astigmatism",
+   "published": "2026-12-17T06:03:11+09:00",
+   "summary": [
+    "Article URL: https://healeycodes.com/evolving-a-coding-font-for-astigmatism Comments URL: https://news.ycombinator.com/item?id=50926093 Points: 134 # Comments: 44"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
    "sent": false
   }
  },
