@@ -5827,6 +5827,35 @@
    "cat": "ai",
    "score": 2,
    "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210313": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210313",
+   "title": "달파, 데이터브릭스-AWS와 파트너십 확보...기업 AX 사업·소셜 월드모델 연구 강화",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210313",
+   "published": "2026-12-17T14:46:11+09:00",
+   "summary": [
+    "기업 AI 도입에서는 여러 시스템에 흩어진 데이터를 연결하고 안정적으로 운영할 기반을 먼저 갖추는 것이 핵심 과제로 꼽힌다. B2B AI 기술 기업 달파는 데이터브릭스(Databricks)의 컨설팅·시스템 통합(C&SI) 파트너 프로그램에 합류하고 AWS 파트너 네트워크(APN)에 등록했다고 17일 밝혔다.",
+    "달파는 데이터브릭스 데이터 인텔리전스 플랫폼을 기반으로 고객사별 온톨로지를 구축해 고객, 상품, 거래 데이터를 연결해 왔다. AWS 마켓플레이스를 통해 대규모 언어모델(LLM)과 딥러닝 모델을 배포·서빙했고, 온프레미스 시스템을 AWS와 연계해 운영 비용을 줄이는 마이그레이션도 지원했다. 지난 4월 30일에는 데이터브릭스, AWS와 함께 '2026 소비재 브랜드 AX 서밋'을 열었다.",
+    "달파는 자체 연구 중인 소셜 월드모델의 예측 성능을 검증하기 위해 권한이 있는 현실 데이터를 수집·정제할 계획이다. 소셜 월드모델은 기업의 의사결정에 따라 사람들의 행동과 시장이 어떻게 변할지 예측하고 시뮬레이션하는 모델이다.",
+    "김도균 달파 대표는 기업이 AI를 실제 업무에 쓰려면 데이터 연결과 운영 기반이 우선이라고 강조했다. 이번 파트너 합류로 AI 도입 고객을 넓히고, 의사결정 결과를 실행 전에 확인하는 소셜 월드모델 고도화에 나선다는 방침이다."
+   ],
+   "source": "데일리시큐",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210312": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210312",
+   "title": "티맥스소프트-써로마인드, AI 제품 공동 사업화 및 해외 시장 공략 협력",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210312",
+   "published": "2026-12-17T14:37:08+09:00",
+   "summary": [
+    "티맥스소프트와 AI 소프트웨어 솔루션 기업 써로마인드가 AI 사업 확대를 위한 전략적 협력에 나선다고 17일 밝혔다. 양사는 지난 15일 경기도 성남시 분당구 티맥스소프트타워에서 업무협약(MOU)을 맺고 기존 협력 관계를 전략적 파트너십으로 격상했다.티맥스소프트는 올해 1월부터 써로마인드와 함께 AIOps(AI 기반 IT 운영) 개발을 추진해 왔다. 방산혁신기업 육성 지원 사업인 AI 에이전트 기반 차량 예측 정비 시스템 연구개발 과제도 공동으로 수주했다.양사는 이런 성과를 토대로 AIOps 중심이던 협력 범위를 AI 제품 공동 사"
+   ],
+   "source": "데일리시큐",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
   }
  },
  "last_sent": "2026-12-17"
