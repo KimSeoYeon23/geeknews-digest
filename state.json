@@ -46,46 +46,6 @@
    "score": 0,
    "sent": false
   },
-  "https://news.hada.io/topic?id=38995": {
-   "id": "https://news.hada.io/topic?id=38995",
-   "title": "알고리듬 기반 임금 실험이 간호직을 불안정하게 만든다",
-   "link": "https://news.hada.io/topic?id=38995",
-   "published": "2026-12-15T03:39:53+09:00",
-   "summary": [
-    "미국의 간호 인력 중개 플랫폼 Clipboard Health 에서 간호 근무 100건을 조사한 결과, 88건 에서 같은 시설의 동일한 근무를 거의 동시에 조회한 사용자들에게 서로 다른 시급이 표시됨",
-    "한 근무에서 48가지 시급 이 확인됐으며, 근무별 최고 제안 시급 대비 최저 제안 시급의 차이는 중앙값 3.57%, 최대 3.93%였음"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38994": {
-   "id": "https://news.hada.io/topic?id=38994",
-   "title": "Microsoft 365 서비스 품질 저하",
-   "link": "https://news.hada.io/topic?id=38994",
-   "published": "2026-12-15T03:36:53+09:00",
-   "summary": [
-    "Microsoft 365 서비스 품질 저하"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=38993": {
-   "id": "https://news.hada.io/topic?id=38993",
-   "title": "Show GN: backupdrill - Supabase 프로젝트를 내 S3 버킷에 백업하고 복원까지 검증하는 오픈소스 CLI",
-   "link": "https://news.hada.io/topic?id=38993",
-   "published": "2026-12-15T03:11:13+09:00",
-   "summary": [
-    "Supabase 프로젝트의 Postgres 데이터베이스를 내가 관리하는 S3 호환 버킷(AWS S3, Cloudflare R2, Backblaze B2, MinIO 등)에 백업하고, 그 백업을 일회용 Postgres에 실제로 복원해서 확인해 주는 CLI입니다. 저희 팀(BackupDrill)이 만들고 있고, MIT 라이선스입니다. 가입 없이 npm으로 바로 설치해서 쓸 수 있습니다. 왜 만들었나 Supabase 기본 백업만으로는 불안한 부분이 있었습니다. 데이터베이스 복원은 storage.objects 메타데이터만 되돌릴 뿐 Storage에 올린 실제 파일은 돌아오지 않습니다. Pro 플랜 백업은 7일까지만 보관되고, 물리 백업 방식을 쓰는 프로젝트는 대시보드에서 덤프를 내려받을 수도 없습니다. 그렇다고 …"
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
   "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/": {
    "id": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
    "title": "Python fastcore 치명적 결함, 공개 후 5개월째 패치되지 않아",
@@ -117,19 +77,6 @@
    "cat": "ai",
    "score": 4,
    "sent": true
-  },
-  "https://arm.jonpalmisc.com/?date=20261214": {
-   "id": "https://arm.jonpalmisc.com/?date=20261214",
-   "title": "Permission received from Arm to keep running this site",
-   "link": "https://arm.jonpalmisc.com/?date=20261214",
-   "published": "2026-12-15T03:28:49+09:00",
-   "summary": [
-    "Article URL: https://arm.jonpalmisc.com/?date=20261214 Comments URL: https://news.ycombinator.com/item?id=50894458 Points: 356 # Comments: 43"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://news.hada.io/topic?id=39003": {
    "id": "https://news.hada.io/topic?id=39003",
@@ -203,19 +150,6 @@
    "cat": "security",
    "score": 5,
    "sent": true
-  },
-  "https://ethanmarcotte.com/wrote/no-home/": {
-   "id": "https://ethanmarcotte.com/wrote/no-home/",
-   "title": "No home",
-   "link": "https://ethanmarcotte.com/wrote/no-home/",
-   "published": "2026-12-15T03:15:13+09:00",
-   "summary": [
-    "Article URL: https://ethanmarcotte.com/wrote/no-home/ Comments URL: https://news.ycombinator.com/item?id=50894248 Points: 202 # Comments: 73"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://huggingface.co/blog/ibm-research/programmatic-inference": {
    "id": "https://huggingface.co/blog/ibm-research/programmatic-inference",
@@ -341,19 +275,6 @@
    "cat": "security",
    "score": 2,
    "sent": true
-  },
-  "https://peachsim.com/why": {
-   "id": "https://peachsim.com/why",
-   "title": "Simulating iOS and Android",
-   "link": "https://peachsim.com/why",
-   "published": "2026-12-15T03:45:56+09:00",
-   "summary": [
-    "Article URL: https://peachsim.com/why Comments URL: https://news.ycombinator.com/item?id=50894740 Points: 137 # Comments: 18"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210240": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210240",
@@ -797,21 +718,6 @@
    "source": "HN",
    "cat": "ai",
    "score": 5,
-   "sent": true
-  },
-  "https://twitter.com/paulg/status/2132515722815316160": {
-   "id": "https://twitter.com/paulg/status/2132515722815316160",
-   "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
-   "link": "https://twitter.com/paulg/status/2132515722815316160",
-   "published": "2026-12-15T03:25:33+09:00",
-   "summary": [
-    "AI가 인문학과 사회과학 논문을 검토하기 시작하면 상황이 달라질 것이라는 트윗을 다룬 HN 게시물이다. 원문은 David Galbraith의 댓글이며 점수 103, 댓글 122개를 기록했다.",
-    "댓글 원문은 사회과학 주장은 검증할 대상이 모호해 AI로 확인하기 어렵고, 결국 인문·사회 분야는 준종교적 의견 싸움으로 남을 수 있다고 주장한다. 반대로 자연과학은 검증 플라이휠을 통해 더 앞서 나갈 것이라고 본다.",
-    "본문 정보가 짧아 이 주장을 뒷받침하는 실험이나 수치는 확인되지 않는다. 학계에서 AI 검증 도구를 어느 분야에 적용할 수 있는지에 대한 논의의 한 단면으로 볼 수 있다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 3,
    "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210250": {
@@ -6064,6 +5970,183 @@
    "source": "HF",
    "cat": "ai",
    "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39186": {
+   "id": "https://news.hada.io/topic?id=39186",
+   "title": "Xorg-Server 26.1.0 - 5년 만의 메이저 릴리스, XQuartz에 X11 창 접근성 지원 추가",
+   "link": "https://news.hada.io/topic?id=39186",
+   "published": "2026-12-18T02:38:55+09:00",
+   "summary": [
+    "X.Org X 서버 26.1.0 이 출시됐으며, Xorg, Xephyr, Xnest, Xvfb, Xwin, XQuartz가 포함되고 Xwayland는 제외됨",
+    "macOS용 XQuartz 에서 접근성 클라이언트가 X11 창을 인식하고 조작하거나 위치와 크기를 변경할 수 있게 됨"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39185": {
+   "id": "https://news.hada.io/topic?id=39185",
+   "title": "xkcd의 ‘Internet Friends’를 읽고 든 생각",
+   "link": "https://news.hada.io/topic?id=39185",
+   "published": "2026-12-18T02:35:55+09:00",
+   "summary": [
+    "대형 소셜 미디어가 일상인 시대에 자랐지만, 직접 경험하지 못한 옛 인터넷 이 지금보다 더 개방적이고 인간적으로 느껴져 그리워짐",
+    "무언가를 보려면 또 계정을 만들고, 프로젝트 공지를 확인하려면 또 다른 Discord 서버 에 가입해야 하는 일에 지친 탓이 큰 듯함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39184": {
+   "id": "https://news.hada.io/topic?id=39184",
+   "title": "OpenCode, Electron에서 Rust 네이티브 앱으로 전환해 최대 100배 빨라지고 RAM 사용량은 최저 40MB",
+   "link": "https://news.hada.io/topic?id=39184",
+   "published": "2026-12-18T01:40:13+09:00",
+   "summary": [
+    "OpenCode v2.6.0은 데스크톱 앱과 내장 웹 UI의 기반을 Electron과 SolidJS에서 Rust 기반 Rune으로 바꿔, 같은 앱을 브라우저에서도 쓸 수 있게 했다. Electron 방식의 높은 리소스 사용이 배경이다.",
+    "OpenCode 측 측정에 따르면 속도는 최대 100배 빨라졌고, Windows 작업 관리자 기준 메모리는 CPU 측 최저 40MB, GPU 측 최저 90MB이다. 설치 파일은 최대 40% 작아졌다.",
+    "앱 시작 시 Chromium을 띄우지 않지만, 내장 브라우저를 켜면 약 134~186MB의 브라우저 엔진을 따로 내려받는다. 기존 Electron 사용자는 v2.5.1에서 자동 마이그레이션된다.",
+    "실험 기능으로 Psychoscript 기반 GUI 플러그인이 추가되어 빌드 없이 JavaScript(.js)와 plugin.toml로 개발할 수 있다. opencode plugin add로 설치하고 --plugin-hot으로 실시간 반영할 수 있어, 데스크톱 확장 개발 진입 장벽이 낮아진다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39183": {
+   "id": "https://news.hada.io/topic?id=39183",
+   "title": "Ask HN: Google이 저희 회사의 청구서 수신용 이메일 계정을 갑자기 비활성화했습니다",
+   "link": "https://news.hada.io/topic?id=39183",
+   "published": "2026-12-18T01:37:13+09:00",
+   "summary": [
+    "회사의 모든 구독 관련 메일과 청구서를 받던 이메일 계정 이 갑자기 비활성화돼 해결 방법을 찾고 있음",
+    "SMS 인증 이 무한 반복돼 로그인할 수 없고, 계정 비활성화에 대한 이의 신청도 불가능함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.anthropic.com/conjectures": {
+   "id": "https://www.anthropic.com/conjectures",
+   "title": "Claude Conjectures: 생명과학 가설 카탈로그와 1억 달러 연구 지원",
+   "link": "https://www.anthropic.com/conjectures",
+   "published": "2026-12-18T02:05:34+09:00",
+   "summary": [
+    "Anthropic 과학팀은 분자생물학팀과 함께 Claude 에이전트 팀을 운영해 공개 유전체 및 단백질 구조 데이터를 분석했고, 두 달 동안 수만 개의 후보 발견을 만들었다. 이 중 수백 개를 엄선해 공개 카탈로그로 발표했다.",
+    "카탈로그에는 8글자 단위로 읽히는 유전 코드, 인간 뇌에서 활성인 과거에 간과된 유전자, 의료 도구로 쓸 수 있는 자연 유전자 편집 효소, 바이러스 감염 후 자가면역 질환과 관련될 수 있는 RNA 스플라이싱, 상어의 후각 수용체 가족 등이 포함된다.",
+    "여기서 conjecture는 강한 근거가 있지만 실험으로 확인되지 않은 주장을 뜻한다. 각 항목은 구체적 주장, 근거, 중요성, 후속 연구 방향을 제시하며, 최대 1억 달러 규모의 연구 지원금으로 실험 검증을 유도한다.",
+    "Anthropic은 자체 실험실에서 네 가지 가설의 예비 증거를 확보했다고 밝혔다. 대상은 DNA를 자르는 RNA 유도 효소 계열, 50년간 풀리지 않은 세균 효소의 역할, 산호의 DNA 절단 효소, 동물에서 처음 보고된 자가 스플라이싱 단백질이며 상세 내용은 기술 논문으로 공개했다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://canarics.com/blog/google-suspended-our-gcp-project": {
+   "id": "https://canarics.com/blog/google-suspended-our-gcp-project",
+   "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+   "link": "https://canarics.com/blog/google-suspended-our-gcp-project",
+   "published": "2026-12-18T01:45:43+09:00",
+   "summary": [
+    "스타트업 canarics는 리가에서 두 명이 운영하는 음성 AI 에이전트 서비스로, 소규모 주차장과 정비소의 전화를 대신 받아 차단기를 열어준다. Google 측은 12월 14일 새벽 1시 57분 이메일로 Gemini 사용이 GCP 서비스 약관 17조 위반으로 의심된다며 프로젝트 전체를 정지시켰다.",
+    "정지된 프로젝트의 모든 API가 CONSUMER_SUSPENDED 오류를 냈고, Cloud Run, Firestore, Firebase Auth, Vertex AI, Secret Manager 등이 모두 중단됐다. Firestore 시점 복구 기능도 프로젝트가 정지되면 소용이 없었고, 일부 키는 Secret Manager에만 있었다.",
+    "실서비스는 Azure의 컨테이너 이미지로 오전 8시 12분경 전환됐고, 캐리어 웹훅도 옮겼다. 데이터베이스는 Firestore 에뮬레이터를 컨테이너에 띄워 60초마다 Blob Storage에 스냅샷을 저장하는 임시 방식으로 대체했다.",
+    "출입 허용 목록은 고객이 보낸 엑셀과 AI 코딩 도구 세션 로그에 남은 가져오기 스크립트로 복원했고, 건수는 기존 기록과 일치했다. 글쓴이는 다중 클라우드 백업, 시크릿 이중 보관, 프로젝트 단위 정지에 대비한 복구 절차의 필요성을 교훈으로 꼽았다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://bloatberg.com/2026/12/17/spotify-shocked-to-learn-someone-else-distributing-music-without-paying-artists": {
+   "id": "https://bloatberg.com/2026/12/17/spotify-shocked-to-learn-someone-else-distributing-music-without-paying-artists",
+   "title": "Spotify Shocked to Learn Someone Else Distributing Music Without Paying Artists",
+   "link": "https://bloatberg.com/2026/12/17/spotify-shocked-to-learn-someone-else-distributing-music-without-paying-artists",
+   "published": "2026-12-18T00:52:14+09:00",
+   "summary": [
+    "Article URL: https://bloatberg.com/2026/12/17/spotify-shocked-to-learn-someone-else-distributing-music-without-paying-artists Comments URL: https://news.ycombinator.com/item?id=50937717 Points: 222 # Comments: 102"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://github.com/RemiFM/USB-LiDAR-VL53L9": {
+   "id": "https://github.com/RemiFM/USB-LiDAR-VL53L9",
+   "title": "USB Lidar",
+   "link": "https://github.com/RemiFM/USB-LiDAR-VL53L9",
+   "published": "2026-12-18T00:17:25+09:00",
+   "summary": [
+    "Article URL: https://github.com/RemiFM/USB-LiDAR-VL53L9 Comments URL: https://news.ycombinator.com/item?id=50937027 Points: 111 # Comments: 27"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://opencode.ai/changelog/v2.6.0": {
+   "id": "https://opencode.ai/changelog/v2.6.0",
+   "title": "OpenCode, Electron을 버리고 Rust 네이티브로 전환: 최대 100배 빠르고 메모리 40MB",
+   "link": "https://opencode.ai/changelog/v2.6.0",
+   "published": "2026-12-18T00:01:06+09:00",
+   "summary": [
+    "OpenCode v2.6.0은 데스크톱 앱과 내장 웹 UI를 Electron과 SolidJS에서 Rust 기반 Rune으로 옮겨, 브라우저에서도 동일한 앱을 쓰도록 만들었다. 기존 Electron의 무거운 구조를 해결하려는 변경이다.",
+    "OpenCode의 측정 기준 속도는 최대 100배 향상됐고, Windows 작업 관리자에 표시되는 메모리는 CPU 측 최저 40MB, GPU 측 최저 90MB이다. 설치 파일도 최대 40% 작아졌다.",
+    "앱 실행 시 Chromium이 뜨지 않으며, 내장 브라우저를 활성화하면 약 134~186MB 엔진을 별도로 받아야 한다. 자동 업데이트도 바이너리 델타 방식으로 바뀌어 전체 앱을 매번 내려받지 않는다.",
+    "실험 기능인 Psychoscript GUI 플러그인은 빌드 없는 순수 JavaScript와 plugin.toml 매니페스트를 지원한다. 설치는 opencode plugin add, 핫 리로드는 --plugin-hot으로 하며, 자동 컴팩션과 서브에이전트 2단계 위임 등도 함께 추가됐다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about/": {
+   "id": "https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about/",
+   "title": "C-22 법안이 만드는 데이터 표적: 정부의 사이버 위협 평가가 경고한 문제",
+   "link": "https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about/",
+   "published": "2026-12-17T23:45:10+09:00",
+   "summary": [
+    "캐나다 C-22 법안은 합법적 접근(lawful access) 체계를 도입하며 로열 어센트를 받았다. 공공안전부 장관은 이 체계가 필요하다고 주장했지만, 통신사에 최대 6개월치 메타데이터 보관을 요구하는 조항이 핵심 쟁점이다.",
+    "토론토 기반 VPN 업체 Windscribe는 이 법을 피하기 위해 본사를 캐나다 밖으로 옮긴다고 밝혔다. 회사는 2018년 이후 법 집행기관 요청 671건을 받았지만 넘긴 사용자 데이터는 없다고 주장했다.",
+    "캐나다 사이버센터의 국가 사이버 위협 평가는 중국 국가 연계 해킹(Salt Typhoon)을 언급하며, 통신사가 모은 고객 데이터가 외국 정보기관의 표적이 된다고 경고했다. 2025년 사이버센터 공지도 위치와 기기 데이터 추적 사례를 제시했다.",
+    "글쓴이는 합법적 접근 자체가 아니라 법안이 새로 만드는 대량 메타데이터 보관 권한이 위험을 키운다고 지적한다. 영영 거부가 아니라 영장과 보존 요청 같은 기존 수단으로도 증거를 확보할 수 있다는 점에서, 위험과 편익의 비교가 필요하다는 입장이다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp": {
+   "id": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+   "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
+   "link": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+   "published": "2026-12-17T23:22:02+09:00",
+   "summary": [
+    "PHP의 php_escape_shell_cmd()가 로케일의 멀티바이트 문자 판별에 의존해, 셸 메타문자인 파이프(|) 같은 바이트를 이스케이프하지 못하는 명령 주입 취약점이다. 심각도는 Critical로 분류됐다(GHSA-8w5p-3fr7-83xp).",
+    "예를 들어 zh_CN.gbk 로케일에서 0xB5 0x7C는 한 글자로 해석되어 0x7C 파이프가 그대로 출력된다. Windows에서는 코드 페이지 변환 과정에서도 같은 문제가 생기며, UTF-8 바이트가 GBK 등 이중 바이트 코드 페이지의 트레일 바이트로 작용할 수 있다.",
+    "영향 범위는 8.2.37 미만, 8.3.0 이상 8.3.38 미만, 8.4.0 이상 8.4.29 미만, 8.5.0 이상 8.5.14 미만, 8.6.0 이상 8.6.1 미만이다. mail() 다섯 번째 인자나 escapeshellcmd()에 요청값을 넘기는 애플리케이션은 인증 없이 PHP 프로세스 권한으로 임의 명령을 실행당할 수 있다.",
+    "수정판은 PHP와 셸의 문자셋 일치에 의존하지 않도록 바꿨다. 패치 버전은 8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1이며, 해당 버전으로 즉시 업데이트하고 사용자 입력이 셸 명령에 들어가는 코드를 점검해야 한다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.ycombinator.com/item?id=50936068": {
+   "id": "https://news.ycombinator.com/item?id=50936068",
+   "title": "PHP 8.6.1, 8.5.14, 8.4.29, 8.3.38, 8.2.37 (Release notes and GitHub Issues)",
+   "link": "https://news.ycombinator.com/item?id=50936068",
+   "published": "2026-12-17T23:18:13+09:00",
+   "summary": [
+    "https://github.com/php/php-src/releases/tag/php-8.6.1 https://github.com/php/php-src/releases/tag/php-8.5.14 https://github.com/php/php-src/releases/tag/php-8.4.29 https://github.com/php/php-src/releases/tag/php-8.3.38 https://github.com/php/php-src/releases/tag/php-8.2.37 https://www.php.net/ChangeLog-8.php#PHP_8_6 https://www.php.net/ChangeLog-8.php#PHP_8_5 https://www.php.net/ChangeLog-8.php#P…"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
    "sent": false
   }
  },
