@@ -1,49 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=39069": {
-   "id": "https://news.hada.io/topic?id=39069",
-   "title": "ZRuby - Ruby와 Rails 코어 개발자가 Zig로 새롭게 구현하는 Ruby",
-   "link": "https://news.hada.io/topic?id=39069",
-   "published": "2026-12-16T05:37:32+09:00",
-   "summary": [
-    "Ruby와 Rails 코어 개발자인 Aaron Patterson(tenderlove) 이 Zig 로 개발 중인 새로운 Ruby 구현체",
-    "Ruby 4.1을 대상으로 일반적인 코드와 관용구는 최대한 호환하면서, 성능 향상과 구현 단순화를 위해 일부 동적 기능을 제한 하는 접근"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=39068": {
-   "id": "https://news.hada.io/topic?id=39068",
-   "title": "OpenPilot 1.0 - 조향, 가속, 제동을 하나의 AI 모델로 통합한 오픈소스 운전 보조 시스템",
-   "link": "https://news.hada.io/topic?id=39068",
-   "published": "2026-12-16T05:34:32+09:00",
-   "summary": [
-    "comma.ai가 오픈소스 운전 보조 시스템 openpilot의 첫 알파 버전을 공개한 지 10년 만에 1.0을 출시했다. 조향, 가속, 제동을 하나의 엔드투엔드 AI 모델로 통합해 신호등 앞 정지, 차선 유지, 곡선 감속을 사람의 운전 방식에서 학습했다.",
-    "실제 운전 영상 1,000만 분으로 학습한 월드 모델 안에서 강화학습을 수행하고, 이를 경량 모델로 증류해 차량 내 기기에서 실행한다. 실험 기능이던 자동 속도 조절이 기본 활성화됐고, 운전 보조를 꺼도 졸음 감지와 경고는 계속 작동한다.",
-    "현대, 기아, 제네시스, Toyota, Ford 등 기존 차량에 적용되는 것으로 소개됐다. 본문이 중간에 끊겨 지원 차종의 세부 범위는 확인되지 않는다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 5,
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/": {
-   "id": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
-   "title": "Redsys 결제 게이트웨이 해킹, 신용카드 50만 장 노출 가능성",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
-   "published": "2026-12-16T05:53:52+09:00",
-   "summary": [
-    "스페인 최대 전자결제 처리업체 Redsys는 e-커머스 결제 게이트웨이 일부가 침해돼 결제 카드 최대 50만 장의 데이터가 노출됐을 수 있다고 밝혔다. 11월 30일 탐지됐고 현재 무력화됐다고 설명했다. 이 회사는 가맹점 160만 곳, 연간 약 215억 건의 거래를 처리한다.",
-    "노출 가능 데이터는 카드번호, 만료일, CVV이며 카드 소유자 이름 노출 여부는 보도마다 엇갈린다. 초기 보도된 300만 장은 Redsys의 정정으로 전체 결제 수단의 0.34% 수준인 약 50만 장으로 조정됐다. 카드 정보를 직접 입력한 구매자만 영향을 받았고, 실물 매장, 단말기, Bizum, 저장된 카드 결제는 영향이 없다고 밝혔다.",
-    "공개가 늦어진 이유로 GDPR 제34조 3항 b호에 따른 개인 통지 면제를 들었으며, 금융·개인정보·사이버보안 당국에는 통보했다고 밝혔다. 소비자에게는 연말 쇼핑 기간 일회용 또는 가상 카드를 쓰고 은행 앱에서 즉시 동결할 수 있는 카드를 활용하라고 권고된다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=39076": {
    "id": "https://news.hada.io/topic?id=39076",
    "title": "Fibmalloc, 새롭게 등장한 가장 빠른 범용 메모리 할당기",
@@ -126,46 +82,6 @@
    "cat": null,
    "score": 0,
    "sent": false
-  },
-  "https://news.hada.io/topic?id=39070": {
-   "id": "https://news.hada.io/topic?id=39070",
-   "title": "Ask HN: 동료들이 바이브 코딩으로 만든 도구를 쓰고 계신가요?",
-   "link": "https://news.hada.io/topic?id=39070",
-   "published": "2026-12-16T06:35:30+09:00",
-   "summary": [
-    "반복 업무를 자동화하는 사내 도구 시연을 자주 보는데, 매번 “여기서 다운로드하시면 됩니다”라는 말로 끝남",
-    "다들 도구를 만들기는 하지만 정작 다른 사람이 만든 도구 는 아무도 쓰지 않는 듯함"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.ycombinator.com/item?id=50910683": {
-   "id": "https://news.ycombinator.com/item?id=50910683",
-   "title": "Ask HN: Is Hacker News getting slower?",
-   "link": "https://news.ycombinator.com/item?id=50910683",
-   "published": "2026-12-16T06:02:43+09:00",
-   "summary": [
-    "Hacker News' speedy navigation is one of my favorite things about the site. In fact, for years HN has been my unofficial internet connectivity test. But for the past few days, there's been a noticeable lag during navigation. I'm not sure if it's my network, my user profile, or HN itself. I'm worried that, in this age of AI, we're abusing HN's very permissive allowance of tools and scrapers that g…"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.health100.com/phr_privacy_policy": {
-   "id": "https://www.health100.com/phr_privacy_policy",
-   "title": "CVS's Mandatory Prescription App Trains AI/sells ads based on your health info",
-   "link": "https://www.health100.com/phr_privacy_policy",
-   "published": "2026-12-16T05:48:44+09:00",
-   "summary": [
-    "Article URL: https://www.health100.com/phr_privacy_policy Comments URL: https://news.ycombinator.com/item?id=50910525 Points: 242 # Comments: 79"
-   ],
-   "source": "HN",
-   "cat": "security",
-   "score": 4,
-   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210270": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210270",
@@ -491,19 +407,6 @@
     "Podium은 경쟁사 ServiceTitan에서 고객을 이전하는 데 걸리는 시간을 에이전트 도입으로 3~4개월에서 평균 1개월 로 단축했으며, 대형 고객 한 곳은 3일 만에 이전을 완료함"
    ],
    "source": "GeekNews",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
-  "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/": {
-   "id": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
-   "title": "AI was cheap until we couldn't work without it",
-   "link": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
-   "published": "2026-12-16T06:57:34+09:00",
-   "summary": [
-    "Article URL: https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/ Comments URL: https://news.ycombinator.com/item?id=50911359 Points: 117 # Comments: 166"
-   ],
-   "source": "HN",
    "cat": "ai",
    "score": 2,
    "sent": true
@@ -6193,6 +6096,109 @@
    "source": "Bleeping",
    "cat": "security",
    "score": 4,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/": {
+   "id": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+   "title": "FreshBooks, 보안 위협 탐지 후 회계 플랫폼 전면 오프라인 전환",
+   "link": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+   "published": "2026-12-19T06:11:31+09:00",
+   "summary": [
+    "클라우드 회계·청구서 플랫폼 FreshBooks는 12월 17일 보안 위협을 탐지한 뒤 시스템을 오프라인으로 전환했고, 고객들은 24시간 이상 계정에 접속하지 못했다. 회사는 처음에 긴급 점검이라고만 밝혔다.](https://www.bleepingcomputer.com)",
+    "FreshBooks는 기록, 청구, 결제 처리, 경비 관리, 급여 서비스를 제공하며, 이번 중단은 결제 처리, 자동 경비 가져오기, Android·iOS 앱, 급여, 무료 인보이스 생성기, 고객지원까지 광범위하게 영향을 미쳤다. 회사는 복구 시점을 명확히 밝히지 않았고, 주말 복구 가능성만 언급했다.",
+    "회사는 전체 사고 검토를 진행 중이며 현재까지 고객 계정 정보가 영향을 받았다는 징후는 없다고 고객에게 통보했다. 그러나 위협의 성격, 시스템 침해 여부, 랜섬웨어 연관성은 공개하지 않았다.",
+    "실무적으로는 회계·결제 데이터를 SaaS에만 의존하는 기업이 서비스 중단 시 업무가 멈출 수 있다는 점이 드러났다. 기업은 거래 기록과 청구 데이터를 주기적으로 백업하고, 벤더의 사고 대응 절차와 복구 목표 시간을 점검해야 한다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/": {
+   "id": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+   "title": "폴란드 에너지 대기업 Orlen·Tauron, 사이버공격으로 주유소 결제 차질",
+   "link": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+   "published": "2026-12-19T05:12:09+09:00",
+   "summary": [
+    "폴란드 에너지 기업 Orlen과 Tauron이 각각 사이버공격을 받아 운영에 차질이 생기고 데이터가 유출됐을 가능성이 제기됐다. 정부 대변인은 두 사건을 심각하게 보고 국가 차원의 위기 관리 대응을 가동했으며, 두 공격 간 연관성은 확인되지 않았다.",
+    "Orlen은 중부·동유럽 최대 통합 에너지 그룹으로 정유소 7곳과 주유소 3,500곳을 운영하며 연매출은 712억 달러 규모다. 정유소와 발전 설비는 계속 가동됐으나 주유소 카드 결제에 장애가 발생했고, 약 8시간 뒤 연료 배송은 재개됐다. 체코와 리투아니아에서도 일부 영향이 보고됐다.",
+    "Orlen은 공격 배후로 러시아를 지목하는 것으로 알려졌지만 공식적인 귀속은 이뤄지지 않았다. 직원들은 추가 지시가 있을 때까지 컴퓨터를 켜지 말라는 지시를 받았다는 현지 보도가 있다.",
+    "Tauron은 판매 자회사 TAURON Sprzedaż 등의 IT 시스템에 무단 접근을 당했고, 고객 서비스 운영을 중단해 위협을 차단했다. 예비 조사에서 '상당수 고객'의 개인정보가 유출됐을 수 있어 고객에게 PESEL 번호 잠금, 피싱 주의, 인증 정보 비공유를 권고했다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive": {
+   "id": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
+   "title": "M 7.1 – East of Hokkaido, Japan",
+   "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
+   "published": "2026-12-19T03:48:12+09:00",
+   "summary": [
+    "Article URL: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive Comments URL: https://news.ycombinator.com/item?id=50955630 Points: 129 # Comments: 22"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://therecord.media/british-tax-agency-hacked-and-never-told-victims": {
+   "id": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+   "title": "영국 세무당국 HMRC, 해킹 사실을 알리지 않아 850만 명 정보 유출 논란",
+   "link": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+   "published": "2026-12-19T03:20:59+09:00",
+   "summary": [
+    "영국 세무당국 HMRC는 2017년 공개된 Oracle WebLogic의 CVE-2017-10271 취약점을 2023년 3월 인지하고도 패치하지 않았다. 당초 데이터센터 이전이 예정돼 위험을 '수용 가능'으로 판단했지만 이전이 지연되면서 같은 해 해커가 서버에 침입했다.",
+    "해커는 HMRC가 탐지하지 못한 채 2023년 10월 25일까지 네트워크에 머물며 데이터를 여러 차례 추출했고, 이름과 주소 등 850만 명의 정보가 유출됐다. 영국 국가사이버보안센터(NCSC)가 2024년 1월 침해 사실을 통보했지만, 피해자들에게는 아직 알리지 않았다.",
+    "정보위원회(ICO)는 Cyber Essentials 기준인 고위험 취약점 14일 이내 패치 원칙과 HMRC 자체 정책 30일 기준을 모두 위반했다고 질책했다. 패치 위험을 감수할 만큼 개인정보 위험이 크다고 판단했으며, HMRC는 ICO 판단을 전부 수용하고 2024년 12월 패치를 완료했다고 밝혔다.",
+    "HMRC 자체 보고서는 피해자들이 피싱 공격 표적이 되거나 정보가 다크웹에서 판매될 수 있다고 경고했다. 레거시 시스템을 방치한 대가가 대규모 유출로 이어진 사례로, 기관은 패치 예외 승인 기준과 침해 통보 절차를 재점검해야 한다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://github.com/emberian/swarmholler": {
+   "id": "https://github.com/emberian/swarmholler",
+   "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+   "link": "https://github.com/emberian/swarmholler",
+   "published": "2026-12-19T03:04:36+09:00",
+   "summary": [
+    "\"Swarmholler is a local search engine for books and papers. It builds SQLite indexes from Anna’s Archive database dumps and other catalogs. You can search them offline from a browser or terminal. When you pick a file, Swarmholler can look up which torrent contains it, fetch the pieces it needs, and check the result against the catalog hash. For papers with a DOI, it can also look for an open-acce…"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.ycombinator.com/item?id=50954030": {
+   "id": "https://news.ycombinator.com/item?id=50954030",
+   "title": "Ask HN: What is the point of LICENCE in the AI age?",
+   "link": "https://news.ycombinator.com/item?id=50954030",
+   "published": "2026-12-19T01:59:32+09:00",
+   "summary": [
+    "If everyone is using AI, and it's assumed that pretty much every labs are blatantly ingesting human-produced piece of knowledge (data, arts, code, etc.) licences notwithstanding. From a society and legal standpoint, why should anyone respect any licence any more? Comments URL: https://news.ycombinator.com/item?id=50954030 Points: 100 # Comments: 151"
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/": {
+   "id": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+   "title": "LiteRT로 데스크톱에서 Gemma 4 가속 실행, 새 GPU·NPU 백엔드 도입",
+   "link": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+   "published": "2026-12-18T23:57:47+09:00",
+   "summary": [
+    "Google AI Edge의 온디바이스 추론 런타임 LiteRT는 Windows, macOS, Linux 데스크톱에서 Gemma 4를 이미 실행할 수 있으며, 기본적으로 CPU는 XNNPACK, GPU는 ML Drift 백엔드를 사용한다. 이번에 여러 실리콘 파트너와 함께 만든 새 GPU·NPU 백엔드를 추가해 최대 1.6배 빠른 실행과 NPU에서의 대폭적인 에너지 절감을 제시했다.",
+    "NVIDIA TensorRT RTX 백엔드는 RTX 5080에서 Gemma 4 26B-A4B 모델을 64k 컨텍스트로 실행할 때 llama.cpp 대비 프리필 1.6배, 디코드 1.4배 빠르며 최대 256k 컨텍스트를 지원한다. 첫 로드 시 GPU에 맞춰 JIT 컴파일하고 엔진을 캐시하며, CUDA 가상 메모리로 가중치 저장소를 공유해 디스크와 메모리 사용량을 줄인다.",
+    "Apple Core AI 백엔드는 M4 Pro MacBook Pro의 Neural Engine에서 Gemma 4 E2B 모델로 문서 요약을 실행해 LiteRT GPU 대비 1.5배 빠르고 에너지는 13.2배 적게 쓴다고 밝혔다. OpenVINO 툴킷은 Intel Core Ultra Series 3의 NPU에서 Gemma 4 12B를 실행해 디코드 약 1.3배 향상과 토큰당 에너지 약 절반을 달성했다고 설명했다.",
+    "이 변화는 클라우드 호출 비용을 줄이고, 민감한 코드와 데이터를 기기 내에 두면서 오프라인 저지연 AI 앱을 만들 수 있게 한다는 점에서 개발자에게 실무적 의미가 크다. 다만 본문에 제시된 수치는 Google이 특정 하드웨어와 설정에서 측정한 결과이므로 환경에 따라 달라질 수 있다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 3,
    "sent": false
   }
  },
