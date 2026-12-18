@@ -1,21 +1,5 @@
 {
  "items": {
-  "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/": {
-   "id": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
-   "title": "AI 기반 공격, DEUTZ SerDia 업데이트를 조작해 정보 탈취 악성코드 배포",
-   "link": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
-   "published": "2026-12-16T05:00:03+09:00",
-   "summary": [
-    "DEUTZ 엔진 진단 소프트웨어 SerDia의 업데이트 인프라가 공급망 공격으로 침해되어 수백 개 기업이 영향을 받았다. Microsoft는 정상 업데이트 서비스를 통해 1,000대 이상의 장치에 정보 탈취 악성코드가 전달되었다고 밝혔다.",
-    "공격자는 에이전틱 공격 프레임워크(ARTEX 계열로 추정)를 사용해 업데이트 채널 호스팅 서비스를 침투했다. 자격증명 수집 스크립트 7개 버전을 1시간 43분 안에 배포했으며, 브라우저, Windows, 클라우드, npm, SSH 키, VPN 설정 등을 수집 대상으로 삼았다.",
-    "악성코드는 Windows 시작프로그램에 항목을 추가해 지속성을 확보하고 VBScript, PowerShell, DLL을 사용했다. 수집 데이터는 침해된 업데이트 인프라의 PHP 엔드포인트로 HTTPS 전송되었으며, Field Effect는 12월 4일 같은 캠페인을 먼저 문서화했다.",
-    "영향을 받은 장치는 격리하고 검증된 릴리스가 나오기 전까지 DEUTZ 업데이터를 비활성화해야 한다. 또한 Windows 시작프로그램과 그룹 정책 위치의 악성 지속성 항목을 점검하고, 네트워크 로그로 데이터 유출 여부를 확인해야 한다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=39069": {
    "id": "https://news.hada.io/topic?id=39069",
    "title": "ZRuby - Ruby와 Rails 코어 개발자가 Zig로 새롭게 구현하는 Ruby",
@@ -45,49 +29,6 @@
    "score": 5,
    "sent": true
   },
-  "https://news.hada.io/topic?id=39067": {
-   "id": "https://news.hada.io/topic?id=39067",
-   "title": "스페인 법원, Proton에 LaLiga의 요청에 따라 사이트 차단 명령",
-   "link": "https://news.hada.io/topic?id=39067",
-   "published": "2026-12-16T04:42:50+09:00",
-   "summary": [
-    "Proton VPN은 X를 통해 스페인 법원이 Proton에 사이트 차단 명령 을 내렸다고 밝힘",
-    "사이트 차단을 요청한 곳은 LaLiga 임"
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 2,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39066": {
-   "id": "https://news.hada.io/topic?id=39066",
-   "title": "뉴욕시 배송 보호 법안(Intro 518)에 반대하는 Amazon의 이메일 캠페인",
-   "link": "https://news.hada.io/topic?id=39066",
-   "published": "2026-12-16T04:39:50+09:00",
-   "summary": [
-    "Amazon은 뉴욕시 이용자들에게 자사가 미리 작성한 법안 반대 이메일 을 지역구 시의원에게 보내도록 요청함",
-    "앱 팝업은 뉴욕시의회가 주문당 최대 5달러 의 추가 비용을 부과할 수 있다고 경고함"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=39065": {
-   "id": "https://news.hada.io/topic?id=39065",
-   "title": "LLM 시대, Go 프로젝트가 기여자에게 요구하는 것",
-   "link": "https://news.hada.io/topic?id=39065",
-   "published": "2026-12-16T04:36:50+09:00",
-   "summary": [
-    "Go 프로젝트가 AI 사용 여부와 관계없이 기여자가 직접 검토하고 완전히 이해한 코드와 버그 보고서에 대해서만 리뷰를 요청하도록 하는 정책을 발표했다.",
-    "최근 3개월간 코드 변경 요청은 전년 동기 대비 2배 이상, 비정기 기여는 3배로 늘었지만 비정기 기여의 실제 반영률은 절반인 30%로 떨어졌다. 유지관리자의 리뷰 부담이 급증한 것이 배경이다.",
-    "코드 생성 비용이 급격히 낮아지면서 기여의 가치는 무엇을 구현했는지에서 왜 이 변경이 필요한지를 판단하는 능력으로 옮겨갔다. 기여자는 변경 코드의 모든 줄을 설명할 수 있어야 하며, AI 도구를 공동 저자로 기재할 수 없다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
   "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/": {
    "id": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
    "title": "Redsys 결제 게이트웨이 해킹, 신용카드 50만 장 노출 가능성",
@@ -101,21 +42,6 @@
    "source": "Bleeping",
    "cat": "security",
    "score": 5,
-   "sent": true
-  },
-  "https://blog.comma.ai/openpilot1.0/": {
-   "id": "https://blog.comma.ai/openpilot1.0/",
-   "title": "openpilot 1.0: 영상 학습으로 주행을 익힌 오픈소스 자율주행 시스템",
-   "link": "https://blog.comma.ai/openpilot1.0/",
-   "published": "2026-12-16T04:14:36+09:00",
-   "summary": [
-    "openpilot 1.0은 '이 영상에서 사람은 어떻게 조향하고 가속하는가'라는 질문으로 학습했다. 신호등 정지, 차선 유지, 곡선 감속 규칙을 따로 작성하지 않고 1,000만 분의 사람 운전 데이터에서 스스로 익혔다고 소개했다.",
-    "운전 중 졸음 감지가 운전 보조가 꺼져 있어도 상시 작동하는 것이 새로 추가된 기능이다. 주의를 기울이는 운전자와 함께라면 해제 없이 수 시간 주행할 수 있다고 밝혔다.",
-    "335개 차종, 26개 브랜드를 지원하며 comma four 장치로 약 5분이면 설치할 수 있다고 한다. 조향은 2021년, 가속은 2022년 베타로 실제 사용자에게 제공되었고, 연구 자료와 코드는 공개돼 누구나 포크해 배포할 수 있다. NVIDIA 주행 벤치마크에서 NVIDIA Alpamayo, Qwen-Drive 등 오픈소스 모델보다 높은 성능을 보였다고 주장했다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 4,
    "sent": true
   },
   "https://news.hada.io/topic?id=39076": {
@@ -6150,6 +6076,123 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39256": {
+   "id": "https://news.hada.io/topic?id=39256",
+   "title": "Ask HN: HN에도 자체 /meet 페이지가 있어야 할까요?",
+   "link": "https://news.hada.io/topic?id=39256",
+   "published": "2026-12-19T04:45:52+09:00",
+   "summary": [
+    "meet.hn 이 다시 주목받으면서 제작자가 HN 자체에 /meet 페이지를 추가하는 방안을 다시 논의하길 원함",
+    "2024년 9월에 dang 에게 문의했을 당시 장기적으로는 이 아이디어에 열려 있다는 답변을 받음"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39255": {
+   "id": "https://news.hada.io/topic?id=39255",
+   "title": "Contabo가 털렸다. 피해가 얼마나 크냐고? Contabo도 그게 궁금하다",
+   "link": "https://news.hada.io/topic?id=39255",
+   "published": "2026-12-19T04:42:52+09:00",
+   "summary": [
+    "호스팅 업체 Contabo는 시스템 침입을 탐지한 지 33일 만에 한 고객에게 공격자가 해당 고객의 서버 2대에 접근했을 가능성을 배제할 수 없다고 통보했다. 포렌식 조사 완료를 선언한 3주 뒤에는 공격자가 이용했을 수 있는 추가 접근 경로를 발견했다고 알렸지만, 공개 사고 페이지는 여전히 [Resolved] 상태로 남아 있다.",
+    "고객의 Object Storage 접근 키는 침입이 시작된 무렵부터 작동하지 않아 35일 연속으로 백업이 실패했으며, 이 실패가 침입과 연관됐는지는 확인되지 않았다.",
+    "관리 화면에 기존 버킷 6개가 보이지 않는데도 고객 지원 챗봇 ContaBro의 응답은 실제 증상과 다른 설명을 담고 있어, 고객이 피해 범위를 파악하기 어려운 상황이다. 피해 규모가 아직 확정되지 않았다는 점이 이 사고의 핵심 시사점이다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39254": {
+   "id": "https://news.hada.io/topic?id=39254",
+   "title": "Anna's Archive 토렌트 스웜 상태 진단 및 분류",
+   "link": "https://news.hada.io/topic?id=39254",
+   "published": "2026-12-19T04:39:52+09:00",
+   "summary": [
+    "ATor 는 Anna's Archive의 토렌트별 스웜 상태와 조각(fragments) 수를 한눈에 확인할 수 있는 대시보드임",
+    "목록에 나온 토렌트 300개 모두 상태가 dead 로 표시됨"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39253": {
+   "id": "https://news.hada.io/topic?id=39253",
+   "title": "전이중 비디오를 지원하는 GPT-Live-1.2",
+   "link": "https://news.hada.io/topic?id=39253",
+   "published": "2026-12-19T03:50:44+09:00",
+   "summary": [
+    "GPT-Live-1.2는 사용자의 음성을 들으면서 동시에 카메라 영상이나 공유 중인 휴대폰 화면을 실시간으로 처리할 수 있는 전이중(full-duplex) 비디오 음성 모델이다. 화면과 주변 상황의 변화를 파악해 사용자가 요청하기 전에도 단계별 안내와 피드백을 제공한다.",
+    "Plus, Pro, Business, Enterprise 사용자의 ChatGPT와 Codex에서 기본 음성 모델로 제공되며, iOS와 Android용 ChatGPT에서 실시간 비디오와 화면 공유를 지원한다. 개발자는 OpenAI API로 사용자의 작업을 실시간으로 파악하는 시청각 에이전트를 구축할 수 있다.",
+    "기기 문제 해결이나 실시간 번역 같은 업무에 활용할 수 있어, 음성 대화와 화면 인식을 하나의 흐름으로 묶은 실시간 에이전트 개발의 기반이 될 것으로 보인다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 5,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39252": {
+   "id": "https://news.hada.io/topic?id=39252",
+   "title": "Anna’s Archive 폐쇄의 아이러니",
+   "link": "https://news.hada.io/topic?id=39252",
+   "published": "2026-12-19T03:47:44+09:00",
+   "summary": [
+    "Anna’s Archive 운영진의 서버 접근이 차단되면서 사이트가 문을 닫음. 법 집행 조치로 추정되지만 누가 차단했는지는 밝혀지지 않음",
+    "학술 논문을 누구나 무료로 볼 수 있게 하려던 Aaron Swartz 는 최대 징역 35년에 처할 위기에 놓였고, 재판이 시작되기 전 스스로 목숨을 끊음"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39251": {
+   "id": "https://news.hada.io/topic?id=39251",
+   "title": "Anthropic의 Rattle - 실행 파일까지 정형 검증하는 Rust 스타일 프로그래밍 언어",
+   "link": "https://news.hada.io/topic?id=39251",
+   "published": "2026-12-19T03:44:43+09:00",
+   "summary": [
+    "Rattle은 Rust와 유사한 문법을 가진 의존 타입(dependent type) 언어로, 메모리 안전성을 기본으로 제공하면서 범용 프로그램의 기능적 정확성을 대상 프로세서에서 실행되는 바이너리 수준까지 검증하는 것을 목표로 한다. 함수의 사전조건과 사후조건은 AnTT 증명 보조기로 작성한다.",
+    "컴파일러 백엔드는 중간 표현(MIR)에서 x86 실행 파일로 변환하는 과정에서 프로그램의 의미가 보존됨을 증명한다. 디버그 빌드는 Rust보다 10배 빠르고, 수정 후 증분 빌드는 100ms 미만을 목표로 한다.",
+    "자체 언어로 구현하고 검증한 O3 백엔드는 LLVM O3와 경쟁할 수 있는 성능을 갖췄다고 설명된다. 컴파일러 자체의 정확성을 증명 가능한 형태로 확보한다는 점에서, 보안 민감 시스템 소프트웨어 개발에 의미 있는 접근이다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39250": {
+   "id": "https://news.hada.io/topic?id=39250",
+   "title": "Gemini Helium - 대량 작업을 빠르게 처리하는 Google의 AI 모델",
+   "link": "https://news.hada.io/topic?id=39250",
+   "published": "2026-12-19T03:41:43+09:00",
+   "summary": [
+    "Google은 병렬 하위 에이전트 실행과 복잡한 다단계 작업에 최적화한 Gemini Helium을 Gemini API, Gemini 앱 등에 순차적으로 출시한다. 대량 작업을 빠르게 처리하는 것을 주요 목표로 한다.",
+    "기본 추론 설정에서 Gemini Hydrogen의 최고 지능 평가 점수와 동률을 기록하면서 출력 토큰은 40% 넘게 줄였다. Google 내부 코딩 테스트에서 medium 설정의 추정 비용은 Hydrogen 대비 20~30% 낮았고, xhigh 설정에서는 코딩 턴 처리 속도가 최대 2배 빨랐다.",
+    "다단계 업무 자동화 성능을 측정하는 Zapier의 AutomationBench v1.5에서 52.0%를 기록해 동급 모델 중 1위에 올랐고, 일부 대형 최첨단 모델도 앞섰다. 비용과 속도를 중시하는 자동화 워크플로 도입 판단에 참고할 만한 결과다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/": {
+   "id": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+   "title": "1Password 자동완성 메뉴 높이 측정 사이드채널로 금고 정보 유출 우려",
+   "link": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+   "published": "2026-12-19T04:54:51+09:00",
+   "summary": [
+    "1Password 브라우저 확장 프로그램의 기본 설정에서, 금고가 잠금 해제된 상태로 방문한 어떤 웹사이트든 이메일 주소, 사용자 이름, 신용카드 정보를 빼낼 수 있는 취약점이 보고됐다. 연구자 Oren Yomtov는 HackerOne을 통해 해당 내용을 10월에 제보했다.",
+    "공격 방식은 자동완성 메뉴의 높이를 측정하는 사이드채널이다. 메뉴 내용은 closed shadow DOM으로 보호되지만, 확장이 입력값에 따라 목록을 필터링하므로 악성 페이지가 글자를 하나씩 넣어 메뉴가 남는지 확인하는 방식으로 값을 한 글자씩 복원할 수 있다. 연구자에 따르면 이름, 카드 번호 앞뒤 4자리, 이메일을 15~30초 안에 얻을 수 있다.",
+    "1Password는 8.12.48.25 버전에서 카드 번호 노출을, 8.12.50.20 버전에서 이름 노출을 수정하고 이메일과 사용자 이름 매칭을 끌 수 있는 옵션을 추가했다. 그러나 최신 버전에서도 기본 설정상 이메일 노출이 남아 있다고 연구자는 밝혔다. BleepingComputer의 테스트에서는 데이터가 유출되지 않았으나 원인은 확인되지 않았으며, 사용자는 이메일 표시 옵션을 끄는 것이 권장된다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 4,
    "sent": false
   }
  },
