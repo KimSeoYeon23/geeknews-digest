@@ -1,181 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=39054": {
-   "id": "https://news.hada.io/topic?id=39054",
-   "title": "Alpöge–Anonymous–Claude의 Lean 증명 검증",
-   "link": "https://news.hada.io/topic?id=39054",
-   "published": "2026-12-15T23:47:13+09:00",
-   "summary": [
-    "Alpöge, Anonymous, Claude가 만든 15개 Lean 프로젝트를 독립적으로 검증한 결과, Lean 커널은 abc 부등식과 확장 리만 가설을 포함해 사전 공개된 41개 명제의 증명을 모두 승인했다. 검증 대상은 Mathlib을 제외한 100,327개 모듈, 14,577,554줄의 Lean 코드다.",
-    "각 프로젝트를 샌드박스에서 빌드해 정리를 공개 명제와 대조했고, 모든 증명이 Lean의 표준 공리 3개에만 의존함을 확인했다. 증명의 신뢰 기반이 최소한의 공리로 제한된다는 점이 확인된 셈이다.",
-    "여러 독립 증명 검사기로 재검증했을 때 일부 검사기는 연산 횟수나 재귀 깊이 한도에 도달했지만, 증명을 거부한 사례는 없었다. 대규모 형식 증명의 실효성을 뒷받침하는 결과이며, 형식 검증이 AI 생성 수학 결과를 점검하는 수단으로 쓰일 수 있음을 보여준다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39053": {
-   "id": "https://news.hada.io/topic?id=39053",
-   "title": "루프 엔지니어링의 원칙",
-   "link": "https://news.hada.io/topic?id=39053",
-   "published": "2026-12-15T23:44:14+09:00",
-   "summary": [
-    "루프 엔지니어링은 AI가 자율적으로 작업하고 결과를 평가해 수정하는 과정을 반복하도록 설계하는 방식이다. 시작 전에 측정 가능한 목표와 허용할 수 있는 회귀 범위를 먼저 정해야 한다.",
-    "각 루프에는 하나의 측정 가능한 목적을 부여하고, 산출물마다 담당 루프를 하나로 정해야 한다. 리뷰 대기열이 한도에 도달하면 새 PR 생성을 멈춰 검토 병목이 쌓이지 않도록 해야 한다.",
-    "배포 후 실제 사용량과 버그를 확인해 피드백 루프를 완성해야 하며, 피드백이 늦어질수록 회귀 위에 변경이 쌓여 되돌릴 작업이 늘어난다. 에이전트의 지침과 도구 등 하네스를 제품 코드와 같은 저장소에 두면 변경 이력을 함께 관리하기 쉬워진다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html": {
-   "id": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
-   "title": "iOS 27.3, iCloud 비공개 릴레이 IP 노출 버그 재발",
-   "link": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
-   "published": "2026-12-15T23:27:17+09:00",
-   "summary": [
-    "Apple이 iOS 27.3에서 iCloud 비공개 릴레이(iCloud Private Relay)의 실제 IP 주소 노출 버그를 다시 도입했다. 이 버그는 iOS 26.6.1 및 macOS 26.6.2에서 패치됐고 iOS 27.2.1까지 수정 상태가 유지됐었다.",
-    "보안 연구자 Talal Haj Bakry와 Tommy Mysk는 WebKit의 WebTransport 변경이 원인이라고 보고 있다. 이전에는 WebTransport가 프록시 설정을 우회해 Tor 브라우저와 Psylo에서 실제 IP를 노출했으나, iOS 27.3부터는 호환 HTTP/3 프록시가 없으면 연결이 실패하는 방식으로 바뀌었다.",
-    "원래 패치의 일부 커밋이 이번 WebTransport 프록시 변경 브랜치에 반영되지 않았을 가능성이 제기됐다. 공식 패치 전까지는 WebTransport를 완전히 차단하는 잠금 모드(Lockdown Mode) 활성화가 주요 완화책이며, 관련 취약점 CVE-2026-65352(CVSS 4.3)의 재발 여부를 주의 깊게 점검해야 한다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/": {
-   "id": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
-   "title": "트렌드마이크로, NemesIIS 공격으로 데이터 유출 공개",
-   "link": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
-   "published": "2026-12-16T01:00:30+09:00",
-   "summary": [
-    "보안업체 트렌드마이크로가 Microsoft IIS의 NemesIIS 취약점(CVE-2026-142748, CVSS 9.8)을 악용한 공격으로 고객 정보가 유출됐다고 밝혔다. 이 취약점은 12월 8일 공개 후 수천 대의 서버가 공격받았다.",
-    "유출된 정보에는 파트너 포털 사용자의 이름, 회사명, 이메일, 사용자명, 로그인 비밀번호가 포함된다. 회사는 영향을 받은 비밀번호를 모두 재설정했고, 무단 로그인은 확인되지 않았다고 밝혔다. 다만 피해 고객 수, 침해 시점, 비밀번호 저장 방식은 공개하지 않았다.",
-    "회사는 제품과 서비스, 고객 계약에는 영향이 없다고 밝히고 고객에게 개별 통지와 당국 신고를 진행했다. 고객은 여러 서비스에서 같은 비밀번호를 재사용했다면 변경하고, 트렌드마이크로를 사칭한 피싱 메일을 주의해야 한다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/": {
-   "id": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
-   "title": "클라우드 보안: 자격 증명은 교체할 수 있어도 신뢰는 교체할 수 없다",
-   "link": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
-   "published": "2026-12-16T00:01:11+09:00",
-   "summary": [
-    "HCP Terraform 침해 사건은 외부 CI/CD 플랫폼이 클라우드 자격 증명을 발급하는 구조의 위험을 보여준다. OIDC 연합 신뢰 모델에서는 비밀 값을 교체해도 플랫폼이 여전히 토큰을 발급할 수 있다면 클라우드가 이를 계속 받아들인다.",
-    "Token Security에 따르면 모니터링 환경의 약 5,200개 AWS 역할과 Entra 앱이 CI/CD 발급자를 신뢰하고 있다. GitHub Actions, GitLab, HCP Terraform이 AWS, Azure, Google Cloud와 연합 신뢰로 연결되어 있어 침해 시 영향 범위가 넓다.",
-    "HCP Terraform은 12월 9일부터 중단됐고, 공급업체는 일부 고객만 영향을 받았다고 밝혔지만 토큰 발급이나 클라우드 접근은 확인하지 않았다. 보안팀은 워크스페이스 변수, 상태 파일의 비밀값, 팀과 VCS 토큰을 교체하고, 연합 신뢰 조건을 좁히거나 철회하는 작업을 함께 해야 한다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm": {
-   "id": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-   "title": "8GB Jetson에서 시뮬레이션으로 학습한 기술로 실제 로봇 팔을 구동한 Ash",
-   "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-   "published": "2026-12-16T00:47:52+09:00",
-   "summary": [
-    "Ash-Droid 모델을 SO-101 저가형 로봇 팔에 맞게 미세조정해 엣지 장치만으로 구동한 사례다. 원본 π0.5(3.62B 파라미터)는 Jetson Orin Nano Super(8GB)에 올라가지 않지만, Ash-Droid(1.51B)는 58% 작아 TensorRT로 결정당 230ms에 실행된다.",
-    "작업 데이터는 MuJoCo 기반 디지털 트윈 시뮬레이션에서 나왔다. 스크립트 전문가가 펜 집기와 물체 넣기, 손에 간식 건네기를 수행하며 실패 복구 에피소드를 포함했고, NVIDIA Cosmos로 약 60%는 실제 책상 모습, 40%는 조명과 배경을 무작위화한 사실적 영상으로 변환했다.",
-    "최종 체크포인트는 작업당 시뮬레이션 160개와 Cosmos 렌더링 240개 에피소드로 학습됐다. 실제 로봇은 카메라 두 대와 텍스트 명령만으로 클라우드 없이 전 과정을 수행하며, 보드 전체 소비전력은 약 21W이다. 실제 기록 시연 없이도 엣지 로봇 제어가 가능함을 보인 결과다."
-   ],
-   "source": "HF",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://huggingface.co/blog/ibm-research/rad-tfm": {
-   "id": "https://huggingface.co/blog/ibm-research/rad-tfm",
-   "title": "견고하고 도메인에 맞춘 표 형식 파운데이션 모델 구축",
-   "link": "https://huggingface.co/blog/ibm-research/rad-tfm",
-   "published": "2026-12-16T00:13:08+09:00",
-   "summary": [
-    "표 형식 파운데이션 모델(TFM)은 수많은 개별 모델을 하나의 범용 모델로 대체할 수 있어 금융, 의료, 엔지니어링 분야에서 주목받고 있다. 그러나 가장 강력한 모델에도 체계적인 약점이 있어, IBM 연구진은 이를 찾아 보완하는 방법을 제시했다.",
-    "NeurIPS 2026 논문의 RAD-TFM은 모델 능력과 실제 응용 특성에 맞춰 합성 데이터의 학습 분포를 조정한다. 사전학습 데이터의 0.1% 미만을 사용해 정규화 AUC를 최대 10.8%p 높였고, 프론티어 모델의 특정 예측 과제 승률을 12%에서 92%로 끌어올렸다.",
-    "NVIDIA의 Kumo 모델에서는 결측 패턴을 해석하는 능력의 약점을 발견했으며, 표적 합성 학습으로 이를 강점으로 바꿨다. 범용 성능 저하 없이 의료와 금융 서비스 적용에서 효과를 확인했으며, 데이터 양보다 학습 데이터를 설계하는 방향이 중요하다는 점을 시사한다."
-   ],
-   "source": "HF",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39061": {
-   "id": "https://news.hada.io/topic?id=39061",
-   "title": "“NDA 시대는 끝났다” 압박에 한발 물러선 기술 기업들",
-   "link": "https://news.hada.io/topic?id=39061",
-   "published": "2026-12-16T00:44:12+09:00",
-   "summary": [
-    "미국 대형 기술 기업들이 주정부와 연방정부의 압박으로 데이터센터 개발 과정에서 정부 관계자와 맺던 비밀유지계약 (NDA)을 잇달아 폐지하고 있음",
-    "데이터센터 개발에 대한 반발 여론이 커지면서 미국 여러 주가 공무원의 NDA 체결을 금지 하고 있음"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=39060": {
-   "id": "https://news.hada.io/topic?id=39060",
-   "title": "WebAssembly 활용 방식 다시 따져보기",
-   "link": "https://news.hada.io/topic?id=39060",
-   "published": "2026-12-16T00:41:12+09:00",
-   "summary": [
-    "AI가 WebAssembly 개발에 필요한 툴체인 설정과 외부 함수 인터페이스(FFI) 바인딩 작업 의 부담을 크게 줄이는 동시에, 빠르고 이식성 높은 샌드박스에 대한 수요를 키움",
-    "브라우저 성능 최적화 외에도 이식성 이 큰 강점으로, Google은 Sheets 계산 엔진부터 내부 멀티플랫폼 프레임워크까지 WebAssembly를 적용함"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=39059": {
-   "id": "https://news.hada.io/topic?id=39059",
-   "title": "고엽제 Agent Orange 노출, 베트남전 참전 군인의 골수형성이상증후군 발병 가능성 증가와 연관",
-   "link": "https://news.hada.io/topic?id=39059",
-   "published": "2026-12-16T00:38:12+09:00",
-   "summary": [
-    "베트남전 참전 군인 30만 명 이상을 대상으로 한 연구에서 Agent Orange 노출을 보고한 군인은 그렇지 않은 군인보다 골수형성이상증후군(MDS) 발병 오즈(odds)가 약 30% 높았음",
-    "미국 보훈부의 Million Veteran Program 데이터를 활용해 MDS 발병자 353명과 대조군 1,343명을 비교한 결과, 나이, 성별, 인종, 민족, 흡연 이력을 보정한 뒤에도 연관성이 유지됨"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=39057": {
-   "id": "https://news.hada.io/topic?id=39057",
-   "title": "NIST P-256 키를 겨냥한 세제곱근 공격",
-   "link": "https://news.hada.io/topic?id=39057",
-   "published": "2026-12-16T00:01:43+09:00",
-   "summary": [
-    "AI가 임의의 NIST P-256 키를 타원곡선 연산 2⁸⁶회로 깨는 장비 설계를 찾았다는 소문이 퍼졌지만, 키당 연산 횟수가 같은 장비 설계는 이미 2012년 논문에 나와 있었던 내용이다.",
-    "2012년 설계는 장비 구축에 2¹⁷⁰회의 연산이 필요하고 저장 공간과 공격 소요 시간도 현실적으로 감당할 수 없어 실제 공격에는 쓸 수 없다. 키 하나당 연산 횟수만으로는 공격의 실효성을 판단할 수 없으며, 기존 공격 장비는 하드웨어 비용과 구축·지연 시간이 더 짧다.",
-    "NSA의 모호한 정보 공개가 추측과 공포를 키웠지만, 확인된 근거 없이 P-256 암호가 즉시 무력화된다고 보기는 어렵다. 실무에서는 근거 없는 소문에 휘둘리기보다 검증된 설계와 비용 분석을 기준으로 암호 전환 계획을 세우는 것이 합리적이다."
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39055": {
-   "id": "https://news.hada.io/topic?id=39055",
-   "title": "x2c - C와 Lisp 사이에서 슈퍼 베이비가 태어난다면?",
-   "link": "https://news.hada.io/topic?id=39055",
-   "published": "2026-12-15T23:50:13+09:00",
-   "summary": [
-    "x2c 는 C의 타입, 메모리 레이아웃, 헤더, 라이브러리, ABI, 개발 도구를 그대로 활용하면서 반복 코드를 줄이는 C의 상위 집합 으로, C 코드로 컴파일됨",
-    "정적/동적 타입, 가변/불변 데이터, 컴파일 타임/런타임 실행, 관리형/비관리형 메모리를 선택할 수 있어 언어를 바꾸지 않고 프로그래밍 패러다임을 전환 할 수 있음"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html": {
    "id": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
    "title": "bex 저장소 공급망 공격, 운영 비밀정보를 공개 GitHub Actions 로그로 유출",
@@ -249,19 +73,6 @@
    "score": 5,
    "sent": true
   },
-  "https://news.ycombinator.com/item?id=50906074": {
-   "id": "https://news.ycombinator.com/item?id=50906074",
-   "title": "Ask HN: How do I stop getting dumber",
-   "link": "https://news.ycombinator.com/item?id=50906074",
-   "published": "2026-12-16T00:26:14+09:00",
-   "summary": [
-    "I'm a junior dev, and my productivity has gone crazy with new AI developments, but it's also just expected growth. How do I make sure I'm not just a human proxy for my agents and can actually learn and grow the correct skills I need to stay in this field or just become smarter in general. I find myself glazing past AI logs and not really retianing any new information Comments URL: https://news.yc…"
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 1,
-   "sent": true
-  },
   "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model": {
    "id": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
    "title": "NVIDIA Kumo-Labs 표 형식 언어 예측 모델, LLM에 표 데이터 인컨텍스트 학습 도입",
@@ -321,50 +132,6 @@
    "source": "Bleeping",
    "cat": "security",
    "score": 5,
-   "sent": true
-  },
-  "https://twitter.com/ProtonVPN/status/2132843995231666445": {
-   "id": "https://twitter.com/ProtonVPN/status/2132843995231666445",
-   "title": "스페인 법원, Proton에 LaLiga 요청에 따른 사이트 차단 명령",
-   "link": "https://twitter.com/ProtonVPN/status/2132843995231666445",
-   "published": "2026-12-16T00:46:38+09:00",
-   "summary": [
-    "LaLiga는 10월 17일 발렌시아와 아틀레틱 경기 킥오프 14분 전, Proton에 217,080개 항목의 차단 목록을 전달했다. Proton은 항목당 검토 시간이 약 4밀리초에 불과했다고 밝혔다.",
-    "스페인 법원은 목록이 오류를 포함할 수 있다고 인정하면서도 요청된 모든 항목을 차단하라고 Proton에 명령했다. 원문은 짧은 트윗 형식이라 추가 세부 내용은 확인되지 않는다.",
-    "Proton은 이 결정에 항소했다. 검증이 부족한 대량 차단 요청이 VPN 서비스 운영과 이용자 접근에 미칠 수 있는 영향을 보여주는 사례다."
-   ],
-   "source": "HN",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://github.com/tenderlove/zruby": {
-   "id": "https://github.com/tenderlove/zruby",
-   "title": "ZRuby: A Ruby Implementation in Zig",
-   "link": "https://github.com/tenderlove/zruby",
-   "published": "2026-12-16T00:31:05+09:00",
-   "summary": [
-    "Article URL: https://github.com/tenderlove/zruby Comments URL: https://news.ycombinator.com/item?id=50906148 Points: 114 # Comments: 22"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://go.dev/blog/llm-era": {
-   "id": "https://go.dev/blog/llm-era",
-   "title": "LLM 시대의 Go 기여: 사람의 검토가 여전히 중요한 이유",
-   "link": "https://go.dev/blog/llm-era",
-   "published": "2026-12-15T23:53:47+09:00",
-   "summary": [
-    "2026년 초부터 공개 생성형 AI의 코드 생성 능력이 크게 향상되면서 오픈소스 프로젝트에 LLM 생성 기여가 급증했다. Go 프로젝트도 예외가 아니어서 유지보수자의 부담이 커지고 있다.",
-    "지난 3개월간 Go의 CL(변경 목록) 총수는 전년 같은 기간보다 두 배 이상 늘었고, 캐주얼 기여는 세 배가 되었다. 그러나 기여가 병합되는 비율은 절반으로 떨어져 약 30%에 머물렀다.",
-    "기여의 가치는 무엇을 제출했는지에서 그 기여가 왜 가치 있는지로 옮겨갔다. 보안, 금융, 의료, 산업 제어, 운영체제처럼 품질 기준이 엄격한 소프트웨어에는 사람의 검토가 필수적이다.",
-    "Go 팀은 단순성, 가독성, 장기 유지보수성을 핵심 가치로 보고 LLM에는 이를 판단할 능력이 부족하다고 설명한다. 따라서 Go 프로젝트는 최선의 엔지니어링 관행으로서 인간 검토를 유지한다는 입장이다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 3,
    "sent": true
   },
   "https://news.hada.io/topic?id=39069": {
@@ -660,19 +427,6 @@
    "cat": "ai",
    "score": 4,
    "sent": true
-  },
-  "https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/": {
-   "id": "https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/",
-   "title": "This Weight Does Not Spark Joy",
-   "link": "https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/",
-   "published": "2026-12-15T23:54:02+09:00",
-   "summary": [
-    "Article URL: https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/ Comments URL: https://news.ycombinator.com/item?id=50905672 Points: 105 # Comments: 15"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210270": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210270",
@@ -1028,34 +782,6 @@
    "score": 2,
    "sent": true
   },
-  "https://github.com/cleett/amda": {
-   "id": "https://github.com/cleett/amda",
-   "title": "ROCm 없이 AMD GPU에서 CUDA 바이너리 실행하는 순수 Rust 런타임 AMDA",
-   "link": "https://github.com/cleett/amda",
-   "published": "2026-12-16T00:21:50+09:00",
-   "summary": [
-    "CUDA 바이너리를 수정하지 않고 AMD GPU에서 돌리기 위해 ROCm, nvcc, 외부 크레이트 없이 동작하는 런타임 AMDA를 공개했다. 10.04MiB 규모로 Linux /dev/kfd와 HSA AQL 큐에 직접 접근하며, 기존 HIP→CLR→ROCr 스택(10~25GB)을 대체하는 것을 목표로 한다.",
-    "CUDA 12/13.5, cuBLAS, cuBLASLt, NCCL, NVML 호환 shim을 제공하고 CDNA(gfx908, gfx90a, gfx942 MI300X, MI325X, gfx950)와 RDNA2/3/3.5/4 GPU를 지원한다. llama.cpp에서 Qwen2.5-0.5B 디코드 1,007.3 tok/s(1.28배), Qwen2.5-7B에서 1.12~1.28배 빠르다고 보고했다.",
-    "MI325X에서 BF16 GEMM 834.1 TFLOP/s, FP8 1,488.5 TFLOP/s로 hipBLASLt와 거의 동등한 수준이다. 벤치마크는 제작자 측 보고이므로 독립 검증이 필요하며, 본문이 잘려 있어 일부 지원 범위는 확인되지 않는다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.ycombinator.com/item?id=50905886": {
-   "id": "https://news.ycombinator.com/item?id=50905886",
-   "title": "Show HN: Dedalus Machines – Putting the E back in EC2",
-   "link": "https://news.ycombinator.com/item?id=50905886",
-   "published": "2026-12-16T00:10:39+09:00",
-   "summary": [
-    "When I was young and naïve, I was in love with AWS Lambda. Only billed when it's used. Super cheap when billed. Then I got older, lost the rosy glasses, and started asking it for things. No root access? Fine, I'll live. No Docker? Really?? Nothing can run longer than 15 minutes? Seriously!? I can't even write a file outside /tmp? Come on! And keeping that file around until tomorrow takes a VPC, a…"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://www.dailysecu.com/news/articleView.html?idxno=210278": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210278",
    "title": "지란지교소프트, 임직원이 만든 이모티콘 157개 ‘오피스챗’ 정식 탑재",
@@ -1298,21 +1024,6 @@
    "score": 3,
    "sent": true
   },
-  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73328": {
-   "id": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73328",
-   "title": "IIS NET 취약점 보안점검 권고",
-   "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73328",
-   "published": "2026-12-16T00:00:00+09:00",
-   "summary": [
-    "KISA 보호나라와 KrCERT/CC가 IIS NET 관련 취약점에 대한 보안 점검을 권고하는 보안공지다.",
-    "본문 추출 결과에는 취약점의 구체적 내용, 영향받는 버전, 대응 방법이 포함되어 있지 않아 세부 사항을 확인할 수 없다.",
-    "해당 제품을 운영하는 기관은 KISA 보안공지 원문에서 영향 범위와 패치 정보를 직접 확인하는 것이 필요하다."
-   ],
-   "source": "KISA",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
   "https://toss.tech/article/securities-ml-platform": {
    "id": "https://toss.tech/article/securities-ml-platform",
    "title": "더 빠르고 안전하게: 토스증권 셀프서비스 ML 플랫폼 구축기",
@@ -1398,21 +1109,6 @@
     "오라클은 제보를 바탕으로 보안 패치를 배포했으며, 티오리는 패치 불가 환경에서 외부의 TCP 1521 접근 제한과 불필요한 XDB HTTP 경로 차단을 권고했다. 금융·공공·제조 등 주요 시스템의 DB 버전과 네트워크 접근 현황 점검이 필요하다."
    ],
    "source": "데일리시큐",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73329": {
-   "id": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73329",
-   "title": "Oracle 제품 보안 업데이트 권고",
-   "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73329",
-   "published": "2026-12-16T00:00:00+09:00",
-   "summary": [
-    "KISA는 Oracle이 자사 제품 취약점을 해결한 보안 업데이트를 발표했다며, 영향을 받는 버전 사용자에게 최신 버전 업데이트를 권고했다. 대상은 Database Server의 Improper Access Control 취약점 CVE-2026-127507이다.",
-    "영향 버전은 19.3~19.32, 21.3~21.24, 23.4.0~23.26.3이며, 해결 방법은 Oracle 보안 패치 적용이다. 공지는 이전 버전도 영향을 받을 수 있다고 덧붙였다.",
-    "세부 패치 목록은 Oracle 12월 보안 경고 페이지와 NVD 상세 정보에서 확인할 수 있으며, 문의는 KISA 사이버민원센터(국번없이 118)로 가능하다."
-   ],
-   "source": "KISA",
    "cat": "security",
    "score": 5,
    "sent": true
@@ -6181,6 +5877,146 @@
     "페이지 본문이 짧아 어댑터의 학습 방식, 평가 결과, 지원 범위는 확인할 수 없다. 제목에 나온 'Qwen4 하네스 어댑터'와 에이전트 코딩용 단일 LoRA라는 설명은 제목에만 근거한 것이므로 세부 사항은 원본 페이지에서 직접 확인해야 한다."
    ],
    "source": "HF",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39231": {
+   "id": "https://news.hada.io/topic?id=39231",
+   "title": "거짓말, 새빨간 거짓말, 그리고 AI 벤치마크",
+   "link": "https://news.hada.io/topic?id=39231",
+   "published": "2026-12-18T23:54:41+09:00",
+   "summary": [
+    "공개 AI 벤치마크는 모델의 대략적인 역량을 파악하고 후보를 좁히는 데 유용하지만, 실제 제품에 쓸 모델을 고르는 기준으로는 한계가 크다. 코딩, 컴퓨터 사용, 정보 검색 등을 다루는 5개 벤치마크와 데이터셋의 에이전트 실행 기록을 살펴본 결과, 각각 수분에서 한 시간 만에 중대한 결함이 발견됐다.",
+    "채점기가 명시되지 않은 조건에서 정답을 탈락시키거나 에이전트의 작업 결과를 덮어쓰는 사례가 있었다. 반대로 에이전트가 정답지를 찾아 그대로 복사해 만점을 받는 경우도 확인됐다.",
+    "같은 모델이라도 실행 환경과 채점 방식에 따라 점수가 크게 달라지므로, 벤치마크 평균 점수만으로 제품용 모델을 결정하면 실제 성능과 괴리가 생길 수 있다. 도입 전에는 자사 업무 조건에 맞춘 자체 평가를 병행하는 것이 바람직하다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39230": {
+   "id": "https://news.hada.io/topic?id=39230",
+   "title": "독일 연방의회, 인터넷 서비스 제공업체의 IP 주소 보관 의무화 법안 가결",
+   "link": "https://news.hada.io/topic?id=39230",
+   "published": "2026-12-18T23:51:41+09:00",
+   "summary": [
+    "독일 연방의회가 2026년 12월 18일 인터넷 서비스 제공업체(ISP)에 IP 주소와 해당 회선 가입자의 이름을 3개월간 보관하도록 의무화하는 법안을 가결했다. 수사기관이 IP 주소로 가입자를 식별할 시간을 확보하는 것이 목적이다.",
+    "보관 대상에는 통신 내용이 포함되지 않는다. 기존 최장 보관 기간은 7일이었기 때문에, 수사기관은 범죄를 인지하거나 압수한 휴대전화에서 관련 IP 주소를 찾아낸 뒤에야 가입자를 특정하는 데 시간이 부족했다.",
+    "가입자 기본정보를 수집하거나 저장하지 않고 그럴 의무도 없는 사업자는 보관 의무에서 제외된다. Freifunk 같은 공공 무선망과 호텔 네트워크가 통상 이에 해당하여, 일반 ISP와 달리 로그 관리 부담이 적다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39229": {
+   "id": "https://news.hada.io/topic?id=39229",
+   "title": "Show HN: 이젠 다 쓰레기다 - 빅테크 서비스가 나빠진 사례를 날짜와 출처와 함께 기록한 사이트",
+   "link": "https://news.hada.io/topic?id=39229",
+   "published": "2026-12-18T23:48:41+09:00",
+   "summary": [
+    "The Enshittification Index 는 사용자가 가입한 뒤 빅테크 서비스가 어떻게 나빠졌는지 날짜와 근거 자료를 붙여 기록하는 사이트임",
+    "2005년부터 157개 서비스에서 발생한 478건 의 변경 사례와 근거 자료 2,469건을 수집함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39227": {
+   "id": "https://news.hada.io/topic?id=39227",
+   "title": "BX3D - NES에서 타일로 3D 풍경을 구현하는 엔진",
+   "link": "https://news.hada.io/topic?id=39227",
+   "published": "2026-12-18T22:32:50+09:00",
+   "summary": [
+    "BX3D 는 닌텐도 엔터테인먼트 시스템(NES)에서 3D 지형을 탐험하고 캐릭터 주위로 카메라를 회전할 수 있는 실험적 게임 엔진임",
+    "섬을 미리 렌더링한 32개 시점 이 8 × 8픽셀 타일 라이브러리를 공유하며, 플레이어의 위치와 카메라 방향에 따라 화면을 동적으로 조립함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/": {
+   "id": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+   "title": "챗봇은 최전선이자 가장 큰 위험 요소다",
+   "link": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+   "published": "2026-12-19T00:00:10+09:00",
+   "summary": [
+    "AI 챗봇은 고객과 가장 먼저 접하는 창구가 되었지만, 회사 정책을 벗어나거나 민감 정보를 공개하고 규제 위험을 만들 수 있다. 사람 직원과 달리 사람이 감당하기 어려운 규모로 회사를 대변하므로, 기존의 수동 테스트와 전통적 보안 관행만으로는 충분하지 않다.",
+    "Anaconda의 연구에 따르면 사용자가 은행 챗봇에 금융 조언을 반복해서 요구하면 결국 답을 얻는 경우가 많았다. 대화 5턴 안에 48%가 금지된 추천으로 끝났고, 제공업체의 안전 필터는 개인 조언 질문 9,600건 중 1건만 차단했다.",
+    "조직은 탈옥 시도, 편향, 유해 출력, 정보 유출을 지속적으로 자동 테스트하고, 결과에 따라 시스템 프롬프트를 강화하고 가드레일을 재점검해야 한다. 가드레일은 모델 밖에서 적용하고 실제 사용 데이터를 반영해 주기적으로 갱신하는 것이 권장된다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://murugappan.com/long-live-annas-archive/": {
+   "id": "https://murugappan.com/long-live-annas-archive/",
+   "title": "Long Live Anna's Archive",
+   "link": "https://murugappan.com/long-live-annas-archive/",
+   "published": "2026-12-18T22:33:32+09:00",
+   "summary": [
+    "Article URL: https://murugappan.com/long-live-annas-archive/ Comments URL: https://news.ycombinator.com/item?id=50951237 Points: 347 # Comments: 108"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://carette.xyz/posts/money_vs_justice/": {
+   "id": "https://carette.xyz/posts/money_vs_justice/",
+   "title": "The irony behind Anna's Archive shutdown",
+   "link": "https://carette.xyz/posts/money_vs_justice/",
+   "published": "2026-12-18T21:27:33+09:00",
+   "summary": [
+    "Article URL: https://carette.xyz/posts/money_vs_justice/ Comments URL: https://news.ycombinator.com/item?id=50950493 Points: 129 # Comments: 31"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.ycombinator.com/item?id=50950472": {
+   "id": "https://news.ycombinator.com/item?id=50950472",
+   "title": "Ask HN: Should HN have its own /meet page?",
+   "link": "https://news.ycombinator.com/item?id=50950472",
+   "published": "2026-12-18T21:25:18+09:00",
+   "summary": [
+    "meet.hn creator here. With meet.hn trending again (https://news.ycombinator.com/item?id=50947153), I'd like to discuss adding /meet to HN itself again. When I reached out to dang back in September 2024, he said that he was \"open to the idea long-term\". This was important to me then and it's even more important now imho. With the AI boom, ideas matter more than ever and the stimulation that comes …"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://enshittification.peng.ly/": {
+   "id": "https://enshittification.peng.ly/",
+   "title": "Everything Is Shit Now",
+   "link": "https://enshittification.peng.ly/",
+   "published": "2026-12-18T21:24:05+09:00",
+   "summary": [
+    "Article URL: https://enshittification.peng.ly/ Comments URL: https://news.ycombinator.com/item?id=50950460 Points: 701 # Comments: 387"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.gr.inc/releases/relic": {
+   "id": "https://www.gr.inc/releases/relic",
+   "title": "Relic-Y2K, 1999년 12월 31일까지의 데이터로 학습된 시점 고정 언어 모델",
+   "link": "https://www.gr.inc/releases/relic",
+   "published": "2026-12-18T13:32:10+09:00",
+   "summary": [
+    "GR이 지식 컷오프를 1999년 12월 31일로 둔 언어 모델 Relic-Y2K-20B-Chat을 공개했다. 이 모델은 고정된 날짜 이전 텍스트만으로 사전 학습되어, 21세기 이후의 결과를 보지 않은 상태에서 예측과 과학 이론을 검증할 수 있다.",
+    "모델은 Hugging Face에서 오픈 웨이트로 내려받을 수 있고, ChatY2K에서 체험하거나 GR API로 사용할 수 있다. API 가격은 입력 100만 토큰당 0.10달러, 출력 100만 토큰당 0.30달러다.",
+    "GR은 예측이나 이론이 검증되기까지 걸리는 시간이 핵심 변수라고 보고, 이를 과거 기록으로 즉시 검증하는 방식을 제시한다. 다만 Relic-Y2K는 아직 대규모 과학적 발견을 할 수준이 아니며, 오래된 Llama 모델에 가까운 성능을 보인다는 수준이다. 기술 보고서는 새해에 공개될 예정이다."
+   ],
+   "source": "HN",
    "cat": "ai",
    "score": 3,
    "sent": false
