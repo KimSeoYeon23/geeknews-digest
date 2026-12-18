@@ -1,82 +1,5 @@
 {
  "items": {
-  "https://www.dailysecu.com/news/articleView.html?idxno=210260": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210260",
-   "title": "금융당국, 대형 전자금융업자 내부통제·FDS 운영 현황 공시 의무화",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210260",
-   "published": "2026-12-15T14:39:18+09:00",
-   "summary": [
-    "PG업자의 정산자금 보호와 전자금융업자의 경영건전성 확보를 위해 금융당국의 관리·감독을 강화하는 전자금융거래법 시행령 개정안이 12월 15일 국무회의에서 의결됐고 12월 17일부터 시행된다. 개정안에는 정산자금 외부관리 의무화, 자본금 상향, 대형 업자의 내부통제·FDS 공시가 포함된다.",
-    "PG업자는 판매자 등의 정산대상금액을 은행 예치, 신탁 또는 지급보증보험 가입 방식으로 외부 관리해야 하며, 외부관리 의무 비율은 2026년 12월 17일 60%, 2027년 12월 17일 80%, 2028년 12월 17일 100%로 단계 확대된다. 파산이나 등록취소 등이 발생하면 관리기관이 판매자에게 정산대금을 우선 지급할 수 있도록 절차도 마련됐다.",
-    "분기별 전자금융거래 총액이 300억원을 초과하는 PG업자와 결제대금예치업자의 최소 자본금은 10억원에서 20억원으로, 전자고지결제업자는 5억원에서 10억원으로 상향된다. 대주주 변경 시 15일 이내 변경허가 또는 변경등록 신청 의무도 신설됐다.",
-    "연간 전자금융거래 총액 2조원 이상이거나 매출 1,000억원 이상이면서 총자산 5,000억원 이상인 대형 업자는 내부통제 수행 조직과 관련 규정, FDS 운영 현황, 결제리스크 관리 조직과 평가 방법, 경영방침 및 리스크관리 체계를 공시해야 한다. 5년 내 동일 사유로 3회 이상 업무정지를 받으면 허가나 등록이 취소될 수 있다. 금융보안 관점에서 운영 투명성과 책임이 강화된다는 점이 실무상 핵심이다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210259": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210259",
-   "title": "정부, 사이버위기 경보 ‘주의’로 상향…공공기관 비상대응태세 강화",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210259",
-   "published": "2026-12-15T14:31:15+09:00",
-   "summary": [
-    "AI를 악용한 사이버공격이 세계적으로 확산하고 국내 기업과 공공기관의 해킹 및 개인정보 유출 사고가 잇따르면서 국가사이버안보센터(NCSC)가 사이버위기 경보를 상향했다.",
-    "경보는 12월 15일부터 2027년 1월 14일까지 '관심'에서 '주의' 단계로 올라가며, 기간 종료 시점에 위협 수준을 재평가할 예정이다. '주의' 단계는 침해사고가 여러 기관으로 확산될 가능성이 높아 국가 정보시스템 전반의 보안태세 강화가 필요한 상황을 뜻한다.",
-    "각급 공공기관은 비상대응체계 가동, 보안 취약점 점검, 최신 보안패치 적용, 사이버 위협 모니터링 강화 조치를 이행해야 한다. 이상징후 발견 시 국가사이버안보센터와 국가안보실에 즉시 통보해야 한다.",
-    "대기업, 금융회사, 공공기관을 가리지 않는 침해사고가 이어지고 있어 연말연시 보안관제 강화와 신속한 침해사고 대응체계 유지가 필요하다. 기관별 보안 담당자는 패치 적용 현황과 외부 위협 탐지 체계를 점검하는 것이 실무적 우선순위다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210258": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210258",
-   "title": "과기정통부·KISA, 15일 사이버보안 특화 AI 연계 사업 설명회 개최",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210258",
-   "published": "2026-12-15T14:24:30+09:00",
-   "summary": [
-    "정부가 인공지능(AI)을 활용한 사이버 위협 대응 역량을 강화하고 국내 정보보호산업의 AI 전환을 촉진하기 위해 2027년 총 1,200억원 규모의 사이버보안 특화 AI 연계 사업을 추진한다. AI 기반 보안 서비스 보급부터 학습 데이터 확보, 모델 고도화 및 실증, 성능 평가체계 구축까지 AI 보안 산업 생태계 전반을 지원한다는 계획이다.과학기술정보통신부와 한국인터넷진흥원(KISA)은 12월 15일 오후 2시 서울 한국프레스센터에서 국내 정보보호기업 등을 대상으로 ‘2027년 사이버보안 특화 AI 모델 연계 사업 설명회’를 개최한"
-   ],
-   "source": "데일리시큐",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210257": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210257",
-   "title": "금감원, ‘디지털금융보안국’ 신설 추진…AI 해킹 대응·금융권 보안감독 강화",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210257",
-   "published": "2026-12-15T14:21:03+09:00",
-   "summary": [
-    "금융권을 겨냥한 연쇄 해킹과 AI를 악용한 사이버공격이 이어지자 금융감독원이 보안 전담 조직 신설을 추진한다. 기존 침해사고 발생 후 검사와 제재 중심 대응에서 벗어나 취약점을 사전에 파악하는 감독으로 전환하려는 취지다.",
-    "금융위원회와 금감원은 연말 조직개편을 통해 금감원 디지털·IT 부문 산하에 '디지털금융보안국(가칭)'을 신설하는 방안을 협의 중이며, 기존 IT검사국과 전자금융검사국을 디지털금융검사 1·2국으로 재편하는 방안도 검토하고 있다. 신설 조직은 금융권 사이버보안 위험 분석과 전자금융거래법 적용 밖 업체의 IT 보안 지원을 맡을 전망이다.",
-    "금융당국은 미등재 시스템과 내부통제 체계에 대한 자체 점검을 연내 완료하도록 요구했고, 2027년 1분기에는 표본조사로 제출 결과의 정확성을 검증할 계획이다. 지난 10월 신한은행 침해사고 전후로 16개 금융회사에서 침해가 확인됐고 555개사 점검에서 130개사가 일부 미흡 판정을 받았다.",
-    "금융회사는 미관리 IT 자산과 보안 사각지대를 점검하고 취약점 관리와 내부통제 실효성을 점검해야 할 필요가 커졌다. 특히 전자금융업체와 온라인투자연계금융업체 등 보안 역량이 취약한 업권은 규율 강화 가능성에 대비해야 한다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210256": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210256",
-   "title": "NHN클라우드, 광주 리전 해킹사고 이후 보안 조치…22일 판교 리전 SSL VPN 장비 교체 예정",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210256",
-   "published": "2026-12-15T14:10:24+09:00",
-   "summary": [
-    "NHN클라우드는 광주 리전에서 발생한 사이버 침해사고 이후 보안 강화 조치를 진행 중이다. 앞서 12월 6일 엔비디아 GPU 드라이버의 보안 취약점을 악용한 외부 공격으로 컨테이너 환경이 침해된 사실이 공개됐다.",
-    "사고 조사 과정에서 일부 하이퍼바이저에서 운영되는 고객 인스턴스에서도 외부 통신 흔적이 확인돼 피해 범위와 공격 경로가 조사됐다. 전체 리전의 관리형 쿠버네티스 서비스(NKS) 클러스터 인증서도 교체된 것으로 알려졌다.",
-    "22일 오전 0시부터 2시까지 공공기관용 클라우드 판교 리전의 SSL VPN 장비 교체 및 업그레이드 작업이 진행되며, 이 시간 동안 SSL VPN 연결이 2~3회 끊길 수 있고 재접속으로 이용할 수 있다. 자동 업그레이드 실패 시 기존 패키지를 삭제한 뒤 수동으로 재설치해야 한다.",
-    "공공기관 클라우드 이용자는 작업 시간 중 VPN 연결 장애에 대비하고 SSL VPN 클라이언트 패키지 업그레이드 상태를 확인해야 한다. 이번 작업은 사고 이후 공공기관용 접근 경로 보안을 재정비하는 조치로 해석된다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=39043": {
    "id": "https://news.hada.io/topic?id=39043",
    "title": "Ask GN: 한국어 윈도우에서 글자가 깨지는 곳 세 개를 찾았는데, 더 있나요?",
@@ -162,60 +85,6 @@
    "score": 5,
    "sent": true
   },
-  "https://news.hada.io/topic?id=39034": {
-   "id": "https://news.hada.io/topic?id=39034",
-   "title": "Show GN: BakeNative - 빌드 타임 스냅샷으로 Hermes 부팅 전 첫 화면을 그리는 RN 대안 프레임워크",
-   "link": "https://news.hada.io/topic?id=39034",
-   "published": "2026-12-15T14:43:32+09:00",
-   "summary": [
-    "네이티브 SSG ( frame.baked ) : 빌드 시점에 첫 화면 구조와 CSS를 스냅샷(바이트코드)으로 구워두고, iOS/Android에서 Hermes(JS)가 켜지기도 전에 실제 네이티브 뷰를 바로 띄웁니다. (픽셀 좌표가 아닌 구조/CSS 저장이라 해상도·노치·다크 모드 자동 대응)"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=39033": {
-   "id": "https://news.hada.io/topic?id=39033",
-   "title": "Show GN: 프로젝트를 73개 만든 해와 21개 만든 해, 어느 쪽이 더 많이 남았을까요",
-   "link": "https://news.hada.io/topic?id=39033",
-   "published": "2026-12-15T14:42:58+09:00",
-   "summary": [
-    "안녕하세요. 혼자 소프트웨어 연구실을 운영하고 있는 개발자입니다. 작년 5월에는 한 달 동안 프로젝트를 10개 공개했는데요, 그해 전체로는 73개였습니다. 닷새에 하나씩 만든 셈이거든요. 나중에 세어 보니 그중 44개는 2주 안에 끝난 실험이었구요. 올해는 반대로 해봤습니다. 21개만 만들고, 만든 건 계속 키워보기로 했는데요, 12월인 지금 19개를 아직 개발하고 있습니다. 이 차이가 궁금해서 2년 치 기록을 전부 숫자로 정리해봤습니다. 정리하다가 저도 몰랐던 걸 꽤 발견했는데요, 예를 들면 작년 상반기에 3%였던 AI 프로젝트 …"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39032": {
-   "id": "https://news.hada.io/topic?id=39032",
-   "title": "개미 군체 시뮬레이션",
-   "link": "https://news.hada.io/topic?id=39032",
-   "published": "2026-12-15T14:36:51+09:00",
-   "summary": [
-    "개미 한 마리 한 마리가 각자의 단순한 규칙 에 따라 움직이면서 정해진 각본 없이 둥지와 방, 이동 경로를 만들어 감",
-    "개미나 진딧물 등 생물을 선택하면 지금 무엇을 하고 있는지, 왜 그렇게 행동하는지 확인할 수 있음"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=39031": {
-   "id": "https://news.hada.io/topic?id=39031",
-   "title": "폴 그레이엄 - AI가 인문학과 사회과학 논문을 읽기 시작하면 벌어질 일",
-   "link": "https://news.hada.io/topic?id=39031",
-   "published": "2026-12-15T14:33:51+09:00",
-   "summary": [
-    "AI가 가짜 과학 논문을 밝혀내는 것은 시작에 불과하며, 곧 인문학과 사회과학 논문에도 눈을 돌릴 것으로 전망함",
-    "지금까지 이들 논문을 보호해 온 유일한 요인은 아무도 읽지 않는다는 사실 이었지만, 이제 그 상황이 바뀌려 하고 있음"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
   "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/": {
    "id": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
    "title": "반스앤노블, 서비스 제공업체 해킹으로 고객 정보 유출 공지",
@@ -278,19 +147,6 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 3,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210261": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210261",
-   "title": "지란지교시큐리티, 20억 원 규모 자사주 소각 추진…주주환원 확대",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210261",
-   "published": "2026-12-15T14:58:04+09:00",
-   "summary": [
-    "지란지교시큐리티(대표 조원희)가 20억 원 규모의 자사주 소각과 결산 배당을 추진하며 주주환원 정책을 강화한다. 기존 보안사업의 실적 개선을 바탕으로 주주가치를 높이고 양자보안 분야로 사업 영역을 확대해 중장기 성장 기반을 확보한다는 전략이다.지란지교시큐리티는 이사회 논의를 거쳐 이 같은 내용의 주주환원 계획을 12월 15일 공시했다.회사는 올해 취득한 20억 원 규모의 자기주식을 소각할 계획이다. 지난해 9월 약 34만 주, 올해 4월 40만 주를 소각한 데 이은 추가적인 주주환원 조치다. 구체적인 소각 일정은 향후 이사회 승인을"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 1,
    "sent": true
   },
   "https://d2.naver.com/helloworld/8385956": {
@@ -6015,6 +5871,122 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 2,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39206": {
+   "id": "https://news.hada.io/topic?id=39206",
+   "title": "Magnolia, 유럽에서 운영하는 무료 양자내성 인증기관(CA)",
+   "link": "https://news.hada.io/topic?id=39206",
+   "published": "2026-12-18T13:33:00+09:00",
+   "summary": [
+    "Geomys가 별도 가입 없이 ACME로 전 세계에 머클 트리 인증서 (MTC)를 무료로 발급할 공개 인증기관 Magnolia를 구축 중임",
+    "양자내성 서명과 공개키의 크기로 인한 웹 인증 인프라의 부담을 줄이기 위해 주요 브라우저 모두 MTC 방식 을 지지함"
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html": {
+   "id": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+   "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+   "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+   "published": "2026-12-18T14:21:43+09:00",
+   "summary": [
+    "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape flaw that could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code. \""
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html": {
+   "id": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+   "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+   "link": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+   "published": "2026-12-18T14:21:26+09:00",
+   "summary": [
+    "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild. The vulnerability, tracked as CVE-2026-152654 (CVSS score: 9.8), has been described as a case of authentication bypass in the management API. \"The management console REST API of SonicWall SMA 1000 Series appliances"
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html": {
+   "id": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+   "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+   "link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+   "published": "2026-12-18T14:18:19+09:00",
+   "summary": [
+    "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including four critical issues that could be exploited to execute arbitrary code on the system. The vulnerabilities are listed below - CVE-2026-149556 (CVSS score: 9.3) - A heap out-of-bounds memory access vulnerability in the SVGA device"
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://defensesindepth.bio/mathocalypse-tracker/": {
+   "id": "https://defensesindepth.bio/mathocalypse-tracker/",
+   "title": "Mathocalypse Tracker",
+   "link": "https://defensesindepth.bio/mathocalypse-tracker/",
+   "published": "2026-12-18T09:33:39+09:00",
+   "summary": [
+    "Article URL: https://defensesindepth.bio/mathocalypse-tracker/ Comments URL: https://news.ycombinator.com/item?id=50945279 Points: 111 # Comments: 86"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210351": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210351",
+   "title": "행사장비 렌탈 플랫폼 ‘한칸’ 해킹…고객정보·입점업체 정산계좌까지 유출",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210351",
+   "published": "2026-12-18T14:54:59+09:00",
+   "summary": [
+    "행사·전시 장비 렌탈 플랫폼 ‘한칸’이 외부 해킹 공격을 받아 회원과 주문 고객, 입점업체의 개인정보 및 금융정보가 유출된 것으로 확인됐다. 데이터베이스뿐 아니라 암호화된 정보를 복호화하는 데 사용되는 보안 설정 파일까지 유출됐다.데일리시큐가 한칸의 고객용 홈페이지와 입점업체 전용 홈페이지에 게시된 개인정보 유출 공지문을 확인한 결과, 지난 11월 20일 외부 공격자가 서버 설정 오류를 악용해 데이터베이스를 외부로 반출한 것으로 파악됐다.최초 유출 시점은 입점업체 서비스가 지난 11월 20일 오후 1시 20분경, 쇼핑몰은 같은 날"
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210350": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210350",
+   "title": "골프존카운티·골프존클라우드 잇따라 해킹…고객 연락처·라운드 일정·동반자 정보 유출 우려",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210350",
+   "published": "2026-12-18T14:43:51+09:00",
+   "summary": [
+    "골프존그룹 계열사인 골프존카운티와 골프존클라우드에서 잇따라 해킹 사고가 발생해 고객 개인정보가 유출됐을 가능성이 확인됐다. 이름과 휴대전화번호뿐 아니라 골프장 이용 일정, 동반자, 경기 스코어 등 개인의 활동 내역까지 노출됐을 가능성이 제기됐다.특히 골프존카운티는 지난 1일 자체 서버 침해사고를 겪은 데 이어 외부 서비스 제공사인 골프존클라우드의 서버 침해로 추가 개인정보 유출 가능성을 확인했다.◇골프존카운티, 자체 서버 침해 이어 외부 서비스 통한 2차 피해 우려앞서 데일리시큐가 지난 4일 단독 보도한 골프존카운티 해킹 사고와 관"
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210349": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210349",
+   "title": "상상인플러스저축은행 해킹 피해 확대…고객 통장 비밀번호까지 유출",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210349",
+   "published": "2026-12-18T14:13:55+09:00",
+   "summary": [
+    "상상인플러스저축은행이 지난 11월 발생한 해킹 사고와 관련해 고객의 통장 비밀번호까지 유출된 사실을 추가로 파악한 것으로 알려졌다. 사고 초기에는 금융거래 인증정보가 유출되지 않았다고 밝혔으나 후속 조사에서 통장 비밀번호 유출 사실이 드러나면서 고객들의 금융 피해 우려가 커지고 있다.상상인플러스저축은행은 지난 16일 고객의 통장 비밀번호 유출 사실을 추가로 파악하고 18일 고객들에게 관련 사실을 안내하며 비밀번호 변경을 당부했다.현재까지 파악된 유출 정보는 △성명 △사용자 아이디(ID) △계좌번호 △통장 비밀번호(4자리) 등이다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73333": {
+   "id": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73333",
+   "title": "지란지교시큐리티 제품 보안 업데이트 권고",
+   "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73333",
+   "published": "2026-12-18T00:00:00+09:00",
+   "summary": [],
+   "source": "KISA",
+   "cat": "security",
+   "score": 5,
    "sent": false
   }
  },
