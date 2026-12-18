@@ -14,75 +14,6 @@
    "score": 0,
    "sent": false
   },
-  "https://news.hada.io/topic?id=39075": {
-   "id": "https://news.hada.io/topic?id=39075",
-   "title": "Ask HN: Hacker News가 점점 느려지고 있나요?",
-   "link": "https://news.hada.io/topic?id=39075",
-   "published": "2026-12-16T08:35:04+09:00",
-   "summary": [
-    "최근 며칠간 Hacker News에서 페이지를 이동할 때 눈에 띄는 지연이 느껴짐",
-    "빠른 페이지 전환 은 Hacker News에서 가장 좋아하는 점 중 하나로, 수년간 인터넷 연결 상태를 확인하는 데도 이용해 왔음"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=39074": {
-   "id": "https://news.hada.io/topic?id=39074",
-   "title": "CVS가 사용을 의무화한 처방전 앱, 이용자 건강 정보로 AI를 학습시키고 광고 판매",
-   "link": "https://news.hada.io/topic?id=39074",
-   "published": "2026-12-16T08:23:35+09:00",
-   "summary": [
-    "Health100의 개인건강기록(PHR) 서비스는 이용자가 직접 입력하거나 연동한 의료 기록을 관리하며, CVS Pharmacy와 MinuteClinic의 의료 서비스에는 별도 개인정보 처리방침이 적용됨",
-    "이용자와 소통하는 AI 서비스와 챗봇 은 외부 업체가 제공할 수 있으며, 이용자가 입력한 데이터를 학습에 사용할 수 있음"
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39073": {
-   "id": "https://news.hada.io/topic?id=39073",
-   "title": "ChatGPT, Chat과 Work를 통합하고 Codex와 사용량 한도 공유",
-   "link": "https://news.hada.io/topic?id=39073",
-   "published": "2026-12-16T08:20:34+09:00",
-   "summary": [
-    "2026년 12월 14일, Chat과 Work의 탭 구분을 없애 간단한 질문부터 복잡한 프로젝트까지 하나의 대화에서 처리할 수 있게 됨",
-    "ChatGPT와 Codex가 하나의 사용량 한도 를 공유하며, 한도를 모두 소진해도 Instant 텍스트 채팅은 무제한 으로 이용 가능함"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39072": {
-   "id": "https://news.hada.io/topic?id=39072",
-   "title": "Anthropic과 OpenAI SDK 때문에 내 Go 바이너리 크기가 75MB나 늘어났다",
-   "link": "https://news.hada.io/topic?id=39072",
-   "published": "2026-12-16T08:17:34+09:00",
-   "summary": [
-    "기본적인 LLM API만 호출하는 소규모 Go 프로젝트에서 컴파일한 바이너리가 100MB를 넘었고 , 이 중 75MB가 두 SDK에서 비롯됨",
-    "Go 표준 라이브러리 html/template 의 런타임 리플렉션 이 미사용 코드 제거를 방해해, 실제로 호출한 서비스 메서드는 하나뿐인데 바이너리에는 약 500개 가 포함됨"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39071": {
-   "id": "https://news.hada.io/topic?id=39071",
-   "title": "Show GN: Herdr 쓰다가 TUI에 빠져서 만든 초경량 Git/GitHub 클라이언트 (SparkleGit)",
-   "link": "https://news.hada.io/topic?id=39071",
-   "published": "2026-12-16T07:47:52+09:00",
-   "summary": [
-    "Go 기"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://www.dailysecu.com/news/articleView.html?idxno=210270": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210270",
    "title": "프랑스 슈퍼마켓 700곳 냉장설비 마비…EU, 이란 혁명수비대 사이버부대 제재",
@@ -107,45 +38,6 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 5,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210268": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210268",
-   "title": "CJ대한통운 오네 챗봇 개인정보 유출 확인…당초 제외했던 휴대전화번호도 유출 가능성",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210268",
-   "published": "2026-12-16T08:29:34+09:00",
-   "summary": [
-    "CJ대한통운이 택배 서비스 오네(O-NE) 챗봇을 통한 개인정보 유출 사실을 확인했다. 지난달 최초 공지에서 유출 대상에 포함되지 않았다고 밝혔던 휴대전화번호가 이번 추가 공지에서 유출 가능 항목에 포함됐다.CJ대한통운은 15일 공식 홈페이지에 ‘개인정보 유출 관련 추가 안내’를 게시하고 오네 챗봇 서비스를 통한 개인정보 유출 사실이 확인됐다고 밝혔다.회사 측에 따르면 지난 11월 16일경 오네 챗봇 서비스의 서버 로그와 데이터베이스(DB)를 분석하는 과정에서 비정상적인 자동화 대량 접근을 발견했다. 이후 세부 분석을 통해 개인정보"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210267": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210267",
-   "title": "솔트웨어 핏클라우드 해킹…고객사 AWS 계정 무단 접근·개인정보 유출 확인",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210267",
-   "published": "2026-12-16T08:21:32+09:00",
-   "summary": [
-    "클라우드 관리서비스 전문기업 솔트웨어의 핏클라우드(FitCloud)가 해킹 공격을 받아 일부 고객사의 아마존웹서비스 계정에 비인가 접근이 발생하고 고객사 담당자의 개인정보가 유출된 것으로 확인됐다.솔트웨어는 지난 10일 공식 홈페이지에 ‘보안 사고 및 개인정보 유출 안내’ 공지를 게시하고 자사 연동용 인증정보가 탈취돼 일부 고객 계정에 비인가 접근이 발생했으며, 핏클라우드 빌링 포털을 이용하는 고객사 담당자의 로그인 ID가 유출됐다고 밝혔다.회사는 사고와 관련된 인증정보를 차단하고 접근 국가 제한과 보안 취약점 보완 조치를 진행했다"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210266": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210266",
-   "title": "AI 사이버 팬데믹에 맞서는 로그프레소…\"2027년 에이전틱 XDR 완성 목표\"",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210266",
-   "published": "2026-12-16T07:42:43+09:00",
-   "summary": [
-    "AI를 활용한 사이버 공격은 갈수록 빨라지고 있지만 기업의 보안 운영은 여전히 사람의 판단과 승인에 의존하고 있다. 공격자는 수천 원의 비용으로 취약점을 찾아내고 공격을 반복할 수 있는 반면, 방어자는 쏟아지는 보안 경보를 분석하고 서비스 중단 가능성까지 검토하며 대응해야 한다. 공격과 방어 사이의 이러한 구조적 불균형이 최근 잇따르는 대형 침해사고를 바라보는 중요한 관점으로 떠오르고 있다.통합보안 전문기업 로그프레소(대표 양봉열)는 15일 서울 마포구 본사에서 ‘로그프레소 미디어데이 2026’을 개최하고 AI 해킹 시대에 대응하기"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 2,
    "sent": true
   },
   "https://news.hada.io/topic?id=39085": {
@@ -279,21 +171,6 @@
    "cat": null,
    "score": 0,
    "sent": false
-  },
-  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/": {
-   "id": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-   "title": "Gemini Decision 2: 최첨단 의사결정 모델",
-   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-   "published": "2026-12-16T07:07:20+09:00",
-   "summary": [
-    "Gemini Decision 2는 의사결정을 목적으로 한 프런티어 모델로 소개되었으며, Artificial Analysis의 평가 페이지가 함께 공유되었다.",
-    "Hacker News에서 181 포인트와 댓글 62개를 얻었다.",
-    "본문에는 모델의 구체적인 성능 수치나 기술 사양이 확인되지 않아 세부 내용은 알 수 없다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210271": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210271",
@@ -6195,6 +6072,174 @@
     "NVIDIA TensorRT RTX 백엔드는 RTX 5080에서 Gemma 4 26B-A4B 모델을 64k 컨텍스트로 실행할 때 llama.cpp 대비 프리필 1.6배, 디코드 1.4배 빠르며 최대 256k 컨텍스트를 지원한다. 첫 로드 시 GPU에 맞춰 JIT 컴파일하고 엔진을 캐시하며, CUDA 가상 메모리로 가중치 저장소를 공유해 디스크와 메모리 사용량을 줄인다.",
     "Apple Core AI 백엔드는 M4 Pro MacBook Pro의 Neural Engine에서 Gemma 4 E2B 모델로 문서 요약을 실행해 LiteRT GPU 대비 1.5배 빠르고 에너지는 13.2배 적게 쓴다고 밝혔다. OpenVINO 툴킷은 Intel Core Ultra Series 3의 NPU에서 Gemma 4 12B를 실행해 디코드 약 1.3배 향상과 토큰당 에너지 약 절반을 달성했다고 설명했다.",
     "이 변화는 클라우드 호출 비용을 줄이고, 민감한 코드와 데이터를 기기 내에 두면서 오프라인 저지연 AI 앱을 만들 수 있게 한다는 점에서 개발자에게 실무적 의미가 크다. 다만 본문에 제시된 수치는 Google이 특정 하드웨어와 설정에서 측정한 결과이므로 환경에 따라 달라질 수 있다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39261": {
+   "id": "https://news.hada.io/topic?id=39261",
+   "title": "Mathocalypse Tracker - 수학 난제 100개의 해결 현황과 AI 기여도를 추적하는 서비스",
+   "link": "https://news.hada.io/topic?id=39261",
+   "published": "2026-12-19T07:40:22+09:00",
+   "summary": [
+    "가장 많이 연구된 수학 난제 100개의 해결 현황을 추적하는 Mathocalypse Tracker는 zbMATH 데이터베이스에서 1996~2025년 논문의 제목과 초록에 각 문제가 등장한 횟수를 집계하고, 최근 논문에 더 높은 가중치를 주어 순위를 매긴다.",
+    "2026년 1월 기준 100개 중 41개에 증명 공개일이 기록됐으며, 이 중 40개에 AI가 관여했다. 리만 가설, 지수 시간 가설, abc 추측, 나비에-스토크스 방정식의 정칙성도 해결 목록에 올라 있다.",
+    "P 대 NP 문제는 여전히 미해결 상태다. 집계는 증명이나 반증 결과를 공개한 시점을 기준으로 하며, 발표만 하고 증명을 공개하지 않은 결과는 제외한다.",
+    "수학 연구에서 AI의 기여가 빠르게 늘고 있음을 보여주는 지표로, 연구자와 투자자가 AI 기반 수학 연구의 실제 성과를 가늠하는 데 참고할 만하다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39260": {
+   "id": "https://news.hada.io/topic?id=39260",
+   "title": "캐나다 C-22 법안으로 축적될 데이터, 정부가 자체 위협 평가에서 경고한 바로 그 공격 표적",
+   "link": "https://news.hada.io/topic?id=39260",
+   "published": "2026-12-19T07:37:22+09:00",
+   "summary": [
+    "캐나다에서 국왕 재가를 받은 C-22 법안은 정부가 통신 서비스 제공업체에 수백만 명의 메타데이터를 최대 6개월간 보관하도록 명령할 수 있게 한다.",
+    "보관 대상에는 사업자가 현재 수집하지 않는 휴대전화와 기지국 간 신호 정보도 포함될 수 있어, 수백만 명의 과거 행적을 되짚어볼 수 있는 감시 체계가 된다는 우려가 제기된다.",
+    "캐나다 사이버보안센터는 Salt Typhoon 해킹을 예로 들며, 외국 정부 지원 해커들이 통신사 고객 데이터를 확보해 개인의 위치와 행적을 추적한다고 경고했다.",
+    "법안이 침해 사고 가능성을 직접 높이지 않더라도 보관되는 데이터 자체가 공격 표적이 되므로, 정부가 스스로 위협으로 지목한 공격에 노출되는 역설이 생긴다는 점이 실무적 쟁점이다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39259": {
+   "id": "https://news.hada.io/topic?id=39259",
+   "title": "JPEG 라이브러리 libjpeg-turbo의 미래",
+   "link": "https://news.hada.io/topic?id=39259",
+   "published": "2026-12-19T06:48:42+09:00",
+   "summary": [
+    "AI 도구로 버그 보고가 최소 10배 늘어나면서 JPEG 라이브러리 libjpeg-turbo의 유지보수 비용이 감당하기 어려운 수준이 되었고, 프로젝트는 최소 2028년까지 신규 기능 개발을 동결한다.",
+    "버그를 찾고 보고하는 속도는 빨라졌지만 검증에는 여전히 같거나 더 많은 인력이 필요해, 유지보수 담당자는 최근 6개월간 300시간의 무급 노동을 부담했다.",
+    "기업들이 업스트림에 기능 개발을 의뢰하는 대신 자체 용도에 맞춘 AI 생성 포크를 유지하는 쪽으로 돌아서면서 프로젝트의 유료 개발 수입도 위협받고 있다.",
+    "AI로 버그 검토를 자동화하자는 제안도 나왔으나 구독료와 학습 비용을 댈 예산이 없어 실행이 어렵다. 오픈소스 인프라를 떠받치는 유지보수 모델 자체에 대한 재검토가 필요하다는 신호다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39258": {
+   "id": "https://news.hada.io/topic?id=39258",
+   "title": "Ask HN: 크리스마스 연휴에 사이버 공격이 폭증할까 봐 걱정되는 분 있나요?",
+   "link": "https://news.hada.io/topic?id=39258",
+   "published": "2026-12-19T06:45:42+09:00",
+   "summary": [
+    "사이버 공격 규모를 사실상 무한히 키울 수 있는 첫 크리스마스처럼 느껴짐",
+    "대부분의 서구 국가에서 보안팀이 연휴 동안 최소 인력 으로 운영됨"
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 2,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39257": {
+   "id": "https://news.hada.io/topic?id=39257",
+   "title": "영국 국세청, 해킹으로 850만 명의 개인정보를 도난당하고도 당사자에게 알리지 않아",
+   "link": "https://news.hada.io/topic?id=39257",
+   "published": "2026-12-19T06:42:41+09:00",
+   "summary": [
+    "영국 국세청(HMRC)은 2017년 공개된 Oracle WebLogic 취약점을 뒤늦게 발견했지만, 데이터센터 이전이 임박했다는 이유로 패치하지 않았고 5개월 뒤 공격자가 이를 악용해 침입했다.",
+    "공격자는 콜센터 기록에서 850만 명의 이름, 주소, 통화 일시를 여러 차례에 걸쳐 빼냈으며, HMRC는 외부 기관이 통보하기 전까지 침입을 감지하지 못했다.",
+    "영국 개인정보 보호 감독기관(ICO)은 예방할 수 있었던 사고라며 HMRC를 견책했고, 2018년부터 2024년까지 개인정보 보호법 위반을 인정했다.",
+    "HMRC는 후속 피싱 공격 가능성도 보고서에 적시했다. 공공기관도 알려진 취약점 패치를 미룰 경우 대규모 개인정보 유출과 법적 제재로 이어질 수 있음을 보여준 사례다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/": {
+   "id": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+   "title": "퀘스트 진단, 환자 245만 명의 건강 정보 유출",
+   "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+   "published": "2026-12-19T07:41:27+09:00",
+   "summary": [
+    "미국 대형 임상검사 기업 Quest Diagnostics는 2026년 10월 21일 공격자가 자사의 Quanum Lab Services Manager(LSM) 시스템에 무단 접근한 사실을 발견했으며, 이후 약 245만 명의 개인 및 의료 정보가 노출됐음을 확인했다.",
+    "Quanum LSM은 의료기관이 검사를 주문하고 환자 결과를 조회하는 온라인 플랫폼이다. 노출 정보에는 이름, 연락처, 성별, 생년월일, 사회보장번호(SSN), 검사 항목, 진단 코드, 검사 결과, 보험 가입 정보가 포함될 수 있다.",
+    "회사는 관련 법에 따라 대상자에게 우편으로 통지하고 규제 기관에 신고했으며, Kroll을 통해 신원 도용 모니터링 서비스를 무상 제공한다. SEC 8-K 공시에 따르면 사업 운영에 중대한 영향은 없다고 밝혔다.",
+    "SSN과 의료 기록이 함께 유출되어 신원 도용과 보험 사기 위험이 크다. 의료기관 연계 플랫폼의 접근 통제와 제3자 시스템 보안 점검의 중요성을 보여주는 사례다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/": {
+   "id": "https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/",
+   "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
+   "link": "https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/",
+   "published": "2026-12-19T06:27:37+09:00",
+   "summary": [
+    "Article URL: https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/ Comments URL: https://news.ycombinator.com/item?id=50957554 Points: 141 # Comments: 166"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://dev.meta.ai/models/muse-glimmer": {
+   "id": "https://dev.meta.ai/models/muse-glimmer",
+   "title": "Muse Glimmer 1.5, 소비자용 GPU 한 장에서 돌아가는 30B 오픈 모델",
+   "link": "https://dev.meta.ai/models/muse-glimmer",
+   "published": "2026-12-19T06:24:54+09:00",
+   "summary": [
+    "Muse Glimmer 1.5는 300억 파라미터의 밀집(dense) 멀티모달 언어 모델로, 지원 GPU나 호환되는 Mac과 PC에서 로컬로 실행하도록 설계되었다. 가중치는 Apache 2.0 라이선스로 공개되었다.",
+    "회사가 공개한 벤치마크에서 AutomationBench-AA는 65.0으로 Qwen4-35B-A3B(57.9)를 앞섰고, DeepSWE v1.1은 74.1로 Qwen4-35B-A3B(63.0)보다 높았다. OSWorld v2.1은 32.1로 Qwen 3.8-27B(22.4)보다 높게 나타났다.",
+    "안정적인 도구 호출, 재시작 후에도 유지되는 상태, 자체 메모리 관리 기능을 내세워 수 시간 이어지는 에이전트 세션을 목표로 한다. 화면과 문서를 읽고 연결된 도구로 작업하는 기능도 포함한다.",
+    "vLLM, llama.cpp, ExecuTorch 등으로 배포할 수 있다고 안내한다. 벤치마크 수치는 제조사 자체 측정이므로 독립 검증이 이뤄진 뒤 판단하는 것이 바람직하다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key": {
+   "id": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+   "title": "Redis, GitHub 계정 탈취로 패키지 서명키 교체 및 고객 백업 유출 확인",
+   "link": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+   "published": "2026-12-19T05:56:56+09:00",
+   "summary": [
+    "Redis는 2026년 12월 13일 Redis가 테스트 결과 관리에 쓰는 제3자 서비스를 통해 침투한 공격자가 저장된 접근 키로 자격 증명을 빼냈다고 밝혔다. 이후 두 엔지니어의 GitHub 계정 토큰을 이용해 GitHub Actions 워크플로를 심었다.",
+    "12월 14일 공격자는 최소 9개 공개 저장소에 27개 커밋을 푸시했으며, 이 중 26개는 toJSON(secrets) 표현식으로 작업이 접근 가능한 모든 시크릿을 로그에 출력하는 페이로드였다. AWS 자격 증명, GitHub App 개인 키, AI API 토큰, crates.io 배포 토큰, APT 서명 환경이 노출 범위에 들었다.",
+    "Redis는 엔트리 레벨 고객 데이터베이스 26개에서 백업 데이터 8.4MB가 복사된 사실을 확인했다. 12월 15일 208개 저장소의 GitHub Actions를 중단했고, 12월 16일 오픈소스 서명키와 APT·RPM 키를 AWS KMS에서 새로 생성해 교체했다.",
+    "로그 검토 결과 변조된 패키지나 컨테이너 이미지는 발견되지 않았으나, 이는 암호학적 보장이 아닌 로그 기반 판단이다. 이전 키를 고정해 쓰던 Docker 이미지와 CI 파이프라인은 12월 17일 NO_PUBKEY 오류로 apt-get update가 실패했으므로 키 갱신 여부를 점검해야 한다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.cockroachlabs.com/blog/source-code-protection/": {
+   "id": "https://www.cockroachlabs.com/blog/source-code-protection/",
+   "title": "New versions of CockroachDB are going to be closed source",
+   "link": "https://www.cockroachlabs.com/blog/source-code-protection/",
+   "published": "2026-12-19T05:50:26+09:00",
+   "summary": [
+    "Article URL: https://www.cockroachlabs.com/blog/source-code-protection/ Comments URL: https://news.ycombinator.com/item?id=50957123 Points: 143 # Comments: 96"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://github.com/V3sr/chonk.cpp": {
+   "id": "https://github.com/V3sr/chonk.cpp",
+   "title": "RTX 3090 한 장으로 Mistral 5 Nano(95B) 초당 107.9토큰 구동, chonk.cpp",
+   "link": "https://github.com/V3sr/chonk.cpp",
+   "published": "2026-12-19T04:57:18+09:00",
+   "summary": [
+    "chonk.cpp는 RTX 3090 한 장에서 95B 규모의 Mistral 5 Nano를 돌리기 위해 llama.cpp(#35028 기반)를 수정한 프로젝트로, 모델 가중치 대부분을 시스템 RAM에 두고 전문가(expert) 캐시를 GPU에 배치하는 방식을 쓴다.",
+    "v1.1은 Q8_0-MXFP4와 MTP-2 설정에서 프리필 속도를 4K 기준 424에서 1,532 tok/s로, 16K 기준 392에서 1,638 tok/s로, 32K 기준 412에서 1,625 tok/s로 끌어올렸다. 32K 디코드는 67.63에서 79.33 tok/s(+17.3%)로 늘었다.",
+    "4K 입력, 128 출력 조건의 디코드는 107.92 tok/s이며, 8개 동시 요청 시 총 처리량은 209.08 tok/s다. WikiText-2 평균 KLD는 Q8_0 0.00211, Q6_K 0.00475로 측정됐다.",
+    "49.72GiB 모델 중 44.6GiB의 MXFP4 전문가가 고정 시스템 RAM에 상주해 Windows에서 공유 메모리로 잡힌다. 출력 일치 검증은 일부 구성에만 적용됐으므로 품질은 직접 확인이 필요하다."
    ],
    "source": "HN",
    "cat": "ai",
