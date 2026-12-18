@@ -1,65 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=39051": {
-   "id": "https://news.hada.io/topic?id=39051",
-   "title": "LLM 메모리 계산기",
-   "link": "https://news.hada.io/topic?id=39051",
-   "published": "2026-12-15T21:32:24+09:00",
-   "summary": [
-    "LLM을 GPU에서 추론하려면 모델 가중치와 KV 캐시가 차지하는 메모리를 함께 고려해야 하는데, 이 계산기는 두 값을 합산해 필요한 GPU 메모리를 추정한다. 사용자가 GPU 메모리 용량과 예비 공간을 입력하면 조건에 맞는 모델 중 선택한 평가 지표 점수가 높은 모델을 최대 5개까지 찾아준다.",
-    "KV 캐시는 가중치와 달리 컨텍스트 길이와 배치 크기에 따라 커진다. 예를 들어 Qwen3 8B에서는 4K 토큰 시퀀스 8개와 32K 토큰 시퀀스 1개의 메모리 추정치가 같게 나온다.",
-    "가중치만 4비트로 양자화하고 KV 캐시를 BF16으로 두면 32K 토큰 처리 시 KV 캐시가 4.5GiB로, 모델 가중치 3.73GiB보다 커진다. 따라서 긴 컨텍스트 서비스에서는 가중치 양자화만으로는 메모리 부족을 막기 어렵고 KV 캐시 정밀도와 길이 제한도 함께 설계해야 한다. 추정치에는 활성 메모리 등이 포함된다는 설명이 있다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html": {
-   "id": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
-   "title": "2026 사이버 위협 동향: 2027년 SOC가 놓치면 안 될 것들",
-   "link": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
-   "published": "2026-12-15T21:40:00+09:00",
-   "summary": [
-    "2026년 4분기 ANY.RUN 데이터에서 EvilTokens와 Forg365가 추적된 피싱 탐지의 38.8%를 차지했고, 이 기간 Tycoon의 점유율은 2025년 52.44%에서 18.83%로 떨어졌다. 대신 Sneaky2FA가 18.76%로 바짝 따라붙었으며 Kali365, EvilTokens, Forg365가 신규 진입했다.",
-    "악성코드 유형에서는 로더가 2025년 20.5%에서 2026년 41.5%로 늘어 인포스틸러를 앞질렀고, DonutLoader 탐지 수는 85건에서 2,519건으로 증가했다. 4분기 기준 로더, RAT, 백도어를 합치면 추적된 악성코드 탐지의 69.6%를 차지했다. Remcos는 4분기 악성코드 패밀리 탐지의 16.7%로 1위였다.",
-    "EvilTokens는 기기 코드 인증을 악용해 사용자가 실제 Microsoft 로그인 절차를 따르도록 유도하므로, URL 평판이나 정적 검사만으로는 놓치기 쉽다. SOC는 행위 기반 샌드박스 분석을 피싱 분류에 추가해 Microsoft 365 계정 무단 접근 여부를 더 빨리 판단해야 하며, 로더 경보 시 후속 페이로드와 다른 엔드포인트의 유사 활동도 함께 점검해야 한다. 이 분석은 ANY.RUN의 2026 위협 보고서 기반 집계이며 5.9백만 건의 샌드박스 분석을 근거로 한다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html": {
-   "id": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
-   "title": "AI 에이전트 추정 공격자, Citrix NetScaler 치명적 취약점 악용해 6시간 만에 설정 탈취",
-   "link": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
-   "published": "2026-12-15T21:35:00+09:00",
-   "summary": [
-    "Defused Cyber에 따르면 AI 에이전트 기반으로 보이는 공격자가 Citrix NetScaler SVM의 신규 패치된 치명적 취약점 CVE-2026-141110(CVSS 9.4)을 악용하고 있다. 이 취약점은 인증 없는 공격자가 인증 통제를 우회해 제한된 리소스에 접근할 수 있게 하며, 공격 성립에는 SVM 관리 인터페이스에 대한 접근이 필요하다.",
-    "Defused Cyber는 회전하는 IP 3개를 쓰는 단일 AI 침투 테스트 에이전트가 공개 PoC를 실행한 뒤 6시간 동안 정찰, 설정 탈취, 송신 경로 테스트, 바인드 셸 생성, 변조 시도를 이어갔다고 밝혔다. Citrix는 NetScaler ADC 및 Gateway 14.1-73.64, 13.1-64.43 이후 버전과 SVM 14.1-73.64, 13.1-64.43 이후 버전에서 수정했다.",
-    "조직은 가능한 한 빨리 패치를 적용하고, SVM 관리 인터페이스 접근을 제한해 신뢰할 수 없는 네트워크에 노출되지 않도록 해야 한다. 공개 PoC가 있는 상태에서 자동화된 에이전트 공격이 빠르게 진행되므로 패치 지연은 설정 유출과 후속 침투로 이어질 위험이 크다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210265": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210265",
-   "title": "인천공항 자회사 잇단 해킹 피해…더존비즈온 클라우드 보안 도마 위",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210265",
-   "published": "2026-12-15T22:39:43+09:00",
-   "summary": [
-    "인천국제공항공사 자회사 인천국제공항보안의 전사적자원관리(ERP) 애플리케이션 서버가 지난 10일 오후 10시경 랜섬웨어에 감염됐다. 이 서버는 더존비즈온 클라우드센터에서 위탁 운영되던 시스템이다.",
-    "유출 가능성이 있는 정보는 전·현직 임직원의 성명, 주민등록번호, 연락처, 주소, 인사정보, 급여, 퇴직금, 가족관계, 건강정보 등이다. 다만 실제 유출 여부와 피해 규모는 확인되지 않았으며, 회사는 감염 서버를 격리하고 외부 통신을 차단한 뒤 KISA 등에 신고했다. 12일에는 임직원에게 유출 가능성을 안내했다.",
-    "같은 공항 관련 자회사인 인천공항시설관리(11월 20일)와 KAC공항서비스(11월 6일)도 더존비즈온 APO 백업서비스 침해로 개인정보 유출 가능성을 알린 바 있다. 이번 사고와 백업서비스 침해의 연관성은 확인되지 않았지만, 외부 위탁 시스템의 고객사 분리와 접근통제, 공급망 보안 점검이 필요하다는 지적이 나온다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=39054": {
    "id": "https://news.hada.io/topic?id=39054",
    "title": "Alpöge–Anonymous–Claude의 Lean 증명 검증",
@@ -84,21 +24,6 @@
     "루프 엔지니어링은 AI가 자율적으로 작업하고 결과를 평가해 수정하는 과정을 반복하도록 설계하는 방식이다. 시작 전에 측정 가능한 목표와 허용할 수 있는 회귀 범위를 먼저 정해야 한다.",
     "각 루프에는 하나의 측정 가능한 목적을 부여하고, 산출물마다 담당 루프를 하나로 정해야 한다. 리뷰 대기열이 한도에 도달하면 새 PR 생성을 멈춰 검토 병목이 쌓이지 않도록 해야 한다.",
     "배포 후 실제 사용량과 버그를 확인해 피드백 루프를 완성해야 하며, 피드백이 늦어질수록 회귀 위에 변경이 쌓여 되돌릴 작업이 늘어난다. 에이전트의 지침과 도구 등 하네스를 제품 코드와 같은 저장소에 두면 변경 이력을 함께 관리하기 쉬워진다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39052": {
-   "id": "https://news.hada.io/topic?id=39052",
-   "title": "Show GN: QALT – 24GB 노트북 GPU 한 대로 223GB DeepSeek-V4.1-Flash-1214를 돌리는 로컬 CUDA/Rust 추론 엔진",
-   "link": "https://news.hada.io/topic?id=39052",
-   "published": "2026-12-15T22:30:34+09:00",
-   "summary": [
-    "개인 노트북 한 대로 대형 MoE 모델을 로컬에서 돌리기 위해 만든 독립 추론 엔진 QALT가 MIT 라이선스로 공개됐다. 대상은 223GB 규모의 DeepSeek-V4.1-Flash-1214 모델로, 로컬 코딩 에이전트로 쓰는 것이 목적이다.",
-    "테스트 환경은 ROG Zephyrus G16(Windows x64), RTX 5090 Laptop GPU(24GB VRAM, sm_120), 64GB DDR5, Core Ultra 9 285H, 듀얼 NVMe SSD 구성이다. 모델은 IQ2_XXS-Engram-Q3_K 양자화(222.88GB)로 64K 컨텍스트에서 실측했다.",
-    "속도 향상을 위해 직접 학습한 3-tap MTP 드래프트 헤드(eagle_1214.bin)를 사용한다. 24GB VRAM과 64GB RAM만으로 초대형 모델을 실행하는 사례로, 저장장치 스트리밍과 양자화를 활용하는 로컬 추론 방식의 실효성을 보여준다. 전체 수치는 원문 README에서 확인할 수 있다."
    ],
    "source": "GeekNews",
    "cat": "ai",
@@ -6196,6 +6121,68 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 4,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html": {
+   "id": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+   "title": "치명적 LiteLLM 프록시 결함, 관리자 권한 탈취와 AI 제공자 API 키 유출 가능",
+   "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+   "published": "2026-12-18T21:02:23+09:00",
+   "summary": [
+    "LiteLLM은 기업 애플리케이션과 AI 모델 제공자 사이에서 제공자 키를 보관하고 가상 키(virtual key)를 발급하는 오픈소스 AI 게이트웨이다. 메인테이너는 다섯 건의 보안 권고문을 공개했으며, 9.9와 9.8(10점 만점)의 치명적 등급 2건과 8.8, 8.2 등급 2건이 포함됐다. 이번 결함으로 유효한 키를 가진 누구나 게이트웨이 전체를 장악할 수 있다.\"",
+    "9.9등급 결함은 모델 하나만 허용된 가상 키로도 제공자 요청의 주소를 임의로 지정해 설정된 제공자 API 키를 받아낼 수 있다. 내부 호스트 접근과 환경 변수 조회도 가능해 마스터 키, DB URL, 클라우드 자격 증명이 노출된다. 원인은 대소문자가 섞인 form Content-Type 헤더에서 인증 단계가 빈 본문을 읽는 불일치다.",
+    "8.8등급 권한 상승 경로는 DB와 기본 로깅을 쓰는 프록시의 spend 로그에 타입 검사 없이 기록되는 필드를 이용한다. 조작된 값으로 DB 쿼리를 바꿔 proxy_admin 사용자를 만들고, custom_code 가드레일의 샌드박스 탈출로 프로세스 권한의 명령을 실행할 수 있다. 공격은 LiteLLM 컨테이너 안에서 이루어진다.",
+    "치명적 결함 중 하나는 인증 전에 열려 있던 경로였으며, 1.108.21과 1.111.1에서 먼저 막혔다. 전체 수정 버전은 1.108.33, 1.112.9, 1.113.7, 1.114.1이다. 8.2등급 spend 위조 결함은 litellm_settings.max_budget 설정 시 전체 예산을 넘겨 마스터 키를 포함한 모든 키의 요청을 차단시킬 수 있으므로, 즉시 업그레이드하고 예산 기록을 점검해야 한다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html": {
+   "id": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+   "title": "이란 의심 해커, 가짜 Atlantic Council·CBS News 사이트로 백도어 배포",
+   "link": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+   "published": "2026-12-18T20:37:38+09:00",
+   "summary": [
+    "Iru 연구진에 따르면 이란으로 추정되는 사이버 첩보 캠페인이 Atlantic Council과 CBS News를 사칭한 가짜 페이지로 macOS와 Windows용 백도어를 배포했다. 표적은 싱크탱크 연구원, 전직 관료, 외부 전문가로 평가되며 활동은 2026년 7월부터 관찰됐다. 미끼 도메인은 meet.atlanticcouncil[.]co와 cbsnews[.]date 등이다.",
+    "macOS 감염은 가짜 Cloudflare 확인 화면의 ClickFix 방식으로 터미널에 명령을 붙여넣게 유도해 RandApp을 내려받는 방식이다. 이후 .NET Native AOT로 만든 DotNetAgent가 com.updatechecker.myrandapp이라는 LaunchAgent로 설치되며, 300초 주기로 C2 서버와 통신해 셸, 다운로드, 업로드 작업을 수행한다. Check Point가 7월 Cavern Manticore 클러스터에서 언급한 기법과 같다.",
+    "Windows 감염 경로는 PowerShell 실행을 거쳐 C++ 백도어 umpdc.dll을 설치하며, 크기 355,840바이트로 단계 로더가 골라낸다. COM 하이재킹으로 'Check System Updates' 예약 작업을 등록해 DataExchangeHost.exe를 5분마다 실행하는데, DLL 사이드로딩 여부는 확인되지 않았다.",
+    "이 캠페인은 정책 연구 기관과 정치 관련 대상의 회의·방문 예약 습관을 노린다는 점에서 표적 첩보 성격이 뚜렷하다. 보안팀은 해당 도메인과 LaunchAgent 이름, 예약 작업 'Check System Updates'를 차단·탐지 대상에 넣어야 하며, 외부 전문가를 상대하는 조직은 회의 포털 접속 시 명령 붙여넣기 요구를 특히 경계해야 한다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html": {
+   "id": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+   "title": "AI 가드레일이 실제 공격을 막는지 입증하는 방법",
+   "link": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+   "published": "2026-12-18T20:25:19+09:00",
+   "summary": [
+    "방화벽이나 EDR처럼 AI 애플리케이션의 보안 통제도 실제 공격으로 검증해야 한다. 많은 팀이 가드레일을 켜 두는 것으로 보안을 확인했다고 보고하지만, 프롬프트 인젝션이나 탈옥 공격을 실제로 받아본 적은 드물다. 실패해도 정상 응답과 정상 지연 시간이 나오고 경고도 없어, 시스템 프롬프트나 고객 데이터가 유출되거나 에이전트가 MFA를 끄는 일이 조용히 일어날 수 있다.",
+    "기존 테스트는 한계가 분명하다. 기능 QA는 설계된 입력만 쓰고, 모델 안전성 평가는 가드레일이나 도구를 빼고 모델만 본다. 고정된 탈옥 프롬프트 모음은 특정 시점의 결과만 보여줘, 표현을 바꿔 공격하는 공격자나 모델·프롬프트·커넥터 변경 후의 상태를 확인하지 못한다. OWASP 2026 LLM Top 10에서는 프롬프트 인젝션이 1위를 유지했고, 과도한 에이전시(excessive agency)는 6위에서 3위로 올랐다.",
+    "검증 대상은 모델이 아니라 가드레일이나 게이트웨이, 시스템 프롬프트, 에이전트가 호출하는 도구의 권한, 그리고 MCP 서버다. 공격은 응답을 조작하는 프롬프트 공격과, 에이전트의 도구로 권한 상승이나 자격 증명 탈취, 측면 이동을 시도하는 익스플로잇 공격으로 나뉜다. 치명적 등급 공격 대부분은 후자에 속하므로 채팅 응답만 보는 테스트로는 발견하기 어렵다.",
+    "실무적으로는 공격을 실제 배포 상태에서 실행하고, 잘못 통과된 공격을 기록해 수정한 뒤 다시 검증하는 순환 절차를 도입해야 한다. 모델이나 프롬프트, 커넥터가 바뀔 때마다 같은 검증을 반복해야 가드레일이 계속 유효한지 확인할 수 있다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://huggingface.co/blog/qwen4-harness-adapters": {
+   "id": "https://huggingface.co/blog/qwen4-harness-adapters",
+   "title": "Qwen4용 최고의 하네스 어댑터: 모든 추론 수준에서 효율적인 에이전트 코딩을 위한 단일 LoRA 어댑터",
+   "link": "https://huggingface.co/blog/qwen4-harness-adapters",
+   "published": "2026-12-18T09:00:00+09:00",
+   "summary": [
+    "Hugging Face에 올라온 모델 페이지로, 이미지-텍스트-텍스트 모델이며 파라미터 규모는 57B로 표시돼 있다. 본문에는 게시 10일 전 업데이트, 다운로드 404k, 좋아요 10.5k만 확인된다.",
+    "페이지 본문이 짧아 어댑터의 학습 방식, 평가 결과, 지원 범위는 확인할 수 없다. 제목에 나온 'Qwen4 하네스 어댑터'와 에이전트 코딩용 단일 LoRA라는 설명은 제목에만 근거한 것이므로 세부 사항은 원본 페이지에서 직접 확인해야 한다."
+   ],
+   "source": "HF",
+   "cat": "ai",
+   "score": 3,
    "sent": false
   }
  },
