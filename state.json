@@ -1,96 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=39024": {
-   "id": "https://news.hada.io/topic?id=39024",
-   "title": "GPT-6.3 Astra, 영상 제작과 3D 모델링에서 괴물 같은 실력 발휘",
-   "link": "https://news.hada.io/topic?id=39024",
-   "published": "2026-12-15T11:37:37+09:00",
-   "summary": [
-    "OpenAI의 GPT-6.3 Astra가 정적 이미지 6장을 생성한 뒤, 30초짜리 영상을 만들기 위한 C++ 애니메이션 엔진을 직접 작성했다. 이 과정에서 C++ 1,635줄, Python 660줄, JavaScript 158줄이 쓰였고 빌드 스크립트 전체가 함께 제공됐다.",
-    "눈물은 유체 시뮬레이션으로 구현했고, 펠리컨 이미지에서 다리 부분을 추출해 변형하는 방식으로 자전거 페달을 밟는 동작을 만들었다. Python으로 음성 합성과 배경음악 작곡을 처리하고 Node.js로 자막을 렌더링해 영상을 완성했다.",
-    "기존 RTS 게임에 아케이드 모드와 그래픽 효과를 추가하는 작업도 수행했으며, 여러 프로젝트에서 Astra 특유의 디자인 취향이 뚜렷하게 드러났다. Blender로 만든 카카포 앵무새 모델도 포함됐다.",
-    "이미지 생성 도구는 정확한 모델 버전을 노출하지 않아 ChatGPT Images 2.6으로 추정된다는 점, 그리고 ChatGPT 메모리 기능이 사용자 요청 없이 개인 정보를 대화에 주입한 사례가 확인됐다는 점이 함께 지적됐다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 5,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39023": {
-   "id": "https://news.hada.io/topic?id=39023",
-   "title": "프랑스 재무부 정보 시스템에 무단 접근 발생",
-   "link": "https://news.hada.io/topic?id=39023",
-   "published": "2026-12-15T11:34:37+09:00",
-   "summary": [
-    "2026년 12월 9일에서 10일로 넘어가는 밤, 프랑스 재무부 산하 국고총국(DGFiP)의 정보 시스템에 무단 접근이 발생했다.",
-    "공격자는 Microsoft 애플리케이션과 관련된 최근의 치명적 보안 취약점을 악용한 것으로 전해졌다. 다만 취약점의 구체적 식별자와 피해 범위는 본문에 공개되지 않았다.",
-    "국고총국은 방어 조치를 취하고 조사 기간 동안 예방 차원에서 일부 서비스를 오프라인으로 전환했다. IT팀은 사고를 정밀 분석하며 모든 IT 서비스를 최대한 빨리 복구하는 데 집중하고 있다.",
-    "재무부와 범정부 차원의 정보 시스템 보안 조직이 긴밀히 협력해 대응 중이며, 공공 금융 시스템을 노린 공격이라는 점에서 유사 기관의 패치 관리와 취약점 대응 점검이 필요하다."
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39022": {
-   "id": "https://news.hada.io/topic?id=39022",
-   "title": "Show GN: 설치 없이 브라우저에서 바로 해보는 단일 HTML5 미니게임 12개 (Orbital Slingshot 포함)",
-   "link": "https://news.hada.io/topic?id=39022",
-   "published": "2026-12-15T11:06:25+09:00",
-   "summary": [
-    "저장소: https://github.com/BeatAPI/awesome-ai-games",
-    "Orbital Slingshot 소스 (103줄 단일 파일): https://github.com/BeatAPI/awesome-ai-games/blob/main/games/orbital-slingshot/index.html"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210250": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210250",
-   "title": "제주도시가스 랜섬웨어 공격 피해…고객 개인정보·자동이체 계좌정보 유출 가능성",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210250",
-   "published": "2026-12-15T11:55:33+09:00",
-   "summary": [
-    "제주도시가스가 랜섬웨어 공격을 받아 고객 개인정보가 유출됐을 가능성이 확인됐다고 11일 발표했다. 공격 정황은 지난 10일 오후 10시경 처음 발생했으며, 최초 침투 경로와 랜섬웨어 종류, 피해 규모는 공개되지 않았다.",
-    "유출 가능 항목은 성명, 생년월일, 휴대전화와 주소, 이메일, 고객번호, 가스 사용량과 결제기록 등이다. 자동이체 고객은 은행명, 계좌번호, 예금주명과 생년월일, 연락처까지 포함된다. 기술적 한계로 고객별 실제 유출 항목을 특정하지 못해 가능성이 있는 항목을 모두 안내했다.",
-    "회사는 공격 IP 차단과 감염 시스템 격리를 실시했고 개인정보보호위원회와 KISA에 신고를 마쳤다. 경찰 수사 의뢰도 예정돼 있다. 고객에게는 출처 불명 문자와 링크 주의, 동일 비밀번호 사용 사이트의 비밀번호 변경을 권고했다.",
-    "주소, 사용량, 결제기록, 계좌정보가 결합되면 도시가스 요금 환급을 사칭한 맞춤형 피싱 등 2차 범죄에 악용될 수 있다. 고객정보 시스템과 공급·제어 시스템의 분리 여부, 외부 위탁 운영 시스템과의 연관성도 추가 확인이 필요하다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210249": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210249",
-   "title": "펜타시큐리티, CTA·스팀슨센터와 사이버 공격 주체 식별 국제 기준 연구 참여",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210249",
-   "published": "2026-12-15T11:44:40+09:00",
-   "summary": [
-    "사이버보안 전문기업 펜타시큐리티가 글로벌 사이버보안 협력 조직인 사이버위협얼라이언스(Cyber Threat Alliance, CTA)와 미국 국제 안보 정책 연구기관 스팀슨센터(Stimson Center)가 공동으로 추진한 사이버 공격 주체 식별 연구에 참여했다고 밝혔다.이번 연구는 민간 보안기업들이 사이버 공격의 배후를 추적하는 과정에서 활용하는 분석 절차와 방법론을 점검하고 업계 전반에 적용할 수 있는 모범 사례를 도출하기 위해 진행됐다. 사이버 위협 분석의 신뢰성과 일관성을 높이고 국제 공통 기준 수립을 위한 토대를 마련하는"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 2,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210248": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210248",
-   "title": "쿤텍, AI 사이버공방 핵심기술 개발…대규모 가상 사이버전장 구현",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210248",
-   "published": "2026-12-15T11:39:35+09:00",
-   "summary": [
-    "쿤텍이 AI 기반 사이버 공격과 방어 기술을 학습·검증할 수 있는 이기종 가상 사이버전장 생성 및 통합관리 기술을 고도화하고 있다고 15일 밝혔다. 기존 단일 노드 중심 사이버전장은 컴퓨팅 자원 제약으로 대규모 가상 시스템 구현에 한계가 있었다.",
-    "쿤텍은 ETRI가 주관하는 정부 연구개발 과제 ‘자가진화형 AI 기반 사이버 공방 핵심원천기술 개발’에 공동연구기관으로 참여하고 있다. 이 과제에서 멀티노드 클러스터링 기술을 적용해 여러 컴퓨팅 노드의 가상머신과 네트워크 자원을 통합 관리하고, 가용 자원에 따라 가상머신을 적합한 노드에 배치한다.",
-    "구축되는 가상 전장은 AI 공격·방어 에이전트가 실제 운영 시스템에 영향을 주지 않고 반복 실험하는 인프라로 쓰일 예정이다. 공격 시나리오별 위협 분석, 전략 검증, 사이버보안 훈련, 침해사고 대응 역량 평가 등에 활용될 전망이다.",
-    "구체적인 플랫폼 성능, 실증 결과, 상용화 일정은 발표에 포함되지 않았다. 향후 산업별 보안 검증 환경으로 활용 범위를 넓힐 계획이라는 점에서 국내 AI 사이버 훈련 인프라의 진전 여부를 지켜볼 필요가 있다."
-   ],
-   "source": "데일리시큐",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
   "https://www.dailysecu.com/news/articleView.html?idxno=210254": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210254",
    "title": "78리서치랩, 시리즈 A 투자 유치…AI 보안·CTEM 기술로 글로벌 시장 공략",
@@ -6004,6 +5913,169 @@
     "해결 버전은 10.0.x와 5.3.3 계열이 999.108 또는 999.208 이상, 5.3.0~5.3.2 계열이 999.109 또는 999.209 이상, HX-DMZ는 999.110 또는 999.210 이상이다. HX 어플라이언스를 운영하는 기업은 Trellix 공지와 NVD 정보를 확인해 즉시 업데이트해야 한다."
    ],
    "source": "KISA",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39203": {
+   "id": "https://news.hada.io/topic?id=39203",
+   "title": "PHP 레거시 문자셋 셸 이스케이프 우회로 명령어 주입 가능 (CVE-2026-128988)",
+   "link": "https://news.hada.io/topic?id=39203",
+   "published": "2026-12-18T10:33:47+09:00",
+   "summary": [
+    "PHP가 멀티바이트 문자에 포함된 셸 특수문자를 제대로 이스케이프하지 못해, 인증되지 않은 공격자가 PHP 프로세스 권한으로 임의 명령을 실행할 수 있는 치명적 취약점이다. 요청 데이터를 mail()의 다섯 번째 인자로 넘기거나 escapeshellcmd()로 처리한 뒤 셸 명령을 실행하는 애플리케이션이 주요 공격 대상이다.",
+    "PHP나 셸 중 한쪽이라도 GBK, GB18030, Big5, Shift_JIS 계열 등 특정 문자셋을 사용하면 노출될 수 있다. 반대로 양쪽 모두 C 또는 UTF-8 로케일을 쓰면 확인된 공격 조건이 성립하지 않는다.",
+    "취약한 코드는 PHP 5.2.6에서 처음 도입된 것으로 전해졌다. 레거시 다국어 인코딩을 쓰는 국내외 웹서비스와 메일 발송 기능을 운영하는 조직은 사용 중인 로케일과 문자셋을 우선 점검해야 한다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39201": {
+   "id": "https://news.hada.io/topic?id=39201",
+   "title": "영국, 귀족원을 폐지하고 선출직 상원으로 대체 추진",
+   "link": "https://news.hada.io/topic?id=39201",
+   "published": "2026-12-18T10:13:34+09:00",
+   "summary": [
+    "앤디 번햄 영국 총리가 10개년 국정 계획 을 발표하며, 현 의회 임기 중 입법을 마치고 다음 총선에서 영국의 각 구성국과 지역을 대표하는 상원을 선출하겠다고 밝힘",
+    "버킹엄궁 은 이례적으로 공식 성명을 내고, 개편 절차와 양원 간 관계, 기존 귀족원의 전문성과 법안 심사 기능을 보존하는 방안을 정부와 협의 중이라고 밝힘"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://support.google.com/mail/answer/17101213?hl=en": {
+   "id": "https://support.google.com/mail/answer/17101213?hl=en",
+   "title": "Gmail \"Send as\" for third-party accounts is staying",
+   "link": "https://support.google.com/mail/answer/17101213?hl=en",
+   "published": "2026-12-17T15:42:36+09:00",
+   "summary": [
+    "Article URL: https://support.google.com/mail/answer/17101213?hl=en Comments URL: https://news.ycombinator.com/item?id=50931799 Points: 103 # Comments: 42"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://hexagonmath.org/2612.03048v1": {
+   "id": "https://hexagonmath.org/2612.03048v1",
+   "title": "L[1/2, 3.4=>2] 구간의 타원곡선 이산로그 계산 알고리즘",
+   "link": "https://hexagonmath.org/2612.03048v1",
+   "published": "2026-12-17T06:53:18+09:00",
+   "summary": [
+    "이 글은 임의의 타원곡선에서 이산로그를 L_q[1/2, 2] 시간에 계산하는 알고리즘을 제시하며, 기존 Zhang의 L_q[1/2, √12] 상한을 개선했다고 주장한다. 원문 초록에 따르면 연구는 Akshima 외 연구진의 eprint 2026/3187 논문이다.",
+    "위수 정보가 주어지면 결정적 알고리즘이 최악의 경우에도 이 시간 상한을 달성하며, 사용 비트는 2^O(√log q) 수준이다. 순서 정보가 없으면 Las Vegas 알고리즘이 기대 시간으로 같은 상한을 달성한다.",
+    "저자들은 큰 숨은 상수 때문에 NIST P-256과 secp256k1에 대한 이 공격은 현재 실용적이지 않다고 밝혔다. 암호 시스템의 실제 안전성 평가에 영향을 줄 수 있어 후속 검증 결과를 지켜볼 필요가 있다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210343": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210343",
+   "title": "KISIA, 일본·유럽 정보보호 규제 대응 실무 세미나 개최",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210343",
+   "published": "2026-12-18T12:56:55+09:00",
+   "summary": [
+    "한국정보보호산업협회(KISIA, 회장 김진수)가 과학기술정보통신부 지원으로 지난 15일 '2026년 정보보호 기업 일본·유럽 해외진출 전략 세미나'를 열었다. 국내 보안기업이 수출 과정에서 부딪히는 해외 인증과 규제 대응 문제를 줄이고, 현지 시장에 필요한 실무 정보를 제공하기 위해 마련된 자리다.첫 발표는 변호사법인 요도야바시·야마가미 합동의 고지원 변호사가 맡았다. 고 변호사는 일본의 공급망보안 평가제도인 SCS를 중심으로 등급별 요건과 등록 절차, 2027년 3월 예정된 접수에 앞서 준비해야 할 사항을 설명했다. 일본의 주요"
+   ],
+   "source": "데일리시큐",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210342": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210342",
+   "title": "정부, AI 해킹 확산에 범정부 사이버보안 종합대책 발표…해커 무력화·처벌 강화·상시 능동 방어 추진",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210342",
+   "published": "2026-12-18T11:56:45+09:00",
+   "summary": [
+    "AI를 활용한 사이버 공격이 확산되고 해킹과 개인정보 유출 사고가 잇따르자 정부가 정기점검과 사후 제재 중심의 대응을 벗어나 상시 위험관리와 능동 방어 중심으로 전환하는 종합대책을 발표했다. 과기정통부와 개인정보보호위원회 등이 16~17일 서면 과학기술관계장관회의에서 의결한 대책이다.",
+    "개인정보 유출 신고는 2026년 1~11월 1,508건으로 지난해 전체 447건의 3배를 넘었고, 11월 한 달에만 487건이 접수됐다. 주요 원인으로는 노출된 시스템의 접근통제 미흡, API 취약점, 인증 우회, 계정 및 접근키 탈취가 꼽혔다.",
+    "일반 해킹 범죄의 징역 상한은 5년에서 10년으로, 주요정보통신기반시설 대상 해킹은 10년에서 20년으로 높인다. 증거 은닉이나 위조·변조 시 매출액 최대 3% 과징금을 검토하며, 위험관리를 충실히 한 기업은 최대 40% 감경받는다.",
+    "정부는 1,200억원 규모의 사이버보안 특화 AI 사업을 추진하고 중소기업 1만곳에 보안 서비스를 지원한다. 침해사고와 개인정보 유출 신고창구는 일원화된다. 기업은 전사적 상시 위험관리 체계와 CEO 책임 강화에 대비해야 한다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210341": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210341",
+   "title": "북한 해커, 올해 80억 달러 규모 디지털자산 탈취…역대 최대",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210341",
+   "published": "2026-12-18T11:45:48+09:00",
+   "summary": [
+    "체이널리시스는 2026년 북한 연계 해커들이 41건의 해킹으로 약 80억 달러 규모의 디지털자산을 탈취했다고 추정했다. 이는 역대 최대 규모이며 전 세계 디지털자산 해킹 피해액의 약 86%에 해당한다.",
+    "2026년 1월부터 12월 초까지 전 세계 디지털자산 탈취액은 100억 달러를 넘어 지난해 43억 4,000만 달러의 두 배 이상이다. 10월 발생한 64억 달러 규모의 바이낸스 해킹이 전체의 약 65%를 차지했다.",
+    "북한은 허위 채용 제안과 트레이딩 업체 관계자 위장 같은 사회공학 기법을 활용했다. 드리프트 프로토콜 해킹은 약 2억 8,500만 달러 피해를 냈다. 탈취 자금의 거래 단계 수는 23% 늘었고 스테이블코인이 북한 지갑에 머무는 시간은 약 27시간에서 29분으로 줄었다.",
+    "AI 기술 발전으로 오픈웨이트 모델 공개 후 코드 취약점 공격이 급증했다. 가을에는 주당 평균 침해 건수가 4건 이상으로 늘었다. 기업은 임직원 신원 검증과 접근 권한 관리를 강화하고, 탈취 직후 신속한 자금 추적과 동결 체계를 갖춰야 한다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210340": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210340",
+   "title": "플레인비트, KISA 사이버보안전문단 4년 연속 우수 연구 선정…올해 최우수·우수 동시 수상",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210340",
+   "published": "2026-12-18T11:34:53+09:00",
+   "summary": [
+    "디지털 포렌식 및 침해사고 대응 전문기업 플레인비트(대표 김진국)가 한국인터넷진흥원(KISA) 사이버보안전문단에서 4년 연속 우수 연구 성과를 인정받았다. 올해는 디지털 증거 수집과 랜섬웨어 대응 분야에서 최우수 및 우수 연구프로젝트에 동시에 선정됐다.플레인비트는 지난 12월 2일 서울 잠실 롯데월드타워 SKY31 컨퍼런스에서 열린 ‘2026 사이버보안전문단 워크숍’에서 최우수 및 우수 연구프로젝트상을 수상했다고 밝혔다.KISA가 주관한 이번 워크숍은 사이버 위협 정보와 우수 연구 성과를 공유하고 보안 전문가들의 기술 역량을 강화하"
+   ],
+   "source": "데일리시큐",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210339": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210339",
+   "title": "부킹닷컴 본인확인 위탁사 침해…신분증 정보·인증용 이미지 노출 가능성",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210339",
+   "published": "2026-12-18T11:21:17+09:00",
+   "summary": [
+    "온라인 여행 예약 플랫폼 부킹닷컴은 외부 본인확인 위탁업체에서 침해 사고가 발생해 이용자가 제출한 개인정보에 제3자가 접근했을 가능성을 고객에게 알렸다. 자체 예약 플랫폼과 시스템은 영향을 받지 않았다고 밝혔다.",
+    "노출 가능성이 있는 자료에는 여권과 신분증에 적힌 개인정보가 포함되며, 본인확인 과정에서 제출한 이미지와 인증 결과도 포함된다. 한 이용자가 12월 16일 고객 통지문을 공개하면서 사실이 알려졌다.",
+    "부킹닷컴은 위탁사가 사고를 조사해 침해 확산을 차단하고 추가 보안 조치를 적용했다고 밝혔다. 보도 시점까지 위탁사 이름, 침입 시점, 영향 이용자 수와 국가는 공개되지 않았다.",
+    "이용자는 개인정보나 송금을 요구하는 이메일, 전화, 문자에 주의해야 한다. 여행 플랫폼 이용자는 본인확인 정보가 유출됐을 때를 대비해 해당 신분증 재발급 등 후속 조치를 살펴볼 필요가 있다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210338": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210338",
+   "title": "PHP, 아파치 연동 모듈의 치명적 취약점 2건 수정…웹서버 권한으로 코드 실행 가능",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210338",
+   "published": "2026-12-18T11:06:42+09:00",
+   "summary": [
+    "PHP 프로젝트가 12월 17일 아파치 웹서버에서 PHP를 직접 실행하는 mod_php의 취약점 2건을 수정했다. 두 결함 모두 CVSS 4.0 기준 9.2점으로 치명적 등급이며, 특정 설정의 시험 환경에서 아파치 작업 프로세스 권한으로 코드 실행이 입증됐다.",
+    "첫 번째 취약점(CVE-2026-151113)은 아파치가 PHP 요청을 다른 PHP 처리 경로로 넘길 때 해제된 메모리에 접근하는 문제다. 두 번째 취약점(CVE-2026-150630)은 실행 중 스크립트가 중단될 때 하위 요청 처리 이후에도 실행이 이어져 메모리가 손상되는 문제다.",
+    "영향은 mod_php로 PHP를 실행하는 사이트에 한정되며, PHP-FPM이나 PHP-CGI 구성은 영향을 받지 않는다. 수정판은 PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1이다. PHP 프로젝트는 실제 공격 사례와 피해 규모를 공개하지 않았다.",
+    "인터넷에 공개된 mod_php 서버부터 우선 패치해야 한다. 리눅스 배포판 PHP 패키지를 쓰는 경우 배포판 보안 권고에서 수정 여부를 별도로 확인해야 한다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210337": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210337",
+   "title": "바라쿠다 이메일 보안 장비 취약점 실제 악용…공격자가 관리자 권한 얻고 로그 삭제",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210337",
+   "published": "2026-12-18T11:02:54+09:00",
+   "summary": [
+    "바라쿠다는 이메일 시큐리티 게이트웨이(ESG) 일부 장비에서 새로운 취약점을 악용한 공격이 실제로 확인됐다고 12월 16일 밝혔다. 공격자는 최고 관리자 권한을 얻어 접근을 유지하는 악성 파일을 설치했고 일부 로그 기록을 삭제했다.",
+    "취약점은 웹 관리 화면이 장비에 저장된 메일 로그를 처리하는 과정에서 발생한다. 관리 화면에 접근할 수 있는 공격자는 관리자 계정이나 비밀번호 없이도 운영체제 명령을 실행할 수 있다. 식별번호는 CVE-2026-151754이고 CVSS 점수는 9.2점이다.",
+    "대응은 펌웨어 버전에 따라 다르다. 9.2.x, 9.3.x, 9.4.x 운영자는 핫픽스 BNSF-40690 적용 여부를 확인해야 하며, 9.1.x 이하는 별도 핫픽스가 없어 펌웨어를 9.4.0.033으로 올려야 한다. 지난 11월 패치를 적용했더라도 이번 결함은 남아 있다.",
+    "장비에서 출처를 알 수 없는 파일이나 예약 작업이 보이거나 특정 시간대 로그가 이유 없이 비어 있으면 즉시 기술지원팀에 연락해야 한다. 방화벽 접속 기록과 중앙 로그를 대조하면 장비에서 사라진 활동을 추적할 수 있다."
+   ],
+   "source": "데일리시큐",
    "cat": "security",
    "score": 5,
    "sent": false
