@@ -88,21 +88,6 @@
    "score": 3,
    "sent": true
   },
-  "https://news.hada.io/topic?id=39064": {
-   "id": "https://news.hada.io/topic?id=39064",
-   "title": "OpenAI, 100만 달러 상금이 걸린 빌 추측 증명 논문 공개 [PDF]",
-   "link": "https://news.hada.io/topic?id=39064",
-   "published": "2026-12-16T03:31:29+09:00",
-   "summary": [
-    "OpenAI가 비공개 내부 AI 모델로 빌 추측(Beal's Conjecture)을 증명했다는 45쪽 분량의 논문을 공개했다. 이 추측은 페르마의 마지막 정리를 일반화한 정수론 난제다.",
-    "1993년 미국의 은행가이자 아마추어 수학자 Andrew Beal이 제안한 문제로, 증명하거나 반례를 찾는 사람에게 100만 달러 상금이 걸려 있다. 추측 내용은 x^a + y^b = z^c에서 지수가 모두 3 이상인 양의 정수라면 x, y, z에 공통 소인수가 존재한다는 것이다.",
-    "세 지수가 같은 경우를 적용하면 페르마의 마지막 정리에 대한 새로운 증명도 얻을 수 있다고 제시됐다. 계산 검증용 자료도 함께 공개됐으나, 외부 수학자의 독립 검증 결과는 본문에서 확인되지 않는다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 5,
-   "sent": true
-  },
   "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/": {
    "id": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
    "title": "Redsys 결제 게이트웨이 해킹, 신용카드 50만 장 노출 가능성",
@@ -132,19 +117,6 @@
    "cat": "ai",
    "score": 4,
    "sent": true
-  },
-  "https://news.ycombinator.com/item?id=50908326": {
-   "id": "https://news.ycombinator.com/item?id=50908326",
-   "title": "Ask HN: Are you using your co-workers vibecoded tools?",
-   "link": "https://news.ycombinator.com/item?id=50908326",
-   "published": "2026-12-16T03:02:09+09:00",
-   "summary": [
-    "I'm probably not alone in sitting through lots of demos of vibecoded internal tools Things to automate certain repetitive workflows, etc... and every demo ends like \"here's where you can download it\" But something I've noticed is that it seems like everyone is making tools but no one is using anyone else's tools Just wondering has anyone else noticed this? I'm not exactly sure why that is the cas…"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://news.hada.io/topic?id=39076": {
    "id": "https://news.hada.io/topic?id=39076",
@@ -6020,6 +5992,164 @@
    "source": "HN",
    "cat": "security",
    "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39248": {
+   "id": "https://news.hada.io/topic?id=39248",
+   "title": "TikTok, 유럽서 ‘중독 유발 설계’로 역대 최대 20억 달러 과징금",
+   "link": "https://news.hada.io/topic?id=39248",
+   "published": "2026-12-19T02:53:27+09:00",
+   "summary": [
+    "EU 집행위원회는 TikTok이 청소년과 취약한 성인에게 미치는 해악을 충분히 고려하지 않았다며 디지털서비스법(DSA) 위반으로 사상 최대인 19억 유로의 과징금을 부과했다. 추천 알고리듬이 과도하고 강박적인 사용을 유도해 수면 부족과 불안 등 중독과 유사한 증상을 일으킨다고 판단했다.",
+    "미성년 이용자의 15%가 하루 4시간 넘게 TikTok을 사용하는데, 기존 화면 사용 시간 제한 도구는 이용자가 앱 사용을 중단하도록 유도하는 데 효과가 부족했다. 본문에는 TikTok이 무한 스크롤 비활성화와 실효성 있는 휴식 시간 도입을 포함한 대응책을 내놓았다는 내용이 언급된다.",
+    "이번 조치는 콘텐츠 자체가 아니라 플랫폼의 중독성 설계를 규제 대상으로 삼았다는 점에서 의미가 크다. 다른 대형 플랫폼의 추천 알고리듬과 미성년자 보호 설계에 대한 감독도 강화될 가능성이 높다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39247": {
+   "id": "https://news.hada.io/topic?id=39247",
+   "title": "Go 1.28 릴리스 후보(RC) 공개 - 빌드 속도 약 20% 향상",
+   "link": "https://news.hada.io/topic?id=39247",
+   "published": "2026-12-19T02:50:27+09:00",
+   "summary": [
+    "2027년 2월 정식 출시가 예상되는 Go 1.28은 빌드 병렬화와 제네릭 컴파일 최적화로 빌드 속도가 약 20% 빨라지고 오브젝트 파일 크기도 평균 약 20% 줄어듦",
+    "할당 문맥에서 타입을 추론할 수 있으면 복합 리터럴의 타입을 생략 할 수 있으며, 임의의 정수를 문자열로 변환하는 기존 문법은 제한됨"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39246": {
+   "id": "https://news.hada.io/topic?id=39246",
+   "title": "OpenAI Skydive의 Go 기반 오픈소스 대안, 메모리 사용량 약 30MB",
+   "link": "https://news.hada.io/topic?id=39246",
+   "published": "2026-12-19T02:47:27+09:00",
+   "summary": [
+    "Dive Makeup 은 실시간으로 데스크톱 화면에 주석을 그리며 음성으로 작업 방법을 안내하고, 사용자 승인 아래 컴퓨터를 직접 조작할 수도 있는 AI 도우미",
+    "순수 Go와 MyGo 네이티브 GPU 로 구현해 Electron이나 WebView 없이 약 30MB의 상주 메모리(RSS)를 사용하며, macOS 14 이상, Windows 10/11, Linux를 지원함"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39245": {
+   "id": "https://news.hada.io/topic?id=39245",
+   "title": "선전에서 AI와 함께 15일 만에 만든 첫 하드웨어, 공기질 측정기 Piaf",
+   "link": "https://news.hada.io/topic?id=39245",
+   "published": "2026-12-19T02:44:27+09:00",
+   "summary": [
+    "PCB 설계와 CAD가 모두 처음인 개발자가 중국 선전에서 AI 도구를 활용해 15일 만에 공기질 측정기 Piaf를 완성한 과정을 기록했다. 하드웨어 개발의 진입 장벽을 AI가 얼마나 낮출 수 있는지 보여주는 사례다.",
+    "브레드보드 시험 단계를 건너뛰고 Gemini에 회로 설계와 검토를 맡겼으며, AI와의 대화마다 회로도와 기판 배치, 구매 부품이 어긋나자 모든 에이전트가 Git으로 관리하는 같은 설계 파일을 참조하도록 했다. 이후 사흘 반 만에 기판 제작과 조립을 발주했다.",
+    "디스플레이 케이블과 기판 커넥터의 접점 방향이 맞지 않는 문제가 생겼지만, 선전 화창베이에서 3시간 만에 23달러로 기판 5장을 모두 수리했다. 여기에 CNC로 가공한 알루미늄 케이스를 더해 제품을 완성했다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39244": {
+   "id": "https://news.hada.io/topic?id=39244",
+   "title": "벤처캐피털 시장의 바벨형 양극화는 창업자의 선호에서 비롯된다",
+   "link": "https://news.hada.io/topic?id=39244",
+   "published": "2026-12-19T02:25:34+09:00",
+   "summary": [
+    "a16z는 벤처캐피털(VC) 시장의 양극화와 초대형 펀드의 부상 이 단순한 자금 유입의 결과가 아니라, 자본 이상의 지원을 원하는 창업자들의 선택에서 비롯됐다고 봄",
+    "자본 자체로는 차별화하기 어려워지면서 미디어, 채용, 네트워크 등 창업자의 성공을 돕는 서비스 가 VC의 경쟁력으로 부상함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39243": {
+   "id": "https://news.hada.io/topic?id=39243",
+   "title": "디자이너가 AI 평가에 적용하는 인간 중심 접근법",
+   "link": "https://news.hada.io/topic?id=39243",
+   "published": "2026-12-19T02:23:56+09:00",
+   "summary": [
+    "AI가 기술 평가를 모두 통과해도 사용자가 불편을 겪거나 잘못된 답을 신뢰할 수 있으므로, 디자이너도 AI 품질 기준을 정하는 단계부터 참여해야 한다는 문제의식이 제기됐다.",
+    "Figma는 AI 도구 Make를 평가할 때 디자이너와 제품 관리자가 결과물의 작동 여부와 시각적 완성도·사용 의향을 두 가지 척도로 나눠 채점하도록 했다. 평가 기준에는 AI가 필요한 정보를 확보하지 못했을 때 추측하지 않고 무엇이 부족한지 밝히도록 하는 항목을 넣을 수 있다.",
+    "잘 다듬어진 프롬프트만으로 평가하면 실제 품질을 과대평가할 수 있으므로, UX 연구 역량을 활용해 실제 사용자의 불완전한 입력과 상황까지 포함해 검증해야 한다는 점을 강조한다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39242": {
+   "id": "https://news.hada.io/topic?id=39242",
+   "title": "채팅은 사라지지 않는다",
+   "link": "https://news.hada.io/topic?id=39242",
+   "published": "2026-12-19T02:22:01+09:00",
+   "summary": [
+    "ChatGPT에 “해적 말투로 날씨 좀 알려 줘”라고 하던 때부터 Claude에 “리만 가설을 증명해 줘”라고 하는 지금까지, AI에 무언가를 부탁하는 곳은 여전히 채팅창 임",
+    "디자이너들은 채팅이 불편하고 정보를 전달하는 속도도 느리다고 지적하지만, 생각과 감정, 의도를 두루 표현하는 데 자연어 보다 나은 수단이 있을지는 의문임"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39241": {
+   "id": "https://news.hada.io/topic?id=39241",
+   "title": "상식이 통하지 않는 시대의 사변적 디자인",
+   "link": "https://news.hada.io/topic?id=39241",
+   "published": "2026-12-19T02:20:42+09:00",
+   "summary": [
+    "AI 에이전트의 능력과 비용, 속도가 급변하면서 현재 기술을 전제로 한 설계의 유효기간 이 짧아져, 제품을 설계할 때부터 미래의 가능성을 지속적으로 탐색해야 함",
+    "사변적 디자인 (Speculative Design)은 약한 신호를 수집하고 연쇄 효과를 추적하며 가설을 글과 프로토타입으로 구체화해, 가능한 미래를 토론하고 검증하는 방법임"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://project-elyx.github.io/ATor/": {
+   "id": "https://project-elyx.github.io/ATor/",
+   "title": "Anna's Archive 토렌트 스웜 분류 대시보드(ATor)",
+   "link": "https://project-elyx.github.io/ATor/",
+   "published": "2026-12-19T03:06:01+09:00",
+   "summary": [
+    "Anna's Archive 토렌트의 시더 수가 줄어들면 자료가 사라질 위험이 커진다. ATor는 이 토렌트 스웜의 상태를 실시간으로 점검하는 대시보드를 제공한다.",
+    "토렌트를 사망(Dead), 위험(Critical, 시더 1~2개), 취약(Endangered, 3~5개), 건강(Healthy, 6개 초과)으로 분류하고, 사용자가 디스크 여유 공간을 입력하면 시딩할 토렌트를 골라주는 생성기를 제공한다. 데이터는 2026년 12월 10일 기준 통합 카탈로그를 바탕으로 롤링 업데이트된다.",
+    "사용자는 사망이나 위험 상태의 토렌트 중 여유 용량에 맞는 것을 골라 마그넷 링크를 토렌트 클라이언트에 넣고 시딩을 계속하도록 권장된다. 원본 글은 Hacker News에서 148포인트와 댓글 47개를 받았다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959": {
+   "id": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
+   "title": "The Future of Libjpeg-Turbo",
+   "link": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
+   "published": "2026-12-18T23:18:32+09:00",
+   "summary": [
+    "Article URL: https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959 Comments URL: https://news.ycombinator.com/item?id=50951802 Points: 119 # Comments: 55"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210356": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210356",
+   "title": "저축은행중앙회 광고심의시스템 해킹…회원사 임직원 개인정보 유출",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210356",
+   "published": "2026-12-19T03:17:52+09:00",
+   "summary": [
+    "저축은행중앙회의 광고심의시스템이 해킹당해 회원사 임직원의 개인정보가 유출됐다. 침해사고는 11월 28일 발생했고, 저축은행중앙회는 12월 18일 회원사에 개인정보 유출 사실을 통지했다.",
+    "외부 공격자가 회원 계정을 탈취한 뒤 비인가 로그인으로 시스템에 접근했으며, 해당 시스템은 외부 위탁업체가 유지·관리하던 것으로 알려졌다. 유출 항목은 저축은행명, 성명, 부서명, 직함, 아이디, 이메일, 사무실 및 휴대전화번호 등 8종이며 비밀번호는 유출되지 않은 것으로 파악됐다.",
+    "중앙회는 해킹 의심 계정과 해외 IP 접근을 차단하고 금융당국과 KISA에 신고했으며, 현재 경위와 유출 규모를 조사 중이다. 소속과 직함, 연락처가 함께 유출돼 임직원 사칭이나 스피어피싱 등 2차 공격 위험이 크며, 위탁업체의 보안 실태와 전체 피해 규모는 아직 공개되지 않았다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 3,
    "sent": false
   }
  },
