@@ -1,123 +1,5 @@
 {
  "items": {
-  "https://www.dailysecu.com/news/articleView.html?idxno=210254": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210254",
-   "title": "78리서치랩, 시리즈 A 투자 유치…AI 보안·CTEM 기술로 글로벌 시장 공략",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210254",
-   "published": "2026-12-15T13:41:44+09:00",
-   "summary": [
-    "AI 사이버보안 스타트업 78리서치랩(대표 김경동)이 시리즈 A 투자 유치를 완료했다고 14일 밝혔다. LF인베스트먼트가 주도했고 한국투자엑셀러레이터와 GS벤처스가 공동 투자자로 참여했으며, 투자 금액은 공개되지 않았다.",
-    "회사는 공격자 관점에서 기업의 보안 취약점을 찾아 실제 공격 가능성을 검증하는 기술을 개발해 왔다. 주력 제품은 침해 및 공격 시뮬레이션(BAS) 솔루션 퍼플하운드(PurpleHound)로, 실제 공격을 모의 실행해 보안 체계의 실효성을 지속적으로 점검한다.",
-    "회사는 퍼플하운드를 기반으로 위협 노출을 지속 식별·관리하는 CTEM 영역으로 제품군을 넓히고 있다. AI 공격을 탐지·방어하는 사이렌(SIREN)과 AI 기반 모의침투 솔루션 피어스(PIERCE)도 함께 운영하며, 화이트 해커 중심의 모의해킹과 침해사고 대응 컨설팅도 사업 축이다.",
-    "이번 투자금은 AI 기반 핵심 보안 기술 R&D, CTEM 및 AI 보안 제품군 확대, 글로벌 시장 진출에 쓰인다. 공격 관점의 검증 능력과 자체 솔루션을 갖춘 점이 투자 배경으로 꼽힌다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210253": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210253",
-   "title": "쿠도커뮤니케이션 윤태석 이사, 항만 보안 유공 해양수산부 장관 표창",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210253",
-   "published": "2026-12-15T13:33:27+09:00",
-   "summary": [
-    "AI·ICT 전문기업 쿠도커뮤니케이션(대표 김용식)은 시큐리티 사업부 윤태석 이사가 항만 보안 강화에 기여한 공로로 지난 10일 해양수산부 장관 표창을 받았다고 밝혔다.해양수산부는 이날 정부세종청사에서 ‘전국 항만 합동 보안 훈련 세미나’를 개최하고 항만 보안 우수사례 공유와 불법 드론 등 새로운 보안 위협에 대한 대응 방안을 논의했다.쿠도커뮤니케이션은 인천지방해양수산청과 인천항만공사가 추진한 총 58억 원 규모의 ‘인천항 안티드론 및 통합관제장비 구매·설치 사업’을 수행했다. 해당 시스템은 올해 8월부터 운영되고 있다.이 시스템은"
-   ],
-   "source": "데일리시큐",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210252": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210252",
-   "title": "레드햇, 미공개 자바 취약점 1,000건 이상 발견·수정…AI 시대 보안 대응 강화",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210252",
-   "published": "2026-12-15T13:29:27+09:00",
-   "summary": [
-    "레드햇이 AI 기반 보안 분석과 오픈소스 엔지니어링을 결합해 기존에 알려지지 않은 자바 취약점 1,000건 이상을 발견하고 수정했다고 15일 밝혔다. 자율형 AI 에이전트를 이용한 공격이 늘면서 미공개 취약점 대응이 중요해졌다는 배경이다.",
-    "해당 취약점은 CVE가 부여되지 않아 기존 알려진 취약점 기반 스캐너로는 탐지가 어렵다. 레드햇 보고서에 따르면 AI 에이전트는 수초 만에 의존성 구조를 분석해 낮은 심각도 결함 3~4개를 엮어 공격 경로를 만들 수 있다.",
-    "레드햇은 라이트웰(Lightwell)을 통해 수정 사항을 자바와 파이썬용 검증 패키지로 제공하며, 누적 배포 패키지는 10만 개를 넘었다. 최신 보안 수정을 기존 버전에 적용하는 백포팅 기술을 애플리케이션 계층까지 확대해 전면 업그레이드 없이 패치할 수 있게 했다.",
-    "수정 사항 250건 이상은 오픈소스 프로젝트 유지관리자에게 제출됐고, 공개 유예 기간이 끝나면 커뮤니티로 환원된다. 기업은 기존 시스템 호환성을 유지하면서 미공개 취약점을 선제적으로 관리해야 하는 과제를 안게 됐다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://yozm.wishket.com/magazine/detail/4090": {
-   "id": "https://yozm.wishket.com/magazine/detail/4090",
-   "title": "인스타그램에 자꾸 보이는 뮤즈, 메타의 AI 비서는 뭘 해줄까",
-   "link": "https://yozm.wishket.com/magazine/detail/4090",
-   "published": "2026-12-15T13:57:39.099814+09:00",
-   "summary": [
-    "요즘 프로덕트 메이커 뉴스레터는 구글 이미지 모델 나노 바나나 3(Nano Banana 3, 12월 8일 공개)과 메타 AI 에이전트 뮤즈(Muse)를 다룬다. 나노 바나나 3은 탭, 동그라미, 말로 고른 물체만 수정하고 배경·물체·글자 레이어 분리, 헥스 코드 색 지정, SVG 출력을 지원한다.",
-    "메타는 12월 10일 뮤즈를 한국에 출시했다. 뮤즈는 질문에 답하는 챗봇이 아니라 이메일 발송, 양식 작성, 쇼핑 등을 대신 처리하는 에이전트로, 결제나 발송 전 승인을 받으며 만 18세 이상만 쓸 수 있다.",
-    "뮤즈는 인스타그램과 계정 센터로 연결되어 저장한 게시물을 바탕으로 추천을 받을 수 있다. 메타 CEO는 뮤즈 사용자의 25%가 쇼핑을 하고 평균 구매액이 200달러를 넘는다고 밝혔으며, 향후 거래 수수료를 받을 계획이다.",
-    "미국과 영국에서는 AI 에이전트 트래픽이 급증했다. 휴먼 시큐리티는 연말 쇼핑 기간 AI 에이전트 트래픽이 1년 전의 150배가 될 것으로 전망했고, 영국 식당들은 봇의 예약 전화와 이메일에 시달리고 있어 실무 대응이 필요하다."
-   ],
-   "source": "요즘IT",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://yozm.wishket.com/magazine/detail/4087": {
-   "id": "https://yozm.wishket.com/magazine/detail/4087",
-   "title": "AI로 요구사항 비교해도 코드를 다시 여는 이유(일본 4년차 개발자)",
-   "link": "https://yozm.wishket.com/magazine/detail/4087",
-   "published": "2026-12-15T13:57:39.099814+09:00",
-   "summary": [
-    "세수를 하고 주방에서 커피 한 잔을 들고 오면 출근입니다. 책상에 앉아 팀즈 (Teams) 를 열고 오늘 할 일을 적습니다. 아침 정례회의에 들어갈 때만 해도 회계 프로그램 문서를 쓰기로 했는데, 오후 내내 예전 코드만 들여다본 날이 있습니다. 팀원이 올린 코드가 빌드되지 않아 다 같이 긴급회의에 모인 날도 있었고요. 퇴근 무렵이면 아침에 계획을 적어 둔 바로 그 채팅창으로 돌아옵니다. 그사이 실제로 어디까지 했는지 남겨야 하거든요. 재택 책상 위 커피 <출처: 작가, AI 편집> 일본에서 개발자로 일한 지 4년 차입니다. 저는 SES (System Engineering Service, 고객사 프로젝트에 개발 인력을 제공하는 형태) 회사에 소속돼 일본 대기업 고객사의 회계 프로그램을 집에서 개발합니다. 같…"
-   ],
-   "source": "요즘IT",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
-  "https://yozm.wishket.com/magazine/detail/4082": {
-   "id": "https://yozm.wishket.com/magazine/detail/4082",
-   "title": "코딩 세션 대신 봇 8개에게 일을 맡겨 보니",
-   "link": "https://yozm.wishket.com/magazine/detail/4082",
-   "published": "2026-12-15T13:57:39.099814+09:00",
-   "summary": [
-    "코딩 에이전트 세션을 여러 개 열면 작업 속도는 빨라지지만, 결과를 다른 세션으로 옮기고 다음 지시를 내리는 일은 여전히 사람이 맡아야 한다. 필자는 이런 부담을 줄이기 위해 2026년 9월부터 봇에게 업무를 맡기는 방식으로 전환했다.",
-    "봇은 역할, 기억, 권한, 루틴을 가지고 계속 실행되는 에이전트다. 봇 맥싱(Botmaxxing)은 역할이 나뉜 봇들에게 반복 실무와 조율을 맡기고 사람은 처음 역할과 규칙을 정하며 마지막 판단만 하는 방식이다.",
-    "필자는 행정 문의용 Admin Bot, 6시간마다 진행 상황을 점검하는 Firstmate 템플릿 기반 코딩 봇, 콘텐츠 봇을 차례로 만들었다. 하루에 조사 요청 20건을 보내 모듈 69개 구성도와 약 570줄 문서를 받았고, 외부 README의 에이전트 대상 지시는 따르지 않고 사람에게 알리는 모습도 확인했다.",
-    "봇 설계 봇으로 점검한 결과 봇 다섯 개 중 역할이 겹치는 봇이 있었고 설명이 비어 있는 봇도 있었다. Cognition의 Devin Bots 사례처럼 업무 흐름마다 봇을 두는 구조가 개발자의 중계 업무를 줄이는 방향으로 제시됐다."
-   ],
-   "source": "요즘IT",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39029": {
-   "id": "https://news.hada.io/topic?id=39029",
-   "title": "Show GN: What - 사이트별 브라우저 사용 시간을 기록하는 Chrome 확장 프로그램",
-   "link": "https://news.hada.io/topic?id=39029",
-   "published": "2026-12-15T13:57:20+09:00",
-   "summary": [
-    "팝업에서 오늘의 총 사용 시간 및 상위 5개 사이트 확인",
-    "상세 대시보드에서 일간 및 최근 7일간의 사용"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=39028": {
-   "id": "https://news.hada.io/topic?id=39028",
-   "title": "미국 NIH 원장 “하바나 증후군 연구 조작됐고 비윤리적으로 진행돼”",
-   "link": "https://news.hada.io/topic?id=39028",
-   "published": "2026-12-15T13:33:04+09:00",
-   "summary": [
-    "Jay Bhattacharya 미국 국립보건원(NIH) 원장은 미국 정보기관 관계자 일부가 하바나 증후군 사례의 신빙성을 떨어뜨리고 피해의 심각성을 축소하려고 NIH 연구를 조작했다 고 밝힘",
-    "Bhattacharya 원장에 따르면 정부 직원들은 의료 서비스를 받으려면 연구에 참여해야 한다는 압박 을 받았고, 건강한 대조군에서 제외해야 할 질환이 있는 사람들도 대조군에 포함됨"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://www.dailysecu.com/news/articleView.html?idxno=210260": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210260",
    "title": "금융당국, 대형 전자금융업자 내부통제·FDS 운영 현황 공시 의무화",
@@ -189,22 +71,6 @@
     "사고 조사 과정에서 일부 하이퍼바이저에서 운영되는 고객 인스턴스에서도 외부 통신 흔적이 확인돼 피해 범위와 공격 경로가 조사됐다. 전체 리전의 관리형 쿠버네티스 서비스(NKS) 클러스터 인증서도 교체된 것으로 알려졌다.",
     "22일 오전 0시부터 2시까지 공공기관용 클라우드 판교 리전의 SSL VPN 장비 교체 및 업그레이드 작업이 진행되며, 이 시간 동안 SSL VPN 연결이 2~3회 끊길 수 있고 재접속으로 이용할 수 있다. 자동 업그레이드 실패 시 기존 패키지를 삭제한 뒤 수동으로 재설치해야 한다.",
     "공공기관 클라우드 이용자는 작업 시간 중 VPN 연결 장애에 대비하고 SSL VPN 클라이언트 패키지 업그레이드 상태를 확인해야 한다. 이번 작업은 사고 이후 공공기관용 접근 경로 보안을 재정비하는 조치로 해석된다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210255": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210255",
-   "title": "스노우피크 일본 본사 시스템 침해…한국 회원정보 유출 가능성 확인",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210255",
-   "published": "2026-12-15T13:57:39+09:00",
-   "summary": [
-    "스노우피크 일본 본사가 운영하는 글로벌 멤버십 등급·포인트 관리 시스템(GMP)에 외부 공격이 있었고, 한국 회원정보도 접근 대상에 포함된 것으로 확인됐다. 다만 실제 개인정보 반출 여부와 피해 회원 규모는 아직 확인되지 않았다.",
-    "2025년 10월 29일부터 11월 9일까지 비정상적인 회원 검색 API 호출이 총 7,313건 발생했고, 일본 본사는 11월 13일 이를 인지했다. 일부 데이터가 외부 요청에 응답해 전송된 정황이 있으나 검색 조건이 로그에 남지 않아 조회·반출 회원을 특정하기 어렵다.",
-    "유출 가능 항목은 회원번호, 회원등급과 보호 여부, 포인트 잔액과 적립·사용 내역, 주문번호, 주문일시, 거래금액, 매장코드 등이다. 회사 측은 성명, 연락처, 이메일, 비밀번호, 카드번호는 해당 시스템에 저장되지 않았다고 밝혔다.",
-    "일본 본사는 비정상 API 경로를 차단하고 접근통제를 강화했으며, 국내에서는 개인정보보호위원회에 신고해 조사 중이다. 회원은 스노우피크를 사칭한 문자·이메일·전화에 주의해야 하며, 해외 본사 운영 멤버십 시스템의 접근권한 관리 취약성이 국내 개인정보 보호에도 영향을 줄 수 있다는 점이 시사점이다."
    ],
    "source": "데일리시큐",
    "cat": "security",
@@ -4368,19 +4234,6 @@
    "score": 2,
    "sent": true
   },
-  "https://www.freebsd.org/releases/15.2R/relnotes/": {
-   "id": "https://www.freebsd.org/releases/15.2R/relnotes/",
-   "title": "FreeBSD 15.2",
-   "link": "https://www.freebsd.org/releases/15.2R/relnotes/",
-   "published": "2026-12-15T13:20:48+09:00",
-   "summary": [
-    "Article URL: https://www.freebsd.org/releases/15.2R/relnotes/ Comments URL: https://news.ycombinator.com/item?id=50900902 Points: 143 # Comments: 41"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html": {
    "id": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
    "title": "공격자, jsDelivr·Lowe's CDN 악용해 WebRTC 기반 결제 카드 스키머 배포",
@@ -6078,6 +5931,90 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 5,
+   "sent": false
+  },
+  "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts": {
+   "id": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+   "title": "NVIDIA Nemotron 3.5 Transcribe 아랍어 음성인식: 프롬프트 언어가 중요한 이유",
+   "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+   "published": "2026-12-18T14:00:13+09:00",
+   "summary": [
+    "NVIDIA Nemotron 3.5 Transcribe는 음성 인코더와 언어모델을 결합한 지시 따르기형 음성인식 모델이라, 사용자가 입력한 텍스트 지시문이 전사 결과의 형식과 문자 체계에 직접 영향을 준다. 아랍어는 표준 아랍어(MSA)와 지역 방언이 섞여 있고 표기 기준도 다양해서 지시문의 영향이 특히 두드러진다.",
+    "SADA 테스트셋 6,189개 클립에서 오디오, 모델 가중치, 디코딩 설정, 채점 방식을 고정하고 지시문만 바꿔 비교한 결과, 아랍어 지시문의 단어 오류율(WER)은 45.27%로 영어 지시문의 56.55%보다 11.28%p 낮았다. 문자 오류율(CER)은 38.00%에서 24.85%로 떨어졌고, 비아랍 문자 위주로 출력된 클립은 2,317개에서 422개로 줄었다.",
+    "한 아랍어 녹음에서 영어 지시문은 타밀 문자로 된 텍스트를 출력했지만, 아랍어 지시문은 정규화 후 기준 전사와 일치하는 결과를 냈다. Open Universal Arabic ASR Leaderboard의 6개 테스트셋 전체에서도 아랍어 지시문의 오류율이 낮았으나 두 실행의 하드웨어가 달라 수치 해석에는 주의가 필요하다."
+   ],
+   "source": "HF",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210348": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210348",
+   "title": "씨이랩, 한전기술지주 ‘직류 전력 기반 AI 데이터센터 협의체’ 합류",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210348",
+   "published": "2026-12-18T13:31:41+09:00",
+   "summary": [
+    "씨이랩(대표 윤세혁·채정환)이 한전기술지주가 추진하는 ‘직류 전력 기반 AI 데이터센터 협의체’에서 GPU 인프라 분야를 맡는다고 18일 밝혔다. 앞서 17일 전남 나주에서 열린 ‘직류기반 AI 데이터센터 기술사업화 워크숍’에 참여해 구체적인 역할을 공유했다.직류 배전은 AI 데이터센터의 전력 효율을 높일 수 있는 방식이다. 교류(AC)로 들어온 전기를 서버에서 쓰는 직류(DC)로 바꾸는 과정에서 여러 차례 변환을 거치는데, 직류 배전은 이 단계를 줄여 전력 손실과 발열을 낮춘다. 글로벌 AI 반도체와 서버 업계도 800V 같은 고"
+   ],
+   "source": "데일리시큐",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210347": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210347",
+   "title": "투라인클라우드 ‘HyperDex’, GS인증 1등급 획득...보안형 DaaS 시장 공략",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210347",
+   "published": "2026-12-18T13:23:02+09:00",
+   "summary": [
+    "투라인클라우드가 멀티클라우드 기반 DaaS(서비스형 데스크톱) 플랫폼 ‘HyperDex(하이퍼덱스)’로 한국정보통신기술협회(TTA) GS인증 1등급을 획득했다고 18일 밝혔다. 앞서 인증을 받은 ‘Turaco’, ‘MSAP.ai’에 이어 주요 솔루션 3종이 GS인증 1등급을 확보하게 됐다.생성형 AI와 클라우드 업무 서비스가 늘어나면서 보안과 업무 유연성을 동시에 챙기는 환경이 요구되고 있다. 공공 분야에서는 국가 망 보안체계(N2SF)에 따라 업무정보 중요도별 보안 통제가 강조되고 있으며, 금융권은 올해 4월부터 일정 보안 요건을"
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 2,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210346": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210346",
+   "title": "크라우드스트라이크, AWS와 전략적 협력 확대...AI 보안 체계 강화",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210346",
+   "published": "2026-12-18T13:14:10+09:00",
+   "summary": [
+    "크라우드스트라이크가 라스베이거스에서 열린 ‘AWS 리인벤트 2026’에서 AWS와의 전략적 협력 확대를 발표했다. 수십억 달러 규모의 약정을 바탕으로 기술, 투자, 시장 진출 전략을 하나로 묶어 AI 도입 환경의 보안을 강화하는 것이 목표다.",
+    "크라우드스트라이크는 AWS 클라우드 인프라 투자를 늘리고, AWS는 보안 플랫폼 ‘팰컨(Falcon)’에 대한 투자를 확대한다. 크라우드스트라이크는 AWS 마켓플레이스 누적 판매액 50억 달러를 돌파했고, ‘2026 AWS 파트너 어워드’에서 5개 부문을 수상했으며, 아마존은 자사 사이버보안 표준으로 팰컨을 사용 중이다.",
+    "AWS는 프런티어 AI 위험에 대응하는 업계 연합 ‘프로젝트 퀼트웍스’에 클라우드 인프라를 제공하고, AI 에이전트 보안 솔루션 ‘팰컨 가디언’의 설계 파트너로 참여했다. 팰컨 가디언은 공격이 기업 전체로 퍼지기 전에 실행 지점에서 차단하며, 기업은 AWS에서 운영하는 AI와 에이전트를 더 안전하게 보호할 수 있게 된다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210345": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210345",
+   "title": "이글루코퍼레이션, 자율형 SOC 구현 AI 플랫폼 시제품 개발 완료",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210345",
+   "published": "2026-12-18T13:06:08+09:00",
+   "summary": [
+    "AI를 악용한 사이버 공격이 정교해지고 보안 이벤트가 급증하면서, 규칙 중심의 기존 보안 체계와 부족한 보안 인력으로는 늘어나는 경보와 반복 분석 업무를 감당하기 어려워졌다. 이에 AI 에이전트가 탐지부터 대응까지 직접 수행하는 에이전틱 SOC로 전환해야 한다는 요구가 커지고 있다.",
+    "이글루코퍼레이션은 KISA의 ‘2026년 AI 보안 유망기업 육성 지원사업’을 통해 사이버보안 에이전틱 AI 플랫폼 ‘에어 웍스(AiR works)’ 시제품 개발을 마쳤다. 이 플랫폼은 단일 환경에서 조직에 필요한 AI 에이전트를 만들고 관리하며, 에이전트끼리 협업해 보안 업무를 단계별로 처리하도록 설계됐다.",
+    "에어 웍스는 기존 보안시스템과 연동해 위협 해석, 위험도 판단, 대응방안 도출을 지원하며, 보안 지식 검색, 실행 이력 모니터링, 권한 관리 기능을 갖췄다. 회사는 기능 고도화와 GS인증을 거쳐 내년 1분기 정식 출시하고 조직별 자율형 SOC 구축을 돕겠다는 계획이다."
+   ],
+   "source": "데일리시큐",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210344": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210344",
+   "title": "레드햇, 양자컴퓨팅 위협 대비 무상 컨설팅 제공",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210344",
+   "published": "2026-12-18T13:02:47+09:00",
+   "summary": [
+    "레드햇(Red Hat)이 기업이 운영하는 인프라의 양자내성암호 도입 수준을 점검하는 무상 서비스 '양자내성암호 준비도 진단'을 18일 출시했다. 레드햇 컨설팅이 제공하는 이 서비스는 양자컴퓨팅 시대에 대비해 기업이 실질적인 암호화 전환 계획을 세우도록 돕는다.오류 내성 양자컴퓨터는 아직 개발 중이지만, 현재 암호화된 통신 데이터를 미리 수집해 둔 뒤 향후 양자컴퓨터가 발전하면 해독하는 '선수집 후복호화' 공격은 이미 시작됐다. 미국 국가안보국(NSA) 등 미국 정부도 양자내성암호로의 빠른 전환을 요구하는 중이다. 운영체제와 미들웨어"
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 2,
    "sent": false
   }
  },
