@@ -1,123 +1,5 @@
 {
  "items": {
-  "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html": {
-   "id": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
-   "title": "bex 저장소 공급망 공격, 운영 비밀정보를 공개 GitHub Actions 로그로 유출",
-   "link": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
-   "published": "2026-12-16T01:22:43+09:00",
-   "summary": [
-    "Socket과 StepSecurity 등 보안 연구진은 오픈소스 셀프호스팅 배포 플랫폼 bex-co/bex 저장소를 겨냥한 공급망 공격을 확인했다. 공격자는 유지관리자 계정 정보(puncsky)로 악성 커밋을 PR이나 리뷰 없이 main 브랜치에 직접 푸시했으며, 약 2시간 30분 동안 3단계에 걸쳐 진행되었다.",
-    "1단계는 scripts/fetch-app-kubeconfig.sh 등 스크립트를 바꿔 실행 환경과 프로덕션 kubeconfig를 외부 서버(109.238.87.4:46001)로 전송했다. 2단계는 외부 연결 없이 kubectl get secrets 결과를 인코딩해 공개 빌드 로그에 출력하고, 프로젝트의 로그 마스킹 도구 public_log.py를 수정해 값이 가려지지 않게 했다.",
-    "3단계는 조직의 GitHub App(bex-co[bot]) 권한으로 비밀정보를 출력하는 워크플로를 임시 브랜치에 올렸으나 실행 기록이 없어 실패한 것으로 보인다. 그러나 1, 2단계는 main에서 신뢰된 워크플로로 돌아가 보호 환경의 운영 비밀정보 제한을 우회했으므로, 해당 워크플로가 접근할 수 있었던 모든 비밀값을 노출된 것으로 간주하고 교체해야 하며, CI 로그에서 EXFILB64:: 문자열과 긴 Base64 값을 검색해야 한다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html": {
-   "id": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
-   "title": "서명 결함으로 비트코인 Taproot 개인키 678개 복구, 약 103 BTC 위험 노출",
-   "link": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
-   "published": "2026-12-16T01:10:25+09:00",
-   "summary": [
-    "연구진은 확인되지 않은 서명 소프트웨어가 만든 서명에서 규칙적인 패턴이 발견되어 Taproot 개인키 678개를 복구할 수 있었다고 밝혔다. 이 키들은 8월 기준 약 102.83 BTC를 보유하고 있었으며, 연구진은 키를 사용하거나 공개하지 않았다.",
-    "원인은 일회용 난수인 nonce에 있다. 연구진은 약 3억 1천만 개의 Taproot 서명을 분석해, 2022년 이후 678개 키가 만든 202,103개 서명에서 nonce의 하위 6비트가 모두 0인 것을 찾았고, 서명 약 52개면 키를 복구하기에 충분했다. BIP340 표준을 제대로 따르지 않은 소프트웨어가 원인으로 추정된다.",
-    "Ledger는 펌웨어 2.6.0 이전 버전의 Bitcoin 앱과 다른 앱 7종에 영향이 있다고 알리고 수정본을 배포했으며, 기술 보고서에서 Ledger OS의 cx_bn_rng() 난수 함수를 원인으로 지목했다. 다만 복구된 키가 Ledger 기기에서 만들어졌는지는 확인되지 않았다. 연구 전체에서는 7개 출처 약 107억 개 서명으로 41만 여 개 키를 복구했고, 자금이 남아 있던 일부 지갑 소유자는 연락이 어려워 실제 위험이 계속 남아 있다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/": {
-   "id": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
-   "title": "피싱 키트 Hostile Harbor, 자동화 공격으로 Microsoft 365 계정 2,800개 탈취",
-   "link": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
-   "published": "2026-12-16T01:18:25+09:00",
-   "summary": [
-    "Huntress는 AitM(중간자) 방식 피싱 키트 Hostile Harbor가 265개 조직의 Microsoft 365 계정 2,800여 개를 자동으로 탈취하는 데 사용된 것을 확인했다. 9월에 탐지되었으나 일부 활동은 2월부터 이어졌다는 보고가 있다.",
-    "공격자는 이전에 침해된 업체 연락처를 통해 송장이나 전자서명 요청 메일을 보냈고, SendGrid, Google, Smartsheet, OneDrive, Microsoft 인증 플랫폼을 악용해 탐지를 피했다. 피싱 페이지는 Cloudflare Turnstile과 IP 필터링으로 연구자와 스캐너를 걸러내며, 주거용 프록시로 자격 증명을 중계해 위치 기반 조건부 액세스 차단을 우회했다.",
-    "MFA 승인 토큰을 가로챈 뒤 공격자는 NO_DEVICE라는 이름의 TOTP 인증기를 등록해 비밀번호 재설정과 세션 취소 후에도 접근을 유지했다. 등록은 18초 만에 끝났고, 자동 탈취 경로는 관측 사례의 약 80%에서 쓰였다. 조직은 FIDO2 키나 패스키 같은 피싱 저항성 MFA를 도입하고, 인증기 등록과 OAuth 앱을 감시하며, 침해 확인 시 모든 세션을 폐기해야 한다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/": {
-   "id": "https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/",
-   "title": "Amazon’s email campaign against NYC’s Intro 518, the Delivery Protection Act",
-   "link": "https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/",
-   "published": "2026-12-16T01:28:08+09:00",
-   "summary": [
-    "Article URL: https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/ Comments URL: https://news.ycombinator.com/item?id=50906896 Points: 107 # Comments: 49"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://github.com/lostfnm/hotd0g": {
-   "id": "https://github.com/lostfnm/hotd0g",
-   "title": "연구자, Apple 무응답 후 iOS 제로데이 공개… 샌드박스 탈출 'hotd0g'",
-   "link": "https://github.com/lostfnm/hotd0g",
-   "published": "2026-12-16T01:03:32+09:00",
-   "summary": [
-    "연구자가 공개한 hotd0g는 iOS 15.0부터 27.3 RC까지 영향을 주는 샌드박스 탈출 취약점으로, 글 작성 시점에 패치되지 않은 제로데이다. 연구자는 Apple에 알린 뒤 응답이 없어 세부 내용을 공개했다고 밝힌 것으로 보인다.",
-    "취약점은 siriactionsd의 VoiceShortcuts XPC 서비스(com.apple.siri.VoiceShortcuts.xpc)에서 시작된다. resolveBookmarkData:completion: 메서드는 호출 앱의 VCAccessSpecifier 권한 검사(allowFileBookmarksAccess)를 생략해, 임의 북마크를 해석해 샌드박스 확장 URL을 얻을 수 있다.",
-    "여기에 PhotosFileProvider의 다른 결함을 연쇄 활용해 mobile 권한으로 /private/var/mobile/Containers, Media, Library 아래 파일을 읽고 쓸 수 있게 된다. 키체인, TCC, 실시간 건강 데이터는 제외된다. 앱 샌드박스가 무력화되므로 사용자 기기의 개인 데이터가 노출될 수 있어, 패치 전까지 신뢰할 수 없는 앱 설치를 피하는 것이 좋다."
-   ],
-   "source": "HN",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model": {
-   "id": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-   "title": "NVIDIA Kumo-Labs 표 형식 언어 예측 모델, LLM에 표 데이터 인컨텍스트 학습 도입",
-   "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-   "published": "2026-12-16T03:00:53+09:00",
-   "summary": [
-    "NVIDIA Kumo-Labs TLP(Tabular Language Prediction)는 표 데이터를 입력 모달리티로 다루는 멀티모달 LLM이다. 표 형식 데이터는 결제, 청구, 주문, 환자 기록 등 운영 데이터의 상당 부분을 차지하지만, 기존 LLM은 행을 텍스트로 바꾸는 과정에서 구조가 훼손되고 컨텍스트 창을 빨리 소모하는 문제가 있었다.",
-    "구조는 LLaVA 같은 시각-언어 모델에서 착안했다. NVIDIA Kumo Tabular 표 기반 모델(TFM)이 라벨이 달린 행과 질의 행을 읽고, 학습된 프로젝터가 그 표현을 몇 개의 토큰으로 바꿔 Nemotron 3 Nano LLM의 토큰 임베딩 공간에 넣는다. 열 설명과 작업 설명을 함께 제공하면 정확한 예측에 필요한 예시 행 수가 줄었다고 보고되었다.",
-    "모델은 합성 데이터만으로 사전 학습되었으며, OpenMDW-1.1 라이선스의 오픈소스 라이브러리로 상업적 사용이 가능하다. 가중치는 Hugging Face에, 코드는 GitHub의 NVIDIA structured-data-models 저장소에 공개되어 있다. 도메인 지식을 프롬프트로 직접 전달해 소수 예시만으로 예측하려는 실무자에게 활용 가치가 있다."
-   ],
-   "source": "HF",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39063": {
-   "id": "https://news.hada.io/topic?id=39063",
-   "title": "Ask HN: 점점 멍청해지는 걸 어떻게 막을 수 있을까요?",
-   "link": "https://news.hada.io/topic?id=39063",
-   "published": "2026-12-16T02:35:50+09:00",
-   "summary": [
-    "주니어 개발자로서 최근 AI 기술의 발전으로 생산성 이 크게 높아졌지만, 이 정도 성장은 당연히 기대되는 수준이기도 함",
-    "AI 로그 를 대충 훑고 넘어가고, 새로 접한 정보가 머리에 거의 남지 않음"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39062": {
-   "id": "https://news.hada.io/topic?id=39062",
-   "title": "보안 연구자, Apple이 응답하지 않자 iOS 제로데이 취약점 공개",
-   "link": "https://news.hada.io/topic?id=39062",
-   "published": "2026-12-16T01:31:24+09:00",
-   "summary": [
-    "연구자 Hotd0g은 Apple이 응답하지 않자 iOS 15.0부터 27.3(RC)까지 영향을 미치는 샌드박스 탈출 취약점을 패치되지 않은 상태로 공개했다. 공개 시점까지 수정이 이뤄지지 않아 사용자는 추가 보호 없이 위험에 노출된 상태였다.",
-    "핵심 결함은 단축어 앱의 실행과 동기화를 담당하는 siriactionsd 서비스에서 파일 북마크 접근 권한과 무결성 검증이 빠져 있다는 점이다. PhotosFileProvider의 경로 순회 취약점과 결합하면 iCloud 컨테이너를 넘어 다른 앱의 실제 데이터까지 읽고 쓸 수 있다.",
-    "접근 범위는 앱 컨테이너, 미디어, 라이브러리 영역의 mobile 사용자 소유 파일이며, Keychain, TCC, 실시간 건강 데이터는 제외된다. 기기 데이터 보호 경계가 우회될 수 있어 영향이 작지 않다.",
-    "실무적으로는 패치 릴리스가 나올 때까지 해당 버전 사용자의 위험을 인지하고, Apple 보안 공지를 주기적으로 확인하며 신속히 업데이트를 적용하는 것이 필요하다."
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
   "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/": {
    "id": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
    "title": "AI 기반 공격, DEUTZ SerDia 업데이트를 조작해 정보 탈취 악성코드 배포",
@@ -264,34 +146,6 @@
    "score": 0,
    "sent": false
   },
-  "https://github.com/rfgplk/fibmalloc": {
-   "id": "https://github.com/rfgplk/fibmalloc",
-   "title": "Fibmalloc, the new fastest general-purpose memory allocator",
-   "link": "https://github.com/rfgplk/fibmalloc",
-   "published": "2026-12-16T02:26:23+09:00",
-   "summary": [
-    "Article URL: https://github.com/rfgplk/fibmalloc Comments URL: https://news.ycombinator.com/item?id=50907779 Points: 110 # Comments: 28"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://jo3-l.dev/posts/chonky-sdk/": {
-   "id": "https://jo3-l.dev/posts/chonky-sdk/",
-   "title": "Anthropic·OpenAI SDK가 Go 바이너리를 75MB 키운 이유",
-   "link": "https://jo3-l.dev/posts/chonky-sdk/",
-   "published": "2026-12-16T01:19:24+09:00",
-   "summary": [
-    "간단한 LLM API 호출만 하는 Go 프로젝트의 바이너리가 100MB를 넘었는데, 그중 75MB가 Anthropic과 OpenAI SDK에서 비롯됐다. 필요한 기능은 기본 호출뿐이었고, Anthropic SDK는 빌드에 2GB가 필요하다는 점도 지적한다.",
-    "원인은 Go 링커의 한계와 SDK 설계가 겹친 것이다. 리플렉션으로 메서드를 이름으로 조회하면 DCE가 전역에서 비활성화되는데, html/template이 임의 객체의 메서드를 리플렉션으로 접근하면서 약 500개의 OpenAI·Anthropic 서비스 메서드가 링크됐다.",
-    "html/template을 제거하자 Anthropic SDK는 25MB에서 8MB로, OpenAI SDK는 51MB에서 25MB로 줄었다. 그래도 자동 생성된 공용체(union) 타입 등 SDK 설계 선택이 남은 크기의 주된 원인이라 실무에서는 필요한 API만 직접 호출하거나 리플렉션 사용을 줄이는 방식이 고려된다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=39076": {
    "id": "https://news.hada.io/topic?id=39076",
    "title": "Fibmalloc, 새롭게 등장한 가장 빠른 범용 메모리 할당기",
@@ -412,19 +266,6 @@
    ],
    "source": "HN",
    "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://help.openai.com/en/articles/6825453-chatgpt-release-notes": {
-   "id": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-   "title": "ChatGPT: Chat, Work and Codex now share usage limits",
-   "link": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-   "published": "2026-12-16T01:30:49+09:00",
-   "summary": [
-    "Article URL: https://help.openai.com/en/articles/6825453-chatgpt-release-notes Comments URL: https://news.ycombinator.com/item?id=50906936 Points: 137 # Comments: 92"
-   ],
-   "source": "HN",
-   "cat": "ai",
    "score": 4,
    "sent": true
   },
@@ -639,19 +480,6 @@
    "cat": "ai",
    "score": 4,
    "sent": true
-  },
-  "https://docs.fly.io/sprites/sprites-2/overview": {
-   "id": "https://docs.fly.io/sprites/sprites-2/overview",
-   "title": "Sprites 2",
-   "link": "https://docs.fly.io/sprites/sprites-2/overview",
-   "published": "2026-12-16T01:32:53+09:00",
-   "summary": [
-    "Article URL: https://docs.fly.io/sprites/sprites-2/overview Comments URL: https://news.ycombinator.com/item?id=50906969 Points: 107 # Comments: 74"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210271": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210271",
@@ -920,22 +748,6 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 3,
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/": {
-   "id": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
-   "title": "피싱 키트 'Hostile Harbor', 자동화 공격으로 Microsoft 365 계정 2,800여 개 탈취",
-   "link": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
-   "published": "2026-12-16T01:18:25+09:00",
-   "summary": [
-    "Hostile Harbor는 공격자 중간자(AitM) 방식의 피싱 키트로, 265개 조직에서 Microsoft 365 계정 2,800개 이상을 자동으로 탈취하는 데 쓰였다. 공격 과정에서 지속적 접근 권한 확보까지 18초 만에 완료된 사례가 확인됐다.",
-    "공격은 이미 침해된 비즈니스 연락처에서 보낸 송장, 전자서명 요청, 문서 공유 알림 메일로 시작된다. 링크는 SendGrid, Google, Smartsheet, OneDrive, Microsoft 인증 플랫폼 등 정상 서비스를 경유해 보안 경고를 피한다.",
-    "공격자는 자신의 Microsoft 테넌트에 애플리케이션 11개를 등록해 정상 인증 URL을 만들었고, 피싱 페이지는 Cloudflare Turnstile과 IP 필터링으로 연구자와 스캐너를 걸러냈다. 자격 증명은 피해자 지역의 주거용 프록시로 중계되어 위치 기반 조건부 액세스를 우회했다.",
-    "MFA 승인 후 얻은 토큰으로 'NO_DEVICE'라는 공격자 TOTP 인증기를 등록해 비밀번호 재설정과 세션 취소 후에도 접근을 유지했다. Huntress는 FIDO2 보안 키와 패스키 같은 피싱 저항형 MFA, 조건부 액세스 정책, OAuth 앱 제한을 권고하며, 예상치 못한 인증기 등록과 동일 데이터센터 IP의 다중 로그인 등을 모니터링하라고 조언했다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 5,
    "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210284": {
@@ -6019,6 +5831,195 @@
    "source": "HN",
    "cat": "ai",
    "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39240": {
+   "id": "https://news.hada.io/topic?id=39240",
+   "title": "Bun의 AOT 컴파일러는 어떻게 작동하는가",
+   "link": "https://news.hada.io/topic?id=39240",
+   "published": "2026-12-19T02:16:28+09:00",
+   "summary": [
+    "실험적 기능인 bun compile 은 npm 패키지를 포함한 TypeScript/JavaScript 프로그램 전체를 기계어로 컴파일하고, JIT를 제외한 JavaScriptCore 기반 Bun 런타임과 함께 실행 파일로 만듦",
+    "실행 프로파일 없이 프로그램 전체의 타입을 분석 하며, TypeScript 타입 선언은 검사를 생략할 근거가 아니라 최적화에 어떤 타입을 가정할지 결정하는 데만 사용함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39239": {
+   "id": "https://news.hada.io/topic?id=39239",
+   "title": "타원곡선 암호",
+   "link": "https://news.hada.io/topic?id=39239",
+   "published": "2026-12-19T02:11:01+09:00",
+   "summary": [
+    "타원곡선 암호를 쓰면 두 당사자가 공개된 인터넷에서 비밀키를 직접 주고받지 않고도 같은 공유 비밀을 만들 수 있다. 이 원리가 키 교환의 기초이며, X25519는 타원곡선 위의 점에 큰 수를 곱하는 연산은 빠르지만 결과로부터 원래 수를 역산하기는 극도로 어렵다는 점에 보안을 기대고 있다.",
+    "키 교환만으로는 상대방의 신원을 확인할 수 없으므로 Ed25519 같은 전자서명으로 메시지 발신자를 검증해야 한다. 공유 비밀 생성과 신원 확인이 끝나면 처리 효율이 높은 AES 같은 대칭키 암호로 실제 통신을 이어가는 구조가 일반적이다.",
+    "본문이 중간에 끊겨 AI 기업들의 암호 체계 취약성 관련 내용은 확인할 수 없다. 확인된 범위에서 핵심은 키 교환, 서명, 대칭키 암호가 역할을 나눠 맡는다는 점이다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39238": {
+   "id": "https://news.hada.io/topic?id=39238",
+   "title": "컴파일러 오류 메시지의 두 독자, 코딩 에이전트와 리뷰어",
+   "link": "https://news.hada.io/topic?id=39238",
+   "published": "2026-12-19T02:08:32+09:00",
+   "summary": [
+    "코딩 에이전트는 컴파일러 오류에서 고칠 정보를 얻어야 하고, 패치를 검토하는 리뷰어는 수정이 왜 필요했는지 근거를 확인해야 한다. 즉 컴파일러 오류 메시지는 기계와 사람이라는 두 독자를 동시에 고려해야 한다는 문제 제기가 담겨 있다.",
+    "Axiom 도구는 진단 기록을 한 줄에 하나씩 출력하는 JSON 형식으로 내보낸다. 이 구조 덕분에 에이전트는 오류를 자동으로 고칠 수 있고, 리뷰어는 어떤 검사에 실패했는지 로그에서 바로 확인할 수 있다.",
+    "루프 조건만으로 인덱스가 범위 안에 있음을 증명할 수 있으면 항목을 읽을 때 중복 범위 검사를 생략할 수 있다. 다만 범위를 벗어나지 않으려고 루프를 한 항목 일찍 끝내면 모든 항목을 방문해야 한다는 요구를 어길 수 있어, 증명과 함께 작은 테스트 입력을 남겨 두는 것이 실무적으로 중요하다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39237": {
+   "id": "https://news.hada.io/topic?id=39237",
+   "title": "젤다의 전설 시간의 오카리나로 살펴보는 퍼징",
+   "link": "https://news.hada.io/topic?id=39237",
+   "published": "2026-12-19T02:07:30+09:00",
+   "summary": [
+    "피드백과 분기 를 활용한 퍼즈 테스트는 특정 순서로 입력해야 도달할 수 있어 무작위 탐색만으로는 찾기 어려운 동작을 체계적으로 탐색함",
+    "젤다의 퍼즐을 변형한 실험에서 퍼저는 게임 규칙을 모른 채 “ 이 게임은 이길 수 없다 ”라는 속성을 반박하는 입력 순서를 찾음"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39234": {
+   "id": "https://news.hada.io/topic?id=39234",
+   "title": "Offpunk - 오프라인 우선 커맨드라인 브라우저",
+   "link": "https://news.hada.io/topic?id=39234",
+   "published": "2026-12-19T01:01:09+09:00",
+   "summary": [
+    "터미널을 벗어나지 않고 웹, Gemini, Gopher 를 탐색하고 오프라인에서도 콘텐츠를 읽을 수 있음",
+    "오프라인 브라우징 을 위한 기본 동기화와 커맨드라인 동기화를 지원함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39233": {
+   "id": "https://news.hada.io/topic?id=39233",
+   "title": "Show GN: Onttle - 설명하면 AI가 관리자와 REST API를 만들어 주는 헤드리스 CMS",
+   "link": "https://news.hada.io/topic?id=39233",
+   "published": "2026-12-19T00:34:33+09:00",
+   "summary": [
+    "온틀 (Onttle)은 테이블을 정의하면 콘텐츠 입력·발행 화면과 REST API가 함께 만들어지는 헤드리스 CMS입니다. Supabase를 구축하거나 API를 설계하지 않아도 됩니다. 테이블에 컬럼을 추가하면 조회·등록·수정 API와 OpenAPI 명세, 입력 화면이 그 구조에 맞춰 자동으로 만들어집니다. DB 스키마와 권한 정책을 짜고, API 서버를 띄우고, 관리자 화면을 따로 만드는 일이 테이블 정의 하나로 끝납니다. 범용 백엔드는 아닙니다. 콘텐츠를 관리하고 API로 내보내는 일에 맞춘 도구입니다. 서버를 직접 운영할 필요가 없고, 디자인과 프론트엔드 코드만 신경쓰면 됩니다. …"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39232": {
+   "id": "https://news.hada.io/topic?id=39232",
+   "title": "운영이 무기한 중단된 온라인 도서관 Anna's Archive 만세",
+   "link": "https://news.hada.io/topic?id=39232",
+   "published": "2026-12-19T00:32:26+09:00",
+   "summary": [
+    "불법 복제 단속 조치로 운영진의 서버 접근이 차단되면서 Anna's Archive 가 무기한 운영을 중단했다고 전해짐",
+    "불법 복제 방지법이 대중의 도서 접근은 제한하면서 Anthropic 처럼 AI 학습을 위해 대규모로 책을 훼손한 기업에는 지나치게 관대하다고 비판함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html": {
+   "id": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+   "title": "SUOMIRAT: ClickFix 공격으로 유포되는 웜 기능 갖춘 Rust 기반 백도어",
+   "link": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+   "published": "2026-12-19T02:45:31+09:00",
+   "summary": [
+    "침해된 워드프레스 사이트에 심은 ClickFix 미끼가 KongTuke 트래픽 분배 시스템(TDS)을 거쳐 전달되며, 새로운 Rust 기반 백도어 SUOMIRAT가 이 경로로 유포되고 있다. Elastic Security Labs는 이 활동을 REF1732로 추적하고 있다.",
+    "SUOMIRAT는 악성 로더 DLL이 내장된 Rust 에이전트를 복호화, 압축 해제해 메모리에 수동 매핑하는 방식이다. 정상 서명된 Embarcadero 바이너리를 호스트로 사용해 DLL을 사이드로딩하며, 2026년 8월 Unit 42가 처음 documented한 mozglue.dll 변종에서 발전한 형태다.",
+    "새 기능으로는 웜 모듈, 지속성 관리 프레임워크, Node.js 감시 구성요소가 추가됐다. 감시 구성요소는 NodeSnake와 Interlock RAT 같은 악성코드 임플란트를 탐지하는 것으로 보여, 공갈 위협 행위자 Hive0163과의 연관이 의심된다. 방어자는 워드프레스 사이트 침해 여부와 해당 뮤텍스 이름 같은 지표를 점검할 필요가 있다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html": {
+   "id": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+   "title": "Mitel MiCollab·MiVoice 취약점 8건 악용 확인, 치명적 원격 코드 실행 결함 포함",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+   "published": "2026-12-19T02:44:35+09:00",
+   "summary": [
+    "Mitel은 MiCollab과 MiVoice Business Solution Virtual Instance(MiVB SVI)의 취약점 8건이 실제로 악용되고 있다고 확인했다. 이는 고객에게 업데이트된 강화 스크립트를 배포한 지 며칠 뒤의 발표다.",
+    "가장 심각한 CVE-2026-155121은 CVSS 10.0으로 NuPoint Unified Messaging 구성요소의 명령 주입 취약점이다. CVE-2026-146888(CVSS 9.0)은 활성 회의 식별자만 알면 인증 없이 원격 코드 실행이 가능한 AWV 구성요소 결함이며, CVE-2026-146868(CVSS 9.9)은 인증된 공격자가 웹 서버 권한으로 임의 코드를 실행할 수 있는 파일 업로드 취약점이다.",
+    "나머지 취약점 중 CVE-2026-146879(CVSS 6.5)는 AWV의 내장 서비스 계정 자격증명 문제이고, CVE-2026-155117(CVSS 7.8)은 권한 상승 결함이다. 관리자는 패치를 우선 적용하고 강화 스크립트를 실행하며, 외부에 노출된 회의 및 메시징 서버를 즉시 점검해야 한다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/": {
+   "id": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "title": "Google Gemini Helium 발표: 대량 처리 작업을 위한 빠른 AI 모델",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "published": "2026-12-19T01:33:12+09:00",
+   "summary": [
+    "Google이 Gemini Helium을 소개했으며, 공식 설명은 대량 처리 작업(high-volume workloads)을 위한 빠른 AI라는 것이다. 원문 블로그 주소는 blog.google의 Gemini 모델 소개 페이지다.",
+    "Hacker News에는 해당 글이 231포인트, 댓글 179개로 올라와 개발자 관심을 받았다. 본문 추출이 CSS 코드 위주로 되어 있어 성능 수치, 가격, 세부 기능은 확인되지 않는다.",
+    "확인된 사실은 발표 자체와 고처리량 용도를 겨냥한다는 점뿐이다. 도입을 검토하는 실무자는 공식 블로그의 벤치마크와 요금 정보를 직접 확인해야 한다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 5,
+   "sent": false
+  },
+  "https://github.com/anthropics/rattle": {
+   "id": "https://github.com/anthropics/rattle",
+   "title": "Anthropic의 Rattle 언어: 검증 가능한 Rust 유사 의존 타입 언어",
+   "link": "https://github.com/anthropics/rattle",
+   "published": "2026-12-19T01:15:01+09:00",
+   "summary": [
+    "Rattle은 Rust와 비슷한 문법을 가진 의존 타입(dependently-typed) 언어로, 연구 미리보기 단계이며 유지보수와 외부 기여를 받지 않는다고 명시되어 있다. 보안 감사를 거치지 않았으므로 배포나 신뢰할 수 없는 코드 검증에 쓰면 안 된다.",
+    "목표는 실행 파일의 바이트 수준까지 이어지는 종단간 검증, 디버그 빌드를 Rust보다 10배 빠르게 만드는 것, 그리고 LLVM O3와 경쟁하는 완전 검증된 자체 호스팅 O3 백엔드다. 함수는 requires와 ensures 계약으로 주석 처리되며, 계약은 AnTT 증명 시스템에서 작성된다.",
+    "데모로 작은 식 언어를 x86 실행 파일로 컴파일하는 검증 컴파일러, zlib을 libdeflate보다 약 1.5배 빠르게 압축 해제하는 검증 구현, 검증된 레이 트레이서가 공개되었다. LLM이 코드를 많이 작성하는 시대에 형식 검증의 중요성을 강조하는 프로젝트다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://openai.com/index/introducing-gpt-live-1-2/": {
+   "id": "https://openai.com/index/introducing-gpt-live-1-2/",
+   "title": "GPT-Live-1.2 발표: 전이중(full-duplex) 비디오 지원 음성 모델",
+   "link": "https://openai.com/index/introducing-gpt-live-1-2/",
+   "published": "2026-12-19T01:04:39+09:00",
+   "summary": [
+    "OpenAI는 2026년 12월 18일 GPT-Live-1.2를 공개했으며, 듣기, 말하기, 보기를 동시에 수행하는 전이중 비디오 기능을 기본 지원한다. 이전 GPT-Live-1 모델이 음성의 전이중 처리를 도입했고, 1.2는 이를 실시간 영상으로 확장한 것이다.",
+    "ChatGPT 유료 요금제(Plus, Pro, Business, Enterprise)에서 기본 음성 모델이 되며 iOS와 Android에서 실시간 비디오와 화면 공유를 쓸 수 있다. 무료와 Go 사용자는 GPT-Live-1.2 Quip이 기본이고, API에서도 전이중 비디오를 사용할 수 있다.",
+    "음성 목록은 ChatGPT에서 15개가 추가되어 총 41개 음성, 11개 언어를 지원한다. API에는 10개가 추가되어 총 40개가 된다. 카메라는 사용자가 실시간 비디오를 켠 때만 작동해 통제권을 유지한다고 밝혔다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 5,
+   "sent": false
+  },
+  "https://chalmovsky.com/posts/contabo": {
+   "id": "https://chalmovsky.com/posts/contabo",
+   "title": "Contabo 해킹 피해 논란: 11월 침입 이후 고객 통지 지연과 불투명한 조사",
+   "link": "https://chalmovsky.com/posts/contabo",
+   "published": "2026-12-18T23:10:45+09:00",
+   "summary": [
+    "독일 뮌헨 기반 호스팅 업체 Contabo가 11월 13일 15:29부터 14일 11:28까지 침입당했다. 회사는 11월 14일 침해를 인지했지만, 일부 고객에게 서버 영향 가능성을 통지한 시점은 12월 17일로 약 33일 뒤였다.",
+    "포렌식 조사는 11월 26일 완료됐다고 발표됐으나, 3주 뒤 공격자가 사용했을 수 있는 추가 접근 경로가 발견됐다는 메일이 왔다. 해당 경로가 언제부터 열려 있었는지, 외부에서 디스크를 읽을 수 있었는지는 밝혀지지 않았다. 공개 사고 페이지는 여전히 Resolved 상태다.",
+    "필자의 Object Storage 키는 11월 13일 02:31 UTC에 작동했으나 다음 날 InvalidAccessKeyId 오류가 발생했다. 침해 시작 시점과 겹쳐 키가 누구에 의해 폐기되었는지는 확인되지 않았다. 고객은 서버 자격증명 교체와 백업 무결성 점검을 우선 검토해야 한다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 4,
    "sent": false
   }
  },
