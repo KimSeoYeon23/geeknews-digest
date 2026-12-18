@@ -1,63 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=39050": {
-   "id": "https://news.hada.io/topic?id=39050",
-   "title": "아끼는 것부터 버려라: 기존 네트워크 경계는 없애야 한다",
-   "link": "https://news.hada.io/topic?id=39050",
-   "published": "2026-12-15T20:33:17+09:00",
-   "summary": [
-    "취약점 발견과 공격이 자동화되면서 사내망과 외부를 나누는 기존 네트워크 경계에 의존하는 방식의 한계가 커졌다. 기업은 외부에 노출된 서비스와 VPN 포털을 최소화해야 한다.",
-    "고객용 공개 서비스는 사내망과 완전히 분리된 인프라에 구축해, 네트워크 프로토콜만으로는 내부 핵심 자산에 도달할 수 없도록 해야 한다. VPN이 필요하면 복잡한 접속 포털 대신 WireGuard 기반 VPN을 써서 대부분의 연결을 피어 간 직접 연결로 구성할 수 있다.",
-    "VLAN이나 서브넷을 보안 경계로 삼지 않고, 검증된 사용자 신원에 따라 각 자산과 서비스의 접근 권한을 결정하는 방식이 관리 측면에서 더 낫다는 주장이다."
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39049": {
-   "id": "https://news.hada.io/topic?id=39049",
-   "title": "Show GN: 모두다AI (모두다아이) - '모두의 AI'의 이음큐브·에이닷올·톡톡박사를 한 번에 질문하는 Chrome 확장도구",
-   "link": "https://news.hada.io/topic?id=39049",
-   "published": "2026-12-15T19:32:47+09:00",
-   "summary": [
-    "소스 코드: https://github.com/gracefullight/modu-da-ai",
-    "설치: 최신 릴리스 의 ZIP을 받아 압축을 풀고, chrome://extensions 에서 개발자 모드를 켠 뒤 폴더를 불러오면 됩니다. Chrome 웹스토어는 검토 중이며, 승인되면 3일 안에 웹스토어에서도 만나볼 수 있습니다."
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=39048": {
-   "id": "https://news.hada.io/topic?id=39048",
-   "title": "Show GN: Native Screen - Mac과 Windows용 무료 오픈소스 화면 녹화 및 데모 영상 편집기",
-   "link": "https://news.hada.io/topic?id=39048",
-   "published": "2026-12-15T19:10:54+09:00",
-   "summary": [
-    "클릭과 타이핑을 따라가는 자동 줌, 부드러운 커서, 모션 블러",
-    "멀티 트랙 타임라"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/": {
-   "id": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
-   "title": "우리스 호주 최대 유통사, 사이버 공격으로 1억 8천만 달러 매출 손실",
-   "link": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
-   "published": "2026-12-15T20:14:19+09:00",
-   "summary": [
-    "호주 최대 식료품 체인 Woolworths는 사이버 공격으로 온라인 쇼핑을 중단했고, 일부 서비스를 격리를 위해 오프라인으로 전환했다. 앞서 2주 전에도 침해 사실을 공개한 바 있다.",
-    "12월 8일 시작된 두 번째 사고로 13일까지 그룹 매출이 약 1억 8천만 달러 영향을 받았으며, 이 중 호주 식품 부문이 약 1억 4천만 달러다. 첫 사고에서는 최대 1,400만 명 고객의 데이터베이스가 접근됐으나 금융정보와 자격증명은 영향이 없다고 밝혔다.",
-    "유출을 주장하는 KrimCo는 러시아 사이버범죄 포럼 Exploit에서 90GB 분량, 1천만 명 이상의 이름·이메일·전화번호·생년월일·주소를 담은 자료를 10만~20만 달러에 판매한다고 주장했다. 매장은 정상 영업 중이며 복구 시점은 공개되지 않았고, 호주 신호국 등과 조사가 진행 중이다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=39051": {
    "id": "https://news.hada.io/topic?id=39051",
    "title": "LLM 메모리 계산기",
@@ -101,34 +43,6 @@
    "source": "THN",
    "cat": "security",
    "score": 5,
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html": {
-   "id": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
-   "title": "시민 개발자 보안: 자격 증명 계층이 확장되면서 모든 개발자에게 가드레일이 필요한 이유",
-   "link": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
-   "published": "2026-12-15T20:00:00+09:00",
-   "summary": [
-    "GitGuardian의 State of Secrets Sprawl 2026 보고서에 따르면 2025년 공개 GitHub에 새로 노출된 하드코딩 시크릿은 2,860만 건으로 전년 대비 34% 증가했다. 내부 저장소의 유출 시크릿은 공개 저장소보다 6배 이상 많은 것으로 나타났다.",
-    "2022년 발견된 유효 시크릿의 64%가 2026년 1월에도 여전히 활성 상태였다. 폐기와 교체는 어떤 시스템이 영향을 받을지 불확실해 느리고 위험하므로, 자격 증명이 입력되거나 붙여넣어지는 순간 차단하는 예방 통제가 가장 비용 효율적이다.",
-    "AI 어시스턴트 덕분에 재무와 마케팅 같은 비개발 부서 직원도 앱을 만들게 되었고, 에이전트가 키를 코드, 로그, 대화 기록에 복사하는 위험이 커졌다. 보안팀은 AI 훅으로 프롬프트, 도구 호출, 출력에 결정적 검사 지점을 두고, 기존 MDM 도구로 모든 노트북에 배포하는 방식을 검토할 필요가 있다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://jonathannen.com/principles-of-loop-engineering/": {
-   "id": "https://jonathannen.com/principles-of-loop-engineering/",
-   "title": "Principles of Loop Engineering",
-   "link": "https://jonathannen.com/principles-of-loop-engineering/",
-   "published": "2026-12-15T20:35:41+09:00",
-   "summary": [
-    "Article URL: https://jonathannen.com/principles-of-loop-engineering/ Comments URL: https://news.ycombinator.com/item?id=50903585 Points: 140 # Comments: 75"
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 2,
    "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210265": {
@@ -6118,6 +6032,122 @@
    "source": "토스",
    "cat": null,
    "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39225": {
+   "id": "https://news.hada.io/topic?id=39225",
+   "title": "전직 VirtualBox 개발자들, 프로젝트 포크 검토",
+   "link": "https://news.hada.io/topic?id=39225",
+   "published": "2026-12-18T20:01:06+09:00",
+   "summary": [
+    "전직 개발자 일부가 VirtualBox를 새 이름으로 포크 해 유지보수를 이어갈 방안을 검토 중임",
+    "개발자 Alexander Eichner가 GitHub에 공개한 개인 성명 으로, Oracle의 공식 입장은 아님"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39224": {
+   "id": "https://news.hada.io/topic?id=39224",
+   "title": "Pangram, AI 글 탐지기 오탐 현상금 수상자 발표",
+   "link": "https://news.hada.io/topic?id=39224",
+   "published": "2026-12-18T19:38:15+09:00",
+   "summary": [
+    "Pangram의 AI 글 탐지기가 성인용 최면 대본을 AI 작성물로 잘못 판정한 사례를 찾는 오탐 현상금에서, 익명의 참가자가 2,500달러의 상금을 받게 되었습니다. 조건은 사람이 직접 써서 2021년까지 공개한 750단어 이상의 글이어야 하고, Pangram의 AI 작성 또는 AI 보조 작성 판정 점수가 75% 이상이어야 했습니다.",
+    "수상자는 소형 분류 모델 3개와 하위 에이전트 43개를 이용해 방대한 온라인 자료를 분석했지만, 이 방식으로는 조건에 맞는 오탐을 찾지 못했습니다. 이후 Gemini 4 Neon으로 2020년에 업로드된 최면 대본 1,000여 개를 살펴 후보 3개를 추렸고, 그중 하나가 조건을 충족했습니다.",
+    "이 사례는 AI 탐지 도구가 장르가 특수한 인간 글을 AI 작성물로 잘못 분류할 수 있음을 보여줍니다. 교육, 채용, 출판 등에서 탐지 점수를 단독 증거로 쓰면 오판 위험이 크다는 점을 실무에서 고려해야 합니다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39223": {
+   "id": "https://news.hada.io/topic?id=39223",
+   "title": "NoModem - 모뎀 칩과 SIM 카드 없이 5달러짜리 ESP32-S3로 LTE 구현",
+   "link": "https://news.hada.io/topic?id=39223",
+   "published": "2026-12-18T19:35:15+09:00",
+   "summary": [
+    "ESP32-S3의 Wi-Fi 무선 회로를 소프트웨어 정의 무선(SDR) 으로 활용하고, LTE 신호 처리부터 통신 프로토콜까지 마이크로컨트롤러에서 소프트웨어로 실행함",
+    "물리적 SIM 카드 대신 SoftSIM 프로필 파일로 가입자 인증을 수행하며, 기존 ESP-IDF 애플리케이션에서 일반 UDP/TCP 소켓을 사용할 수 있음"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html": {
+   "id": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+   "title": "Apache Traffic Server, CVSS 10.0 취약점 2건 포함 39개 취약점 패치",
+   "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+   "published": "2026-12-18T20:13:35+09:00",
+   "summary": [
+    "Apache Software Foundation이 웹사이트와 CDN 앞단에서 동작하는 오픈소스 캐싱 프록시 Apache Traffic Server의 보안 취약점 39개를 수정했습니다. 수정 버전은 9.2.17과 10.2.2이며, 공개 대상 39개 중 Important 5개, Moderate 33개, Low 1개로 분류됐습니다.",
+    "가장 심각한 CVE-2026-150577은 중복된 Transfer-Encoding: chunked 헤더를 처리할 때 요청 본문 경계를 잘못 판단해 요청 밀수(request smuggling)를 가능하게 하며, CVSS 3.1 10.0입니다. CVE-2026-150543은 10.2.0~10.2.1에서 PLUGIN 설정 시 IP 기반 원격 ACL 규칙이 건너뛰어져 CVSS 3.1 10.0입니다. CVE-2026-150536은 헤더 이름 해시 충돌로 9.0.0~10.2.1 대부분 버전에 영향을 주며 CVSS 3.1 9.3입니다.",
+    "보고된 시점까지 악용 사례는 확인되지 않았습니다. Corgea 분석에 따르면 chunked 헤더 취약점은 4월 강화 조치의 회귀 결함이며, 해당 조치는 7월 보안 릴리스에서 처음 배포되었으므로 운영자는 해당 버전 범위를 점검하고 신속히 업데이트해야 합니다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/": {
+   "id": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+   "title": "Barracuda ESG 신규 취약점, 제로데이 공격에 악용",
+   "link": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+   "published": "2026-12-18T20:24:48+09:00",
+   "summary": [
+    "Barracuda Networks가 이메일 보안 게이트웨이(ESG)의 명령 주입 취약점 CVE-2026-151754를 수정하는 보안 패치를 배포했습니다. Mandiant가 제보한 이 취약점은 인증이 없는 메일 로그 관련 웹 엔드포인트를 통해 권한 없는 공격자가 웹 작업자 권한으로 운영체제 명령을 실행하게 합니다.",
+    "회사는 이미 미패치 ESG 어플라이언스를 노린 공격이 있었다고 밝혔습니다. 익스플로잇이 성공하면 루트 권한 획득, 지속성 악성코드 설치, 로그 삭제가 가능해 탐지가 어려워집니다. 패치는 펌웨어 9.4.0.033 및 패치 BNSF-40690으로 제공되며, 9.1.x 이하는 패치가 없어 업그레이드가 필요합니다.",
+    "CISA는 이 취약점을 실제 악용 취약점 목록에 추가하고 연방 기관에 일요일까지 패치를 요구했습니다. 패치는 공격 재발을 막을 뿐 이미 남은 파일이나 설정 변경은 제거하지 않으므로, 웹 인터페이스를 신뢰 네트워크로 제한하고 침해 흔적을 점검해야 합니다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/": {
+   "id": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+   "title": "Deloitte 데이터 유출, 직원 약 39만 명 정보 노출",
+   "link": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+   "published": "2026-12-18T19:20:40+09:00",
+   "summary": [
+    "세계적인 회계 법인 Deloitte가 9월 해킹으로 직원 약 39만 명의 급여 데이터가 탈취되었다고 밝혔습니다. 회사는 2026년 9월 21일 무단 접근을 발견했고, 피해 규모는 389,450명이며 이 중 텍사스 거주자는 37,296명입니다.",
+    "노출된 정보에는 이름, 사회보장번호, 생년월일, 보상 정보, 금융 계좌와 은행 라우팅 번호, 법인 신용카드 번호(만료일과 보안 코드 제외)가 포함됩니다. Deloitte는 영향 범위가 미국 법인의 내부 인사 급여 기록에 국한되며 고객 시스템은 영향을 받지 않았다고 설명했습니다.",
+    "공격 주체는 아직 특정되지 않았고, 랜섬웨어 조직이나 extortion 그룹의 범행 주장도 확인되지 않았습니다. 피해 직원에게는 신원 도용과 금융 사기에 대비한 모니터링이 필요하며, 다른 기업도 급여 시스템과 내부 인사 데이터의 접근 통제를 재점검할 필요가 있습니다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://livingmechanisms.com/blog/piaf-in-shenzhen/": {
+   "id": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
+   "title": "My first hardware project in Shenzhen",
+   "link": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
+   "published": "2026-12-18T12:26:32+09:00",
+   "summary": [
+    "Article URL: https://livingmechanisms.com/blog/piaf-in-shenzhen/ Comments URL: https://news.ycombinator.com/item?id=50946561 Points: 108 # Comments: 49"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://arxiv.org/abs/2612.26424": {
+   "id": "https://arxiv.org/abs/2612.26424",
+   "title": "Signal 보안을 기계어 수준에서 형식 검증하다",
+   "link": "https://arxiv.org/abs/2612.26424",
+   "published": "2026-12-18T11:53:49+09:00",
+   "summary": [
+    "형식 검증은 프로그램이 논리적 명세를 만족함을 수학적으로 증명하는 방법이지만, 실제 대규모 소프트웨어에 적용하기 어려웠습니다. 이 논문은 AI 기반 수학 추론의 발전으로 이 한계를 넘을 수 있다고 주장하며, 협업 프레임워크 AlphaProof Code를 제시합니다.",
+    "연구진은 Signal 프로토콜의 참조 구현인 libsignal의 컴파일된 기계어에 대한 핵심 보안 속성을 검증했습니다. 증명은 Lean 약 400만 줄로 작성되었고, 사람이 검토한 Signal 전용 명세 약 15,000줄과 Arm 기계어 의미론 형식화 약 15,000줄에 기반합니다.",
+    "이 연구는 변경되지 않은 컴파일된 암호 구현에 대한 최초의 보안 증명이라고 주장합니다. 현재 제공된 본문은 주로 논문 메타데이터이므로, 검증 범위와 한계는 원문 PDF를 통해 세부적으로 확인하는 것이 필요합니다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 4,
    "sent": false
   }
  },
