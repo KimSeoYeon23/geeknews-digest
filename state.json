@@ -1,133 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=39121": {
-   "id": "https://news.hada.io/topic?id=39121",
-   "title": "LLM을 활용한 무손실 압축, 훨씬 빨라지다",
-   "link": "https://news.hada.io/topic?id=39121",
-   "published": "2026-12-16T23:50:31+09:00",
-   "summary": [
-    "Voyage AI가 소형 언어 모델과 압축 엔진을 함께 최적화한 무손실 텍스트 압축 패키지 ilogs를 오픈소스로 공개했다. 에이전트 로그와 위키백과를 섞은 자체 벤치마크에서 H100 GPU 한 대로 전통적 압축기 중 압축률이 가장 높은 paq8px -8보다 26배 빠르고 압축률은 1.4배 높았다고 밝혔다.",
-    "Qwen3 모델을 28개 층에서 13개 층으로 줄였고, 반복되는 명령어의 출력을 미리 예측해 GPU가 한 번에 검증하는 추측 기반 압축 해제 방식을 도입했다. 이 구조가 속도 향상의 핵심으로 보인다.",
-    "정수 연산을 사용해 기기 간 계산 결과 차이를 없앴고, 그 결과 Linux GPU 서버와 Mac 노트북에서 바이트 단위까지 동일한 결과를 얻었다. 압축과 해제가 서로 다른 환경에서도 정확히 맞아야 하는 무손실 압축에서 실무적으로 중요한 부분이다. 다만 본문이 잘려 있어 세부 구현과 공개 범위는 확인되지 않는다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39120": {
-   "id": "https://news.hada.io/topic?id=39120",
-   "title": "TRM Labs 보고서: 북한이 2026년 전 세계 암호화폐 탈취액의 83% 차지",
-   "link": "https://news.hada.io/topic?id=39120",
-   "published": "2026-12-16T23:47:31+09:00",
-   "summary": [
-    "블록체인 분석 기업 TRM Labs에 따르면 2026년 북한 해커들의 암호화폐 탈취액은 전년의 4배를 넘어 사상 최대인 74억 달러를 기록했고, 전 세계 암호화폐 탈취의 83%를 차지했다.",
-    "피해 급증의 주원인은 10월 Binance에서 발생한 63억 6,000만 달러 규모 탈취 사건이다. FBI는 북한 정부 지원 해커의 소행으로 판단했지만 북한은 이를 부인했다.",
-    "해커들은 Binance의 온라인 지갑 송금 승인 시스템을 침해한 것으로 보이며 대부분의 탈취가 20분 만에 이뤄졌다. Binance 사건을 제외해도 북한의 탈취액은 약 10억 5,000만 달러로 나머지 전 세계 피해액의 40%에 해당한다. 거래소의 송금 승인 체계 보안이 핵심 위험으로 떠올랐다."
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39119": {
-   "id": "https://news.hada.io/topic?id=39119",
-   "title": "L[1/2] 시간에 타원곡선 이산로그 구하기",
-   "link": "https://news.hada.io/topic?id=39119",
-   "published": "2026-12-16T23:44:30+09:00",
-   "summary": [
-    "유한체 위의 타원곡선 이산로그 문제에서 점의 위수나 소인수분해 정보 없이 해를 구하거나 해가 없음을 판정하는 결정론적 알고리듬이 제안됐다. 이산로그 문제는 공개키 암호의 안전성 기반이므로 계산 복잡도 변화는 암호 설계에 직접 영향을 준다.",
-    "사전 공개 논문에는 단일 테이프 결정론적 계산 모델에서 최악의 경우 시간 복잡도가 L_q[1/2, √12]임을 보이는 증명이 담겨 있다. 자릿수 벡터로 이루어진 구면 위에서 타원 네트 가중치를 합산하고, 이를 격자 가우스 합으로 환원해 해를 분리한다.",
-    "상수를 특정하지 않은 기존 결과는 Lean 4로 전체 계산 기계를 검증했지만, √12 상수를 적용한 새 알고리듬은 일부 논리가 아직 검증 중인 것으로 보인다. 본문이 일부 잘려 있어 검증 범위와 실제 실행 시간은 확인할 수 없다."
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39118": {
-   "id": "https://news.hada.io/topic?id=39118",
-   "title": "러트닉, 지난해 한미 정상회담 앞두고 삼성 지분 15% 요구",
-   "link": "https://news.hada.io/topic?id=39118",
-   "published": "2026-12-16T23:41:30+09:00",
-   "summary": [
-    "러트닉, 지난해 한미 정상회담 앞두고 삼성 지분 15% 요구"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 1,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39117": {
-   "id": "https://news.hada.io/topic?id=39117",
-   "title": "Show GN: spring-dev-mcp - Spring Boot의 N+1 쿼리와 설정 출처 조회를 위한 내장형 MCP 스타터",
-   "link": "https://news.hada.io/topic?id=39117",
-   "published": "2026-12-16T23:30:53+09:00",
-   "summary": [
-    "로컬에서 실행 중인 Spring Boot 애플리케이션 내부에 MCP 엔드포인트를 내장해, Claude Desktop이나 Gemini CLI 같은 로컬 AI 클라이언트가 API별 SQL 실행 내역과 프로퍼티 최종 적용 출처를 직접 조회할 수 있게 만든 개발 전용 스타터를 직접 개발해 Maven Central( 0.1.0 )에 배포했습니다. 깃을 클론해 포함된 예제 앱( ./gradlew :sample-app:bootRun )을 띄우거나, 기존 프로젝트의 build.gradle 에 developmentOnly 'io.github.wonseokchoi0709:spring-dev-mcp-starter:0.1.0' 을 추가하고 application-local.yml 에 dev.mcp.enabled: true 를 설…"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/": {
-   "id": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
-   "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
-   "link": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
-   "published": "2026-12-17T00:00:10+09:00",
-   "summary": [
-    "As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime visibility, continuous vulnerability intelligence, and container hardening can help teams prioritize remediation. [...]"
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 2,
-   "sent": true
-  },
-  "https://yozm.wishket.com/magazine/detail/4097": {
-   "id": "https://yozm.wishket.com/magazine/detail/4097",
-   "title": "진짜 기업 현장의 AX는 어떨까? FDE 해커톤 ‘포워드톤’의 하루",
-   "link": "https://yozm.wishket.com/magazine/detail/4097",
-   "published": "2026-12-17T00:17:12.699761+09:00",
-   "summary": [
-    "제출 마감을 앞둔 포워드톤 행사장 <출처: 요즘IT> FDE가 풀어야 하는 진짜 현장은 어떨까요? 가상으로 만든 데이터와 환경, 정해진 로직대로 굴러가는 에이전트로는 현실을 온전히 알 수 없습니다. 실제 회사에는 문서에 적히지 않은 사정이 있고, 무엇이 진짜 문제인지는 담당자에게 물어봐야 겨우 드러나곤 하죠. 그래서 진짜 기업, 그 기업의 진짜 담당자, 진짜 비즈니스 데이터로 굴리는 문제에 대한 열망이 더 커진 걸 느끼곤 했습니다. 행사장에 선 포워드톤 2026 X배너 <출처: 요즘IT> 요즘IT는 올해 FDE 해커톤들을 비교 하고, 국내 FDE 공고와 현황을 조사하며 FDE라는 일을 꾸준히 다뤄 왔는데요. 그럴수록 FDE의 일을 직접 겪어 볼 자리가 부족하다는 생각이 커졌습니다. 흔한 교육 과제는 가명의…"
-   ],
-   "source": "요즘IT",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
-  "https://yozm.wishket.com/magazine/detail/4088": {
-   "id": "https://yozm.wishket.com/magazine/detail/4088",
-   "title": "비개발자가 LLM 위키 만들어 콘텐츠 기획에 쓰기까지",
-   "link": "https://yozm.wishket.com/magazine/detail/4088",
-   "published": "2026-12-17T00:17:12.699761+09:00",
-   "summary": [
-    "2026년 4월 OpenAI 창립 멤버 안드레이 카파시가 RAG 대신 지식을 미리 정리해 저장하고 계속 갱신하는 LLM 위키 개념을 제안했다. 이는 답변에서 나온 통찰을 다시 저장해 지식을 쌓아 가는 개인 지식 베이스 구축 방식이다.",
-    "글쓴이는 개발 지식이 없는 비개발자 입장에서 옵시디언 볼트를 세팅하고, 벨로그에 올라온 가이드를 따라 LLM 위키를 만들었다. 클로드 코드 CLI는 Node.js 설치 후 npm install -g @anthropic-ai/claude-code 명령으로 설치했고, 유료 구독이 필요하다고 밝혔다.",
-    "초기 설정에서는 작동 규칙 파일 CLAUDE.md를 만들고, 원본을 모으는 raw 폴더와 정리된 지식을 담는 wiki 폴더를 생성했다. 이후 /ingest, /tag, /lint 명령으로 지식 소화, 라벨링, 정리를 자동화했다. 본문이 잘려 있어 이후 활용 결과는 확인되지 않는다."
-   ],
-   "source": "요즘IT",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/": {
-   "id": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
-   "title": "CISA, VMware vCenter 인증 우회 및 ONLYOFFICE 취약점 실제 악용 경고",
-   "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
-   "published": "2026-12-17T00:28:51+09:00",
-   "summary": [
-    "CISA는 VMware vCenter Server의 인증 우회 취약점 CVE-2026-123903(CVSS 9.8)과 ONLYOFFICE Workspace의 CVE-2026-142119를 실제 공격에 악용 중이라고 경고하며 KEV 카탈로그에 추가했다.",
-    "vCenter 취약점은 SSO를 지탱하는 vmdir 서비스의 인증 우회로 네트워크 접근만으로 공격할 수 있으며, Broadcom은 우회책이 없다고 밝히고 8.0 U3m, 9.0.2.0300, 9.1.2, 5.2.5 등 수정 버전 적용을 권고했다. Hive Pro에 따르면 11월 29일 일본의 인터넷 노출 vCenter 8.0.0 장비가 AI 지원 공격자에게 뚫려 'svcmon' 관리자 계정이 생성되고 SAML 서명 키, Kerberos 마스터 키, 28개 계정의 비밀번호 검증자가 탈취됐다.",
-    "ONLYOFFICE 취약점은 12.8.0 이하에서 ASP.NET ViewState 무결성 검증이 비활성화되어 인증 없이 OS 명령 실행이 가능하며, Barricadecyber에 따르면 10월 초부터 최소 한 달간 제로데이로 악용됐다. 회수된 페이로드 20종에는 웹쉘과 리버스 SSH 도구가 포함됐고 12.9.0에서 수정됐다.",
-    "CISA는 미국 연방기관에 12월 18일까지 조치를 요구했지만, 전 세계 조직도 해당 업데이트와 완화책을 서둘러 적용해야 한다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=39127": {
    "id": "https://news.hada.io/topic?id=39127",
    "title": "Micron과 Apple, 미국산 메모리 협력 확대에 약 11조원 약정",
@@ -185,20 +57,6 @@
    "score": 0,
    "sent": false
   },
-  "https://news.hada.io/topic?id=39122": {
-   "id": "https://news.hada.io/topic?id=39122",
-   "title": "병원 폐쇄로 환자들이 더 나은 병원으로 옮겨가면서 사망률 낮아져",
-   "link": "https://news.hada.io/topic?id=39122",
-   "published": "2026-12-17T00:32:02+09:00",
-   "summary": [
-    "병원 폐쇄로 많은 환자가 진료 수준이 서로 다른 병원으로 이동하는 현상을 활용해 병원 의료 질 지표의 타당성 을 검증함",
-    "20년 넘게 축적된 Medicare 보험 청구 데이터에서 흔한 질환 5가지로 입원한 환자 3,000만 명 이상 의 기록을 분석함"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html": {
    "id": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
    "title": "독일 BSI, Keenadu 백도어를 이용해 감염 안드로이드 기기에 직접 경고 표시",
@@ -225,22 +83,6 @@
     "원인은 5월 사고 때 노출된 봉인 키(sealing key)가 생태계 전체 비밀정보에 재사용되었고, SciML 벤치마크 저장소 출력물을 통해 다시 유출된 것입니다. 프로젝트는 6월 11일 모든 CI 서비스를 중단했고 7월 3일까지 서명 비밀정보를 교체했습니다.",
     "탈취 목록에는 SSH 배포 키, Cloudflare R2 액세스 키, 패키지 서버 로그용 HLL 키도 포함됩니다. AWS 키로는 154~205회 API 호출이 시도됐지만 대부분 실패했고, PyPI 토큰(enzyme-ad, enzyme-jax)은 사용 흔적이 없습니다.",
     "프로젝트는 설치 아티팩트를 변조하거나 악성 패키지를 배포한 증거는 찾지 못했습니다. 다만 로그 공백 때문에 패키지 서버 접근 로그 탈취 가능성은 배제할 수 없어, Julia 사용자는 현재 별도 조치가 필요 없다고 보지만 의존성 점검은 권장됩니다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html": {
-   "id": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
-   "title": "공격자가 승인한 PC에서만 실행되는 새 Rust 백도어 Pendlock, 탐지 회피",
-   "link": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
-   "published": "2026-12-17T00:16:11+09:00",
-   "summary": [
-    "Bitdefender는 운영자가 승인한 기기에서만 실행되는 Rust 백도어 Pendlock을 공개했습니다. 영국과 이탈리아 조직의 침해 사례에서 확인됐으며, 2026년 10월에 처음 탐지됐습니다.",
-    "스테이저가 호스트를 지문으로 식별한 뒤 서버가 'pending' 상태로 대기시키고, 승인되어야만 본 임플란트를 받습니다. 임플란트는 스테이저가 보고한 컴퓨터 이름으로 잠겨 있어 다른 기기에 복사하면 즉시 종료됩니다. 이는 환경 키잉(environmental keying) 기법으로, 샌드박스 탐지와 해시 기반 탐지를 모두 어렵게 합니다.",
-    "Kaspersky는 Pendlock을 공갈 조직 AuditTeam과 연결된 C++ 원격접근 트로이목마 OpsAgent의 Rust 재작성 버전으로 분석했습니다. 캠페인은 2026년 1월 시작되어 러시아, 이탈리아, 필리핀, 홍콩, 세네갈, 핀란드, 중국 등 수십 개 기관을 노렸습니다.",
-    "OpsAgent-rs는 파일 관리, 프로세스 주입, 권한 상승, 키로깅, 화면 캡처, 네트워크 피벗 기능을 갖추고 있으며 C&C 도메인으로 Amazon CloudFront 서브도메인을 사용합니다. 보안팀은 엔드포인트 보호 설정과 승인되지 않은 Rust 바이너리 탐지 규칙을 점검할 필요가 있습니다."
    ],
    "source": "THN",
    "cat": "security",
@@ -291,60 +133,6 @@
    "cat": "security",
    "score": 5,
    "sent": true
-  },
-  "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/": {
-   "id": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-   "title": "Google, FTC 합의로 10억 달러 지급하고 학교의 AI 모드 거부 허용",
-   "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-   "published": "2026-12-17T00:54:59+09:00",
-   "summary": [
-    "Reuters 기사 제목에 따르면 Google이 FTC 합의의 일환으로 10억 달러를 지급하고, 학교가 AI 모드를 거부(opt out)할 수 있도록 하는 내용입니다.",
-    "본문은 메타데이터만 제공되어 합의 세부 조건이나 적용 범위는 확인되지 않습니다. 앞선 Google 합의 관련 기사의 내용과 함께 보면 아동 및 학생 대상 AI 기능 통제 강화가 핵심입니다."
-   ],
-   "source": "HN",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://github.com/saadkamal/opensky": {
-   "id": "https://github.com/saadkamal/opensky",
-   "title": "Opensky: OpenAI Skydive의 오픈소스 대안",
-   "link": "https://github.com/saadkamal/opensky",
-   "published": "2026-12-17T00:19:06+09:00",
-   "summary": [
-    "GitHub 저장소 opensky는 macOS, Windows, Linux에서 동작하는 OpenAI Skydive의 오픈소스 대안으로 소개되었습니다. 음성 또는 텍스트로 데스크톱을 제어하는 기능을 제공합니다.",
-    "ChatGPT 또는 Gemini Live와 연동해 사용할 수 있고, Ollama와 Whisper를 이용하면 오프라인으로도 실행할 수 있다고 설명합니다. 본문 추출이 불완전해 세부 아키텍처와 라이선스는 확인되지 않습니다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/": {
-   "id": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
-   "title": "Micron and Apple expand partnership with American-made memory",
-   "link": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
-   "published": "2026-12-16T23:29:14+09:00",
-   "summary": [
-    "Article URL: https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/ Comments URL: https://news.ycombinator.com/item?id=50920167 Points: 224 # Comments: 84"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://arxiv.org/abs/2612.23815": {
-   "id": "https://arxiv.org/abs/2612.23815",
-   "title": "Decoupling the Unix Dynamic Linker from the C Library",
-   "link": "https://arxiv.org/abs/2612.23815",
-   "published": "2026-12-16T23:01:47+09:00",
-   "summary": [
-    "Article URL: https://arxiv.org/abs/2612.23815 Comments URL: https://news.ycombinator.com/item?id=50919789 Points: 140 # Comments: 46"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://news.hada.io/topic?id=39129": {
    "id": "https://news.hada.io/topic?id=39129",
@@ -1078,19 +866,6 @@
    "score": 5,
    "sent": true
   },
-  "https://sebastian.io/blog/tracking-ios-storage-system-data": {
-   "id": "https://sebastian.io/blog/tracking-ios-storage-system-data",
-   "title": "What's using all my System Data on iOS?",
-   "link": "https://sebastian.io/blog/tracking-ios-storage-system-data",
-   "published": "2026-12-17T01:00:10+09:00",
-   "summary": [
-    "Article URL: https://sebastian.io/blog/tracking-ios-storage-system-data Comments URL: https://news.ycombinator.com/item?id=50921498 Points: 108 # Comments: 37"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://www.dailysecu.com/news/articleView.html?idxno=210296": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210296",
    "title": "광안이앤씨 해킹 사고 발생…주민등록번호·계좌번호 등 개인정보 유출 가능성",
@@ -1283,22 +1058,6 @@
     "대전시는 운영대행 3사와 긴급회의를 열어 사고대응반을 가동했고, 나이스정보통신은 서버 60대를 점검 중이다. 대전시는 운영대행사의 보안 의무 이행과 계약상 책임을 검토하고 특별점검을 시행할 계획이다. 압축파일이 만들어진 경위와 공격자의 접근 범위가 핵심 쟁점이다."
    ],
    "source": "데일리시큐",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73330": {
-   "id": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73330",
-   "title": "Apache Tomcat 제품 보안 업데이트 권고",
-   "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73330",
-   "published": "2026-12-17T00:00:00+09:00",
-   "summary": [
-    "KISA는 Apache 재단이 Tomcat 제품의 취약점을 해결한 보안 업데이트를 발표했다며 영향을 받는 버전을 쓰는 사용자에게 최신 버전으로 업데이트할 것을 권고했다.",
-    "공지된 취약점은 총 17건으로, 인증 없는 키 교환, 부적절한 동기화, HTTP 요청·응답 스머글링(2건), 유효 수명 이후 메모리 미해제(3건), 버퍼 과다 읽기, 자원 소비 통제 미흡, 대체 경로를 이용한 인증 우회, 인증 알고리즘 구현 오류, 민감정보의 외부 노출 등 다양한 유형이 포함됐다.",
-    "영향 버전과 해결 버전은 제품 라인별로 제시됐다. Tomcat 11.0.28 이상 11.0.30 미만은 11.0.30 이상으로, 10.1.x 계열은 10.1.63 이상으로, 9.0.x 계열은 9.0.125 이상으로 올려야 한다. 본문이 중간에 끊겨 일부 CVE의 영향 버전 정보는 확인되지 않는다.",
-    "HTTP 처리와 인증 관련 취약점이 다수여서 외부에 노출된 Tomcat 서버를 우선 업데이트해야 한다. 특히 HTTP 스머글링과 인증 우회 취약점은 우회 공격으로 이어질 수 있어 즉시 조치가 필요하다."
-   ],
-   "source": "KISA",
    "cat": "security",
    "score": 5,
    "sent": true
@@ -1499,19 +1258,6 @@
    "score": 4,
    "sent": true
   },
-  "https://tech.kakao.com/posts/856": {
-   "id": "https://tech.kakao.com/posts/856",
-   "title": "지갑 속에 남는 행사, AI 에이전트와 만든 if(kakao)26 디지털카드",
-   "link": "https://tech.kakao.com/posts/856",
-   "published": "2026-12-17T00:00:00+09:00",
-   "summary": [
-    "카카오 참가자 플랫폼에서 if(kakao)26 디지털카드의 기획·운영·QA를 맡았던 jay.now입니다. 지난해 if(kakao)25에서 디지털카드는 현장에서 한 장 발급받는 체크인 겸 입장권이었습니다. 올해 if(kakao)26에서는 이것이 입장권부터 세션 참석, 네트워킹, 경품 교환까지, 행사의 모든 참여가 카카오톡 지갑에 남는 경험으로 확장됐습니다. 디지털카드는 여러 조직이 함께 만든 결과물입니다. 카드 플랫폼과 기획 지원은 지갑서비스 스쿼드가 맡..."
-   ],
-   "source": "카카오",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
   "https://www.dailysecu.com/news/articleView.html?idxno=210313": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210313",
    "title": "달파, 데이터브릭스-AWS와 파트너십 확보...기업 AX 사업·소셜 월드모델 연구 강화",
@@ -1584,21 +1330,6 @@
    "source": "THN",
    "cat": "security",
    "score": 5,
-   "sent": true
-  },
-  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73331": {
-   "id": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73331",
-   "title": "Cisco 제품 보안 업데이트 권고",
-   "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73331",
-   "published": "2026-12-17T00:00:00+09:00",
-   "summary": [
-    "Cisco는 자사 제품의 취약점을 해결한 보안 업데이트를 발표했고, 영향을 받는 버전을 사용하는 이용자에게 최신 버전으로의 업데이트를 권고한다. 대상은 Secure Firewall ASA와 Secure Firewall Threat Defense(FTD)다.",
-    "CVE-2026-131524는 힙 기반 버퍼 오버플로 취약점이며, ASA 9.16 (9.16.4.103 미만)은 9.16.4.103, FTD 7.4 (7.4.8 미만)는 7.4.8, FTD 10.0 (10.0.2 미만)은 10.0.2로 업데이트해야 한다. CVE-2026-131525는 보안 토큰 할당 제한 미흡 취약점으로, ASA 9.20(9.20.4.54 미만)은 9.20.4.54, ASA 9.22(9.22.3.50 미만)는 9.22.3.50, FTD 7.4는 7.4.13 또는 7.4.12-HZ-3 핫픽스, FTD 7.6은 7.6.11 또는 7.6.10-ES-1 핫픽스로 대응한다.",
-    "일부 구버전은 해결 버전이 없어 상위 버전으로 마이그레이션해야 하며, 세부 버전별 조치는 Cisco 보안 권고 원문을 기준으로 적용해야 한다. 문의는 한국인터넷진흥원 사이버민원센터(국번없이 118)로 가능하다."
-   ],
-   "source": "KISA",
-   "cat": "security",
-   "score": 4,
    "sent": true
   },
   "https://news.hada.io/topic?id=39160": {
@@ -6134,19 +5865,6 @@
    "score": 0,
    "sent": false
   },
-  "https://mylesmarino.com/posts/ibm": {
-   "id": "https://mylesmarino.com/posts/ibm",
-   "title": "The Missing IBM Slides",
-   "link": "https://mylesmarino.com/posts/ibm",
-   "published": "2026-12-16T23:06:04+09:00",
-   "summary": [
-    "Article URL: https://mylesmarino.com/posts/ibm Comments URL: https://news.ycombinator.com/item?id=50919853 Points: 106 # Comments: 8"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://www.dailysecu.com/news/articleView.html?idxno=210372": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210372",
    "title": "미국·우크라이나 에너지시설 제어망 침해 지원한 러시아인에 징역 100개월",
@@ -6257,6 +5975,92 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39307": {
+   "id": "https://news.hada.io/topic?id=39307",
+   "title": "링광, 직접 만든 앱을 ‘위챗 모멘트’처럼 공유하는 피드 선보여… ‘1인 앱’ 시대가 열릴까?",
+   "link": "https://news.hada.io/topic?id=39307",
+   "published": "2026-12-19T22:53:51+09:00",
+   "summary": [
+    "앤트그룹의 링광(灵光)은 사용자가 직접 만든 앱을 올리고 다른 사람이 피드에서 바로 실행할 수 있는 소셜 공간 '링광취안(灵光圈)'을 출시했다. 코딩 지식이 없는 사람도 원하는 기능을 자연어로 설명하면 앱을 만들 수 있는 '의도 기반 프로그래밍(Wish Coding)'이 핵심이다.",
+    "링광에서 만들어진 플래시 앱(闪应用)은 3,000만 개를 넘었고, 감정 표현용 미니게임부터 개인 맞춤 생활 도구까지 종류가 다양하다. 좋아요와 댓글 외에 2차 창작과 공동 편집도 가능해 다른 사용자의 앱을 바탕으로 개선하는 흐름이 생긴다.",
+    "앱 제작과 배포의 진입 장벽을 낮춰 '1인 앱' 시대의 가능성을 보여준다. 다만 실제 사용자 규모, 수익 구조, 보안 검증 방식 등 세부 정보는 본문에 나와 있지 않다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39306": {
+   "id": "https://news.hada.io/topic?id=39306",
+   "title": "Reid Hoffman: AI는 어떻게 경제 전반으로 확산될까",
+   "link": "https://news.hada.io/topic?id=39306",
+   "published": "2026-12-19T22:52:17+09:00",
+   "summary": [
+    "Reid Hoffman은 AI가 모든 산업을 한꺼번에 바꾸기보다 소프트웨어로 처리할 수 있는 업무부터 먼저 바뀌며, 산업별 확산 속도에 큰 차이가 날 것으로 전망한다.",
+    "코딩 에이전트는 빠르게 발전했지만 일반 기업에서는 에이전트 활용이 팀 전체로 확산되지 못하고 개인 단위에 머무는 경우가 많다.",
+    "한 배관 서비스 업체는 AI로 통상 4~5일 걸리던 견적 제공 시간을 1시간 이내로 줄이는 목표를 세웠다. 현장 작업을 자동화하지 않아도 업무 프로세스 개선만으로 경쟁력을 높일 수 있다는 사례다. 개발자의 핵심 역량이 언어 숙련도에서 여러 에이전트를 관리하는 능력으로 옮겨갈 것이라는 방향이 제시되지만, 본문이 중간에 끊겨 상세 내용은 제한적이다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/": {
+   "id": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
+   "title": "GitHub 버그 리포트에 가짜 수정안 위장…Codex·Claude Code 겨냥 악성코드 유포",
+   "link": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
+   "published": "2026-12-20T00:26:32+09:00",
+   "summary": [
+    "위협 행위자들이 GitHub 버그 리포트마다 맞춤형 가짜 수정안 댓글을 달아, 사용자가 PowerShell 명령을 실행해 악성코드를 설치하도록 유도하고 있다. 댓글은 OpenAI Codex, Anthropic Claude Code 저장소를 비롯한 여러 프로젝트에서 발견됐다.",
+    "BleepingComputer 조사에서 36개 계정이 45개 저장소에 작성한 악성 댓글 50개가 확인됐다. 대상에는 Codex, Claude Code, Bambu Studio, 프록시 클라이언트 v2rayN이 포함됐고, Audacity의 댓글은 관리자가 신고 후 삭제했다. 댓글은 원본 오류 문자열과 버전 번호를 재활용해 그럴듯하게 작성됐다.",
+    "명령은 도메인을 조각으로 조합해 숨긴 뒤 메모리에서 원격 스크립트를 실행하며, 이후 두 번째 서버에서 ZIP을 받아 WinObj로 위장한 runtime.exe를 실행한다. 최종 페이로드는 아직 확인되지 않았고, VirusTotal에서는 7개 보안업체만 해당 도메인을 악성으로 분류했다. Claude Code 이슈 제보자는 명령 실행 후 문제가 사라졌다고 답해 실제 피해 가능성이 있으므로, 출처가 불분명한 수정 명령은 실행하지 않아야 한다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/": {
+   "id": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+   "title": "코나미, 2003년부터 최대 224만 계정 정보 유출 침해 사고 공개",
+   "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+   "published": "2026-12-20T00:17:34+09:00",
+   "summary": [
+    "일본 게임사 코나미는 온라인 스토어 Konami Style 시스템이 해킹되어 2003년 7월 24일부터 2026년 12월 16일 사이의 고객 데이터가 유출됐다고 발표했다. 회원 등록 정보 최대 224만 건과 배송 거래 기록 최대 600만 건이 영향을 받았다.",
+    "유출 가능 항목은 이름, 생년월일, 전화번호, 주소, 이메일, 구매 이력, 로그인 ID이며 비밀번호는 포함되지 않았다. 신용카드 정보는 유출되지 않았다고 밝혔다. 배송 기록에는 이름, 전화번호, 주소만 포함되며, 이미 판매된 디지털 게임 코드도 탈취됐을 수 있다.",
+    "코나미는 공격자를 차단하고 서비스를 중단했으며 일본 개인정보보호위원회에 신고했다. 이메일로 개별 안내할 예정이며, 회사를 사칭한 메일의 URL 접속이나 개인정보 회신을 피하라고 당부했다. 최근 캡콤(1,170만 계정), 세가(220만 구독자) 등 일본 게임사 유출이 잇따르고 있어 이용자 주의가 필요하다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://twitter.com/mark_k/status/2134189805395120497": {
+   "id": "https://twitter.com/mark_k/status/2134189805395120497",
+   "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+   "link": "https://twitter.com/mark_k/status/2134189805395120497",
+   "published": "2026-12-19T23:06:24+09:00",
+   "summary": [
+    "Article URL: https://twitter.com/mark_k/status/2134189805395120497 Comments URL: https://news.ycombinator.com/item?id=50965083 Points: 261 # Comments: 73"
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/": {
+   "id": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
+   "title": "The Wastefulness of Tech",
+   "link": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
+   "published": "2026-12-19T22:30:02+09:00",
+   "summary": [
+    "Article URL: https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/ Comments URL: https://news.ycombinator.com/item?id=50964784 Points: 213 # Comments: 122"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
    "sent": false
   }
  },
