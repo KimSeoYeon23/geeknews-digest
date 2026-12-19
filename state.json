@@ -1,166 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=39085": {
-   "id": "https://news.hada.io/topic?id=39085",
-   "title": "CI 속도를 3배 높인 방법",
-   "link": "https://news.hada.io/topic?id=39085",
-   "published": "2026-12-16T10:00:04+09:00",
-   "summary": [
-    "Glass 개발팀은 두 달 만에 전체 CI 빌드 시간을 6분에서 1분 50초로 단축 했으며, 프론트엔드만 변경하면 약 50초 만에 모든 검사 결과를 받음",
-    "한 달치 실행 기록을 분석해 오래 걸리는 테스트 파일을 쪼개고, 테스트를 여러 머신에 분산하고, 독립적인 작업을 병렬화하는 것만으로 빌드 시간을 절반으로 단축"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=39083": {
-   "id": "https://news.hada.io/topic?id=39083",
-   "title": "AI 시대의 보안 전략 - 취약점을 하나씩 고치는 것보다 유형 자체를 없애는 게 더 쉬워졌다",
-   "link": "https://news.hada.io/topic?id=39083",
-   "published": "2026-12-16T09:50:02+09:00",
-   "summary": [
-    "《Staff Engineer》의 저자이자 Imprint CTO인 Will Larson은 AI의 발전으로 개별 취약점을 모두 수정하는 것보다 특정 유형의 취약점 자체를 설계로 없애는 게 더 쉬워졌다 고 봄",
-    "AI로 공격 비용이 낮아지고 공격 대상도 확대되고 있지만, 방어자 역시 같은 기술을 활용할 수 있고 자사 시스템 전반의 코드와 인프라 구성에 접근할 수 있다는 이점이 있음"
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39082": {
-   "id": "https://news.hada.io/topic?id=39082",
-   "title": "메이커의 시간표, 에이전트의 시간표 - AI로 코딩은 빨라졌는데 왜 더 바빠졌을까?",
-   "link": "https://news.hada.io/topic?id=39082",
-   "published": "2026-12-16T09:41:01+09:00",
-   "summary": [
-    "AI 코딩 도구로 코드 작성은 빨라졌지만, 여러 작업을 동시에 열어두고 사람의 개입 시점을 기다리며 하루를 잘게 쪼개 쓰는 ‘에이전트의 시간표’가 새로운 업무 리듬으로 등장했다는 문제 제기다.",
-    "같은 코드베이스에서 엔지니어 수백 명의 PR 수천 개를 전년과 비교했더니, 이미 7개 이상의 PR을 열어둔 상태에서 새로 만든 PR의 비중이 1.5%에서 30%로 급증했다. 한 엔지니어는 최대 30개의 PR을 동시에 진행하기도 했다.",
-    "개별 사례에서 PR이 가장 오래 머문 단계는 작성자의 후속 작업을 기다리는 초안 상태였다. 병합된 PR 수와 코드 줄 수는 함께 늘었지만, 리뷰와 맥락 전환 비용이 병목으로 쌓이는 구조가 드러났다.",
-    "실무적으로는 에이전트를 많이 띄우는 것만으로 생산성이 오르지 않으며, 사람의 검토 능력과 전환 비용을 관리하는 것이 팀 운영의 핵심 과제가 된다는 시사점을 준다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39081": {
-   "id": "https://news.hada.io/topic?id=39081",
-   "title": "ACE Music V1 Flash - 노트북에서 최대 10분짜리 노래를 생성하는 AI 모델",
-   "link": "https://news.hada.io/topic?id=39081",
-   "published": "2026-12-16T09:40:02+09:00",
-   "summary": [
-    "개인용 컴퓨터에서 실행할 수 있도록 최적화된 음악 생성 모델이다. 텍스트 설명과 가사만 입력하면 완성된 노래를 만들 수 있다.",
-    "한국어를 포함한 30개 언어의 보컬과 연주곡을 지원하며, 최대 10분 길이의 48kHz 스테레오 음악을 생성한다. 곡 전체가 끝나기를 기다리지 않고 생성되는 음악을 실시간으로 들을 수 있다.",
-    "개발팀 측정 기준으로 첫 소리가 나오기까지 RTX 5090에서 4.4초, M5 Max에서 10.7초가 걸린다. 멜로디와 코드는 ABC 표기법 악보로 먼저 생성되어 사용자가 수정한 뒤 음악으로 완성하는 흐름이다.",
-    "기존 곡을 입력해 커버곡을 만드는 기능도 소개되어 있다. 로컬에서 돌아가는 모델이라 클라우드 사용료와 데이터 전송 부담 없이 창작 도구로 활용할 여지가 크다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39079": {
-   "id": "https://news.hada.io/topic?id=39079",
-   "title": "Clipy - 버그를 화면 녹화로 보여주면 AI 코딩 에이전트가 이해하는 도구",
-   "link": "https://news.hada.io/topic?id=39079",
-   "published": "2026-12-16T09:30:02+09:00",
-   "summary": [
-    "버그를 말로 설명하면서 화면을 녹화하면, AI 코딩 에이전트가 분석할 수 있는 형태로 자동 변환해 주는 오픈소스 화면 녹화 도구다. 텍스트만으로 재현이 어려운 UI 문제를 전달하는 데 초점을 둔다.",
-    "음성을 텍스트로 변환하고 마우스 클릭, 화면 강조, 그림 등을 기준으로 주요 장면과 스크린샷을 추출한다. 음성 전사와 장면 추출은 로컬에서 처리하며 Apple 음성 인식, Parakeet, Whisper를 활용한다.",
-    "녹화 링크나 파일을 Claude Code, Codex, Cursor 등에 전달해 버그 분석이나 UI 수정을 요청할 수 있으며, MCP 서버를 통해 여러 AI 클라이언트와 연동된다. 회원가입 없이 볼 수 있는 공유 링크로 대화 내용, 요약, 주요 장면을 함께 제공한다.",
-    "재현 절차를 글로 정리하는 시간을 줄여 QA와 개발자 사이의 전달 비용을 낮출 수 있다. 다만 화면이 그대로 녹화되므로 민감한 정보가 포함되지 않도록 공유 링크 관리에 주의가 필요하다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39078": {
-   "id": "https://news.hada.io/topic?id=39078",
-   "title": "MNT Research의 AI 정책",
-   "link": "https://news.hada.io/topic?id=39078",
-   "published": "2026-12-16T09:08:23+09:00",
-   "summary": [
-    "MNT Research는 오픈소스 소프트웨어와 하드웨어 기여물에 생성형 AI나 대규모 언어 모델 (LLM)이 만든 내용을 일부라도 넣지 말 것을 요청함",
-    "무리하게 생산성을 높이기보다 커뮤니티와 함께 기술의 작동 원리를 이해하는 일 과 사람 간의 신뢰 를 더 중요하게 여김"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39077": {
-   "id": "https://news.hada.io/topic?id=39077",
-   "title": "Oracle VirtualBox, 막을 내릴 조짐",
-   "link": "https://news.hada.io/topic?id=39077",
-   "published": "2026-12-16T09:05:23+09:00",
-   "summary": [
-    "Oracle의 오픈소스 가상화 소프트웨어 VirtualBox 에서 핵심 개발자들이 잇따라 퇴사하고 개발 활동이 급감함",
-    "9월 말 부터 커밋이 급격히 줄었으며, 이후에는 주로 한 명이 번들 라이브러리 업데이트 등 기본 유지보수 작업을 맡고 있음"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://openintelligence.foundation/protect-open-models/": {
-   "id": "https://openintelligence.foundation/protect-open-models/",
-   "title": "오픈 모델 보호를 위한 미국 의회 공개서한 및 청원",
-   "link": "https://openintelligence.foundation/protect-open-models/",
-   "published": "2026-12-16T09:36:57+09:00",
-   "summary": [
-    "오픈 모델의 공개 생태계를 보호해 달라는 공개 서한과 청원이 미국 의회를 대상으로 게시되었으며, 원문은 openintelligence.foundation에 올라와 있다.",
-    "Hacker News에서 212 포인트와 댓글 72개를 얻으며 관심을 모았다.",
-    "본문에는 청원의 구체적인 요구사항과 법안 내용이 포함되어 있지 않아 세부 쟁점은 확인되지 않는다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.youtube.com/watch?v=1Lka-hNXP74": {
-   "id": "https://www.youtube.com/watch?v=1Lka-hNXP74",
-   "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
-   "link": "https://www.youtube.com/watch?v=1Lka-hNXP74",
-   "published": "2026-12-16T09:26:59+09:00",
-   "summary": [
-    "Article URL: https://www.youtube.com/watch?v=1Lka-hNXP74 Comments URL: https://news.ycombinator.com/item?id=50912948 Points: 126 # Comments: 26"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210271": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210271",
-   "title": "스틸리언-신한금융지주, AX 시대 금융보안 인재 양성 맞손…실전형 보안 역량 강화",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210271",
-   "published": "2026-12-16T10:00:41+09:00",
-   "summary": [
-    "AI 보안 전문기업 스틸리언(대표 박찬암)이 신한금융지주와 손잡고 인공지능 전환(AX) 시대에 대응할 금융보안 전문인재 양성에 나선다. 금융권에 특화된 보안 연구부터 실무 교육훈련, 채용 연계, 주요 금융 서비스 취약점 점검까지 협력 범위를 확대한다.스틸리언은 지난 15일 서울 중구 신한금융지주 본사에서 박찬암 스틸리언 대표와 최혁재 신한금융지주 AX·디지털부문장 등이 참석한 가운데 ‘금융보안 인재 육성을 위한 업무협약(MOU)’을 체결했다고 16일 밝혔다.이번 협약은 금융권의 AI 도입이 가속화되고 AI를 활용한 사이버 공격이 고"
-   ],
-   "source": "데일리시큐",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://toss.tech/article/webrtc-video-verification": {
-   "id": "https://toss.tech/article/webrtc-video-verification",
-   "title": "은행 망 안에서 WebRTC로 영상 인증 시스템 만들기",
-   "link": "https://toss.tech/article/webrtc-video-verification",
-   "published": "2026-12-16T10:00:00+09:00",
-   "summary": [
-    "은행 상담원은 전화 문의 때 고객 본인 여부를 영상으로 확인하는 영상 인증 업무를 수행한다. 토스뱅크는 이를 자체 시스템 ‘헬프밋’으로 직접 구축해 평일 하루 220~260건을 처리하고 있으며, 상담 화면과 흐름을 자사 일정에 맞추고 상담 화면 안에서 영상을 보기 위해 내재화했다.",
-    "요구사항은 고객 영상만 한 방향으로 받고 녹화와 화면 캡처를 상담 이력에 남기는 것이었다. 은행 망은 외부, 서비스, 내부 구간으로 나뉘어 구간마다 방화벽 신청과 보안 검토가 필요했고, 녹화 누락 금지, 외부 미디어 서버에 녹화 파일 미보관, 통신망 무관 연결, 무중단 배포의 네 가지 조건을 지켜야 했다.",
-    "P2P 방식으로는 녹화를 상담원 브라우저에 맡겨야 해서 불가능했기에 SFU(Selective Forwarding Unit) 방식의 미디어 서버를 도입했다. 오픈소스 두 후보 중 붙일 구성 요소가 적은 쪽을 골랐고, 미디어 서버는 서비스 구간 VM에, 녹화기는 내부에 두었다. Kubernetes는 ICE 후보로 실제 주소를 알려야 하는 WebRTC 특성상 제외했다.",
-    "기본 설정으로는 상담원 연결이 실패했는데, 중계 기능이 외부용 주소로 SFU를 찾으려다 생긴 문제였고 내부용 주소 후보를 함께 알리도록 바꿔 해결했다. TCP 포트를 비워 두면 기본 포트가 채워진다는 점도 소스에서 확인했으며, 이후 설정 변경은 실제로 알려지는 후보 목록으로 검증하는 방식을 택했다."
-   ],
-   "source": "토스",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=39094": {
    "id": "https://news.hada.io/topic?id=39094",
    "title": "RTINGS, TV 펌웨어에서 자사 이름을 명시하고 테스트 때만 성능을 높이는 코드 발견 [영상]",
@@ -188,65 +27,6 @@
    "cat": null,
    "score": 0,
    "sent": false
-  },
-  "https://news.hada.io/topic?id=39092": {
-   "id": "https://news.hada.io/topic?id=39092",
-   "title": "미국 의회에 보내는 공개서한과 공개 청원: 오픈소스와 오픈웨이트 AI 보호 촉구",
-   "link": "https://news.hada.io/topic?id=39092",
-   "published": "2026-12-16T10:41:18+09:00",
-   "summary": [
-    "연구자, 엔지니어, 기업가, 교육자 등이 미국 의회에 공개서한과 공개 청원을 보내 오픈소스와 오픈웨이트 AI를 보호할 것을 촉구하고, 현재 발의된 TRACE Act에 반대하고 있다.",
-    "초당적으로 발의된 TRACE Act(H.R. 11301)는 온라인 플랫폼이 지정된 외국산 AI 모델과 그 파생 모델의 업로드·다운로드 기록에 이용자 신원을 연결해 보관하도록 요구한다.",
-    "소스 코드와 익명 표현을 보호한 판례에 비춰 신원 등록 의무가 미국 수정헌법 제1조에 위배될 소지가 있으나, AI 모델 가중치의 헌법적 지위는 아직 확정되지 않았다. 개방형 AI의 독립 연구와 저비용 첨단 기술 이용이 위축될 수 있다는 우려가 제기된다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39091": {
-   "id": "https://news.hada.io/topic?id=39091",
-   "title": "Gemini Decision 2 - 멀티모달 입력과 긴 문맥을 더 빠르고 정확하게 평가하는 의사결정 모델",
-   "link": "https://news.hada.io/topic?id=39091",
-   "published": "2026-12-16T10:38:18+09:00",
-   "summary": [
-    "Google은 생성형 모델과 달리 하나의 입력에 대해 수백 개의 질문을 한 번에 평가해 선택지별 확률 점수를 반환하는 의사결정 모델 Gemini Decision 2를 출시했다. 텍스트, 이미지, 오디오, 동영상, PDF를 직접 처리하며 Google AI Studio와 Gemini for business에서 공개됐다.",
-    "Artificial Analysis Decision Index에서 이전 모델보다 13점 오른 79점으로 공동 1위를 기록했고, API 전체 지연 시간은 120~170ms로 줄었다. 최대 256K 토큰 분량의 긴 문맥을 처리할 수 있다.",
-    "문서 검토, 이미지와 동영상 판별, 에이전트의 도구 선택 등 분류형 판단 작업에 적합해 실무 자동화 파이프라인에 활용하기 좋다. 다만 본문이 끊겨 세부 가격과 학습 데이터 정보는 확인되지 않는다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39090": {
-   "id": "https://news.hada.io/topic?id=39090",
-   "title": "네이버 AI 에이전트 서비스, 버드 출시",
-   "link": "https://news.hada.io/topic?id=39090",
-   "published": "2026-12-16T10:34:28+09:00",
-   "summary": [
-    "네이버가 개발해 공개한 AI 에이전트 서비스 「버드」가 출시됐다.",
-    "공개 대기열에 등록하거나 초대장을 통해 회원가입할 수 있으며, 순차적으로 이용이 열린다.",
-    "서비스 안내 URL은 bird.naver.com과 네이버 도움말 페이지에서 확인할 수 있다. 본문에는 기능과 요금 등 구체 정보가 없어 추가 내용은 확인되지 않는다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39088": {
-   "id": "https://news.hada.io/topic?id=39088",
-   "title": "AI 에이전트 시대, 버티컬 AI의 진짜 해자는 무엇인가?",
-   "link": "https://news.hada.io/topic?id=39088",
-   "published": "2026-12-16T10:30:02+09:00",
-   "summary": [
-    "AI 에이전트가 제품 개발과 데이터 이전에 드는 시간을 크게 줄이면서, 기능 선점과 플랫폼 종속 처럼 한 번 구축해 두면 오래 유지되던 경쟁 우위가 약해지고 있음",
-    "Podium은 경쟁사 ServiceTitan에서 고객을 이전하는 데 걸리는 시간을 에이전트 도입으로 3~4개월에서 평균 1개월 로 단축했으며, 대형 고객 한 곳은 3일 만에 이전을 완료함"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210278": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210278",
@@ -790,35 +570,6 @@
    "cat": "security",
    "score": 3,
    "sent": true
-  },
-  "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/": {
-   "id": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
-   "title": "LLM 기반 무손실 압축 속도 향상: ilogs 공개",
-   "link": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
-   "published": "2026-12-16T10:42:12+09:00",
-   "summary": [
-    "Voyage AI는 에이전트 로그가 빠르게 늘어나 저장 비용이 커지는 문제를 배경으로 제시한다. OpenAI가 HuggingFace 사고 때 보고한 에이전트 로그는 위키백과 전체 텍스트의 약 10,000배 크기였다고 전하며, 기존 LLM 기반 압축기는 H100에서 1GB를 처리하는 데 몇 시간에서 몇 주가 걸린다고 지적한다.",
-    "해결책으로 제시된 ilogs는 Qwen3-0.6B-Base 모델을 가지치기(pruning)와 치유(healing)로 줄여 더 빠른 LM을 만들고, 모델과 엔진을 함께 최적화했다. 압축 해제 시 토큰을 하나씩 디코딩해야 하는 문제를 해결하기 위해 추측 및 병렬화 기법을 개발했다고 설명한다.",
-    "평가 데이터는 PairLogs의 코딩 세션 6개(OpenCode, Claude Code, Codex 각 2개씩)와 enwik8 위키백과 슬라이스 8개(각 약 1MB)로 구성되었다. 비교 대상은 gzip, zstd, xz, brotli 등 고전 압축기와 17개 신경망 압축기이며, 결과는 1GB로 외삽했다.",
-    "저자들은 ilogs가 기존 기준선 대비 파레토 우위를 보인다고 주장한다. 다만 결과는 1MB 규모 샘플에서 얻은 추정치이고 1GB 수치는 외삽이므로, 실제 대용량 환경에서 검증이 더 필요하다는 점을 감안해야 한다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.aeaweb.org/articles?id=10.1257%2Faer.20231366": {
-   "id": "https://www.aeaweb.org/articles?id=10.1257%2Faer.20231366",
-   "title": "Hospital closures cut patient mortality by shifting patients to better hospitals",
-   "link": "https://www.aeaweb.org/articles?id=10.1257%2Faer.20231366",
-   "published": "2026-12-16T09:03:43+09:00",
-   "summary": [
-    "Article URL: https://www.aeaweb.org/articles?id=10.1257/aer.20231366 Comments URL: https://news.ycombinator.com/item?id=50912733 Points: 137 # Comments: 89"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://news.hada.io/topic?id=39115": {
    "id": "https://news.hada.io/topic?id=39115",
@@ -6255,6 +6006,193 @@
     "화면 요소는 보이는 모양 그대로 부릅니다. 툴팁은 “마우스를 올리면 뜨는 설명”, 토스트는 “잠깐 떴다 사라지는 알림”으로 씁니다."
    ],
    "source": "요즘IT",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39276": {
+   "id": "https://news.hada.io/topic?id=39276",
+   "title": "Anthropic이 같은 제품을 직접 만든다면, 스타트업은 어떻게 이길 수 있을까?",
+   "link": "https://news.hada.io/topic?id=39276",
+   "published": "2026-12-19T10:20:02+09:00",
+   "summary": [
+    "금융팀용 AI 도구를 만드는 스타트업 Windkey의 창업자 Abraham Thomas는 Anthropic과 OpenAI도 노리는 큰 시장에서 스타트업이 살아남을 방법을 정리했다. 대형 모델 기업이 같은 제품을 직접 내놓는 상황이 배경이다.",
+    "Claude Code는 소프트웨어 엔지니어들이 매일 직접 쓰며 다듬은 제품이라, 다른 산업에서 비슷한 성과를 내려면 현장마다 다른 예외 상황과 업무 관행을 파악해야 한다.",
+    "스타트업은 작업별로 여러 회사의 모델을 조합하고, 더 나은 모델이 나올 때마다 교체하는 방식으로 모델 기업 간 경쟁을 제품 개선에 활용할 수 있다. Claude로 업무 도구를 직접 만든 한 CFO도 회사가 커지면서 장애 감지와 보안 문제를 고민했다는 사례가 소개된다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39275": {
+   "id": "https://news.hada.io/topic?id=39275",
+   "title": "2026 AI 보고서 - AI 기업은 빠르게 성장하지만 수익성은 어떻게 확보할까?",
+   "link": "https://news.hada.io/topic?id=39275",
+   "published": "2026-12-19T10:10:02+09:00",
+   "summary": [
+    "Battery Ventures의 2026 AI 현황 보고서 에 따르면 AI 선도 기업이 연환산 매출 10억 달러에 도달하는 데 걸린 시간은 인터넷과 클라우드 선도 기업의 3분의 1, 당시 직원 수는 5분의 1 수준이었음",
+    "AI 기업은 시장 수요를 확인한 뒤에도 모델 추론 비용과 고객사에 엔지니어를 배치하는 비용 을 낮춰야 사업 규모를 키울 수 있다고 분석함"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39274": {
+   "id": "https://news.hada.io/topic?id=39274",
+   "title": "AI 시대에 뛰어난 엔지니어가 되는 법 - 미첼 하시모토는 어떤 코드를 직접 읽을까? [영상]",
+   "link": "https://news.hada.io/topic?id=39274",
+   "published": "2026-12-19T10:00:03+09:00",
+   "summary": [
+    "HashiCorp 공동 창업자이자 Ghostty 개발자인 Mitchell Hashimoto는 AI 시대에는 신입 엔지니어도 관리자처럼 일을 맡기고 어느 지점에 직접 개입할지 판단해야 한다고 본다.",
+    "AI가 작성한 코드를 얼마나 읽을지는 요구사항이 얼마나 명확한지, 결과를 독립적으로 검증할 수 있는지에 따라 달라진다. 터미널 앱 Rex의 Swift 바인딩처럼 다른 구현과 동작을 대조할 수 있는 코드는 거의 읽지 않는다.",
+    "반면 여러 제품의 기반인 libghostty는 모든 변경을 검토하며, AI 작성 코드에서 거의 매번 논리적 문제를 발견한다고 한다. 수십 개의 에이전트를 동시에 돌리는 환경에서도 검증 기준을 정하는 일이 엔지니어의 핵심 역할이 된다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39270": {
+   "id": "https://news.hada.io/topic?id=39270",
+   "title": "하루 100만 개가 넘는 샌드박스를 실행하는 Microsoft AI 에이전트 플랫폼의 내부 구조",
+   "link": "https://news.hada.io/topic?id=39270",
+   "published": "2026-12-19T09:50:03+09:00",
+   "summary": [
+    "Microsoft는 AI 에이전트를 위해 하루 100만 개가 넘는 샌드박스를 실행하며, Agent 365로 5,000만 개 이상의 에이전트를 관리하고 있다. 대규모 에이전트 운영에서 통제 체계가 핵심 과제가 되었다는 배경이다.",
+    "에이전트가 잘못된 지시를 따르더라도 권한이나 평가 기준을 스스로 바꿀 수 없도록 통제 장치를 에이전트 바깥에 둔다. Windows 11의 MXC는 접근 가능한 파일과 네트워크를 제한한다.",
+    "Azure의 Agent Grid는 단기 인증서로 호출 주체를 확인하고 샌드박스 밖에서 도구 호출을 검사한다. PostgreSQL 기반 HorizonDB는 쓰기 주 서버를 하나로 유지하면서 로그 복제와 테이블 갱신을 스토리지 계층에서 처리하는 구조를 택했다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39269": {
+   "id": "https://news.hada.io/topic?id=39269",
+   "title": "Luigi Mangione, 징역 35년 선고받아",
+   "link": "https://news.hada.io/topic?id=39269",
+   "published": "2026-12-19T09:41:44+09:00",
+   "summary": [
+    "미국 연방법원이 UnitedHealthcare CEO Brian Thompson을 총으로 살해한 Luigi Mangione에게 살해 목적의 스토킹 혐의 2건 으로 징역 35년 5개월 을 선고함",
+    "검찰과 피해자 유족은 종신형 을, 변호인단은 최대 25년형을 요청했으며, 재판부는 범행이 테러에 해당한다는 검찰의 주장을 받아들이지 않음"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39268": {
+   "id": "https://news.hada.io/topic?id=39268",
+   "title": "Kandinsky ImageSR 2.0 - 이미지 화질을 개선하고 최대 4배까지 확대하는 AI 모델",
+   "link": "https://news.hada.io/topic?id=39268",
+   "published": "2026-12-19T09:40:02+09:00",
+   "summary": [
+    "저해상도 이미지의 디테일을 복원하고 해상도를 높이는 오픈소스 이미지 초해상도(Super-Resolution) 모델이다. 흐릿한 이미지를 선명하게 만들거나 확대할 때 쓸 수 있다.",
+    "원본 해상도를 유지하며 화질만 개선하거나, 가로와 세로를 각각 2배 또는 4배로 확대할 수 있다. 원본에 새 디테일을 얼마나 더할지는 Creativity 값을 0~8단계로 조절한다.",
+    "큰 이미지는 여러 타일로 나눠 처리한다. H100 80GB GPU 테스트에서 1024×1024 이미지를 4096×4096으로 확대하는 데 최적화 적용 시 4.04초가 걸렸고, 최대 VRAM 사용량은 9.35GiB였다. Hugging Face Diffusers와 ComfyUI에서 실행할 수 있다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39267": {
+   "id": "https://news.hada.io/topic?id=39267",
+   "title": "Muse Glimmer 1.5 - Mac이나 소비자용 GPU 한 장으로 실행하는 Meta의 30B 멀티모달 모델",
+   "link": "https://news.hada.io/topic?id=39267",
+   "published": "2026-12-19T09:38:44+09:00",
+   "summary": [
+    "Meta가 코딩과 에이전트 작업에 특화한 300억 파라미터 멀티모달 모델 Muse Glimmer 1.5의 가중치를 Apache 2.0 라이선스로 공개했다. 상용 모델급 성능을 로컬 환경에서 쓸 수 있다는 점이 특징이다.",
+    "Mac이나 소비자용 GPU 한 장을 장착한 PC에서 로컬로 실행할 수 있으며, 기종에 따라 양자화 버전을 골라 쓸 수 있다. 화면을 보고 연결된 도구로 앱을 조작하거나 문서에서 정보를 추출하는 작업이 가능하다.",
+    "에이전트가 메모리를 직접 관리하고 재시작 후에도 작업 상태를 유지해 몇 시간에 걸친 작업을 이어갈 수 있다. Meta가 공개한 에이전트 평가 5종과 코딩 평가 3종에서 비교 모델 4종을 앞섰다고 밝혔다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 5,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39266": {
+   "id": "https://news.hada.io/topic?id=39266",
+   "title": "Quiet - 마크다운과 화이트보드를 결합한 가볍고 빠른 로컬 노트 앱",
+   "link": "https://news.hada.io/topic?id=39266",
+   "published": "2026-12-19T09:30:02+09:00",
+   "summary": [
+    "Rust와 GPUI로 구현한 경량·고성능 마크다운 노트 앱 으로, 모든 노트를 로컬 파일로 관리하며 글과 그림을 한 문서에서 편집 가능",
+    "Electron이나 WebView 없이 GPU로 UI를 직접 렌더링하며, 다운로드 크기는 macOS 약 18MB, Windows 약 14MB"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39264": {
+   "id": "https://news.hada.io/topic?id=39264",
+   "title": "1983년산 터미널이 드러낸 systemd의 시스템 정보 노출 문제",
+   "link": "https://news.hada.io/topic?id=39264",
+   "published": "2026-12-19T09:08:23+09:00",
+   "summary": [
+    "1983년산 ADDS Viewpoint/3A+ 터미널로 Debian을 부팅하면 알 수 없는 문자열이 쏟아지고, 로그인 후에는 Bash 프롬프트까지 뒤엉키는 현상이 확인되었다.",
+    "원인은 systemd가 설치한 Bash 스크립트로, 프롬프트를 표시하거나 명령을 실행할 때 시스템 식별자와 현재 작업 디렉터리 등을 터미널에 전달한다. 명령의 시작과 끝, 실행 환경을 알리는 OSC 3008 제어 코드를 이 터미널이 해석하지 못해 내용이 그대로 화면에 찍혔다.",
+    "같은 정보가 터미널 세션 로그에도 남을 수 있으며, 출력하는 프로그램을 인증하지 않기 때문에 터미널이 표시하는 권한이나 작업 위치가 잘못 드러날 수 있다. 시스템 정보 노출 측면에서 점검이 필요한 사례다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39263": {
+   "id": "https://news.hada.io/topic?id=39263",
+   "title": "ADHD 시뮬레이터",
+   "link": "https://news.hada.io/topic?id=39263",
+   "published": "2026-12-19T09:05:23+09:00",
+   "summary": [
+    "ADHD 당사자인 기자들의 경험과 20명과의 인터뷰 를 바탕으로 만든 시뮬레이터로, 커피 한 잔을 만들며 ADHD가 일상에 미치는 영향을 체험할 수 있음",
+    "ADHD의 핵심은 주의력 자체의 부족보다 원하는 대상에 주의를 기울이거나 그로부터 주의를 돌리기 어렵다 는 데 있음"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://modulovalue.com/blog/bugs-in-a-verified-parser/": {
+   "id": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+   "title": "Anthropic 검증 파서 Rattle에서 발견된 버그 3건",
+   "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+   "published": "2026-12-19T08:17:24+09:00",
+   "summary": [
+    "Anthropic이 연구 미리보기로 공개한 Rust 유사 언어 Rattle은 형식 검증된 파서를 갖추고 있으며, 계약과 증명은 증명 보조 도구 AnTT로 작성된다. 검증된 파서에도 버그가 있을 수 있다는 점이 쟁점이다.",
+    "파서는 명세와 일치함이 증명되었지만, 명세 문장이 저자의 의도와 다르게 쓰여 정상 프로그램이 거부되는 사례가 3건 확인되었다. 예로 #[allow(unreachable_patterns)] 같은 속성 뒤에 문자 리터럴이 오면 match 구문이 잘못 거부된다.",
+    "trait 선언에서 spec이라는 이름이 마지막 바운드로 오면 거부되고, impl Copy 반환 타입 뒤의 for \"x86-64-v3\" 대상 절도 잘못 거부된다. 형식 검증이 명세와의 일치만 보장하므로, 명세 작성 자체의 정확성도 별도로 검토해야 한다는 시사점을 준다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://immich.app/blog/v4.0.0-release": {
+   "id": "https://immich.app/blog/v4.0.0-release",
+   "title": "Immich v4.0",
+   "link": "https://immich.app/blog/v4.0.0-release",
+   "published": "2026-12-19T06:51:46+09:00",
+   "summary": [
+    "Article URL: https://immich.app/blog/v4.0.0-release Comments URL: https://news.ycombinator.com/item?id=50957839 Points: 162 # Comments: 57"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://bongo.cat/": {
+   "id": "https://bongo.cat/",
+   "title": "Bongo Cat",
+   "link": "https://bongo.cat/",
+   "published": "2026-12-19T05:06:49+09:00",
+   "summary": [
+    "Article URL: https://bongo.cat/ Comments URL: https://news.ycombinator.com/item?id=50956647 Points: 136 # Comments: 16"
+   ],
+   "source": "HN",
    "cat": null,
    "score": 0,
    "sent": false
