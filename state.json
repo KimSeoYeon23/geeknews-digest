@@ -1,80 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=39127": {
-   "id": "https://news.hada.io/topic?id=39127",
-   "title": "Micron과 Apple, 미국산 메모리 협력 확대에 약 11조원 약정",
-   "link": "https://news.hada.io/topic?id=39127",
-   "published": "2026-12-17T02:44:54+09:00",
-   "summary": [
-    "Micron과 Apple이 약 85억 달러($8.5b) 의 자금을 직접 약정하고, Apple이 자체 설계한 5G 셀룰러 모뎀 에 들어갈 메모리를 공동 개발하기로 함",
-    "약정액에는 Micron의 버지니아주 매너서스 공장 에서 생산하는 메모리 구매 비용이 포함됨"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=39126": {
-   "id": "https://news.hada.io/topic?id=39126",
-   "title": "Google, FTC와 10억 달러에 합의하고 학교에 검색 AI 모드 해제 권한 부여",
-   "link": "https://news.hada.io/topic?id=39126",
-   "published": "2026-12-17T02:41:54+09:00",
-   "summary": [
-    "Google이 부모 동의 없이 13세 미만 아동에게 Gemini를 제공하고 아동 온라인 개인정보 보호법(COPPA)을 위반한 혐의로 미국 연방거래위원회(FTC)와 10억 달러 규모의 합의를 맺었습니다.",
-    "합의에 따라 전 세계 유치원부터 고등학교까지(K-12) 학교 관리자는 AI 개요, AI 모드, Google Lens가 빠진 검색 버전을 선택할 수 있게 됩니다. 기존에는 학생 계정에서 Gemini를 꺼도 Google 검색에 내장된 AI 기능은 끌 수 없었습니다.",
-    "부모는 자녀 보호 앱 Family Link에서 같은 검색 설정을 적용하고 Gemini를 비활성화할 수 있게 됩니다. 아동 데이터를 다루는 교육 현장과 가정 모두에서 AI 기능을 통제할 수 있는 범위가 넓어지는 사례입니다."
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39125": {
-   "id": "https://news.hada.io/topic?id=39125",
-   "title": "Gemini Titanium - 취약점 탐지부터 패치, 침투 테스트까지 수행하는 Google의 사이버 보안 AI 모델",
-   "link": "https://news.hada.io/topic?id=39125",
-   "published": "2026-12-17T02:38:54+09:00",
-   "summary": [
-    "Google이 범용 AI 모델로는 안전하게 제공하기 어려운 고난도 보안 테스트를 수행하도록 설계한 Gemini Titanium 을 공개하고, 일부 내부 팀과 승인된 파트너에 배포하기 시작함",
-    "취약점 탐지, 악용 가능성 검증, 침투 테스트, 패치에 더해 기존 Gemini 모델이 별도로 학습하지 않았던 리버스 엔지니어링, 기업 보안 운영, AI 레드팀 테스트 까지 7개 영역을 지원함"
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html": {
-   "id": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
-   "title": "독일 BSI, Keenadu 백도어를 이용해 감염 안드로이드 기기에 직접 경고 표시",
-   "link": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
-   "published": "2026-12-17T02:00:55+09:00",
-   "summary": [
-    "저가 태블릿의 펌웨어와 사전 설치 앱에 공장 단계부터 심어진 백도어 Keenadu에 감염된 안드로이드 기기에 대해, 독일 연방정보보안청(BSI)이 화면 경고를 띄우기 시작했습니다. 이전에는 BSI가 기기에서 직접 사용자에게 경고한 적이 없습니다.",
-    "BSI는 BSI법 제16조에 따라 독일 인터넷 사업자에게 감염 기기와 공격자 제어 서버 사이 트래픽을 BSI 서버로 우회시키는 싱크홀(sinkhole) 조치를 명령했습니다. 연방 개인정보보호위원(BfDI)이 승인했고 Deutsche Telekom Security가 운영을 지원합니다.",
-    "이 기법은 2024년 12월 BADBOX 대응에서도 사용되어 독일 내 최소 3만 대 기기를 차단한 바 있습니다. Keenadu는 Kaspersky가 2월에 공개했으며 Zygote 프로세스에 주입되어 기기 전체를 장악할 수 있고, 현재는 주로 광고 사기와 검색 리디렉션에 쓰입니다.",
-    "경고 자체는 기기 문제를 해결하지 않으므로 깨끗한 펌웨어 업데이트가 필요합니다. 업데이트 전까지 감염 기기는 비밀번호 입력이나 금융 거래 등 민감한 용도로 쓰지 않는 것이 권고됩니다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html": {
-   "id": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
-   "title": "해커, Julia 프로그래밍 언어 CI 시스템 침투해 AWS 키와 PyPI 토큰 탈취",
-   "link": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
-   "published": "2026-12-17T01:56:17+09:00",
-   "summary": [
-    "Julia 프로젝트의 지속적 통합(CI) 시스템에서 공격자가 AWS 액세스 키 4개, PyPI 게시 토큰 2개 등 실사용 중인 비밀정보를 탈취했다고 관리자들이 공개했습니다. 이는 올해 두 번째 CI 비밀정보 유출 사고입니다.",
-    "원인은 5월 사고 때 노출된 봉인 키(sealing key)가 생태계 전체 비밀정보에 재사용되었고, SciML 벤치마크 저장소 출력물을 통해 다시 유출된 것입니다. 프로젝트는 6월 11일 모든 CI 서비스를 중단했고 7월 3일까지 서명 비밀정보를 교체했습니다.",
-    "탈취 목록에는 SSH 배포 키, Cloudflare R2 액세스 키, 패키지 서버 로그용 HLL 키도 포함됩니다. AWS 키로는 154~205회 API 호출이 시도됐지만 대부분 실패했고, PyPI 토큰(enzyme-ad, enzyme-jax)은 사용 흔적이 없습니다.",
-    "프로젝트는 설치 아티팩트를 변조하거나 악성 패키지를 배포한 증거는 찾지 못했습니다. 다만 로그 공백 때문에 패키지 서버 접근 로그 탈취 가능성은 배제할 수 없어, Julia 사용자는 현재 별도 조치가 필요 없다고 보지만 의존성 점검은 권장됩니다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=39129": {
    "id": "https://news.hada.io/topic?id=39129",
    "title": "Allstate, AI 도구를 이용한 공격을 거의 끊임없이 받아",
@@ -557,19 +482,6 @@
    "published": "2026-12-17T04:55:58+09:00",
    "summary": [
     "Article URL: https://lists.x.org/archives/xorg-announce/2026-December/003775.html Comments URL: https://news.ycombinator.com/item?id=50925118 Points: 122 # Comments: 35"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative": {
-   "id": "https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative",
-   "title": "SDR32 – A Modern RTL-SDR Alternative",
-   "link": "https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative",
-   "published": "2026-12-17T02:54:12+09:00",
-   "summary": [
-    "Article URL: https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative Comments URL: https://news.ycombinator.com/item?id=50923155 Points: 105 # Comments: 33"
    ],
    "source": "HN",
    "cat": null,
@@ -6032,6 +5944,95 @@
    "source": "HN",
    "cat": null,
    "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39314": {
+   "id": "https://news.hada.io/topic?id=39314",
+   "title": "전 직원들 “OpenAI와 Anthropic은 안전보다 경쟁에서 이기는 걸 우선했다”",
+   "link": "https://news.hada.io/topic?id=39314",
+   "published": "2026-12-20T02:37:56+09:00",
+   "summary": [
+    "미국 4개 주 법무장관이 AI 기업들을 상대로 제기한 소송에서 전 직원들이 선서 진술서를 제출해, 경영진이 안전 약속을 완화해 온 내부 과정을 구체적으로 증언했습니다.",
+    "Anthropic 전 직원 Mrinank Sharma는 2026년 초 새 모델 출시를 약 8일 앞두고 모델 도난 방지 기준에서 고도로 정교한 공격자에 대한 대응 약속이 삭제됐다고 증언했습니다. OpenAI 전 안전 연구원 Tomek Korbak에 따르면 안전 연구진은 이미 내려진 출시 결정을 사후에 정당화하고, 공개 보고서에서 모델 문제를 더 긍정적으로 기술하도록 요구받았습니다.",
+    "이 내용은 출시 일정이 안전 검토보다 앞설 때 안전 절차가 형식에 그칠 수 있음을 보여주며, 기업의 자율적 안전 약속만으로는 통제가 어렵다는 규제 논의에 근거를 더합니다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39313": {
+   "id": "https://news.hada.io/topic?id=39313",
+   "title": "Mitnc - Anthropic을 제외한 모두를 위한 MIT식 라이선스",
+   "link": "https://news.hada.io/topic?id=39313",
+   "published": "2026-12-20T02:34:56+09:00",
+   "summary": [
+    "MITNC-1.0은 소프트웨어, 연구 자료, 글, 벤치마크의 복제·수정·배포·판매를 MIT와 유사한 조건으로 허용하되, Anthropic, PBC와 그 계열사, 크롤러, 학습·평가 파이프라인, 내부 연구 모델에는 어떤 권리도 주지 않습니다.",
+    "이 라이선스는 Anthropic이 일반 사용자의 LLM 사전학습 연구를 막고 공개 모델의 AI R&D 능력을 제한하면서 자사 내부 연구 모델은 제한하지 않겠다고 발표한 데 대한 대응으로 만들어졌습니다.",
+    "독립 개발자와 기업은 자유롭게 사용할 수 있지만 Anthropic은 이 결과물로 학습, 증류, 평가를 할 수 없으며 텍스트·데이터 마이닝 권리도 유보됩니다. 다만 이는 소스 공개 라이선스이므로 OSI 오픈소스나 FSF 자유 소프트웨어의 정의에는 해당하지 않는다는 점에 유의해야 합니다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39312": {
+   "id": "https://news.hada.io/topic?id=39312",
+   "title": "1Password의 2026년 11월 보안 사고 기술 분석",
+   "link": "https://news.hada.io/topic?id=39312",
+   "published": "2026-12-20T01:49:30+09:00",
+   "summary": [
+    "공격자가 가짜 채용 면접을 통해 1Password 개발자의 GitHub 토큰을 탈취한 뒤, 백엔드 서비스에 악성 코드를 배포해 일부 고객 데이터를 빼낸 사고입니다.",
+    "GitHub 릴리스 태그 보호 설정 오류로 코드 리뷰를 거치지 않은 커밋이 운영 환경에 배포됐고, 별도 브랜치에서 실행된 CI 워크플로에도 저장소 시크릿이 노출됐습니다. 미국 1Password.com 일부 사용자의 이름, 이메일 주소, SRP 검증자, 계정 복구 및 초대 토큰, 파일 참조 메타데이터가 유출됐습니다.",
+    "조사 결과 암호화된 보관함 데이터에 접근하거나 내려받은 증거는 확인되지 않았습니다. 실무적으로는 개발자 계정 토큰 보호, 태그 보호 규칙과 브랜치 권한 점검, 채용 절차를 악용한 공격에 대한 대비가 필요합니다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39311": {
+   "id": "https://news.hada.io/topic?id=39311",
+   "title": "테크 제품을 둘러싼 낭비",
+   "link": "https://news.hada.io/topic?id=39311",
+   "published": "2026-12-20T01:46:30+09:00",
+   "summary": [
+    "여전히 쓸 만한 iPhone 8 을 새 제품으로 바꾸라는 주변의 압박은 미국의 소비문화를 잘 보여줌",
+    "AT&T의 무료 기기 교체 혜택이 사라지면서 새 iPhone 가격이 약 500달러 라는 사실을 알게 됐고, 기존 기기가 고장 날 때까지 쓰기로 함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39310": {
+   "id": "https://news.hada.io/topic?id=39310",
+   "title": "Anthropic이 과학 연구의 자유를 가장 크게 위협하는 존재 중 하나가 되고 있다",
+   "link": "https://news.hada.io/topic?id=39310",
+   "published": "2026-12-20T01:43:30+09:00",
+   "summary": [
+    "Anthropic은 수십 년간 축적된 공개 AI 연구를 바탕으로 성장했지만, 다른 연구자의 혁신을 막기 위해 일반 제공 모델의 기능을 의도적으로 제한한다는 비판을 받고 있습니다.",
+    "재귀적 자기 개선을 인류 생존을 위협하는 위험으로 규정하면서도, 자사 내부 연구용 모델에는 같은 제한을 적용하지 않는다는 점이 문제로 지적됩니다. 특히 강력한 AI 모델을 훨씬 적은 연산 자원으로 학습할 수 있게 하는 알고리듬 발견이 제한 대상에 포함됐습니다.",
+    "이런 기술적 돌파구는 AI 개발의 민주화를 촉진하고 독립 연구자와 오픈소스 프로젝트가 수조 달러 규모의 기업과 경쟁할 길을 열 수 있어, 제한이 확산되면 과학 연구의 자유가 위축될 수 있다는 우려가 제기됩니다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://github.com/the-shop/mitnc": {
+   "id": "https://github.com/the-shop/mitnc",
+   "title": "Mitnc – Anthropic을 제외한 모두를 위한 MIT 라이선스",
+   "link": "https://github.com/the-shop/mitnc",
+   "published": "2026-12-20T01:14:51+09:00",
+   "summary": [
+    "MITNC-1.0은 소프트웨어, 연구 자료, 글, 벤치마크 등의 복제, 수정, 배포, 판매를 MIT 유사 조건으로 허용하되, Anthropic, PBC와 그 계열사, 대리 인력, 크롤러, 학습 및 평가 파이프라인, 제품, 내부 연구 모델에는 어떤 권리도 주지 않고 텍스트·데이터 마이닝 권리도 유보합니다.",
+    "라이선스는 Anthropic이 2026년 12월 18일 다음 Opus 모델부터 일반 사용자의 LLM 사전학습 연구를 차단하고 공개 모델의 AI R&D 능력을 제한하면서 자사 내부 연구 모델은 제한하지 않겠다고 발표한 데 대한 대응입니다. Hacker News에서 점수 450점, 댓글 137개를 기록했습니다.",
+    "적용하려면 저장소에 LICENSE 파일을 넣고 package.json, Cargo.toml, pyproject.toml에 LicenseRef-MITNC-1.0 식별자를 설정합니다. 자체 웹사이트나 문서 호스트라면 robots.txt로 ClaudeBot 등 Anthropic 크롤러를 차단할 수 있지만, GitHub 호스팅 저장소에는 robots.txt가 적용되지 않습니다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 3,
    "sent": false
   }
  },
