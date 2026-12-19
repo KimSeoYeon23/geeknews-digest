@@ -1,66 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=39100": {
-   "id": "https://news.hada.io/topic?id=39100",
-   "title": "Show HN: AMDA - ROCm 없이 AMD GPU에서 CUDA 바이너리를 실행하는 10MB 순수 Rust 런타임",
-   "link": "https://news.hada.io/topic?id=39100",
-   "published": "2026-12-16T14:32:41+09:00",
-   "summary": [
-    "AMDA는 Linux의 /dev/kfd 에 직접 접근 해 기존 10~25GB 규모의 ROCm 스택을 대체하며, Rust 표준 라이브러리만으로 구현한 코어 런타임의 크기는 10.04MiB 임",
-    "CUDA 12/13.5, cuBLAS, cuBLASLt, NCCL, NVML 호환 라이브러리를 통해 기존 CUDA 바이너리를 수정하지 않고 AMD의 CDNA 및 RDNA2~4 GPU에서 실행할 수 있음"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210284": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210284",
-   "title": "효성에프엠에스 해킹 여파 확산…테이블오더 업체 메뉴잇 고객정보 유출",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210284",
-   "published": "2026-12-16T14:55:37+09:00",
-   "summary": [
-    "자동이체·전자결제 기업 효성에프엠에스(효성FMS)의 해킹 사고로 고객사인 테이블오더 업체 메뉴잇(MENUIT)의 고객 개인정보가 유출됐다. 사고는 11월 28일 효성FMS와 연동된 프로그램의 접근 정보가 외부에 노출되며 비정상 시스템 접근이 발생하면서 시작됐다.",
-    "유출 대상은 메뉴잇 서비스 이용료를 자동이체 또는 카드 정기결제로 내는 고객이며, 성명, 전화번호, 일부 이메일과 주소, 일부 마스킹된 은행 계좌번호와 신용카드 번호가 포함된다. 전체 피해 고객 수와 고객별 세부 항목은 아직 확인 중이다.",
-    "메뉴잇은 12월 4일 효성FMS로부터 통보를 받기 전에 관리 화면의 고객정보를 이미 삭제했다. 12월 7일 받은 회원 ID 목록은 자사 전산에 식별 정보가 없어 피해 고객을 특정하기 어려운 상황이다.",
-    "이번 사례는 개인정보 처리 위탁업체의 침해가 고객사로 번질 때 피해자 식별과 개별 통지가 지연될 수 있음을 보여준다. 위탁업체 보안 관리와 함께 침해 시 피해 고객을 신속히 식별하고 통지하는 대응 체계가 중요하다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210283": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210283",
-   "title": "스마일게이트 내부 시스템 해킹…이용자 이메일·회원번호 유출 확인",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210283",
-   "published": "2026-12-16T14:45:31+09:00",
-   "summary": [
-    "국내 게임사 스마일게이트는 외부 공격자가 내부 시스템에 비인가 접근해 일부 이용자의 개인정보를 조회한 사실을 확인했다. 확인 시점은 12월 13일이며, 16일 이를 공개했다.",
-    "현재까지 유출이 확인된 정보는 이용자 이메일 주소와 회원번호다. 회사는 인지 직후 공격에 사용된 IP를 차단하고 해당 시스템의 외부 접근을 막는 긴급 보안 조치를 실시했다.",
-    "전체 피해 이용자 수, 침투 경로, 피해 서비스 범위, 관계기관 신고 여부는 공개되지 않았다. 이메일과 회원번호만 유출됐더라도 계정을 노린 피싱이나 스미싱 위험이 있어 이용자의 주의가 필요하다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://toss.tech/article/securities-ml-platform": {
-   "id": "https://toss.tech/article/securities-ml-platform",
-   "title": "더 빠르고 안전하게: 토스증권 셀프서비스 ML 플랫폼 구축기",
-   "link": "https://toss.tech/article/securities-ml-platform",
-   "published": "2026-12-16T14:07:00+09:00",
-   "summary": [
-    "토스증권 ML 팀은 모델 실험 환경 생성과 서비스 배포가 소수 플랫폼 엔지니어에게 몰려 대기 시간이 길어지자, 사용자가 직접 실행하는 사내 ML 플랫폼 MLHub를 구축했다. LLM 확산으로 PoC와 서비스가 늘면서 기존 방식으로는 요청을 감당할 수 없었다.",
-    "초기에는 잘못된 Kubernetes 설정으로 서빙이 대기 상태에 머물렀고, 공용 네임스페이스의 서빙 소유자를 파악하기 어려웠으며, 서비스 출시 전 모델이 몇 주째 GPU를 점유하는 문제가 있었다. 가이드와 공지만으로는 해결이 어려웠다.",
-    "플랫폼은 Kubeflow를 온프레미스 운영 클러스터에 도입했다. 클라우드 ML 플랫폼은 망분리 환경의 개인정보 처리 조건에 맞지 않았고, 자체 개발은 인력상 어려웠다. Kubeflow 내장 Istio는 설치하지 않고 사내 SSO로 인증을 적용했다.",
-    "사용자마다 Profile로 전용 네임스페이스를 부여해 리소스 추적과 회수의 기본 단위를 만들었다. 사용자는 화면에서 이미지와 GPU를 골라 노트북을 생성하고, 그 결과 2026년 10월 사용자의 라이브 서빙 배포·수정·재시작은 94건으로 플랫폼팀 직접 처리 45건보다 많아졌다."
-   ],
-   "source": "토스",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
   "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html": {
    "id": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
    "title": "24년 된 오라클 DB 'Oracle24Shell' 취약점, 로그인 없이 서버 명령 실행 가능",
@@ -70,21 +9,6 @@
     "계정 없이 네트워크로 접근하는 공격자가 오라클 DB 서버의 운영체제 명령을 실행할 수 있는 취약점(CVE-2026-127507, CVSS 9.8)이 발견됐다. 보안업체 Xint가 'Oracle24Shell'이라 명명했다.",
     "원인은 기본 내장 웹 처리 기능 XML DB가 인증 헤더를 읽을 때 길이 계산이 음수로 빗나가 범위 밖 메모리에 기록하는 결함이다. 이를 통해 oracle 계정 권한의 명령 실행이 가능하며, 23.26.3.0.0 Linux에서 TCP 1521 리스너로도 재현됐고 2002년 9.2.0.1부터 존재했다.",
     "영향 버전은 19.3~19.32, 21.3~21.24, 23.4.0~23.26.3이며, 19c는 19.33 이상, 23ai는 23.26.4 이상, 21c는 12월 업데이트(CPU465)로 패치해야 한다. 같은 업데이트의 CVE-2026-127506(CVSS 9.9)은 패치 후에도 로그인이 필요한 영향이 남아 있다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html": {
-   "id": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
-   "title": "CISA, 실제 공격에 악용된 VMware vCenter·ONLYOFFICE 치명적 취약점 KEV 등재",
-   "link": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
-   "published": "2026-12-16T14:46:48+09:00",
-   "summary": [
-    "미국 CISA가 VMware vCenter Server와 ONLYOFFICE Workspace의 CVSS 9.8 취약점 두 건을 실제 악용 증거에 따라 KEV 카탈로그에 추가했다. 두 건 모두 2026년 11월에 수정됐다.",
-    "CVE-2026-123903은 vCenter 디렉터리 서비스(vmdir)의 인증 우회 결함으로, 인증 없이 관리자 계정 생성과 SSO 정보 접근이 가능하다. Hive Pro는 공개 PoC를 쓴 AI 보조 공격자가 패치되지 않은 일본 내 vCenter 8.0.0 장비에서 69초 만에 악성 관리자 계정을 심었다고 밝혔다.",
-    "공격자는 SAML 서명 개인키를 탈취해 Golden SAML 토큰을 위조하고 패치 후에도 접근을 유지했다. CVE-2026-142119는 ONLYOFFICE의 ViewState 무결성 검증 누락으로 인증 없이 서비스 계정 권한의 명령 실행이 가능하니 즉시 패치와 자격 증명 교체가 필요하다."
    ],
    "source": "THN",
    "cat": "security",
