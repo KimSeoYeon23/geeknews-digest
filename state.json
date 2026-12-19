@@ -1,61 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=39115": {
-   "id": "https://news.hada.io/topic?id=39115",
-   "title": "Sprites 2 - 체크포인트에서 독립 환경을 복제할 수 있는 Fly.io의 영구 Linux 실행 환경",
-   "link": "https://news.hada.io/topic?id=39115",
-   "published": "2026-12-16T22:38:18+09:00",
-   "summary": [
-    "Fly.io가 Sprites 2 를 새 인프라 위에 재구축했으며, 사용하지 않을 때 자동으로 잠들고 작업이 들어오면 깨어나는 영구 Linux 환경이라는 특성은 유지함",
-    "하나의 체크포인트에서 여러 독립 Sprite를 포크 할 수 있으며, 메모리와 실행 중인 프로세스를 제외한 디스크 상태만 복제함"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=39114": {
-   "id": "https://news.hada.io/topic?id=39114",
-   "title": "WebGL 2로 브라우저에서 실시간 렌더링하는 볼류메트릭 구름",
-   "link": "https://news.hada.io/topic?id=39114",
-   "published": "2026-12-16T22:35:18+09:00",
-   "summary": [
-    "Cloud Lab 은 브라우저에서 입체적인 구름을 실시간으로 렌더링하고 시점과 조명을 직접 조절할 수 있는 웹 앱임",
-    "Orbit, Sun, Fly 모드로 시점을 회전하거나 태양 위치를 옮기고, 자동 비행 중 직접 조종으로 전환할 수 있음"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=39112": {
-   "id": "https://news.hada.io/topic?id=39112",
-   "title": "“영상의학과 의사 양성을 중단하라”는 발언 10년 후, 범용 AI가 작성한 CT 종합 판독문의 81~93%에서 중...",
-   "link": "https://news.hada.io/topic?id=39112",
-   "published": "2026-12-16T21:33:56+09:00",
-   "summary": [
-    "RadAIBench는 AI 모델 8종을 의료 영상 356건으로 평가해, 특정 이상 소견을 탐지하는 능력과 실제 임상에서 필요한 종합 판독 능력 사이에 큰 격차가 있음을 보여줬다.",
-    "상위 모델의 팔다리 X선 골절 탐지율은 약 90%였지만, 흉부·복부 CT 70건에서 최고 성적 모델인 GPT-6.3 Astra도 중대 오류가 없는 판독문은 13건에 그쳤다. 모델 5종은 CT 한 건당 체크리스트에 없지만 임상적 조치가 필요한 소견을 평균 1.4~1.9건 놓쳤고, 실제로 없는 이상 소견도 평균 0.9~2.1건 만들어냈다.",
-    "추론 강도를 높여도 성능 개선은 미미했다. 범용 AI를 종합 판독에 바로 투입하기는 어렵다는 뜻이므로, 단순 탐지 정확도만으로 도입 효과를 판단하면 안 되고 판독문 단위의 누락과 환각 검증이 필요하다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/": {
-   "id": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
-   "title": "Webinar: How browser-based attacks bypass traditional security defenses",
-   "link": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
-   "published": "2026-12-16T22:01:09+09:00",
-   "summary": [
-    "Join BleepingComputer and Nord Security for a live webinar exploring how browser-based attacks bypass traditional EDR and SSE defenses, and how organizations can better protect their users, sessions, and credentials. [...]"
-   ],
-   "source": "Bleeping",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://news.hada.io/topic?id=39121": {
    "id": "https://news.hada.io/topic?id=39121",
    "title": "LLM을 활용한 무손실 압축, 훨씬 빨라지다",
@@ -127,21 +71,6 @@
    "score": 4,
    "sent": true
   },
-  "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html": {
-   "id": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
-   "title": "Redis 엔지니어 두 명의 GitHub 계정 탈취, Linux 패키지 서명 키 노린 공격",
-   "link": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
-   "published": "2026-12-16T21:54:08+09:00",
-   "summary": [
-    "공격자는 Redis 엔지니어 두 명의 GitHub 계정으로 Redis 코드 저장소 9곳에 비밀 정보를 빼내는 워크플로를 밀어 넣었다. 두 보안 업체에 따르면 27개 커밋이 약 15분 사이에 올라왔고, 그중 26개가 비밀값을 출력하거나 저장소에 되쓰는 워크플로였다.",
-    "주요 노출 경로는 부하 테스트 도구 memtier_benchmark의 12월 8일 릴리스다. 이 도구의 Build 환경은 packages.redis.io APT 인덱스의 서명 키를 불러왔고, 브랜치 제한과 승인 절차가 없어 임시 브랜치의 작업으로도 키에 접근할 수 있었다.",
-    "Aikido Security에 따르면 노출 가능했던 비밀값에는 AWS 키, GitHub App 개인 키 두 개, jsonpath_rs 게시 토큰, OpenAI와 Claude Code 토큰이 포함된다. 외부 서버로 전송된 흔적은 없고 변조된 릴리스도 확인되지 않았으나, 실제 비밀값 탈취 여부는 확정되지 않았다. 본문이 잘려 Redis 사용자에 대한 권고 내용은 확인할 수 없다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
   "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/": {
    "id": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
    "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
@@ -154,19 +83,6 @@
    "cat": "security",
    "score": 2,
    "sent": true
-  },
-  "https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b": {
-   "id": "https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b",
-   "title": "Lutnick Demanded a 15% Stake in Samsung Before Last Year's U.S.-S.Korea Summit",
-   "link": "https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b",
-   "published": "2026-12-16T21:26:54+09:00",
-   "summary": [
-    "Article URL: https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b Comments URL: https://news.ycombinator.com/item?id=50918608 Points: 237 # Comments: 225"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://yozm.wishket.com/magazine/detail/4097": {
    "id": "https://yozm.wishket.com/magazine/detail/4097",
@@ -210,30 +126,6 @@
    "source": "Bleeping",
    "cat": "security",
    "score": 5,
-   "sent": true
-  },
-  "https://blog.ui.com/article/introducing-unifi-remote": {
-   "id": "https://blog.ui.com/article/introducing-unifi-remote",
-   "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
-   "link": "https://blog.ui.com/article/introducing-unifi-remote",
-   "published": "2026-12-16T21:02:30+09:00",
-   "summary": [
-    "Article URL: https://blog.ui.com/article/introducing-unifi-remote Comments URL: https://news.ycombinator.com/item?id=50918356 Points: 139 # Comments: 54"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security": {
-   "id": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-   "title": "Hugging Face Memo Series",
-   "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-   "published": "2026-12-16T21:20:44+09:00",
-   "summary": [],
-   "source": "HF",
-   "cat": "ai",
-   "score": 2,
    "sent": true
   },
   "https://news.hada.io/topic?id=39127": {
@@ -6166,6 +6058,205 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 5,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39305": {
+   "id": "https://news.hada.io/topic?id=39305",
+   "title": "서로의 모델을 도입하는 빅테크, AI 영상 시장은 ‘경쟁과 협력의 시대’에 접어들었나?",
+   "link": "https://news.hada.io/topic?id=39305",
+   "published": "2026-12-19T22:47:19+09:00",
+   "summary": [
+    "상용화 수준의 AI 영상 모델이 늘면서 경쟁의 중심이 개별 모델 성능에서 창작 과정 전체를 지원하는 플랫폼으로 옮겨가고 있다. 모델 간 차별화만으로는 우위를 지키기 어려운 구조가 되고 있다.",
+    "바이트댄스, 알리바바, 텐센트는 경쟁사 모델까지 도입하고 에이전트 기반 워크플로로 기획부터 영상 생성, 후반 작업까지 하나의 흐름으로 묶고 있다. 빅테크가 자체 모델 중심에서 벗어나 협력과 경쟁을 동시에 하는 모습이다.",
+    "LibTV, TapNow 같은 독립 플랫폼은 신규 모델이 창작자에게 전달되는 핵심 유통 채널로 자리 잡아 모델 공급사에 대한 협상력이 커졌다. 다만 이들은 빅테크와 창작자 확보를 두고 직접 경쟁하게 됐다.",
+    "LibTV 모회사 옌위커지의 연환산 매출은 3억 달러를 넘었지만, 2026년 첫 5개월간 매출총이익률은 본문이 잘려 확인이 어렵다. 수익 구조의 지속성은 추가 자료로 검증해야 한다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39304": {
+   "id": "https://news.hada.io/topic?id=39304",
+   "title": "후회의 경제",
+   "link": "https://news.hada.io/topic?id=39304",
+   "published": "2026-12-19T22:44:18+09:00",
+   "summary": [
+    "소셜 미디어와 온라인 도박을 비롯한 21세기 여가 산업은 사람들이 그다지 즐기지도 않고 나중에 후회하면서도 반복하는 행동을 수익화하는 후회 경제 를 형성함",
+    "미국인 1,000여 명을 대상으로 한 설문에서 독서, 음악 감상, 운동은 후회가 가장 적었고, Instagram, TikTok, Facebook, 온라인 도박 은 가장 많았음"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39303": {
+   "id": "https://news.hada.io/topic?id=39303",
+   "title": "OpenAI, 연구 에이전트가 내린 결정을 연구자가 얼마나 아는지 측정",
+   "link": "https://news.hada.io/topic?id=39303",
+   "published": "2026-12-19T21:59:46+09:00",
+   "summary": [
+    "OpenAI는 4월부터 11월까지 사내 연구에서 Codex 에이전트의 작업 기록 15만 건을 분석해, 에이전트가 내린 설계 결정과 연구자가 이를 파악하는 정도를 측정했다. 에이전트 활용이 늘면서 판단의 투명성이 실무 과제로 떠올랐다.",
+    "대량 반복 작업을 제외해도 에이전트의 설계 결정은 16배로 늘었고, 같은 기간 사용량은 8배 증가했다. 에이전트는 자신이 내린 결정의 절반 미만만 최종 답에 명시했다.",
+    "연구자 94명에게 자신의 작업에서 내려진 결정을 물은 결과 43%가 모른다고 답했고, 답한 문항의 정답률은 45%였다. 셋 중 하나를 고르는 문제라 무작위 기준은 33%인 점을 고려하면 이해도가 높지 않은 수준이다.",
+    "연구자가 나중에 이의를 제기한 결정은 약 6%에 그쳤다. 에이전트 결정을 검토하는 절차와 결정 근거를 남기는 로그 체계를 마련해야 한다는 시사점을 준다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39302": {
+   "id": "https://news.hada.io/topic?id=39302",
+   "title": "Wix가 내 .com 도메인 이전 비용을 환불하고 계정을 잠근 뒤, 이제는 도메인 소유권까지 주장",
+   "link": "https://news.hada.io/topic?id=39302",
+   "published": "2026-12-19T21:32:12+09:00",
+   "summary": [
+    "한 이용자가 수년간 보유한 .com 도메인 을 Wix로 옮긴 뒤, 도메인 이전에만 사용한 신규 계정 이 차단됨",
+    "Wix는 이전 비용을 환불 했으므로 이제 도메인이 이용자가 아닌 Wix 소유라고 주장함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39301": {
+   "id": "https://news.hada.io/topic?id=39301",
+   "title": "Show GN: nest-ultrafast - NestJS 앱을 코드 수정 없이 실행 파일 하나로 빌드하기",
+   "link": "https://news.hada.io/topic?id=39301",
+   "published": "2026-12-19T20:44:29+09:00",
+   "summary": [
+    "nest build 대신 npx nest-ultrafast build 를 쓰면 ./dist/app 실행 파일 하나가 나옵니다.",
+    "실행할 때 Node.js와 node_modules 가 필요 없습니다. 기본 빌드는 미리 빌드한 엔진을 npm으로 받아 앱을 붙이는 방식이라 Rust 설치도 필요 없습니다."
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://mylesmarino.com/posts/ibm": {
+   "id": "https://mylesmarino.com/posts/ibm",
+   "title": "The Missing IBM Slides",
+   "link": "https://mylesmarino.com/posts/ibm",
+   "published": "2026-12-16T23:06:04+09:00",
+   "summary": [
+    "Article URL: https://mylesmarino.com/posts/ibm Comments URL: https://news.ycombinator.com/item?id=50919853 Points: 106 # Comments: 8"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210372": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210372",
+   "title": "미국·우크라이나 에너지시설 제어망 침해 지원한 러시아인에 징역 100개월",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210372",
+   "published": "2026-12-19T22:18:36+09:00",
+   "summary": [
+    "미국 연방법원은 미국과 우크라이나 등의 석유·가스 기반시설을 겨냥한 사이버 공격을 지원하고 호텔 예약 사기에 가담한 러시아인 아르툠 레벤스키에게 12월 17일 징역 100개월을 선고했다. 에너지 인프라를 노린 국가 지원 해킹이 실제 처벌로 이어진 사례다.",
+    "레벤스키는 러시아 정부 지원 해킹 조직 섹터16에 자금을 대고, 이 조직이 확보한 산업시설 접근권한을 살 구매자를 찾았다. 2025년 2월부터 10월까지 산업제어시스템(ICS)과 SCADA를 주요 표적으로 삼았고, 공범에게 약 7,000~1만 달러를 지급했다.",
+    "2025년 9월 우크라이나 폴타바의 천연가스 시설 제어망에 무단 접근했고, 10월에는 설정을 바꿔 시스템이 중대 오류를 감지하도록 만들었다. 공격 계획서에는 60만 달러 이상 손해를 목표로 적혀 있었지만, 실제 피해와 화재·폭발 발생 여부는 확인되지 않았다.",
+    "레벤스키는 2026년 5월 통신사기 공모, 보호 컴퓨터 손상 공모, 가중 신원도용 혐의에 유죄를 인정했다. 산업제어망 접근 통제와 원격 제어 설정 변경 감시가 중요한 실무 과제임을 보여준다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210371": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210371",
+   "title": "MS 익스체인지 서버 노린 ‘네메시스’ 공격…패치 나흘 뒤 랜섬웨어 배포 관측",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210371",
+   "published": "2026-12-19T22:16:22+09:00",
+   "summary": [
+    "마이크로소프트 IIS 웹서버 취약점 ‘네메시스(NemesIIS)’를 악용해 기업 메일 서버에 랜섬웨어를 배포한 사례가 확인됐다. 팔로알토네트웍스 유닛42는 12월 12일 취약한 익스체인지 서버에서 ‘쏘리(Sorry)’ 랜섬웨어 배포를 관측했다고 밝혔다.",
+    "공격에 쓰인 CVE-2026-142748은 IIS에서 ASP.NET과 .NET Framework를 사용하는 환경에 영향을 주는 원격 코드 실행 취약점이며 CVSS 9.8점이다. 마이크로소프트가 보안 업데이트를 배포한 지 나흘 만에 공격이 이뤄졌다.",
+    "유닛42에 따르면 공격 코드는 서버에서 높은 시스템 권한으로 실행됐고, 랜섬웨어 실행 파일은 디스크에 별도로 저장되지 않았다. 말록스(Mallox) 랜섬웨어 실행 시도도 보고됐으며, 이때는 단말 보안제품이 실행을 차단했다.",
+    "보고서는 전체 피해 서버 수를 밝히지 않았다. 자체 메일 서버를 운영하는 기관은 OS와 .NET Framework에 맞는 보안 업데이트 적용 여부를 확인하고, 웹 요청 기록과 프로세스, 단말 보안 탐지 기록을 시간대별로 대조해야 한다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210370": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210370",
+   "title": "딜로이트 미국 법인 급여자료 침해, 38만9,450명 영향…사회보장번호·계좌정보 포함 가능성",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210370",
+   "published": "2026-12-19T22:13:46+09:00",
+   "summary": [
+    "딜로이트(Deloitte) 미국 법인의 급여자료 침해로 영향을 받은 인원은 38만9,450명으로 집계됐다. 텍사스 주 법무장관실 신고 내역에 따르면 이 가운데 텍사스 주민은 3만7,296명이며, 직원 통지 당시 공개되지 않았던 전체 규모가 주정부 신고로 드러났다.",
+    "딜로이트는 9월 21일 외부인이 내부 급여 기록에 무단 접근한 사실을 탐지해 차단하고 조사에 착수했다. 11월 12일 개인·금융정보 영향 가능성을 확인했고, 12월 11일 대상자에게 통지했다.",
+    "직원 통지문에 따르면 이름, 생년월일, 사회보장번호, 급여 계좌의 계좌번호와 은행 식별번호, 보수 정보 등이 영향을 받았을 수 있다. 일부 기록에는 법인카드 번호도 포함됐으며, 회사는 고객과 고객 시스템은 영향을 받지 않았다고 설명했다.",
+    "회사는 통지 당시 해당 자료의 온라인 공개나 악용 정황은 확인하지 못했다고 밝혔다. 급여계좌 변경 요청은 인사 시스템에 등록된 연락처로 본인에게 반드시 재확인해 사칭 요청을 걸러내야 한다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210369": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210369",
+   "title": "소닉월 원격접속 장비서 인증 우회 취약점…악용 시도 정황에 패치 권고",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210369",
+   "published": "2026-12-19T22:11:46+09:00",
+   "summary": [
+    "소닉월(SonicWall)은 기업용 원격접속 장비 ‘SMA 1000’에서 관리자 인증을 우회할 수 있는 취약점을 발견해 12월 17일 보안 업데이트를 권고했다. 취약점 번호는 CVE-2026-152654이며 CVSS 9.8점의 치명적 등급이다.",
+    "결함은 장비 관리 콘솔의 API에서 발견됐고, 관리 인터페이스나 SSH에 외부에서 접근할 수 있으면 관리자 계정 없이 인증을 우회해 운영체제까지 장악할 수 있다. 영향 모델은 SMA 6210, 7210, 8200v이다.",
+    "소닉월은 악용 의심 시도를 인지했으나 고객 장비의 실제 침해 사례는 확인되지 않았다고 밝혔다. KISA는 12월 18일 보안공지를 통해 12.4.3-03670 및 이전 빌드 사용자는 12.4.3-04052 이상 핫픽스를 적용하도록 안내했고, 12.5.0 펌웨어는 영향을 받지 않는다고 전했다.",
+    "즉시 패치가 어려우면 관리 화면 접속을 승인된 네트워크로 제한하고 외부 SSH를 차단해야 한다. 관리 화면을 인터넷에 노출했던 장비는 낯선 주소의 관리자 로그인, 새로 등록된 SSH 키와 계정, 시작 프로그램 변경 이력을 점검해야 한다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210368": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210368",
+   "title": "미국 퀘스트 다이애그노스틱스, 검사정보 침해로 환자 약 245만 명에 통지",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210368",
+   "published": "2026-12-19T22:09:10+09:00",
+   "summary": [
+    "미국 진단검사기업 퀘스트 다이애그노스틱스(Quest Diagnostics)는 검사 의뢰·결과조회 시스템 침해로 영향을 받은 약 245만 명에게 개별 우편 통지를 진행한다고 12월 18일 SEC 공시로 밝혔다. 지난 10월 처음 공개된 사고의 대상 규모가 이번에 구체화됐다.",
+    "회사는 10월 21일 무단 접근을 확인했으며, 침해된 ‘콰넘 랩 서비스 매니저(Quanum Lab Services Manager)’에 저장된 일부 환자 정보에 외부인이 접근했다고 밝혔다. 이름, 연락처, 생년월일, 검사 항목, 진단코드, 검사 결과가 포함됐을 수 있다.",
+    "일부 환자는 사회보장번호나 건강보험 단체·가입자 식별번호도 영향을 받았을 가능성이 있다. 퀘스트는 웹사이트 공지와 관계 당국 신고를 병행했고, 대상자에게는 크롤(Kroll)을 통한 명의도용 확인 서비스를 무료로 제공한다.",
+    "회사는 검사 업무나 환자 서비스에 중대한 차질은 없었다고 밝혔다. 의료 기록과 사회보장번호가 함께 노출된 만큼 의료기관 연계 시스템의 접근통제와 환자 대상 사칭 피싱에 대한 대비가 필요하다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210367": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210367",
+   "title": "웹젠 ‘뮤 모나크’ 운영관리 서버 해킹 의심…고객 개인정보 유출 가능성",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210367",
+   "published": "2026-12-19T21:55:12+09:00",
+   "summary": [
+    "게임업체 웹젠은 모바일 게임 ‘뮤 모나크’의 운영관리 서버에서 외부 불법 접근으로 의심되는 정황을 확인하고 개인정보 유출 가능성을 조사하고 있다. 해당 서버는 외부 수탁업체가 관리하는 시스템이며, 실제 유출 여부와 피해 규모는 아직 확인되지 않았다.",
+    "웹젠은 17일 불법 접근 정황을 발견했고 18일 오후 2시경 개인정보 유출 의심 정황을 인지했다. 이후 KISA에 신고하고 해당 서버의 외부 접근을 차단한 뒤 운영을 중지했으며, 18일 오후 8시 16분 공식 홈페이지에 유출 가능성을 공지했다.",
+    "유출 가능성이 있는 항목은 내부 식별용 계정번호, 서버, 캐릭터명, 레벨, 전투력, 접속기록, 포인트 변동내역, 상품 구매내역 등이다. 웹젠은 결제 수단 정보와 전화번호, 이메일은 유출되지 않은 것으로 확인했다고 밝혔다.",
+    "고객들에게는 다른 사이트와 같거나 유사한 비밀번호를 변경하고 웹젠을 사칭한 피싱·스미싱에 주의하라고 당부했다. 침입 시점, 공격 경로, 수탁업체 명칭은 아직 공개되지 않았으며, 외부 위탁 서버의 접근권한 통제와 데이터 조회 기능 점검이 주요 과제다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210366": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210366",
+   "title": "교보문고 학술논문 서비스 해킹…한국고고학회 등 학회 회원 개인정보 유출",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210366",
+   "published": "2026-12-19T21:32:58+09:00",
+   "summary": [
+    "교보문고가 운영하는 학술논문 서비스의 학회 홈페이지 시스템이 해킹당해 한국고고학회 등 학회 회원들의 개인정보가 유출됐다. 이름, 전화번호, 이메일 등 기본 정보와 일부 평문 상태의 비밀번호, 온라인논문투고서비스 아이디까지 포함됐다.",
+    "교보문고는 9일 외부 비인가 접근 등 이상 징후를 발견해 대응했고, 전문 보안기관 검증을 거쳐 16일 유출 사실을 확인했다. 17일 KISA에 침해사고를 신고했고 18일에는 개인정보보호위원회에 유출을 신고했다.",
+    "유출 항목은 회원번호, 학회 홈페이지 아이디, 암호화된 비밀번호(일부 평문 포함), 이름, 영문이름, 이메일, 생년월일, 전화번호, 온라인논문투고서비스 아이디, 직위, 부서 등 11개다. 주민등록번호와 본인인증 정보는 수집하지 않았다고 설명했다.",
+    "여러 사이트에서 같은 계정을 쓰는 회원은 크리덴셜 스터핑 공격에 노출될 수 있고, 학회·대학 관계자를 사칭한 표적형 피싱 위험도 커졌다. 외부 위탁 서비스의 공급망 침해라는 점에서 다른 학회와 연구기관으로 피해가 번질 수 있어 전체 규모 공개가 필요하다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 3,
    "sent": false
   }
  },
