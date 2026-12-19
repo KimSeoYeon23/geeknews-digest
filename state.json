@@ -1,66 +1,5 @@
 {
  "items": {
-  "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html": {
-   "id": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
-   "title": "GitLab, 악성 이미지로 코드 실행이 가능했던 치명적 ExifTool 결함 패치",
-   "link": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
-   "published": "2026-12-16T20:24:34+09:00",
-   "summary": [
-    "GitLab은 Perl 기반 Image::ExifTool 라이브러리의 치명적 결함을 해결하는 보안 업데이트를 Community Edition과 Enterprise Edition에 배포했다. 취약점은 CVE-2026-151084로 추적되며, 조작된 JSON 객체를 담은 이미지 메타데이터를 태그 복사 과정에서 Perl 코드로 평가해 임의 Perl 코드를 실행할 수 있다. 영향을 받는 버전은 Image::ExifTool 13.20 이상 13.68 미만이다.",
-    "GitLab CE/EE의 영향 범위는 18.7.0 이상 19.4.13 미만, 19.5 이상 19.5.11 미만, 19.6 이상 19.6.4 미만이다. 수정 버전은 19.6.4, 19.5.11, 19.4.13이며 GitLab.com에는 이미 적용되었다. 특정 조건에서는 코드 실행으로 이어질 수 있었다고 회사는 설명했다.",
-    "직접 빌드(self-compiled)한 설치 환경은 GitLab을 업데이트하고 ExifTool 13.68 이상을 사용하도록 확인해야 한다. 공식 Linux 패키지와 컨테이너 이미지에는 이미 패치된 ExifTool이 포함되어 있다.",
-    "자체 호스팅 고객을 위해 GitLab은 Workhorse 로그에서 JPEG 또는 TIFF 업로드 시 메타데이터 제거 과정의 ExifTool 실행이 Perl 런타임 오류로 실패한 기록을 찾는 위협 탐지 규칙을 공개했다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html": {
-   "id": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
-   "title": "공격자, CVSS 10.0 SAP NetWeaver 결함으로 특권 계정 노려",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
-   "published": "2026-12-16T19:24:02+09:00",
-   "summary": [
-    "SAP NetWeaver AS ABAP 및 ABAP Platform의 최고 심각도 취약점 CVE-2026-120017(CVSS 10.0)이 실제 공격에 악용되고 있다고 Onapsis가 밝혔다. 원인은 특정 구성에서 수신된 인증 어설션의 검증이 불충분한 것으로, SAML 2.0 Service Provider에서 응답 서명을 확인하지 않는다. SAP는 지난 11월 패치를 배포했고 공개된 익스플로잇은 없다.",
-    "인증되지 않은 공격자는 ACS 또는 SAML 2.0이 로그온 방식으로 활성화된 ICF 서비스에 접근하고 기존 사용자 이름만 알면 위조된 SAML 응답으로 모든 ABAP 사용자를 가장할 수 있다. 공격 순서는 /sap/saml2/sp/metadata 확인, /sap/bc/ui2/flp 요청, POST /sap/saml2/sp/acs/<client>로 위조 응답 전송이며 DDIC, SAP* 같은 표준 특권 계정을 겨냥한다.",
-    "Onapsis는 2026년 12월 둘째 주에 패치 출시 약 한 달 만에 자동화 도구로 된 공격 활동을 탐지했다. 요청은 목적에 맞게 만든 User-Agent를 사용해 일반 스캐너가 아닌 전용 도구로 보인다고 연구원들은 분석했다.",
-    "조직은 ACS 및 ICF 서비스로의 SAMLResponse 포함 POST 요청 급증을 점검하고, DDIC와 SAP* 등 특권 계정의 성공 로그온을 감사 로그에서 확인해야 한다. 신규 사용자, 역할 및 권한 변경, 가장된 계정의 예상치 못한 RFC 또는 웹 서비스 호출도 함께 점검할 필요가 있다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/": {
-   "id": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
-   "title": "Microsoft fixes Windows Hello issues caused by December updates",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
-   "published": "2026-12-16T19:54:04+09:00",
-   "summary": [
-    "Microsoft has resolved a known issue that caused Windows Hello sign-in problems after installing the December 2026 Windows security updates. [...]"
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 2,
-   "sent": true
-  },
-  "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/": {
-   "id": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
-   "title": "AI 방사선 보고서 벤치마크: 실제 CT 판독에서 81~96% 오류율",
-   "link": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
-   "published": "2026-12-16T20:02:32+09:00",
-   "summary": [
-    "Geoffrey Hinton이 방사선과 의사 교육 중단을 말한 지 10년이 지났지만 AI가 실제 영상 판독을 대체할 수준인지는 불분명하다. 저자는 X선, CT, MRI 356건과 실제 영상의학과 의사 구술 자료를 쓰는 독립 블라인드 벤치마크 RadAIBench로 8개 프론티어 및 의료 AI 모델을 비교했다.",
-    "흉부 및 복부 CT 70건으로 완전한 보고서를 작성하게 한 결과, 주요 임상 오류가 없는 보고서 비율은 GPT-6.3 Astra(High)가 18.6%로 가장 높았고 NV-Reason-CT(5B 3D)는 4.3%였다. 주요 오류율은 모델별로 81.4%에서 95.7% 사이였다. 평가는 Claude Opus 5.5 자동 심판이 원본 보고서와 비교해 수행했다.",
-    "6개 항목 체크리스트 AUC는 GPT-6.3 Astra가 0.860으로 최고였지만, 누락된 실제 소견과 없는 이상 소견 생성 문제가 여전히 컸다. 흉부 CT에서는 AUC가 0.770에서 0.824 사이였고 복부 CT에서는 0.792에서 0.900 사이였다.",
-    "저자는 협소한 예/아니오 과제의 점수가 전체 보고서 작성 능력을 대표하지 않는다고 강조한다. 골절 탐지처럼 좁은 과제에서는 약 90%의 정확도를 보였지만, 전체 CT 보고서에서는 임상 적용을 위해 훨씬 더 많은 검증이 필요하다는 결론이다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=39115": {
    "id": "https://news.hada.io/topic?id=39115",
    "title": "Sprites 2 - 체크포인트에서 독립 환경을 복제할 수 있는 Fly.io의 영구 Linux 실행 환경",
@@ -102,21 +41,6 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 3,
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/rebuild-planet.html": {
-   "id": "https://thehackernews.com/2026/12/rebuild-planet.html",
-   "title": "세상을 다시 짓기",
-   "link": "https://thehackernews.com/2026/12/rebuild-planet.html",
-   "published": "2026-12-16T20:46:04+09:00",
-   "summary": [
-    "저자는 지난 12개월간 AI로 인한 변화 속도를 계속 과소평가해 왔다고 밝히며, 프론티어 모델 접근 권한을 가진 사람과 기업 모두 취약점 발견 속도가 패치 속도를 넘어서는 벽에 부딪혀 있다고 말했다.",
-    "오픈 모델은 현재 프론티어 모델보다 약 3개월 뒤처져 있으며, 이번 주 PHP, Brotli, GitLab 등에서 드러난 취약점들은 3개월 전에 이미 발견된 것이라고 주장했다. 메인테이너와 벤더는 저품질 신고에 시달려 피로가 쌓인 상태다.",
-    "저자는 패치를 계속 배포하는 방식만으로는 한계가 있다며, 버그 종류 자체를 없애는 새로운 소프트웨어 기반을 구축하겠다고 제시했다. 대체 가능한 기존 도구는 직접 만들어 오픈소스로 공개하고, 에이전트가 전환을 수행할 수 있을 만큼 전환 과정도 작아야 한다는 기준을 내세웠다."
-   ],
-   "source": "THN",
-   "cat": "ai",
-   "score": 4,
    "sent": true
   },
   "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/": {
@@ -238,19 +162,6 @@
    "published": "2026-12-16T21:26:54+09:00",
    "summary": [
     "Article URL: https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b Comments URL: https://news.ycombinator.com/item?id=50918608 Points: 237 # Comments: 225"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://cloud-lab-lovis.vercel.app": {
-   "id": "https://cloud-lab-lovis.vercel.app",
-   "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
-   "link": "https://cloud-lab-lovis.vercel.app",
-   "published": "2026-12-16T19:14:21+09:00",
-   "summary": [
-    "Article URL: https://cloud-lab-lovis.vercel.app Comments URL: https://news.ycombinator.com/item?id=50917360 Points: 279 # Comments: 51"
    ],
    "source": "HN",
    "cat": null,
@@ -6149,6 +6060,112 @@
    "source": "HN",
    "cat": null,
    "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39300": {
+   "id": "https://news.hada.io/topic?id=39300",
+   "title": "눈이 보이지 않으면 코드는 어떻게 보일까",
+   "link": "https://news.hada.io/topic?id=39300",
+   "published": "2026-12-19T20:02:13+09:00",
+   "summary": [
+    "앞을 전혀 볼 수 없는 한 개발자는 화면 낭독기로 코드를 분당 약 910단어 속도로 듣고, 머릿속에서는 자신만의 6점 점자 로 떠올림",
+    "화면 낭독기가 읽지 않는 문장부호는 코드의 맥락과 익숙한 문법으로 채워 넣되, 중괄호 는 항상 읽도록 설정함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39299": {
+   "id": "https://news.hada.io/topic?id=39299",
+   "title": "M5 Max 맥북의 Linux 환경에서 Cyberpunk 2077을 70 FPS로 플레이 가능",
+   "link": "https://news.hada.io/topic?id=39299",
+   "published": "2026-12-19T19:57:12+09:00",
+   "summary": [
+    "M5 Max 탑재 16인치 MacBook Pro에서 Cyberpunk 2077을 2560×1600 네이티브 해상도, High 설정 으로 실행한 결과, Linux가 70.65 FPS로 macOS의 96.6% 에 도달함",
+    "Linux 커널과 Borealis GPU 드라이버 , FEX, vkd3d-proton을 최적화해 약 한 달 만에 초기 17.22 FPS의 4.10배 로 성능을 높임"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39298": {
+   "id": "https://news.hada.io/topic?id=39298",
+   "title": "Git, 3.0 출시 준비 중",
+   "link": "https://news.hada.io/topic?id=39298",
+   "published": "2026-12-19T19:02:12+09:00",
+   "summary": [
+    "Git 3.0 은 2027년 4월 출시 예정으로, 새 저장소의 기본 해시 함수를 SHA-1에서 SHA-256 으로 변경할 계획임",
+    "현재 SHA-256 저장소와 SHA-1 저장소 간에는 푸시/풀이 불가능 하며, 기존 저장소의 해시 형식을 제자리에서 변환하는 방법도 공식적으로 지원하지 않음"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.ycombinator.com/item?id=50962809": {
+   "id": "https://news.ycombinator.com/item?id=50962809",
+   "title": "Wix, 도메인 이관 환불 후 계정 잠금하고 도메인 소유권 주장",
+   "link": "https://news.ycombinator.com/item?id=50962809",
+   "published": "2026-12-19T17:04:59+09:00",
+   "summary": [
+    "글쓴이는 여러 해 보유한 도메인을 다른 등록기관에서 Wix로 이관했다. 이후 Wix가 이관 거래를 환불 처리하고, 해당 도메인 이관만 활동 이력으로 가진 신규 계정을 차단했다.",
+    "Wix는 신분증과 은행카드 사진을 보안이 확보되지 않은 이메일로 요구했고, 보안 업로드 링크 제공은 거부했다. 등록자 실명과 일치하는 신분증과 카드 사진을 제출했지만 계정 잠금 해제와 EPP 인증코드(Auth Code) 발급은 계속 거절됐다.",
+    "글쓴이는 ICANN에 민원을 제기했으나 답변이 2~3주 간격으로 와서 느리고, Auth Code를 Wix에 요청했다는 증거를 반복해서 요구받았다. Wix는 거래가 환불되었으므로 도메인이 더 이상 글쓴이의 소유가 아니라 Wix 소유라고 주장하고 있다.",
+    "이전 이관 과정에서 비슷한 등록기관 잠금 문제를 해결한 사례가 있는지 커뮤니티에 질문이 올라왔다. 도메인 이관 시 환불 정책과 본인 확인 절차가 소유권 분쟁으로 이어질 수 있다는 점에서 실무자에게 주의가 필요한 사례다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/": {
+   "id": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+   "title": "GitLab.com, 양자내성 SSH 키 지원 시작",
+   "link": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+   "published": "2026-12-19T12:32:27+09:00",
+   "summary": [
+    "GitLab.com이 OpenSSH 10.6 이상에서 포스트 양자 SSH 키를 지원하기 시작했다. 기존 RSA, ECDSA, Ed25519는 대형 양자컴퓨터가 등장하면 개인키가 노출될 수 있으며, 미국 NSA도 2026년 12월 기존 SSH 알고리즘에서 벗어나라고 조직에 권고했다.",
+    "SSH 연결의 세 부분이 모두 포스트 양자 방식으로 바뀌었다. 키 교환은 mlkem768x25519-sha256(OpenSSH 10.0 이상 기본값), 호스트 키와 사용자 키는 ssh-mldsa44-ed25519 하이브리드 알고리즘을 쓴다. ML-KEM과 ML-DSA를 고전 알고리즘과 함께 써서 한쪽이 깨져도 보호된다.",
+    "사용자는 ssh-keygen -t mldsa44-ed25519 명령으로 키를 만들고 GitLab 프로필의 SSH Keys에 등록하면 된다. 공개키 길이는 약 1,800자로 Ed25519보다 훨씬 길다. macOS 기본 OpenSSH는 너무 오래되어 Homebrew로 최신 버전을 설치해야 하며, 10.5의 실험 형식 키는 GitLab이 거부한다.",
+    "GitLab 19.7부터 모든 요금제에서 이 키를 쓸 수 있고, 커밋 서명과 그룹용 SSH 인증기관 키도 지원된다. 공개키가 gitlab.com/사용자명.keys에서 누구나 내려받을 수 있어 양자 공격 위험이 커지기 전에 교체를 준비할 필요가 있다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210365": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210365",
+   "title": "[단독] 한국수자원공사 정보유출 발표 하루 뒤…다크웹에 해커 “조달·설계 파일 20만여 개 보유” 주장",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210365",
+   "published": "2026-12-19T19:17:09+09:00",
+   "summary": [
+    "한국수자원공사가 개인정보 유출을 발표한 다음 날인 12월 19일, 해외 해킹 포럼 다크포럼스에 Noiem 계정이 공사 전자조달 문서와 설계도면 등 파일 20만여 개를 보유했다고 주장하는 글을 올렸다. 공사 발표 직후 나온 주장이라 유출 가능성에 대한 우려가 커졌다.",
+    "게시자가 제시한 수량은 XML 75,998개, PDF 61,645개, 한글 문서 28,736개, 엑셀 10,331개, ZIP 9,398개, DWG 10개로 합계 203,335개다. 입찰 확인서와 서약서, 과업지시서, 위험성평가표, 수돗물 안전방침 등 문서명이 거론됐지만 실제 파일 보유와 이번 사고와의 연관성은 확인되지 않았다.",
+    "공사는 12월 16일부터 전산시스템 개인정보 유출을 확인했으며 발표 당시 인사시스템 8,429명, 전자조달시스템 7,173명, 지방상수도시스템 1,000명 규모가 확인됐다. 게시물의 Noiem 계정은 2026년 11월 가입했고 평판 점수가 0이라 신뢰도 판단에 제약이 있다.",
+    "국가 기반시설인 수자원 시설의 설계도면과 안전관리 문서가 포함되어 있어 파장이 클 수 있다. 공사는 국가정보원과 KISA 등과 공동 조사를 통해 시스템 접근 기록과 입찰 원본을 대조하고, 개인정보 피해와 시설 문서 유출 여부를 구분해 공개해야 한다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210364": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210364",
+   "title": "한국수자원공사, 1만5,602명 개인정보 유출 확인…상수도 고객 1,000명도 유출 정황",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210364",
+   "published": "2026-12-19T19:01:11+09:00",
+   "summary": [
+    "한국수자원공사는 12월 18일 전자조달시스템과 인사시스템에서 기업 고객과 임직원의 개인정보가 유출됐다고 밝혔다. 전자조달시스템에서 7,173명, 인사시스템에서 8,429명, 합계 15,602명의 정보가 확인됐고 주민등록번호가 유출된 사람은 85명이다.",
+    "전자조달시스템 유출 정보는 11개 항목으로 성명, 휴대전화번호, 주민등록번호, 생년월일, 도장, 기업체 직원의 소속과 직위, 이메일, 서명 등이 포함됐다. 인사시스템은 성명, 사원번호, 소속, 직급, 사내전화번호, 사내이메일 등 6개 항목이다.",
+    "지방상수도 요금 조회와 납부에 쓰이는 시스템에서도 고객 1,000명의 정보가 유출된 정황이 발견됐다. 유출 항목은 고객 성명, 수용가번호, 휴대전화번호, 주소 등 4개다.",
+    "공사는 12월 16일 유출을 확인한 직후 외부 IP의 접속을 차단하고 인터넷 서비스 취약점에 긴급 보안조치를 했다. 대상자에게 개별 안내하고 개인정보보호위원회에 신고할 예정이며, 국가정보원과 기후에너지환경부 사이버안전센터와 함께 공격 경로를 점검하고 있다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 5,
    "sent": false
   }
  },
