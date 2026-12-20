@@ -1,140 +1,5 @@
 {
  "items": {
-  "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/": {
-   "id": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
-   "title": "독일 BSI, Keenadu 안드로이드 악성코드 감염 기기에 경고 팝업 발송",
-   "link": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
-   "published": "2026-12-18T02:32:37+09:00",
-   "summary": [
-    "독일 연방정보보안청(BSI)은 Keenadu 안드로이드 백도어의 C2 통신을 싱크홀로 차단하고, 악성코드 자체를 이용해 감염 기기 사용자에게 팝업 경고를 표시하고 있다. 이 조치는 공격자의 명령 전달, 업데이트, 추가 페이로드 배포를 막는다.",
-    "Kaspersky는 올해 초 텔레메트리에서 Keenadu 감염 1만 3,000건을 확인했고, 구글 플레이 앱 30만 다운로드 사례도 있었다. 주로 중국 등지의 저가 태블릿에 공장 출하 단계나 유통 과정에서 설치된 펌웨어에 내장되어 있으며, BSI에 따르면 현재까지 4,000대에 팝업이 표시되었다.",
-    "일반 바이러스 제거로는 펌웨어에 내장된 악성코드를 지울 수 없어, 제조사나 구글이 제공하는 깨끗한 펌웨어 재설치가 유일한 해결책이다. 신뢰할 수 없는 제조사 기기라면 반품이나 교체가 안전하며, 감염 기기에서 입력한 계정의 비밀번호도 안전한 다른 기기에서 변경해야 한다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/": {
-   "id": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
-   "title": "PHP, Apache mod_php의 치명적 원격 코드 실행 취약점 2건 패치",
-   "link": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
-   "published": "2026-12-18T01:38:25+09:00",
-   "summary": [
-    "PHP 개발팀은 여러 취약점을 수정한 보안 업데이트를 공개했으며, 그중 인증되지 않은 공격자가 Apache 웹 서버에서 원격으로 코드를 실행할 수 있는 치명적(CRITICAL) 취약점 2건이 포함되었다. 영향은 PHP를 Apache 모듈(mod_php)로 특정 설정에서 실행하는 서버에 한정되며, PHP-FPM과 PHP-CGI는 영향을 받지 않는다.",
-    "CVE-2026-151113은 Apache가 요청을 다른 PHP 핸들러로 내부 리다이렉트할 때 발생하는 use-after-free 결함으로, ErrorDocument로 PHP 기반 HTTP 400 오류 페이지를 쓰는 서버가 대상이다. CVE-2026-150630은 virtual() 함수나 SSI로 PHP 스크립트를 중첩 실행할 때의 메모리 손상 결함이다. 두 취약점 모두 CVSS 9.2이며, 결함은 PHP 4.3.4 시기부터 존재했다.",
-    "관리자는 설치 버전에 따라 PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1 이상으로 업그레이드해야 한다. 임시 조치로 PHP 스크립트 대신 Apache 내장 오류 페이지를 사용할 수 있지만 모든 공격 경로를 막지는 못한다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2": {
-   "id": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-   "title": "Granite Switch 4.1.2: 그래니트 스위치로 프론티어 모델 보강하기",
-   "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-   "published": "2026-12-18T02:52:43+09:00",
-   "summary": [
-    "Granite Switch는 기반 모델을 재학습하지 않고 decision, guardian, speech 기능을 어댑터로 조합·갱신하는 모듈형 구조다. 4.1.2는 개선된 Decision 어댑터와 소형 Switch 모델이 폐쇄형 프론티어 모델과 함께 동작하는 방식에 초점을 맞춘다.",
-    "Decision 어댑터를 Granite 4.1 8B와 30B에 대해 새 학습 목표로 재학습했으며, Jev Decision Index 종합 점수가 30B LoRA 53.8에서 67.6, 8B LoRA 48.2에서 64.4로 상승했다. vLLM의 /v1/systemone 엔드포인트를 지원해 프롬프트 엔지니어링 없이 여러 선택지에 대한 보정 확률을 받을 수 있다.",
-    "AskIBM은 하루 약 2만 건 채팅을 처리하며 라우팅에 현재 Claude Sonnet 5를 쓰는데 중앙값 응답 시간이 8.5초이다. 팀은 세 개 어댑터를 한 GPU에서 구동되는 Granite Switch 8B 한 모델로 묶어 라우팅 속도를 높이는 방안을 시험했다. 에이전트용 질의 명확화, 답변 가능성 검사, 환각 탐지, 인용 생성 기능은 MCP 서버로도 제공된다."
-   ],
-   "source": "HF",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39186": {
-   "id": "https://news.hada.io/topic?id=39186",
-   "title": "Xorg-Server 26.1.0 - 5년 만의 메이저 릴리스, XQuartz에 X11 창 접근성 지원 추가",
-   "link": "https://news.hada.io/topic?id=39186",
-   "published": "2026-12-18T02:38:55+09:00",
-   "summary": [
-    "X.Org X 서버 26.1.0 이 출시됐으며, Xorg, Xephyr, Xnest, Xvfb, Xwin, XQuartz가 포함되고 Xwayland는 제외됨",
-    "macOS용 XQuartz 에서 접근성 클라이언트가 X11 창을 인식하고 조작하거나 위치와 크기를 변경할 수 있게 됨"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=39185": {
-   "id": "https://news.hada.io/topic?id=39185",
-   "title": "xkcd의 ‘Internet Friends’를 읽고 든 생각",
-   "link": "https://news.hada.io/topic?id=39185",
-   "published": "2026-12-18T02:35:55+09:00",
-   "summary": [
-    "대형 소셜 미디어가 일상인 시대에 자랐지만, 직접 경험하지 못한 옛 인터넷 이 지금보다 더 개방적이고 인간적으로 느껴져 그리워짐",
-    "무언가를 보려면 또 계정을 만들고, 프로젝트 공지를 확인하려면 또 다른 Discord 서버 에 가입해야 하는 일에 지친 탓이 큰 듯함"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=39184": {
-   "id": "https://news.hada.io/topic?id=39184",
-   "title": "OpenCode, Electron에서 Rust 네이티브 앱으로 전환해 최대 100배 빨라지고 RAM 사용량은 최저 40MB",
-   "link": "https://news.hada.io/topic?id=39184",
-   "published": "2026-12-18T01:40:13+09:00",
-   "summary": [
-    "OpenCode v2.6.0은 데스크톱 앱과 내장 웹 UI의 기반을 Electron과 SolidJS에서 Rust 기반 Rune으로 바꿔, 같은 앱을 브라우저에서도 쓸 수 있게 했다. Electron 방식의 높은 리소스 사용이 배경이다.",
-    "OpenCode 측 측정에 따르면 속도는 최대 100배 빨라졌고, Windows 작업 관리자 기준 메모리는 CPU 측 최저 40MB, GPU 측 최저 90MB이다. 설치 파일은 최대 40% 작아졌다.",
-    "앱 시작 시 Chromium을 띄우지 않지만, 내장 브라우저를 켜면 약 134~186MB의 브라우저 엔진을 따로 내려받는다. 기존 Electron 사용자는 v2.5.1에서 자동 마이그레이션된다.",
-    "실험 기능으로 Psychoscript 기반 GUI 플러그인이 추가되어 빌드 없이 JavaScript(.js)와 plugin.toml로 개발할 수 있다. opencode plugin add로 설치하고 --plugin-hot으로 실시간 반영할 수 있어, 데스크톱 확장 개발 진입 장벽이 낮아진다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39183": {
-   "id": "https://news.hada.io/topic?id=39183",
-   "title": "Ask HN: Google이 저희 회사의 청구서 수신용 이메일 계정을 갑자기 비활성화했습니다",
-   "link": "https://news.hada.io/topic?id=39183",
-   "published": "2026-12-18T01:37:13+09:00",
-   "summary": [
-    "회사의 모든 구독 관련 메일과 청구서를 받던 이메일 계정 이 갑자기 비활성화돼 해결 방법을 찾고 있음",
-    "SMS 인증 이 무한 반복돼 로그인할 수 없고, 계정 비활성화에 대한 이의 신청도 불가능함"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.anthropic.com/conjectures": {
-   "id": "https://www.anthropic.com/conjectures",
-   "title": "Claude Conjectures: 생명과학 가설 카탈로그와 1억 달러 연구 지원",
-   "link": "https://www.anthropic.com/conjectures",
-   "published": "2026-12-18T02:05:34+09:00",
-   "summary": [
-    "Anthropic 과학팀은 분자생물학팀과 함께 Claude 에이전트 팀을 운영해 공개 유전체 및 단백질 구조 데이터를 분석했고, 두 달 동안 수만 개의 후보 발견을 만들었다. 이 중 수백 개를 엄선해 공개 카탈로그로 발표했다.",
-    "카탈로그에는 8글자 단위로 읽히는 유전 코드, 인간 뇌에서 활성인 과거에 간과된 유전자, 의료 도구로 쓸 수 있는 자연 유전자 편집 효소, 바이러스 감염 후 자가면역 질환과 관련될 수 있는 RNA 스플라이싱, 상어의 후각 수용체 가족 등이 포함된다.",
-    "여기서 conjecture는 강한 근거가 있지만 실험으로 확인되지 않은 주장을 뜻한다. 각 항목은 구체적 주장, 근거, 중요성, 후속 연구 방향을 제시하며, 최대 1억 달러 규모의 연구 지원금으로 실험 검증을 유도한다.",
-    "Anthropic은 자체 실험실에서 네 가지 가설의 예비 증거를 확보했다고 밝혔다. 대상은 DNA를 자르는 RNA 유도 효소 계열, 50년간 풀리지 않은 세균 효소의 역할, 산호의 DNA 절단 효소, 동물에서 처음 보고된 자가 스플라이싱 단백질이며 상세 내용은 기술 논문으로 공개했다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://canarics.com/blog/google-suspended-our-gcp-project": {
-   "id": "https://canarics.com/blog/google-suspended-our-gcp-project",
-   "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
-   "link": "https://canarics.com/blog/google-suspended-our-gcp-project",
-   "published": "2026-12-18T01:45:43+09:00",
-   "summary": [
-    "스타트업 canarics는 리가에서 두 명이 운영하는 음성 AI 에이전트 서비스로, 소규모 주차장과 정비소의 전화를 대신 받아 차단기를 열어준다. Google 측은 12월 14일 새벽 1시 57분 이메일로 Gemini 사용이 GCP 서비스 약관 17조 위반으로 의심된다며 프로젝트 전체를 정지시켰다.",
-    "정지된 프로젝트의 모든 API가 CONSUMER_SUSPENDED 오류를 냈고, Cloud Run, Firestore, Firebase Auth, Vertex AI, Secret Manager 등이 모두 중단됐다. Firestore 시점 복구 기능도 프로젝트가 정지되면 소용이 없었고, 일부 키는 Secret Manager에만 있었다.",
-    "실서비스는 Azure의 컨테이너 이미지로 오전 8시 12분경 전환됐고, 캐리어 웹훅도 옮겼다. 데이터베이스는 Firestore 에뮬레이터를 컨테이너에 띄워 60초마다 Blob Storage에 스냅샷을 저장하는 임시 방식으로 대체했다.",
-    "출입 허용 목록은 고객이 보낸 엑셀과 AI 코딩 도구 세션 로그에 남은 가져오기 스크립트로 복원했고, 건수는 기존 기록과 일치했다. 글쓴이는 다중 클라우드 백업, 시크릿 이중 보관, 프로젝트 단위 정지에 대비한 복구 절차의 필요성을 교훈으로 꼽았다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
   "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html": {
    "id": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
    "title": "ThreatsDay: 18초 계정 탈취, AI 기반 은행 해킹, 100여 개 치명적 취약점 외 17건",
@@ -181,35 +46,6 @@
    "source": "HN",
    "cat": "ai",
    "score": 5,
-   "sent": true
-  },
-  "https://www.terra.security/blog/1leak-1password-autofill-leak": {
-   "id": "https://www.terra.security/blog/1leak-1password-autofill-leak",
-   "title": "1Password 자동완성 기능이 이름, 이메일, 카드 번호 일부를 유출",
-   "link": "https://www.terra.security/blog/1leak-1password-autofill-leak",
-   "published": "2026-12-18T02:43:42+09:00",
-   "summary": [
-    "보안 연구원 Oren Yomtov는 1Password 자동완성 메뉴가 볼트가 잠금 해제된 상태에서 방문한 모든 웹페이지에 사용자 이름, 이메일 주소, 저장된 카드의 앞뒤 4자리를 노출했다고 밝혔습니다. 페이지는 이 과정을 숨겨진 필드와 메뉴 뒤에서 백그라운드로 실행할 수 있었습니다.",
-    "공격 방식은 페이지가 자동완성 메뉴 자체는 읽지 못하지만, 메뉴의 높이를 측정할 수 있다는 점을 이용했습니다. 페이지는 입력 필드에 추측 문자열을 쓰고 메뉴가 남아 있는지 확인하는 과정을 한 글자씩 반복했으며, 테스트 볼트에서 카드 3개의 숫자와 이메일 주소를 약 30초 안에 추출했습니다.",
-    "1Password는 버전 8.12.48.25에서 카드 숫자 노출을, 8.12.50.20에서 이름 노출을 수정했습니다. 그러나 이메일 주소는 기본 설정에서 여전히 노출되며, 사용자는 확장 프로그램을 업데이트하고 자동완성 제안에서 이메일과 사용자 이름 표시를 끄는 것이 좋습니다."
-   ],
-   "source": "HN",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://1password.com/blog/security-incident-technical-analysis-nov-2026": {
-   "id": "https://1password.com/blog/security-incident-technical-analysis-nov-2026",
-   "title": "2026년 11월 보안 사고의 기술 분석",
-   "link": "https://1password.com/blog/security-incident-technical-analysis-nov-2026",
-   "published": "2026-12-18T02:40:40+09:00",
-   "summary": [
-    "1Password가 2026년 11월 발생한 보안 사고에 대한 기술 분석 글을 공개했다는 사실이 확인됩니다. 원문 본문이 제공되지 않아 사고의 원인, 피해 범위, 대응 내용은 본 요약에서 확인할 수 없습니다.",
-    "해당 글은 Hacker News에서 137포인트를 얻고 댓글 111개가 달렸을 만큼 관심을 받았습니다. 사고 세부 내용은 원문과 1Password 공식 공지를 통해 확인하는 것이 정확합니다."
-   ],
-   "source": "HN",
-   "cat": "security",
-   "score": 4,
    "sent": true
   },
   "https://huggingface.co/blog/allenai/molmo3-vllm": {
@@ -356,19 +192,6 @@
    "cat": "security",
    "score": 4,
    "sent": true
-  },
-  "https://go.dev/doc/go1.28": {
-   "id": "https://go.dev/doc/go1.28",
-   "title": "Go 1.28 Release Candidate is released",
-   "link": "https://go.dev/doc/go1.28",
-   "published": "2026-12-18T02:08:18+09:00",
-   "summary": [
-    "Article URL: https://go.dev/doc/go1.28 Comments URL: https://news.ycombinator.com/item?id=50938897 Points: 128 # Comments: 56"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://news.hada.io/topic?id=39193": {
    "id": "https://news.hada.io/topic?id=39193",
@@ -4820,6 +4643,62 @@
    "published": "2026-12-18T22:13:40+09:00",
    "summary": [
     "Article URL: https://github.com/jordanful/supergif Comments URL: https://news.ycombinator.com/item?id=50950997 Points: 108 # Comments: 29"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39362": {
+   "id": "https://news.hada.io/topic?id=39362",
+   "title": "캐나다 토양에서 결핵균을 표적으로 하는 새 항생제 발견",
+   "link": "https://news.hada.io/topic?id=39362",
+   "published": "2026-12-21T00:46:25+09:00",
+   "summary": [
+    "캐나다 서스캐처원주 농장 토양에서 발견한 천연 항생제 새스케마이신 (saskemycin)이 시험관 실험에서 결핵균과 근연 세균에 매우 강력한 항균 효과를 보임",
+    "세균의 단백질 합성 장치에서 기존 약물이 표적으로 삼지 않는 부위 에 작용해 성장과 생존에 필수적인 단백질 합성을 방해함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39361": {
+   "id": "https://news.hada.io/topic?id=39361",
+   "title": "미 당국, 우유와 소고기서 하수 슬러지 유래 ‘영원한 화학물질’ 검출하고도 위험 축소",
+   "link": "https://news.hada.io/topic?id=39361",
+   "published": "2026-12-21T00:43:25+09:00",
+   "summary": [
+    "미국 연방 당국은 약 20년 전 오염된 하수 슬러지 비료를 사용한 목장의 소에서 과불화화합물(PFAS)을 확인했지만, 농업계에 미칠 파장을 우려해 검사 결과를 공개하지 않고 위험을 축소해 온 것으로 전해졌다. PFAS는 자연에서 거의 분해되지 않는 대표적인 '영원한 화학물질'이다.",
+    "2010년 연방정부는 소의 혈액과 조직에서 PFAS가 검출되지 않았다고 발표했으나, 내부 기록에 따르면 9마리 중 7마리의 혈액과 5마리의 근육에서 PFAS가 확인됐다. 분해에 수십 년 이상 걸리는 PFAS는 토양에서 목초와 사료를 거쳐 가축 체내에 축적되며, 장기간 섭취 시 암, 면역계 이상, 갑상선 질환 위험이 커질 수 있다.",
+    "실무적으로는 하수 슬러지를 비료로 쓰는 농지에서 생산된 축산물의 PFAS 오염 가능성을 독립적으로 재검증해야 한다는 점이 드러났다. 정부 발표와 내부 데이터 간 차이가 확인된 만큼, 식품 안전 기준과 모니터링 체계에 대한 신뢰성 문제도 함께 제기된다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39360": {
+   "id": "https://news.hada.io/topic?id=39360",
+   "title": "Show HN: 링크를 따라 깊이 파고드는 웹 브라우저",
+   "link": "https://news.hada.io/topic?id=39360",
+   "published": "2026-12-21T00:40:25+09:00",
+   "summary": [
+    "Canvas Browser 는 탭 대신 무한 캔버스 위에 웹페이지를 열어 탐색하는 실험적인 웹 브라우저임",
+    "링크를 Option+클릭 하면 원본 페이지 바로 옆에 새 페이지가 열리며, 각 페이지의 위치와 크기를 자유롭게 조절할 수 있음"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html": {
+   "id": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
+   "title": "It's already too late",
+   "link": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
+   "published": "2026-12-21T01:41:00+09:00",
+   "summary": [
+    "Article URL: https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html Comments URL: https://news.ycombinator.com/item?id=50978627 Points: 311 # Comments: 263"
    ],
    "source": "HN",
    "cat": null,
