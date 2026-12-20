@@ -261,22 +261,6 @@
    "score": 4,
    "sent": true
   },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210326": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210326",
-   "title": "미국 법무부도 뚫렸다…AI 해킹 도구 'ARTEX'로 긴급통신 시스템 침해",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210326",
-   "published": "2026-12-17T23:21:50+09:00",
-   "summary": [
-    "미국 법무부(DOJ)가 AI 기반 해킹 도구 아르텍스(ARTEX)를 이용한 공격으로 연방 직원 대상 긴급통신 시스템이 침해됐다. 직원들의 전화번호와 문자 통신 내용이 유출된 정황이 확인됐으며, DOJ는 16일 침해 사실을 인정하고 해당 시스템을 오프라인으로 전환했다.",
-    "이스라엘 보안기업 갬빗 시큐리티가 아르텍스 운영 서버에 노출된 공격자 활동 기록을 분석하던 중 사고를 발견했다. 공격자는 지난 10일 긴급통신 시스템 데이터베이스에 접근해 파일을 복사한 흔적이 있으며, 해당 시스템은 AWS 정부기관 전용 클라우드 거브클라우드에 구축돼 있었다.",
-    "DOJ는 침해 시스템이 폐기를 앞둔 노후 시스템이고 중대한 서비스 장애는 없었다고 밝혔으나, 유출 규모와 피해 인원은 공개하지 않았다. 악용된 구체적 취약점도 명시되지 않았다.",
-    "같은 시기 IIS 웹서버를 노린 네메시스(CVE-2026-142748, CVSS 9.8) 악용 공격이 확산돼 헌트리스 기준 최소 3,066개 조직의 서버 3,395대가 영향을 받았다. MS는 다수 공격에서 아르텍스가 쓰였다고 확인했으며, 웹셸, 비정상 프로세스, 인증정보 탈취 여부 점검을 권고했다. 폐기 예정 시스템도 인터넷에 연결돼 있으면 조직 전체의 위협이 될 수 있다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=39181": {
    "id": "https://news.hada.io/topic?id=39181",
    "title": "캐나다 C-22 법안 통과는 한 세대에 걸쳐 대가를 치를 실수다",
@@ -528,35 +512,6 @@
    "cat": "security",
    "score": 3,
    "sent": true
-  },
-  "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp": {
-   "id": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
-   "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
-   "link": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
-   "published": "2026-12-17T23:22:02+09:00",
-   "summary": [
-    "PHP의 php_escape_shell_cmd()가 로케일의 멀티바이트 문자 판별에 의존해, 셸 메타문자인 파이프(|) 같은 바이트를 이스케이프하지 못하는 명령 주입 취약점이다. 심각도는 Critical로 분류됐다(GHSA-8w5p-3fr7-83xp).",
-    "예를 들어 zh_CN.gbk 로케일에서 0xB5 0x7C는 한 글자로 해석되어 0x7C 파이프가 그대로 출력된다. Windows에서는 코드 페이지 변환 과정에서도 같은 문제가 생기며, UTF-8 바이트가 GBK 등 이중 바이트 코드 페이지의 트레일 바이트로 작용할 수 있다.",
-    "영향 범위는 8.2.37 미만, 8.3.0 이상 8.3.38 미만, 8.4.0 이상 8.4.29 미만, 8.5.0 이상 8.5.14 미만, 8.6.0 이상 8.6.1 미만이다. mail() 다섯 번째 인자나 escapeshellcmd()에 요청값을 넘기는 애플리케이션은 인증 없이 PHP 프로세스 권한으로 임의 명령을 실행당할 수 있다.",
-    "수정판은 PHP와 셸의 문자셋 일치에 의존하지 않도록 바꿨다. 패치 버전은 8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1이며, 해당 버전으로 즉시 업데이트하고 사용자 입력이 셸 명령에 들어가는 코드를 점검해야 한다."
-   ],
-   "source": "HN",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.ycombinator.com/item?id=50936068": {
-   "id": "https://news.ycombinator.com/item?id=50936068",
-   "title": "PHP 8.6.1, 8.5.14, 8.4.29, 8.3.38, 8.2.37 (Release notes and GitHub Issues)",
-   "link": "https://news.ycombinator.com/item?id=50936068",
-   "published": "2026-12-17T23:18:13+09:00",
-   "summary": [
-    "https://github.com/php/php-src/releases/tag/php-8.6.1 https://github.com/php/php-src/releases/tag/php-8.5.14 https://github.com/php/php-src/releases/tag/php-8.4.29 https://github.com/php/php-src/releases/tag/php-8.3.38 https://github.com/php/php-src/releases/tag/php-8.2.37 https://www.php.net/ChangeLog-8.php#PHP_8_6 https://www.php.net/ChangeLog-8.php#PHP_8_5 https://www.php.net/ChangeLog-8.php#P…"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html": {
    "id": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
@@ -1023,19 +978,6 @@
    "published": "2026-12-18T04:02:31+09:00",
    "summary": [
     "Article URL: https://mojolang.org/releases/v1.3.0/ Comments URL: https://news.ycombinator.com/item?id=50940786 Points: 104 # Comments: 34"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.bxfoundry.com/bx3d/": {
-   "id": "https://www.bxfoundry.com/bx3d/",
-   "title": "BX3D Engine for NES",
-   "link": "https://www.bxfoundry.com/bx3d/",
-   "published": "2026-12-17T23:05:39+09:00",
-   "summary": [
-    "https://x.com/benjedwards/status/2133306912720486587 Comments URL: https://news.ycombinator.com/item?id=50935913 Points: 104 # Comments: 15"
    ],
    "source": "HN",
    "cat": null,
@@ -5193,6 +5135,74 @@
    "source": "HN",
    "cat": null,
    "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39356": {
+   "id": "https://news.hada.io/topic?id=39356",
+   "title": "Show GN: 오늘도 털렸어? - 국내 개인정보 유출 타임라인 및 공식 조회 링크 모음",
+   "link": "https://news.hada.io/topic?id=39356",
+   "published": "2026-12-20T22:55:16+09:00",
+   "summary": [
+    "요즘 쿠팡, 롯데온, 페이코, 준오헤어 등 국내 개인정보 유출이 너무 자주 터지는데 내가 쓰는 곳이 포함됐는지, 공식 조회 페이지가 어디인지 매번 검색하기 번거로워서 직접 정리해 둔 사이트입니다. 혹시 모를 2차 유출 우려가 없도록 이메일이나 전화번호 같은 개인정보는 일절 입력받지 않고, 각 기업이 올린 공식 유출 조회·공지 링크와 KISA 털린 내 정보 찾기·엠세이퍼 같은 정부 점검 페이지로만 연결했습니다. 2025~2026년 국내 유출 116건을 발생일/보도일 기준으로 볼 수 있고, 월별 추이와 유출 항목별(주민번호·계좌·비밀번호 등) 필터, 공지 지연일 확인 기능을 넣었습니다. 빠진 사건은 사이트 내 '유출 제보'로 남겨주시면 추가하고 있습니다. …"
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39355": {
+   "id": "https://news.hada.io/topic?id=39355",
+   "title": "Dario Amodei, 엿 먹어라 - 국가별 실시간 접속자 수를 보여주는 사이트",
+   "link": "https://news.hada.io/topic?id=39355",
+   "published": "2026-12-20T22:36:17+09:00",
+   "summary": [
+    "접속자를 Dario Amodei에게 욕설을 보내는 사람들 로 표시하고 국가별 인원수를 실시간으로 보여주는 웹사이트임",
+    "페이지 상단에 가운뎃손가락 이모지(🖕)와 함께 “ Dario, fuck you! ” 문구가 있음"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39354": {
+   "id": "https://news.hada.io/topic?id=39354",
+   "title": "웹사이트에서 Anthropic 트래픽 차단하기",
+   "link": "https://news.hada.io/topic?id=39354",
+   "published": "2026-12-20T22:33:17+09:00",
+   "summary": [
+    "Robotic은 Anthropic이 등록한 자율 시스템 번호(ASN)와 공개한 크롤러·서비스 IP 주소를 기준으로 트래픽을 차단하는 도구다. 개발 배경은 Anthropic이 자체 연구 모델에는 제한을 두지 않으면서 외부 사용자의 AI 연구개발은 제한하는 정책에 대한 반발이다.",
+    "nftables 규칙은 차단 대상 주소에서 오는 응답을 포함해 호스트로 들어오는 모든 포트와 프로토콜에 적용되며, 전달(forward) 트래픽은 제외한다. Cloudflare WAF에서는 인라인 규칙이나 재사용 가능한 IP 목록으로 차단할 수 있고, 기본적으로 해당 영역의 모든 프록시 호스트명에 적용된다.",
+    "웹사이트 운영자는 호스트 방화벽이나 Cloudflare 설정으로 특정 AI 기업의 크롤링을 차단할 수 있다. 다만 차단 범위가 ASN과 공개된 IP 주소에 의존하므로, 공개되지 않은 주소에서 오는 접근은 막지 못할 수 있다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388": {
+   "id": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388",
+   "title": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
+   "link": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388",
+   "published": "2026-12-20T19:44:11+09:00",
+   "summary": [
+    "Article URL: https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388 Comments URL: https://news.ycombinator.com/item?id=50975457 Points: 117 # Comments: 55"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.dcaulfield.com/memorisation-chatgpt": {
+   "id": "https://www.dcaulfield.com/memorisation-chatgpt",
+   "title": "We Still Need to Memorise",
+   "link": "https://www.dcaulfield.com/memorisation-chatgpt",
+   "published": "2026-12-18T09:31:00+09:00",
+   "summary": [
+    "Article URL: https://www.dcaulfield.com/memorisation-chatgpt Comments URL: https://news.ycombinator.com/item?id=50945257 Points: 113 # Comments: 52"
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 2,
    "sent": false
   }
  },
