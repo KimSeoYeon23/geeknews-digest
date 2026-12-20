@@ -1,174 +1,5 @@
 {
  "items": {
-  "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/": {
-   "id": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
-   "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
-   "published": "2026-12-17T21:21:42+09:00",
-   "summary": [
-    "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]"
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 2,
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html": {
-   "id": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
-   "title": "공격자, jsDelivr·Lowe's CDN 악용해 WebRTC 기반 결제 카드 스키머 배포",
-   "link": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
-   "published": "2026-12-17T21:57:41+09:00",
-   "summary": [
-    "jsDelivr CDN을 악용해 Vue, jQuery, Bootstrap으로 위장한 악성 JavaScript를 8개 사이트에 심은 WebRTC 기반 카드 정보 탈취 악성코드가 확인됐다. 로더는 UDP 40000번 포트의 WebRTC 데이터 채널로 원격 코드를 받아 eval로 실행한다.",
-    "앞서 11월 PaperCut 캠페인에서는 미국 신문사 웹사이트 약 80곳의 결제 폼에 GitHub 호스팅 스크립트가 삽입됐다. 이번에는 6개 사이트 푸터의 이미지 로딩 시 vue.global.prod.js가 실행되도록 조작됐고, jsDelivr에서 30일간 24만 건 이상의 요청이 집계됐다.",
-    "같은 시기 Lowe's 자체 CDN의 react@18.3.1.js 파일이 12월 15일 변조돼 카드 번호, 유효기간, CVV와 고객 개인정보를 빼내는 스키머가 로드됐다. 외부 도메인 topadi[.]com은 Lowe's 페이지 요청에만 스크립트를 반환했고, 변조 파일은 약 9시간 30분간 노출됐다.",
-    "정상 CDN에서 제공되는 스크립트라도 신뢰하면 안 되므로 SRI 적용, 결제 폼에 로드되는 외부 스크립트 목록 점검, 비정상 WebRTC 연결 모니터링이 필요하다. 피해 규모가 명확하지 않은 만큼 결제 기록에 대한 점검도 병행해야 한다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html": {
-   "id": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
-   "title": "머신 속도로 움직이는 공격자: 2027년 사이버보안 7가지 전망",
-   "link": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
-   "published": "2026-12-17T21:40:00+09:00",
-   "summary": [
-    "AI 시스템이 소프트웨어 취약점을 찾고 악용하는 능력이 빠르게 향상되면서 보안 업계의 대응 방식이 근본적으로 바뀌고 있다. 12월 9일 CISA는 실제 악용이 확인된 취약점 6개를 KEV 카탈로그에 추가했고, 같은 날 SANS ISC는 패치 하루 뒤 Microsoft IIS 취약점 NemesIIS의 익스플로잇 코드가 유포되고 있다고 보고했다.",
-    "기존의 주기적 패치, 취약점별 CVSS 점수 판단, 수일에서 수주가 걸리는 승인 절차는 이런 속도를 따라가기 어렵다. 이에 따라 AI 에이전트가 침투 테스트를 상시 수행하는 지속형 점검과 발견, 검증, 우선순위, 조치, 재검증을 잇는 VulnOps 체계가 확산될 전망이다.",
-    "개별 취약점은 위험도가 낮더라도 여러 개를 조합하면 도메인 관리자 권한 탈취로 이어질 수 있어, 조직은 개별 취약점 점수보다 공격 경로 단위의 위험도를 함께 평가해야 한다. 사람 침투 테스터는 AI 에이전트를 지휘하고 비즈니스 맥락을 판단하는 역할로 이동하고, 독립적인 수동 점검도 여전히 필요하다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/": {
-   "id": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
-   "title": "TikTok fined $2 bilion in Europe over addictive design",
-   "link": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
-   "published": "2026-12-17T22:24:48+09:00",
-   "summary": [
-    "The European Commission has fined TikTok a record €1.91 billion (approximately $2 billion) for breaching the EU's Digital Services Act (DSA) by failing to address how its addictive design affects users' well-being. [...]"
-   ],
-   "source": "Bleeping",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210324": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210324",
-   "title": "KISA, 아파치 톰캣 보안 취약점 17개 패치 권고…인증 우회·민감정보 노출 위험",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210324",
-   "published": "2026-12-17T22:48:49+09:00",
-   "summary": [
-    "KISA는 아파치 톰캣에서 발견된 취약점 17개에 대해 보안 업데이트를 권고했다. 인증 우회, 인증 알고리즘 구현 오류, HTTP 요청·응답 스머글링, 민감정보 노출, 개체 인증 없는 키 교환 취약점 등이 포함됐다.",
-    "주요 CVE는 CVE-2026-138046(인증 우회), CVE-2026-135902(인증 알고리즘 구현 오류), CVE-2026-135329와 CVE-2026-136767(HTTP 스머글링), CVE-2026-136450(민감정보 노출), CVE-2026-133325(키 교환 취약점)다. HTTP 스머글링은 웹서버와 프록시의 처리 차이를 이용해 보안 통제를 우회할 수 있다.",
-    "보안 업데이트가 적용된 버전은 Apache Tomcat 11.0.30, 10.1.63, 9.0.125 이상이다. 톰캣은 상용 솔루션과 업무시스템에도 내장되므로 외부 개발사 구축 시스템까지 버전을 점검해야 하며, 즉시 패치가 어려우면 외부 접근을 제한하고 인증 관련 로그를 집중적으로 확인해야 한다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210323": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210323",
-   "title": "개인정보위, 정부혁신 TF 출범…국민 의견 수렴해 불합리한 제도·관행 개선",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210323",
-   "published": "2026-12-17T22:44:40+09:00",
-   "summary": [
-    "개인정보보호위원회가 국민과 산업 현장의 의견을 반영해 개인정보 분야의 불합리한 제도와 행정절차를 개선하고 인공지능(AI)·디지털 기술을 활용한 업무 혁신에 나선다.개인정보보호위원회(위원장 송경희, 이하 개인정보위)는 국민이 체감할 수 있는 정부혁신을 추진하기 위해 실무자 중심의 정부혁신 전담팀(TF)을 구성하고 국민 의견 수렴 창구를 운영한다고 17일 밝혔다.정부혁신 전담팀은 국민의 시각에서 개인정보 관련 공공서비스 이용 과정에 불합리한 제도와 기준이 있는지 살펴보고 개선 과제를 발굴한다. AI·디지털 기술을 활용한 업무 효율화와"
-   ],
-   "source": "데일리시큐",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210322": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210322",
-   "title": "금융위, 잇따른 은행권 해킹에 5대 금융지주·은행 소집…보안 대책 재점검",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210322",
-   "published": "2026-12-17T22:40:03+09:00",
-   "summary": [
-    "은행권에서 개인정보 유출 사고가 이어지자 금융위원회가 5대 금융지주와 은행 관계자를 소집해 침해사고 대응 현황과 보안 대책 보완 방안을 논의한다. 회의는 오는 22일 정부서울청사에서 비공개로 열린다.",
-    "17일 우리은행과 SC제일은행에서도 유출이 확인됐다. 우리은행은 제휴서비스 신청 시스템 공격으로 신청인 738건과 직원 13,437건 등 총 14,175건의 이름, ID, 전화번호, 이메일이 유출됐다. SC제일은행은 인터넷뱅킹 부가서비스에서 고객 236명의 이용자 번호와 계좌번호가 유출됐다.",
-    "신한은행 약 2만5,000명, KB국민은행 153건, 하나은행 89명의 유출 피해가 앞서 확인됐고, 국내 4대 시중은행 모두 피해를 입었다. 공격 대상이 핵심 거래 시스템을 넘어 제휴·부가서비스로 넓어진 만큼, 외부 노출 시스템과 IT 자산 전체에 대한 지속적 취약점 점검이 요구된다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210321": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210321",
-   "title": "개인정보위, AI 해킹·양자컴퓨팅 위협 대응 강화…2027년 기술개발 예산 182억원",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210321",
-   "published": "2026-12-17T22:35:26+09:00",
-   "summary": [
-    "인공지능을 활용한 사이버 공격이 고도화되고 양자컴퓨팅의 발전으로 기존 암호체계의 안전성에 대한 우려가 커지면서 개인정보보호위원회가 새로운 기술 환경에 대응하기 위한 개인정보 보호 기술 연구개발 투자를 확대한다.개인정보보호위원회(위원장 송경희, 이하 개인정보위)는 2027년 개인정보 보호·활용 기술 연구개발(R&D) 예산을 올해 133억원에서 182억원으로 36.7% 증액하고, 개인정보 처리 전 과정에서 발생할 수 있는 위험을 사전에 예방하기 위한 신규사업을 추진한다고 밝혔다.개인정보위는 17일 서울 서초구 엘타워에서 제4기 개인정보"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 2,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210320": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210320",
-   "title": "KISA·현대해상, 중소기업 해킹 예방부터 피해 보상까지 지원…사이버보험 연계",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210320",
-   "published": "2026-12-17T22:31:24+09:00",
-   "summary": [
-    "한국인터넷진흥원(KISA)이 현대해상화재보험과 손잡고 중소기업의 사이버 침해사고 예방부터 피해 보상까지 지원하는 사업을 추진한다. 정보보호 기술 지원과 사이버보안 보험을 연계해 중소기업의 보안 역량을 높이고 해킹 사고에 따른 경제적 부담을 줄이겠다는 취지다.KISA(원장 이상중)는 17일 동남정보보호클러스터에서 현대해상과 중소기업 보안 역량 강화 및 사이버보안 보험 가입 지원을 위한 업무협약을 체결했다고 밝혔다.최근 인공지능(AI)과 디지털 전환이 가속화되면서 기업을 대상으로 한 사이버 공격이 증가하고 있지만, 상대적으로 정보보호"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 2,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210319": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210319",
-   "title": "개인정보위, AI 해킹·양자컴퓨팅 위협 대응 강화…내년 기술개발 예산 182억원",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210319",
-   "published": "2026-12-17T22:24:26+09:00",
-   "summary": [
-    "인공지능(AI)을 활용한 해킹 공격이 고도화되고 양자컴퓨팅 기술 발전으로 기존 암호체계의 안전성에 대한 우려가 커지면서 개인정보보호위원회가 개인정보 유출을 사전에 차단하기 위한 기술 개발과 연구 투자를 확대한다.개인정보보호위원회(위원장 송경희, 이하 개인정보위)는 2027년 개인정보 보호·활용 기술 연구개발(R&D) 예산을 올해 133억원에서 182억원으로 36.7% 증액하고, 개인정보 처리 전 과정에서 발생할 수 있는 위험을 사전에 예방하기 위한 신규사업을 추진할 계획이라고 밝혔다.개인정보위는 17일 서울 서초구 엘타워에서 제4기"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 2,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210318": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210318",
-   "title": "패스트뷰 콘텐츠 유통 플랫폼 ‘뷰어스’ 해킹…파트너사 관리자 계정정보 유출",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210318",
-   "published": "2026-12-17T22:17:07+09:00",
-   "summary": [
-    "콘텐츠 유통 플랫폼 뷰어스를 운영하는 패스트뷰가 해킹을 당해 콘텐츠 제공사(CP) 관리자 시스템의 회원 정보가 유출됐다. 12월 8일 오후 2시 45분부터 3시 21분까지 36분간 cp-admin.viewus.co.kr에서 외부 비인가 접근으로 정보가 조회됐다.",
-    "유출 항목은 이메일 주소, 회원번호, 계정 유형·권한·상태, 탈퇴 여부, 로그인 만료 시각, 소속 파트너사 및 채널 이름이다. 회사는 담당자명, 연락처, 정산 계좌, 비밀번호는 조회되거나 변경되지 않았다고 밝혔으며, 전체 피해 회원 수와 침투 경로, 악용된 취약점은 공개하지 않았다.",
-    "회사는 공격자 계정을 차단하고 전체 로그인 세션을 종료했으며 KISA와 개인정보보호위원회에 신고했다. 계정 권한과 파트너사, 채널명이 이메일과 함께 유출돼 특정 언론사·제작사를 노린 표적형 피싱에 악용될 수 있으므로 정산·인증을 사칭한 메일과 문자에 주의해야 한다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210317": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210317",
-   "title": "스마트 사료관리 플랫폼 마이피드 해킹…회원·사전등록자 개인정보 유출",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210317",
-   "published": "2026-12-17T22:07:16+09:00",
-   "summary": [
-    "축산 스마트 사료관리 플랫폼 마이피드를 운영하는 에임비랩이 해킹을 당해 정식 회원과 사전등록자의 개인정보가 유출됐다. 회사는 13일 홈페이지에 안내문을 게시했다.",
-    "공격은 12월 10일 오전 11시 49분부터 오후 2시 34분까지 약 2시간 45분간 해외에서 자동화 도구로 이뤄졌다. 공격자는 서비스의 일부 조회 기능으로 회원과 사전등록자 정보를 조회했고, 일부 계정에는 무단 로그인도 발생했다.",
-    "유출 항목은 이름, 휴대전화번호, 주소, 이메일, 서비스 아이디 5개이며 주민등록번호와 비밀번호는 유출되지 않았다고 한다. 회사는 조회 기능의 인증과 접근통제를 강화하고 로그인 잠금과 이상 로그인 탐지를 도입했으며, 동일 비밀번호를 쓰는 이용자에게 비밀번호 변경과 사칭 전화·문자 주의를 당부했다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=39177": {
    "id": "https://news.hada.io/topic?id=39177",
    "title": "Huawei GPU와 로컬 모델에 관해 묻자 Opus 5.5의 안전장치 작동",
@@ -198,107 +29,6 @@
    "cat": "ai",
    "score": 4,
    "sent": true
-  },
-  "https://news.hada.io/topic?id=39175": {
-   "id": "https://news.hada.io/topic?id=39175",
-   "title": "PHP, 치명적 취약점을 수정하는 보안 업데이트 예고",
-   "link": "https://news.hada.io/topic?id=39175",
-   "published": "2026-12-17T22:53:25+09:00",
-   "summary": [
-    "PHP 보안팀이 2026년 12월 17일 목요일 14:00~14:30 UTC에 정규 4주 릴리스 주기에 맞춰 보안 업데이트를 배포할 예정이다. 현재 지원 중인 모든 PHP 버전이 영향을 받는 취약점을 수정한다.",
-    "최고 심각도는 치명적(CRITICAL)이지만, 해당 등급의 취약점은 기본값과 다른 설정이나 흔치 않은 실행 환경에서만 발생한다고 설명되었다.",
-    "취약점의 기술적 세부 사항과 수정 버전 번호는 배포 시점에 함께 공개될 예정이다. 운영자는 업데이트가 나오면 바로 적용할 수 있도록 미리 점검과 준비를 해두는 것이 좋다."
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39174": {
-   "id": "https://news.hada.io/topic?id=39174",
-   "title": "Show HN: 여든 살에 AI로 ‘지혜 놀이터’를 만들었습니다",
-   "link": "https://news.hada.io/topic?id=39174",
-   "published": "2026-12-17T22:50:25+09:00",
-   "summary": [
-    "The Wisdom Table 은 역사 속 현자들을 한자리에 불러 삶의 큰 질문을 탐구할 수 있는 AI 기반 놀이터임",
-    "슬픔, 사랑, 삶의 목적, 걱정, 용서, 나이 듦, 일, 기쁨 등 8가지 주제 중 하나를 골라 시작할 수 있음"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39173": {
-   "id": "https://news.hada.io/topic?id=39173",
-   "title": "Linux v4.20부터 모든 커널에서 권한 상승 취약점 발견",
-   "link": "https://news.hada.io/topic?id=39173",
-   "published": "2026-12-17T22:47:25+09:00",
-   "summary": [
-    "Linux TLS 모듈인 kTLS에서 발견된 Dirty Wrap(CVE-2026-145930) 취약점으로, 일반 사용자가 읽기 권한만 가진 파일의 페이지 캐시를 덮어써 root 권한을 얻을 수 있다.",
-    "kTLS가 데이터 전송 중 메모리 버퍼 내 위치를 추적하는 커서를 검증하지 않아 파일의 페이지 캐시까지 쓰기 대상이 된다. v4.20 이후 모든 커널이 영향권이며, 취약 코드가 백포트된 구버전 커널도 포함된다.",
-    "주요 Linux 배포판 6종에서 기본 설정 그대로 권한 상승이 성공했다. 일부 Ubuntu와 SLES 환경에서는 컨테이너 간 수평 이동과 호스트 root 획득까지 가능하므로, 지원 중인 커널에 대한 패치를 우선 적용해야 한다."
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39172": {
-   "id": "https://news.hada.io/topic?id=39172",
-   "title": "RSS 리더는 왜 읽고 싶은 글을 숙제로 만들까?",
-   "link": "https://news.hada.io/topic?id=39172",
-   "published": "2026-12-17T22:45:56+09:00",
-   "summary": [
-    "정말 읽고 싶은 글은 바로 읽고, ‘언젠가 읽어야지’ 하며 미룬 글만 RSS 리더에 쌓이다가 결국 ‘모두 읽음’ 을 누르게 됨",
-    "읽지 않은 글 수 는 부담을 키우고, 모든 새 글을 최신순으로 나열하면 글을 자주 올리는 블로그가 첫 화면을 독차지함"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=39171": {
-   "id": "https://news.hada.io/topic?id=39171",
-   "title": "Windscribe, 캐나다를 떠난다",
-   "link": "https://news.hada.io/topic?id=39171",
-   "published": "2026-12-17T22:44:25+09:00",
-   "summary": [
-    "VPN 업체 Windscribe는 캐나다의 합법적 접근법(C-22) 제정에 따라 무로그 정책을 지키기 위해 본사를 해외로 옮기기로 결정했다.",
-    "C-22는 정부가 사업자에게 사용자 메타데이터를 최대 6개월간 보관하도록 강제하고, 그 사실을 공개하지 못하게 할 권한을 부여한다. 관련 조항은 아직 시행되지 않았다.",
-    "시행 후에도 정부 명령을 받거나 새 규정의 적용 대상이 되어야 메타데이터 수집 의무가 생긴다. Windscribe는 약 11년간 사용자 1억 1,500만 명의 로그를 남기지 않았고 2018년 이후 수사기관 요청에도 로그를 제공할 데이터가 없었다고 강조했다."
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39170": {
-   "id": "https://news.hada.io/topic?id=39170",
-   "title": "구형 CPU도 빠르다. 암호 연산 비용이 크다고 단정하지 말자",
-   "link": "https://news.hada.io/topic?id=39170",
-   "published": "2026-12-17T22:42:57+09:00",
-   "summary": [
-    "2017년 출시된 Intel Xeon Gold 6134 두 개를 탑재한 워크스테이션에서 AES-256-GCM 처리량이 단일 코어 3.7GB/s, 전체 32개 스레드에서 56.3GB/s 에 달함",
-    "암호 강도가 높아져도 연산이 반드시 느려지지는 않으며, 이 환경에서는 P-521 의 ECDH 공유 비밀 도출 속도가 P-384보다 13.8% 빨랐음"
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 2,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39169": {
-   "id": "https://news.hada.io/topic?id=39169",
-   "title": "인터넷 친구들 - xkcd가 그린 온라인 우정과 신뢰의 변화",
-   "link": "https://news.hada.io/topic?id=39169",
-   "published": "2026-12-17T22:39:56+09:00",
-   "summary": [
-    "전화선 모뎀부터 생성형 AI까지 인터넷의 역사를 따라가는 xkcd 장편 만화로, 인터넷의 가치는 정보의 양보다 화면 너머의 사람과 관계를 맺는 데 있었음을 보여줌",
-    "낯선 사람과 공통 관심사를 나누며 친구가 되던 작은 커뮤니티들이 대형 플랫폼 에 흡수되고, 사람들은 저마다 다른 개인화 피드 를 보게 됨"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html": {
    "id": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
@@ -342,21 +72,6 @@
    ],
    "source": "THN",
    "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html": {
-   "id": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
-   "title": "친구 요청만으로 WeChat 안드로이드에서 코드 실행 가능, Candiru 연계 익스플로잇 발견",
-   "link": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
-   "published": "2026-12-17T22:51:19+09:00",
-   "summary": [
-    "시티즌랩(Citizen Lab)은 수락하지 않은 친구 요청만으로 WeChat 안드로이드에서 사용자가 앱을 열거나 돌아올 때 공격자 코드가 실행되는 체인을 재구성했다. 이를 이스라엘 스파이웨어 업체 Candiru와 연결했으며, Tencent는 2025년 10월 근본 결함을 수정했다고 한다.",
-    "공격은 서버 측 실수 2건으로 시작된다. 조작된 주소를 아바타로 넣은 친구 요청이 데이터에 추가 필드를 주입하고, 단말에서 SQLCipher 포함 SQL 주입 2건과 경로 순회, 무결성 검사 결함이 결합해 악성 XWeb 구성 요소를 심는다. 8.0.79와 8.0.77 버전에서 검증되었다.",
-    "실행 권한은 WeChat 앱 수준이며 단말 전체 장악은 아니다. 서버 로그에는 이스라엘, 핀란드, 중국, 예멘 번호가 나타났지만 실제 감염 여부는 확인되지 않았다. 사용자 측 조치로는 WeChat을 최신 버전으로 업데이트하는 것이 가장 중요하다."
-   ],
-   "source": "THN",
-   "cat": "security",
    "score": 4,
    "sent": true
   },
@@ -556,22 +271,6 @@
     "이스라엘 보안기업 갬빗 시큐리티가 아르텍스 운영 서버에 노출된 공격자 활동 기록을 분석하던 중 사고를 발견했다. 공격자는 지난 10일 긴급통신 시스템 데이터베이스에 접근해 파일을 복사한 흔적이 있으며, 해당 시스템은 AWS 정부기관 전용 클라우드 거브클라우드에 구축돼 있었다.",
     "DOJ는 침해 시스템이 폐기를 앞둔 노후 시스템이고 중대한 서비스 장애는 없었다고 밝혔으나, 유출 규모와 피해 인원은 공개하지 않았다. 악용된 구체적 취약점도 명시되지 않았다.",
     "같은 시기 IIS 웹서버를 노린 네메시스(CVE-2026-142748, CVSS 9.8) 악용 공격이 확산돼 헌트리스 기준 최소 3,066개 조직의 서버 3,395대가 영향을 받았다. MS는 다수 공격에서 아르텍스가 쓰였다고 확인했으며, 웹셸, 비정상 프로세스, 인증정보 탈취 여부 점검을 권고했다. 폐기 예정 시스템도 인터넷에 연결돼 있으면 조직 전체의 위협이 될 수 있다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210325": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210325",
-   "title": "KISA, 시스코 방화벽 취약점 2종 보안 업데이트 권고…실제 공격 악용 확인",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210325",
-   "published": "2026-12-17T23:00:59+09:00",
-   "summary": [
-    "KISA는 17일 보호나라 보안공지를 통해 시스코 시큐어 방화벽 ASA 및 FTD 소프트웨어의 취약점 2종(CVE-2026-131524, CVE-2026-131525)에 대한 보안 업데이트를 권고했다. 방화벽과 VPN 장비는 내부망 접근을 통제하는 핵심 인프라라는 점에서 위험도가 높다.",
-    "CVE-2026-131524는 CVSS 10.0의 치명적 힙 기반 버퍼 오버플로 취약점으로, 원격접속 VPN 웹서버에서 인증 없이 최고 관리자(root) 권한의 임의 코드 실행이나 장비 작동 중단이 가능하다. CVE-2026-131525는 보안 토큰 할당 제한 오류 취약점이다.",
-    "시스코는 지난 11월 해당 취약점이 실제 공격에 악용된 사실을 파악했으며, 수정 코드는 9월 16일 배포된 보안 강화 업데이트에 포함됐고 12월 16일 취약점 번호와 권고문이 공개됐다. SSL VPN을 활성화했거나 IKEv2 원격접속 VPN의 클라이언트 서비스를 운영하는 취약 버전 장비가 주요 공격 대상이다.",
-    "KISA는 운영 버전을 확인해 패치를 적용하고, 비정상 VPN 접속 기록, 관리자 계정 및 설정 변경 이력, 의심스러운 외부 통신을 점검해 기존 침해 여부를 확인하라고 당부했다. 장비가 장악되면 내부망 침투와 중요정보 탈취로 이어질 수 있다."
    ],
    "source": "데일리시큐",
    "cat": "security",
@@ -1088,19 +787,6 @@
    "published": "2026-12-18T02:08:18+09:00",
    "summary": [
     "Article URL: https://go.dev/doc/go1.28 Comments URL: https://news.ycombinator.com/item?id=50938897 Points: 128 # Comments: 56"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt": {
-   "id": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
-   "title": "UK House of Lords to be replaced with elected Senate",
-   "link": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
-   "published": "2026-12-17T21:12:01+09:00",
-   "summary": [
-    "Article URL: https://www.bbc.co.uk/news/live/c6n4e8gd77yrt Comments URL: https://news.ycombinator.com/item?id=50934614 Points: 143 # Comments: 129"
    ],
    "source": "HN",
    "cat": null,
@@ -5434,6 +5120,77 @@
     "전통 나바호 직기와 아닐린 염료 를 사용해 현미경으로 본 실리콘 칩의 선명한 색상을 재현하고, 금속 배선을 나타내는 검은 선과 흰 선이 교차하는 부분까지 실의 색을 바꿔 구현함"
    ],
    "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39353": {
+   "id": "https://news.hada.io/topic?id=39353",
+   "title": "Show GN: pyRoad - 초등학생용 파이썬 학습 사이트",
+   "link": "https://news.hada.io/topic?id=39353",
+   "published": "2026-12-20T21:48:29+09:00",
+   "summary": [
+    "아이들은 주로 블록 코딩으로 입문하는데, 텍스트 코딩으로 넘어가는 지점에서 어려워하고 흥미를 잃는 경우가 많습니다. 이 구간을 이어 주는 서비스가 마땅치 않아 만들었습니다.",
+    "AI가 코드를 써 주는 시대에도 코딩에 대한 이해는 필요하다고 생각합니다. 무엇을 시킬지 정하고 결과가 맞"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://github.com/LEXUGE/robotic": {
+   "id": "https://github.com/LEXUGE/robotic",
+   "title": "웹사이트에서 Anthropic 트래픽 차단하기",
+   "link": "https://github.com/LEXUGE/robotic",
+   "published": "2026-12-20T21:37:23+09:00",
+   "summary": [
+    "배경: 이 프로젝트는 Anthropic이 2026년 12월 18일 발표한 AI 연구 안전장치 확대에 대응한다. 발표 내용은 차세대 Opus 모델부터 공개 사용자의 LLM 사전학습 연구(데이터, 토크나이저, 아키텍처, 옵티마이저, 스케일링)를 막고 공개 모델의 AI R&D 능력을 제한하는 것이며, 내부 연구 모델은 제한하지 않는다.",
+    "nftables 방식: anthropic.nft를 nft --check로 검증한 뒤 적용하면 inet block_anthropic 테이블만 교체되며, 알려진 Anthropic ASN과 크롤러 주소를 호스트 입력 트래픽에서 차단한다. 포워딩 트래픽은 대상이 아니다. 영구 적용은 /etc/nftables.d/anthropic.nft로 복사해 include하고, 제거는 nft delete table inet block_anthropic으로 한다.",
+    "Cloudflare 방식: WAF 커스텀 규칙에 rule-inline.txt를 넣어 Block하거나, 계정 단위 IP 목록 anthropic_sources에 sources.csv를 가져와 rule.txt 규칙으로 차단한다. 인라인 규칙이 크기 제한을 넘으면 목록 기반 규칙을 쓰며, 철회된 주소는 수동으로 삭제해야 하고 목록 쿼터는 요금제에 따라 다르다.",
+    "운영: data/update.py(Python 3.10+, curl 필요)로 데이터를 갱신하지만 방화벽은 변경하지 않는다. --render로 로컬 데이터에서 재생성하고 --check로 내보내기 일관성을 확인할 수 있으며, 배포 전 diff 검토가 권장된다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg": {
+   "id": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+   "title": "Cloudflare, 핑거프린팅 회피 사용자 차단 논란",
+   "link": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+   "published": "2026-12-20T20:13:15+09:00",
+   "summary": [
+    "본문이 JPEG 이미지의 바이너리 데이터(깨진 문자열 포함)로만 되어 있어 기사 텍스트는 확인할 수 없다.",
+    "링크 대상은 lemmy.ml에 올라간 이미지(pictrs)이며, 제목상 Cloudflare가 핑거프린팅을 피하려는 사용자를 차단한다는 내용으로 보이지만 본문에서 이를 확인할 수는 없다.",
+    "Hacker News 기준 158포인트, 댓글 94개로 집계되어 있다. 구체적인 차단 방식, 대상 범위, 실무 영향은 제공된 정보로 판단할 수 없다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.ycombinator.com/item?id=50975131": {
+   "id": "https://news.ycombinator.com/item?id=50975131",
+   "title": "Show HN: A web browser for going down rabbit holes",
+   "link": "https://news.ycombinator.com/item?id=50975131",
+   "published": "2026-12-20T18:50:06+09:00",
+   "summary": [
+    "Hey HN! I'm John, the solo dev behind Canvas Browser. I've been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet? After a few months of working on this, I'm sharing my little experiment: https://canvasbrowser.io Instead of opening tabs, you open webpages on an infinite canvas. Option+click a link and a new page opens next to its sourc…"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://github.com/gianklug/esp-dect": {
+   "id": "https://github.com/gianklug/esp-dect",
+   "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+   "link": "https://github.com/gianklug/esp-dect",
+   "published": "2026-12-20T11:43:03+09:00",
+   "summary": [
+    "Article URL: https://github.com/gianklug/esp-dect Comments URL: https://news.ycombinator.com/item?id=50972864 Points: 120 # Comments: 39"
+   ],
+   "source": "HN",
    "cat": null,
    "score": 0,
    "sent": false
