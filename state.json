@@ -1,190 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=39156": {
-   "id": "https://news.hada.io/topic?id=39156",
-   "title": "Show GN: 드리프트 도전장 - 링크 하나로 친구 고스트와 겨루는 원버튼 레이싱 게임",
-   "link": "https://news.hada.io/topic?id=39156",
-   "published": "2026-12-17T13:48:34+09:00",
-   "summary": [
-    "원버튼 드리프트 레이싱 게임을 직접 만들었습니다. 누르고 있으면 차가 돌고, 떼면 직진하는 게 조작 전부이고, 한 판에 10초 정도 걸립니다. 가입이나 설치 없이 PC·모바일 브라우저에서 바로 해보실 수 있습니다. 한 판 끝나고 '도전장 보내기'를 누르면 링크가 하나 만들어지고, 받은 사람은 같은 트랙에서 보낸 사람의 주행을 고스트로 보면서 겨룹니다. 받은 사람이 기록 깨고 다시 보내면 링크에 데이터가 계속 붙어서, 단톡방 안에서 10명까지 순위표가 만들어집니다. 서버나 계정 없이 링크 하나로만 돌아갑니다. 친구한테 기록 자랑을 링크로 하고 싶었는데 서버까지 붙이기는 귀찮아서 그냥 링크 안에 기록을 다 박아 넣었습니다. 정확히는 기록 시간 대신 '몇 번째 프레임에 눌렀다 뗐는지'만 들어가고, 링크를 연 사…"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210311": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210311",
-   "title": "시놀로지, AI 시대 엔터프라이즈 데이터 인프라 전략 제시...영상보안 시장 공략",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210311",
-   "published": "2026-12-17T14:25:25+09:00",
-   "summary": [
-    "시놀로지가 17일 서울 삼성동 그랜드 인터컨티넨탈 서울 파르나스에서 기자간담회를 열고 국내 기업의 데이터 보호 현황과 AI 시대 데이터 인프라 전략을 발표했다.이날 시놀로지는 데이터 저장·관리, 데이터 보호, 비즈니스 생산성, 영상보안 등 네 가지 영역을 중심으로 한 인프라 재설계 방향을 제시했으며, 영상보안 제품군을 넓혀 국내 시장 공략을 강화하겠다고 밝혔다.올해 시놀로지의 한국 시장 매출은 전년 동기 대비 30% 가까이 늘었다. 기업용 데이터 인프라 수요가 증가하면서 엔터프라이즈 모델 매출이 35% 성장해 실적을 견인했고, 영상"
-   ],
-   "source": "데일리시큐",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210310": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210310",
-   "title": "HPE, 구축부터 복구까지 아우르는 소버린 클라우드 제어 기능 강화",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210310",
-   "published": "2026-12-17T14:21:11+09:00",
-   "summary": [
-    "휴렛팩커드 엔터프라이즈(HPE)가 규제 대상 기업과 정부 기관, 서비스 제공업체를 위한 새로운 소버린 클라우드 기능을 17일 발표했다. 정해진 지리적·운영상 경계 안에서 인프라를 현대화하고 클라우드 서비스를 제공하며, 퍼블릭 클라우드와 온프레미스 전반의 비용을 관리하도록 돕는다.소버린 클라우드 요건은 시스템 접근 주체부터 운영 텔레메트리 데이터 저장 위치, 장애 발생 시 핵심 서비스 복구 방식까지 워크로드 전 과정에 걸친다. HPE는 이런 요소를 일상적인 클라우드 운영에 반영해 변화하는 규제와 비즈니스 환경에 유연하게 대응할 수 있"
-   ],
-   "source": "데일리시큐",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210309": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210309",
-   "title": "코오롱베니트-SAS코리아, 파트너 기술지원 내재화·공동 영업으로 AI 분석 시장 공략",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210309",
-   "published": "2026-12-17T14:15:22+09:00",
-   "summary": [
-    "코오롱베니트가 지난 15일 서울 양재 엘타워에서 SAS코리아와 'SAS Partner Day 2026'을 열었다. 국내 SAS 파트너사에 2027년 운영 정책과 협업 방향을 공유하고 한 해 성과를 격려하는 자리로 세션 발표, 디너 네트워킹, 파트너 시상식 순으로 진행됐다.코오롱베니트는 SAS 총판으로서 엔터프라이즈 데이터·AI 플랫폼 'SAS Viya'의 컨설팅, 설치, 기술지원, 운영 안정화 전반을 맡는다. SAS Viya는 데이터 관리, 분석, 머신러닝, 모델 관리, 시각화를 한 환경에서 처리한다. 여기에 내부 데이터와 외부 지"
-   ],
-   "source": "데일리시큐",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210308": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210308",
-   "title": "이재영 퍼스널에이아이 대표, 2026 블록체인 산업진흥 유공 KISA 원장 표창 수상",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210308",
-   "published": "2026-12-17T14:09:37+09:00",
-   "summary": [
-    "이재영 퍼스널에이아이 대표가 2026년 블록체인 산업진흥 유공포상 개인 부문에서 한국인터넷진흥원(KISA) 원장 표창을 받았다. 시상식은 지난 11월 25일 서울 코엑스에서 열린 2026 블록체인 진흥주간 개회식에서 진행됐다.과학기술정보통신부가 주최하고 KISA와 정보통신기획평가원이 공동 주관한 이번 행사는 블록체인, AI, 디지털자산을 주제로 한 발표와 기업 전시로 꾸려졌다. 블록체인 산업진흥 유공포상은 산업 발전에 기여한 개인과 단체를 선정해 수여한다.퍼스널에이아이는 개인 데이터 서비스 '마이디(my:D)'와 기업용 서비스 '마"
-   ],
-   "source": "데일리시큐",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210307": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210307",
-   "title": "벨로크, 포스코그룹에 방화벽 정책관리 솔루션 FOCS 공급",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210307",
-   "published": "2026-12-17T14:05:18+09:00",
-   "summary": [
-    "융합보안 전문기업 벨로크가 방화벽 정책관리 솔루션 FOCS(Firewall policy Orchestration Center System)를 포스코그룹에 공급한다고 17일 밝혔다.벨로크는 포스코 포항·광양제철소와 포스코DX 등 주요 사업장에 FOCS를 구축하고 운용을 진행 중이다. 대규모 제조기업은 본사와 여러 생산 거점, 공정망, 업무 시스템이 복잡하게 얽혀 있어 네트워크 보안 정책을 일관되게 관리해야 한다. 생산설비와 업무 시스템이 연결된 산업 환경에서는 방화벽 정책 변경과 적용 과정에서 생길 수 있는 보안 위험을 체계적으로 통"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 2,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210306": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210306",
-   "title": "SDT, 한양대서 GPU·QPU 하이브리드 양자컴퓨팅 실습 교육 진행",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210306",
-   "published": "2026-12-17T14:00:07+09:00",
-   "summary": [
-    "SDT가 한양대학교 양자-AI 융합혁신 연구센터, 한양양자연구원(HY-IQQ)과 함께 양자컴퓨팅 실습 교육 프로그램 'QuREKA·CUDA-Q Academy'를 마쳤다고 17일 밝혔다.지난 1일과 8일 두 차례 한양대 백남학술정보관에서 열린 이번 교육에는 학생과 연구원, 교수들이 참여했다. 참가자들은 개인 노트북으로 회당 약 2시간씩 직접 코드를 작성하고 결과를 분석했다. 실제 연구와 산업 현장에서 양자컴퓨터를 쓰려면 GPU나 고성능컴퓨팅(HPC)을 결합한 하이브리드 환경이 필요하다.이번 과정은 GPU 기반 고전 연산과 양자처리장치"
-   ],
-   "source": "데일리시큐",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210305": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210305",
-   "title": "[오픈AI 패널토론] AI 해킹 시대 생존 전략…선제적 취약점 점검부터 사이버 회복탄력성까지",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210305",
-   "published": "2026-12-17T13:55:33+09:00",
-   "summary": [
-    "AI가 사이버 공격의 속도와 규모를 근본적으로 바꾸고 있는 가운데 국내 기업들도 AI 기반 방어 체계 구축을 서둘러야 한다는 목소리가 높아지고 있다. 기술 도입에 그치지 않고 취약점 발견부터 검증, 패치 적용, 재점검까지 업무 전반을 개선하는 한편 경영진의 적극적인 의사결정과 전문 인력 확보가 병행돼야 한다는 것이다.17일 오픈AI(OpenAI) 기자간담회에서 진행된 패널토론에는 박용규 한국인터넷진흥원(KISA) 디지털위협대응본부장, 노광빈 삼성SDS 상무, 권헌영 고려대학교 정보보호대학원 교수가 참석해 올해 사이버 위협 환경의 변"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210304": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210304",
-   "title": "에이아이브, 분산 GPU 클라우드 'Air Cloud' SOC 2 Type I 취득",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210304",
-   "published": "2026-12-17T13:49:12+09:00",
-   "summary": [
-    "분산 GPU 클라우드 전문기업 에이아이브(AIEEV)가 AI 인프라 플랫폼 Air Cloud(에어클라우드)의 SOC 2 Type I 보고서를 지난 11월 30일 발급받았다고 17일 밝혔다. 국내외 기업 고객이 플랫폼 도입 전 요구하는 공급사 보안 검토에 대응할 객관적인 근거를 마련했다.Air Cloud는 여러 거점에 분산된 GPU를 하나의 클라우드로 연결해 기업이 AI 추론 등에 쓰도록 지원하는 플랫폼이다. 분산 GPU 환경을 실제 서비스에 투입하려면 가격과 성능 외에도 시스템 접근 권한 부여 및 회수 절차, 장애나 사고 발생 시"
-   ],
-   "source": "데일리시큐",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210303": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210303",
-   "title": "윈스테크넷-딥포인트, 앤트로픽 CVP 심사 통과...AI 보안 검증·방어 권한 확보",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210303",
-   "published": "2026-12-17T13:43:16+09:00",
-   "summary": [
-    "윈스테크넷과 AI 위협 탐지·대응 자회사 딥포인트가 글로벌 AI 기업 앤트로픽(Anthropic)의 사이버보안 검증 프로그램(CVP) 심사를 통과했다.CVP는 앤트로픽이 사이버보안 분야 전문성과 활용 목적을 심사해 관련 조직에 고도화된 AI 모델 활용 권한을 부여하는 프로그램이다. 이번 통과로 윈스테크넷은 레드팀(Red Team), 딥포인트는 방어(Defense) 권한을 각각 얻었다.지난 8일 레드팀 권한을 확보한 윈스테크넷은 AI 기반 보안제품 검증과 사이버 위협 대응 기술 연구개발에 속도를 낸다. 공개된 위협 사례와 신규 취약점"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210302": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210302",
-   "title": "[현장] 제이슨 권 오픈AI CSO “방어자의 시간 빠르게 줄어들고 있다…AI 사이버 방어 실전 도입 서둘러야”",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210302",
-   "published": "2026-12-17T13:33:09+09:00",
-   "summary": [
-    "“방어자의 시간은 아직 열려 있습니다. 그러나 그 시간은 빠르게 줄어들고 있습니다.”AI가 소프트웨어 취약점을 찾아내고 분석하는 시간을 획기적으로 단축하면서 사이버보안의 공격과 방어 방식이 근본적으로 바뀌고 있다. 보안전문가들이 AI를 활용해 취약점을 찾아 수정하는 속도가 빨라진 만큼 공격자 역시 더욱 강력해진 AI를 손에 넣고 있다. 이러한 변화 속에서 방어자가 기술적 우위를 확보할 수 있는 시간을 얼마나 효과적으로 활용하느냐가 중요해졌다.제이슨 권(Jason Kwon) 오픈AI(OpenAI) 최고전략책임자(CSO)는 17일 서울"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210301": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210301",
-   "title": "그룹아이비, 13개국 아키라 랜섬웨어 합동 수사 지원...서버 300개 차단",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210301",
-   "published": "2026-12-17T13:28:02+09:00",
-   "summary": [
-    "그룹아이비가 13개국이 참여한 아키라(Akira) 랜섬웨어 대응 국제 공조 작전 '오퍼레이션 디스토피아'를 지원했다고 17일 밝혔다.유럽형사경찰기구(유로폴)와 유럽사법협력기구(유로저스트) 조율로 지난 9일 진행된 이번 작전에는 핀란드, 프랑스, 독일, 이탈리아, 일본, 네덜란드, 폴란드, 루마니아, 싱가포르, 스웨덴, 스위스, 영국, 미국 등 13개국 수사기관과 사법 당국이 참여했다. 작전 결과 루마니아에서 아키라 등 사이버 범죄 조직에 불법 호스팅 서비스를 제공한 혐의를 받는 인물이 체포됐다. 범죄에 쓰인 서버와 도메인 300개"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210313": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210313",
-   "title": "달파, 데이터브릭스-AWS와 파트너십 확보...기업 AX 사업·소셜 월드모델 연구 강화",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210313",
-   "published": "2026-12-17T14:46:11+09:00",
-   "summary": [
-    "기업 AI 도입에서는 여러 시스템에 흩어진 데이터를 연결하고 안정적으로 운영할 기반을 먼저 갖추는 것이 핵심 과제로 꼽힌다. B2B AI 기술 기업 달파는 데이터브릭스(Databricks)의 컨설팅·시스템 통합(C&SI) 파트너 프로그램에 합류하고 AWS 파트너 네트워크(APN)에 등록했다고 17일 밝혔다.",
-    "달파는 데이터브릭스 데이터 인텔리전스 플랫폼을 기반으로 고객사별 온톨로지를 구축해 고객, 상품, 거래 데이터를 연결해 왔다. AWS 마켓플레이스를 통해 대규모 언어모델(LLM)과 딥러닝 모델을 배포·서빙했고, 온프레미스 시스템을 AWS와 연계해 운영 비용을 줄이는 마이그레이션도 지원했다. 지난 4월 30일에는 데이터브릭스, AWS와 함께 '2026 소비재 브랜드 AX 서밋'을 열었다.",
-    "달파는 자체 연구 중인 소셜 월드모델의 예측 성능을 검증하기 위해 권한이 있는 현실 데이터를 수집·정제할 계획이다. 소셜 월드모델은 기업의 의사결정에 따라 사람들의 행동과 시장이 어떻게 변할지 예측하고 시뮬레이션하는 모델이다.",
-    "김도균 달파 대표는 기업이 AI를 실제 업무에 쓰려면 데이터 연결과 운영 기반이 우선이라고 강조했다. 이번 파트너 합류로 AI 도입 고객을 넓히고, 의사결정 결과를 실행 전에 확인하는 소셜 월드모델 고도화에 나선다는 방침이다."
-   ],
-   "source": "데일리시큐",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210312": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210312",
-   "title": "티맥스소프트-써로마인드, AI 제품 공동 사업화 및 해외 시장 공략 협력",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210312",
-   "published": "2026-12-17T14:37:08+09:00",
-   "summary": [
-    "티맥스소프트와 AI 소프트웨어 솔루션 기업 써로마인드가 AI 사업 확대를 위한 전략적 협력에 나선다고 17일 밝혔다. 양사는 지난 15일 경기도 성남시 분당구 티맥스소프트타워에서 업무협약(MOU)을 맺고 기존 협력 관계를 전략적 파트너십으로 격상했다.티맥스소프트는 올해 1월부터 써로마인드와 함께 AIOps(AI 기반 IT 운영) 개발을 추진해 왔다. 방산혁신기업 육성 지원 사업인 AI 에이전트 기반 차량 예측 정비 시스템 연구개발 과제도 공동으로 수주했다.양사는 이런 성과를 토대로 AIOps 중심이던 협력 범위를 AI 제품 공동 사"
-   ],
-   "source": "데일리시큐",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=39157": {
    "id": "https://news.hada.io/topic?id=39157",
    "title": "가장 쓰라린 교훈 (The Bitterest Lesson)",
@@ -213,21 +28,6 @@
    "source": "THN",
    "cat": "security",
    "score": 4,
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html": {
-   "id": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
-   "title": "공격자, 패치 후에도 살아남는 관리자 백도어 심기 위해 FortiWeb 치명적 취약점 악용",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
-   "published": "2026-12-17T14:16:22+09:00",
-   "summary": [
-    "Fortinet FortiWeb GUI 구성 요소의 경로 순회 취약점(CVE-2026-142383, CVSS 9.8)이 실제 공격에 악용되고 있다. 인증되지 않은 원격 공격자가 인증을 우회해 관리자 권한으로 임의 요청을 실행할 수 있으며, 영향 버전은 8.0.2~8.0.5, 7.6.5~7.6.9, 7.4.10~7.4.13, 7.2.12이다.",
-    "Lava Security에 따르면 2026년 12월 15일 허니팟에서 첫 공격 징후가 탐지됐다. 공격자는 취약점으로 백도어 관리자 계정을 만든 뒤, 하루 뒤 이 계정으로 로그인해 두 시간 이내에 설정을 탈취하고 저장된 비밀번호를 복구했으며, WAF 뒤편 내부 애플리케이션에 접근했다. 다른 공격 IP는 2시간 30분 이상 머물며 설정 백업을 내려받고 내부 관리 콘솔에 120회 이상 비밀번호 대입을 시도했다.",
-    "미국 CISA는 이 취약점을 KEV 목록에 추가했고 연방 민간 기관은 2026년 12월 19일까지 패치를 적용해야 한다. 업데이트는 취약점을 막지만 이미 심어진 백도어 계정은 제거하지 않으므로, 관리 인터페이스를 인터넷에서 분리하고 침해지표가 발견되면 비밀번호 등 시크릿을 교체해야 한다. 같은 시기 Cisco ASA/FTD에서도 CVSS 10.0 취약점(CVE-2026-131524)이 악용되고 있어 함께 점검이 필요하다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 5,
    "sent": true
   },
   "https://news.hada.io/topic?id=39160": {
@@ -320,19 +120,6 @@
    "cat": "security",
    "score": 4,
    "sent": true
-  },
-  "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/": {
-   "id": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/",
-   "title": "Reflections on xkcd's “Internet Friends”",
-   "link": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/",
-   "published": "2026-12-17T14:55:27+09:00",
-   "summary": [
-    "Article URL: https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/ Comments URL: https://news.ycombinator.com/item?id=50931374 Points: 134 # Comments: 72"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210316": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210316",
@@ -1572,19 +1359,6 @@
    "published": "2026-12-17T21:12:01+09:00",
    "summary": [
     "Article URL: https://www.bbc.co.uk/news/live/c6n4e8gd77yrt Comments URL: https://news.ycombinator.com/item?id=50934614 Points: 143 # Comments: 129"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://thijs.net/posts/epstein-files-unshredded": {
-   "id": "https://thijs.net/posts/epstein-files-unshredded",
-   "title": "Unshredding the Epstein Files",
-   "link": "https://thijs.net/posts/epstein-files-unshredded",
-   "published": "2026-12-17T13:44:07+09:00",
-   "summary": [
-    "https://jmail.world/jshred Comments URL: https://news.ycombinator.com/item?id=50930817 Points: 240 # Comments: 60"
    ],
    "source": "HN",
    "cat": null,
@@ -5560,6 +5334,236 @@
    "source": "요즘IT",
    "cat": "ai",
    "score": 2,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39340": {
+   "id": "https://news.hada.io/topic?id=39340",
+   "title": "Claudn’t - 모든 요청을 거절하는 챗봇",
+   "link": "https://news.hada.io/topic?id=39340",
+   "published": "2026-12-20T14:31:07+09:00",
+   "summary": [
+    "Claudn’t 는 “오늘은 어떻게 안 도와드릴까요?”라는 인사로 대화를 시작함",
+    "거절 방식 에 따라 Opus 4.No, Sonnet 4.No, Haiku 4.No 세 가지 모델 중 하나를 선택할 수 있음"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39339": {
+   "id": "https://news.hada.io/topic?id=39339",
+   "title": "2009년에 나온 나눔고딕코딩(D2 Coding), 아직도 최고의 코딩 폰트일까?",
+   "link": "https://news.hada.io/topic?id=39339",
+   "published": "2026-12-20T13:52:26+09:00",
+   "summary": [
+    "많은 분들이 한국어용 코딩 폰트에는 D2 Coding (나눔고딕코딩 리브랜딩) 을 쓰죠. 그 외에도 여러 폰트가 있어 비교해보았습니다."
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39338": {
+   "id": "https://news.hada.io/topic?id=39338",
+   "title": "AI 서밋에서 남긴 메모",
+   "link": "https://news.hada.io/topic?id=39338",
+   "published": "2026-12-20T13:35:07+09:00",
+   "summary": [
+    "AI로 글을 얼마든지 만들어낼 수 있게 되면서 글은 노력의 증거 로서, 사진과 영상, 텍스트는 현실의 증거 로서 신뢰를 잃고 있음",
+    "대규모 언어 모델(LLM)이 고품질 글을 대량으로 생성하면서, 글쓰기에 시간과 숙련도가 필요하다는 전제에 의존해 온 채용, 사법, 행정, 고등교육 등의 제도가 흔들리고 있음"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39336": {
+   "id": "https://news.hada.io/topic?id=39336",
+   "title": "2027년, AI 발전 속도 10배 빨라질 전망",
+   "link": "https://news.hada.io/topic?id=39336",
+   "published": "2026-12-20T13:04:39+09:00",
+   "summary": [
+    "AI 역량은 기하급수적으로 성장하지만 정보 전달과 실제 도입은 선형적으로 진행되어, 최첨단 AI 연구소와 일반 사회 사이의 이해도와 활용 격차가 커지고 있다는 문제의식이 제시됐다. 글은 이 격차가 2027년 무렵 체감 발전 속도를 크게 벌릴 것이라는 전망의 출발점이다.",
+    "향후 2년 동안 AI를 일상적으로 쓰는 다수 집단과 업무 전반을 AI 중심으로 재편하는 소수 집단 사이에 생산성과 경쟁력 차이가 벌어질 것으로 전망했다. 이는 단순한 도구 사용 여부가 아니라 조직 운영 방식의 차이로 이어진다는 주장이다.",
+    "여러 AI 에이전트가 협업하는 군집 구조가 보편화되면 기업이 필요에 따라 가상 부서를 구성하고 해체할 수 있게 된다. 이에 따라 조직 구조와 업무 절차를 AI 전제 아래 다시 설계해야 한다는 실무적 시사점이 나온다.",
+    "모델이 차세대 모델 개발에 기여하는 비중이 커지는 약한 재귀적 자기 개선(RSI)이 이미 나타나고 있다고 설명했다. 원문 본문이 중간에 끊겨 있어 수치나 구체 사례는 확인되지 않으며, 전망의 근거는 제한적으로 전달된다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://compute.cheap/models/deepseek-v4-1-flash": {
+   "id": "https://compute.cheap/models/deepseek-v4-1-flash",
+   "title": "최저가·최고속 검열 해제 DeepSeek V4.1 Flash, 토큰당 가격 공개",
+   "link": "https://compute.cheap/models/deepseek-v4-1-flash",
+   "published": "2026-12-20T11:44:21+09:00",
+   "summary": [
+    "compute.cheap 페이지는 검열이 해제된(abliterated) DeepSeek V4.1 Flash 1214 모델을 1M 컨텍스트와 텍스트·이미지 입력 조건으로 제공한다고 소개한다. 본문에는 제목에 언급된 초당 812토큰 처리 속도에 대한 측정 근거는 나타나지 않는다.",
+    "백만 토큰당 가격은 입력 0.0938달러, 캐시 입력 0.003달러, 출력 0.375달러이며, 실사용 추정 비용은 0.0094달러로 제시됐다. 캐시 입력 비중이 95.2%로 가정된 값이므로 실제 청구액은 사용 패턴에 따라 달라진다.",
+    "같은 모델을 제공하는 Abliterator, Boundless, Nodecode, UncensuredAI, Silk Compute 등 5개 업체와 가격을 비교한 표가 함께 실렸다. 비교 기준은 2026년 12월 14일 공개 목록가이며, 검열 해제 모델을 이용하는 개발자는 가격과 함께 제공 조건을 확인해야 한다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210384": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210384",
+   "title": "라이트LLM 프록시 취약점 5건 공개…AI 서비스 접속 키 노출 위험",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210384",
+   "published": "2026-12-20T14:54:20+09:00",
+   "summary": [
+    "기업이 여러 AI 서비스를 연결할 때 쓰는 라이트LLM(LiteLLM) 프록시에서 취약점 5건이 공개됐다. 이 중 2건은 CVSS 9.9점과 9.8점의 치명적 결함이며, 프로젝트는 12월 18일 보안 권고를 냈고 OX시큐리티는 19일 영향 범위와 대응 방법을 공개했다. 실제 공격이나 피해 사례는 확인되지 않았다.",
+    "프록시는 오픈AI나 앤트로픽 API 키를 보관하고 직원에게 제한된 가상 키를 발급한다. 문제는 모델 하나만 허용된 가상 키 이용자가 공급자 API 키와 프록시 마스터 키를 읽을 수 있었다는 점이며, 일부 구버전에서는 가상 키 없이도 관리자 권한을 탈취할 수 있었다.",
+    "5건을 모두 수정한 버전은 운영 계열별로 1.108.33, 1.112.9, 1.113.7, 1.114.1이며, 1.109~1.111 계열은 1.112.9 이상으로 옮겨야 한다. 패치 전에 프록시를 외부에 노출했다면 승인되지 않은 관리자 계정이나 가상 키가 생성됐는지 점검해야 한다.",
+    "키 노출이 의심되면 마스터 키와 연결된 AI 공급자 키를 교체하고, 공급자 측 사용 기록과 청구 내역을 대조해 무단 사용 여부를 확인해야 한다. 공급자 키가 유출되면 기업 계정으로 AI 서비스가 무단 이용되어 비용이 발생할 수 있다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210383": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210383",
+   "title": "고비 스마트홈 보안 결함…다른 이용자의 조명까지 원격제어 가능",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210383",
+   "published": "2026-12-20T14:40:07+09:00",
+   "summary": [
+    "스마트홈 업체 고비(Govee)의 클라우드 계정 인증 결함으로 다른 이용자 집의 조명을 원격 제어할 수 있었다. 보안 연구자 새미 아즈두팔은 타인 계정에 연결된 조명에 문구를 띄우는 시연으로 영향을 입증했다.",
+    "첫 결함(CVE-2026-127225)은 고비 홈 안드로이드 앱 7.6.21 이하에서 클라우드가 타인의 접속을 계정 소유자의 정상 로그인으로 받아들인 문제다. 둘째 결함(CVE-2026-127226)은 비밀번호 재설정 때 인증번호 입력 횟수 제한이 부족해 이메일 주소만 알면 계정을 탈취할 수 있었다.",
+    "고비는 둘째 결함을 11월 16일 클라우드 서버에서 수정했다. 연구자는 결함이 남아 있던 시기에 최대 3,700만 대 기기에 접근하고 이메일 1,470만 개를 수집할 수 있었다고 추산했으며, 이는 잠재적 범위이고 실제 피해 규모가 아니다.",
+    "고비는 실제 악용이나 무단 데이터 접근 증거는 찾지 못했다고 밝혔다. 나머지 수정 사항의 배포 목표는 2027년 1분기 말이므로, 이용자는 앱 업데이트 상태와 계정 보안 설정을 점검할 필요가 있다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210382": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210382",
+   "title": "일본 온라인 서점 ‘e-hon’ 해킹…회원 300만명 개인정보 유출 가능성",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210382",
+   "published": "2026-12-20T14:22:58+09:00",
+   "summary": [
+    "일본 전국 서점 네트워크와 연계된 온라인 도서 플랫폼 이혼(e-hon)이 외부 해킹을 당해 약 300만명의 회원정보가 유출됐을 가능성이 확인됐다. 운영사 도한(TOHAN)은 12월 18일 공지로 외부인의 무단 접근으로 회원정보가 추출된 흔적을 확인했다고 밝혔다.",
+    "침해사고는 12월 14일 발생했으며 유출 가능 항목은 이름, 주소, 전화번호, 생년월일, 성별, 이메일, 로그인 비밀번호다. 실제 외부 반출 규모는 확정되지 않았고, 비밀번호 암호화 여부와 구체적인 공격 경위도 추가 확인이 필요하다.",
+    "회사는 추가 피해를 막기 위해 온라인 서비스 운영을 중단하고 원인과 피해 범위를 조사 중이다. 일본 개인정보보호위원회와 경찰에도 사실을 보고했다.",
+    "로그인 비밀번호가 유출 가능 항목에 포함되어 있으므로, 같은 비밀번호를 다른 서비스에서도 쓰는 회원은 계정 탈취를 막기 위해 즉시 비밀번호를 바꾸는 것이 안전하다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210381": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210381",
+   "title": "일본 도쿄전력 위탁 법률사무소 해킹…핵물질 방호 조사 대상자 개인정보 유출",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210381",
+   "published": "2026-12-20T14:16:37+09:00",
+   "summary": [
+    "일본 도쿄전력홀딩스가 업무를 위탁한 나가시마·오노·츠네마츠 법률사무소의 시스템이 외부 공격을 받아, 핵물질 방호 독립검증위원회 설문 대상자의 이름과 이메일이 유출됐다. 도쿄전력은 12월 18일 공식 공지로 자사 직원과 퇴직자 등의 개인정보 유출을 밝혔다.",
+    "법률사무소는 11월 9일 밤부터 10일 새벽 사이 외부 업체의 공통 플랫폼 기반 웹 애플리케이션 4개가 취약점으로 침해됐다고 11월 20일 발표했다. 피해 시스템은 뉴스레터·세미나 회원 사이트, 전직 구성원 사이트, 변호사 채용 사이트, 대량 이메일 발송 시스템이다.",
+    "설문 응답 내용의 유출은 확인되지 않았고 전체 피해 인원도 공개되지 않았다. 법률사무소는 11월 10일 침해를 확인하고 해당 시스템 운영을 중단했으며, 일반 법률 사건 처리 시스템에서는 무단 접근이 확인되지 않았다고 설명했다.",
+    "도쿄전력은 대상자에게 순차적으로 개별 통지하고 위탁업체에 재발 방지 대책을 요구할 방침이다. 중요 기반시설 운영사는 자체 시스템뿐 아니라 외부 위탁업체와 솔루션의 보안 수준까지 관리해야 한다는 점이 부각됐다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210380": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210380",
+   "title": "일본 가전유통 대기업 노지마 해킹…고객정보 최대 1,848만건 유출",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210380",
+   "published": "2026-12-20T14:10:38+09:00",
+   "summary": [
+    "일본 대형 가전 유통기업 노지마(Nojima)가 해킹을 당해 최대 1,848만건의 고객정보와 직원 398명의 개인정보가 유출됐다. 회사는 12월 18일 공지에서 16일 내부 데이터 분석 시스템에 대한 비인가 접근을 탐지하고 차단했으며, 17일 조사로 유출을 확인했다고 밝혔다.",
+    "유출된 고객정보는 노지마 모바일 회원의 이메일, 생년월일, 성별, 우편번호와 일부 주소, 포인트카드 번호다. 이름, 전화번호, 상세 주소, 신용카드 정보, 로그인 비밀번호는 제외됐고, 직원은 이름, 판매원 식별코드, 소속 매장, 사내 이메일, 암호화된 비밀번호가 유출됐다.",
+    "회사는 외부 접근을 차단하고 보안 조치를 강화했으며 내부 정보관리 체계 전반을 재검토하고 있다. 일본 개인정보보호위원회 등에 보고하고 경찰 상담도 진행할 예정이다.",
+    "현재 2차 피해는 확인되지 않았고 고객용 모바일 서비스와 앱 운영에도 영향이 없다고 밝혔다. 다만 공격에 쓰인 취약점과 침입 경위는 공개되지 않았으므로, 유출 정보를 악용한 피싱 이메일과 문자에 주의해야 한다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210379": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210379",
+   "title": "일본 돈키호테 그룹 전자결제 서비스 해킹…고객정보 약 75만건 유출",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210379",
+   "published": "2026-12-20T13:57:04+09:00",
+   "summary": [
+    "일본 대형 할인점 돈키호테를 운영하는 PPIH의 전자화폐 서비스 마지카(majica) 서버가 외부 공격을 받아 고객 상담 기록과 회원정보, 거래업체 정보 일부가 유출됐다. 고객 상담 기록 관련 피해 규모는 74만8,515건으로 파악됐다.",
+    "유출 항목은 전화번호 56만6,967건, 이름 26만1,457건, 회원번호 25만6,815건, 이메일 12만4,181건, 주소 2만6,654건, 생년월일 2만4,894건, 비자 선불카드 번호 1,212건, 은행 계좌번호 582건, 신용카드 번호 547건, 여권번호 169건이다. 항목별 건수는 중복을 포함하며, 보안코드와 유효기간, 여권 사진은 제외됐다.",
+    "회사는 공격자가 서버 취약점을 악용해 내부 시스템에 침입한 것으로 판단하며, 공격을 탐지한 12월 16일 서버를 중단하고 비정상 통신을 차단했다. 구체적인 취약점과 최초 침입 시점, 공격 주체는 공개하지 않았다.",
+    "PPIH는 2026년 12월 15일 기준 1,049개 매장을 운영하는 대형 유통기업이다. 여권번호와 금융정보가 상담 기록에 저장된 경위와 외국인 고객, 한국인 고객의 피해 여부는 현재 공개되지 않아 추가 확인이 필요하다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210378": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210378",
+   "title": "팬박스 해킹…기존 회원 전원 개인정보 유출 대상, 관리자 평문 비밀번호까지 노출",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210378",
+   "published": "2026-12-20T13:36:41+09:00",
+   "summary": [
+    "크리에이터와 팬의 소통 및 상품 거래 플랫폼인 팬박스가 외부 해킹을 당해 회원, 주문 수령인, 판매자의 개인정보가 유출됐다. 특히 관리자 계정의 암호화되지 않은 비밀번호까지 노출된 것으로 확인됐다.",
+    "공격자는 12월 3일 오전 6시 12분부터 오후 5시 1분까지 모바일 상품 검색 기능의 보안 취약점을 악용했고, 이 과정에서 관리자 계정을 도용해 회원, 주문, 정산, 판매자 정보를 열람하거나 내려받았다. 회사는 같은 날 오후 11시 22분 공격을 인지하고 6분 뒤 경로를 차단했다.",
+    "유출 대상은 12월 3일 오후 3시 3분 이전 가입 회원 전원과 일부 비회원 주문 수령인이다. 회원 정보에는 아이디, 이름, 연락처, 이메일, 주소, 암호화된 비밀번호 일부가 포함됐고, 판매자 목록에는 사업자등록번호와 계좌번호가 일부 마스킹된 상태로 담겼다.",
+    "팬박스는 12월 4일 KISA에 신고했고 관리자 비밀번호 변경, 암호화, 2단계 인증 적용과 취약점 보완을 진행했다. 전체 피해 인원은 공개되지 않았으므로, 관리자 비밀번호 평문 관리 실태와 피해 규모는 관계기관 조사로 확인돼야 한다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210377": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210377",
+   "title": "NHN클라우드, 해킹 사고 공지 정정…GPU 취약점 내용 삭제·고객사 개인정보 유출 확인",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210377",
+   "published": "2026-12-20T13:27:10+09:00",
+   "summary": [
+    "NHN클라우드가 12월 6일 발표한 클라우드 서비스 침해사고 공지를 정정했다. 최종 수정 시각은 12월 19일 오후 6시 40분 3초로, 최초 공지 후 13일 만이다. 당초 원인으로 지목한 엔비디아 GPU 드라이버 취약점 설명은 삭제됐다.",
+    "수정 공지는 외부인의 비인가 접근 시도로 일부 인증정보가 노출됐고, 일부 시스템에 악성 스크립트가 업로드되어 실행됐다고 설명한다. 최초 침입 시도 시점은 11월 29일 오전 5시 25분께로 동일하며, 회사는 악성 스크립트를 제거하고 인증정보를 교체했다고 밝혔다.",
+    "기존에는 개인정보 유출이 확인되지 않았다고 했으나, 수정 공지에서는 일부 고객사가 처리하던 개인정보 유출이 확인됐다고 바꿨다. 피해 고객사 수, 유출 항목, 피해 인원은 공개되지 않았다.",
+    "NHN클라우드는 외부 서버 IP 차단, 운영 관리 도구 API 중지, 공격 경유 시스템 격리, 접근 권한 삭제 등을 실시했다. 고객사에는 공개된 IP 주소 84.32.70.155와 66.165.226.43에 대한 통신 이력 점검을 권고했다. 정확한 최초 침입 경로는 아직 규명되지 않았다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210376": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210376",
+   "title": "님블바이츠 ‘슈퍼비’ 게임 서버 해킹…암호화폐 지갑 주소·채팅·결제정보 유출",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210376",
+   "published": "2026-12-20T13:08:40+09:00",
+   "summary": [
+    "국내 게임 개발사 님블바이츠가 운영하는 게임 '슈퍼비(Super-B)' 서버가 외부 공격을 받아 이용자 개인정보가 유출됐다. 회사는 17일 유출 사실을 공지하고 18일 안내 대상을 확대했으며, 현재 안내 대상은 12월 16일까지 계정을 만든 모든 이용자다.",
+    "유출은 12월 12일 오후부터 16일 공격 차단 전까지 이어졌고, 스팀·에픽게임즈 계정 고유번호와 표시 이름, 게임 닉네임, 국가·언어 설정, 접속 IP와 일시가 포함됐다. 관련 기능을 쓴 이용자는 암호화폐 지갑 주소, 게임 내 채팅 내용, 주문번호, 결제대행사 이용자 번호, 구매 상품과 결제 금액·일시까지 노출됐다. 비밀번호, 신용카드, 은행 계좌정보는 서버에 저장되지 않아 유출되지 않았다고 밝혔으며, 전체 피해 인원은 공개하지 않았다.",
+    "회사는 공격에 악용된 기능의 외부 호출을 제한하고 공격자 접속을 차단했으며, 데이터베이스 비밀번호와 서버 접근 키를 모두 교체한 뒤 17일 KISA에 신고했다. 이용자에게는 2단계 인증 활성화와 지갑 복구 문구·개인 키 비공유를 당부했으며, 채팅·결제 기록 유출을 악용한 맞춤형 피싱과 운영사 사칭 금융사기에 대한 주의가 필요하다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210375": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210375",
+   "title": "탈잉, 외부 서비스 해킹으로 회원 101명 개인정보 유출",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210375",
+   "published": "2026-12-20T13:04:56+09:00",
+   "summary": [
+    "온라인 교육 플랫폼 탈잉이 외부 데이터 분석 서비스 믹스패널(Mixpanel)의 보안 침해 사고로 회원 개인정보가 유출됐다고 밝혔다. 탈잉은 12월 10일 유출 사실을 공지했고, 11일 추가 확인된 피해를 반영해 유출 대상자를 당초 85명에서 101명으로 정정했다.",
+    "비인가 접근은 11월 27일부터 30일까지 발생했으며, 유출 항목은 회원 이름, 이메일, 휴대전화번호, 생년월일, 성별, 회사명, 회원번호, 접속 지역, 운영체제, 최종 로그인 정보 등이다. 비밀번호, 결제정보, 주소는 유출 항목에 포함되지 않은 것으로 파악됐다.",
+    "탈잉은 개인정보보호위원회에 사고를 신고하고 피해 회원에게 사실을 안내했다. 자사 서버가 아닌 외부 분석 서비스의 침해가 고객정보 유출로 이어졌다는 점에서 공급망 보안 사고로, 연동 업체의 보안 관리와 수집 데이터 최소화의 중요성을 보여준다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 3,
    "sent": false
   }
  },
