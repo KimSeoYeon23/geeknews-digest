@@ -1,68 +1,5 @@
 {
  "items": {
-  "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html": {
-   "id": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
-   "title": "ThreatsDay: 18초 계정 탈취, AI 기반 은행 해킹, 100여 개 치명적 취약점 외 17건",
-   "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
-   "published": "2026-12-18T03:55:47+09:00",
-   "summary": [
-    "공격자가 계정을 빼앗는 데 걸리는 시간이 수 초에 불과하고, 취약한 서버를 찾는 일은 대량 스캔 싸움이 되었으며, AI가 반복 작업을 맡아 침투를 돕고 있습니다. 이번 주 사례 상당수는 새로운 기술이 아니라 오래된 취약점과 가짜 다운로드, 노출된 의료 기록에 기대고 있습니다.",
-    "Huntress는 AitM(중간자) 피싱 키트 'Hostile Harbor'로 286개 신원, 265개 파트너 기관에서 2,890건 이상의 로그인이 성공했다고 밝혔습니다. 이 키트는 탈취한 세션 토큰만 훔치지 않고, 첫 로그인 후 약 18초 안에 Microsoft My Sign-Ins 앱을 열어 공격자가 관리하는 인증 수단을 등록하므로 비밀번호를 재설정해도 BEC 경로가 남습니다.",
-    "Plesk는 CVSS 8.7의 취약점(CVE-2026-138268)을 수정했습니다. 데이터베이스가 연결된 구독 사용자가 권한 밖의 서버 파일에 접근할 수 있어 서버 전체 장악으로 이어질 수 있으며, 18.0.83.1과 18.0.82.7 버전에서 패치되었습니다.",
-    "CERT-EU는 연말 연휴 동안 필요 없는 시스템을 끄거나 인터넷에서 분리하라고 권고했습니다. 또한 조치 권한을 가진 당직 팀을 두고 의심 활동을 지체 없이 침해 대응 팀에 보고하라고 강조했습니다. AI 기반의 자동화 침투가 늘어나는 상황에서 인력이 적은 기간의 방어 공백을 줄이기 위한 조치입니다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/": {
-   "id": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
-   "title": "Redis 보안 침해로 고객 데이터베이스 백업 유출",
-   "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
-   "published": "2026-12-18T04:24:00+09:00",
-   "summary": [
-    "Redis는 공격자가 개발 및 소프트웨어 릴리스 인프라에 무단 접근했다고 공개했습니다. 최초 침해는 12월 13일에 발생했고, 다음 날 공격자가 GitHub 토큰을 탈취해 Redis 공개 및 내부 저장소에 악성 워크플로를 추가했습니다.",
-    "Redis는 내부 저장소에서 워크플로가 실행되어 일부 자격 증명이 노출되었고, 엔트리급 데이터베이스 26개의 백업 약 8.4MB가 탈취되었다고 밝혔습니다. 악성 워크플로 파일은 RedisJSON, Redis Search, Redis Time Series 등 공개 저장소 9곳에서 확인되었습니다.",
-    "StepSecurity에 따르면 공격자는 침해된 엔지니어링 계정 2개를 사용했고, 한 계정으로 15분 만에 9개 저장소에 커밋 27건을 올렸습니다. 악성 워크플로는 APT 저장소 패키지 서명용 개인키에 접근 가능한 빌드 환경을 노렸으며, Redis는 서명 키를 교체하고 사용자에게 기존 키 제거와 새 키 설정을 요구했습니다.",
-    "Redis는 패키지나 컨테이너 이미지 변조는 아직 확인되지 않았고 공식 클라이언트 라이브러리도 영향을 받지 않았다고 밝혔습니다. 다만 12월 14일 이후 설치 또는 업데이트한 사용자는 Redis 안내에 따라 점검해야 하며, 빌드 및 릴리스 자격 증명 유출은 공급망 보안에 대한 우려를 키웁니다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://mistral.ai/news/mistral-5/": {
-   "id": "https://mistral.ai/news/mistral-5/",
-   "title": "Mistral 5 Nano와 Flash 공개",
-   "link": "https://mistral.ai/news/mistral-5/",
-   "published": "2026-12-18T03:33:57+09:00",
-   "summary": [
-    "Mistral AI가 Nvidia와 협력해 개발한 오픈 웨이트 모델 Mistral 5 Nano와 Flash의 프리뷰를 12월 17일에 공개했습니다. Nano는 파라미터 95B(활성 7B)로 단일 NVIDIA Hopper GPU에서 실행할 수 있다고 소개되었고, Flash는 422B(활성 24B) 규모입니다.",
-    "Flash는 AA Intelligence Index에서 40.4점을 받아 DeepSeek, GLM, Qwen의 최신 모델과 비슷한 성능을 낸다고 밝혔습니다. Nano와 Flash는 공개 가중치 모델 상위 5위 안에 두 개가 들었다는 설명입니다.",
-    "두 모델은 사이버 방어와 취약점 패치 테스트에서 강점을 보이며, 악성 작업 거부율도 업계 최고 수준이라고 합니다. 자사 데이터센터나 VPC에 직접 호스팅할 수 있어 민감 데이터를 다루는 기업에게 실용적인 선택지가 될 수 있습니다.",
-    "이 글은 아직 프리뷰 단계이며 추가 개선이 예고되어 있습니다. 1조 파라미터를 넘는 대형 모델과 비교해 효율성을 강조하는 발표이므로, 실제 기업 환경의 성능과 라이선스 조건은 직접 검증해 보는 것이 좋습니다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 5,
-   "sent": true
-  },
-  "https://huggingface.co/blog/allenai/molmo3-vllm": {
-   "id": "https://huggingface.co/blog/allenai/molmo3-vllm",
-   "title": "Molmo 3용 vLLM에 세그멘테이션과 텍스트 없는 포인팅 추가",
-   "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
-   "published": "2026-12-18T04:24:18+09:00",
-   "summary": [
-    "Ai2는 Molmo 2의 후속 비전 언어 모델 Molmo 3를 발표했으며, 이 모델은 어텐션 기반 포인팅 헤드와 세그멘테이션 헤드로 점과 마스크를 생성합니다. 기존 VLM은 'x=64.2, y=45.2' 같은 좌표를 텍스트로 출력해 비효율적이라는 것이 이 방식의 출발점입니다.",
-    "Molmo 3는 이미지를 14x14 영역 단위 서브패치, 28x28 패치, 3.5x3.5픽셀 위치 키 16개 등 세 단계 세분성으로 나누고, <|PATCH|>, <|SUBPATCH|>, <|LOCATION|> 토큰으로 거친 좌표에서 세밀한 좌표로 단계적으로 지정합니다. 세그멘테이션은 <|MASK|> 토큰을 사용합니다.",
-    "글쓴이는 vLLM이 이런 모델 구조 변경을 기본적으로 지원하지 않아 여러 우회 방법을 적용해 구성 요소를 파이프라인에 넣었다고 설명합니다. 추론 엔진의 구조가 모델 설계를 얼마나 제약하는지 보여주는 사례이며, 관련 vLLM 플러그인이 함께 공개되었습니다."
-   ],
-   "source": "HF",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
   "https://yozm.wishket.com/magazine/detail/4101": {
    "id": "https://yozm.wishket.com/magazine/detail/4101",
    "title": "피클부터 버드까지, 요즘 쏟아지는 AI 에이전트 6개 총정리",
@@ -102,79 +39,6 @@
    ],
    "source": "GeekNews",
    "cat": "ai",
-   "score": 5,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39190": {
-   "id": "https://news.hada.io/topic?id=39190",
-   "title": "Claude Conjectures - Claude와 과학자들이 함께 발굴한 생물학 연구 아이디어 수백 건을 담은 공개 카...",
-   "link": "https://news.hada.io/topic?id=39190",
-   "published": "2026-12-18T04:41:25+09:00",
-   "summary": [
-    "Anthropic은 Claude 에이전트와 공개 유전체 데이터를 두 달간 분석해 잠재적 발견 수만 건을 얻었고, 그중 유망한 수백 건을 선별해 공개했다. 수천 개의 에이전트가 역할을 나눠 자율적으로 탐색했다.",
-    "다른 에이전트들이 비판적 검토, 분석 재현, 문헌 조사를 수행한 뒤 과학자들이 연구 아이디어를 다듬는 다단계 검증 구조를 거쳤다. 후보에는 염기를 한 번에 8개씩 읽는 유전 암호, 인간 뇌에서 활성화되지만 알려지지 않았던 유전자, 자연 존재 유전자 편집 도구 등이 포함됐다.",
-    "각 후보는 근거가 충분한 추측일 뿐 실험으로 확증되지 않았다. 따라서 실무에서는 AI가 만든 가설을 연구의 출발점으로 삼되, 실험실 검증이 필수라는 점을 유념해야 한다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39189": {
-   "id": "https://news.hada.io/topic?id=39189",
-   "title": "Google, Gemini 약관 위반이 의심된다며 우리 GCP 프로젝트 전체 정지",
-   "link": "https://news.hada.io/topic?id=39189",
-   "published": "2026-12-18T04:38:25+09:00",
-   "summary": [
-    "Google이 구체적 위반 행위를 밝히지 않은 채 Canarics의 GCP 프로젝트 전체를 정지시켜, Gemini뿐 아니라 데이터베이스, 로그인, 웹사이트, 비밀 키 접근이 모두 막혔다.",
-    "이로 인해 주차장 차단기를 열어주는 AI 음성 에이전트가 새벽 1시 57분부터 오전 8시 12분까지 멈춰 운전자 전화에 응답하지 못했다.",
-    "회사는 모든 전화를 Azure로 전환하고 Firestore 에뮬레이터를 운영 환경에 투입해 72분 만에 전화 서비스를 복구했다. 다만 프로젝트 접근이 막혀 Firestore 시점 복구도 쓸 수 없었으므로, 백업을 같은 프로젝트 밖에 두어야 할 필요성을 보여준다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39188": {
-   "id": "https://news.hada.io/topic?id=39188",
-   "title": "Spotify, 아티스트에게 돈을 주지 않고 음악을 유통하는 곳이 또 있다는 사실에 충격",
-   "link": "https://news.hada.io/topic?id=39188",
-   "published": "2026-12-18T03:39:34+09:00",
-   "summary": [
-    "Spotify, 아티스트에게 돈을 주지 않고 음악을 유통하는 곳이 또 있다는 사실에 충격"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=39187": {
-   "id": "https://news.hada.io/topic?id=39187",
-   "title": "Mistral 5 Flash와 Nano 출시, Flash는 100만 토큰 컨텍스트 지원",
-   "link": "https://news.hada.io/topic?id=39187",
-   "published": "2026-12-18T03:36:33+09:00",
-   "summary": [
-    "Mistral AI가 자사 API에 Mistral 5 Flash(식별자 mistral-5-0-flash)와 Mistral 5 Nano(mistral-5-0-nano) 모델을 추가했다.",
-    "Flash는 100만 토큰 컨텍스트 윈도우를 갖추고 도구 사용과 이미지 입력을 지원하며, 활성 파라미터는 240억 개로 알려졌다. Nano의 활성 파라미터는 70억 개이며, 두 모델 모두 MXFP4 양자화를 사용한다.",
-    "공식 발표나 벤치마크 공개 없이 토렌트 링크로도 두 모델이 배포되어, 성능과 라이선스 조건은 아직 공식적으로 확인되지 않았다. 도입 전 자체 평가와 약관 확인이 필요하다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html": {
-   "id": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
-   "title": "Node.js 26 JSON.parse 결함, 인증 없이 원격 코드 실행 가능성",
-   "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
-   "published": "2026-12-18T04:48:21+09:00",
-   "summary": [
-    "Node.js 26에 내장된 JSON.parse() 함수의 치명적 결함으로, 인증 없이 JSON을 보낼 수 있는 원격 공격자가 애플리케이션을 중단시킬 수 있다. 프로젝트 보안팀은 비공개 보고된 익스플로잇으로 서버에서 코드가 실행되는 것도 재현했다.",
-    "CVE-2026-143945로 추적되며 V8 엔진의 메모리 손상 버그다. 깊게 중첩된 잘못된 JSON에서 해제된 메모리가 재사용되는 use-after-free가 발생하며, 26.15.0 이전의 모든 26.x 버전이 영향을 받고 CVSS 9.8점이다. Node.js 22와 24는 영향을 받지 않는다.",
-    "현재 공개된 공격 흔적은 없으나 26.15.1 이상으로 업그레이드하고 모든 프로세스를 재시작해야 한다. 원격 코드 실행은 nginx 같은 리버스 프록시 없이 직접 노출된 특정 조건에서만 입증됐지만, 그 외 환경에서도 프로세스 충돌 공격은 가능하다."
-   ],
-   "source": "THN",
-   "cat": "security",
    "score": 5,
    "sent": true
   },
@@ -415,19 +279,6 @@
    "cat": "ai",
    "score": 3,
    "sent": true
-  },
-  "https://mojolang.org/releases/v1.3.0/": {
-   "id": "https://mojolang.org/releases/v1.3.0/",
-   "title": "Mojo v1.3.0",
-   "link": "https://mojolang.org/releases/v1.3.0/",
-   "published": "2026-12-18T04:02:31+09:00",
-   "summary": [
-    "Article URL: https://mojolang.org/releases/v1.3.0/ Comments URL: https://news.ycombinator.com/item?id=50940786 Points: 104 # Comments: 34"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210336": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210336",
@@ -4703,6 +4554,108 @@
    "source": "HN",
    "cat": null,
    "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39366": {
+   "id": "https://news.hada.io/topic?id=39366",
+   "title": "Show HN: ESP-DECT, 별도 DECT 칩 없이 5달러짜리 ESP32-S3로 구현한 DECT 기지국",
+   "link": "https://news.hada.io/topic?id=39366",
+   "published": "2026-12-21T04:06:11+09:00",
+   "summary": [
+    "기존 DECT 무선전화 기지국은 전용 칩이 필요해 구현 비용이 높았는데, ESP-DECT는 약 5달러짜리 ESP32-S3만으로 DECT 기지국을 구현하는 프로젝트다.",
+    "ESP32-S3의 Wi-Fi 무선 회로를 소프트웨어 정의 무선(SDR)으로 구동해 DECT 주파수 대역에 맞추고, 일반 무선전화 단말기를 등록해 통화할 수 있다. ESP32-S3가 시간 제약이 엄격한 무선 통신과 통화 제어를 맡고, USB로 연결된 PC가 음성을 인터넷 라디오, Home Assistant Assist, SIP 계정 등과 연결한다.",
+    "M5Stamp S3와 Gigaset A415 조합에서 양방향 음성 통화를 확인했고, 최저 송신 출력 설정에서 통신 거리는 장애물에 따라 5~10m였다.",
+    "현재는 단말기 한 대만 사용할 수 있고 SIP 발신 통화는 작동하지만, 수신 통화는 발신자에 따라 동작이 달라지는 것으로 보인다. 본문이 잘려 있어 나머지 한계는 확인되지 않는다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39365": {
+   "id": "https://news.hada.io/topic?id=39365",
+   "title": "40C3 행사 일정표",
+   "link": "https://news.hada.io/topic?id=39365",
+   "published": "2026-12-21T04:03:12+09:00",
+   "summary": [
+    "40C3 가 2026년 12월 27일부터 30일까지 나흘간 열리며, 5개 발표장에서 총 204개 프로그램 이 진행됨",
+    "보안과 해킹 분야에서는 Signal과 WhatsApp의 보안 및 개인정보 보호 문제, iOS 커널, Starlink 단말기, AMD Zen 5 마이크로코드 등을 다룸"
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 2,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39364": {
+   "id": "https://news.hada.io/topic?id=39364",
+   "title": "차량 번호판 인식 카메라, 펜실베이니아주 감시 금지법을 위반하는 것으로 보여",
+   "link": "https://news.hada.io/topic?id=39364",
+   "published": "2026-12-21T04:00:11+09:00",
+   "summary": [
+    "펜실베이니아주 전역에 자동 번호판 인식(ALPR) 카메라가 널리 보급돼 있으며, 일부 추산으로 주 내 번호판 인식 카메라는 4,000대 이상이다. 이 수에는 Flock 카메라뿐 아니라 다른 자동 번호판 인식 장비도 포함된다.",
+    "서스쿼해나 타운십의 Front Street와 Linglestown Road 교차로에도 Flock Safety 카메라가 설치돼 있다는 사례가 제시됐다.",
+    "이 카메라들이 펜실베이니아주의 감시 금지법을 위반하는 것으로 보인다는 것이 본문의 핵심 주장이다.",
+    "주민 차량 이동 정보가 대규모로 수집될 수 있어 공공 감시의 범위와 법적 통제가 쟁점이 된다. 본문은 위반 가능성을 제기하는 수준이며 법원 판단 등 최종 결론은 담기지 않았다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39363": {
+   "id": "https://news.hada.io/topic?id=39363",
+   "title": "이미 너무 늦었다: AI와 지식재산권의 종말",
+   "link": "https://news.hada.io/topic?id=39363",
+   "published": "2026-12-21T02:32:38+09:00",
+   "summary": [
+    "AI로 모든 디지털 생산 비용이 0에 수렴 하면서, 미국 경제가 지난 40년간 보상해 온 지식재산권 중심의 사업 모델은 수명을 다할 전망",
+    "누구나 채용 절차나 인사 관리 부담 없이 기존 비용의 100분의 1 로 나만큼 실력 있는 소프트웨어 엔지니어를 고용할 수 있고, 미술, 음악, 영상 제작 분야의 일자리도 위협받음"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://github.com/deepseek-ai/3fs": {
+   "id": "https://github.com/deepseek-ai/3fs",
+   "title": "3FS: High Performance Distributed Filesystem",
+   "link": "https://github.com/deepseek-ai/3fs",
+   "published": "2026-12-21T03:22:56+09:00",
+   "summary": [
+    "Article URL: https://github.com/deepseek-ai/3fs Comments URL: https://news.ycombinator.com/item?id=50979897 Points: 112 # Comments: 29"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.ycombinator.com/item?id=50977627": {
+   "id": "https://news.ycombinator.com/item?id=50977627",
+   "title": "Ask HN: What are your predictions for 2027?",
+   "link": "https://news.ycombinator.com/item?id=50977627",
+   "published": "2026-12-21T00:06:01+09:00",
+   "summary": [
+    "- Use lists instead of long paragraphs. - One prediction per list item. Historical: 2026: https://news.ycombinator.com/item?id=46297348 2025: https://news.ycombinator.com/item?id=42490343 2024: https://news.ycombinator.com/item?id=38777115 2023: https://news.ycombinator.com/item?id=34125628 2022: https://news.ycombinator.com/item?id=29746236 2021: https://news.ycombinator.com/item?id=25594068 202…"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html": {
+   "id": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+   "title": "Mistral 5 아키텍처 노트",
+   "link": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+   "published": "2026-12-18T23:51:24+09:00",
+   "summary": [
+    "DeepSeek-V4.1-Flash-1214 출시 3일 뒤 Mistral이 Mistral 5 시리즈로 Mistral 5 Flash(422B-A24B, 토큰당 약 24B 활성)와 Mistral 5 Nano(95B-A7B, 약 7B 활성)를 공개했으며, 두 모델은 NVIDIA Nemotron 팀과 사전학습을 함께 진행했다.",
+    "하이브리드 구조를 채택해 Nano의 40개 디코더 블록 중 8개만 소프트맥스 어텐션을 쓰고 32개는 선형 어텐션을 쓴다. 소프트맥스 층은 MQA를 쓰고, DeepSeek Sparse Attention에서 차용한 인덱서로 토큰마다 최대 2,048개 위치만 선택한다.",
+    "선형 어텐션 층은 Qwen3-Next의 Gated DeltaNet을 변형한 Gated DeltaProduct로, 메모리 행렬을 토큰당 3번 연속 갱신한 뒤 한 번 읽는다. 라우팅 전문가는 5,632 대신 1,536 차원의 저차원 공간에서 동작하며, Latent MoE에 셔틀 연결(Shortcut Latent MoE)을 추가했다.",
+    "Nemotron 3.5 Super VL과 구조가 유사하며, Flash는 52개 디코더 블록에 MoE 36개, 밀집 FFN 4개, FFN 없음 12개로 구성된다. 세부 구조는 원문 그림과 모델 카드를 함께 보면 이해하기 쉽다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 3,
    "sent": false
   }
  },
