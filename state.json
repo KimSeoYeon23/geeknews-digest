@@ -1,35 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=39157": {
-   "id": "https://news.hada.io/topic?id=39157",
-   "title": "가장 쓰라린 교훈 (The Bitterest Lesson)",
-   "link": "https://news.hada.io/topic?id=39157",
-   "published": "2026-12-17T15:17:23+09:00",
-   "summary": [
-    "리치 서튼의 '쓰라린 교훈'은 사람이 설계한 정교한 알고리즘보다 더 많은 연산량을 활용하는 범용적 접근법이 결국 승리한다는 원칙이다. 저자는 이를 확장해 머신러닝에서 중요한 순서를 올바른 과제 선택, 데이터, 연산량, 알고리즘 순으로 제시한다.",
-    "저자에 따르면 과제가 잘못 설정되면 학습이 아무리 성공적으로 이루어져도 모델은 쓸모없을 수 있다. 과제 정의가 성능의 방향을 결정하므로 알고리즘 최적화보다 문제 설정을 먼저 점검해야 한다는 뜻이다.",
-    "InstructGPT 개발 사례가 이를 뒷받침한다. 올바른 과제와 데이터, 단순한 알고리즘, 적은 연산량만으로 GPT-3보다 100배 이상 작은 모델이 GPT-3의 지시 수행 성능을 압도했다고 소개된다. 실무자는 모델 규모 경쟁보다 과제와 데이터 설계에 투자하는 것이 효율적일 수 있다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html": {
-   "id": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
-   "title": "Drupal, 실제 공격이 확인된 JSON:API 치명적 취약점 경고 - 제한 데이터 노출 위험",
-   "link": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
-   "published": "2026-12-17T16:14:15+09:00",
-   "summary": [
-    "Drupal 보안팀은 코어 JSON:API 모듈의 치명적 취약점이 실제 공격에 악용되고 있다고 밝혔다. 취약점은 CVE-2026-154269로 추적되며, 접근 권한 검사가 불충분해 로그인 없이 제한된 사이트 데이터를 열람할 수 있다. 프로젝트 자체 심각도 기준 17/25로 평가됐고, 정보 노출로 분류되었으며 데이터 변경이나 코드 실행, 사이트 장악은 확인되지 않았다.",
-    "영향 범위는 JSON:API 모듈이 설치된 사이트에 한정된다. 수정 버전은 Drupal 12.0.1, 11.5.1, 11.4.15이며, 이미 지원이 끝난 Drupal 10은 예외적으로 10.6.24가 배포됐다. 공격 시작 시점, 공격받은 사이트 수, 유출된 데이터 규모는 아직 공개되지 않았다.",
-    "업데이트가 어려우면 모듈을 제거할 수 있지만, 디커플드 프런트엔드 등 모듈에 의존하는 기능이 중단되므로 사전 확인이 필요하다. Drupal 10 패치 적용 후 깊게 중첩된 JSON:API 요청에서 HTTP 500 오류나 응답 지연이 생길 수 있어 11.4.15 이상 이전이 권고된다. 또한 meta.omitted 출력은 jsonapi.debug: true 설정 시에만 나타나도록 제한됐으며, 운영 사이트에서는 이 설정을 켜지 말아야 한다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=39160": {
    "id": "https://news.hada.io/topic?id=39160",
    "title": "Show GN: A Tiny Cup - 로그인 없는 초대장으로 친구를 불러 드립 커피를 내려 주는 펠트 가상 카페",
@@ -1410,19 +1380,6 @@
    "score": 5,
    "sent": true
   },
-  "https://www.noahpinion.blog/p/bumbition": {
-   "id": "https://www.noahpinion.blog/p/bumbition",
-   "title": "Bumbition – An alternative route to success in life",
-   "link": "https://www.noahpinion.blog/p/bumbition",
-   "published": "2026-12-17T16:21:02+09:00",
-   "summary": [
-    "Article URL: https://www.noahpinion.blog/p/bumbition Comments URL: https://news.ycombinator.com/item?id=50932152 Points: 111 # Comments: 70"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://huggingface.co/blog/nvidia/nemotron-decide-handoff": {
    "id": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
    "title": "에이전트 모델 전환 판단을 위한 NVIDIA Nemotron 3.5 Decision 파인튜닝",
@@ -1682,19 +1639,6 @@
     "버킹엄궁 은 이례적으로 공식 성명을 내고, 개편 절차와 양원 간 관계, 기존 귀족원의 전문성과 법안 심사 기능을 보존하는 방안을 정부와 협의 중이라고 밝힘"
    ],
    "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://support.google.com/mail/answer/17101213?hl=en": {
-   "id": "https://support.google.com/mail/answer/17101213?hl=en",
-   "title": "Gmail \"Send as\" for third-party accounts is staying",
-   "link": "https://support.google.com/mail/answer/17101213?hl=en",
-   "published": "2026-12-17T15:42:36+09:00",
-   "summary": [
-    "Article URL: https://support.google.com/mail/answer/17101213?hl=en Comments URL: https://news.ycombinator.com/item?id=50931799 Points: 103 # Comments: 42"
-   ],
-   "source": "HN",
    "cat": null,
    "score": 0,
    "sent": false
@@ -5564,6 +5508,35 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39341": {
+   "id": "https://news.hada.io/topic?id=39341",
+   "title": "가장 저렴하고 빠른 무검열 DeepSeek v4.1 1214 Flash API, 초당 812토큰",
+   "link": "https://news.hada.io/topic?id=39341",
+   "published": "2026-12-20T15:31:35+09:00",
+   "summary": [
+    "배경: Compute Cheap이 DeepSeek V4.1 Flash의 무검열(abliterated) 버전을 API 형태로 제공하기 시작했다. 일반 모델의 안전 필터를 제거한 변형이라 검열 제약 없이 호출할 수 있는 것이 특징이다.",
+    "핵심 내용: 100만 토큰 컨텍스트를 지원하며 텍스트와 이미지 입력을 받는다. 요금은 100만 토큰당 입력 0.0938달러, 출력 0.375달러이고, 캐시된 입력은 100만 토큰당 0.003달러로 일반 입력의 3.2% 수준이다.",
+    "비용 시사점: 기본 모델의 일반적인 트래픽 구성에서 캐시 입력 비중이 95.2%일 때 예상 혼합 비용은 100만 토큰당 0.0094달러로 계산된다. 다만 실제 청구액은 사용 패턴에 따라 달라지므로 자체 호출 비율로 재산정이 필요하다.",
+    "비교 맥락: 같은 무검열 모델을 제공하는 다른 업체 5곳과 예상 혼합 비용을 비교했으나, 원문 본문이 중간에 잘려 구체적인 비교 수치는 확인되지 않는다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://postcards.olup.me/windward-point": {
+   "id": "https://postcards.olup.me/windward-point",
+   "title": "Digital Watercolors Postcards",
+   "link": "https://postcards.olup.me/windward-point",
+   "published": "2026-12-19T07:19:41+09:00",
+   "summary": [
+    "Article URL: https://postcards.olup.me/windward-point Comments URL: https://news.ycombinator.com/item?id=50958165 Points: 105 # Comments: 10"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
    "sent": false
   }
  },
