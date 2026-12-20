@@ -43,64 +43,6 @@
    "score": 0,
    "sent": false
   },
-  "https://news.hada.io/topic?id=39148": {
-   "id": "https://news.hada.io/topic?id=39148",
-   "title": "네가 Claude로 뽑아낸 그 빌어먹을 결과물은 보고 싶지 않다",
-   "link": "https://news.hada.io/topic?id=39148",
-   "published": "2026-12-17T09:41:03+09:00",
-   "summary": [
-    "사람들이 Claude로 써서 보내는 장문의 글 이 감당할 수 없을 만큼 쏟아지고 있음",
-    "프롬프트 한두 문장 을 써서 보냈다고 전문가가 되거나 남에게 도움이 되는 건 아님"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 1,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39147": {
-   "id": "https://news.hada.io/topic?id=39147",
-   "title": "LlamaIndex OCRia Nano 1.5 - GPU 없이 CPU에서 실행하는 3,200만 파라미터 문서 인식 모델",
-   "link": "https://news.hada.io/topic?id=39147",
-   "published": "2026-12-17T09:40:02+09:00",
-   "summary": [
-    "GPU 없이 일반 CPU에서 PDF와 스캔 문서를 처리하려는 수요를 겨냥한 초경량 문서 파싱 모델 OCRia Nano 1.5가 공개됐다. 파라미터는 약 3,200만 개 규모다.",
-    "문자 영역 감지와 인식을 담당하는 OCR 모델에 표와 문서 레이아웃을 분석하는 LayoutNet을 결합했다. 한국어, 중국어, 일본어 인식을 위해 518만 파라미터의 별도 CJK 모델을 포함하며, PDF 내장 텍스트와 OCR 결과를 병합해 위치 정보가 담긴 Markdown이나 JSON으로 변환한다.",
-    "개발팀 벤치마크에서 16 vCPU, 32GiB 메모리 환경 기준 초당 26.4페이지를 처리했다고 밝혔다. ONNX 기반으로 Windows, macOS, Linux에서 실행된다. 수치가 자체 측정이므로 실제 문서 종류별 성능은 직접 측정해 확인하는 것이 필요하다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39146": {
-   "id": "https://news.hada.io/topic?id=39146",
-   "title": "Show GN: AST diff 확장과 서브에이전트를 지원하는 Rust 터미널 AI 코딩 에이전트",
-   "link": "https://news.hada.io/topic?id=39146",
-   "published": "2026-12-17T09:34:59+09:00",
-   "summary": [
-    "Rust로 만든 터미널 AI 코딩 에이전트로, 메인 코딩 도구의 사이드킥으로 리뷰나 웹 리서치에 쓰거나 메인 모델 토큰이 떨어졌을 때 대안으로 쓸 수 있도록 설계됐다. 브라우저 복붙 없이 TUI 안에서 작업이 가능하다는 점이 특징이다.",
-    "deepseek이나 strata(qwen) 같은 OpenAI 호환 API를 지원하며, AST diff 확장과 여러 서브에이전트(브라우저 제어 포함)를 사용할 수 있다. 서로 다른 모델을 섞어 오케스트레이션하는 구조도 갖췄다.",
-    "Rust로 구현되어 가볍고 빠르며, 사용자가 직접 AI가 쓸 도구를 설계하고 테스트할 수 있다. 다만 본문이 짧아 보안 검증 절차 등 세부 내용은 확인되지 않는다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39145": {
-   "id": "https://news.hada.io/topic?id=39145",
-   "title": "Sculta - AI 에이전트를 위한 1.7MB짜리 3D 모델링 엔진",
-   "link": "https://news.hada.io/topic?id=39145",
-   "published": "2026-12-17T09:30:02+09:00",
-   "summary": [
-    "AI 에이전트가 3D 모델을 생성하고, 검증하고, 수정하는 과정 을 자동화할 수 있도록 처음부터 Rust로 구현한 오픈소스 엔진",
-    "기존에는 Blender를 설치하고 Python API( bpy )로 수십 줄의 코드를 작성해야 했던 작업을 간결한 선언형 언어 Sculta-Pipe 로 처리 box(4, 2, 0.4) | cut(cyl(0.5, 1)) | bevel(vertical, 0.12) 한 줄로 직사각형 판을 만들고, 중앙에 구멍을 뚫고, 수직 모서리를 깎을 수 있음"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
   "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/": {
    "id": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
    "title": "미 법무부, AI 해킹 확산 속 사이버 공격 피해 확인",
@@ -143,84 +85,6 @@
    "cat": null,
    "score": 0,
    "sent": false
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210294": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210294",
-   "title": "VMware Tools 인증 우회 취약점, 랜섬웨어 공격에도 악용…가상머신 보안 주의",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210294",
-   "published": "2026-12-17T09:47:37+09:00",
-   "summary": [
-    "기존 사이버 첩보 활동에 쓰였던 VMware Tools 인증 우회 취약점 CVE-2023-20867(CVSS 3.9)이 랜섬웨어 캠페인에도 악용된 것으로 CISA가 12월 15일 KEV 목록에서 분류를 갱신했다. 해당 취약점은 2023년 6월 13일 처음 공개됐다.",
-    "공격자는 먼저 ESXi 호스트의 root 권한을 확보해야 하며, 이후 취약한 VMware Tools가 설치된 가상머신에서 인증 절차를 우회해 일부 작업을 수행할 수 있다. CVSS 점수는 낮지만 가상화 인프라 침투 후 개별 가상머신으로 공격 범위를 넓히는 데 활용될 수 있다.",
-    "수정 버전은 VMware Tools 12.2.5와 리눅스용 10.3.26이다. CISA는 랜섬웨어 조직명과 피해 규모는 공개하지 않았다. ESXi 호스트 업데이트와 함께 가상머신 내 VMware Tools 버전을 점검하고, 관리자 계정 통제와 관리 네트워크 분리, 비정상 작업 모니터링을 병행해야 한다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210293": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210293",
-   "title": "8년간 숨어 있던 리눅스 커널 취약점…일반 사용자도 최고 관리자 권한 획득 가능",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210293",
-   "published": "2026-12-17T09:40:31+09:00",
-   "summary": [
-    "일반 사용자 권한의 공격자가 root 권한을 얻을 수 있는 리눅스 커널 취약점 '더티 랩(Dirty Wrap)'이 공개됐다. CVE-2026-145930으로 식별됐고 CVSS 점수는 7.8점이다. 다수 사용자가 서버를 공유하는 클라우드, 호스팅, 개발 환경에서 특히 위험하다.",
-    "취약점은 암호화 통신을 처리하는 kTLS 모듈에서 발견됐으며, 읽기 권한만 있는 파일의 메모리상 데이터를 변조할 수 있다. 취약 코드는 2018년 12월 출시된 커널 4.20부터 포함되어 약 8년간 존재했다. 특정 환경에서는 컨테이너 내부 공격자가 호스트에 접근할 가능성도 보고됐다.",
-    "커널 개발진은 14일 6.1.195, 6.6.165, 6.12.122, 6.18.68, 7.3.9 안정판에 패치를 반영했다. 현재까지 실제 악용 사례는 확인되지 않았으나, 배포판별 패치 방식이 달라 커널 버전만으로 판단하지 말고 재부팅 후 실행 커널을 확인해야 한다. 클라우드, 웹호스팅, 공용 개발서버, 컨테이너 운영 기업은 우선 적용이 필요하다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210292": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210292",
-   "title": "VMware v센터 인증 우회 취약점 실제 악용…공격자, 관리자 계정 만들고 서명키 탈취",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210292",
-   "published": "2026-12-17T09:28:32+09:00",
-   "summary": [
-    "CISA가 12월 15일 브로드컴 VMware vCenter 서버의 인증 우회 취약점(CVE-2026-123903)을 실제 악용 취약점 목록(KEV)에 등록했다. 패치 공개(11월 24일) 닷새 뒤인 11월 29일, 인터넷에 노출된 미패치 장비에서 공격이 관측됐다.",
-    "취약점은 SSO 사용자 계정과 권한을 관리하는 VMware 디렉터리 서비스에 있으며 CVSS 3.1 기준 9.8점이다. 네트워크로 접근한 공격자는 계정이나 비밀번호 없이 인증을 우회해 관리자 권한을 얻을 수 있다.",
-    "하이브프로가 분석한 vCenter 8.0.0 장비에서 공격자는 통합인증 관리자 계정을 새로 만들고 토큰 서명용 개인키를 탈취했다. 이 키로 정상 사용자처럼 토큰을 위조할 수 있으나, 위조 토큰의 실제 사용은 확인되지 않았다.",
-    "수정판은 vCenter 8.0 U3m, 9.0.2.0300, 9.1.2와 VCF 5.2.5이며, 7.0은 연장지원 계약 고객만 패치를 받을 수 있다. 패치 전 노출된 장비는 계정 생성·권한 변경 기록과 서명키 접근 흔적을 점검해야 하며, 패치만으로는 기존에 만든 계정과 유출된 키의 악용을 막을 수 없다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210291": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210291",
-   "title": "구글, 사이버보안 AI ‘제미나이 티타늄’ 공개…48시간 만에 제로데이 100건 이상 발견",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210291",
-   "published": "2026-12-17T09:11:38+09:00",
-   "summary": [
-    "구글이 사이버 방어에 특화된 AI 모델 '제미나이 티타늄(Gemini Titanium)'을 공개했다. 취약점 탐지, 악용 가능성 검증, 패치를 지원하며 초기 테스트에서 48시간 만에 제로데이 취약점 100건 이상을 발견했다.",
-    "벤치마크에서 SEC-bench Pro pass@1 92.2%로 업계 최고 수준을 기록했고, ExploitBench PLUS 임의 코드 실행(ACE) 성공률은 63.5%, ExploitBench V8은 100%였다. CWE-bench v2 패치 성능도 업계 최고 수준이라고 밝혔다.",
-    "크롬 보안팀, 위즈, 맨디언트, 구글 섹옵스 등 내부 조직이 운영 규모 시스템에서 테스트했고, 외부 보안 연구자 5곳이 참여했다. 다만 발견된 취약점의 피해 대상, 심각도, 패치 완료 여부는 공개되지 않았다.",
-    "접근은 페어윈드 비컨 파트너(핵심 인프라 운영기관, 우방국 정부, 공인 보안기업)로 제한된다. 간접 프롬프트 인젝션 공격 성공률(ASR@15)은 0.3%로 기존 제미나이 4 네온 대비 7분의 1 이하이며, 코드멘더와 위즈 레드 에이전트에도 적용될 예정이다."
-   ],
-   "source": "데일리시큐",
-   "cat": "ai",
-   "score": 5,
-   "sent": true
-  },
-  "https://seclists.org/oss-sec/2026/q4/1214": {
-   "id": "https://seclists.org/oss-sec/2026/q4/1214",
-   "title": "v4.20 이후 모든 리눅스 커널에 영향을 주는 권한 상승 취약점 'Dirty Wrap'(CVE-2026-145930)",
-   "link": "https://seclists.org/oss-sec/2026/q4/1214",
-   "published": "2026-12-17T09:04:32+09:00",
-   "summary": [
-    "kTLS(리눅스 TLS 모듈)의 결함으로, 읽기 권한만 있는 파일의 페이지 캐시를 일반 사용자가 덮어써 root 권한을 얻을 수 있다. 2018년 v4.20(커밋 d829e9c4)에서 도입됐고 v7.4-rc6(커밋 80a14190)에서 수정됐다.",
-    "send()가 splice()로 넣은 페이지 위에 쓰지 못하도록 막는 커서 관리가 허술하다. 커서가 빈 슬롯을 가리키지 않은 상태에서 send() 메모리를 기존 엔트리 끝에 맞추면 커널이 그 엔트리를 확장하고, 링을 한 바퀴 돌아 첫 엔트리인 페이지 캐시에 기록한다. 공격 예시로 root 실행 파일인 /bin/su의 페이지 캐시를 덮어쓴다. v6.5 이후 커널에서는 결정적으로 동작하고, 그 이전에는 1초 안에 이기는 경쟁 조건으로 동작한다.",
-    "6개 주요 배포판의 기본 설정에서 공격이 확인됐다. Ubuntu 22.04, 24.04와 AWS의 SLES 16.1은 tls 모듈을 기본 로드하므로 컨테이너에서 호스트 root 획득까지 가능하다. RHEL 8.10의 4.18 커널도 백포트된 취약 코드 때문에 영향을 받는다. 수정 버전은 6.1.195, 6.6.165, 6.12.122, 6.18.68, 7.3.9이다.",
-    "수정 커널 설치 전까지는 tls 모듈 로드를 막아야 한다. modprobe.d에 install tls /bin/false를 설정하고 tls를 언로드한 뒤 lsmod로 확인한다. 블랙리스트 등록만으로는 부족하고, 비특권 사용자 네임스페이스 제한도 다른 요소가 tls를 로드하는 환경에서는 효과가 없다."
-   ],
-   "source": "HN",
-   "cat": "security",
-   "score": 5,
-   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210300": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210300",
@@ -1921,19 +1785,6 @@
    "published": "2026-12-17T13:44:07+09:00",
    "summary": [
     "https://jmail.world/jshred Comments URL: https://news.ycombinator.com/item?id=50930817 Points: 240 # Comments: 60"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.seroundtable.com/google-search-login-30-results-42783.html": {
-   "id": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
-   "title": "Google Search now forcing login after 30 results",
-   "link": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
-   "published": "2026-12-17T09:17:40+09:00",
-   "summary": [
-    "Article URL: https://www.seroundtable.com/google-search-login-30-results-42783.html Comments URL: https://news.ycombinator.com/item?id=50928360 Points: 181 # Comments: 115"
    ],
    "source": "HN",
    "cat": null,
@@ -5258,19 +5109,6 @@
    "score": 3,
    "sent": true
   },
-  "https://www.westsiderag.com/2026/12/07/uws-woman-saved-2-turtles-from-becoming-soup-at-citarella-in-1975-51-years-later-they-still-live-with-her": {
-   "id": "https://www.westsiderag.com/2026/12/07/uws-woman-saved-2-turtles-from-becoming-soup-at-citarella-in-1975-51-years-later-they-still-live-with-her",
-   "title": "UWS Woman Still Lives with 2 Turtles She Saved from Soup in 1975",
-   "link": "https://www.westsiderag.com/2026/12/07/uws-woman-saved-2-turtles-from-becoming-soup-at-citarella-in-1975-51-years-later-they-still-live-with-her",
-   "published": "2026-12-17T09:35:08+09:00",
-   "summary": [
-    "Article URL: https://www.westsiderag.com/2026/12/07/uws-woman-saved-2-turtles-from-becoming-soup-at-citarella-in-1975-51-years-later-they-still-live-with-her Comments URL: https://news.ycombinator.com/item?id=50928555 Points: 141 # Comments: 62"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://news.hada.io/topic?id=39314": {
    "id": "https://news.hada.io/topic?id=39314",
    "title": "전 직원들 “OpenAI와 Anthropic은 안전보다 경쟁에서 이기는 걸 우선했다”",
@@ -5692,6 +5530,50 @@
    "source": "HN",
    "cat": null,
    "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39329": {
+   "id": "https://news.hada.io/topic?id=39329",
+   "title": "미 검찰 “캘리포니아 남부 경찰관, Flock 카메라로 2년간 아내 추적”",
+   "link": "https://news.hada.io/topic?id=39329",
+   "published": "2026-12-20T08:37:21+09:00",
+   "summary": [
+    "뉴포트비치 경찰관 Erik Geoffroy는 이혼 절차를 밟고 있던 아내와 10대 딸의 이동 경로를 경찰서의 Flock 자동 차량번호판 인식 시스템으로 몰래 추적한 혐의로 기소되었다. 공권력이 보유한 감시 데이터를 개인적 목적에 악용한 사례라는 점에서 문제가 크다.",
+    "검찰에 따르면 2024년 6월부터 2026년 6월까지 두 사람이 운전한 차량 번호판 4개를 1,000회 이상 조회했다. Flock 시스템은 조회 때마다 수사 사유를 입력하도록 되어 있지만, Geoffroy는 관련 없는 경찰 보고서 번호를 입력해 이 통제를 우회했다.",
+    "그는 컴퓨터 접근 및 사기 관련 중범죄 6건으로 기소되었으며, 모두 유죄로 인정되면 최대 6년 4개월의 징역형을 받을 수 있다. 자동 번호판 인식 데이터의 접근 로그와 사유 입력 검증이 실제로 작동하지 않으면 내부자 남용을 막기 어렵다는 교훈을 준다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39328": {
+   "id": "https://news.hada.io/topic?id=39328",
+   "title": "Claude 구독을 해지하고 AI 연구의 개방성을 지키자",
+   "link": "https://news.hada.io/topic?id=39328",
+   "published": "2026-12-20T08:34:21+09:00",
+   "summary": [
+    "Dump Claude 는 Anthropic의 AI 모델 개발 제한에 반대해 Claude 구독 해지를 촉구하고 참여자들의 해지 내역을 공개하는 캠페인임",
+    "캠페인에 따르면 차기 Opus 는 대규모 언어 모델(LLM) 사전 학습 작업을 차단할 예정이지만, Anthropic의 내부 연구용 모델 에는 이 제한이 적용되지 않음"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39327": {
+   "id": "https://news.hada.io/topic?id=39327",
+   "title": "알리바바, 한 번에 최대 45초 영상을 생성하는 AI 모델 HappyWan 공개",
+   "link": "https://news.hada.io/topic?id=39327",
+   "published": "2026-12-20T08:00:06+09:00",
+   "summary": [
+    "알리바바는 기존 Wan과 HappyHorse를 기반으로 한 차세대 AI 영상 생성 모델 HappyWan을 공개했다. 짧은 클립 중심이던 영상 생성 모델의 길이와 완성도를 높이려는 흐름의 연장선이다.",
+    "한 번의 생성으로 최대 45초 분량의 영상과 대화, 배경음악, 효과음을 함께 만들고, 여러 장면에 걸쳐 등장인물과 소품의 일관성을 유지한다. 참조 자료는 이미지 50장, 동영상 10개, 오디오 10개 등 최대 70개까지 조합할 수 있어 인물의 외모, 동작, 목소리, 카메라 움직임을 세밀하게 지정할 수 있다.",
+    "한국어를 포함한 수십 개 언어와 방언을 지원하며 대사, 화면 속 텍스트, 음향을 함께 생성한다. 기존 영상의 특정 시간대나 시각적 요소만 수정하는 기능도 제공해 광고, 숏폼 제작 등 실무 편집 워크플로에 활용될 가능성이 크다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
    "sent": false
   }
  },
