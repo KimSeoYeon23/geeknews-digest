@@ -1,150 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=39160": {
-   "id": "https://news.hada.io/topic?id=39160",
-   "title": "Show GN: A Tiny Cup - 로그인 없는 초대장으로 친구를 불러 드립 커피를 내려 주는 펠트 가상 카페",
-   "link": "https://news.hada.io/topic?id=39160",
-   "published": "2026-12-17T17:29:01+09:00",
-   "summary": [
-    "A Tiny Cup은 펠트로 만든 가상 카페에서 드립 커피를 내리고 주고받는 웹 서비스입니다. https://atinycup.app 에 접속해 테이블을 열면 바리스타가 되고, 열린 테이블에 앉으면 손님이 됩니다. 로그인이나 설치는 필요 없습니다. 손님이 메뉴판에서 원두를 고르면, 바리스타가 필터를 놓고 원두를 담고 물을 부어 커피를 내립니다. 내린 커피는 잔에 나누어 손님에게 건넵니다. 테이블을 열고 공유하기 버튼으로 초대장을 보내면, 받는 사람은 설치나 가입 없이 바로 참여할 수 있습니다. 테이블 하나에는 바리스타 한 명과 손님 두 명까지 앉을 수 있고, 초대한 손님만 들어오는 비공개 테이블도 열 수 있습니다. 만든 이유 …"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=39159": {
-   "id": "https://news.hada.io/topic?id=39159",
-   "title": "Show GN: AI를 활용해 1인 개발로 만든 iOS 게임 '워딩'을 소개합니다. 지난 12월 15일 출시했습니다.",
-   "link": "https://news.hada.io/topic?id=39159",
-   "published": "2026-12-17T17:03:37+09:00",
-   "summary": [
-    "규칙은 한 줄입니다. 보드에 놓인 상대 단어를 향해 뜻이 가까운 단어를 입력해 쏘면, 그 단어를 내 것으로 뺏어옵니다. 예를 들어 상대의 '얼음' 옆에 '빙하'를 치면 얼음과 눈까지 한 번에 넘어오는 식이라, 9대5로 지고 있다가 마지막 한 수로 판이 뒤집히기도 합니다. 꼬맨틀처럼 임베딩으로 의미 유사도를 재는 방식을 1대1 대전으로 만들면 어떨까 해서 시작했습니다. 만들면서 제일 오래 걸린 건 판정의 납득 가능성이었습니다. 임베딩 계산으로는 가까운데 사람 직관으로는 먼 단어가 있고, '눈'처럼 뜻이 여러 개인 단어는 …"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html": {
-   "id": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
-   "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
-   "link": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
-   "published": "2026-12-17T17:47:35+09:00",
-   "summary": [
-    "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. UTC. \"These releases are part of PHP's regular four-week release cycle and will address security vulnerabilities affecting all supported PHP versions,\" the"
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html": {
-   "id": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
-   "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
-   "published": "2026-12-17T17:36:28+09:00",
-   "summary": [
-    "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday. The appliances filter an organization's email. The company has released a patch and said it has \"identified exploitation activity affecting a limited number of ESG appliances.\" The flaw, tracked"
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html": {
-   "id": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
-   "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
-   "link": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
-   "published": "2026-12-17T17:30:11+09:00",
-   "summary": [
-    "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia, as well as consultancies, law firms, and advisory institutions that work with them. The activity, observed by Proofpoint between November 2025 and September 2026, revolves"
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html": {
-   "id": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
-   "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
-   "link": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
-   "published": "2026-12-17T17:01:26+09:00",
-   "summary": [
-    "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident. Files copied from the system's databases are believed to include employees' phone numbers and text communications. The department has taken the system offline and says it was already being retired. \"The incident that"
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/": {
-   "id": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
-   "title": "New GhostBroker Android malware uses 133 exploits to root devices",
-   "link": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
-   "published": "2026-12-17T19:00:00+09:00",
-   "summary": [
-    "A new Android malware called GhostBroker, distributed through a fraudulent investment platform, is packing more than 100 exploits to root devices. [...]"
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210316": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210316",
-   "title": "[신간] 'Thinking OS'…AI 시대, 인간은 무엇을 스스로 생각해야 하는가",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210316",
-   "published": "2026-12-17T17:35:35+09:00",
-   "summary": [
-    "생성형 인공지능(AI)이 보고서를 작성하고 복잡한 문제의 해답까지 제시하는 시대, 인간에게 필요한 사고 능력은 무엇일까.김효민 저자의 신간 'Thinking OS'는 AI가 인간의 지적 활동을 빠르게 대체하는 상황에서 우리가 기계에 맡길 수 있는 일과 반드시 자신의 것으로 남겨야 할 사고의 영역을 탐구한 책이다.저자는 AI가 논리적이고 설득력 있는 결과물을 만들어 내면서 결과물만으로는 인간이 실제로 얼마나 깊이 사고했는지 판단하기 어려운 시대가 됐다고 설명한다. 매끄러운 설명을 읽고 이해했다고 느끼는 것과 그 내용을 자신의 언어로"
-   ],
-   "source": "데일리시큐",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210315": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210315",
-   "title": "티머니모빌리티도 해킹…결제내역 8만6,734건·가맹점·임직원 정보 유출",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210315",
-   "published": "2026-12-17T17:19:20+09:00",
-   "summary": [
-    "티머니모빌리티가 해킹 공격을 받아 고객 결제내역과 가맹점 및 내부 임직원 정보가 유출되는 사고가 발생했다. 침해 대상은 가맹점 결제내역 조회와 정산 업무에 사용되는 전자지급결제대행(PG) 관리자웹으로 확인됐다.티머니모빌리티는 17일 공식 입장을 통해 지난 14일 내부 업무용 시스템인 PG 관리자웹에 대한 외부 침해사고를 인지하고 공격 접근 경로 차단과 해당 시스템 운영 중지 등 긴급 보안 조치를 실시했다고 밝혔다.◇결제내역 8만6734건 유출…실제 개인정보 유출 인원은 조사 필요티머니모빌리티가 현재까지 확인한 유출 정보는 ▲고객 결"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210314": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210314",
-   "title": "AI 학습 플랫폼 콴다 해킹…9,490명 개인정보 유출, AI 튜터 대화 내용까지 노출",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210314",
-   "published": "2026-12-17T17:12:58+09:00",
-   "summary": [
-    "AI 학습 플랫폼 콴다(QANDA)를 운영하는 매스프레소(대표 이종흔)가 해킹 공격을 받아 회원 9490명의 개인정보가 유출됐다. 학생과 보호자의 연락처뿐 아니라 학교·학년, 시험지 이미지, AI 튜터 대화 내용, 과외 수업 기록, 로그인 토큰 등 광범위한 정보가 공격자에게 노출된 것으로 확인됐다.매스프레소는 17일 ‘콴다 회원 개인정보 유출 안내’를 통해 외부 공격자가 지난 5일부터 14일까지 콴다 시스템의 여러 보안 취약점을 악용해 회원 개인정보를 조회했다고 밝혔다.회사는 현재까지 확인된 피해 회원 외에도 개인정보 유출 정황이"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39163": {
-   "id": "https://news.hada.io/topic?id=39163",
-   "title": "Show GN: 갈비스 - 결제 버튼 앞에서 멈추는 AI 에이전트",
-   "link": "https://news.hada.io/topic?id=39163",
-   "published": "2026-12-17T18:32:04+09:00",
-   "summary": [
-    "갈비스는 AI 에이전트가 시키지 않은 일을 한다는 불만을 줄이기 위해 멈추는 지점을 먼저 정했습니다. 결제, 예매, 전송처럼 되돌리기 어려운 작업은 반드시 사용자에게 묻고, 금액이 바뀌면 다시 확인을 받도록 설계했습니다.",
-    "그 직전 단계까지는 자동으로 끝까지 진행합니다. 최저가 찾기는 쿠폰과 배송비를 반영한 실제 결제가 기준으로 비교한 뒤 장바구니까지 담고, 기차표와 숙소는 결제 화면 직전까지 준비합니다.",
-    "다만 자동화만으로는 사용자가 매일 앱을 열지 않는다는 문제가 있어, 매일 열 이유도 함께 붙였습니다. 요즘 뜨는 소식이나 이번 주말 할 일을 먼저 골라 주며, 친구를 맺으면 관련 정보를 나누는 기능도 언급되어 있으나 본문이 중간에 끊겨 세부 동작은 확인되지 않습니다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
   "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/": {
    "id": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
    "title": "Microsoft, Windows IIS2Bleed 취약점 실제 공격에 악용 확인",
@@ -159,19 +14,6 @@
    "source": "Bleeping",
    "cat": "security",
    "score": 5,
-   "sent": true
-  },
-  "https://news.ycombinator.com/item?id=50933107": {
-   "id": "https://news.ycombinator.com/item?id=50933107",
-   "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
-   "link": "https://news.ycombinator.com/item?id=50933107",
-   "published": "2026-12-17T18:18:12+09:00",
-   "summary": [
-    "My prompt \"Do some research on HUawei Atlas300i, i am curious on how to use 2 of them in a setup to run local models. 192gb VRAM should be enough for alot of things. What drivers are there on linux, what hardware is required, what speeds can be reached? And while there is the atlas350 already available.\" it flagged due to \"Frontier AI\" and sent me to opus5 Comments URL: https://news.ycombinator.c…"
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 2,
    "sent": true
   },
   "https://toss.tech/article/paper-zero-1": {
@@ -5533,6 +5375,76 @@
    "published": "2026-12-19T07:19:41+09:00",
    "summary": [
     "Article URL: https://postcards.olup.me/windward-point Comments URL: https://news.ycombinator.com/item?id=50958165 Points: 105 # Comments: 10"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39345": {
+   "id": "https://news.hada.io/topic?id=39345",
+   "title": "이제 GNOME에서 기본 터미널을 변경할 수 있음",
+   "link": "https://news.hada.io/topic?id=39345",
+   "published": "2026-12-20T18:10:30+09:00",
+   "summary": [
+    "GNOME Settings 에 시스템 전체에서 사용할 기본 터미널 에뮬레이터를 선택하는 기능이 병합됨",
+    "GNOME과 KDE 개발자들의 검토를 거쳐 Terminal Intent 명세 가 승인됐으며, GLib 2.91.0 개발 버전에 지원 코드가 병합됨"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39344": {
+   "id": "https://news.hada.io/topic?id=39344",
+   "title": "이제 Electron에서 벗어났을까?",
+   "link": "https://news.hada.io/topic?id=39344",
+   "published": "2026-12-20T18:07:30+09:00",
+   "summary": [
+    "집계 대상 데스크톱 앱 294개 중 93개(31.6%)가 Electron을 벗어났으며 , 이 가운데 66개는 네이티브 UI로 전환함",
+    "Microsoft Teams와 Plexamp는 각각 WebView2와 Tauri 로 전환해 운영체제의 웹 엔진을 활용하지만, 인터페이스는 여전히 웹 기술로 구현함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39342": {
+   "id": "https://news.hada.io/topic?id=39342",
+   "title": "유리수체 ℚ 위의 타원곡선에 대한 버치-스위너턴다이어 랭크 추측",
+   "link": "https://news.hada.io/topic?id=39342",
+   "published": "2026-12-20T16:32:57+09:00",
+   "summary": [
+    "유리수체 ℚ 위의 타원곡선에서 유리점군의 랭크와 L-함수의 영점 차수가 일치한다는 버치-스위너턴다이어(BSD) 추측은 수론의 핵심 난제로, 랭크는 서로 독립인 무한 위수 생성자의 개수를 뜻한다. 랭크가 0인지 양수인지만 알아도 유리수 해가 유한한지 무한한지 판별할 수 있어 실용적 의미도 크다.",
+    "OpenAI가 유리수체 위의 모든 타원곡선에 대해 이 두 값이 일치한다는 증명을 제시했다고 주장했다. 추측에 따르면 소수별로 방정식의 해를 세어 구성한 L-함수가 s=1에서 0이 되는 차수가 곧 랭크이며, 이번 주장은 이 등식을 모든 랭크에 대해 확립했다는 내용이다.",
+    "1980년대에는 해석적 랭크가 0이거나 1인 경우의 핵심 결과가 증명되었고, 이번 OpenAI 논문은 이후 약 40년간 미해결로 남아 있던 모든 랭크에 대한 등식을 다룬다. 다만 본문이 짧아 증명의 세부 구성이나 검증 상태는 확인되지 않는다.",
+    "이 주장이 검증되면 타원곡선과 정수론 전반의 연구에 큰 파급을 줄 것으로 예상된다. AI 모델이 전문 수학 증명에 기여한 사례로도 주목받을 수 있으나, 현재로서는 커뮤니티 검토 결과를 기다려야 하는 단계다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://colinhacks.com/essays/typescript-content-mappers": {
+   "id": "https://colinhacks.com/essays/typescript-content-mappers",
+   "title": "TypeScript's new Content Mapper API is a big deal",
+   "link": "https://colinhacks.com/essays/typescript-content-mappers",
+   "published": "2026-12-20T16:48:49+09:00",
+   "summary": [
+    "Article URL: https://colinhacks.com/essays/typescript-content-mappers Comments URL: https://news.ycombinator.com/item?id=50974454 Points: 101 # Comments: 12"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html": {
+   "id": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
+   "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+   "link": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
+   "published": "2026-12-20T05:02:01+09:00",
+   "summary": [
+    "Article URL: https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html Comments URL: https://news.ycombinator.com/item?id=50969462 Points: 100 # Comments: 8"
    ],
    "source": "HN",
    "cat": null,
