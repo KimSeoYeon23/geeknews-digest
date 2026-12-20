@@ -1,66 +1,5 @@
 {
  "items": {
-  "https://www.dailysecu.com/news/articleView.html?idxno=210300": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210300",
-   "title": "쿤텍, 가상화 기반 서비스 로봇 보안 검증 시스템 시제품 개발",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210300",
-   "published": "2026-12-17T12:57:02+09:00",
-   "summary": [
-    "쿤텍이 실물 로봇 없이도 사이버 위협과 대응 기술을 시험할 수 있는 가상화 기반 서비스 로봇 보안 검증 시스템 시제품을 제작했다고 17일 밝혔다.이번 개발은 과학기술정보통신부와 정보통신기획평가원이 지원하는 국책 연구과제인 지능형 서비스 로봇의 사이버 회복력 확보를 위한 보안기술 개발 사업의 일환이다. 공공 안전 분야에서 사람이 맡기 어려운 고난도 임무를 수행하는 지능형 서비스 로봇이 사이버 공격 속에서도 임무를 지속하도록 보안기술을 확보하는 것이 목표다. 쿤텍은 센서, 로봇 소프트웨어, 통신, 로봇 AI, 개인정보 보호 등 각 분야"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 2,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210299": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210299",
-   "title": "SK쉴더스, \"올해 국내 침해사고 190건 분석...공급망·웹취약점 등 보안 기본기 흔들\"",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210299",
-   "published": "2026-12-17T12:40:20+09:00",
-   "summary": [
-    "SK쉴더스 침해사고 대응팀 탑서트가 2026년 1월부터 12월 9일까지 국내에 공개된 침해사고와 개인정보 유출 사례 중 190건을 분석했다. 상당수가 10월에서 12월 사이에 공개됐으며, 외부 서비스 업체 침해에 따른 연쇄 피해와 사고 시점과 공개 시점 사이의 시차가 특징으로 꼽혔다.",
-    "산업별로는 금융 39건, 공공·정부 29건, 교육 24건, IT·인터넷 24건, 커머스 16건이 집계됐다. 유형별로는 공급망·위탁업체 침해가 39건으로 가장 많았고, 웹서버·홈페이지 취약점 악용 36건, API 비정상 접근 16건이 뒤를 이었다. 단일 공급망 침해가 30여 개 기관의 피해로 이어진 사례도 나왔다.",
-    "분석은 공급망 연쇄 피해, API 접근 통제, 개발환경 인증키 관리, 백업과 미사용 데이터 관리, 침해 탐지와 통지 지연의 5대 과제를 제시했다. 인증키는 노출 점검 미흡, 과도한 권한, 장기 사용, 교체 부재가 주요 원인으로 지목됐고, 일부 사고는 최초 공격부터 공개까지 수십 개월이 걸렸다.",
-    "기업은 웹 취약점, 접근 통제 미흡, 인증정보 노출 같은 기본 보안 항목을 상시 점검하고 패치해야 한다. AI로 취약점 탐색과 침투가 자동화되면 대응 부담이 커지므로 협력사까지 포함한 관리 범위 확장과 조기 탐지 역량이 필요하다. 유출 정보는 사칭 문자나 보이스피싱 같은 2차 피해로 이어질 수 있다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210298": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210298",
-   "title": "나이스정보통신 해킹 여파로 공주페이 이용자 622명 카드정보 유출 의심",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210298",
-   "published": "2026-12-17T11:59:20+09:00",
-   "summary": [
-    "나이스정보통신은 12일 지역사랑상품권 운영 시스템에서 AI를 활용한 공격으로 추정되는 비정상 접근을 확인하고 계정과 접근 경로를 차단했다. 13일에는 일부 서비스를 긴급 중단하고 보안 작업을 진행했다.",
-    "외부 디지털 포렌식 조사에서 카드번호가 담긴 압축파일이 내부 서버에서 발견됐다. 외부로 전송된 흔적은 없지만 유출 가능성을 완전히 배제할 수 없어 공주페이 이용자 약 622명이 카드정보 유출 의심 대상으로 분류됐다.",
-    "공주시는 해당 이용자에게 개별 문자를 보내고 앱에 조회 팝업을 게시했으며, 카드 재발급 안내와 피싱·해킹 금융사기 보상보험 1년 가입 지원을 추진하고 전담창구를 운영 중이다. 17일 발표 기준 카드 부정사용 등 금융피해는 확인되지 않았다.",
-    "대전, 공주, 구미, 청도, 김제, 부안, 제주 등 전국 7개 지자체에서 유출 의심 카드정보가 총 1만3516건에 달한다. 공격자의 실제 데이터 반출 여부, 지역별 피해 규모, 운영대행사의 보안관리 실태가 조사의 핵심 쟁점이다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210297": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210297",
-   "title": "나이스정보통신 해킹 여파…온통대전 카드정보 1만2259건 유출 가능성",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210297",
-   "published": "2026-12-17T11:24:50+09:00",
-   "summary": [
-    "나이스정보통신은 12일 오후 10시경 지역사랑상품권 시스템에서 AI를 활용한 공격으로 추정되는 비정상 접근을 확인해 계정과 경로를 차단했다. 외부 포렌식 분석에서 카드정보가 담긴 압축파일이 내부 서버에서 발견됐으나 외부 전송 흔적은 확인되지 않았다.",
-    "전국 7개 지자체의 조사 대상 카드정보 1만3516건 중 온통대전 관련 정보는 1만2259건(약 90.7%)이다. 세부적으로 카드번호만 1만1931건, 번호와 유효기간 286건, 번호·유효기간·보안코드(CVC) 42건이며, 일부 CVC까지 포함된 점이 특히 위험하다.",
-    "카드번호와 유효기간이 함께 있는 이용자 328명은 고위험군으로 분류돼 15일 문자와 전화로 카드 재발급이 권고됐다. 희망자에게는 피싱·해킹 금융사기 보상보험 1년치 보험료 전액을 지원하며, 하나은행과 하나카드는 이상거래를 집중 점검하고 있다.",
-    "대전시는 운영대행 3사와 긴급회의를 열어 사고대응반을 가동했고, 나이스정보통신은 서버 60대를 점검 중이다. 대전시는 운영대행사의 보안 의무 이행과 계약상 책임을 검토하고 특별점검을 시행할 계획이다. 압축파일이 만들어진 경위와 공격자의 접근 범위가 핵심 쟁점이다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=39156": {
    "id": "https://news.hada.io/topic?id=39156",
    "title": "Show GN: 드리프트 도전장 - 링크 하나로 친구 고스트와 겨루는 원버튼 레이싱 게임",
@@ -73,33 +12,6 @@
    "cat": null,
    "score": 0,
    "sent": false
-  },
-  "https://news.hada.io/topic?id=39155": {
-   "id": "https://news.hada.io/topic?id=39155",
-   "title": "Tell HN: 캐나다에서 사생활 보호를 무너뜨리는 법안 C-22가 막 통과됐고, 기업들이 떠나고 있습니다",
-   "link": "https://news.hada.io/topic?id=39155",
-   "published": "2026-12-17T13:01:18+09:00",
-   "summary": [
-    "Canadian Civil Liberties Association에 따르면, 정부는 법원 허가 없이 모든 디지털 서비스 제공업체에 제품에 감시 도구를 내장하도록 명령할 수 있음",
-    "기업은 모든 사람의 위치, 교류 상대, 사용 앱을 추적하고 해당 기록을 최대 6개월간 보관 하도록 강제받을 수 있으며, 이런 의무는 비밀리에 부과될 수 있음"
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39154": {
-   "id": "https://news.hada.io/topic?id=39154",
-   "title": "Show GN: BrowserDo·Embiody 0.9 – AI 에이전트 전용 브라우저",
-   "link": "https://news.hada.io/topic?id=39154",
-   "published": "2026-12-17T12:44:44+09:00",
-   "summary": [
-    "AI 탭 백그라운드 전"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210311": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210311",
@@ -5574,6 +5486,80 @@
    "source": "HN",
    "cat": null,
    "score": 0,
+   "sent": false
+  },
+  "https://www.daniellitt.com/research-preview/": {
+   "id": "https://www.daniellitt.com/research-preview/",
+   "title": "Claudnt: A chatbot that refuses every request",
+   "link": "https://www.daniellitt.com/research-preview/",
+   "published": "2026-12-20T11:16:33+09:00",
+   "summary": [
+    "Article URL: https://www.daniellitt.com/research-preview/ Comments URL: https://news.ycombinator.com/item?id=50972693 Points: 143 # Comments: 24"
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture": {
+   "id": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+   "title": "Birch·Swinnerton-Dyer 추측의 Q 위 타원곡선 순위(rank) 등식 증명 주장",
+   "link": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+   "published": "2026-12-20T09:59:15+09:00",
+   "summary": [
+    "Birch와 Swinnerton-Dyer 추측은 1958년 케임브리지 컴퓨터 실험에서 출발한 난제로, 타원곡선의 유리수 해 순위(rank)가 L-함수의 s=1에서의 零점 차수와 같다고 본다. 이 추측은 클레이 연구소의 밀레니엄 난제 7개 중 하나이며 상금은 100만 달러다.",
+    "OpenAI 논문은 모든 타원곡선 E/Q에 대해 E(Q)의 순위가 L(E,s)의 s=1에서의 零점 차수와 같다고 증명했다고 주장한다. 이는 Birch–Swinnerton-Dyer 추측 중 순위 등식 부분에 해당하며, 선행계수에 관한 더 강한 공식은 별도의 정밀화로 분류되어 있다.",
+    "기존에는 Gross, Zagier, Kolyvagin이 1980년대에 분석적 순위 0과 1의 경우를 확립했고, 일반 경우는 거의 40년간 열려 있었다. 논문은 Lean으로 형식화되어 있다고 소개되며, 원본 893쪽이 896쪽으로 확장된 수정본이 2026년 12월 19일 OpenAI 저장소에 병합됐다.",
+    "이 주장이 검증되면 수학과 암호학 등에서 타원곡선 연구의 기준이 크게 바뀔 수 있다. 다만 제시된 자료는 초록과 소개문, 형식화 파일 링크에 한정되어 있어 독립적인 전문가 검토 결과는 확인되지 않았다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210374": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210374",
+   "title": "웅진씽크빅 해킹 피해 또 확대…암호화된 주민등록번호·계좌정보까지 유출",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210374",
+   "published": "2026-12-20T12:56:57+09:00",
+   "summary": [
+    "웅진씽크빅의 해킹 피해가 확대되어, 기존 학습정보와 인사정보에 더해 암호화된 주민등록번호, 계좌정보, CI, DI까지 유출된 것으로 확인됐다. 회사는 12월 19일 오후 6시 9분 공지를 수정해 10개 서비스·시스템의 추가 유출 내용을 공개했다.",
+    "내부 관리자 사이트에서는 이름, 암호화된 전화번호와 회사 이메일, 사번이 유출됐다. 인사관리 시스템에서는 임직원, 교사, 북큐레이터의 생년월일과 주소, DI 등이 추가로 빠졌고, 교사 모집 시스템과 웅진주니어, 단행본 저자거리 사이트에서도 피해가 확인됐다.",
+    "단행본 저자거리 사이트에서는 암호화된 주민등록번호, 사업자번호, 계좌정보가 함께 유출됐고, 브랜드 사이트 자료실에서는 엘포인트 멤버십카드번호도 노출됐다. 외부인의 무단 조회는 12월 7일 오전 10시 44분경 발생했고 회사는 16일 오후 9시경 이를 인지했다.",
+    "앞서 집계된 서비스별 유출 건수 5,441건에서 피해 규모가 더 커졌지만, 전체 유출 인원은 공개되지 않았다. 암호화 방식과 키 탈취 여부, 공격자 접근 지속성이 핵심 쟁점이며, 회사는 개인정보보호위원회와 KISA에 신고하고 개별 통지를 진행 중이다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210373": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210373",
+   "title": "한국경제신문 영문 플랫폼 ‘KED Global’ 해킹…회원·뉴스레터 구독자 개인정보 약 4만9천건 유출",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210373",
+   "published": "2026-12-20T12:51:07+09:00",
+   "summary": [
+    "한국경제신문의 영문 뉴스 플랫폼 KED 글로벌이 해킹되어 회원과 뉴스레터 구독자의 개인정보가 유출됐다. 회사는 12월 18일 사과문에서 회원 4,699명과 구독자 44,293명, 단순 합계 48,992건이 유출됐다고 밝혔으며 중복 인원 여부는 공개하지 않았다.",
+    "공격자는 12월 7일 오전 4시경부터 클라우드 서버를 공격해 악성 프로그램을 설치했고, 15일과 16일에 걸쳐 데이터를 외부로 빼돌렸다. 회사는 최초 공격 약 9일 뒤인 16일 오후 9시경에야 사고를 인지했다.",
+    "유출 항목은 회원의 이름, 이메일, 국가, 회원 구분, 가입 인증 정보, 최종 로그인 시각, 구독 상태 등이며 일부는 회사명, 직책, 사업 유형, 자산군, 회사 이메일까지 포함한다. 암호화된 로그인 비밀번호와 신용카드 정보, 결제 비밀번호는 유출 항목에서 제외됐다고 밝혔다.",
+    "회사는 공격 IP 차단, 악성 프로그램 제거, 관리자 계정과 인증정보 교체, 취약점 보완을 실시했고 KISA와 개인정보보호위원회에 신고했다. 소속과 직책, 자산군 등 업무 정보가 포함되어 표적형 피싱과 기업 사칭 등 2차 피해 위험이 있으며, 구체적 침해 경로와 악용된 취약점은 공개되지 않았다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://yozm.wishket.com/magazine/detail/4097": {
+   "id": "https://yozm.wishket.com/magazine/detail/4097",
+   "title": "진짜 기업 현장의 AX는 어떨까? FDE 해커톤 ‘포워드톤’의 하루",
+   "link": "https://yozm.wishket.com/magazine/detail/4097",
+   "published": "2026-12-20T13:01:18.786613+09:00",
+   "summary": [
+    "제출 마감을 앞둔 포워드톤 행사장 <출처: 요즘IT> FDE가 풀어야 하는 진짜 현장은 어떨까요? 가상으로 만든 데이터와 환경, 정해진 로직대로 굴러가는 에이전트로는 현실을 온전히 알 수 없습니다. 실제 회사에는 문서에 적히지 않은 사정이 있고, 무엇이 진짜 문제인지는 담당자에게 물어봐야 겨우 드러나곤 하죠. 그래서 진짜 기업, 그 기업의 진짜 담당자, 진짜 비즈니스 데이터로 굴리는 문제에 대한 열망이 더 커진 걸 느끼곤 했습니다. 행사장에 선 포워드톤 2026 X배너 <출처: 요즘IT> 요즘IT는 올해 FDE 해커톤들을 비교 하고, 국내 FDE 공고와 현황을 조사하며 FDE라는 일을 꾸준히 다뤄 왔는데요. 그럴수록 FDE의 일을 직접 겪어 볼 자리가 부족하다는 생각이 커졌습니다. 흔한 교육 과제는 가명의…"
+   ],
+   "source": "요즘IT",
+   "cat": "ai",
+   "score": 2,
    "sent": false
   }
  },
