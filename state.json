@@ -1,91 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=39152": {
-   "id": "https://news.hada.io/topic?id=39152",
-   "title": "Show GN: ArachneControl – 로그인된 내 브라우저로 수집하는 셀프호스트 수집기 (클릭 레시피 · MCP 에이전트)",
-   "link": "https://news.hada.io/topic?id=39152",
-   "published": "2026-12-17T10:06:14+09:00",
-   "summary": [
-    "이미 로그인된 내 브라우저가 수집을 대신하는 셀프호스트 수집기 ArachneControl은 로그인 벽, 타겟 부하와 차단, 크롤러 재배포라는 세 가지 문제를 설계로 푼다고 소개됐다. 로그인 벽은 내 세션(쿠키)을 그대로 사용해 넘고, 서버가 타겟에 직접 요청하지 않고 사람이 보는 페이지에서 읽기만 해 부하와 차단 위험을 줄인다.",
-    "수집할 대상과 방법은 서버가 실행 시점에 내려보내므로, 북마크릿을 한 번 등록하면 이후 수집 로직 변경은 서버만 고치면 된다. 클라이언트를 다시 배포하지 않아도 된다는 점이 핵심 설계다.",
-    "사용 방식으로는 보이는 목록 모으기가 소개되었고, 사이트 탭에서 호스트와 셀렉터를 지정하는 구조다. 본문이 중간에 끊겨 있어 클릭 레시피와 MCP 에이전트 연동의 세부 동작은 확인되지 않는다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39150": {
-   "id": "https://news.hada.io/topic?id=39150",
-   "title": "AI 시대, 현장 배치 엔지니어(FDE)의 채용 공고가 400% 증가한 이유",
-   "link": "https://news.hada.io/topic?id=39150",
-   "published": "2026-12-17T10:00:03+09:00",
-   "summary": [
-    "고객과 직접 일하며 문제 발견부터 제품 설계, 개발, 배포까지 책임지는 현장 배치 엔지니어(FDE) 의 채용 공고가 1년간 400% 증가해 전 세계 약 1,500개에 달함",
-    "Lenny's Podcast에서 기업가치 30억 달러 규모의 AI 스타트업 Serval 의 초기 FDE인 Jack Gaul이 직무의 성장 배경과 실제 업무 방식을 소개"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39149": {
-   "id": "https://news.hada.io/topic?id=39149",
-   "title": "풀 리퀘스트를 없애고 장점만 남기기",
-   "link": "https://news.hada.io/topic?id=39149",
-   "published": "2026-12-17T09:50:02+09:00",
-   "summary": [
-    "Zed가 개발한 AI 코딩 협업 도구 Delta 팀은 GitHub에 공개한 오픈소스 저장소를 제외하고 수개월째 풀 리퀘스트(PR) 없이 협업 중",
-    "기존 PR 절차에서 가장 가치 있는 동료와 변경 사항을 논의하고, 자동 검사를 통과하면 병합하는 두 단계 만 남김"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/": {
-   "id": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
-   "title": "미 법무부, AI 해킹 확산 속 사이버 공격 피해 확인",
-   "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
-   "published": "2026-12-17T10:34:34+09:00",
-   "summary": [
-    "미국 법무부(DOJ)는 비상 통신 시스템이 AI 기반 사이버 공격으로 침해되어 데이터 유출 조사를 진행 중이라고 확인했다. 공격자는 Microsoft IIS의 클래식 ASP.NET에 있는 원격 코드 실행 취약점 NemesIIS(CVE-2026-142748)를 악용했으며, 인증 없이 악성 HTTP 요청 한 번으로 코드 실행이 가능하다. Microsoft는 12월 8일 패치를 배포했다.",
-    "Gambit Security가 AI 펜테스트 프레임워크 ARTEX의 로그가 외부에 노출된 것을 계기로 침해를 발견했다. 로그상 정부 직원의 전화번호와 문자 메시지가 담긴 데이터베이스에 접근한 정황이 있고, 연방 법 집행 인력 정보도 탈취됐다는 내용이 포브스 보도로 전해졌다. DOJ는 이미 폐기 예정이던 레거시 시스템이며 현재 오프라인 상태이고 큰 서비스 장애는 없다고 밝혔다.",
-    "SOCRadar는 96개 기관에서 공격이 성공했고 92개 서버에 150개의 웹셸이 설치되었으며 38개 호스트에서 SYSTEM 권한이 획득됐다고 분석했다. Huntress는 최소 3,066개 기관의 3,395개 서버가 영향을 받았다고 보고했고, Infrawatch는 81개 미국 정부 서버가 13시간 이내에 침해됐다고 밝혔다. Reuters는 NASA, 에너지부, 국립공원관리청, 특허청 등 약 80개 정부 기관이 피해를 입었다고 전했다. IIS 패치 적용과 웹셸 점검이 시급하다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210296": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210296",
-   "title": "광안이앤씨 해킹 사고 발생…주민등록번호·계좌번호 등 개인정보 유출 가능성",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210296",
-   "published": "2026-12-17T10:54:59+09:00",
-   "summary": [
-    "전기·정보통신 공사업체 광안이앤씨가 외부 해킹으로 주민등록번호, 계좌번호, 연락처, 이메일 등 개인정보가 유출됐을 가능성이 확인됐다. 회사는 지난 8일 홈페이지와 업무 시스템에 대한 외부 불법 접근 정황을 확인했다고 공지했다.",
-    "회사는 침입 경로를 차단하고 관련 계정의 보안 조치를 진행했으며, 관계기관에 신고하고 전문기관과 함께 침해 원인을 조사하고 있다. 동일 비밀번호를 쓰는 외부 서비스의 비밀번호 변경도 권고했다.",
-    "실제 유출 여부, 피해 인원, 공격 경로는 아직 확인되지 않았다. 주민등록번호와 금융계좌 정보가 포함되어 있어 명의도용, 금융기관 사칭, 보이스피싱 등 2차 피해 우려가 크므로 관련 안내에 주의해야 한다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210295": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210295",
-   "title": "퓨쳐시스템, 라닉스와 양자보안 협력…SW·HW 융합으로 차세대 보안시장 공략",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210295",
-   "published": "2026-12-17T10:18:12+09:00",
-   "summary": [
-    "네트워크 보안 전문기업 퓨쳐시스템(대표 정원규)이 보안 반도체 전문기업 라닉스와 손잡고 소프트웨어와 하드웨어를 결합한 차세대 양자보안 제품 개발에 나선다.퓨쳐시스템은 라닉스와 양자내성암호(PQC) 및 하드웨어 기반 보안 기술을 활용한 차세대 네트워크 보안 제품 공동 사업화를 위한 업무협약(MOU)을 체결했다고 밝혔다.이번 협약은 퓨쳐시스템의 소프트웨어 기반 양자내성암호 기술에 라닉스의 보안 반도체 기술을 결합해 암호연산과 암호키 보호 역량을 강화하고, 고객의 보안 요구 수준에 따른 제품 선택의 폭을 넓히기 위해 마련됐다.미국 국립표"
-   ],
-   "source": "데일리시큐",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://www.dailysecu.com/news/articleView.html?idxno=210300": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210300",
    "title": "쿤텍, 가상화 기반 서비스 로봇 보안 검증 시스템 시제품 개발",
@@ -185,19 +99,6 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 3,
-   "sent": true
-  },
-  "https://www.pgbouncer.org/changelog.html": {
-   "id": "https://www.pgbouncer.org/changelog.html",
-   "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
-   "link": "https://www.pgbouncer.org/changelog.html",
-   "published": "2026-12-17T10:12:08+09:00",
-   "summary": [
-    "Article URL: https://www.pgbouncer.org/changelog.html#pgbouncer-126x Comments URL: https://news.ycombinator.com/item?id=50928992 Points: 105 # Comments: 12"
-   ],
-   "source": "HN",
-   "cat": "security",
-   "score": 4,
    "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210311": {
@@ -701,19 +602,6 @@
    "cat": "security",
    "score": 2,
    "sent": true
-  },
-  "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635": {
-   "id": "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635",
-   "title": "A woman buried in France 23k years ago carried Siberian DNA",
-   "link": "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635",
-   "published": "2026-12-17T10:49:38+09:00",
-   "summary": [
-    "Article URL: https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635 Comments URL: https://news.ycombinator.com/item?id=50929378 Points: 114 # Comments: 39"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210324": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210324",
@@ -5574,6 +5462,118 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39335": {
+   "id": "https://news.hada.io/topic?id=39335",
+   "title": "30년 넘게 겨울마다 ‘동면과 비슷한 상태’에 빠진 여성",
+   "link": "https://news.hada.io/topic?id=39335",
+   "published": "2026-12-20T10:31:29+09:00",
+   "summary": [
+    "암스테르담대 의료센터 연구진이 30년 넘게 겨울마다 저체온증과 활동량 감소 를 겪은 여성 환자 사례를 확인함",
+    "환자의 체온은 때때로 31°C 까지 떨어졌지만 매번 합병증 없이 회복함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39334": {
+   "id": "https://news.hada.io/topic?id=39334",
+   "title": "도시 위키가 인터넷을 다시 좀 재미있게 만들 수 있지 않을까",
+   "link": "https://news.hada.io/topic?id=39334",
+   "published": "2026-12-20T10:03:22+09:00",
+   "summary": [
+    "위키백과에 실리기 어려운 동네의 소소한 정보와 독특한 이야기를 주민들이 함께 기록하는 도시 위키 를 뉴욕에서 만들 계획임",
+    "미국 캘리포니아주 데이비스의 DavisWiki 는 전성기에 주민 약 70%가 정기적으로 방문했고, 주민 약 25%가 기여해 문서 1만 5천 개가 쌓임"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39333": {
+   "id": "https://news.hada.io/topic?id=39333",
+   "title": "Ming-Image Design Layer - 이미지 한 장을 편집 가능한 여러 레이어로 분리하는 AI 모델",
+   "link": "https://news.hada.io/topic?id=39333",
+   "published": "2026-12-20T09:40:02+09:00",
+   "summary": [
+    "하나로 합쳐진 이미지를 독립적으로 편집할 수 있도록 투명 배경의 RGBA 레이어로 분리하는 60억 파라미터 규모의 모델이다. 포스터, 상품 상세 이미지, 건축 그래픽에서 구성 요소를 개별적으로 추출해 디자인을 수정하는 데 활용할 수 있다.",
+    "사용자는 원하는 레이어 수를 지정하거나 프롬프트로 각 레이어에 담을 요소를 설명할 수 있다. 0.2 버전부터는 사각형 영역만 지정해 원하는 객체를 추출하는 기능이 추가되었다.",
+    "캐릭터 일러스트에서는 신체 부위와 의상을 각각 분리하는 기능을 지원해 애니메이션 제작에 활용할 수 있다. 캐릭터 부위끼리 서로 가리는 관계까지 고려해 레이어를 나눈다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39332": {
+   "id": "https://news.hada.io/topic?id=39332",
+   "title": "Claude API 요금을 내지 마세요",
+   "link": "https://news.hada.io/topic?id=39332",
+   "published": "2026-12-20T09:34:32+09:00",
+   "summary": [
+    "Artificial Analysis의 Intelligence Index 기준으로, Claude Fable 5.2를 제외한 모든 Claude 모델에는 가격은 더 낮으면서 점수는 더 높은 경쟁 모델이 존재한다고 주장한다.",
+    "토큰 단가가 같더라도 Claude는 같은 작업에 훨씬 많은 토큰을 소모하므로, 모델을 고를 때는 토큰 단가가 아니라 작업당 비용을 비교해야 한다.",
+    "Intelligence Index와 유사한 작업에 건당 0.25~25달러를 쓸 수 있다면 OpenAI 모델의 가격 대비 성능이 가장 높다고 한다. Claude Fable 5.2는 GPT-6.3 Astra보다 지수가 0.74점 높지만 작업당 비용은 4.3배에 달한다.",
+    "Claude API 사용자라면 다른 모델로의 전환을 검토할 만하다는 것이 글의 결론이다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39331": {
+   "id": "https://news.hada.io/topic?id=39331",
+   "title": "go-linux - Go 프로세스 안에서 실제 Linux 커널을 실행하는 라이브러리",
+   "link": "https://news.hada.io/topic?id=39331",
+   "published": "2026-12-20T09:30:02+09:00",
+   "summary": [
+    "linux.New 를 호출할 때마다 Go 프로세스 안에서 Linux가 부팅 되고 각 인스턴스가 자체 커널과 파일 시스템, 네트워크 스택을 갖게 됨",
+    "macOS와 Linux에서 별도의 데몬, 루트 권한, 하이퍼바이저나 cgo 없이 동작"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39330": {
+   "id": "https://news.hada.io/topic?id=39330",
+   "title": "Show GN: 연봉체크 - 국민연금 데이터로 회사 추정 연봉과 퇴사율 찾아보기",
+   "link": "https://news.hada.io/topic?id=39330",
+   "published": "2026-12-20T09:10:59+09:00",
+   "summary": [
+    "회사 검"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm": {
+   "id": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
+   "title": "Notes from atop the A.I. summit",
+   "link": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
+   "published": "2026-12-18T22:52:39+09:00",
+   "summary": [
+    "Article URL: https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm Comments URL: https://news.ycombinator.com/item?id=50951469 Points: 137 # Comments: 77"
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://github.com/marcoarment/flame": {
+   "id": "https://github.com/marcoarment/flame",
+   "title": "FLAME: Modified LAME MP3 encoder",
+   "link": "https://github.com/marcoarment/flame",
+   "published": "2026-12-18T10:47:45+09:00",
+   "summary": [
+    "https://mastodon.social/@marcoarment/117804529493248057 Comments URL: https://news.ycombinator.com/item?id=50945868 Points: 116 # Comments: 44"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
    "sent": false
   }
  },
