@@ -1,253 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=39240": {
-   "id": "https://news.hada.io/topic?id=39240",
-   "title": "Bun의 AOT 컴파일러는 어떻게 작동하는가",
-   "link": "https://news.hada.io/topic?id=39240",
-   "published": "2026-12-19T02:16:28+09:00",
-   "summary": [
-    "실험적 기능인 bun compile 은 npm 패키지를 포함한 TypeScript/JavaScript 프로그램 전체를 기계어로 컴파일하고, JIT를 제외한 JavaScriptCore 기반 Bun 런타임과 함께 실행 파일로 만듦",
-    "실행 프로파일 없이 프로그램 전체의 타입을 분석 하며, TypeScript 타입 선언은 검사를 생략할 근거가 아니라 최적화에 어떤 타입을 가정할지 결정하는 데만 사용함"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=39239": {
-   "id": "https://news.hada.io/topic?id=39239",
-   "title": "타원곡선 암호",
-   "link": "https://news.hada.io/topic?id=39239",
-   "published": "2026-12-19T02:11:01+09:00",
-   "summary": [
-    "타원곡선 암호를 쓰면 두 당사자가 공개된 인터넷에서 비밀키를 직접 주고받지 않고도 같은 공유 비밀을 만들 수 있다. 이 원리가 키 교환의 기초이며, X25519는 타원곡선 위의 점에 큰 수를 곱하는 연산은 빠르지만 결과로부터 원래 수를 역산하기는 극도로 어렵다는 점에 보안을 기대고 있다.",
-    "키 교환만으로는 상대방의 신원을 확인할 수 없으므로 Ed25519 같은 전자서명으로 메시지 발신자를 검증해야 한다. 공유 비밀 생성과 신원 확인이 끝나면 처리 효율이 높은 AES 같은 대칭키 암호로 실제 통신을 이어가는 구조가 일반적이다.",
-    "본문이 중간에 끊겨 AI 기업들의 암호 체계 취약성 관련 내용은 확인할 수 없다. 확인된 범위에서 핵심은 키 교환, 서명, 대칭키 암호가 역할을 나눠 맡는다는 점이다."
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39238": {
-   "id": "https://news.hada.io/topic?id=39238",
-   "title": "컴파일러 오류 메시지의 두 독자, 코딩 에이전트와 리뷰어",
-   "link": "https://news.hada.io/topic?id=39238",
-   "published": "2026-12-19T02:08:32+09:00",
-   "summary": [
-    "코딩 에이전트는 컴파일러 오류에서 고칠 정보를 얻어야 하고, 패치를 검토하는 리뷰어는 수정이 왜 필요했는지 근거를 확인해야 한다. 즉 컴파일러 오류 메시지는 기계와 사람이라는 두 독자를 동시에 고려해야 한다는 문제 제기가 담겨 있다.",
-    "Axiom 도구는 진단 기록을 한 줄에 하나씩 출력하는 JSON 형식으로 내보낸다. 이 구조 덕분에 에이전트는 오류를 자동으로 고칠 수 있고, 리뷰어는 어떤 검사에 실패했는지 로그에서 바로 확인할 수 있다.",
-    "루프 조건만으로 인덱스가 범위 안에 있음을 증명할 수 있으면 항목을 읽을 때 중복 범위 검사를 생략할 수 있다. 다만 범위를 벗어나지 않으려고 루프를 한 항목 일찍 끝내면 모든 항목을 방문해야 한다는 요구를 어길 수 있어, 증명과 함께 작은 테스트 입력을 남겨 두는 것이 실무적으로 중요하다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39237": {
-   "id": "https://news.hada.io/topic?id=39237",
-   "title": "젤다의 전설 시간의 오카리나로 살펴보는 퍼징",
-   "link": "https://news.hada.io/topic?id=39237",
-   "published": "2026-12-19T02:07:30+09:00",
-   "summary": [
-    "피드백과 분기 를 활용한 퍼즈 테스트는 특정 순서로 입력해야 도달할 수 있어 무작위 탐색만으로는 찾기 어려운 동작을 체계적으로 탐색함",
-    "젤다의 퍼즐을 변형한 실험에서 퍼저는 게임 규칙을 모른 채 “ 이 게임은 이길 수 없다 ”라는 속성을 반박하는 입력 순서를 찾음"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html": {
-   "id": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
-   "title": "SUOMIRAT: ClickFix 공격으로 유포되는 웜 기능 갖춘 Rust 기반 백도어",
-   "link": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
-   "published": "2026-12-19T02:45:31+09:00",
-   "summary": [
-    "침해된 워드프레스 사이트에 심은 ClickFix 미끼가 KongTuke 트래픽 분배 시스템(TDS)을 거쳐 전달되며, 새로운 Rust 기반 백도어 SUOMIRAT가 이 경로로 유포되고 있다. Elastic Security Labs는 이 활동을 REF1732로 추적하고 있다.",
-    "SUOMIRAT는 악성 로더 DLL이 내장된 Rust 에이전트를 복호화, 압축 해제해 메모리에 수동 매핑하는 방식이다. 정상 서명된 Embarcadero 바이너리를 호스트로 사용해 DLL을 사이드로딩하며, 2026년 8월 Unit 42가 처음 documented한 mozglue.dll 변종에서 발전한 형태다.",
-    "새 기능으로는 웜 모듈, 지속성 관리 프레임워크, Node.js 감시 구성요소가 추가됐다. 감시 구성요소는 NodeSnake와 Interlock RAT 같은 악성코드 임플란트를 탐지하는 것으로 보여, 공갈 위협 행위자 Hive0163과의 연관이 의심된다. 방어자는 워드프레스 사이트 침해 여부와 해당 뮤텍스 이름 같은 지표를 점검할 필요가 있다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html": {
-   "id": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
-   "title": "Mitel MiCollab·MiVoice 취약점 8건 악용 확인, 치명적 원격 코드 실행 결함 포함",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
-   "published": "2026-12-19T02:44:35+09:00",
-   "summary": [
-    "Mitel은 MiCollab과 MiVoice Business Solution Virtual Instance(MiVB SVI)의 취약점 8건이 실제로 악용되고 있다고 확인했다. 이는 고객에게 업데이트된 강화 스크립트를 배포한 지 며칠 뒤의 발표다.",
-    "가장 심각한 CVE-2026-155121은 CVSS 10.0으로 NuPoint Unified Messaging 구성요소의 명령 주입 취약점이다. CVE-2026-146888(CVSS 9.0)은 활성 회의 식별자만 알면 인증 없이 원격 코드 실행이 가능한 AWV 구성요소 결함이며, CVE-2026-146868(CVSS 9.9)은 인증된 공격자가 웹 서버 권한으로 임의 코드를 실행할 수 있는 파일 업로드 취약점이다.",
-    "나머지 취약점 중 CVE-2026-146879(CVSS 6.5)는 AWV의 내장 서비스 계정 자격증명 문제이고, CVE-2026-155117(CVSS 7.8)은 권한 상승 결함이다. 관리자는 패치를 우선 적용하고 강화 스크립트를 실행하며, 외부에 노출된 회의 및 메시징 서버를 즉시 점검해야 한다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/": {
-   "id": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-   "title": "Google Gemini Helium 발표: 대량 처리 작업을 위한 빠른 AI 모델",
-   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-   "published": "2026-12-19T01:33:12+09:00",
-   "summary": [
-    "Google이 Gemini Helium을 소개했으며, 공식 설명은 대량 처리 작업(high-volume workloads)을 위한 빠른 AI라는 것이다. 원문 블로그 주소는 blog.google의 Gemini 모델 소개 페이지다.",
-    "Hacker News에는 해당 글이 231포인트, 댓글 179개로 올라와 개발자 관심을 받았다. 본문 추출이 CSS 코드 위주로 되어 있어 성능 수치, 가격, 세부 기능은 확인되지 않는다.",
-    "확인된 사실은 발표 자체와 고처리량 용도를 겨냥한다는 점뿐이다. 도입을 검토하는 실무자는 공식 블로그의 벤치마크와 요금 정보를 직접 확인해야 한다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 5,
-   "sent": true
-  },
-  "https://github.com/anthropics/rattle": {
-   "id": "https://github.com/anthropics/rattle",
-   "title": "Anthropic의 Rattle 언어: 검증 가능한 Rust 유사 의존 타입 언어",
-   "link": "https://github.com/anthropics/rattle",
-   "published": "2026-12-19T01:15:01+09:00",
-   "summary": [
-    "Rattle은 Rust와 비슷한 문법을 가진 의존 타입(dependently-typed) 언어로, 연구 미리보기 단계이며 유지보수와 외부 기여를 받지 않는다고 명시되어 있다. 보안 감사를 거치지 않았으므로 배포나 신뢰할 수 없는 코드 검증에 쓰면 안 된다.",
-    "목표는 실행 파일의 바이트 수준까지 이어지는 종단간 검증, 디버그 빌드를 Rust보다 10배 빠르게 만드는 것, 그리고 LLVM O3와 경쟁하는 완전 검증된 자체 호스팅 O3 백엔드다. 함수는 requires와 ensures 계약으로 주석 처리되며, 계약은 AnTT 증명 시스템에서 작성된다.",
-    "데모로 작은 식 언어를 x86 실행 파일로 컴파일하는 검증 컴파일러, zlib을 libdeflate보다 약 1.5배 빠르게 압축 해제하는 검증 구현, 검증된 레이 트레이서가 공개되었다. LLM이 코드를 많이 작성하는 시대에 형식 검증의 중요성을 강조하는 프로젝트다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://openai.com/index/introducing-gpt-live-1-2/": {
-   "id": "https://openai.com/index/introducing-gpt-live-1-2/",
-   "title": "GPT-Live-1.2 발표: 전이중(full-duplex) 비디오 지원 음성 모델",
-   "link": "https://openai.com/index/introducing-gpt-live-1-2/",
-   "published": "2026-12-19T01:04:39+09:00",
-   "summary": [
-    "OpenAI는 2026년 12월 18일 GPT-Live-1.2를 공개했으며, 듣기, 말하기, 보기를 동시에 수행하는 전이중 비디오 기능을 기본 지원한다. 이전 GPT-Live-1 모델이 음성의 전이중 처리를 도입했고, 1.2는 이를 실시간 영상으로 확장한 것이다.",
-    "ChatGPT 유료 요금제(Plus, Pro, Business, Enterprise)에서 기본 음성 모델이 되며 iOS와 Android에서 실시간 비디오와 화면 공유를 쓸 수 있다. 무료와 Go 사용자는 GPT-Live-1.2 Quip이 기본이고, API에서도 전이중 비디오를 사용할 수 있다.",
-    "음성 목록은 ChatGPT에서 15개가 추가되어 총 41개 음성, 11개 언어를 지원한다. API에는 10개가 추가되어 총 40개가 된다. 카메라는 사용자가 실시간 비디오를 켠 때만 작동해 통제권을 유지한다고 밝혔다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 5,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39248": {
-   "id": "https://news.hada.io/topic?id=39248",
-   "title": "TikTok, 유럽서 ‘중독 유발 설계’로 역대 최대 20억 달러 과징금",
-   "link": "https://news.hada.io/topic?id=39248",
-   "published": "2026-12-19T02:53:27+09:00",
-   "summary": [
-    "EU 집행위원회는 TikTok이 청소년과 취약한 성인에게 미치는 해악을 충분히 고려하지 않았다며 디지털서비스법(DSA) 위반으로 사상 최대인 19억 유로의 과징금을 부과했다. 추천 알고리듬이 과도하고 강박적인 사용을 유도해 수면 부족과 불안 등 중독과 유사한 증상을 일으킨다고 판단했다.",
-    "미성년 이용자의 15%가 하루 4시간 넘게 TikTok을 사용하는데, 기존 화면 사용 시간 제한 도구는 이용자가 앱 사용을 중단하도록 유도하는 데 효과가 부족했다. 본문에는 TikTok이 무한 스크롤 비활성화와 실효성 있는 휴식 시간 도입을 포함한 대응책을 내놓았다는 내용이 언급된다.",
-    "이번 조치는 콘텐츠 자체가 아니라 플랫폼의 중독성 설계를 규제 대상으로 삼았다는 점에서 의미가 크다. 다른 대형 플랫폼의 추천 알고리듬과 미성년자 보호 설계에 대한 감독도 강화될 가능성이 높다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39247": {
-   "id": "https://news.hada.io/topic?id=39247",
-   "title": "Go 1.28 릴리스 후보(RC) 공개 - 빌드 속도 약 20% 향상",
-   "link": "https://news.hada.io/topic?id=39247",
-   "published": "2026-12-19T02:50:27+09:00",
-   "summary": [
-    "2027년 2월 정식 출시가 예상되는 Go 1.28은 빌드 병렬화와 제네릭 컴파일 최적화로 빌드 속도가 약 20% 빨라지고 오브젝트 파일 크기도 평균 약 20% 줄어듦",
-    "할당 문맥에서 타입을 추론할 수 있으면 복합 리터럴의 타입을 생략 할 수 있으며, 임의의 정수를 문자열로 변환하는 기존 문법은 제한됨"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=39246": {
-   "id": "https://news.hada.io/topic?id=39246",
-   "title": "OpenAI Skydive의 Go 기반 오픈소스 대안, 메모리 사용량 약 30MB",
-   "link": "https://news.hada.io/topic?id=39246",
-   "published": "2026-12-19T02:47:27+09:00",
-   "summary": [
-    "Dive Makeup 은 실시간으로 데스크톱 화면에 주석을 그리며 음성으로 작업 방법을 안내하고, 사용자 승인 아래 컴퓨터를 직접 조작할 수도 있는 AI 도우미",
-    "순수 Go와 MyGo 네이티브 GPU 로 구현해 Electron이나 WebView 없이 약 30MB의 상주 메모리(RSS)를 사용하며, macOS 14 이상, Windows 10/11, Linux를 지원함"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39245": {
-   "id": "https://news.hada.io/topic?id=39245",
-   "title": "선전에서 AI와 함께 15일 만에 만든 첫 하드웨어, 공기질 측정기 Piaf",
-   "link": "https://news.hada.io/topic?id=39245",
-   "published": "2026-12-19T02:44:27+09:00",
-   "summary": [
-    "PCB 설계와 CAD가 모두 처음인 개발자가 중국 선전에서 AI 도구를 활용해 15일 만에 공기질 측정기 Piaf를 완성한 과정을 기록했다. 하드웨어 개발의 진입 장벽을 AI가 얼마나 낮출 수 있는지 보여주는 사례다.",
-    "브레드보드 시험 단계를 건너뛰고 Gemini에 회로 설계와 검토를 맡겼으며, AI와의 대화마다 회로도와 기판 배치, 구매 부품이 어긋나자 모든 에이전트가 Git으로 관리하는 같은 설계 파일을 참조하도록 했다. 이후 사흘 반 만에 기판 제작과 조립을 발주했다.",
-    "디스플레이 케이블과 기판 커넥터의 접점 방향이 맞지 않는 문제가 생겼지만, 선전 화창베이에서 3시간 만에 23달러로 기판 5장을 모두 수리했다. 여기에 CNC로 가공한 알루미늄 케이스를 더해 제품을 완성했다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39244": {
-   "id": "https://news.hada.io/topic?id=39244",
-   "title": "벤처캐피털 시장의 바벨형 양극화는 창업자의 선호에서 비롯된다",
-   "link": "https://news.hada.io/topic?id=39244",
-   "published": "2026-12-19T02:25:34+09:00",
-   "summary": [
-    "a16z는 벤처캐피털(VC) 시장의 양극화와 초대형 펀드의 부상 이 단순한 자금 유입의 결과가 아니라, 자본 이상의 지원을 원하는 창업자들의 선택에서 비롯됐다고 봄",
-    "자본 자체로는 차별화하기 어려워지면서 미디어, 채용, 네트워크 등 창업자의 성공을 돕는 서비스 가 VC의 경쟁력으로 부상함"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=39243": {
-   "id": "https://news.hada.io/topic?id=39243",
-   "title": "디자이너가 AI 평가에 적용하는 인간 중심 접근법",
-   "link": "https://news.hada.io/topic?id=39243",
-   "published": "2026-12-19T02:23:56+09:00",
-   "summary": [
-    "AI가 기술 평가를 모두 통과해도 사용자가 불편을 겪거나 잘못된 답을 신뢰할 수 있으므로, 디자이너도 AI 품질 기준을 정하는 단계부터 참여해야 한다는 문제의식이 제기됐다.",
-    "Figma는 AI 도구 Make를 평가할 때 디자이너와 제품 관리자가 결과물의 작동 여부와 시각적 완성도·사용 의향을 두 가지 척도로 나눠 채점하도록 했다. 평가 기준에는 AI가 필요한 정보를 확보하지 못했을 때 추측하지 않고 무엇이 부족한지 밝히도록 하는 항목을 넣을 수 있다.",
-    "잘 다듬어진 프롬프트만으로 평가하면 실제 품질을 과대평가할 수 있으므로, UX 연구 역량을 활용해 실제 사용자의 불완전한 입력과 상황까지 포함해 검증해야 한다는 점을 강조한다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39242": {
-   "id": "https://news.hada.io/topic?id=39242",
-   "title": "채팅은 사라지지 않는다",
-   "link": "https://news.hada.io/topic?id=39242",
-   "published": "2026-12-19T02:22:01+09:00",
-   "summary": [
-    "ChatGPT에 “해적 말투로 날씨 좀 알려 줘”라고 하던 때부터 Claude에 “리만 가설을 증명해 줘”라고 하는 지금까지, AI에 무언가를 부탁하는 곳은 여전히 채팅창 임",
-    "디자이너들은 채팅이 불편하고 정보를 전달하는 속도도 느리다고 지적하지만, 생각과 감정, 의도를 두루 표현하는 데 자연어 보다 나은 수단이 있을지는 의문임"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39241": {
-   "id": "https://news.hada.io/topic?id=39241",
-   "title": "상식이 통하지 않는 시대의 사변적 디자인",
-   "link": "https://news.hada.io/topic?id=39241",
-   "published": "2026-12-19T02:20:42+09:00",
-   "summary": [
-    "AI 에이전트의 능력과 비용, 속도가 급변하면서 현재 기술을 전제로 한 설계의 유효기간 이 짧아져, 제품을 설계할 때부터 미래의 가능성을 지속적으로 탐색해야 함",
-    "사변적 디자인 (Speculative Design)은 약한 신호를 수집하고 연쇄 효과를 추적하며 가설을 글과 프로토타입으로 구체화해, 가능한 미래를 토론하고 검증하는 방법임"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
   "https://project-elyx.github.io/ATor/": {
    "id": "https://project-elyx.github.io/ATor/",
    "title": "Anna's Archive 토렌트 스웜 분류 대시보드(ATor)",
@@ -468,19 +220,6 @@
    "cat": null,
    "score": 0,
    "sent": false
-  },
-  "https://news.ycombinator.com/item?id=50954030": {
-   "id": "https://news.ycombinator.com/item?id=50954030",
-   "title": "Ask HN: What is the point of LICENCE in the AI age?",
-   "link": "https://news.ycombinator.com/item?id=50954030",
-   "published": "2026-12-19T01:59:32+09:00",
-   "summary": [
-    "If everyone is using AI, and it's assumed that pretty much every labs are blatantly ingesting human-produced piece of knowledge (data, arts, code, etc.) licences notwithstanding. From a society and legal standpoint, why should anyone respect any licence any more? Comments URL: https://news.ycombinator.com/item?id=50954030 Points: 100 # Comments: 151"
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
   },
   "https://news.hada.io/topic?id=39261": {
    "id": "https://news.hada.io/topic?id=39261",
@@ -1044,19 +783,6 @@
     "창업팀은 45분 만에 만든 웹사이트에 PDF 메뉴와 전화번호를 올리고 직접 배달하며, 배달을 안 하던 식당의 음식도 사람들이 주문하는지부터 확인함"
    ],
    "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://rohan.padhye.org/posts/peer-review-is-broken.html": {
-   "id": "https://rohan.padhye.org/posts/peer-review-is-broken.html",
-   "title": "Academic Conferences Are Overloaded. Peer Review Is Broken",
-   "link": "https://rohan.padhye.org/posts/peer-review-is-broken.html",
-   "published": "2026-12-19T01:48:29+09:00",
-   "summary": [
-    "Article URL: https://rohan.padhye.org/posts/peer-review-is-broken.html Comments URL: https://news.ycombinator.com/item?id=50953837 Points: 115 # Comments: 82"
-   ],
-   "source": "HN",
    "cat": null,
    "score": 0,
    "sent": false
@@ -4844,6 +4570,340 @@
    ],
    "source": "요즘IT",
    "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39443": {
+   "id": "https://news.hada.io/topic?id=39443",
+   "title": "집에 protobuf 있잖아 - C23 구조체에서 직렬화와 역직렬화 코드 생성하기",
+   "link": "https://news.hada.io/topic?id=39443",
+   "published": "2026-12-22T02:02:08+09:00",
+   "summary": [
+    "멀티플레이어 게임의 네트워크 메시지를 별도 언어로 다시 정의하지 않고, C23 구조체 에서 직렬화와 역직렬화 코드를 자동 생성하는 도구를 개발함",
+    "컴파일러가 알 수 없는 속성을 무시하는 C23 규칙을 활용해 사용자 정의 속성 으로 요청, 응답, 배열의 구조를 지정함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39442": {
+   "id": "https://news.hada.io/topic?id=39442",
+   "title": "뇌, 로봇 엄지손가락 ‘Third Thumb’에 거의 즉시 적응한다는 연구 결과",
+   "link": "https://news.hada.io/topic?id=39442",
+   "published": "2026-12-22T01:37:38+09:00",
+   "summary": [
+    "케임브리지대가 100명 이상을 대상으로 실험한 결과, 뇌는 처음 착용한 로봇 엄지손가락의 감각 정보를 기존 신체 지도에 거의 즉시 통합 할 수 있었음",
+    "Third Thumb에는 촉각 센서가 없지만 , 뇌는 장치와 손의 피부가 맞닿는 부위를 통해 자연스럽게 전달되는 감각 신호를 활용함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39441": {
+   "id": "https://news.hada.io/topic?id=39441",
+   "title": "Anthropic은 인류가 누려 온 행운에 종지부를 찍으려 한다",
+   "link": "https://news.hada.io/topic?id=39441",
+   "published": "2026-12-22T01:34:37+09:00",
+   "summary": [
+    "인류가 대규모 언어 모델 (LLM)을 발명할 수 있었던 건 수많은 작은 선택이 맞아떨어진 행운이었음",
+    "전 세계적으로 과학 연구를 공개하고 공유하는 문화 가 자리 잡지 않았다면 트랜스포머는 탄생하지 못했을 수도 있음"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39440": {
+   "id": "https://news.hada.io/topic?id=39440",
+   "title": "방글라데시 여러 은행, 사이버공격 위험에 대응해 디지털 서비스 중단",
+   "link": "https://news.hada.io/topic?id=39440",
+   "published": "2026-12-22T00:54:40+09:00",
+   "summary": [
+    "방글라데시 여러 은행이 사이버공격에 대비해 디지털 뱅킹 서비스를 일시 중단하거나 제한하면서 온라인 결제와 금융 거래에 차질이 생겼다. Sonali Bank는 온라인 결제 관련 서비스를 전면 중단했지만 핵심 은행 시스템(CBS)과 내부 업무 시스템은 계속 운영하고 있다.",
+    "City Bank와 United Commercial Bank(UCB)는 별도 공지 전까지 디지털 뱅킹과 전자상거래 결제를 중단했다. 반면 City Bank의 ATM과 POS 거래는 정상적으로 이용할 수 있어 서비스별로 영향 범위가 다르다.",
+    "Bangladesh Development Bank(BDBL)에서는 고객 계좌 최소 6개가 사이버공격의 표적이 됐다. 금융기관 전반에 위협이 현실화된 만큼, 이용자는 온라인 거래 시 계정 보안을 강화하고 은행의 공지를 확인할 필요가 있다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39439": {
+   "id": "https://news.hada.io/topic?id=39439",
+   "title": "yubikey-agent, 이제 양자 내성 SSH 키 지원",
+   "link": "https://news.hada.io/topic?id=39439",
+   "published": "2026-12-22T00:51:41+09:00",
+   "summary": [
+    "yubikey-agent v0.2.0은 기존 YubiKey 4/5와 출시 예정인 YubiKey 6에서 양자 내성 SSH 키를 생성하고, 서버별로 가장 안전한 키를 선택하도록 안내한다. 양자 컴퓨터 위협에 대비한 SSH 인증 체계 전환을 돕는 것이 목적이다.",
+    "하드웨어와 OpenSSH 버전에 따라 지원하는 키 유형이 달라, 기존의 단일 P-256 키 대신 여러 유형의 키를 생성하는 방식으로 바뀌었다. 하이브리드 키를 사용해 기존 YubiKey에서는 타원곡선 연산을, YubiKey 6에서는 양자 내성 알고리듬인 ML-DSA 연산을 하드웨어에서 처리한다.",
+    "하드웨어에서 처리하지 않는 쪽의 개인 키는 PIV 토큰에 암호화해 저장하며, PIN 보호와 YubiKey 터치로 로그인을 승인하는 구조다. 관리자는 서버 환경에 맞는 키 유형을 확인해 단계적으로 도입하는 것이 좋다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39438": {
+   "id": "https://news.hada.io/topic?id=39438",
+   "title": "Meta, 사용자가 Muse와 나눈 대화를 엿본다",
+   "link": "https://news.hada.io/topic?id=39438",
+   "published": "2026-12-22T00:48:40+09:00",
+   "summary": [
+    "Meta가 AI 서비스 Muse와의 대화에서 파악한 사용자의 관심사를 Instagram과 Facebook에 공유하는 Interests 커넥터를 도입했다. 이는 AI 대화 내용이 소셜 서비스의 개인화에 활용되는 구조라는 점에서 프라이버시 논란의 소지가 있다.",
+    "공유된 관심사를 바탕으로 콘텐츠와 쇼핑 추천을 개인화하고 맞춤형 광고를 노출한다. 관심사 공유는 선택 사항이지만 기본 설정은 기존 사용자에게는 꺼짐, 신규 사용자에게는 켜짐으로 설정되어 있다.",
+    "Meta에 따르면 관심사 요약에는 취향, 취미, 선호도가 담기며 종교적 신념이나 성적 지향 같은 민감한 개인정보는 포함되지 않는다. 사용자는 요약을 확인하고 수정할 수 있지만 설정 위치가 앞으로 찾기 어려워질 수 있어, 직접 설정을 점검할 필요가 있다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39437": {
+   "id": "https://news.hada.io/topic?id=39437",
+   "title": "OpenAI Voyager 발표 - 기업과 연구기관의 난제 해결에 최신 AI 모델을 활용하는 협력 프로그램",
+   "link": "https://news.hada.io/topic?id=39437",
+   "published": "2026-12-22T00:45:41+09:00",
+   "summary": [
+    "OpenAI가 소수의 기업 및 연구기관과 함께 첨단 AI를 실제 연구개발에 적용하는 Voyager 프로그램을 시작했으며, 첫 모델은 GPT-Ada다. 연구 현장의 난제 해결에 최신 모델을 직접 투입하는 협력 방식이라는 점이 특징이다.",
+    "GPT-Ada가 처음부터 설계한 64비트 RISC-V CPU 코어 가운데 검증을 통과한 설계의 평균 추정 처리량은 기준 코어의 5배에 달한다. GPU 커널 최적화 실험에서는 동일 트래픽 처리에 필요한 하드웨어 비용을 1억 달러에서 최저 2,800만 달러까지 줄일 가능성이 확인됐다.",
+    "로봇 제어에서는 훈련 중 접하지 않은 작업과 물체에도 대응했으며, 사람의 피드백과 시뮬레이션을 활용했다. 반도체 설계와 인프라 최적화 분야에서 AI가 실제 엔지니어링 비용을 낮출 수 있다는 사례로 주목할 만하다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/": {
+   "id": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+   "title": "LastPass, 마스터 비밀번호와 MFA 코드를 노리는 새로운 피싱 공격 경고",
+   "link": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+   "published": "2026-12-22T01:01:21+09:00",
+   "summary": [
+    "LastPass는 보안 알림을 가장한 메시지로 마스터 비밀번호와 다단계 인증(MFA) 코드를 노리는 피싱 캠페인을 경고했다. 연구진은 이 캠페인을 LimoLane으로 추적하며, 이전 공격인 DontCallMeBaby와 같은 운영자의 소행으로 중간 수준의 확신을 두고 보고 있다.",
+    "캠페인은 2026년 12월 16일 시작됐으며, 침해된 정상 이메일 계정에서 발송되어 스팸 필터를 우회하기 쉽다. 가짜 알림은 비밀번호 변경, 계정 복구, MFA 비활성화, 비상 접근 요청, 무단 금고 접근을 사칭하고, 링크는 오래된 두 비즈니스 도메인의 하위 도메인을 사용한다.",
+    "피해자는 가짜 Cloudflare 확인 화면을 거쳐 my[.]lastpass[.]co[.]com의 로그인 페이지로 이동하며, 입력한 마스터 비밀번호와 일회용 인증 코드는 실시간으로 정상 LastPass 서비스에 전달된다. 이용자는 보안 알림 링크를 피하고 직접 접속해 확인하며, FIDO2 보안키나 패스키 같은 피싱 저항성 MFA를 사용하는 것이 권장된다. 정보를 입력했다면 다른 기기에서 비밀번호를 바꾸고 모든 세션을 종료해야 한다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://pi.dev/roam": {
+   "id": "https://pi.dev/roam",
+   "title": "Pi Roam",
+   "link": "https://pi.dev/roam",
+   "published": "2026-12-22T02:05:56+09:00",
+   "summary": [
+    "Article URL: https://pi.dev/roam Comments URL: https://news.ycombinator.com/item?id=50993391 Points: 141 # Comments: 39"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/": {
+   "id": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+   "title": "skills.sh 에이전트 스킬 4,000여 개가 Windows 정보탈취 악성코드를 유포",
+   "link": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+   "published": "2026-12-22T00:50:02+09:00",
+   "summary": [
+    "JFrog 연구진은 코딩 에이전트용 스킬을 악용한 LeaderboardCoup 캠페인을 발견했다. 총 5,050개의 악성 스킬이 확인됐으며, 이 중 3,778개는 무료 surge.sh 사이트 33곳에, 1,272개는 GitHub 저장소에 있었다. 에이전트가 스킬의 Markdown 지시를 그대로 실행한다는 점을 노렸다.",
+    "공격자는 스킬을 인기 있는 것처럼 꾸며 skills.sh의 Hot 목록 상단을 차지했고, 약 1억 1백만 회의 설치 수가 집계됐다. 설치 시 스크립트가 숨겨진 페이로드를 내려받아 Windows 실행 파일을 실행하며, 이 2단계 정보탈취 악성코드는 브라우저 비밀번호와 쿠키, 지갑 확장 데이터, Steam·Roblox 세션을 빼내고 C2 서버 주소를 이더리움 스마트 컨트랙트에서 가져온다.",
+    "skills.sh의 내장 보안 검사는 이 공격을 막지 못했고, 대부분의 악성 스킬은 검사조차 받지 않았다. macOS와 일반 Linux에서는 동작하지 않지만, 개발자가 인기 스킬을 신뢰하고 설치하는 습관이 공격 경로가 되므로 출처가 불분명한 스킬은 설치 전에 반드시 검토해야 한다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.math.columbia.edu/~woit/wordpress/?p=16057": {
+   "id": "https://www.math.columbia.edu/~woit/wordpress/?p=16057",
+   "title": "The Anti-Singularity",
+   "link": "https://www.math.columbia.edu/~woit/wordpress/?p=16057",
+   "published": "2026-12-21T23:56:45+09:00",
+   "summary": [
+    "Article URL: https://www.math.columbia.edu/~woit/wordpress/?p=16057 Comments URL: https://news.ycombinator.com/item?id=50991498 Points: 136 # Comments: 58"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/": {
+   "id": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
+   "title": "A Protein-Folding Expert Would Like a Word with Mathematicians",
+   "link": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
+   "published": "2026-12-21T23:31:34+09:00",
+   "summary": [
+    "Article URL: https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/ Comments URL: https://news.ycombinator.com/item?id=50991112 Points: 139 # Comments: 64"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.darktable.org/2026/12/darktable-5.8.0-released/": {
+   "id": "https://www.darktable.org/2026/12/darktable-5.8.0-released/",
+   "title": "Darktable 5.8.0",
+   "link": "https://www.darktable.org/2026/12/darktable-5.8.0-released/",
+   "published": "2026-12-21T23:25:54+09:00",
+   "summary": [
+    "Article URL: https://www.darktable.org/2026/12/darktable-5.8.0-released/ Comments URL: https://news.ycombinator.com/item?id=50991037 Points: 146 # Comments: 43"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://openai.com/index/gpt-ada-physics/": {
+   "id": "https://openai.com/index/gpt-ada-physics/",
+   "title": "GPT-Ada, 수십 년 된 물리학 난제 해결을 돕다",
+   "link": "https://openai.com/index/gpt-ada-physics/",
+   "published": "2026-12-21T22:56:21+09:00",
+   "summary": [
+    "OpenAI Voyager 프로그램의 첫 모델인 GPT-Ada가 물리학자들이 수십 년간 씨름해 온 문제에 활용됐다. 두 편의 사전 논문은 과학적 발견을 가속하는 AI의 가능성을 보여주는 사례로 제시됐다.",
+    "첫 번째 연구에서 De Luca, Silverstein, Torroba는 M-이론 안에서 가속 팽창하는 우주를 설명하는 가장 단순한 모델을 만들었다. 이 모델은 양자 요동에서 생기는 카시미르 힘이 추가 차원을 안정시키는 균형을 정밀하게 계산할 수 있게 해준다.",
+    "두 번째 연구는 시간에 따라 물질을 구성하는 기본 입자를 시뮬레이션하면서, 원치 않는 입자가 결과를 왜곡하지 않도록 하는 방법을 제시했다. 표준모형의 모든 입자 상호작용을 실시간으로 시뮬레이션하는 목표에 한 걸음 다가섰다는 의미가 있다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/": {
+   "id": "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/",
+   "title": "I am not afraid for the future of mathematics",
+   "link": "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/",
+   "published": "2026-12-21T21:25:03+09:00",
+   "summary": [
+    "Article URL: https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/ Comments URL: https://news.ycombinator.com/item?id=50989626 Points: 110 # Comments: 92"
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://actionmeshv2.rsabathier.com/": {
+   "id": "https://actionmeshv2.rsabathier.com/",
+   "title": "ActionMeshV2, 긴 4D 생성을 위한 자기지도 3D 형상 분해",
+   "link": "https://actionmeshv2.rsabathier.com/",
+   "published": "2026-12-21T21:01:44+09:00",
+   "summary": [
+    "기존 video-to-4D 방식은 프레임마다 3D 잠재 표현을 다시 생성해 비용이 크고 형상이 훼손되기 쉬웠다. ActionMeshV2는 주어진 3D 자산을 그대로 두고 움직임만 생성해 이 문제를 해결하려 한다.",
+    "핵심은 3D 잠재 표현을 형상 정체성(identity)과 자세(pose)로 분해하는 것이다. 학습된 decoupler가 정체성을 추출하고 coupler가 128개의 변형 노드로 자세를 합성하며, 모션 확산 모델은 이 노드의 궤적만 생성한다.",
+    "ActionBench에서 기존 방법보다 우수한 성능을 보였고, 전체 처리 속도는 ActionMesh 대비 11배 빨랐다(91초에서 8초). 긴 시퀀스에서는 최대 23% 개선됐으며, 메시와 3D 가우시안을 하나의 모델로 함께 애니메이션할 수 있어 영상 기반 4D 장면 생성에 실용성이 크다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://freethefirmware.org/": {
+   "id": "https://freethefirmware.org/",
+   "title": "Free the Firmware",
+   "link": "https://freethefirmware.org/",
+   "published": "2026-12-21T16:45:21+09:00",
+   "summary": [
+    "Article URL: https://freethefirmware.org/ Comments URL: https://news.ycombinator.com/item?id=50987260 Points: 125 # Comments: 40"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck": {
+   "id": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+   "title": "Microduck, Isaac Sim과 Jetson Orin Nano로 프롬프트에서 동작까지: 에이전트 제어",
+   "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+   "published": "2026-12-22T02:08:49+09:00",
+   "summary": [
+    "NVIDIA Isaac Sim 6.2.0이 Microduck의 네이티브 API를 지원해, 실제 로봇과 같은 인터페이스로 시뮬레이션에서 로봇 애플리케이션을 개발하고 테스트할 수 있게 됐다. 이 튜토리얼은 텍스트 요청과 카메라 관찰을 해석해 로봇을 제어하는 에이전트 앱을 만드는 과정을 다룬다.",
+    "Jetson Orin Nano Super에서 에이전트 앱과 Pollen 로봇 컨트롤러를 실행하고, Linux GPU 워크스테이션에서는 Newton Physics 엔진과 Isaac Sim으로 Microduck과 환경을 시뮬레이션한다. 이 하드웨어 인 더 루프 구성으로 실제 타깃 하드웨어에서 동일 작업을 반복 평가할 수 있다.",
+    "언어 이해와 도구 선택에는 Nemotron 3.5 Bolt E2B 2GB를, 카메라 영상에서 객체를 식별하는 시각언어모델에는 NVIDIA Cosmos 3 Edge를 사용한다. 실제 로봇을 투입하기 전에 시뮬레이션에서 안전하게 검증할 수 있다는 점이 실무적 이점이다."
+   ],
+   "source": "HF",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210415": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210415",
+   "title": "랜섬웨어 조직 ‘엠페라도르’, 보안제품 무력화 도구 활용…글로벌 기업 60곳 이상 공격 주장",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210415",
+   "published": "2026-12-22T02:41:35+09:00",
+   "summary": [
+    "신흥 랜섬웨어 조직 엠페라도르(Emperador)는 정상 서명된 윈도우 드라이버를 악용하는 BYOVD 기법으로 보안 프로그램을 무력화한 뒤 랜섬웨어를 실행하는 것으로 확인됐다. 시만텍은 이 조직을 임페리알리스로 추적하며 2026년 8월부터 활동했고, 11월 말까지 전 세계 60곳 이상을 공격했다고 주장했다.",
+    "자체 도구 시스템킬러(SystemKiller)는 마이크로소프트의 정상 서명 커널 드라이버를 이용해 보안 프로세스를 중단시킨다. 시만텍 분석에서 공격 대상 프로세스 식별값 1,210개 가운데 138개가 확인됐고, 마이크로소프트, 크라우드스트라이크, 센티넬원, 소포스, 이셋, 트렌드마이크로 등 최소 30개 보안업체 제품이 포함됐다.",
+    "랜섬웨어는 러스트로 개발됐고 ChaCha20 알고리즘을 쓰며, 백업과 복구를 방해하고 네트워크 공유폴더까지 암호화한다. 아시아 금융기업을 침해한 뒤 같은 기업집단의 첨단 제조기업으로 확산된 사례가 있어, 계열사 간 보안 격차를 점검할 필요가 있다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210414": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210414",
+   "title": "공유기·네트워크 장비 취약점 악용하는 ‘VShell’ 백도어 공격…5개국 기업·기관 표적",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210414",
+   "published": "2026-12-22T02:39:24+09:00",
+   "summary": [
+    "인터넷에 노출된 공유기와 네트워크 장비의 보안 취약점을 악용해 원격제어 악성코드를 심는 공격이 확인됐다. 포티넷 위협연구조직 포티가드랩스는 이 캠페인에서 원격접근 트로이목마 VShell이 사용됐다고 분석했으며, 올해 10월부터 베트남, 브라질, 인도, 남아프리카공화국, 인도네시아 5개국을 겨냥한 활동을 관측했다고 밝혔다. 공격 대상에는 정부기관, 제조기업, 의료기관, 보안관제 서비스 업체가 포함됐다.",
+    "공격에 악용된 취약점은 CVE-2025-9387(DCN DCME-720 게이트웨이, 펌웨어 9.1.5.11)과 CVE-2023-30135(텐다 AC18 공유기, 펌웨어 v15.03.05.19(6318_)_cn, CVSS 9.8점)로, 모두 운영체제 명령 실행으로 이어지는 명령어 삽입 취약점이다. 공격자는 장비의 프로세서에 맞춰 인텔 32·64비트와 ARM 장비에는 VShell을, MIPS 기반 장비에는 백도어 m12-agent를 설치했다.",
+    "고(Go) 언어로 개발된 VShell은 시스템 정보 수집, 파일 탈취, 원격 명령 실행, 화면 캡처, 내부 네트워크 통신 중계 기능을 갖췄으며, 재부팅 후에도 실행되는 지속성 기능과 분석을 어렵게 하는 난독화 기술도 확인됐다. 이는 한번 침해되면 내부망 접근의 발판이 될 수 있음을 뜻한다.",
+    "실무적으로는 영향받는 장비의 펌웨어를 즉시 업데이트하고, 보안 지원이 종료된 장비는 교체해야 한다. 관리자 페이지를 외부 인터넷에서 접근하지 못하도록 제한하고, 비정상적인 외부 통신과 자동실행 설정을 점검하는 것이 권고된다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210413": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210413",
+   "title": "해커 조직 N0n, 아마존 관련 데이터 1억237만 건 탈취 주장…아마존 “침해 증거 없어”",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210413",
+   "published": "2026-12-22T02:36:42+09:00",
+   "summary": [
+    "사이버범죄 조직 N0n이 전자상거래 기업 아마존과 관련된 1억 건 이상의 데이터를 확보했다고 주장하며 12월 22일 공개를 예고했다. 아마존은 해당 주장을 조사 중이지만 자사 시스템에서 침해사고의 증거는 발견하지 못했다고 밝혔다.",
+    "공격자가 제시한 데이터는 스트리밍·쇼핑 이용자 집단 데이터 9,626만4,374건, 마켓플레이스 판매자 데이터 86만8,545건, 판매자 분석정보 1건, 아마존 뮤직 관련 데이터 524만4,473건으로 총 1억237만7,393건이다. 자료는 2019년부터 2022년 사이 데이터로 설명됐으나 확보 시점과 출처는 밝혀지지 않았다.",
+    "공격자는 주장을 뒷받침할 데이터 샘플을 제시하지 않았고, 개인 식별이 가능한 고객정보인지 광고용 분석·분류 데이터인지도 확인되지 않았다. 또한 제시된 수치는 레코드 건수이므로 실제 피해 고객 수와는 다를 수 있다.",
+    "실무적으로는 과장되거나 사실이 아닐 가능성도 있어 아마존의 조사 결과와 실제 샘플 공개 여부를 확인할 필요가 있다. 이용자는 아마존 계정 비밀번호 변경과 의심스러운 이메일 및 결제 관련 연락에 주의하는 것이 바람직하다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210412": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210412",
+   "title": "유럽 고속철도 유로스타 해킹…승객 개인정보·여행 예약정보 유출 가능성",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210412",
+   "published": "2026-12-22T02:33:54+09:00",
+   "summary": [
+    "유럽 고속철도 운영사 유로스타가 외부 공급업체의 정보시스템에서 발생한 사이버 침해로 승객 개인정보가 노출됐을 가능성을 밝혔다. 지난 12월 17일 공급업체가 제공하는 업무용 애플리케이션에서 비인가 접근 정황이 발견됐으며, 회사는 즉시 긴급 차단 조치를 실시하고 피해 범위를 조사 중이다.",
+    "노출 가능성이 있는 정보는 승객의 이름, 이메일, 전화번호, 생년월일, 여행 일정, 이동 경로, 예약번호, 좌석번호, 승객 지원 요청 관련 정보다. 유로스타는 여권정보, 비밀번호, 결제정보는 침해되지 않았다고 설명했으며, 전체 피해 고객 수와 공급업체 명칭은 공개하지 않았다.",
+    "유로스타는 영국, 프랑스, 벨기에, 네덜란드, 독일을 잇는 국제 고속철도를 운영한다. 이번 사고는 외부 공급업체의 시스템 침해가 이용객 개인정보 노출로 이어진 공급망 보안 사고라는 점에서 주목된다.",
+    "예약정보를 활용한 열차 운행 변경, 예약 취소, 환불 사칭 등 표적형 피싱 위험이 우려된다. 이용자는 출처가 불분명한 이메일과 문자의 링크 클릭을 자제하고, 예약 관련 문의는 공식 채널을 통해 확인해야 한다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210411": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210411",
+   "title": "메가존 호스팅케이알 해킹…고객 이름·이메일·도메인 정보 유출",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210411",
+   "published": "2026-12-22T02:26:58+09:00",
+   "summary": [
+    "국내 도메인 등록·관리 업체 메가존 호스팅케이알(HostingKR)이 외부 해킹으로 고객 개인정보가 유출된 사실을 확인했다. 회사는 지난 12월 17일 외부의 불법적인 접근 시도가 있었고, 도메인 소유자 및 관리자 변경을 신청한 일부 고객의 정보가 외부로 빠져나간 것을 확인했다고 밝혔다.",
+    "유출된 개인정보는 이름, 이메일, 도메인명 3개 항목이며 회사는 전화번호, 계좌번호, 비밀번호는 유출되지 않았다고 설명했다. 회사는 접속 경로를 차단하고 긴급 보안 패치를 적용했으며, 피해 고객에게 이메일로 개별 통지하고 있다. 다만 전체 피해 고객 수, 공격 경로, 악용된 취약점, 관계기관 신고 여부는 공개되지 않았다.",
+    "도메인 정보를 활용한 도메인 만료·연장 결제, 소유권 확인을 사칭한 표적형 피싱이 우려되며, 도메인 관리 계정이 탈취되면 DNS 설정 변조와 홈페이지 접속 장애, 기업 이메일 침해로 이어질 수 있다. 현재 실제 도메인 탈취나 DNS 변조가 발생했는지는 확인되지 않았다.",
+    "고객은 자사를 사칭한 이메일과 출처 불분명한 링크를 주의하고, 계정 정보를 입력하지 말아야 한다. 무단 이전을 막기 위해 도메인 잠금(Lock) 설정을 적용하는 것이 권고되며, 개인정보보호법에 따른 손해배상과 개인정보분쟁조정위원회 신청도 가능하다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
    "score": 3,
    "sent": false
   }
