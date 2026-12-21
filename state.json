@@ -1,35 +1,5 @@
 {
  "items": {
-  "https://www.dailysecu.com/news/articleView.html?idxno=210335": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210335",
-   "title": "콘텐츠 플랫폼 라이키, 믹스패널 해킹 여파로 이용자 개인정보 유출",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210335",
-   "published": "2026-12-18T08:43:54+09:00",
-   "summary": [
-    "배경: 크리에이터와 팬을 잇는 콘텐츠 플랫폼 라이키(LIKEY)의 운영사 티피씨(TPC)는 이용 분석 업무를 위탁한 외부 데이터 분석 서비스 믹스패널(Mixpanel)의 보안 침해사고로 이용자 정보가 외부로 반출된 사실을 확인했다.",
-    "사건 내용: 공격자는 지난 11월 26일부터 믹스패널이 사용하는 소프트웨어의 보안 취약점을 악용해 시스템에 무단 접근했으며, 12월 1일 오전 2시 12분경 라이키 이용자 60명의 프로필 정보를 반출했다. 유출 항목은 회원 식별번호, 닉네임, 성별, 국가, 성인 여부, 가입 수단 및 플랫폼, 광고 유입 경로, IP 기반 추정 접속 지역과 시간대, 마지막 접속 시각, 관심 태그다. 이름, 이메일, 전화번호, 비밀번호, 결제정보, 이용내역은 유출되지 않았다고 밝혔다.",
-    "대응 및 영향: 라이키는 12월 10일 믹스패널로부터 사고 보고서를 받아 12일 유출 안내문을 공개하고 이메일로 개별 통지했다. 믹스패널은 취약점을 보완하고 노출된 접속 인증정보를 무효화했으며, 라이키도 연동 인증정보를 정비했다. 개인정보보호위원회 신고 예정이라고 했으나 신고 완료 여부는 확인되지 않았다. 에어프레미아에 이어 해외 분석 서비스 침해가 국내 기업 개인정보 유출로 이어진 공급망 사고로, 외부 SaaS 연동 인증정보와 접근 기록 관리의 중요성을 보여준다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210334": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210334",
-   "title": "게임사 모비릭스 해킹…임직원·게임 이용자 개인정보 유출",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210334",
-   "published": "2026-12-18T08:32:13+09:00",
-   "summary": [
-    "배경: 코스닥 상장 모바일 게임 개발·퍼블리싱 기업 모비릭스(MOBIRIX)가 외부 해킹 공격을 받아 임직원과 게임 이용자의 개인정보가 유출된 사실을 공식 홈페이지 안내문으로 공개했다.",
-    "사건 내용: 지난 8일경 외부인이 회사 시스템에 무단 접근했고, 이 과정에서 개인정보 유출과 추가 유출 가능성이 확인됐다. 공개된 피해 항목은 임직원 이름, 회사 이메일 주소, 게임 이용자 식별값이며, 전체 피해 인원과 영향을 받은 게임 서비스, 항목별 확정 범위는 밝히지 않았다.",
-    "대응 및 영향: 회사는 침해된 시스템과 유출된 접근 키의 사용을 중단하고 관계기관 신고와 추가 조사를 진행 중이라고 밝혔다. 접근 키 유출 경위, 공격 악용 여부, 최초 침입 경로는 설명되지 않았으며, 계정 탈취나 결제정보 유출 여부도 공지에서 확인되지 않았다. 이용자는 회사나 관계기관을 사칭한 연락에 주의해야 한다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=39200": {
    "id": "https://news.hada.io/topic?id=39200",
    "title": "Keycloak 인증 우회 및 계정 탈취 취약점",
@@ -113,21 +83,6 @@
    ],
    "source": "GeekNews",
    "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39194": {
-   "id": "https://news.hada.io/topic?id=39194",
-   "title": "1Password 자동 완성 기능에서 이름, 이메일 주소, 카드 번호 일부 유출 가능",
-   "link": "https://news.hada.io/topic?id=39194",
-   "published": "2026-12-18T08:32:35+09:00",
-   "summary": [
-    "1Password 브라우저 확장 프로그램에서 사용자가 자동 완성 메뉴를 클릭하지 않아도 웹페이지가 저장된 개인정보를 알아낼 수 있는 취약점이 발견되었다. 보관함 잠금이 풀려 있을 때 발생하는 문제다.",
-    "공격 웹페이지는 자동 완성 추천 메뉴의 높이 변화를 관찰해 이름, 이메일 주소, 카드 번호의 앞 4자리와 뒤 4자리를 추론할 수 있었다. 연구진이 테스트용 보관함에서 카드 3장의 번호 일부와 이메일 주소 하나를 알아내는 데 30초도 걸리지 않았다.",
-    "1Password는 카드 번호와 이름이 노출되던 문제를 수정했다고 밝혔다. 다만 재검증 대상인 8.12.50.20 버전의 기본 설정 관련 문제가 본문에 언급되었으나 내용이 잘려 있어 세부 범위는 확인되지 않는다."
-   ],
-   "source": "GeekNews",
-   "cat": "security",
    "score": 4,
    "sent": true
   },
@@ -1026,20 +981,6 @@
    "source": "THN",
    "cat": "security",
    "score": 4,
-   "sent": true
-  },
-  "https://huggingface.co/blog/qwen4-harness-adapters": {
-   "id": "https://huggingface.co/blog/qwen4-harness-adapters",
-   "title": "Qwen4용 최고의 하네스 어댑터: 모든 추론 수준에서 효율적인 에이전트 코딩을 위한 단일 LoRA 어댑터",
-   "link": "https://huggingface.co/blog/qwen4-harness-adapters",
-   "published": "2026-12-18T09:00:00+09:00",
-   "summary": [
-    "Hugging Face에 올라온 모델 페이지로, 이미지-텍스트-텍스트 모델이며 파라미터 규모는 57B로 표시돼 있다. 본문에는 게시 10일 전 업데이트, 다운로드 404k, 좋아요 10.5k만 확인된다.",
-    "페이지 본문이 짧아 어댑터의 학습 방식, 평가 결과, 지원 범위는 확인할 수 없다. 제목에 나온 'Qwen4 하네스 어댑터'와 에이전트 코딩용 단일 LoRA라는 설명은 제목에만 근거한 것이므로 세부 사항은 원본 페이지에서 직접 확인해야 한다."
-   ],
-   "source": "HF",
-   "cat": "ai",
-   "score": 3,
    "sent": true
   },
   "https://news.hada.io/topic?id=39231": {
@@ -3524,7 +3465,7 @@
    "source": "GeekNews",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39328": {
    "id": "https://news.hada.io/topic?id=39328",
@@ -3538,7 +3479,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 2,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39327": {
    "id": "https://news.hada.io/topic?id=39327",
@@ -3553,7 +3494,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39335": {
    "id": "https://news.hada.io/topic?id=39335",
@@ -3596,7 +3537,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39332": {
    "id": "https://news.hada.io/topic?id=39332",
@@ -3612,7 +3553,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39331": {
    "id": "https://news.hada.io/topic?id=39331",
@@ -3652,7 +3593,7 @@
    "source": "HN",
    "cat": "ai",
    "score": 2,
-   "sent": false
+   "sent": true
   },
   "https://github.com/marcoarment/flame": {
    "id": "https://github.com/marcoarment/flame",
@@ -3678,7 +3619,7 @@
    "source": "HN",
    "cat": "ai",
    "score": 2,
-   "sent": false
+   "sent": true
   },
   "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture": {
    "id": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
@@ -3694,7 +3635,7 @@
    "source": "HN",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210374": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210374",
@@ -3710,7 +3651,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210373": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210373",
@@ -3726,7 +3667,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://yozm.wishket.com/magazine/detail/4097": {
    "id": "https://yozm.wishket.com/magazine/detail/4097",
@@ -3739,7 +3680,7 @@
    "source": "요즘IT",
    "cat": "ai",
    "score": 2,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39340": {
    "id": "https://news.hada.io/topic?id=39340",
@@ -3753,7 +3694,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 2,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39339": {
    "id": "https://news.hada.io/topic?id=39339",
@@ -3780,7 +3721,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 2,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39336": {
    "id": "https://news.hada.io/topic?id=39336",
@@ -3796,7 +3737,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://compute.cheap/models/deepseek-v4-1-flash": {
    "id": "https://compute.cheap/models/deepseek-v4-1-flash",
@@ -3811,7 +3752,7 @@
    "source": "HN",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210384": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210384",
@@ -3827,7 +3768,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210383": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210383",
@@ -3843,7 +3784,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210382": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210382",
@@ -3859,7 +3800,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210381": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210381",
@@ -3875,7 +3816,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210380": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210380",
@@ -3891,7 +3832,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210379": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210379",
@@ -3907,7 +3848,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210378": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210378",
@@ -3923,7 +3864,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210377": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210377",
@@ -3939,7 +3880,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210376": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210376",
@@ -3954,7 +3895,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210375": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210375",
@@ -3969,7 +3910,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39341": {
    "id": "https://news.hada.io/topic?id=39341",
@@ -3985,7 +3926,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://postcards.olup.me/windward-point": {
    "id": "https://postcards.olup.me/windward-point",
@@ -4042,7 +3983,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://colinhacks.com/essays/typescript-content-mappers": {
    "id": "https://colinhacks.com/essays/typescript-content-mappers",
@@ -4083,7 +4024,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39351": {
    "id": "https://news.hada.io/topic?id=39351",
@@ -4098,7 +4039,7 @@
    "source": "GeekNews",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39350": {
    "id": "https://news.hada.io/topic?id=39350",
@@ -4155,7 +4096,7 @@
    "source": "HN",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg": {
    "id": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
@@ -4170,7 +4111,7 @@
    "source": "HN",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.ycombinator.com/item?id=50975131": {
    "id": "https://news.ycombinator.com/item?id=50975131",
@@ -4209,7 +4150,7 @@
    "source": "GeekNews",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39355": {
    "id": "https://news.hada.io/topic?id=39355",
@@ -4223,7 +4164,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 2,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39354": {
    "id": "https://news.hada.io/topic?id=39354",
@@ -4238,7 +4179,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388": {
    "id": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388",
@@ -4264,7 +4205,7 @@
    "source": "HN",
    "cat": "ai",
    "score": 2,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39359": {
    "id": "https://news.hada.io/topic?id=39359",
@@ -4280,7 +4221,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39358": {
    "id": "https://news.hada.io/topic?id=39358",
@@ -4294,7 +4235,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 2,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39357": {
    "id": "https://news.hada.io/topic?id=39357",
@@ -4307,7 +4248,7 @@
    "source": "GeekNews",
    "cat": "security",
    "score": 2,
-   "sent": false
+   "sent": true
   },
   "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/": {
    "id": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
@@ -4323,7 +4264,7 @@
    "source": "Bleeping",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://fahrplan.events.ccc.de/congress/2026/fahrplan/": {
    "id": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
@@ -4378,7 +4319,7 @@
    "source": "GeekNews",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39360": {
    "id": "https://news.hada.io/topic?id=39360",
@@ -4421,7 +4362,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39365": {
    "id": "https://news.hada.io/topic?id=39365",
@@ -4435,7 +4376,7 @@
    "source": "GeekNews",
    "cat": "security",
    "score": 2,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39364": {
    "id": "https://news.hada.io/topic?id=39364",
@@ -4451,7 +4392,7 @@
    "source": "GeekNews",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39363": {
    "id": "https://news.hada.io/topic?id=39363",
@@ -4465,7 +4406,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 2,
-   "sent": false
+   "sent": true
   },
   "https://github.com/deepseek-ai/3fs": {
    "id": "https://github.com/deepseek-ai/3fs",
@@ -4507,7 +4448,7 @@
    "source": "HN",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39374": {
    "id": "https://news.hada.io/topic?id=39374",
@@ -4521,7 +4462,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 2,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39373": {
    "id": "https://news.hada.io/topic?id=39373",
@@ -4550,7 +4491,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39371": {
    "id": "https://news.hada.io/topic?id=39371",
@@ -4607,7 +4548,7 @@
    "source": "HN",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html": {
    "id": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
@@ -4649,8 +4590,116 @@
    "source": "HN",
    "cat": "security",
    "score": 3,
+   "sent": true
+  },
+  "https://news.hada.io/topic?id=39380": {
+   "id": "https://news.hada.io/topic?id=39380",
+   "title": "Muse Video 2: 소리가 포함된 영상을 생성·편집하는 Meta의 AI 모델",
+   "link": "https://news.hada.io/topic?id=39380",
+   "published": "2026-12-21T08:42:04+09:00",
+   "summary": [
+    "Muse Video 2는 텍스트, 참조 이미지, 영상, 오디오를 입력받아 소리가 포함된 영상을 만드는 Meta의 AI 모델이다. 영상 제작에서 음향과 화면을 따로 맞춰야 했던 번거로움을 줄이는 방향으로 설계됐다.",
+    "720p 해상도로 4~30초 길이의 영상을 생성할 수 있으며, 21:9부터 9:16까지 6가지 화면 비율을 지원한다. 참조 자료를 바탕으로 캐릭터, 제품, 스타일의 일관성을 유지하고, 기존 영상에 이어지는 장면이나 같은 캐릭터의 재등장 장면도 만들 수 있다.",
+    "기존 영상의 시각적 스타일, 카메라 움직임, 동작, 소리를 편집하는 기능도 제공한다. 광고나 콘텐츠 제작자는 원본 영상을 다시 촬영하지 않고 연출을 수정할 수 있어 후반 작업 비용을 낮출 수 있다.",
+    "muse-video-2.0 모델의 입력과 출력 요금은 각각 초당 0.08달러로 공개됐다. 짧은 영상을 여러 번 생성하거나 편집할 때 비용이 빠르게 늘어날 수 있으므로 도입 전 예산 산정이 필요하다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 5,
+   "sent": true
+  },
+  "https://news.hada.io/topic?id=39379": {
+   "id": "https://news.hada.io/topic?id=39379",
+   "title": "macOS에 17년간 숨어 있던 install -C 버그",
+   "link": "https://news.hada.io/topic?id=39379",
+   "published": "2026-12-21T08:39:04+09:00",
+   "summary": [
+    "macOS의 install -C 명령에서 기존 HFS 압축 파일의 내용이 실제로 바뀌지 않았는데도 파일이 0바이트로 보이는 버그가 발견됐다. 파일 내용을 비교해 불필요한 복사를 건너뛰는 옵션이 오히려 문제를 일으킨 것이다.",
+    "원본과 대상 파일의 내용이 같을 때에도 파일 플래그를 복사하는 과정에서 UF_COMPRESSED 플래그가 지워진다. 이후 파일시스템은 디스크에 남아 있는 압축 데이터를 읽지 못해 파일을 빈 파일처럼 취급한다.",
+    "이 문제는 Apple이 인증서 번들을 직접 패치한 직후 Astral의 macOS CI/CD에서 드러났다. 기존 보안 패치 스크립트가 Git의 HTTPS 연결 실패를 일으켰고, 그 과정에서 파일 플래그 복사 로직이 확인됐다.",
+    "파일 플래그 복사 코드는 2001년부터 존재했으며, 파일시스템 압축은 2009년 OS X 10.6에서 도입됐다. 두 기능이 맞물리면서 약 17년 동안 잠재돼 있던 결함이므로, 빌드 및 배포 스크립트에서 install -C를 쓰는 환경은 점검이 필요하다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 3,
+   "sent": true
+  },
+  "https://news.hada.io/topic?id=39378": {
+   "id": "https://news.hada.io/topic?id=39378",
+   "title": "ggrep: Go 1.27 SIMD와 Lazy DFA로 만든 ripgrep 호환 검색 엔진",
+   "link": "https://news.hada.io/topic?id=39378",
+   "published": "2026-12-21T08:31:31+09:00",
+   "summary": [
+    "코딩 에이전트는 같은 코드베이스에서 검색을 수십 번씩 반복하지만, grep이나 rg는 실행할 때마다 전체 파일을 처음부터 다시 읽는다. ggrep은 최적화된 정규식 엔진에 가벼운 인덱스를 결합해 이 반복 비용을 줄이는 것을 목표로 한다.",
+    "터미널에서는 rg 대신 쓸 수 있는 CLI gg를 제공하고, Go 코드에서는 io/fs.FS 검색과 표준 regexp를 한 줄로 대체할 수 있는 라이브러리(github.com/ironpark/ggrep/regexp)를 제공한다. 실험 기능인 GOEXPERIMENT=simd를 켠 Go 1.27 환경에서 동작한다.",
+    "검색 가속에는 NEON, AVX2, AVX-512 기반 검색 커널이 사용되며, Memmem과 Slim Teddy 등이 포함된다. 아키텍처별 SIMD 명령을 활용해 Apple Silicon과 x86 서버 모두에서 빠른 문자열 탐색을 노린다.",
+    "반복 검색이 많은 AI 코딩 도구나 Go 프로젝트에서 검색 속도를 높이는 용도로 검토할 만하다. 다만 Go 1.27 실험 플래그에 의존하므로 프로덕션 적용 전에는 호환성과 결과 정확도를 직접 확인해야 한다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": true
+  },
+  "https://news.hada.io/topic?id=39377": {
+   "id": "https://news.hada.io/topic?id=39377",
+   "title": "Google, 더 많은 검색 결과를 보려면 로그인이 필요하다고 확인",
+   "link": "https://news.hada.io/topic?id=39377",
+   "published": "2026-12-21T07:42:56+09:00",
+   "summary": [
+    "Google 검색 결과는 세 번째 페이지 까지 계정 없이 볼 수 있지만, 다음 페이지로 넘어가려면 Google 계정으로 로그인 해야 함",
+    "Google은 대규모 자동 스크래핑 을 비롯한 스팸과 서비스 악용을 막기 위해 로그인 요건을 도입함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
    "sent": false
+  },
+  "https://news.hada.io/topic?id=39376": {
+   "id": "https://news.hada.io/topic?id=39376",
+   "title": "Show HN: 구독 해지 바로가기 51개와 환불 분쟁 대응 문구를 모은 공개 목록",
+   "link": "https://news.hada.io/topic?id=39376",
+   "published": "2026-12-21T07:39:55+09:00",
+   "summary": [
+    "Cancel-Without-Pain 은 구독 서비스, 통신사, 헬스장, 항공사, 은행 등의 해지 경로와 환불 규정을 정리한 오픈소스 소비자 가이드임",
+    "여러 단계에 숨겨진 해지 메뉴나 권한이 제한된 챗봇을 거치지 않도록 직접 접속 경로 와 해지 담당 부서로 연결되는 음성/채팅 문구를 수록함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39375": {
+   "id": "https://news.hada.io/topic?id=39375",
+   "title": "모든 사용자의 Gemini 채팅 제목을 실시간 피드로 받아본 취약점",
+   "link": "https://news.hada.io/topic?id=39375",
+   "published": "2026-12-21T07:36:55+09:00",
+   "summary": [
+    "Gemini의 작업 상태 알림을 통해 다른 사용자의 채팅 제목과 대화 ID를 실시간으로 받을 수 있었다. Google 계정이나 상대방의 사용자 ID가 없어도 가능했다는 점에서 접근 통제 결함이 중대하다.",
+    "원인은 Google의 알림 서비스 Punctual에서 Gemini의 사용자별 알림이 공개 객체로 설정돼 있었던 데 있다. 사용자 ID는 접근 권한을 확인하는 데 쓰인 것이 아니라 이벤트를 선별하는 데만 쓰였다.",
+    "작업이 진행 중일 때부터 프롬프트를 바탕으로 생성된 채팅 제목이 노출됐다. 다만 전체 프롬프트, Gemini의 답변, 과거 대화 기록은 열람할 수 없었다고 확인됐다.",
+    "알림에 포함된 고정 가명 식별자로 같은 사용자의 여러 대화를 묶어 추적할 수 있었다. 채팅 제목만으로도 개인이나 업무 주제가 드러날 수 있으므로, 클라우드 알림 설정의 공개 범위와 접근 권한을 함께 점검해야 한다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 4,
+   "sent": true
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210385": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210385",
+   "title": "한수원 1만7천명·산업인력공단 8만명 개인정보 유출…공공기관 해킹 잇따라",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210385",
+   "published": "2026-12-21T08:39:42+09:00",
+   "summary": [
+    "한국수력원자력과 한국산업인력공단이 잇따라 사이버 공격을 받아 총 9만7,832명의 개인정보가 유출됐다. 한수원 1만6,993명과 산업인력공단 8만839명이 피해를 입었으며, 두 기관은 20일 피해 규모를 밝혔다.",
+    "한수원은 12월 12일 외부 공격으로 전·현직 임직원의 이름, 사번, 소속 부서, 과거 내선번호가 유출됐다고 17일 확인했다. 인터넷망의 유자격공급자관리시스템 웹페이지 인증 취약점이 악용됐으며, 원전 제어망과 내부 업무망은 물리적으로 분리돼 영향이 없다고 밝혔다.",
+    "산업인력공단은 12월 18일 NCS와 직무능력은행 홈페이지에서 정상 인증 없이 고객 정보에 접근한 정황을 확인했다. 아이디, 성명, 성별, 생년월일, 이메일, 주소, 전화번호, 휴대전화번호, 직책 등 9개 항목이 유출됐고 주민등록번호는 포함되지 않았다.",
+    "두 기관은 공격 IP를 차단하고 피해자에게 개별 통지했으며 조사를 진행 중이다. 유출 정보는 취업이나 직업훈련 기관을 사칭한 스미싱, 보이스피싱, 표적 피싱에 악용될 수 있어 외부 인증체계와 개인정보 접근통제 점검이 시급하다. 두 공격의 동일 주체 여부는 아직 확인되지 않았다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
+   "sent": true
   }
  },
- "last_sent": "2026-12-20"
+ "last_sent": "2026-12-21"
 }
