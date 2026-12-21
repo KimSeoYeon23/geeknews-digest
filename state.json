@@ -1,103 +1,5 @@
 {
  "items": {
-  "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts": {
-   "id": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-   "title": "NVIDIA Nemotron 3.5 Transcribe 아랍어 음성인식: 프롬프트 언어가 중요한 이유",
-   "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-   "published": "2026-12-18T14:00:13+09:00",
-   "summary": [
-    "NVIDIA Nemotron 3.5 Transcribe는 음성 인코더와 언어모델을 결합한 지시 따르기형 음성인식 모델이라, 사용자가 입력한 텍스트 지시문이 전사 결과의 형식과 문자 체계에 직접 영향을 준다. 아랍어는 표준 아랍어(MSA)와 지역 방언이 섞여 있고 표기 기준도 다양해서 지시문의 영향이 특히 두드러진다.",
-    "SADA 테스트셋 6,189개 클립에서 오디오, 모델 가중치, 디코딩 설정, 채점 방식을 고정하고 지시문만 바꿔 비교한 결과, 아랍어 지시문의 단어 오류율(WER)은 45.27%로 영어 지시문의 56.55%보다 11.28%p 낮았다. 문자 오류율(CER)은 38.00%에서 24.85%로 떨어졌고, 비아랍 문자 위주로 출력된 클립은 2,317개에서 422개로 줄었다.",
-    "한 아랍어 녹음에서 영어 지시문은 타밀 문자로 된 텍스트를 출력했지만, 아랍어 지시문은 정규화 후 기준 전사와 일치하는 결과를 냈다. Open Universal Arabic ASR Leaderboard의 6개 테스트셋 전체에서도 아랍어 지시문의 오류율이 낮았으나 두 실행의 하드웨어가 달라 수치 해석에는 주의가 필요하다."
-   ],
-   "source": "HF",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210348": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210348",
-   "title": "씨이랩, 한전기술지주 ‘직류 전력 기반 AI 데이터센터 협의체’ 합류",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210348",
-   "published": "2026-12-18T13:31:41+09:00",
-   "summary": [
-    "씨이랩(대표 윤세혁·채정환)이 한전기술지주가 추진하는 ‘직류 전력 기반 AI 데이터센터 협의체’에서 GPU 인프라 분야를 맡는다고 18일 밝혔다. 앞서 17일 전남 나주에서 열린 ‘직류기반 AI 데이터센터 기술사업화 워크숍’에 참여해 구체적인 역할을 공유했다.직류 배전은 AI 데이터센터의 전력 효율을 높일 수 있는 방식이다. 교류(AC)로 들어온 전기를 서버에서 쓰는 직류(DC)로 바꾸는 과정에서 여러 차례 변환을 거치는데, 직류 배전은 이 단계를 줄여 전력 손실과 발열을 낮춘다. 글로벌 AI 반도체와 서버 업계도 800V 같은 고"
-   ],
-   "source": "데일리시큐",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210347": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210347",
-   "title": "투라인클라우드 ‘HyperDex’, GS인증 1등급 획득...보안형 DaaS 시장 공략",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210347",
-   "published": "2026-12-18T13:23:02+09:00",
-   "summary": [
-    "투라인클라우드가 멀티클라우드 기반 DaaS(서비스형 데스크톱) 플랫폼 ‘HyperDex(하이퍼덱스)’로 한국정보통신기술협회(TTA) GS인증 1등급을 획득했다고 18일 밝혔다. 앞서 인증을 받은 ‘Turaco’, ‘MSAP.ai’에 이어 주요 솔루션 3종이 GS인증 1등급을 확보하게 됐다.생성형 AI와 클라우드 업무 서비스가 늘어나면서 보안과 업무 유연성을 동시에 챙기는 환경이 요구되고 있다. 공공 분야에서는 국가 망 보안체계(N2SF)에 따라 업무정보 중요도별 보안 통제가 강조되고 있으며, 금융권은 올해 4월부터 일정 보안 요건을"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 2,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210346": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210346",
-   "title": "크라우드스트라이크, AWS와 전략적 협력 확대...AI 보안 체계 강화",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210346",
-   "published": "2026-12-18T13:14:10+09:00",
-   "summary": [
-    "크라우드스트라이크가 라스베이거스에서 열린 ‘AWS 리인벤트 2026’에서 AWS와의 전략적 협력 확대를 발표했다. 수십억 달러 규모의 약정을 바탕으로 기술, 투자, 시장 진출 전략을 하나로 묶어 AI 도입 환경의 보안을 강화하는 것이 목표다.",
-    "크라우드스트라이크는 AWS 클라우드 인프라 투자를 늘리고, AWS는 보안 플랫폼 ‘팰컨(Falcon)’에 대한 투자를 확대한다. 크라우드스트라이크는 AWS 마켓플레이스 누적 판매액 50억 달러를 돌파했고, ‘2026 AWS 파트너 어워드’에서 5개 부문을 수상했으며, 아마존은 자사 사이버보안 표준으로 팰컨을 사용 중이다.",
-    "AWS는 프런티어 AI 위험에 대응하는 업계 연합 ‘프로젝트 퀼트웍스’에 클라우드 인프라를 제공하고, AI 에이전트 보안 솔루션 ‘팰컨 가디언’의 설계 파트너로 참여했다. 팰컨 가디언은 공격이 기업 전체로 퍼지기 전에 실행 지점에서 차단하며, 기업은 AWS에서 운영하는 AI와 에이전트를 더 안전하게 보호할 수 있게 된다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210345": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210345",
-   "title": "이글루코퍼레이션, 자율형 SOC 구현 AI 플랫폼 시제품 개발 완료",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210345",
-   "published": "2026-12-18T13:06:08+09:00",
-   "summary": [
-    "AI를 악용한 사이버 공격이 정교해지고 보안 이벤트가 급증하면서, 규칙 중심의 기존 보안 체계와 부족한 보안 인력으로는 늘어나는 경보와 반복 분석 업무를 감당하기 어려워졌다. 이에 AI 에이전트가 탐지부터 대응까지 직접 수행하는 에이전틱 SOC로 전환해야 한다는 요구가 커지고 있다.",
-    "이글루코퍼레이션은 KISA의 ‘2026년 AI 보안 유망기업 육성 지원사업’을 통해 사이버보안 에이전틱 AI 플랫폼 ‘에어 웍스(AiR works)’ 시제품 개발을 마쳤다. 이 플랫폼은 단일 환경에서 조직에 필요한 AI 에이전트를 만들고 관리하며, 에이전트끼리 협업해 보안 업무를 단계별로 처리하도록 설계됐다.",
-    "에어 웍스는 기존 보안시스템과 연동해 위협 해석, 위험도 판단, 대응방안 도출을 지원하며, 보안 지식 검색, 실행 이력 모니터링, 권한 관리 기능을 갖췄다. 회사는 기능 고도화와 GS인증을 거쳐 내년 1분기 정식 출시하고 조직별 자율형 SOC 구축을 돕겠다는 계획이다."
-   ],
-   "source": "데일리시큐",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210344": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210344",
-   "title": "레드햇, 양자컴퓨팅 위협 대비 무상 컨설팅 제공",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210344",
-   "published": "2026-12-18T13:02:47+09:00",
-   "summary": [
-    "레드햇(Red Hat)이 기업이 운영하는 인프라의 양자내성암호 도입 수준을 점검하는 무상 서비스 '양자내성암호 준비도 진단'을 18일 출시했다. 레드햇 컨설팅이 제공하는 이 서비스는 양자컴퓨팅 시대에 대비해 기업이 실질적인 암호화 전환 계획을 세우도록 돕는다.오류 내성 양자컴퓨터는 아직 개발 중이지만, 현재 암호화된 통신 데이터를 미리 수집해 둔 뒤 향후 양자컴퓨터가 발전하면 해독하는 '선수집 후복호화' 공격은 이미 시작됐다. 미국 국가안보국(NSA) 등 미국 정부도 양자내성암호로의 빠른 전환을 요구하는 중이다. 운영체제와 미들웨어"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 2,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39206": {
-   "id": "https://news.hada.io/topic?id=39206",
-   "title": "Magnolia, 유럽에서 운영하는 무료 양자내성 인증기관(CA)",
-   "link": "https://news.hada.io/topic?id=39206",
-   "published": "2026-12-18T13:33:00+09:00",
-   "summary": [
-    "Geomys가 별도 가입 없이 ACME로 전 세계에 머클 트리 인증서 (MTC)를 무료로 발급할 공개 인증기관 Magnolia를 구축 중임",
-    "양자내성 서명과 공개키의 크기로 인한 웹 인증 인프라의 부담을 줄이기 위해 주요 브라우저 모두 MTC 방식 을 지지함"
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
   "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html": {
    "id": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
    "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
@@ -124,19 +26,6 @@
    "score": 5,
    "sent": true
   },
-  "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html": {
-   "id": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
-   "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
-   "link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
-   "published": "2026-12-18T14:18:19+09:00",
-   "summary": [
-    "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including four critical issues that could be exploited to execute arbitrary code on the system. The vulnerabilities are listed below - CVE-2026-149556 (CVSS score: 9.3) - A heap out-of-bounds memory access vulnerability in the SVGA device"
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
   "https://www.dailysecu.com/news/articleView.html?idxno=210351": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210351",
    "title": "행사장비 렌탈 플랫폼 ‘한칸’ 해킹…고객정보·입점업체 정산계좌까지 유출",
@@ -157,19 +46,6 @@
    "published": "2026-12-18T14:43:51+09:00",
    "summary": [
     "골프존그룹 계열사인 골프존카운티와 골프존클라우드에서 잇따라 해킹 사고가 발생해 고객 개인정보가 유출됐을 가능성이 확인됐다. 이름과 휴대전화번호뿐 아니라 골프장 이용 일정, 동반자, 경기 스코어 등 개인의 활동 내역까지 노출됐을 가능성이 제기됐다.특히 골프존카운티는 지난 1일 자체 서버 침해사고를 겪은 데 이어 외부 서비스 제공사인 골프존클라우드의 서버 침해로 추가 개인정보 유출 가능성을 확인했다.◇골프존카운티, 자체 서버 침해 이어 외부 서비스 통한 2차 피해 우려앞서 데일리시큐가 지난 4일 단독 보도한 골프존카운티 해킹 사고와 관"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210349": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210349",
-   "title": "상상인플러스저축은행 해킹 피해 확대…고객 통장 비밀번호까지 유출",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210349",
-   "published": "2026-12-18T14:13:55+09:00",
-   "summary": [
-    "상상인플러스저축은행이 지난 11월 발생한 해킹 사고와 관련해 고객의 통장 비밀번호까지 유출된 사실을 추가로 파악한 것으로 알려졌다. 사고 초기에는 금융거래 인증정보가 유출되지 않았다고 밝혔으나 후속 조사에서 통장 비밀번호 유출 사실이 드러나면서 고객들의 금융 피해 우려가 커지고 있다.상상인플러스저축은행은 지난 16일 고객의 통장 비밀번호 유출 사실을 추가로 파악하고 18일 고객들에게 관련 사실을 안내하며 비밀번호 변경을 당부했다.현재까지 파악된 유출 정보는 △성명 △사용자 아이디(ID) △계좌번호 △통장 비밀번호(4자리) 등이다."
    ],
    "source": "데일리시큐",
    "cat": "security",
@@ -317,19 +193,6 @@
    "cat": "security",
    "score": 5,
    "sent": true
-  },
-  "https://meet.hn": {
-   "id": "https://meet.hn",
-   "title": "The Hacker News community in your city",
-   "link": "https://meet.hn",
-   "published": "2026-12-18T13:55:30+09:00",
-   "summary": [
-    "Previously: Show HN: Meet.hn – Meet the Hacker News community in your city - https://news.ycombinator.com/item?id=41539125 - Sept 2024 (372 comments) Comments URL: https://news.ycombinator.com/item?id=50947153 Points: 234 # Comments: 56"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210353": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210353",
@@ -816,21 +679,6 @@
    "cat": null,
    "score": 0,
    "sent": false
-  },
-  "https://www.gr.inc/releases/relic": {
-   "id": "https://www.gr.inc/releases/relic",
-   "title": "Relic-Y2K, 1999년 12월 31일까지의 데이터로 학습된 시점 고정 언어 모델",
-   "link": "https://www.gr.inc/releases/relic",
-   "published": "2026-12-18T13:32:10+09:00",
-   "summary": [
-    "GR이 지식 컷오프를 1999년 12월 31일로 둔 언어 모델 Relic-Y2K-20B-Chat을 공개했다. 이 모델은 고정된 날짜 이전 텍스트만으로 사전 학습되어, 21세기 이후의 결과를 보지 않은 상태에서 예측과 과학 이론을 검증할 수 있다.",
-    "모델은 Hugging Face에서 오픈 웨이트로 내려받을 수 있고, ChatY2K에서 체험하거나 GR API로 사용할 수 있다. API 가격은 입력 100만 토큰당 0.10달러, 출력 100만 토큰당 0.30달러다.",
-    "GR은 예측이나 이론이 검증되기까지 걸리는 시간이 핵심 변수라고 보고, 이를 과거 기록으로 즉시 검증하는 방식을 제시한다. 다만 Relic-Y2K는 아직 대규모 과학적 발견을 할 수준이 아니며, 오래된 Llama 모델에 가까운 성능을 보인다는 수준이다. 기술 보고서는 새해에 공개될 예정이다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
   },
   "https://news.hada.io/topic?id=39240": {
    "id": "https://news.hada.io/topic?id=39240",
@@ -4884,6 +4732,271 @@
    "source": "KISA",
    "cat": "security",
    "score": 5,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39409": {
+   "id": "https://news.hada.io/topic?id=39409",
+   "title": "Ruby 4.1, 역대 가장 메모리 효율적인 Ruby 버전",
+   "link": "https://news.hada.io/topic?id=39409",
+   "published": "2026-12-21T13:03:10+09:00",
+   "summary": [
+    "Ruby 4.1.0-preview2 의 railsbench 메모리 사용량은 96MB 로, Ruby 4.0보다 18.4MB 줄어 벤치마크가 지원하는 Ruby 3.2 이후 최저치를 기록함",
+    "대부분의 Rails 애플리케이션에서 메모리를 가장 많이 차지하는 명령어 시퀀스 의 내부 데이터 구조를 최적화해 railsbench에서 13MB 를 절감함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39408": {
+   "id": "https://news.hada.io/topic?id=39408",
+   "title": "Anthropic, 새 AI 모델 사전학습에 Claude 활용 막기로",
+   "link": "https://news.hada.io/topic?id=39408",
+   "published": "2026-12-21T12:48:04+09:00",
+   "summary": [
+    "Anthropic의 차세대 Opus 는 모델 규모와 관계없이 LLM 사전학습 데이터, 토크나이저, 모델 아키텍처, 옵티마이저, 스케일링 관련 작업을 차단할 예정임",
+    "Anthropic은 더 적은 연산 자원으로 강력한 모델을 개발할 수 있게 하는 알고리듬 개선 이 AI 칩보다 확산을 통제하기 어렵다고 판단함"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39407": {
+   "id": "https://news.hada.io/topic?id=39407",
+   "title": "Anthropic의 최종 목표: 법으로 강제하고 암호학으로 검증하는 AI 가드레일",
+   "link": "https://news.hada.io/topic?id=39407",
+   "published": "2026-12-21T12:45:04+09:00",
+   "summary": [
+    "Anthropic은 AI 기업의 안전 약속에 의존하는 대신, 외부에서 어떤 모델을 실행했고 안전 규정을 지켰는지 독립적으로 검증 할 수 있는 기술과 제도를 구축하려는 것으로 보임",
+    "FlashProve 는 영지식 증명으로 모델의 가중치와 구조를 공개하지 않고도 지정된 모델을 실행하고 필수 안전 검사를 수행했음을 증명하지만, 검사 자체의 효과까지 보장하지는 않음"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39406": {
+   "id": "https://news.hada.io/topic?id=39406",
+   "title": "잘 가, Anthropic - Claude Ultra 구독을 모두 해지하는 이유",
+   "link": "https://news.hada.io/topic?id=39406",
+   "published": "2026-12-21T12:42:04+09:00",
+   "summary": [
+    "Claude에 5,945.90달러 를 쓴 사용자가 Anthropic의 최근 발표를 계기로 Claude Ultra 구독을 모두 해지 하고 데이터를 내보낸 뒤 앱을 삭제하기로 함",
+    "최첨단 AI를 이용하는 가치가 비용보다 크다고 여겨 상당한 불편을 감수해 왔지만, 이번에는 분노를 넘어 강한 거부감 을 느낌"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39405": {
+   "id": "https://news.hada.io/topic?id=39405",
+   "title": "Show GN: Mac 없이 Windows PC로 MuseDive 페어링하기 - 안드로이드 폰을 Meta Muse로 조작",
+   "link": "https://news.hada.io/topic?id=39405",
+   "published": "2026-12-21T12:22:57+09:00",
+   "summary": [
+    "MuseDive for Android는 내 Meta Muse가 내 안드로이드 폰을 직접 조작하게 해 주는 오픈소스 앱임(원 제작자 notef-neighbor, Apache 2.0) 화면 글자 읽기, 탭·스와이프, 글자 입력, 앱 열기를 접근성 서비스로 실행함",
+    "문제는 같은 폰에서 페어링하려면 Mac이 필요했다는 점임 Muse 앱은 블루투스 LE로 가젯을 등록하는데, 폰은 자기 블루투스를 외부 기기로 찾을 수 없음"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://twitter.com/macintogdev/status/2134722652149358923": {
+   "id": "https://twitter.com/macintogdev/status/2134722652149358923",
+   "title": "Anthropic designed Rattle to prevent ML research",
+   "link": "https://twitter.com/macintogdev/status/2134722652149358923",
+   "published": "2026-12-21T12:09:08+09:00",
+   "summary": [
+    "Article URL: https://twitter.com/macintogdev/status/2134722652149358923 Comments URL: https://news.ycombinator.com/item?id=50984921 Points: 113 # Comments: 41"
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned": {
+   "id": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+   "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
+   "link": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+   "published": "2026-12-21T10:58:31+09:00",
+   "summary": [
+    "Article URL: https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned Comments URL: https://news.ycombinator.com/item?id=50984235 Points: 127 # Comments: 59"
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/": {
+   "id": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+   "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+   "link": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+   "published": "2026-12-21T10:45:19+09:00",
+   "summary": [
+    "Article URL: https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/ Comments URL: https://news.ycombinator.com/item?id=50984133 Points: 115 # Comments: 67"
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens": {
+   "id": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+   "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+   "link": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+   "published": "2026-12-21T09:22:16+09:00",
+   "summary": [
+    "Article URL: https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens Comments URL: https://news.ycombinator.com/item?id=50983461 Points: 107 # Comments: 39"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210405": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210405",
+   "title": "산업부·과기정통부, 사이버침해 기술유출 대응 TF 출범…국가핵심기술 보유기업 집중 점검",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210405",
+   "published": "2026-12-21T14:12:57+09:00",
+   "summary": [
+    "정부가 인공지능(AI)을 활용한 해킹과 사이버침해로부터 국가핵심기술을 보호하기 위해 민관 합동 대응체계를 가동한다. 국가핵심기술을 보유한 기업뿐 아니라 주요 협력사까지 점검 대상에 포함해 산업 공급망 전반의 보안 취약점을 파악하고 개선한다는 방침이다.산업통상부(장관 김정관)와 과학기술정보통신부는 21일 박동일 산업부 차관을 단장으로 하는 ‘사이버침해 기술유출 대응 태스크포스(TF)’를 출범한다고 밝혔다.최근 AI를 활용한 사이버공격이 고도화되는 가운데 기업의 AI·클라우드 도입과 국내외 사업장 및 협력사 간 정보시스템 연결이 확대되"
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210404": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210404",
+   "title": "티머니모빌리티 해킹 여파…서울시 바로녹색결제 결제정보 유출",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210404",
+   "published": "2026-12-21T14:06:41+09:00",
+   "summary": [
+    "티머니모빌리티의 전자지급결제대행(PG) 시스템 해킹 사고로 서울시 교통시설 자동결제 서비스인 ‘바로녹색결제’ 이용자의 결제정보 252건이 유출된 것으로 확인됐다.서울시는 바로녹색결제 공식 홈페이지를 통해 결제대행사인 티머니모빌리티에서 발생한 결제정보 유출 사실을 공지했다. 서울시 자체 시스템에서 발생한 정보유출 사고는 아니라고 설명했다.바로녹색결제는 차량번호와 결제수단을 사전에 등록하면 공영주차장 이용료와 유료도로 통행료 등 교통시설 이용요금을 자동으로 결제할 수 있는 서비스다.■ 결제정보 252건 유출…피해 이용자 개별 통지공지에"
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210403": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210403",
+   "title": "[이혁중 CISO 칼럼] 닫힌 금고에서 보이지 않는 신뢰까지: 다시 금융보안을 묻는 이유",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210403",
+   "published": "2026-12-21T14:01:17+09:00",
+   "summary": [
+    "1990년대 후반, 정확히는 1999년 처음 정보보호 현장에 발을 들였을 때 금융보안의 해법은 명쾌했습니다. ‘더 두꺼운 벽을 쌓고, 더 단단한 자물쇠를 채우는 것’이었다. 메인프레임과 전용선으로 묶인 닫힌 네트워크 안에서 외부와의 접점을 최소화하는 것만이 고객의 자산을 지키는 유일한 길이라 믿었다. 그 당시 인터넷 뱅킹이 처음 시작될 때 지점에서 폐쇄망을 쓰는 PC로 고객에게 어떻게 서비스를 소개하느냐는 것이 화두였으니 말이다. 그러나 최소화된 외부 접점 전략은 꽤 오랫동안 유효했다. 물리적 경계가 곧 보안의 경계였던 시절이다.하"
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 2,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210402": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210402",
+   "title": "갓루트, 레드팀·글로벌 화이트해커·OffSec 교육 연계…오펜시브 보안 사업 강화",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210402",
+   "published": "2026-12-21T13:24:23+09:00",
+   "summary": [
+    "사이버보안 전문기업 갓루트(대표 윤웅)가 기존 레드팀·모의해킹 서비스에 글로벌 화이트해커 기반 상시 취약점 점검과 실전형 보안 교육을 결합한 통합 오펜시브 보안 사업을 강화한다.2022년 1월 설립된 갓루트는 전체 임직원 42명 가운데 23명(55%)이 레드팀 전문 인력이다. 마이터 어택 기반 자체 방법론인 ‘G-KillChain’을 활용해 초기 침투부터 권한 상승, 내부 이동, 핵심 자산 접근까지 실제 공격자 관점에서 기업의 보안 취약점을 검증한다.2025년 매출은 40억 4천만원으로 3년 만에 7.5배 성장했으며, 2025~20"
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 2,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210401": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210401",
+   "title": "시트릭스, 넷스케일러·VDI에 양자내성암호 적용…단계적 전환 지원",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210401",
+   "published": "2026-12-21T13:19:19+09:00",
+   "summary": [
+    "시트릭스(Citrix)는 넷스케일러(NetScaler)와 가상 데스크톱 인프라(VDI)에 양자내성암호(PQC)를 적용하고, 향후 전자서명과 인증서, 펌웨어 무결성 검증으로 적용 범위를 확대하는 로드맵을 21일 공개했다.이번 기술 적용은 공격자가 암호화된 데이터를 미리 수집한 뒤 향후 양자컴퓨터를 이용해 해독하는 ‘선 수집 후 해독(HNDL·Harvest Now, Decrypt Later)’ 위협에 대응하기 위한 것이다.넷스케일러는 14.1.51 이상 버전부터 기존 키 교환 방식인 X25519와 미국 국립표준기술연구소(NIST)의 양"
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210400": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210400",
+   "title": "엑스게이트, QKD 연동 양자보안 VPN 실증 완료…TTA 시험성적서 획득",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210400",
+   "published": "2026-12-21T13:14:50+09:00",
+   "summary": [
+    "네트워크 보안 전문기업 엑스게이트(대표 주갑수)가 양자키분배(QKD) 인프라와 기존 상용 네트워크 보안장비를 연동한 양자보안 가상사설망(VPN) 실증에 성공했다.엑스게이트는 개방형 양자 테스트베드 시험망에서 자사 양자VPN과 QKD 인프라를 연동한 통신 시험을 완료하고 한국정보통신기술협회(TTA)로부터 시험성적서(TTA-26-04142)를 발급받았다고 21일 밝혔다.이번 시험은 기존 양자VPN에 적용된 양자내성암호(PQC)와 양자난수생성기(QRNG)에 QKD 연동 기술을 추가해 세 가지 양자보안 기술이 결합된 환경에서 실제 암호화"
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 2,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210399": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210399",
+   "title": "지란지교소프트, 생성형 AI 정보유출 방지 솔루션 ‘AX필터 2.0’ 조달 등록",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210399",
+   "published": "2026-12-21T13:12:32+09:00",
+   "summary": [
+    "지란지교소프트(대표 박승애, 유병완)는 생성형 AI 정보유출 방지 솔루션 ‘AX필터 2.0’이 조달청과 제3자단가계약을 체결하고 디지털서비스몰에 등록됐다고 21일 밝혔다.공공기관의 생성형 AI 활용이 확대되면서 개인정보와 내부 업무자료 등 민감정보가 외부 AI 서비스로 전송되는 것을 방지하는 보안 기술의 중요성이 커지고 있다. 지란지교소프트는 이번 조달 등록을 통해 공공기관의 생성형 AI 보안 솔루션 도입을 지원하고 관련 시장을 확대할 계획이다.계약 기간은 2026년 12월 14일부터 2029년 12월 13일까지 3년이다. 납품요구"
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 1,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210398": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210398",
+   "title": "MS IIS 취약점 패치 공개 수시간 만에 대규모 공격…전 세계 1,000개 이상 조직 겨냥",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210398",
+   "published": "2026-12-21T13:08:56+09:00",
+   "summary": [
+    "마이크로소프트가 인터넷 정보 서비스(IIS)의 보안 취약점을 해결하기 위한 업데이트를 공개한 지 불과 수시간 만에 전 세계 1,000개 이상 조직을 겨냥한 대규모 사이버 공격이 발생했다. 공격자들은 기업이 보안 패치를 검증하고 실제 시스템에 적용하기까지 발생하는 시간적 공백을 노렸다.카스퍼스키(Kaspersky)는 자사 위협 연구팀이 12월 9일 오전 9시(UTC·한국시간 오후 6시)경부터 전 세계 1,000개 이상 조직에서 마이크로소프트 IIS 취약점 ‘네메시스(NemesIIS·CVE-2026-142748)’를 악용한 공격 활동을"
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210397": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210397",
+   "title": "로그프레소, XDR 플랫폼 ‘소나 5.0’ CC인증 획득…공공시장 공략 강화",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210397",
+   "published": "2026-12-21T13:05:34+09:00",
+   "summary": [
+    "통합보안 전문기업 로그프레소(대표 양봉열)는 AI 기반 확장 탐지 및 대응(XDR) 플랫폼 ‘로그프레소 소나 5.0(Logpresso Sonar 5.0)’이 통합보안관리제품 분야에서 EAL2 등급의 국내용 CC인증을 획득했다고 21일 밝혔다.로그프레소는 이번 인증을 계기로 공공기관 대상 통합보안관리 사업을 확대하고, 자체 개발한 보안 특화 AI 기술을 기반으로 에이전틱 보안관제센터(Agentic SOC) 구축 사업에도 속도를 낼 계획이다.CC인증은 정보보호제품의 보안 기능과 신뢰성을 공통평가기준(Common Criteria)에 따라"
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 1,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210396": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210396",
+   "title": "포티넷, 아르텍스·오픈AI 모델로 AI 해킹 실험…“기존 공격 도구 중심 탐지 한계”",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210396",
+   "published": "2026-12-21T13:02:51+09:00",
+   "summary": [
+    "AI 에이전트가 공격에 필요한 도구를 직접 제작하고 공격 실패 시 새로운 방법을 찾아 재시도하는 등 사이버 공격의 자동화 수준이 높아지고 있다. 기존에 알려진 악성코드나 해킹 도구의 특성을 기반으로 하는 탐지 방식만으로는 이 같은 공격에 효과적으로 대응하기 어려울 수 있다는 분석이 나왔다.포티넷(Fortinet)은 기업 내부망을 구현한 액티브 디렉터리(Active Directory, AD) 테스트 환경에서 오픈AI(OpenAI)의 데이브레이크 레드(Daybreak Red) 모델과 자율 침투테스트 플랫폼 아르텍스(ARTEX)를 각각"
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210395": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210395",
+   "title": "나루씨큐리티, ‘글로벌 팁스’ 선정…74억 5천만원 투입해 AI 자율방어 기술 개발",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210395",
+   "published": "2026-12-21T13:00:24+09:00",
+   "summary": [
+    "사이버위협관리 전문기업 나루씨큐리티(대표 김혁준)가 인공지능(AI) 기반 사이버 공격에 대응하는 자율형 보안관제 기술 개발에 본격 착수한다. 숙련된 보안 전문가의 판단과 침해사고 대응 경험을 AI로 구현해 위협 탐지부터 분석, 격리, 복구까지 자동화하고 글로벌 시장으로 사업을 확대한다는 전략이다.나루씨큐리티는 중소벤처기업부의 투·융자 연계 연구개발(R&D) 지원 사업인 ‘2026 글로벌 팁스(Global TIPS)’ 일반형 과제에 선정됐다고 21일 밝혔다.글로벌 팁스는 민간 투자와 정부의 연구개발 지원을 연계해 기술 경쟁력을 갖춘"
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 2,
    "sent": false
   }
  },
