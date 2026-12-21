@@ -1,135 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=39200": {
-   "id": "https://news.hada.io/topic?id=39200",
-   "title": "Keycloak 인증 우회 및 계정 탈취 취약점",
-   "link": "https://news.hada.io/topic?id=39200",
-   "published": "2026-12-18T10:10:35+09:00",
-   "summary": [
-    "Keycloak에서 인증을 우회하고 계정을 탈취할 수 있는 취약점이 보고되었다. Keycloak은 SSO와 사용자 인증을 담당하는 오픈소스 인증 서버라서 이 취약점은 연동된 여러 서비스에 영향을 줄 수 있다.",
-    "본문에는 CVE 번호, 영향받는 버전, 공격 조건, 패치 버전이 제시되지 않아 구체적인 범위는 확인되지 않는다.",
-    "Keycloak을 인증 서버로 운영하는 조직은 사용 중인 버전을 점검하고, 공개된 보안 업데이트를 적용할 필요가 있다."
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39199": {
-   "id": "https://news.hada.io/topic?id=39199",
-   "title": "초기 스타트업은 언제부터 광고비를 써야 할까?",
-   "link": "https://news.hada.io/topic?id=39199",
-   "published": "2026-12-18T10:10:03+09:00",
-   "summary": [
-    "HubSpot에서 10년간 유료 광고를 맡았던 렉스 겔브는 목표 고객을 정하고 그 고객들이 제품을 계속 쓰는지 확인한 뒤 광고를 시험해 보라고 권함",
-    "제품 시장 적합성(PMF)을 찾기 전에도 제품 사용 방식을 관찰하고 인터뷰할 사람을 빠르게 모으려는 목적이라면 광고비를 사용자 조사 비용 으로 쓸 수 있음"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=39198": {
-   "id": "https://news.hada.io/topic?id=39198",
-   "title": "회사를 좋은 조건에 팔려면, 팔지 않아도 되는 회사를 만들어라",
-   "link": "https://news.hada.io/topic?id=39198",
-   "published": "2026-12-18T10:00:05+09:00",
-   "summary": [
-    "Smart Bear를 매각하고 WP Engine에서 여러 회사를 인수한 제이슨 코언 은 인수 제안이 한 번도 오지 않아도 계속 운영하고 싶은 회사를 만들라고 조언함",
-    "매출과 이익이 꾸준히 늘면 창업자가 마음에 들지 않는 인수 제안을 거절할 수 있어 가격 협상에서 유리함"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=39197": {
-   "id": "https://news.hada.io/topic?id=39197",
-   "title": "Amazon Chronos-3 - 앞으로 일어날 일을 자연어로 알려줄 수 있는 시계열 예측 AI 모델",
-   "link": "https://news.hada.io/topic?id=39197",
-   "published": "2026-12-18T09:40:02+09:00",
-   "summary": [
-    "과거의 매출, 서버 부하, 전력 소비량 등 시간에 따라 변하는 데이터를 기반으로 별도의 학습 없이 미래 수치를 예측 하는 시계열 파운데이션 모델",
-    "이번 버전에서는 과거 데이터만으로는 알 수 없는 미래의 사건이나 예정된 변화를 자연어로 설명해 예측에 반영 가능 예를 들어 “다른 리전으로 우회했던 트래픽이 1월 31일 정오부터 3시간에 걸쳐 복귀할 예정”이라고 알려주고 서버 CPU 수요를 예측"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 5,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39196": {
-   "id": "https://news.hada.io/topic?id=39196",
-   "title": "Mister Download Manager - 오픈소스로 구현한 Internet Download Manager 대체재",
-   "link": "https://news.hada.io/topic?id=39196",
-   "published": "2026-12-18T09:30:02+09:00",
-   "summary": [
-    "오랫동안 사용돼 온 다운로드 가속기 Internet Download Manager(IDM) 의 사용 경험을 Rust로 처음부터 새롭게 구현",
-    "기존 IDM에 익숙한 다운로드 목록, 카테고리, 진행 상황 창, 브라우저 연동 기능 제공"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=39195": {
-   "id": "https://news.hada.io/topic?id=39195",
-   "title": "Fish Audio, 맞장구와 끼어들기를 구분하는 실시간 음성 모델 Realtime1-Mini 공개",
-   "link": "https://news.hada.io/topic?id=39195",
-   "published": "2026-12-18T09:20:03+09:00",
-   "summary": [
-    "Fish Audio가 통화 음성을 직접 듣고 답변하거나 외부 도구를 호출하는 실시간 음성 모델 Realtime1-Mini의 핵심 모델 2종과 가중치를 공개했다. 기존 음성 AI가 말을 끊지 못하거나 맞장구를 질문으로 오해하던 문제를 겨냥한 것이다.",
-    "상대가 맞장구를 치면 설명을 이어가고, 말을 끊고 질문하면 말을 멈추는 양방향 대화를 지원한다. 320ms마다 상대 발화가 끝났는지 판단해 답변을 미리 준비하고, 상대가 말을 이어가면 준비한 답변을 폐기한다.",
-    "OpenAI Realtime API와 호환되어 기존 연동 코드를 활용할 수 있으며, 이용료는 세션 1시간당 1.20달러이고 초 단위로 과금된다. 발화 종료와 맞장구 감지 성능은 한국어를 포함한 10개 언어에서 측정됐지만, 전체 통화 성능은 영어로만 평가된 것으로 보인다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210336": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210336",
-   "title": "외교부, 해외안전여행 앱 여권번호 수집 중단…개인정보 보관기간 2년서 72시간으로 단축",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210336",
-   "published": "2026-12-18T09:10:36+09:00",
-   "summary": [
-    "외교부가 해외안전여행 앱 ‘동행’의 개인정보 유출 위험을 줄이기 위해 이용약관을 개정하고 2026년 12월 18일부터 적용한다. 여행일정 등록 서비스에서 개인정보 수집을 줄이고 보관기간을 단축하는 조치다.",
-    "여권번호가 수집 항목에서 제외되며, 개인정보 보유 및 이용기간은 기존 2년에서 여행일정 종료 후 72시간 이내로 줄어든다. 이미 수집된 정보는 목적이 달성된 이용자 기준으로 여권번호 등 고유식별정보를 포함해 18일자로 삭제된다.",
-    "다른 법령에 따라 보존 의무가 있는 정보는 삭제 대상에서 제외된다. 외교부는 침해사고나 유출 정황은 언급하지 않았으며, 이번 조치는 최근 공공기관과 민간기업 대상 사이버 공격이 잇따르는 상황에서 장기 보관에 따른 보안 위험을 줄이는 목적으로 해석된다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39203": {
-   "id": "https://news.hada.io/topic?id=39203",
-   "title": "PHP 레거시 문자셋 셸 이스케이프 우회로 명령어 주입 가능 (CVE-2026-128988)",
-   "link": "https://news.hada.io/topic?id=39203",
-   "published": "2026-12-18T10:33:47+09:00",
-   "summary": [
-    "PHP가 멀티바이트 문자에 포함된 셸 특수문자를 제대로 이스케이프하지 못해, 인증되지 않은 공격자가 PHP 프로세스 권한으로 임의 명령을 실행할 수 있는 치명적 취약점이다. 요청 데이터를 mail()의 다섯 번째 인자로 넘기거나 escapeshellcmd()로 처리한 뒤 셸 명령을 실행하는 애플리케이션이 주요 공격 대상이다.",
-    "PHP나 셸 중 한쪽이라도 GBK, GB18030, Big5, Shift_JIS 계열 등 특정 문자셋을 사용하면 노출될 수 있다. 반대로 양쪽 모두 C 또는 UTF-8 로케일을 쓰면 확인된 공격 조건이 성립하지 않는다.",
-    "취약한 코드는 PHP 5.2.6에서 처음 도입된 것으로 전해졌다. 레거시 다국어 인코딩을 쓰는 국내외 웹서비스와 메일 발송 기능을 운영하는 조직은 사용 중인 로케일과 문자셋을 우선 점검해야 한다."
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39201": {
-   "id": "https://news.hada.io/topic?id=39201",
-   "title": "영국, 귀족원을 폐지하고 선출직 상원으로 대체 추진",
-   "link": "https://news.hada.io/topic?id=39201",
-   "published": "2026-12-18T10:13:34+09:00",
-   "summary": [
-    "앤디 번햄 영국 총리가 10개년 국정 계획 을 발표하며, 현 의회 임기 중 입법을 마치고 다음 총선에서 영국의 각 구성국과 지역을 대표하는 상원을 선출하겠다고 밝힘",
-    "버킹엄궁 은 이례적으로 공식 성명을 내고, 개편 절차와 양원 간 관계, 기존 귀족원의 전문성과 법안 심사 기능을 보존하는 방안을 정부와 협의 중이라고 밝힘"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://www.dailysecu.com/news/articleView.html?idxno=210343": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210343",
    "title": "KISIA, 일본·유럽 정보보호 규제 대응 실무 세미나 개최",
@@ -372,19 +242,6 @@
    "cat": "security",
    "score": 5,
    "sent": true
-  },
-  "https://defensesindepth.bio/mathocalypse-tracker/": {
-   "id": "https://defensesindepth.bio/mathocalypse-tracker/",
-   "title": "Mathocalypse Tracker",
-   "link": "https://defensesindepth.bio/mathocalypse-tracker/",
-   "published": "2026-12-18T09:33:39+09:00",
-   "summary": [
-    "Article URL: https://defensesindepth.bio/mathocalypse-tracker/ Comments URL: https://news.ycombinator.com/item?id=50945279 Points: 111 # Comments: 86"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210351": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210351",
@@ -709,20 +566,6 @@
     "GitHub에 공개된 divemakeup은 OpenAI Skydive를 대체하는 약 30MB 규모의 오픈소스 Go 프로젝트다. macOS 14 이상, Windows, Linux를 지원한다. 실시간 음성, 클릭 통과형 화면 주석, 기본 읽기 전용 동작을 특징으로 한다.",
     "BYOK 방식으로 Qwen, Gemini Live, OpenAI, Ollama 모델을 연결할 수 있고 MCP도 지원한다. 저장소에는 cmd, internal, packaging 등 구성과 LICENSE, 서드파티 고지 파일이 포함돼 있다. Hacker News에서 101포인트, 댓글 46개를 기록했다.",
     "본문 정보가 제한적이라 성능이나 보안 감사 결과는 확인되지 않았다. 화면 접근과 음성 입력을 다루므로 도입 전 권한 범위와 기본 읽기 전용 설정을 검토할 필요가 있다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.pi.website/blog/pi1": {
-   "id": "https://www.pi.website/blog/pi1",
-   "title": "Π1: 물리적 자율성의 지평 확장",
-   "link": "https://www.pi.website/blog/pi1",
-   "published": "2026-12-18T09:32:18+09:00",
-   "summary": [
-    "Π1은 pi.website 블로그에 소개된 물리적 자율성 관련 발표로, 원문 링크와 Hacker News 게시 정보만 확인된다. Hacker News에서 110포인트, 댓글 38개를 기록했다.",
-    "본문 내용이 수집되지 않아 기술 구조, 성능 수치, 적용 로봇 종류는 확인되지 않았다. 세부 내용은 원문 블로그에서 직접 확인해야 한다."
    ],
    "source": "HN",
    "cat": "ai",
@@ -3595,19 +3438,6 @@
    "score": 2,
    "sent": true
   },
-  "https://github.com/marcoarment/flame": {
-   "id": "https://github.com/marcoarment/flame",
-   "title": "FLAME: Modified LAME MP3 encoder",
-   "link": "https://github.com/marcoarment/flame",
-   "published": "2026-12-18T10:47:45+09:00",
-   "summary": [
-    "https://mastodon.social/@marcoarment/117804529493248057 Comments URL: https://news.ycombinator.com/item?id=50945868 Points: 116 # Comments: 44"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://www.daniellitt.com/research-preview/": {
    "id": "https://www.daniellitt.com/research-preview/",
    "title": "Claudnt: A chatbot that refuses every request",
@@ -4194,19 +4024,6 @@
    "score": 0,
    "sent": false
   },
-  "https://www.dcaulfield.com/memorisation-chatgpt": {
-   "id": "https://www.dcaulfield.com/memorisation-chatgpt",
-   "title": "We Still Need to Memorise",
-   "link": "https://www.dcaulfield.com/memorisation-chatgpt",
-   "published": "2026-12-18T09:31:00+09:00",
-   "summary": [
-    "Article URL: https://www.dcaulfield.com/memorisation-chatgpt Comments URL: https://news.ycombinator.com/item?id=50945257 Points: 113 # Comments: 52"
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=39359": {
    "id": "https://news.hada.io/topic?id=39359",
    "title": "Show GN: git-ai-lens - AI가 짠 코드, 2주 뒤에 몇 %나 살아남았을까?",
@@ -4699,6 +4516,235 @@
    "cat": "security",
    "score": 4,
    "sent": true
+  },
+  "https://news.hada.io/topic?id=39396": {
+   "id": "https://news.hada.io/topic?id=39396",
+   "title": "연구로 살펴본 코딩 에이전트 오케스트레이션 패턴 5가지와 실전 프롬프트",
+   "link": "https://news.hada.io/topic?id=39396",
+   "published": "2026-12-21T10:20:02+09:00",
+   "summary": [
+    "여러 코딩 에이전트를 함께 쓸 때 작업을 어떻게 나눌지 고민하는 개발자를 위해, Antigravity와 Claude Code 등에서 활용할 수 있는 오케스트레이션 패턴 5가지를 연구 결과와 실전 프롬프트와 함께 정리했다.",
+    "Google과 MIT 연구에 따르면 독립적인 금융 과제를 여러 에이전트가 나눠 풀면 단일 에이전트보다 점수가 최대 80.8% 높았지만, 앞 단계 결과에 의존하는 계획 수립 과제에서는 39~70% 낮았다. 따라서 작업을 독립적으로 나눌 수 있는지가 방식 선택의 핵심 기준이다.",
+    "중요한 코드 변경은 작성한 대화와 분리된 새 대화에서 별도 에이전트가 검증하도록 하는 것이 권장된다. 여러 에이전트가 검토할 때는 관점을 서로 다르게 지정해 같은 실수를 반복하지 않도록 하는 것이 실무적으로 유효하다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39394": {
+   "id": "https://news.hada.io/topic?id=39394",
+   "title": "Netflix가 ‘고스트 광고’로 광고 노출의 순효과를 측정하는 법",
+   "link": "https://news.hada.io/topic?id=39394",
+   "published": "2026-12-21T10:10:02+09:00",
+   "summary": [
+    "Netflix는 광고를 실제로 본 회원과 실험이 아니었다면 같은 광고를 봤을 회원 을 비교해 광고가 브랜드 인식과 구매 행동에 미친 영향을 측정함",
+    "예를 들어 실험군의 20%만 실제로 광고를 봤다면, 실험군 전체를 대조군과 비교해 얻은 효과는 실제 노출 효과의 5분의 1에 그침"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39392": {
+   "id": "https://news.hada.io/topic?id=39392",
+   "title": "Go vs Rust: 컴파일, 메모리 관리, 동시성 처리 방식은 어떻게 다를까?",
+   "link": "https://news.hada.io/topic?id=39392",
+   "published": "2026-12-21T09:50:02+09:00",
+   "summary": [
+    "Go와 Rust는 모두 네이티브 코드로 컴파일되지만, Go는 런타임에 메모리 회수를 맡기고 Rust는 컴파일할 때 소유권을 검사해 실행 파일에 메모리 해제 코드를 넣음",
+    "Laravel Cloud 벤치마크에서 캐시 없이 처음 빌드하는 데 Go는 1분 4초, Rust는 3분 1초가 걸림"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39390": {
+   "id": "https://news.hada.io/topic?id=39390",
+   "title": "AMD의 Venice SoC, 데이터가 흐르는 운하를 따라가다",
+   "link": "https://news.hada.io/topic?id=39390",
+   "published": "2026-12-21T09:43:04+09:00",
+   "summary": [
+    "AMD의 Venice는 소켓당 메모리 대역폭을 대폭 늘려, 9996의 실측 읽기 대역폭이 1.42TB/s 로 이전 세대 Turin 9575F의 약 2.5배에 달함",
+    "Zen 6c와 Zen 6의 CCD당 연결 링크 수 가 달라, 9686F는 DRAM 대역폭을 모두 쓰기 전에 내부 연결망의 한계로 읽기 대역폭이 약 1.25TB/s에서 멈춤"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39388": {
+   "id": "https://news.hada.io/topic?id=39388",
+   "title": "AI로 소프트웨어 개발이 달라져도 변하지 않은 것들",
+   "link": "https://news.hada.io/topic?id=39388",
+   "published": "2026-12-21T09:41:02+09:00",
+   "summary": [
+    "《스태프 엔지니어》의 저자이자 전 Uber·Stripe 엔지니어링 리더인 Will Larson 이 AI로 개발 도구가 바뀐 뒤에도 스타트업에서 20년간 익힌 문제 해결 방식이 여전히 유효한 이유를 설명함",
+    "2016년 Uber를 떠난 뒤 2025년 전까지 프로덕션에 반영한 PR은 10건 남짓이었지만, 2026년 10월에는 리더 역할을 유지하면서도 한 주에 100건을 넘김"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39387": {
+   "id": "https://news.hada.io/topic?id=39387",
+   "title": "Luxir - 전문 검색, 벡터 검색, 패싯 검색과 분석을 지원하는 오픈소스 검색 엔진",
+   "link": "https://news.hada.io/topic?id=39387",
+   "published": "2026-12-21T09:40:04+09:00",
+   "summary": [
+    "한 번의 요청 으로 동일한 인덱스에서 검색 결과, 패싯별 문서 수, 평균 가격 같은 분석 지표를 함께 반환함",
+    "스케일업을 우선 해 단일 프로세스가 머신의 모든 코어를 활용하며, 네이티브 코드와 메모리 매핑, SIMD로 자원 효율을 높이는 데 초점을 맞춤"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39386": {
+   "id": "https://news.hada.io/topic?id=39386",
+   "title": "IBM Granite Docling V2 2B - 한국어 문서의 표와 수식, 읽는 순서를 살려 마크다운으로 변환하는 AI 모델",
+   "link": "https://news.hada.io/topic?id=39386",
+   "published": "2026-12-21T09:40:02+09:00",
+   "summary": [
+    "PDF나 스캔 문서 이미지를 입력하면 내용과 구조를 한 번에 추출하는 매개변수 22억 개 규모의 경량 비전 언어 모델 IBM Granite Docling V2 2B를 소개한다. 문서 파싱을 가볍게 처리해야 하는 환경을 겨냥한 모델이다.",
+    "모델은 요소의 종류, 위치, 읽는 순서, 내용을 XML 기반 마크업 언어 DocLang으로 변환한다. 두 단으로 나뉜 문서의 읽는 순서를 파악하고 제목, 문단, 목록, 코드, 머리글과 바닥글을 구분한다.",
+    "표의 머리글과 병합 셀 구조를 유지하고 수식은 LaTeX로 변환하며, 그림의 캡션과 이미지 내부 텍스트도 추출한다. <doclang> 프롬프트에 detailed 옵션을 지정하면 그림마다 설명도 추가로 생성해 문서 분석과 RAG 전처리에 활용할 수 있다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39385": {
+   "id": "https://news.hada.io/topic?id=39385",
+   "title": "Google, 코딩 에이전트의 토큰 사용량을 줄이는 오픈소스 도구 공개",
+   "link": "https://news.hada.io/topic?id=39385",
+   "published": "2026-12-21T09:37:03+09:00",
+   "summary": [
+    "AI 코딩 에이전트가 저장소를 파일 단위로 반복 탐색하며 토큰을 많이 쓰는 문제를 해결하기 위해, Google이 코드 구조와 의존성을 그래프로 저장하는 오픈소스 도구 SpannerCG를 공개했다.",
+    "코드 구조와 의존성은 Spanner에 그래프 형태로 저장되며, 에이전트는 그래프 쿼리로 필요한 코드 조각과 호출 경로를 바로 조회한다. 여러 저장소에 걸쳐 변경이 영향을 주는 참조와 테스트도 추적할 수 있다.",
+    "대규모 오픈소스 저장소 대상 Google 내부 A/B 테스트에서 기존 파일 검색 방식보다 토큰 사용량은 최대 50%, 도구 호출 횟수는 최대 65% 줄었다. MCP를 통해 Claude Code, Google Antigravity, OpenAI Codex와 연동되어 대규모 코드베이스 작업의 비용 절감에 실질적으로 기여할 수 있다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39384": {
+   "id": "https://news.hada.io/topic?id=39384",
+   "title": "코딩 에이전트에 어디까지 맡길 수 있는지는 테스트가 결정한다",
+   "link": "https://news.hada.io/topic?id=39384",
+   "published": "2026-12-21T09:31:02+09:00",
+   "summary": [
+    "코딩 에이전트에게 어떤 작업까지 맡길 수 있는지는 결국 검증 수단이 얼마나 자동화되어 있는지에 따라 결정된다. 에이전트가 명령 한 줄로 자신의 결과를 확인할 수 있으면 사람이 버그를 설명하기 전에 스스로 오류를 고칠 수 있다.",
+    "핵심 기능이 테스트로 검증된다면 큰 변경도 한 번에 맡길 수 있다. 반대로 검증이 어렵다면 작업을 작게 나눠 변경 내역을 검토하거나, 구현 전에 테스트부터 작성하게 하는 편이 안전하다.",
+    "글에서는 '100달러 초과'를 '100달러 이상'으로 잘못 이해한 에이전트가 구현과 단위 테스트를 똑같이 틀리게 작성해 테스트를 통과해 버린 사례를 들었다. 따라서 테스트가 통과했다는 사실만으로 정확성을 보장할 수 없고, 상품 검색부터 결제까지 사용자 시나리오 단위의 검증이 필요하다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39383": {
+   "id": "https://news.hada.io/topic?id=39383",
+   "title": "Search - Arc의 작업 공간과 Chrome 확장 프로그램을 지원하는 경량 macOS 브라우저",
+   "link": "https://news.hada.io/topic?id=39383",
+   "published": "2026-12-21T09:30:02+09:00",
+   "summary": [
+    "Safari와 같은 macOS 내장 WebKit 을 사용해 별도 브라우저 엔진을 설치할 필요가 없는 무료 오픈소스 브라우저",
+    "유휴 상태 메모리 사용량은 Search 42MB < Chrome 356MB < Zen 590MB"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39382": {
+   "id": "https://news.hada.io/topic?id=39382",
+   "title": "Show GN: homebutler - 어제랑 오늘 홈서버에서 뭐가 바뀌었는지만 알려주는 CLI",
+   "link": "https://news.hada.io/topic?id=39382",
+   "published": "2026-12-21T09:21:58+09:00",
+   "summary": [
+    "홈서버 돌리다 보면 이런 일이 있더라고요. docker compose up -d 한 번 하고 잤는데 다음 날 뭔가 이상하고, 대시보드엔 컨테이너 6개가 다 초록불이에요. 개수는 그대로인데 알고 보니 그중 하나가 같은 이름으로 새로 만들어진 다른 컨테이너였던 거죠. 그래서 homebutler report 를 만들었어요. 서버 상태를 스냅샷으로 남겨 두고, 다음에 돌리면 지난번이랑 비교해서 바뀐 것만 보여줘요. 컨테이너가 사라졌는지, 새로 생겼는지, 이름은 같은데 속이 바뀌었는지, 같은 포트를 다른 프로세스가 잡고 있는지, 디스크가 0.5GB 넘게 움직였는지 같은 것들이요. 다음에 칠 명령도 같이 적어줘요. 뭘 안 보여줄지가 제일 어려웠어요 …"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39381": {
+   "id": "https://news.hada.io/topic?id=39381",
+   "title": "솔레노이드 9개와 정밀한 타이밍 제어로 픽셀 450개 뒤집기 [동영상]",
+   "link": "https://news.hada.io/topic?id=39381",
+   "published": "2026-12-21T08:45:04+09:00",
+   "summary": [
+    "FlipTrack 은 모터 하나로 캐리지를 이동시키면서 ESP32로 솔레노이드 9개를 제어하는 기계식 디스플레이로, 실제 제작한 배열은 441픽셀 로 구성됨",
+    "이동 중인 솔레노이드가 픽셀 뒤쪽의 홈에 걸려 픽셀을 뒤집고, 반대 방향으로 돌아올 때는 캐리지가 돌출부를 건드려 솔레노이드를 작동시키지 않고 화면을 지움"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.petervijeh.com/projects/hacks-and-outages": {
+   "id": "https://www.petervijeh.com/projects/hacks-and-outages",
+   "title": "2026년 해킹 급증과 CVE 공개 폭증 현황",
+   "link": "https://www.petervijeh.com/projects/hacks-and-outages",
+   "published": "2026-12-21T08:18:37+09:00",
+   "summary": [
+    "미국 개인정보 침해 건수는 2016년 1,099건에서 2025년 3,322건으로 세 배 가까이 늘었고, 2026년 1~9월에는 ITRC 기준 3,064건과 5억 7,300만 건 이상의 피해자 통지가 집계되어 2025년 전체를 넘어섰다. FBI IC3 피해액도 2016년 14.5억 달러에서 2025년 208.8억 달러로 증가했다.",
+    "IBM과 Ponemon의 2026년 보고서에서 글로벌 평균 침해 비용은 사상 최고인 499만 달러로 집계되었고, 미국은 1,150만 달러였다. Verizon 2026 DBIR에서는 취약점 악용이 31%로 탈취된 자격 증명을 처음으로 앞질러 최대 침입 경로가 되었다.",
+    "CVE.org 등록 취약점은 2025년 48,149건에서 2026년 12월까지 122,172건으로 급증했다. 다만 CVE 발급 권한을 가진 기관이 늘고 리눅스 커널이 대부분의 보안 수정에 CVE를 부여하며 AI 스캐닝 도구 보고가 늘어난 영향도 커서, 코드가 실제로 그만큼 나빠졌다고 단정하기는 어렵다. 반면 단일 데이터센터 장애는 줄었지만 공유 클라우드 장애는 피해가 커지고 있다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://luxir.org/": {
+   "id": "https://luxir.org/",
+   "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+   "link": "https://luxir.org/",
+   "published": "2026-12-21T02:54:24+09:00",
+   "summary": [
+    "Article URL: https://luxir.org/ Comments URL: https://news.ycombinator.com/item?id=50979538 Points: 112 # Comments: 19"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210386": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210386",
+   "title": "[김승주 교수 칼럼] AI 해킹의 시대, 우리 전자정부도 프로그래밍 언어부터 바꿔야 한다",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210386",
+   "published": "2026-12-21T09:05:48+09:00",
+   "summary": [
+    "AI를 활용한 취약점 탐색과 공격이 빨라지면서 사후 패치 중심의 보안 방식만으로는 대응이 어려워졌고, 취약점이 애초에 생기지 않도록 설계하는 접근이 필요해졌다는 문제의식으로 글이 시작된다.",
+    "Rust는 C/C++ 수준의 성능을 내면서 버퍼 오버플로, Use-After-Free, Double Free 같은 메모리 취약점을 언어 차원에서 막는다. 마이크로소프트와 구글 분석에서 보안 취약점의 약 70%가 메모리 안전성 문제와 관련되었다는 점이 근거로 제시된다. 다만 접근제어 오류나 인증·인가의 논리적 결함까지 막지는 못한다.",
+    "앤트로픽의 연구용 언어 Rattle은 Rust와 유사한 문법에 정형검증을 결합해 조건을 수학적으로 명세하고 증명하도록 설계되었다. 애플은 2026년 5월 corecrypto의 ML-KEM과 ML-DSA를 5만 단계 이상의 증명으로 검증했다. 이에 글쓴이는 전자정부 개발에서 메모리 안전 언어 우선 채택, 핵심 보안 기능의 정형검증 요구, 발주·검수 시 보안 속성 입증 요구를 제안한다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73339": {
+   "id": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73339",
+   "title": "Ascensio System 제품 보안 업데이트 권고",
+   "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73339",
+   "published": "2026-12-21T00:00:00+09:00",
+   "summary": [
+    "Ascensio System이 자사 제품의 취약점을 해결한 보안 업데이트를 발표했고, KISA가 이를 국내 사용자에게 알리며 최신 버전으로의 업데이트를 권고했다.",
+    "ONLYOFFICE Workspace에서 하드코딩된 암호 키 사용(CVE-2026-142118), 데이터 진위성 검증 미흡(CVE-2026-142119), 불필요한 권한으로 실행(CVE-2026-142121) 취약점이 확인되었다. 세 건 모두 1.0 이상 12.9.0 미만 버전이 영향을 받는다.",
+    "해결 버전은 12.9.0 이상이므로, 해당 버전을 사용 중인 기관과 기업은 공식 블로그와 NVD 상세 정보를 확인해 즉시 업데이트해야 한다. 문의는 한국인터넷진흥원 사이버민원센터(118)로 할 수 있다."
+   ],
+   "source": "KISA",
+   "cat": "security",
+   "score": 5,
+   "sent": false
   }
  },
  "last_sent": "2026-12-21"
