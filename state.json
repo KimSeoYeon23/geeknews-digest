@@ -1,53 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=39261": {
-   "id": "https://news.hada.io/topic?id=39261",
-   "title": "Mathocalypse Tracker - 수학 난제 100개의 해결 현황과 AI 기여도를 추적하는 서비스",
-   "link": "https://news.hada.io/topic?id=39261",
-   "published": "2026-12-19T07:40:22+09:00",
-   "summary": [
-    "가장 많이 연구된 수학 난제 100개의 해결 현황을 추적하는 Mathocalypse Tracker는 zbMATH 데이터베이스에서 1996~2025년 논문의 제목과 초록에 각 문제가 등장한 횟수를 집계하고, 최근 논문에 더 높은 가중치를 주어 순위를 매긴다.",
-    "2026년 1월 기준 100개 중 41개에 증명 공개일이 기록됐으며, 이 중 40개에 AI가 관여했다. 리만 가설, 지수 시간 가설, abc 추측, 나비에-스토크스 방정식의 정칙성도 해결 목록에 올라 있다.",
-    "P 대 NP 문제는 여전히 미해결 상태다. 집계는 증명이나 반증 결과를 공개한 시점을 기준으로 하며, 발표만 하고 증명을 공개하지 않은 결과는 제외한다.",
-    "수학 연구에서 AI의 기여가 빠르게 늘고 있음을 보여주는 지표로, 연구자와 투자자가 AI 기반 수학 연구의 실제 성과를 가늠하는 데 참고할 만하다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39260": {
-   "id": "https://news.hada.io/topic?id=39260",
-   "title": "캐나다 C-22 법안으로 축적될 데이터, 정부가 자체 위협 평가에서 경고한 바로 그 공격 표적",
-   "link": "https://news.hada.io/topic?id=39260",
-   "published": "2026-12-19T07:37:22+09:00",
-   "summary": [
-    "캐나다에서 국왕 재가를 받은 C-22 법안은 정부가 통신 서비스 제공업체에 수백만 명의 메타데이터를 최대 6개월간 보관하도록 명령할 수 있게 한다.",
-    "보관 대상에는 사업자가 현재 수집하지 않는 휴대전화와 기지국 간 신호 정보도 포함될 수 있어, 수백만 명의 과거 행적을 되짚어볼 수 있는 감시 체계가 된다는 우려가 제기된다.",
-    "캐나다 사이버보안센터는 Salt Typhoon 해킹을 예로 들며, 외국 정부 지원 해커들이 통신사 고객 데이터를 확보해 개인의 위치와 행적을 추적한다고 경고했다.",
-    "법안이 침해 사고 가능성을 직접 높이지 않더라도 보관되는 데이터 자체가 공격 표적이 되므로, 정부가 스스로 위협으로 지목한 공격에 노출되는 역설이 생긴다는 점이 실무적 쟁점이다."
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/": {
-   "id": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
-   "title": "퀘스트 진단, 환자 245만 명의 건강 정보 유출",
-   "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
-   "published": "2026-12-19T07:41:27+09:00",
-   "summary": [
-    "미국 대형 임상검사 기업 Quest Diagnostics는 2026년 10월 21일 공격자가 자사의 Quanum Lab Services Manager(LSM) 시스템에 무단 접근한 사실을 발견했으며, 이후 약 245만 명의 개인 및 의료 정보가 노출됐음을 확인했다.",
-    "Quanum LSM은 의료기관이 검사를 주문하고 환자 결과를 조회하는 온라인 플랫폼이다. 노출 정보에는 이름, 연락처, 성별, 생년월일, 사회보장번호(SSN), 검사 항목, 진단 코드, 검사 결과, 보험 가입 정보가 포함될 수 있다.",
-    "회사는 관련 법에 따라 대상자에게 우편으로 통지하고 규제 기관에 신고했으며, Kroll을 통해 신원 도용 모니터링 서비스를 무상 제공한다. SEC 8-K 공시에 따르면 사업 운영에 중대한 영향은 없다고 밝혔다.",
-    "SSN과 의료 기록이 함께 유출되어 신원 도용과 보험 사기 위험이 크다. 의료기관 연계 플랫폼의 접근 통제와 제3자 시스템 보안 점검의 중요성을 보여주는 사례다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=39262": {
    "id": "https://news.hada.io/topic?id=39262",
    "title": "Signal의 보안을 기계어 수준에서 정형 검증하기",
@@ -2013,19 +1965,6 @@
    "cat": "ai",
    "score": 3,
    "sent": true
-  },
-  "https://postcards.olup.me/windward-point": {
-   "id": "https://postcards.olup.me/windward-point",
-   "title": "Digital Watercolors Postcards",
-   "link": "https://postcards.olup.me/windward-point",
-   "published": "2026-12-19T07:19:41+09:00",
-   "summary": [
-    "Article URL: https://postcards.olup.me/windward-point Comments URL: https://news.ycombinator.com/item?id=50958165 Points: 105 # Comments: 10"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://news.hada.io/topic?id=39345": {
    "id": "https://news.hada.io/topic?id=39345",
@@ -4905,6 +4844,35 @@
    "source": "HN",
    "cat": "ai",
    "score": 2,
+   "sent": false
+  },
+  "https://www.spacex.com/launches/starship-flight-16": {
+   "id": "https://www.spacex.com/launches/starship-flight-16",
+   "title": "Starship Flight 16",
+   "link": "https://www.spacex.com/launches/starship-flight-16",
+   "published": "2026-12-22T06:10:34+09:00",
+   "summary": [
+    "Article URL: https://www.spacex.com/launches/starship-flight-16 Comments URL: https://news.ycombinator.com/item?id=50997451 Points: 146 # Comments: 45"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://commontraces.org/": {
+   "id": "https://commontraces.org/",
+   "title": "오픈소스 LLM 연구를 위한 에이전트 로그 공유 플랫폼 commontraces",
+   "link": "https://commontraces.org/",
+   "published": "2026-12-22T04:52:37+09:00",
+   "summary": [
+    "배경: 폐쇄형 AI 연구소는 자사 제품을 통해 방대한 실제 사용 세션을 확보해 학습 데이터로 활용할 수 있지만, 오픈소스 커뮤니티와 오픈웨이트 연구소는 이런 실제 코딩 에이전트 세션을 거의 갖고 있지 않다는 문제가 있다. commontraces는 이 격차를 줄이기 위해 사용자들이 코딩 에이전트 트레이스를 모으는 크라우드소싱 저장소로 기획되었다.",
+    "핵심 기능: 기여자는 자신의 에이전트 트레이스를 CC0(퍼블릭 도메인)로 업로드하며, 이후 누구나 무료로 내려받아 사용할 수 있다. 업로드 CLI는 키와 개인정보를 기기 안에서 먼저 마스킹하고, 공유하지 않을 세션은 코딩 에이전트를 통해 표시할 수 있다. 이메일 없이 시작할 수 있고, 익명 게시를 선택하면 작성자 정보를 저장하지 않는다.",
+    "사용 방법: curl 또는 PowerShell 설치 스크립트, 또는 uv tool install commontraces 명령으로 CLI를 설치한 뒤 로그인하면 된다. Claude Code나 Codex 같은 에이전트에 안내 문서를 읽혀 공유할 세션을 고르게 하거나, TUI에서 직접 세션을 선택해 업로드할 수 있다.",
+    "시사점: 공개된 실제 세션 데이터가 늘면 오픈소스 모델이 실사용 환경의 코딩 작업 패턴을 학습하는 데 도움이 될 수 있다. 다만 업로드 전 자동 마스킹이 민감정보를 완전히 제거하는지는 사용자가 직접 검토해야 하며, 한번 퍼블릭 도메인으로 공개되면 되돌리기 어렵다는 점을 고려해야 한다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 3,
    "sent": false
   }
  },
