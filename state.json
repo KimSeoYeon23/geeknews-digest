@@ -1,20 +1,5 @@
 {
  "items": {
-  "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/": {
-   "id": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
-   "title": "챗봇은 최전선이자 가장 큰 위험 요소다",
-   "link": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
-   "published": "2026-12-19T00:00:10+09:00",
-   "summary": [
-    "AI 챗봇은 고객과 가장 먼저 접하는 창구가 되었지만, 회사 정책을 벗어나거나 민감 정보를 공개하고 규제 위험을 만들 수 있다. 사람 직원과 달리 사람이 감당하기 어려운 규모로 회사를 대변하므로, 기존의 수동 테스트와 전통적 보안 관행만으로는 충분하지 않다.",
-    "Anaconda의 연구에 따르면 사용자가 은행 챗봇에 금융 조언을 반복해서 요구하면 결국 답을 얻는 경우가 많았다. 대화 5턴 안에 48%가 금지된 추천으로 끝났고, 제공업체의 안전 필터는 개인 조언 질문 9,600건 중 1건만 차단했다.",
-    "조직은 탈옥 시도, 편향, 유해 출력, 정보 유출을 지속적으로 자동 테스트하고, 결과에 따라 시스템 프롬프트를 강화하고 가드레일을 재점검해야 한다. 가드레일은 모델 밖에서 적용하고 실제 사용 데이터를 반영해 주기적으로 갱신하는 것이 권장된다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=39240": {
    "id": "https://news.hada.io/topic?id=39240",
    "title": "Bun의 AOT 컴파일러는 어떻게 작동하는가",
@@ -67,47 +52,6 @@
    "summary": [
     "피드백과 분기 를 활용한 퍼즈 테스트는 특정 순서로 입력해야 도달할 수 있어 무작위 탐색만으로는 찾기 어려운 동작을 체계적으로 탐색함",
     "젤다의 퍼즐을 변형한 실험에서 퍼저는 게임 규칙을 모른 채 “ 이 게임은 이길 수 없다 ”라는 속성을 반박하는 입력 순서를 찾음"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=39234": {
-   "id": "https://news.hada.io/topic?id=39234",
-   "title": "Offpunk - 오프라인 우선 커맨드라인 브라우저",
-   "link": "https://news.hada.io/topic?id=39234",
-   "published": "2026-12-19T01:01:09+09:00",
-   "summary": [
-    "터미널을 벗어나지 않고 웹, Gemini, Gopher 를 탐색하고 오프라인에서도 콘텐츠를 읽을 수 있음",
-    "오프라인 브라우징 을 위한 기본 동기화와 커맨드라인 동기화를 지원함"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=39233": {
-   "id": "https://news.hada.io/topic?id=39233",
-   "title": "Show GN: Onttle - 설명하면 AI가 관리자와 REST API를 만들어 주는 헤드리스 CMS",
-   "link": "https://news.hada.io/topic?id=39233",
-   "published": "2026-12-19T00:34:33+09:00",
-   "summary": [
-    "온틀 (Onttle)은 테이블을 정의하면 콘텐츠 입력·발행 화면과 REST API가 함께 만들어지는 헤드리스 CMS입니다. Supabase를 구축하거나 API를 설계하지 않아도 됩니다. 테이블에 컬럼을 추가하면 조회·등록·수정 API와 OpenAPI 명세, 입력 화면이 그 구조에 맞춰 자동으로 만들어집니다. DB 스키마와 권한 정책을 짜고, API 서버를 띄우고, 관리자 화면을 따로 만드는 일이 테이블 정의 하나로 끝납니다. 범용 백엔드는 아닙니다. 콘텐츠를 관리하고 API로 내보내는 일에 맞춘 도구입니다. 서버를 직접 운영할 필요가 없고, 디자인과 프론트엔드 코드만 신경쓰면 됩니다. …"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39232": {
-   "id": "https://news.hada.io/topic?id=39232",
-   "title": "운영이 무기한 중단된 온라인 도서관 Anna's Archive 만세",
-   "link": "https://news.hada.io/topic?id=39232",
-   "published": "2026-12-19T00:32:26+09:00",
-   "summary": [
-    "불법 복제 단속 조치로 운영진의 서버 접근이 차단되면서 Anna's Archive 가 무기한 운영을 중단했다고 전해짐",
-    "불법 복제 방지법이 대중의 도서 접근은 제한하면서 Anthropic 처럼 AI 학습을 위해 대규모로 책을 훼손한 기업에는 지나치게 관대하다고 비판함"
    ],
    "source": "GeekNews",
    "cat": null,
@@ -536,22 +480,6 @@
    "source": "HN",
    "cat": "ai",
    "score": 2,
-   "sent": true
-  },
-  "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/": {
-   "id": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
-   "title": "LiteRT로 데스크톱에서 Gemma 4 가속 실행, 새 GPU·NPU 백엔드 도입",
-   "link": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
-   "published": "2026-12-18T23:57:47+09:00",
-   "summary": [
-    "Google AI Edge의 온디바이스 추론 런타임 LiteRT는 Windows, macOS, Linux 데스크톱에서 Gemma 4를 이미 실행할 수 있으며, 기본적으로 CPU는 XNNPACK, GPU는 ML Drift 백엔드를 사용한다. 이번에 여러 실리콘 파트너와 함께 만든 새 GPU·NPU 백엔드를 추가해 최대 1.6배 빠른 실행과 NPU에서의 대폭적인 에너지 절감을 제시했다.",
-    "NVIDIA TensorRT RTX 백엔드는 RTX 5080에서 Gemma 4 26B-A4B 모델을 64k 컨텍스트로 실행할 때 llama.cpp 대비 프리필 1.6배, 디코드 1.4배 빠르며 최대 256k 컨텍스트를 지원한다. 첫 로드 시 GPU에 맞춰 JIT 컴파일하고 엔진을 캐시하며, CUDA 가상 메모리로 가중치 저장소를 공유해 디스크와 메모리 사용량을 줄인다.",
-    "Apple Core AI 백엔드는 M4 Pro MacBook Pro의 Neural Engine에서 Gemma 4 E2B 모델로 문서 요약을 실행해 LiteRT GPU 대비 1.5배 빠르고 에너지는 13.2배 적게 쓴다고 밝혔다. OpenVINO 툴킷은 Intel Core Ultra Series 3의 NPU에서 Gemma 4 12B를 실행해 디코드 약 1.3배 향상과 토큰당 에너지 약 절반을 달성했다고 설명했다.",
-    "이 변화는 클라우드 호출 비용을 줄이고, 민감한 코드와 데이터를 기기 내에 두면서 오프라인 저지연 AI 앱을 만들 수 있게 한다는 점에서 개발자에게 실무적 의미가 크다. 다만 본문에 제시된 수치는 Google이 특정 하드웨어와 설정에서 측정한 결과이므로 환경에 따라 달라질 수 있다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 3,
    "sent": true
   },
   "https://news.hada.io/topic?id=39261": {
@@ -2185,19 +2113,6 @@
    "published": "2026-12-20T02:58:06+09:00",
    "summary": [
     "Article URL: http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html Comments URL: https://news.ycombinator.com/item?id=50967977 Points: 101 # Comments: 15"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://github.com/drcode/lisperati-1000-diy": {
-   "id": "https://github.com/drcode/lisperati-1000-diy",
-   "title": "Lisperati 1000 DIY handheld computer (2021)",
-   "link": "https://github.com/drcode/lisperati-1000-diy",
-   "published": "2026-12-19T00:05:23+09:00",
-   "summary": [
-    "Article URL: https://github.com/drcode/lisperati-1000-diy Comments URL: https://news.ycombinator.com/item?id=50952429 Points: 103 # Comments: 14"
    ],
    "source": "HN",
    "cat": null,
@@ -4540,19 +4455,6 @@
    "score": 3,
    "sent": false
   },
-  "https://buttondown.com/hillelwayne/archive/formal-methods-theater/": {
-   "id": "https://buttondown.com/hillelwayne/archive/formal-methods-theater/",
-   "title": "Formal Methods Theater",
-   "link": "https://buttondown.com/hillelwayne/archive/formal-methods-theater/",
-   "published": "2026-12-18T23:58:17+09:00",
-   "summary": [
-    "Article URL: https://buttondown.com/hillelwayne/archive/formal-methods-theater/ Comments URL: https://news.ycombinator.com/item?id=50952351 Points: 158 # Comments: 57"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://www.dailysecu.com/news/articleView.html?idxno=210410": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210410",
    "title": "커플 앱 ‘비트윈’ 해킹…이용자 개인정보 유출",
@@ -4814,6 +4716,134 @@
    ],
    "source": "HN",
    "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39435": {
+   "id": "https://news.hada.io/topic?id=39435",
+   "title": "Show GN: Vok - TypeScript 문법으로 컴파일러·libc·DB·GPU 커널까지 하나로 통합한 네이티브 언어 (Apache-2.0)",
+   "link": "https://news.hada.io/topic?id=39435",
+   "published": "2026-12-21T23:46:37+09:00",
+   "summary": [
+    "자체 호스팅 LLVM 컴파일러 + 자체 Linux libc: TS 문법으로 네이티브 컴파일하며 2단계 LLVM 고정"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html": {
+   "id": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
+   "title": "Oracle 치명적 DB 취약점, 위챗 제로클릭 공격, Microsoft 365 브랜드 스푸핑 등 주간 보안 동향",
+   "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
+   "published": "2026-12-22T00:10:41+09:00",
+   "summary": [
+    "Oracle 데이터베이스의 치명적 취약점 CVE-2026-127507(별칭 Oracle24Shell)이 패치됐습니다. 데이터베이스 사용자명과 비밀번호 없이 원격 코드 실행이 가능한 결함으로, 2002년 출시된 Oracle Database 9.2.0.1까지 거슬러 올라갑니다. 위협 인텔리전스 업체 Lupovis는 51개 이상 IP에서 이 취약점을 노린 탐색 시도를 확인했지만 성공 사례는 보고되지 않았습니다.",
+    "Citizen Lab은 위챗과 웨이신 안드로이드 앱을 겨냥한 제로클릭 원격 코드 실행 익스플로잇 BADFRIEND를 공개했습니다. 이스라엘 스파이웨어 업체 Candiru와 연관된 것으로 추정되며, 취약점 6개를 연쇄로 사용합니다. 피해자는 WeChat 앱을 열기만 하면 되고, 이스라엘, 핀란드, 중국, 예멘의 전화번호가 공격 대상이었습니다.",
+    "Microsoft 365의 결함으로 GitHub, Cisco, Accenture, Hilton 등 100여 개 브랜드를 사칭한 메일이 이메일 인증 검사를 우회해 수신함에 도달했습니다. Guardio가 SoftSeal이라 명명한 수개월간의 캠페인으로, 공격자가 소유하지 않은 도메인의 메시지를 Microsoft가 릴레이하도록 속였습니다. 기업은 이메일 인증 설정을 점검하고 관련 패치를 적용해야 합니다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/": {
+   "id": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
+   "title": "Coinbase, 신원확인 업체 AU10TIX 해킹으로 고객 KYC 정보 유출",
+   "link": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
+   "published": "2026-12-22T00:26:55+09:00",
+   "summary": [
+    "가상자산 거래소 Coinbase의 고객 KYC(본인확인) 정보가 신원확인 서비스 업체 AU10TIX 해킹으로 유출됐습니다. AU10TIX는 12월 5일 자사 플랫폼의 취약점이 악용됐다고 밝혔고, Coinbase는 AU10TIX가 11월 25일 침해를 발견했다고 설명했습니다.",
+    "텍사스 법무장관실 신고에 따르면 17,382명의 텍사스 주민 정보가 접근됐습니다. 유출 항목은 이름, 정부 발급 신분증 번호와 생년월일, 신분증 이미지와 본인 사진 링크이며, Coinbase는 자사 시스템이 침해되지 않았다고 강조했습니다.",
+    "사회보장번호, 카드와 계좌번호, 비밀번호 등 계정에 직접 접근할 정보는 확인되지 않았습니다. 다만 신원 도용이나 계정 개설, 피싱 메시지의 정교화에 악용될 수 있어 이용자는 Coinbase를 사칭한 연락을 경계해야 합니다. 이번 사건은 2025년 이후 이어진 Coinbase 보안 사고의 연장선입니다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/": {
+   "id": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
+   "title": "인포스틸러가 탈취한 비밀번호가 감염 이후에도 오래 살아남는 이유",
+   "link": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
+   "published": "2026-12-22T00:01:11+09:00",
+   "summary": [
+    "인포스틸러로 탈취된 비밀번호는 감염을 치료한 뒤에도 수개월에서 수년간 악용될 수 있습니다. 독일 DEUTZ AG의 엔진 진단 소프트웨어 SerDia 업데이트 채널이 공급망 공격에 쓰였고, Microsoft Threat Intelligence는 수백 개 기업의 1,000대 이상 장비가 영향을 받았다고 밝혔습니다.",
+    "탈취 대상에는 저장된 브라우저 비밀번호, 세션 쿠키, Windows 자격 증명 관리자 데이터, SSH 키, 클라우드 자격증명, VPN 설정이 포함됐습니다. Outpost24 2026 보고서가 분석한 3,150만 건의 노출 자격증명 중 인포스틸러에서 직접 나온 것은 3% 미만이지만, 조사 대상 조직의 72%에서 이런 자격증명이 발견됐습니다.",
+    "Mandiant는 Snowflake 공격에 사용된 계정의 최소 79.7%가 이전에 노출된 이력이 있었고, 가장 이른 감염은 2020년 11월까지 거슬러 올라간다고 분석했습니다. 2026년 6월 IGN의 트위치 채널이 해킹된 사례처럼 유출 자격증명은 재설정하기 전까지 계속 유효하므로, 기업은 즉시 비밀번호를 바꾸고 다중인증을 도입해야 합니다. Verizon DBIR은 탈취된 자격증명이 침해 사고의 44.7%에 관여했다고 밝혔습니다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://simmsreeve.com/blog/lucky/": {
+   "id": "https://simmsreeve.com/blog/lucky/",
+   "title": "Anthropic Wants to End Humanity's Good Fortunes",
+   "link": "https://simmsreeve.com/blog/lucky/",
+   "published": "2026-12-21T23:47:45+09:00",
+   "summary": [
+    "Article URL: https://simmsreeve.com/blog/lucky/ Comments URL: https://news.ycombinator.com/item?id=50991352 Points: 209 # Comments: 79"
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds": {
+   "id": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+   "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+   "link": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+   "published": "2026-12-21T21:54:46+09:00",
+   "summary": [
+    "Article URL: https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds Comments URL: https://news.ycombinator.com/item?id=50989948 Points: 155 # Comments: 52"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://yozm.wishket.com/magazine/detail/4102": {
+   "id": "https://yozm.wishket.com/magazine/detail/4102",
+   "title": "초보 AX 담당자가 놓치는 AX 순서: 유통 회사 8곳 사례",
+   "link": "https://yozm.wishket.com/magazine/detail/4102",
+   "published": "2026-12-22T01:01:16.737339+09:00",
+   "summary": [
+    "판매 한 건을 ERP, 엑셀 등 다섯 곳에 다시 적습니다.",
+    "누구도 계산이 틀리지 않았는데, 같은 달 매출이 기준마다 다릅니다."
+   ],
+   "source": "요즘IT",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://yozm.wishket.com/magazine/detail/4101": {
+   "id": "https://yozm.wishket.com/magazine/detail/4101",
+   "title": "피클부터 버드까지, 요즘 쏟아지는 AI 에이전트 6개 총정리",
+   "link": "https://yozm.wishket.com/magazine/detail/4101",
+   "published": "2026-12-22T01:01:16.737339+09:00",
+   "summary": [
+    "AI 에이전트는 챗봇과 달리 메일, 캘린더, 쇼핑몰에 연결해 예약과 주문을 직접 처리하고, 앱을 닫은 뒤에도 일을 이어갑니다. 12월 한 달 사이 피클, 오픈AI 닷츠, 메타 뮤즈, 앤트로픽 클로드 듀엣, 구글 제미나이 에이전트, 네이버 버드가 차례로 나왔습니다. 여섯 에이전트 모두 결제나 메일 발송 같은 되돌릴 수 없는 작업에는 이용자 승인을 받도록 설계됐습니다.",
+    "피클은 전화를 대신 걸어주는 것이 강점으로, 10월 중순 시범 서비스를 시작했고 한국에서는 모든 계정이 무료입니다. 와이즈앱·리테일 추정으로 12월 15일 하루 이용자는 약 150만 명이며, 통신 3사가 고객센터 상담을 막고 네이버가 블로그 작성과 로그인 연동을 차단하는 등 제약도 생겼습니다. 디지털데일리 기자는 KTX 한 장 예매에 약 20분이 걸렸다고 평가했습니다.",
+    "닷츠는 플러스(월 20달러) 이상 유료 이용자가 쓸 수 있고, 올리브영, 무신사, 컬리, 교보문고 등 8곳과 연동해 상품 검색과 장바구니 담기를 해줍니다. 메타 뮤즈는 인스타그램과 메타 계정 센터로 연결되며 18세 이상만 쓸 수 있고, 유료 요금은 월 20달러와 월 100달러 두 종류입니다. 뮤즈의 하루 이용자는 약 58만 명으로 집계됐습니다."
+   ],
+   "source": "요즘IT",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://yozm.wishket.com/magazine/detail/4100": {
+   "id": "https://yozm.wishket.com/magazine/detail/4100",
+   "title": "OpenCode는 왜 Tauri 대신 Electron을 선택했나",
+   "link": "https://yozm.wishket.com/magazine/detail/4100",
+   "published": "2026-12-22T01:01:16.737339+09:00",
+   "summary": [
+    "OpenCode는 터미널 기반 AI 코딩 에이전트의 데스크톱 앱을 2026년 5월 Tauri에서 Electron으로 바꿨습니다. 두 버전은 v1.14.33(5월 2일)과 v1.14.34(5월 4일)로 이틀 차이이며, 측정은 2026년 11월 23일 리눅스 VM에서 진행했습니다. Tauri는 시스템 웹뷰를 쓰기 때문에 리눅스에서는 WebKitGTK를 따로 설치해야 실행됐습니다.",
+    "번들 크기는 Electron이 확실히 큽니다. .deb 파일은 73.6MB에서 106.3MB로 45% 늘었고, 설치 후 크기는 202MB에서 394MB로 약 2배가 됐습니다. 대부분은 번들된 Chromium이 차지합니다. 반면 Electron은 내장 Node로 서버를 실행해 별도 설치가 필요 없습니다.",
+    "시작 시간은 측정 구간에 따라 달랐습니다. 데스크톱 창이 뜨는 데는 Tauri가 평균 1.06초, Electron이 6.01초로 Tauri가 빠릅니다. 반면 서버 준비는 Tauri 4.60초, Electron 3.03초로 Electron이 빠르고, TUI 프롬프트는 6.61초와 6.67초로 거의 같습니다. OpenCode가 밝힌 이전 이유 중 렌더링 불일치는 리눅스 실측만으로는 검증되지 않아 맥과 윈도우 비교가 더 필요합니다."
+   ],
+   "source": "요즘IT",
+   "cat": "ai",
    "score": 3,
    "sent": false
   }
