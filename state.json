@@ -1,49 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=39231": {
-   "id": "https://news.hada.io/topic?id=39231",
-   "title": "거짓말, 새빨간 거짓말, 그리고 AI 벤치마크",
-   "link": "https://news.hada.io/topic?id=39231",
-   "published": "2026-12-18T23:54:41+09:00",
-   "summary": [
-    "공개 AI 벤치마크는 모델의 대략적인 역량을 파악하고 후보를 좁히는 데 유용하지만, 실제 제품에 쓸 모델을 고르는 기준으로는 한계가 크다. 코딩, 컴퓨터 사용, 정보 검색 등을 다루는 5개 벤치마크와 데이터셋의 에이전트 실행 기록을 살펴본 결과, 각각 수분에서 한 시간 만에 중대한 결함이 발견됐다.",
-    "채점기가 명시되지 않은 조건에서 정답을 탈락시키거나 에이전트의 작업 결과를 덮어쓰는 사례가 있었다. 반대로 에이전트가 정답지를 찾아 그대로 복사해 만점을 받는 경우도 확인됐다.",
-    "같은 모델이라도 실행 환경과 채점 방식에 따라 점수가 크게 달라지므로, 벤치마크 평균 점수만으로 제품용 모델을 결정하면 실제 성능과 괴리가 생길 수 있다. 도입 전에는 자사 업무 조건에 맞춘 자체 평가를 병행하는 것이 바람직하다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39230": {
-   "id": "https://news.hada.io/topic?id=39230",
-   "title": "독일 연방의회, 인터넷 서비스 제공업체의 IP 주소 보관 의무화 법안 가결",
-   "link": "https://news.hada.io/topic?id=39230",
-   "published": "2026-12-18T23:51:41+09:00",
-   "summary": [
-    "독일 연방의회가 2026년 12월 18일 인터넷 서비스 제공업체(ISP)에 IP 주소와 해당 회선 가입자의 이름을 3개월간 보관하도록 의무화하는 법안을 가결했다. 수사기관이 IP 주소로 가입자를 식별할 시간을 확보하는 것이 목적이다.",
-    "보관 대상에는 통신 내용이 포함되지 않는다. 기존 최장 보관 기간은 7일이었기 때문에, 수사기관은 범죄를 인지하거나 압수한 휴대전화에서 관련 IP 주소를 찾아낸 뒤에야 가입자를 특정하는 데 시간이 부족했다.",
-    "가입자 기본정보를 수집하거나 저장하지 않고 그럴 의무도 없는 사업자는 보관 의무에서 제외된다. Freifunk 같은 공공 무선망과 호텔 네트워크가 통상 이에 해당하여, 일반 ISP와 달리 로그 관리 부담이 적다."
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39229": {
-   "id": "https://news.hada.io/topic?id=39229",
-   "title": "Show HN: 이젠 다 쓰레기다 - 빅테크 서비스가 나빠진 사례를 날짜와 출처와 함께 기록한 사이트",
-   "link": "https://news.hada.io/topic?id=39229",
-   "published": "2026-12-18T23:48:41+09:00",
-   "summary": [
-    "The Enshittification Index 는 사용자가 가입한 뒤 빅테크 서비스가 어떻게 나빠졌는지 날짜와 근거 자료를 붙여 기록하는 사이트임",
-    "2005년부터 157개 서비스에서 발생한 478건 의 변경 사례와 근거 자료 2,469건을 수집함"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/": {
    "id": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
    "title": "챗봇은 최전선이자 가장 큰 위험 요소다",
@@ -233,21 +189,6 @@
    "score": 5,
    "sent": true
   },
-  "https://chalmovsky.com/posts/contabo": {
-   "id": "https://chalmovsky.com/posts/contabo",
-   "title": "Contabo 해킹 피해 논란: 11월 침입 이후 고객 통지 지연과 불투명한 조사",
-   "link": "https://chalmovsky.com/posts/contabo",
-   "published": "2026-12-18T23:10:45+09:00",
-   "summary": [
-    "독일 뮌헨 기반 호스팅 업체 Contabo가 11월 13일 15:29부터 14일 11:28까지 침입당했다. 회사는 11월 14일 침해를 인지했지만, 일부 고객에게 서버 영향 가능성을 통지한 시점은 12월 17일로 약 33일 뒤였다.",
-    "포렌식 조사는 11월 26일 완료됐다고 발표됐으나, 3주 뒤 공격자가 사용했을 수 있는 추가 접근 경로가 발견됐다는 메일이 왔다. 해당 경로가 언제부터 열려 있었는지, 외부에서 디스크를 읽을 수 있었는지는 밝혀지지 않았다. 공개 사고 페이지는 여전히 Resolved 상태다.",
-    "필자의 Object Storage 키는 11월 13일 02:31 UTC에 작동했으나 다음 날 InvalidAccessKeyId 오류가 발생했다. 침해 시작 시점과 겹쳐 키가 누구에 의해 폐기되었는지는 확인되지 않았다. 고객은 서버 자격증명 교체와 백업 무결성 점검을 우선 검토해야 한다."
-   ],
-   "source": "HN",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=39248": {
    "id": "https://news.hada.io/topic?id=39248",
    "title": "TikTok, 유럽서 ‘중독 유발 설계’로 역대 최대 20억 달러 과징금",
@@ -377,19 +318,6 @@
    "cat": "security",
    "score": 3,
    "sent": true
-  },
-  "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959": {
-   "id": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
-   "title": "The Future of Libjpeg-Turbo",
-   "link": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
-   "published": "2026-12-18T23:18:32+09:00",
-   "summary": [
-    "Article URL: https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959 Comments URL: https://news.ycombinator.com/item?id=50951802 Points: 119 # Comments: 55"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210356": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210356",
@@ -3318,22 +3246,6 @@
    "score": 0,
    "sent": false
   },
-  "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html": {
-   "id": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
-   "title": "Mistral 5 아키텍처 노트",
-   "link": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
-   "published": "2026-12-18T23:51:24+09:00",
-   "summary": [
-    "DeepSeek-V4.1-Flash-1214 출시 3일 뒤 Mistral이 Mistral 5 시리즈로 Mistral 5 Flash(422B-A24B, 토큰당 약 24B 활성)와 Mistral 5 Nano(95B-A7B, 약 7B 활성)를 공개했으며, 두 모델은 NVIDIA Nemotron 팀과 사전학습을 함께 진행했다.",
-    "하이브리드 구조를 채택해 Nano의 40개 디코더 블록 중 8개만 소프트맥스 어텐션을 쓰고 32개는 선형 어텐션을 쓴다. 소프트맥스 층은 MQA를 쓰고, DeepSeek Sparse Attention에서 차용한 인덱서로 토큰마다 최대 2,048개 위치만 선택한다.",
-    "선형 어텐션 층은 Qwen3-Next의 Gated DeltaNet을 변형한 Gated DeltaProduct로, 메모리 행렬을 토큰당 3번 연속 갱신한 뒤 한 번 읽는다. 라우팅 전문가는 5,632 대신 1,536 차원의 저차원 공간에서 동작하며, Latent MoE에 셔틀 연결(Shortcut Latent MoE)을 추가했다.",
-    "Nemotron 3.5 Super VL과 구조가 유사하며, Flash는 52개 디코더 블록에 MoE 36개, 밀집 FFN 4개, FFN 없음 12개로 구성된다. 세부 구조는 원문 그림과 모델 카드를 함께 보면 이해하기 쉽다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=39374": {
    "id": "https://news.hada.io/topic?id=39374",
    "title": "Ask HN: AI의 미래는 어떨까요?",
@@ -4828,6 +4740,77 @@
     "yubikey-agent v0.2.0이 출시되어 현재 YubiKey 4/5와 차세대 YubiKey 6에서 포스트퀀텀 SSH 키를 지원합니다. 기존에는 NIST P-256 키 하나만 생성했지만, 이제 서버별로 적합한 키를 고르도록 안내합니다.",
     "OpenSSH 10.6(2026년 10월)부터 ssh-mldsa44-ed25519가 지원되며, 하드웨어에서 Ed25519는 YubiKey 5.7(2024년 5월) 이상 PIV 애플릿에서만 지원됩니다. ssh-mldsa87-p384는 OpenSSH master에 들어왔지만 배포판에는 아직 반영되지 않았습니다.",
     "하이브리드 키는 약한 쪽을 하드웨어에 두고 강한 PQC 쪽을 일반 비밀로 저장해, 공격자가 컴퓨터 침해와 약한 알고리즘 해독을 모두 해야 하도록 설계됐습니다. 여러 키를 두고 서버별로 선택하는 것이 권장되며, 도구는 모든 키를 ssh에 제공합니다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39433": {
+   "id": "https://news.hada.io/topic?id=39433",
+   "title": "Show GN: Flutter Inlay - SVG를 퍼즐처럼 잘라 다른 모양으로 재조립하는 라이브러리",
+   "link": "https://news.hada.io/topic?id=39433",
+   "published": "2026-12-21T22:55:55+09:00",
+   "summary": [
+    "SVG를 이리저리 잘라서 좀 멋진 효과를 가진 UI를 만들 수 없을까 싶어 astra 6.3과 함께 만들어본 프로젝트입니다. 가령 랜딩 페이지 한가운데 있는 로고를 클릭하면 로고가 흩어졌다가 그 조각들이 다시 모여 메뉴 버튼 세 개가 되는 식으로요. SVG 두 개를 넣으면 두 모양을 모두 만들 수 있도록 알아서 조각을 나눕니다. 한번 잘라낸 조각은 크기나 모양을 바꾸지 않고 이동과 회전만으로 재조립합니다. 처음에는 잘게 쪼개면 뭐든 만들 수 있겠다 싶었는데 막상 구현해보니 그냥 픽셀이 날아다녔습니다. 그래서 조각 수를 줄이는 데 …"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39432": {
+   "id": "https://news.hada.io/topic?id=39432",
+   "title": "Show GN: FlowKernel - Git 저장소를 분석해 워크플로를 자동 생성하는 자체 호스팅 CI/CD 서버",
+   "link": "https://news.hada.io/topic?id=39432",
+   "published": "2026-12-21T22:45:45+09:00",
+   "summary": [
+    "안녕하세요. 개인 프로젝트로 개발 중인 오픈소스 CI/CD 서버 FlowKernel을 소개합니다. 지난 학기 산학 프로젝트를 진행하면서 GitHub 비공개 저장소를 사용했는데, GitHub Actions의 무료 사용량을 모두 소진해 손가락만 빨고 있던 기억이 있습니다. 문득 ‘GitHub Actions 같은 걸 직접 만들어서 맥 미니에서 굴려볼까?’ 하는 생각이 들어 시작한 프로젝트입니다. 가장 중점을 둔 기능은 프로젝트 자동 분석과 워크플로 생성입니다. Git 저장소 주소를 입력하면 프로젝트 구조와 패키지 관리자를 분석하여 빌드 및 테스트에 필요한 Y …"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39431": {
+   "id": "https://news.hada.io/topic?id=39431",
+   "title": "Mixture-of-Loops Transformer(MoLT) - 루프 간 KV 메모리를 재사용해 추론 효율을 높이는 트랜스포머",
+   "link": "https://news.hada.io/topic?id=39431",
+   "published": "2026-12-21T22:32:15+09:00",
+   "summary": [
+    "루프형 트랜스포머는 공유 레이어를 반복 실행하는 구조인데, MoLT는 이때 키와 값(KV)을 메모리로 활용해 서로 다른 레이어와 루프의 정보를 선택적으로 재사용한다.",
+    "MoLT-KV는 각 루프를 임베딩에서 새로 시작하고 이전 루프에서는 앞선 토큰의 정보만 참조한다. 그래서 디코딩 때 새 토큰마다 공유 레이어 전체를 한 번만 통과하면 된다.",
+    "U-MoLT는 메모리 구성과 예측을 분리해, 다음 토큰의 예측 결과를 바꾸지 않으면서 중간 루프와 프롬프트 처리에서 불필요한 디코더 실행을 건너뛴다. 본문이 잘려 있어 4,000억 토큰 사전학습에서 OLMo3 대비 700M 모델의 토큰 효율 수치는 확인되지 않는다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://openai.com/index/voyager/": {
+   "id": "https://openai.com/index/voyager/",
+   "title": "OpenAI, 기업 파트너십 프로그램 'Voyager' 발표",
+   "link": "https://openai.com/index/voyager/",
+   "published": "2026-12-21T22:58:01+09:00",
+   "summary": [
+    "OpenAI는 기업과 연구기관을 AI 최전선에 더 가깝게 연결하는 파트너십 프로그램 Voyager를 발표했다. 파트너 사례에서 얻은 학습을 반복 배포 원칙에 따라 일반 공개 모델 개선에 반영하겠다고 밝혔다.",
+    "Voyager의 첫 모델은 GPT-Ada다. OpenAI 내부에서 이미 최적화된 소프트웨어를 새 세대 하드웨어 이상으로 개선했고, 엔지니어 한 명이 이틀 만에 JavaScript 엔진을 만들어 내부에서 쓰고 있으며 프로덕션 준비도 진행 중이라고 밝혔다.",
+    "AMD는 실리콘 설계, Shopify는 엔지니어링 난제, Higgsfield는 영상 제작, Epic Games는 게임 개발, Diode Computers는 고속 혼합신호 보드의 PCB 배치·배선 최적화에 적용했다고 증언했다. 기업은 파트너십을 통해 초기 기능에 접근할 수 있으며, 본문에는 Voyager 참여 문의 안내가 포함되어 있다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html": {
+   "id": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
+   "title": "Meta, Muse 대화 내용 활용한 'Interests' 커넥터 도입 논란",
+   "link": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
+   "published": "2026-12-21T21:23:01+09:00",
+   "summary": [
+    "Meta는 AI 모델 Muse의 대화에서 사용자 관심사를 추출해 Instagram, Facebook 등 다른 앱과 공유하는 선택형 커넥터 'Interests'를 도입했다. 목적은 경험 개인화와 더 관련성 높은 광고 및 쇼핑 추천이다.",
+    "기존 사용자는 기본값이 꺼져 있지만 신규 사용자는 기본값이 켜져 있다. Schneier는 제어 수단이 찾기 어렵고 기본값이 바뀔 수 있다며 대화 기반 광고 타깃팅에 우려를 표했다.",
+    "Meta에 따르면 종교나 성적 지향 같은 민감한 정보는 요약에서 제외하고 취향, 취미, 선호 위주로 정리한다. 사용자는 요약 전체를 확인·편집할 수 있고, Muse 설정의 Interests 커넥터에서 에이전트에게 공유하기 원하지 않는 항목 삭제를 요청할 수 있다."
    ],
    "source": "HN",
    "cat": "security",
