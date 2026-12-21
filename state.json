@@ -1,57 +1,5 @@
 {
  "items": {
-  "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html": {
-   "id": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
-   "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
-   "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
-   "published": "2026-12-18T14:21:43+09:00",
-   "summary": [
-    "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape flaw that could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code. \""
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html": {
-   "id": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
-   "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
-   "link": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
-   "published": "2026-12-18T14:21:26+09:00",
-   "summary": [
-    "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild. The vulnerability, tracked as CVE-2026-152654 (CVSS score: 9.8), has been described as a case of authentication bypass in the management API. \"The management console REST API of SonicWall SMA 1000 Series appliances"
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210351": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210351",
-   "title": "행사장비 렌탈 플랫폼 ‘한칸’ 해킹…고객정보·입점업체 정산계좌까지 유출",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210351",
-   "published": "2026-12-18T14:54:59+09:00",
-   "summary": [
-    "행사·전시 장비 렌탈 플랫폼 ‘한칸’이 외부 해킹 공격을 받아 회원과 주문 고객, 입점업체의 개인정보 및 금융정보가 유출된 것으로 확인됐다. 데이터베이스뿐 아니라 암호화된 정보를 복호화하는 데 사용되는 보안 설정 파일까지 유출됐다.데일리시큐가 한칸의 고객용 홈페이지와 입점업체 전용 홈페이지에 게시된 개인정보 유출 공지문을 확인한 결과, 지난 11월 20일 외부 공격자가 서버 설정 오류를 악용해 데이터베이스를 외부로 반출한 것으로 파악됐다.최초 유출 시점은 입점업체 서비스가 지난 11월 20일 오후 1시 20분경, 쇼핑몰은 같은 날"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210350": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210350",
-   "title": "골프존카운티·골프존클라우드 잇따라 해킹…고객 연락처·라운드 일정·동반자 정보 유출 우려",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210350",
-   "published": "2026-12-18T14:43:51+09:00",
-   "summary": [
-    "골프존그룹 계열사인 골프존카운티와 골프존클라우드에서 잇따라 해킹 사고가 발생해 고객 개인정보가 유출됐을 가능성이 확인됐다. 이름과 휴대전화번호뿐 아니라 골프장 이용 일정, 동반자, 경기 스코어 등 개인의 활동 내역까지 노출됐을 가능성이 제기됐다.특히 골프존카운티는 지난 1일 자체 서버 침해사고를 겪은 데 이어 외부 서비스 제공사인 골프존클라우드의 서버 침해로 추가 개인정보 유출 가능성을 확인했다.◇골프존카운티, 자체 서버 침해 이어 외부 서비스 통한 2차 피해 우려앞서 데일리시큐가 지난 4일 단독 보도한 골프존카운티 해킹 사고와 관"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=39218": {
    "id": "https://news.hada.io/topic?id=39218",
    "title": "Show GN: RubraSpice: 작고 가벼운 Windows용 네이티브 SPICE 클라이언트",
@@ -148,20 +96,6 @@
    "score": 3,
    "sent": true
   },
-  "https://news.hada.io/topic?id=39210": {
-   "id": "https://news.hada.io/topic?id=39210",
-   "title": "USB LiDAR - 6축 IMU를 통합한 소형 USB-C 라이다 보드",
-   "link": "https://news.hada.io/topic?id=39210",
-   "published": "2026-12-18T14:32:15+09:00",
-   "summary": [
-    "STMicroelectronics의 VL53L9 라이다와 6축 IMU 를 34×30mm 보드에 통합한 저비용 USB-C 장치로, 이동 로봇과 초소형 드론, SLAM 연구용으로 설계됨",
-    "최대 54×42개 영역 에서 5cm~8.8m 거리 측정이 가능하며, 실측 성능은 라이다 약 35fps, IMU 120Hz임"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html": {
    "id": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
    "title": "가짜 채용 면접으로 시작된 1Password 침해, 고객 계정 데이터 유출로 이어져",
@@ -172,22 +106,6 @@
     "초기 침투는 링크드인의 가짜 채용 담당자가 개발자에게 백엔드 직무 코딩 과제를 보내면서 시작됐다. 개발자가 11월 14일 개인 PC에서 과제를 실행했고, 과제에 포함된 악성코드가 SSH 연결을 건너 회사 리눅스 장비와 내부 저장소용 GitHub 토큰을 빼냈다.",
     "토큰은 11월 17일 비공개 저장소 목록 조회와 복제에 쓰였고, 11월 19일 공격자는 자신의 미검토 커밋에 릴리스 태그를 붙였다. 파이프라인이 이를 배포해 21분 동안 같은 백엔드 서비스에 세 차례 악성 배포가 이뤄졌고, 13:46:49 UTC에 시작된 유출은 14:11 롤백으로 끝났다.",
     "회사는 암호화된 금고와 키는 접근되지 않았다고 밝혔고, 유출 범위는 미국 호스팅 환경의 users, file_references 테이블 행으로 확인됐다. 다만 토큰 폐기 후에도 CI 로그에 노출된 GitHub App 개인 키 3개로 공격이 이어졌으며, 공격자 신원은 밝혀지지 않았다. 공격 흔적은 11월 26일이 마지막이다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html": {
-   "id": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
-   "title": "Acronis 백업 플러그인 cPanel 권한 상승 취약점 2건, 실제 공격에 악용",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
-   "published": "2026-12-18T15:00:54+09:00",
-   "summary": [
-    "Acronis는 cPanel·WHM용 백업 플러그인의 고위험 권한 상승 취약점 2건이 제한된 표적 공격에 쓰였다고 밝혔다. 두 취약점은 CVE-2026-152070과 CVE-2026-152079이며 각각 CVSS 8.8로 평가됐다.",
-    "CVE-2026-152070은 시스템 로그 수집 기능의 부적절한 권한 검증 문제이고, CVE-2026-152079는 운영체제 명령 주입 문제다. 두 건 모두 로컬 공격으로 분류되며 낮은 권한 계정만 있으면 악용할 수 있다.",
-    "1.9.3.1039 이전 빌드가 모두 영향을 받으며, 1.9.3 사용자는 이 빌드로 업데이트해야 한다. 1.9.4 브랜치는 수정 빌드가 준비 중이라 그때까지 1.9.3으로 다운그레이드하라고 안내했다.",
-    "이번이 Acronis 플러그인의 악용 확인 취약점 3·4번째다. 앞서 CVE-2026-87886은 9월 16일, CVE-2026-87887은 12월 3일 CISA KEV에 등재됐으며, 공격 피해 규모와 공격자는 공개되지 않았다. 공유 호스팅 환경에서는 업데이트 후 보호 계획과 백업 옵션의 비정상 명령을 점검하고, 침해가 의심되면 API 클라이언트 자격증명을 교체해야 한다."
    ],
    "source": "THN",
    "cat": "security",
@@ -208,22 +126,6 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 5,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210352": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210352",
-   "title": "학원 관리 플랫폼 ‘에듀클릭’, 개인정보 유출 사고 여파로 홈페이지 축소 운영",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210352",
-   "published": "2026-12-18T15:00:57+09:00",
-   "summary": [
-    "학원 학생관리 솔루션 에듀클릭이 개인정보 유출 사고에 따른 전체 시스템 점검을 위해 공식 홈페이지를 축소 운영하고 있다. 기존 이용자는 별도 로그인 페이지로 서비스를 이용하고, 사고 안내는 운영사 페이소프트 홈페이지에서 확인하도록 했다.",
-    "운영사 페이소프트는 11월 28~29일 발생한 침해사고로 6,694명의 정기결제 동의서 이미지가 유출됐다고 공개했다. 에듀클릭은 학생관리, 출결관리, 학원비 수납과 자동결제 기능을 제공하는 교육기관용 솔루션이다.",
-    "현재 홈페이지 축소 운영은 페이소프트 침해사고에 따른 보안 점검과 관련된 것으로 파악됐다. 학원생과 학부모의 개인정보가 실제로 유출됐는지, 에듀클릭 시스템에 별도 침해가 있었는지는 확인되지 않았다.",
-    "교육기관 고객사가 받은 영향과 구체적인 피해 범위는 추가 확인이 필요하다. 학원과 교육기관은 결제 동의서 등 민감 서류의 보관 상태와 자동결제 연동 정보를 점검하는 것이 바람직하다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
    "sent": true
   },
   "https://news.hada.io/topic?id=39221": {
@@ -299,34 +201,6 @@
    "source": "Bleeping",
    "cat": "security",
    "score": 4,
-   "sent": true
-  },
-  "https://github.com/jonathanmuller/NoModem": {
-   "id": "https://github.com/jonathanmuller/NoModem",
-   "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
-   "link": "https://github.com/jonathanmuller/NoModem",
-   "published": "2026-12-18T14:40:48+09:00",
-   "summary": [
-    "Article URL: https://github.com/jonathanmuller/NoModem Comments URL: https://news.ycombinator.com/item?id=50947421 Points: 201 # Comments: 60"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://github.com/web-casa/divemakeup": {
-   "id": "https://github.com/web-casa/divemakeup",
-   "title": "OpenAI Skydive의 약 30MB 오픈소스 Go 대안 'divemakeup'",
-   "link": "https://github.com/web-casa/divemakeup",
-   "published": "2026-12-18T14:30:04+09:00",
-   "summary": [
-    "GitHub에 공개된 divemakeup은 OpenAI Skydive를 대체하는 약 30MB 규모의 오픈소스 Go 프로젝트다. macOS 14 이상, Windows, Linux를 지원한다. 실시간 음성, 클릭 통과형 화면 주석, 기본 읽기 전용 동작을 특징으로 한다.",
-    "BYOK 방식으로 Qwen, Gemini Live, OpenAI, Ollama 모델을 연결할 수 있고 MCP도 지원한다. 저장소에는 cmd, internal, packaging 등 구성과 LICENSE, 서드파티 고지 파일이 포함돼 있다. Hacker News에서 101포인트, 댓글 46개를 기록했다.",
-    "본문 정보가 제한적이라 성능이나 보안 감사 결과는 확인되지 않았다. 화면 접근과 음성 입력을 다루므로 도입 전 권한 범위와 기본 읽기 전용 설정을 검토할 필요가 있다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 3,
    "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210354": {
@@ -4997,6 +4871,51 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 2,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39413": {
+   "id": "https://news.hada.io/topic?id=39413",
+   "title": "“Anthropic은 머신러닝 연구를 막기 위해 Rattle을 설계했다”",
+   "link": "https://news.hada.io/topic?id=39413",
+   "published": "2026-12-21T14:37:41+09:00",
+   "summary": [
+    "Rattle 소스 코드 감사 결과에 따르면 Claude가 요청을 거부하거나 작업을 방해하지 않아도 컴파일러, 런타임, 시스템 호출 모델 자체가 머신러닝 워크로드 실행을 가로막음",
+    "Anthropic은 Rattle을 오픈소스로 공개한 지 36시간도 지나지 않아 Opus가 외부의 LLM 사전 학습 연구를 적극적으로 방해할 것이라고 발표했다고 함"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39412": {
+   "id": "https://news.hada.io/topic?id=39412",
+   "title": "EY 조사: 직원 58%, AI 에이전트의 결과물을 검토하는 데 직접 일하는 것보다 더 많은 노력이 들 것으로...",
+   "link": "https://news.hada.io/topic?id=39412",
+   "published": "2026-12-21T14:34:41+09:00",
+   "summary": [
+    "EY가 직원 2만 1,500명을 대상으로 조사한 결과, 95%가 업무에 AI를 사용하고 있지만 AI 도입에 맞춰 업무 절차가 바뀌었다고 답한 비율은 35%에 그쳤다. AI 도입은 확산됐지만 업무 방식의 재설계는 제대로 이뤄지지 않은 상태다.",
+    "응답자의 58%는 AI 에이전트가 처리한 결과물을 검토하는 데 직접 처리하는 것보다 더 많은 노력이 들 것이라고 답했다. 검토 부담이 AI 자동화로 얻는 효율을 상쇄할 수 있다는 우려를 보여준다.",
+    "응답자의 63%는 AI 가치를 충분히 실현하려면 조직이 업무 방식을 재설계해야 한다고 봤다. 조직의 AI 활용 지원을 가장 많이 받는 직원은 가장 적게 받는 직원보다 소속 조직 성과가 높다고 답할 가능성이 8배 높았으며, 지원 체계와 검토 절차 설계가 핵심 과제임을 시사한다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210406": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210406",
+   "title": "공공부문 해킹 신고 102건…개인정보위, 중앙행정기관 50곳 긴급 대응 강화",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210406",
+   "published": "2026-12-21T14:19:41+09:00",
+   "summary": [
+    "올해 1~11월 개인정보 유출 신고는 1,508건으로 지난해 전체 447건의 약 3.4배에 달했고, 8월 이후 해킹 신고가 크게 늘었다. 공공부문 해킹 신고도 지난해 44건에서 올해 11월까지 102건으로 증가해 AI 기반 사이버공격에 대한 우려가 커지고 있다.",
+    "공공부문 유출 신고 355건 중 218건(61%)은 업무과실로 발생했으며, 홈페이지 게시물이나 문서 오발송으로 개인정보가 노출된 사례가 많았다. 민간부문은 신고 1,153건 중 970건(84%)이 해킹으로 분류됐다.",
+    "개인정보위는 중앙행정기관 본부와 소속·산하기관의 개인정보처리시스템 3,613개를 자체 점검했다. 미사용 웹페이지 관리와 관리자 페이지 추가 인증은 개선됐지만, 접속기록 점검과 이상행위 탐지 체계는 지속 관리가 필요하다고 밝혔다.",
+    "개인정보위는 2027년 2월까지 부기관장 주도의 긴급대응체계를 운영하도록 각 부처에 요청했다. 인터넷 노출 시스템, 계정 접근권한, 수탁업체 접근통제, 문서 발송 시 노출 방지를 집중 점검하며, 관계부처와 합동 현장점검과 자체점검 도구, 기술지원을 제공할 계획이다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
    "sent": false
   }
  },
