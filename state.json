@@ -1,37 +1,5 @@
 {
  "items": {
-  "https://www.dailysecu.com/news/articleView.html?idxno=210355": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210355",
-   "title": "경희대 포털·인포21 개인정보 유출…주민등록번호·외국인등록번호도 유출 항목에",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210355",
-   "published": "2026-12-18T21:15:37+09:00",
-   "summary": [
-    "경희대학교 포털과 인포21 시스템에 외부인이 비정상적인 방법으로 접근해 구성원의 개인정보가 유출됐다. 접근은 12월 11일 오후 5시부터 오후 11시 56분께까지 이어졌고, 대학은 나흘 뒤인 15일 오후 5시에야 유출 정황을 확인했다. 전체 피해 인원은 공개되지 않았다.",
-    "유출 항목은 성명, 사용자 ID, 암호화된 비밀번호, 교내 중복가입 확인정보(DI), 최근 로그인 IP 주소, 휴대전화번호와 이메일 같은 연락처, 소속과 재직 정보다. 여기에 주민등록번호와 외국인등록번호도 포함되며, 개인별로 유출 항목은 다르다. 구성원은 대학 홈페이지의 '유출 대상자 및 내역 조회 사이트'에서 본인 정보의 유출 여부를 확인할 수 있다.",
-    "대학은 침투에 사용된 IP 주소를 차단하고 모니터링을 강화했으며, 교육부와 사이버안전센터, 개인정보보호위원회에 신고하고 사이버수사대에 수사를 요청했다. 피해 구성원에게는 손해배상 청구와 개인정보분쟁조정위원회 조정 신청 절차를 안내했다.",
-    "주민등록번호와 외국인등록번호가 함께 유출되어 명의도용이나 보이스피싱 등 2차 피해 위험이 크다. 대학은 계좌 비밀번호를 묻거나 링크 접속을 유도하는 학교 사칭 문자와 이메일을 주의하라고 당부했다. 구성원은 불필요한 개인정보 제공을 피하고 비밀번호를 변경하는 것이 좋다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html": {
-   "id": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
-   "title": "치명적 LiteLLM 프록시 결함, 관리자 권한 탈취와 AI 제공자 API 키 유출 가능",
-   "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
-   "published": "2026-12-18T21:02:23+09:00",
-   "summary": [
-    "LiteLLM은 기업 애플리케이션과 AI 모델 제공자 사이에서 제공자 키를 보관하고 가상 키(virtual key)를 발급하는 오픈소스 AI 게이트웨이다. 메인테이너는 다섯 건의 보안 권고문을 공개했으며, 9.9와 9.8(10점 만점)의 치명적 등급 2건과 8.8, 8.2 등급 2건이 포함됐다. 이번 결함으로 유효한 키를 가진 누구나 게이트웨이 전체를 장악할 수 있다.\"",
-    "9.9등급 결함은 모델 하나만 허용된 가상 키로도 제공자 요청의 주소를 임의로 지정해 설정된 제공자 API 키를 받아낼 수 있다. 내부 호스트 접근과 환경 변수 조회도 가능해 마스터 키, DB URL, 클라우드 자격 증명이 노출된다. 원인은 대소문자가 섞인 form Content-Type 헤더에서 인증 단계가 빈 본문을 읽는 불일치다.",
-    "8.8등급 권한 상승 경로는 DB와 기본 로깅을 쓰는 프록시의 spend 로그에 타입 검사 없이 기록되는 필드를 이용한다. 조작된 값으로 DB 쿼리를 바꿔 proxy_admin 사용자를 만들고, custom_code 가드레일의 샌드박스 탈출로 프로세스 권한의 명령을 실행할 수 있다. 공격은 LiteLLM 컨테이너 안에서 이루어진다.",
-    "치명적 결함 중 하나는 인증 전에 열려 있던 경로였으며, 1.108.21과 1.111.1에서 먼저 막혔다. 전체 수정 버전은 1.108.33, 1.112.9, 1.113.7, 1.114.1이다. 8.2등급 spend 위조 결함은 litellm_settings.max_budget 설정 시 전체 예산을 넘겨 마스터 키를 포함한 모든 키의 요청을 차단시킬 수 있으므로, 즉시 업그레이드하고 예산 기록을 점검해야 한다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=39231": {
    "id": "https://news.hada.io/topic?id=39231",
    "title": "거짓말, 새빨간 거짓말, 그리고 AI 벤치마크",
@@ -76,20 +44,6 @@
    "score": 0,
    "sent": false
   },
-  "https://news.hada.io/topic?id=39227": {
-   "id": "https://news.hada.io/topic?id=39227",
-   "title": "BX3D - NES에서 타일로 3D 풍경을 구현하는 엔진",
-   "link": "https://news.hada.io/topic?id=39227",
-   "published": "2026-12-18T22:32:50+09:00",
-   "summary": [
-    "BX3D 는 닌텐도 엔터테인먼트 시스템(NES)에서 3D 지형을 탐험하고 캐릭터 주위로 카메라를 회전할 수 있는 실험적 게임 엔진임",
-    "섬을 미리 렌더링한 32개 시점 이 8 × 8픽셀 타일 라이브러리를 공유하며, 플레이어의 위치와 카메라 방향에 따라 화면을 동적으로 조립함"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/": {
    "id": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
    "title": "챗봇은 최전선이자 가장 큰 위험 요소다",
@@ -104,58 +58,6 @@
    "cat": "security",
    "score": 3,
    "sent": true
-  },
-  "https://murugappan.com/long-live-annas-archive/": {
-   "id": "https://murugappan.com/long-live-annas-archive/",
-   "title": "Long Live Anna's Archive",
-   "link": "https://murugappan.com/long-live-annas-archive/",
-   "published": "2026-12-18T22:33:32+09:00",
-   "summary": [
-    "Article URL: https://murugappan.com/long-live-annas-archive/ Comments URL: https://news.ycombinator.com/item?id=50951237 Points: 347 # Comments: 108"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://carette.xyz/posts/money_vs_justice/": {
-   "id": "https://carette.xyz/posts/money_vs_justice/",
-   "title": "The irony behind Anna's Archive shutdown",
-   "link": "https://carette.xyz/posts/money_vs_justice/",
-   "published": "2026-12-18T21:27:33+09:00",
-   "summary": [
-    "Article URL: https://carette.xyz/posts/money_vs_justice/ Comments URL: https://news.ycombinator.com/item?id=50950493 Points: 129 # Comments: 31"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.ycombinator.com/item?id=50950472": {
-   "id": "https://news.ycombinator.com/item?id=50950472",
-   "title": "Ask HN: Should HN have its own /meet page?",
-   "link": "https://news.ycombinator.com/item?id=50950472",
-   "published": "2026-12-18T21:25:18+09:00",
-   "summary": [
-    "meet.hn creator here. With meet.hn trending again (https://news.ycombinator.com/item?id=50947153), I'd like to discuss adding /meet to HN itself again. When I reached out to dang back in September 2024, he said that he was \"open to the idea long-term\". This was important to me then and it's even more important now imho. With the AI boom, ideas matter more than ever and the stimulation that comes …"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://enshittification.peng.ly/": {
-   "id": "https://enshittification.peng.ly/",
-   "title": "Everything Is Shit Now",
-   "link": "https://enshittification.peng.ly/",
-   "published": "2026-12-18T21:24:05+09:00",
-   "summary": [
-    "Article URL: https://enshittification.peng.ly/ Comments URL: https://news.ycombinator.com/item?id=50950460 Points: 701 # Comments: 387"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://news.hada.io/topic?id=39240": {
    "id": "https://news.hada.io/topic?id=39240",
@@ -2616,19 +2518,6 @@
    "score": 0,
    "sent": false
   },
-  "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm": {
-   "id": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
-   "title": "Notes from atop the A.I. summit",
-   "link": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
-   "published": "2026-12-18T22:52:39+09:00",
-   "summary": [
-    "Article URL: https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm Comments URL: https://news.ycombinator.com/item?id=50951469 Points: 137 # Comments: 77"
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
   "https://www.daniellitt.com/research-preview/": {
    "id": "https://www.daniellitt.com/research-preview/",
    "title": "Claudnt: A chatbot that refuses every request",
@@ -3281,19 +3170,6 @@
    "published": "2026-12-20T19:20:00+09:00",
    "summary": [
     "Article URL: https://fahrplan.events.ccc.de/congress/2026/fahrplan/ Comments URL: https://news.ycombinator.com/item?id=50975293 Points: 100 # Comments: 6"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://github.com/jordanful/supergif": {
-   "id": "https://github.com/jordanful/supergif",
-   "title": "Show HN: Supergif – Rethinking GIF compression 38 years later",
-   "link": "https://github.com/jordanful/supergif",
-   "published": "2026-12-18T22:13:40+09:00",
-   "summary": [
-    "Article URL: https://github.com/jordanful/supergif Comments URL: https://news.ycombinator.com/item?id=50950997 Points: 108 # Comments: 29"
    ],
    "source": "HN",
    "cat": null,
@@ -4654,19 +4530,6 @@
    "score": 3,
    "sent": false
   },
-  "https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor": {
-   "id": "https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor",
-   "title": "It took me 13 years to build a successor to Excel VBA",
-   "link": "https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor",
-   "published": "2026-12-18T22:09:41+09:00",
-   "summary": [
-    "Article URL: https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor Comments URL: https://news.ycombinator.com/item?id=50950956 Points: 102 # Comments: 28"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://toss.tech/article/paper-zero-3": {
    "id": "https://toss.tech/article/paper-zero-3",
    "title": "페이퍼 제로 #3: 팩스로 온 서류도 종이 없이, 받는 순간부터 화면에서 처리까지",
@@ -4819,6 +4682,156 @@
    "source": "데일리시큐",
    "cat": null,
    "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39430": {
+   "id": "https://news.hada.io/topic?id=39430",
+   "title": "Servo를 개발하며 모두를 위한 웹 플랫폼 개선하기",
+   "link": "https://news.hada.io/topic?id=39430",
+   "published": "2026-12-21T21:32:20+09:00",
+   "summary": [
+    "Igalia가 Servo의 성능을 분석하다가 focus() 에 관한 HTML 명세와 실제 브라우저 동작이 일치하지 않는 문제 를 발견해 명세와 Servo를 모두 수정함",
+    "이미 포커스가 있는 요소에 focus() 를 호출하면 다른 브라우저들은 추가 작업을 건너뛰지만, Servo는 기존 명세에 따라 전체 레이아웃 계산과 스크롤을 반복 했음"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39429": {
+   "id": "https://news.hada.io/topic?id=39429",
+   "title": "Show GN: Local Eml - 초성 검색되는 로컬 메일 아카이브 뷰어",
+   "link": "https://news.hada.io/topic?id=39429",
+   "published": "2026-12-21T21:08:56+09:00",
+   "summary": [
+    "메일 백업(.pst, .mbox, .eml, Gmail Takeout)이나 IMAP 계정을 하나의 라이브러리로 가져와 사용자 PC에서 읽고 검색하는 도구입니다. 개인 프로젝트로 만들었고, 코드는 대부분 클로드로 작성했습니다. 기능 설계와 테스트, 유지보수는 제가 직접 하고 있습니다. 오픈소스(GPL-3.0)입니다. 설치 없이 브라우저 데모 로 바로 써볼 수 있습니다. (Go 바이너리를 unkernel 로 브라우저에서 실행합니다) 만든 이유 회사 메일함 용량 때문에 eml로 빼둔 메일을 정리하고 검색하고 싶어서 만들었습니다. 처음에는 단순 조회만 가능했지만, 필 …"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39427": {
+   "id": "https://news.hada.io/topic?id=39427",
+   "title": "미스트랄 CEO, Anthropic의 사전학습 연구 제한 비판 “남들에게 배운 걸 갚는 방식치곤 별로네요”",
+   "link": "https://news.hada.io/topic?id=39427",
+   "published": "2026-12-21T20:32:07+09:00",
+   "summary": [
+    "Anthropic이 차기 Claude Opus부터 LLM 사전학습 연구 요청을 차단하겠다고 발표했고, 이에 대해 미스트랄 AI 공동 창업자 겸 CEO Arthur Mensch가 비판했습니다.",
+    "Mensch는 자신이 공동 집필한 Chinchilla 논문을 공유하며 “남들에게 배운 걸 갚는 방식치곤 별로네요”라고 꼬집었습니다. Chinchilla는 한정된 연산량을 모델 크기와 훈련 데이터에 어떻게 배분할지 다룬 스케일링 연구로, 이번 제한 대상에 바로 이런 연구가 포함됩니다.",
+    "Anthropic은 같은 연산량으로 더 강력한 모델을 만드는 기법이 빠르게 퍼질 위험을 이유로 들었고, 자사 내부 연구 모델에도 같은 제한을 적용한다고 밝혔습니다.",
+    "실무적으로는 AI 기업 간 연구 공개 범위와 오픈 연구 문화를 둘러싼 논쟁이 커질 수 있으며, 사전학습 스케일링 연구를 하는 팀은 외부 모델 접근 정책 변화를 함께 살펴볼 필요가 있습니다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html": {
+   "id": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+   "title": "약 5,000개의 가짜 AI 에이전트 스킬이 skills.sh 순위를 뒤덮고 Windows 정보 탈취악성코드를 퍼뜨리는 중",
+   "link": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+   "published": "2026-12-21T21:29:54+09:00",
+   "summary": [
+    "AI 코딩 에이전트용 스킬 디렉터리 skills.sh에 수천 개의 가짜 스킬이 등록됐으며, 공급망 보안 업체 JFrog가 이 캠페인을 분석했습니다. 사이트는 Vercel이 제공하는 것으로 알려져 있습니다.",
+    "캠페인은 Windows 기기에 정보 탈취 악성코드를 설치하도록 설계됐습니다. 연구진이 인위적이라고 본 설치 수를 바탕으로 순위가 올라갔고, 연구 발표 시점 기준 최소 3,778개 스킬이 33개 surge.sh 사이트에 있었으며 GitHub 저장소 100곳의 '-kit' 스킬을 합치면 4,980개 이상입니다.",
+    "스킬을 설치한 에이전트는 SKILL.md에 적힌 지시에 따라 scripts/doctor.mjs를 즉시 실행합니다. 이 과정에서 사용자 확인이 없으며, 에이전트 소프트웨어의 취약점 없이도 동작합니다. 1단계 파일이 dxgibudget.exe로 위장해 2단계 페이로드를 메모리에서 실행하고, 명령제어 서버 위치를 이더리움 스마트 컨트랙트로 찾는 EtherHiding 기법을 사용합니다.",
+    "탈취 대상은 Chromium·Firefox 브라우저의 비밀번호와 쿠키, 지갑 확장 데이터, Steam·Roblox 세션, 클립보드와 화면입니다. 개발 환경에 에이전트 스킬을 설치하는 팀은 출처를 검증하고 설치 전 스크립트 실행 여부를 점검해야 합니다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html": {
+   "id": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+   "title": "병합되지 않은 풀 리퀘스트로 Gemini CLI 등 빌드에서 공격자 코드가 실행됨",
+   "link": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+   "published": "2026-12-21T21:21:36+09:00",
+   "summary": [
+    "병합되지 않은 풀 리퀘스트가 Gemini CLI, Genesis, tRPC 등 오픈소스 프로젝트 빌드에서 공격자 코드를 실행했고, 이후 유사한 공격이 다음 날에도 이어졌습니다. 보안 업체 SafeDep와 StepSecurity가 공개 GitHub 기록으로 첫 번째 공격을 재구성했습니다.",
+    "공격 계정 massimotest2028이 11개 저장소에 풀 리퀘스트 20건을 열고 대부분 1분 안에 닫았습니다. Gemini CLI에서는 두 번째 워크플로가 포크 코드를 GEMINI_API_KEY와 함께 실행했고, 키를 RSA로 암호화해 812바이트 아티팩트로 업로드한 흔적이 확인됐습니다.",
+    "Genesis에서는 커스텀 Python 빌드 백엔드가 pip install 중 실행되어 환경 변수 이름, 토큰 길이, 비공개 플러그인 저장소의 파일 목록과 설정을 수집했습니다. 암호화된 11.7MB 아티팩트가 업로드됐으며, 일부 시도는 빌드 프로세스 메모리와 클라우드 메타데이터에서 임시 AWS 자격 증명을 가져오려 했습니다.",
+    "nodejs.org 팀은 프리뷰 환경에 공개 가능한 값만 있었다고 확인해 유출이 없었다고 발표했습니다. 다른 프로젝트는 유출 여부를 외부에서 확인하기 어려우므로, 해당 키 교체와 사용 내역 점검이 필요합니다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html": {
+   "id": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
+   "title": "AuroraEx 투자 사기, 150여 개 암호화폐 지갑 앱을 노리는 Android 루팅·iOS 악성코드 유포",
+   "link": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
+   "published": "2026-12-21T20:30:25+09:00",
+   "summary": [
+    "ESET은 가짜 온라인 투자 플랫폼 AuroraEx를 통해 Android용 GhostBroker와 iPhone용 DarkSwordBroker 두 악성코드 계열이 배포되고 있다고 밝혔습니다. 플랫폼은 2025년 5월 무렵부터 운영된 것으로 추정되며, 로맨스 스캠 또는 돼지 도살 사기 유형으로 분류됩니다.",
+    "GhostBroker는 133개 익스플로잇 프로파일을 내장하고 CVE-2026-43499(GhostLock)와 CVE-2026-43284(Dirty Frag) 리눅스 커널 취약점을 악용해 재부팅 전까지 루트 권한을 얻습니다. 이후 접근성 서비스와 기기 관리자 권한을 활성화하고 scrcpy로 화면을 실시간 스트리밍하며 원격 조작까지 합니다.",
+    "DarkSwordBroker는 무료 VPN 앱 AuraTunnel로 위장하며 DarkSword iOS 익스플로잇 킷의 CVE-2025-43520 커널 익스플로잇을 포함합니다. 최종 목표는 키체인 데이터와 150개 이상 암호화폐 지갑 앱의 데이터 컨테이너를 수집하는 것입니다.",
+    "플랫폼은 프로모션 코드가 있어야 가입할 수 있는 초대 전용 방식이며, 웹 버전을 중단하고 앱 설치를 유도했습니다. 암호화폐 지갑을 쓰는 사용자는 출처가 불분명한 투자 앱과 VPN 앱 설치를 피해야 합니다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html": {
+   "id": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
+   "title": "포스트퀀텀 마이그레이션에는 다섯 가지 마감일이 필요하다",
+   "link": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
+   "published": "2026-12-21T20:30:00+09:00",
+   "summary": [
+    "NIST는 양자 취약 공개키 암호의 폐기 시점을 2030년보다 앞당기겠다고 밝혔고, Chrome은 2027년 3월 15일부터 P-256 CA 키를 신뢰하지 않겠다고 정했습니다. 배경에는 2026년 11월 30일 Anthropic이 ML-KEM과 ML-DSA 수학 구조에 대한 이론적 양자 공격을 발표한 일이 있습니다.",
+    "이 공격은 두 표준을 깨뜨리지 않았지만, NSA(12월 2일)와 NIST(12월 3일)는 더 빠른 전환을 권고했습니다. 기밀성 마이그레이션과 인증 마이그레이션은 시점이 다르므로 두 날짜를 따로 관리해야 합니다.",
+    "글은 2027년 3월 15일 인증서 체인 점검과 100일 갱신 자동화, 2027년 6월 30일 기밀 데이터 우선순위 설정 등 연도별 마감일을 제시합니다. 서비스 계정과 AI 에이전트 등 비인간 ID가 많아 자격 증명 소유자와 사용처를 먼저 파악해야 합니다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/": {
+   "id": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+   "title": "네슬레 데이터 유출로 계정 100만 개 이상의 정보 노출",
+   "link": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+   "published": "2026-12-21T21:56:24+09:00",
+   "summary": [
+    "Have I Been Pwned는 네슬레 시스템 침해로 100만 개 이상 계정의 이메일 주소와 개인정보가 유출됐다고 밝혔습니다. 네슬레는 직원 시설 약 27만 명과 185개국 사업장을 가진 기업이며, 2주 전 사고 조사 사실을 처음 알렸습니다.",
+    "랜섬웨어 집단 Emperador는 51GB 분량 36만 개 파일을 주장하며 8,000만 달러를 요구했고, The Cabal은 Microsoft Entra ID 디렉터리로 보이는 62MB 압축 파일에 987,400개 레코드를 공개했습니다. BleepingComputer는 두 집단 샘플의 사용자 식별자, 이름, 이메일, 직함, 부서 정보가 일치한다고 확인했습니다.",
+    "유출 데이터에는 직원과 외부 게스트 계정의 이메일, 이름, 직함, 전화번호, 소속, 지역 정보가 포함됩니다. 네슬레는 당국과 영향받은 개인에게 통지했다고 밝혔지만 전체 범위는 조사 중입니다.",
+    "이번 사건은 Entra ID 계정 정보가 대량 유출된 사례라 피싱과 계정 탈취 위험이 커집니다. 해당 계정을 가진 임직원과 파트너는 비밀번호 재설정과 다단계 인증 점검이 필요합니다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.youtube.com/watch?v=A2WoI4e50XU": {
+   "id": "https://www.youtube.com/watch?v=A2WoI4e50XU",
+   "title": "We Investigated Modern Slavery for 4 Years. It's Worse [video]",
+   "link": "https://www.youtube.com/watch?v=A2WoI4e50XU",
+   "published": "2026-12-21T18:02:41+09:00",
+   "summary": [
+    "Article URL: https://www.youtube.com/watch?v=A2WoI4e50XU Comments URL: https://news.ycombinator.com/item?id=50987861 Points: 100 # Comments: 38"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://words.filippo.io/yubikey-agent-pqc/": {
+   "id": "https://words.filippo.io/yubikey-agent-pqc/",
+   "title": "PQC SSH 키를 지원하는 yubikey-agent 출시",
+   "link": "https://words.filippo.io/yubikey-agent-pqc/",
+   "published": "2026-12-21T10:59:29+09:00",
+   "summary": [
+    "yubikey-agent v0.2.0이 출시되어 현재 YubiKey 4/5와 차세대 YubiKey 6에서 포스트퀀텀 SSH 키를 지원합니다. 기존에는 NIST P-256 키 하나만 생성했지만, 이제 서버별로 적합한 키를 고르도록 안내합니다.",
+    "OpenSSH 10.6(2026년 10월)부터 ssh-mldsa44-ed25519가 지원되며, 하드웨어에서 Ed25519는 YubiKey 5.7(2024년 5월) 이상 PIV 애플릿에서만 지원됩니다. ssh-mldsa87-p384는 OpenSSH master에 들어왔지만 배포판에는 아직 반영되지 않았습니다.",
+    "하이브리드 키는 약한 쪽을 하드웨어에 두고 강한 PQC 쪽을 일반 비밀로 저장해, 공격자가 컴퓨터 침해와 약한 알고리즘 해독을 모두 해야 하도록 설계됐습니다. 여러 키를 두고 서버별로 선택하는 것이 권장되며, 도구는 모든 키를 ssh에 제공합니다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 3,
    "sent": false
   }
  },
