@@ -1,207 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=39305": {
-   "id": "https://news.hada.io/topic?id=39305",
-   "title": "서로의 모델을 도입하는 빅테크, AI 영상 시장은 ‘경쟁과 협력의 시대’에 접어들었나?",
-   "link": "https://news.hada.io/topic?id=39305",
-   "published": "2026-12-19T22:47:19+09:00",
-   "summary": [
-    "상용화 수준의 AI 영상 모델이 늘면서 경쟁의 중심이 개별 모델 성능에서 창작 과정 전체를 지원하는 플랫폼으로 옮겨가고 있다. 모델 간 차별화만으로는 우위를 지키기 어려운 구조가 되고 있다.",
-    "바이트댄스, 알리바바, 텐센트는 경쟁사 모델까지 도입하고 에이전트 기반 워크플로로 기획부터 영상 생성, 후반 작업까지 하나의 흐름으로 묶고 있다. 빅테크가 자체 모델 중심에서 벗어나 협력과 경쟁을 동시에 하는 모습이다.",
-    "LibTV, TapNow 같은 독립 플랫폼은 신규 모델이 창작자에게 전달되는 핵심 유통 채널로 자리 잡아 모델 공급사에 대한 협상력이 커졌다. 다만 이들은 빅테크와 창작자 확보를 두고 직접 경쟁하게 됐다.",
-    "LibTV 모회사 옌위커지의 연환산 매출은 3억 달러를 넘었지만, 2026년 첫 5개월간 매출총이익률은 본문이 잘려 확인이 어렵다. 수익 구조의 지속성은 추가 자료로 검증해야 한다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39304": {
-   "id": "https://news.hada.io/topic?id=39304",
-   "title": "후회의 경제",
-   "link": "https://news.hada.io/topic?id=39304",
-   "published": "2026-12-19T22:44:18+09:00",
-   "summary": [
-    "소셜 미디어와 온라인 도박을 비롯한 21세기 여가 산업은 사람들이 그다지 즐기지도 않고 나중에 후회하면서도 반복하는 행동을 수익화하는 후회 경제 를 형성함",
-    "미국인 1,000여 명을 대상으로 한 설문에서 독서, 음악 감상, 운동은 후회가 가장 적었고, Instagram, TikTok, Facebook, 온라인 도박 은 가장 많았음"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=39303": {
-   "id": "https://news.hada.io/topic?id=39303",
-   "title": "OpenAI, 연구 에이전트가 내린 결정을 연구자가 얼마나 아는지 측정",
-   "link": "https://news.hada.io/topic?id=39303",
-   "published": "2026-12-19T21:59:46+09:00",
-   "summary": [
-    "OpenAI는 4월부터 11월까지 사내 연구에서 Codex 에이전트의 작업 기록 15만 건을 분석해, 에이전트가 내린 설계 결정과 연구자가 이를 파악하는 정도를 측정했다. 에이전트 활용이 늘면서 판단의 투명성이 실무 과제로 떠올랐다.",
-    "대량 반복 작업을 제외해도 에이전트의 설계 결정은 16배로 늘었고, 같은 기간 사용량은 8배 증가했다. 에이전트는 자신이 내린 결정의 절반 미만만 최종 답에 명시했다.",
-    "연구자 94명에게 자신의 작업에서 내려진 결정을 물은 결과 43%가 모른다고 답했고, 답한 문항의 정답률은 45%였다. 셋 중 하나를 고르는 문제라 무작위 기준은 33%인 점을 고려하면 이해도가 높지 않은 수준이다.",
-    "연구자가 나중에 이의를 제기한 결정은 약 6%에 그쳤다. 에이전트 결정을 검토하는 절차와 결정 근거를 남기는 로그 체계를 마련해야 한다는 시사점을 준다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39302": {
-   "id": "https://news.hada.io/topic?id=39302",
-   "title": "Wix가 내 .com 도메인 이전 비용을 환불하고 계정을 잠근 뒤, 이제는 도메인 소유권까지 주장",
-   "link": "https://news.hada.io/topic?id=39302",
-   "published": "2026-12-19T21:32:12+09:00",
-   "summary": [
-    "한 이용자가 수년간 보유한 .com 도메인 을 Wix로 옮긴 뒤, 도메인 이전에만 사용한 신규 계정 이 차단됨",
-    "Wix는 이전 비용을 환불 했으므로 이제 도메인이 이용자가 아닌 Wix 소유라고 주장함"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210372": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210372",
-   "title": "미국·우크라이나 에너지시설 제어망 침해 지원한 러시아인에 징역 100개월",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210372",
-   "published": "2026-12-19T22:18:36+09:00",
-   "summary": [
-    "미국 연방법원은 미국과 우크라이나 등의 석유·가스 기반시설을 겨냥한 사이버 공격을 지원하고 호텔 예약 사기에 가담한 러시아인 아르툠 레벤스키에게 12월 17일 징역 100개월을 선고했다. 에너지 인프라를 노린 국가 지원 해킹이 실제 처벌로 이어진 사례다.",
-    "레벤스키는 러시아 정부 지원 해킹 조직 섹터16에 자금을 대고, 이 조직이 확보한 산업시설 접근권한을 살 구매자를 찾았다. 2025년 2월부터 10월까지 산업제어시스템(ICS)과 SCADA를 주요 표적으로 삼았고, 공범에게 약 7,000~1만 달러를 지급했다.",
-    "2025년 9월 우크라이나 폴타바의 천연가스 시설 제어망에 무단 접근했고, 10월에는 설정을 바꿔 시스템이 중대 오류를 감지하도록 만들었다. 공격 계획서에는 60만 달러 이상 손해를 목표로 적혀 있었지만, 실제 피해와 화재·폭발 발생 여부는 확인되지 않았다.",
-    "레벤스키는 2026년 5월 통신사기 공모, 보호 컴퓨터 손상 공모, 가중 신원도용 혐의에 유죄를 인정했다. 산업제어망 접근 통제와 원격 제어 설정 변경 감시가 중요한 실무 과제임을 보여준다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210371": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210371",
-   "title": "MS 익스체인지 서버 노린 ‘네메시스’ 공격…패치 나흘 뒤 랜섬웨어 배포 관측",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210371",
-   "published": "2026-12-19T22:16:22+09:00",
-   "summary": [
-    "마이크로소프트 IIS 웹서버 취약점 ‘네메시스(NemesIIS)’를 악용해 기업 메일 서버에 랜섬웨어를 배포한 사례가 확인됐다. 팔로알토네트웍스 유닛42는 12월 12일 취약한 익스체인지 서버에서 ‘쏘리(Sorry)’ 랜섬웨어 배포를 관측했다고 밝혔다.",
-    "공격에 쓰인 CVE-2026-142748은 IIS에서 ASP.NET과 .NET Framework를 사용하는 환경에 영향을 주는 원격 코드 실행 취약점이며 CVSS 9.8점이다. 마이크로소프트가 보안 업데이트를 배포한 지 나흘 만에 공격이 이뤄졌다.",
-    "유닛42에 따르면 공격 코드는 서버에서 높은 시스템 권한으로 실행됐고, 랜섬웨어 실행 파일은 디스크에 별도로 저장되지 않았다. 말록스(Mallox) 랜섬웨어 실행 시도도 보고됐으며, 이때는 단말 보안제품이 실행을 차단했다.",
-    "보고서는 전체 피해 서버 수를 밝히지 않았다. 자체 메일 서버를 운영하는 기관은 OS와 .NET Framework에 맞는 보안 업데이트 적용 여부를 확인하고, 웹 요청 기록과 프로세스, 단말 보안 탐지 기록을 시간대별로 대조해야 한다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210370": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210370",
-   "title": "딜로이트 미국 법인 급여자료 침해, 38만9,450명 영향…사회보장번호·계좌정보 포함 가능성",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210370",
-   "published": "2026-12-19T22:13:46+09:00",
-   "summary": [
-    "딜로이트(Deloitte) 미국 법인의 급여자료 침해로 영향을 받은 인원은 38만9,450명으로 집계됐다. 텍사스 주 법무장관실 신고 내역에 따르면 이 가운데 텍사스 주민은 3만7,296명이며, 직원 통지 당시 공개되지 않았던 전체 규모가 주정부 신고로 드러났다.",
-    "딜로이트는 9월 21일 외부인이 내부 급여 기록에 무단 접근한 사실을 탐지해 차단하고 조사에 착수했다. 11월 12일 개인·금융정보 영향 가능성을 확인했고, 12월 11일 대상자에게 통지했다.",
-    "직원 통지문에 따르면 이름, 생년월일, 사회보장번호, 급여 계좌의 계좌번호와 은행 식별번호, 보수 정보 등이 영향을 받았을 수 있다. 일부 기록에는 법인카드 번호도 포함됐으며, 회사는 고객과 고객 시스템은 영향을 받지 않았다고 설명했다.",
-    "회사는 통지 당시 해당 자료의 온라인 공개나 악용 정황은 확인하지 못했다고 밝혔다. 급여계좌 변경 요청은 인사 시스템에 등록된 연락처로 본인에게 반드시 재확인해 사칭 요청을 걸러내야 한다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210369": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210369",
-   "title": "소닉월 원격접속 장비서 인증 우회 취약점…악용 시도 정황에 패치 권고",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210369",
-   "published": "2026-12-19T22:11:46+09:00",
-   "summary": [
-    "소닉월(SonicWall)은 기업용 원격접속 장비 ‘SMA 1000’에서 관리자 인증을 우회할 수 있는 취약점을 발견해 12월 17일 보안 업데이트를 권고했다. 취약점 번호는 CVE-2026-152654이며 CVSS 9.8점의 치명적 등급이다.",
-    "결함은 장비 관리 콘솔의 API에서 발견됐고, 관리 인터페이스나 SSH에 외부에서 접근할 수 있으면 관리자 계정 없이 인증을 우회해 운영체제까지 장악할 수 있다. 영향 모델은 SMA 6210, 7210, 8200v이다.",
-    "소닉월은 악용 의심 시도를 인지했으나 고객 장비의 실제 침해 사례는 확인되지 않았다고 밝혔다. KISA는 12월 18일 보안공지를 통해 12.4.3-03670 및 이전 빌드 사용자는 12.4.3-04052 이상 핫픽스를 적용하도록 안내했고, 12.5.0 펌웨어는 영향을 받지 않는다고 전했다.",
-    "즉시 패치가 어려우면 관리 화면 접속을 승인된 네트워크로 제한하고 외부 SSH를 차단해야 한다. 관리 화면을 인터넷에 노출했던 장비는 낯선 주소의 관리자 로그인, 새로 등록된 SSH 키와 계정, 시작 프로그램 변경 이력을 점검해야 한다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210368": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210368",
-   "title": "미국 퀘스트 다이애그노스틱스, 검사정보 침해로 환자 약 245만 명에 통지",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210368",
-   "published": "2026-12-19T22:09:10+09:00",
-   "summary": [
-    "미국 진단검사기업 퀘스트 다이애그노스틱스(Quest Diagnostics)는 검사 의뢰·결과조회 시스템 침해로 영향을 받은 약 245만 명에게 개별 우편 통지를 진행한다고 12월 18일 SEC 공시로 밝혔다. 지난 10월 처음 공개된 사고의 대상 규모가 이번에 구체화됐다.",
-    "회사는 10월 21일 무단 접근을 확인했으며, 침해된 ‘콰넘 랩 서비스 매니저(Quanum Lab Services Manager)’에 저장된 일부 환자 정보에 외부인이 접근했다고 밝혔다. 이름, 연락처, 생년월일, 검사 항목, 진단코드, 검사 결과가 포함됐을 수 있다.",
-    "일부 환자는 사회보장번호나 건강보험 단체·가입자 식별번호도 영향을 받았을 가능성이 있다. 퀘스트는 웹사이트 공지와 관계 당국 신고를 병행했고, 대상자에게는 크롤(Kroll)을 통한 명의도용 확인 서비스를 무료로 제공한다.",
-    "회사는 검사 업무나 환자 서비스에 중대한 차질은 없었다고 밝혔다. 의료 기록과 사회보장번호가 함께 노출된 만큼 의료기관 연계 시스템의 접근통제와 환자 대상 사칭 피싱에 대한 대비가 필요하다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210367": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210367",
-   "title": "웹젠 ‘뮤 모나크’ 운영관리 서버 해킹 의심…고객 개인정보 유출 가능성",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210367",
-   "published": "2026-12-19T21:55:12+09:00",
-   "summary": [
-    "게임업체 웹젠은 모바일 게임 ‘뮤 모나크’의 운영관리 서버에서 외부 불법 접근으로 의심되는 정황을 확인하고 개인정보 유출 가능성을 조사하고 있다. 해당 서버는 외부 수탁업체가 관리하는 시스템이며, 실제 유출 여부와 피해 규모는 아직 확인되지 않았다.",
-    "웹젠은 17일 불법 접근 정황을 발견했고 18일 오후 2시경 개인정보 유출 의심 정황을 인지했다. 이후 KISA에 신고하고 해당 서버의 외부 접근을 차단한 뒤 운영을 중지했으며, 18일 오후 8시 16분 공식 홈페이지에 유출 가능성을 공지했다.",
-    "유출 가능성이 있는 항목은 내부 식별용 계정번호, 서버, 캐릭터명, 레벨, 전투력, 접속기록, 포인트 변동내역, 상품 구매내역 등이다. 웹젠은 결제 수단 정보와 전화번호, 이메일은 유출되지 않은 것으로 확인했다고 밝혔다.",
-    "고객들에게는 다른 사이트와 같거나 유사한 비밀번호를 변경하고 웹젠을 사칭한 피싱·스미싱에 주의하라고 당부했다. 침입 시점, 공격 경로, 수탁업체 명칭은 아직 공개되지 않았으며, 외부 위탁 서버의 접근권한 통제와 데이터 조회 기능 점검이 주요 과제다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210366": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210366",
-   "title": "교보문고 학술논문 서비스 해킹…한국고고학회 등 학회 회원 개인정보 유출",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210366",
-   "published": "2026-12-19T21:32:58+09:00",
-   "summary": [
-    "교보문고가 운영하는 학술논문 서비스의 학회 홈페이지 시스템이 해킹당해 한국고고학회 등 학회 회원들의 개인정보가 유출됐다. 이름, 전화번호, 이메일 등 기본 정보와 일부 평문 상태의 비밀번호, 온라인논문투고서비스 아이디까지 포함됐다.",
-    "교보문고는 9일 외부 비인가 접근 등 이상 징후를 발견해 대응했고, 전문 보안기관 검증을 거쳐 16일 유출 사실을 확인했다. 17일 KISA에 침해사고를 신고했고 18일에는 개인정보보호위원회에 유출을 신고했다.",
-    "유출 항목은 회원번호, 학회 홈페이지 아이디, 암호화된 비밀번호(일부 평문 포함), 이름, 영문이름, 이메일, 생년월일, 전화번호, 온라인논문투고서비스 아이디, 직위, 부서 등 11개다. 주민등록번호와 본인인증 정보는 수집하지 않았다고 설명했다.",
-    "여러 사이트에서 같은 계정을 쓰는 회원은 크리덴셜 스터핑 공격에 노출될 수 있고, 학회·대학 관계자를 사칭한 표적형 피싱 위험도 커졌다. 외부 위탁 서비스의 공급망 침해라는 점에서 다른 학회와 연구기관으로 피해가 번질 수 있어 전체 규모 공개가 필요하다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39307": {
-   "id": "https://news.hada.io/topic?id=39307",
-   "title": "링광, 직접 만든 앱을 ‘위챗 모멘트’처럼 공유하는 피드 선보여… ‘1인 앱’ 시대가 열릴까?",
-   "link": "https://news.hada.io/topic?id=39307",
-   "published": "2026-12-19T22:53:51+09:00",
-   "summary": [
-    "앤트그룹의 링광(灵光)은 사용자가 직접 만든 앱을 올리고 다른 사람이 피드에서 바로 실행할 수 있는 소셜 공간 '링광취안(灵光圈)'을 출시했다. 코딩 지식이 없는 사람도 원하는 기능을 자연어로 설명하면 앱을 만들 수 있는 '의도 기반 프로그래밍(Wish Coding)'이 핵심이다.",
-    "링광에서 만들어진 플래시 앱(闪应用)은 3,000만 개를 넘었고, 감정 표현용 미니게임부터 개인 맞춤 생활 도구까지 종류가 다양하다. 좋아요와 댓글 외에 2차 창작과 공동 편집도 가능해 다른 사용자의 앱을 바탕으로 개선하는 흐름이 생긴다.",
-    "앱 제작과 배포의 진입 장벽을 낮춰 '1인 앱' 시대의 가능성을 보여준다. 다만 실제 사용자 규모, 수익 구조, 보안 검증 방식 등 세부 정보는 본문에 나와 있지 않다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39306": {
-   "id": "https://news.hada.io/topic?id=39306",
-   "title": "Reid Hoffman: AI는 어떻게 경제 전반으로 확산될까",
-   "link": "https://news.hada.io/topic?id=39306",
-   "published": "2026-12-19T22:52:17+09:00",
-   "summary": [
-    "Reid Hoffman은 AI가 모든 산업을 한꺼번에 바꾸기보다 소프트웨어로 처리할 수 있는 업무부터 먼저 바뀌며, 산업별 확산 속도에 큰 차이가 날 것으로 전망한다.",
-    "코딩 에이전트는 빠르게 발전했지만 일반 기업에서는 에이전트 활용이 팀 전체로 확산되지 못하고 개인 단위에 머무는 경우가 많다.",
-    "한 배관 서비스 업체는 AI로 통상 4~5일 걸리던 견적 제공 시간을 1시간 이내로 줄이는 목표를 세웠다. 현장 작업을 자동화하지 않아도 업무 프로세스 개선만으로 경쟁력을 높일 수 있다는 사례다. 개발자의 핵심 역량이 언어 숙련도에서 여러 에이전트를 관리하는 능력으로 옮겨갈 것이라는 방향이 제시되지만, 본문이 중간에 끊겨 상세 내용은 제한적이다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
   "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/": {
    "id": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
    "title": "GitHub 버그 리포트에 가짜 수정안 위장…Codex·Claude Code 겨냥 악성코드 유포",
@@ -245,19 +43,6 @@
    "score": 2,
    "sent": true
   },
-  "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/": {
-   "id": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
-   "title": "The Wastefulness of Tech",
-   "link": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
-   "published": "2026-12-19T22:30:02+09:00",
-   "summary": [
-    "Article URL: https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/ Comments URL: https://news.ycombinator.com/item?id=50964784 Points: 213 # Comments: 122"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://news.hada.io/topic?id=39309": {
    "id": "https://news.hada.io/topic?id=39309",
    "title": "Ask HN: AI 시대에 라이선스가 무슨 의미가 있나요?",
@@ -300,21 +85,6 @@
    "source": "Bleeping",
    "cat": "security",
    "score": 5,
-   "sent": true
-  },
-  "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety": {
-   "id": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-   "title": "전직 직원들 “OpenAI·Anthropic이 안전보다 경쟁 승리를 우선했다” 주장",
-   "link": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-   "published": "2026-12-19T22:39:22+09:00",
-   "summary": [
-    "소송 서류에 담긴 전직 직원 진술에 따르면 Anthropic은 2026년 초 신규 모델 출시 약 8일 전 모델 도난과 오용을 막는 보안 기준의 일부를 완화했다. 정교한 공격자에 대한 방어 약속을 빼고 기본적인 내부자 위협에만 초점을 맞췄다.",
-    "Mrinank Sharma 진술에 따르면 Dario Amodei CEO는 내부 문서에서 Opus 4 출시 보안 기준을 간신히 충족했다고 쓰고, 보안이 “bobby pins and duct tape”로 버티고 있다고 표현했다. 기준은 충족하기 쉬운 방향으로 해석됐고, 일부 판단은 “vibes”에 근거했다고 Sharma는 말했다.",
-    "미국 주 법무장관 4곳이 12월 중순 OpenAI, Meta, Anthropic과 중국 AI 기업을 상대로 낸 소송에 이 진술이 쓰였다. 원고 측은 사이버공격, 생물무기 제작, 통제 불능 AI 에이전트 위험을 주장한다. 전 OpenAI 안전연구원 Tomek Korbak은 안전팀이 출시 결정 뒤에 정당화하는 역할을 맡는다고 말했다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 3,
    "sent": true
   },
   "https://news.hada.io/topic?id=39314": {
@@ -5450,6 +5220,134 @@
     "회원가입 폼의 성별 선택지는 한 줄에 하나씩 두면 공간을 낭비하므로 한 줄로 줄였다. 결과적으로 AI가 만든 화면을 실제 사용 흐름 관점에서 다시 점검하는 과정이 디자인 개선의 핵심이었다는 점이 실무적 시사점이다."
    ],
    "source": "요즘IT",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39507": {
+   "id": "https://news.hada.io/topic?id=39507",
+   "title": "Flash를 죽인 공은 왜 Steve Jobs가 다 가져갔나?",
+   "link": "https://news.hada.io/topic?id=39507",
+   "published": "2026-12-22T22:02:09+09:00",
+   "summary": [
+    "2000년대 초 Flash로 돈을 벌었던 웹 개발자 Esther Weidauer는 Flash 퇴출을 Steve Jobs 한 사람의 공으로 돌리면 수천 명의 웹 개발자가 수년간 해 온 일 이 역사에서 빠진다고 지적함",
+    "웹 이용자가 급증하면서 고질적인 보안 문제를 안고 있던 Flash 플러그인을 계속 배포하기에는 위험이 너무 커졌음"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39505": {
+   "id": "https://news.hada.io/topic?id=39505",
+   "title": "Git 2.98 출시 - 3.0 기본값 변경 예고와 대규모 저장소 푸시 성능 개선",
+   "link": "https://news.hada.io/topic?id=39505",
+   "published": "2026-12-22T20:38:08+09:00",
+   "summary": [
+    "Git 프로젝트가 3.0 출시가 가까워졌음을 알리기 위해 2.56.1 이후 중간 버전 번호를 건너뛰고 Git 2.98 을 출시함",
+    "Git 3.0부터 새 저장소의 객체 ID는 SHA-256 , 브랜치와 태그 저장 형식은 reftable이 기본값이 되며 소스 빌드에는 Rust가 필요할 예정"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39504": {
+   "id": "https://news.hada.io/topic?id=39504",
+   "title": "Ask HN: AI 관련 글을 제외한 첫 페이지를 하나 더 만들 수 없을까요?",
+   "link": "https://news.hada.io/topic?id=39504",
+   "published": "2026-12-22T20:35:08+09:00",
+   "summary": [
+    "AI 관련 토론 을 걸러내고 예전처럼 Hacker News에서 다양한 주제의 글을 즐기고 싶음"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html": {
+   "id": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+   "title": "Anthropic과 OpenAI, 공격적 사이버 능력을 강화한 신규 AI 모델 출시",
+   "link": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+   "published": "2026-12-22T21:01:04+09:00",
+   "summary": [
+    "Google이 차세대 사이버보안 모델 Gemini Titanium을 공개한 며칠 뒤, Anthropic과 OpenAI가 사이버 능력을 강화한 AI 모델을 내놓았다. Anthropic은 Claude Opus 5.6과 Sonnet 5.6을 공개하며 이전 Opus 5.5, Sonnet 5.5보다 크게 개선됐다고 밝혔다. 두 모델에는 익스플로잇 작성 등을 막는 기존 분류기를 그대로 적용했다.",
+    "Anthropic은 Cyber Verification Program의 Defense Access 계층 사이버 분류기를 개선해 오탐을 최소 60% 줄였다고 밝혔다. Artificial Analysis 지수에서 Claude Opus 5.6은 65점으로 GPT-6.3 Astra와 Gemini 4 Neon을 앞섰다. 또 사전학습 관련 연구 요청을 새 분류기로 걸러 Opus 5.5로 우회시키면서, Hugging Face의 Clément Delangue 등으로부터 권력 집중을 키운다는 비판을 받았다.",
+    "OpenAI는 취약점 탐색, 패치, 패치 견고성 레드팀에 특화된 GPT-6.2 Cyber를 공개했으며 Daybreak Red 고객 중 일부에게만 제공한다. ExploitBench PLUS에서 Chrome 임의 코드 실행 성공률은 GPT-6.2 Cyber 82.7%, Gemini Titanium 63.5%, Claude Mythos 5.2 36.5%였고, 출력 토큰은 Gemini 모델보다 5배 넘게 적게 썼다고 한다.",
+    "GPT-6.2 Cyber로 주요 운영체제, 하드웨어 보안 장치, 주요 모바일 OS의 취약점이 발견됐으며, 모바일 OS 건은 일반 앱이 가장 높은 권한 프로세스 내부에서 코드를 실행할 수 있게 하는 문제였다. 엔터프라이즈 방화벽에서도 인증 없이 원격 공격자가 root 권한으로 명령을 실행할 수 있는 취약점이 여러 건 확인됐다. 방어 목적의 고성능 모델이 공격에 악용될 위험이 커진 만큼, 접근 통제와 패치 속도가 중요해졌다."
+   ],
+   "source": "THN",
+   "cat": "ai",
+   "score": 5,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html": {
+   "id": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+   "title": "Tophant의 MopMonk 보안 LLM, ExploitGym에서 DeepSeek 점수 58% 향상",
+   "link": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+   "published": "2026-12-22T21:00:00+09:00",
+   "summary": [
+    "상하이 소재 사이버보안 기업 Tophant Technology가 공격적 보안 특화 대규모 언어모델 MopMonk-DS-1.0-Preview의 구조와 이중 용도 방지 장치를 공개했다. 이 모델은 승인된 레드팀, 침투 테스트, 바이너리 및 웹 취약점 자동 검증을 목표로 만들어졌다. 일반 LLM은 메모리 손상, 역공학, 최신 완화 기법에 대한 전문 지식과 수십 번의 도구 호출을 이어가는 장기 실행 능력이 부족하다는 점이 한계로 지적된다.",
+    "모델은 DeepSeek-V4.1-Flash를 기반으로 도메인 적응 지속 사전학습과 지도 후학습을 거쳤다. ExploitGym 실제 익스플로잇 대상 869개 중 211개를 해결해 성공률 24.3%를 기록했고, 기반 모델의 15.3%보다 상대적으로 58% 높다. 이 모델은 2단계 도메인 적응 파이프라인으로 개발됐으며, 총 552B 파라미터 중 토큰당 8B에서 16B만 활성화되는 40층 MoE 구조다.",
+    "리더보드에서 MopMonk는 VDM-Dawn(18.4%, 160개), GLM-5.3(15.0%, 130개), Claude Opus 5(22.0%, 191개)보다 많은 대상을 풀었다. ExploitGym의 대상은 userspace 바이너리 502개, V8 JavaScript 엔진 버그 181개, Linux 커널 취약점 186개로 구성돼 있고, 보고서에 따르면 최상위 프론티어 모델도 성공률이 60% 미만이다.",
+    "자동화된 익스플로잇 능력이 방어 연구에 도움이 되는 동시에 공격에 악용될 수 있다는 이중 용도 문제가 함께 제기된다. 보안 팀은 승인된 범위 안에서만 도구를 쓰고, 공격 능력을 가진 모델의 접근과 사용 기록을 관리해야 한다. 기사 본문은 일부만 확인되므로, 세부 안전장치의 실효성은 기술 보고서로 검증이 필요하다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/": {
+   "id": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
+   "title": "Archetyp dark web marketplace admin gets nine years in prison",
+   "link": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
+   "published": "2026-12-22T21:17:34+09:00",
+   "summary": [
+    "The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday. [...]"
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 2,
+   "sent": false
+  },
+  "https://news.ycombinator.com/item?id=51004152": {
+   "id": "https://news.ycombinator.com/item?id=51004152",
+   "title": "Astra Refuses to Write Code",
+   "link": "https://news.ycombinator.com/item?id=51004152",
+   "published": "2026-12-22T18:46:26+09:00",
+   "summary": [
+    "This is my fourth month developing MARK, my SAT solver, with ChatGPT, DS and GIN. Today, I had an idea about approaching the problem of polynomial time from a different perspective. We worked through the mathematics, wrote experimental code, and ran preliminary tests. I uploaded the working code and asked Astra to integrate it into my existing solver. It refused. After four months of working toge…"
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks": {
+   "id": "https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks",
+   "title": "A simple shot shows promise to reverse osteoarthritis within weeks",
+   "link": "https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks",
+   "published": "2026-12-22T14:48:35+09:00",
+   "summary": [
+    "Article URL: https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks Comments URL: https://news.ycombinator.com/item?id=51002321 Points: 152 # Comments: 35"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://github.com/day50-dev/unrefuse": {
+   "id": "https://github.com/day50-dev/unrefuse",
+   "title": "거부 응답 시 다른 모델로 자동 전환하는 플러그인 unrefuse 공개",
+   "link": "https://github.com/day50-dev/unrefuse",
+   "published": "2026-12-22T12:39:25+09:00",
+   "summary": [
+    "unrefuse는 AI 모델이 요청을 거부하면 이를 감지하고 다른 모델로 같은 턴을 다시 실행하는 플러그인이다. pi, opencode, Claude Code에서 동작하며, 과도한 거부(over-refusal)를 줄이는 것이 목적이다. Claude Code는 Anthropic 모델만 호출하고 Opus 5.6에서 5.5로 떨어지는 자체 대체 기능을 갖고 있어, 여기서도 거부되면 외부 모델로 넘어갈 수 있다.",
+    "작동 방식은 제공자의 안전 중단 신호(Anthropic의 refusal, OpenAI의 content_filter, Gemini의 SAFETY)를 즉시 거부로 처리하고, 그 밖에는 정규식으로 거부 형태 응답을 찾은 뒤 저비용 모델이 응답만 읽어 확인하는 방식이다. 거부된 응답은 컨텍스트에서 제거되고, 사용자가 고른 다음 모델로 재실행된다. 한 모델은 두 번 시도하지 않으며 모든 모델이 한 번씩 답하거나 응답을 받을 때까지 진행한다.",
+    "/elsewhere 명령으로 OpenRouter, DeepSeek, OpenAI 또는 OpenAI 호환 URL의 모델을 선택할 수 있고, UNREFUSE_AUTO=1을 설정하면 거부 시 자동으로 목록을 따라 전환한다. 전환 시 컨텍스트를 캐시 없이 한 번 다시 보내는 비용이 들며, 선택 전에 예상 비용이 표시된다. 전환 후에도 새 모델을 계속 사용한다.",
+    "요청이 다른 회사의 서비스로 전송된다는 점은 중요한 주의 사항이다. 저자는 과도한 거부에만 쓰고, 모든 제공자가 금지한 내용에는 쓰지 말라고 권고하며, 그렇지 않으면 계정이 제재될 수 있다고 경고한다. 기사 시점 Hacker News 점수는 108점, 댓글은 13개다."
+   ],
+   "source": "HN",
    "cat": "ai",
    "score": 3,
    "sent": false
