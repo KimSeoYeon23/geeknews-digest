@@ -1,51 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=39290": {
-   "id": "https://news.hada.io/topic?id=39290",
-   "title": "Immich v4.0 - FUTO Backups로 클라우드 백업 지원",
-   "link": "https://news.hada.io/topic?id=39290",
-   "published": "2026-12-19T13:33:02+09:00",
-   "summary": [
-    "FUTO Backups 공개 베타를 통합해 현재 무료로 클라우드 백업을 이용할 수 있으며, 2027년 1월 중 월 3달러부터 유료화할 예정임",
-    "패스키 로그인 을 지원하고, Apprise 연동으로 Signal, Discord, Telegram 등 200개 이상의 서비스를 통해 알림을 받을 수 있음"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210361": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210361",
-   "title": "서울대 텝스(TEPS) 홈페이지 해킹…회원 개인정보 유출, 서비스 중단",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210361",
-   "published": "2026-12-19T13:24:17+09:00",
-   "summary": [
-    "서울대학교 텝스관리위원회가 운영하는 텝스(TEPS) 홈페이지가 해킹 공격을 받아 회원 개인정보가 유출됐다. 위원회는 홈페이지 서비스를 일시 중단하고 사고 원인과 피해 범위를 조사하고 있다.",
-    "외부의 비정상적인 접근으로 2026년 12월 14일 오전 0시 17분부터 16일 오전 10시 30분까지 개인정보가 유출됐고, 위원회는 17일 오후 3시경 사고를 인지했다. 유출 항목은 회원 아이디, 성명, 생년월일, 휴대전화번호, 회원가입 일시, 내부 관리용 고유번호 등이다.",
-    "사고 인지 후 웹서비스의 내외부 접근을 차단하고 KISA 등 관계기관에 신고했으며, 피해 회원에게 개별 통지하고 있다. 홈페이지 중단으로 제414회 텝스 정기시험 접수 기간은 12월 27일까지 연장됐고, 시험 일정 안내는 공식 블로그로 전달된다.",
-    "전체 피해 회원 수, 공격 경로, 비밀번호와 시험성적 정보의 추가 유출 여부는 아직 확인되지 않았다. 텝스가 대학 입학과 기업·공공기관 채용에 쓰이는 만큼, 회원은 개인정보 유출에 따른 스미싱 등 2차 피해에 주의해야 한다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210360": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210360",
-   "title": "농협몰 해킹으로 고객 개인정보 유출…카드번호·CVC·계좌번호까지",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210360",
-   "published": "2026-12-19T13:04:18+09:00",
-   "summary": [
-    "농협의 온라인 쇼핑몰 농협몰(NH싱씽몰)이 외부 해킹으로 고객 개인정보가 유출되는 사고를 당했다. 유출되었거나 유출 가능성이 있는 정보에는 회원 기본정보뿐 아니라 신용카드 정보와 계좌번호, 농식품바우처 관련 정보까지 포함됐다.",
-    "농협몰은 12월 15일 홈페이지에 사과문을 게시했으며, 침해사고는 12월 10일 오후 8시 10분에 발생했다. 유출 가능 항목은 회원명, 아이디, 비밀번호(암호화), 카드번호(암호화), 카드 유효기간(암호화), CVC(암호화), 계좌번호(암호화), 농식품바우처 연계정보(CI·암호화) 등 총 20개다.",
-    "암호화된 정보는 암호화 상태로 유출됐고 복호화 키는 유출되지 않았다고 밝혔다. 그러나 카드 보안코드(CVC)까지 저장·관리하고 있었다는 점에서 결제정보 보관 목적과 기간, 암호화 알고리즘 및 키 관리 체계에 대한 확인이 필요하다.",
-    "농협몰은 공격에 쓰인 IP를 차단하고 해외 접속을 제한했으며, KISA와 개인정보보호위원회에 신고하고 피해 고객의 비밀번호를 초기화했다. 공격 경로, 악용된 취약점, 전체 피해 고객 수는 공개되지 않았으므로 고객은 출처가 불분명한 문자·이메일에 주의하고 같은 비밀번호를 쓰는 사이트의 비밀번호도 바꿔야 한다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=39294": {
    "id": "https://news.hada.io/topic?id=39294",
    "title": "Show GN: Swiftal 0.14.0 & Cydeck 1.10.1 - 백그라운드 Metal Liquid Glass와 프로세스 경계 입자 업데이트",
@@ -58,35 +12,6 @@
    "cat": null,
    "score": 0,
    "sent": false
-  },
-  "https://news.hada.io/topic?id=39292": {
-   "id": "https://news.hada.io/topic?id=39292",
-   "title": "Bongo Cat - 키보드로 봉고와 여러 악기를 연주하는 웹사이트",
-   "link": "https://news.hada.io/topic?id=39292",
-   "published": "2026-12-19T14:37:19+09:00",
-   "summary": [
-    "키보드의 A와 D 키 로 Bongo Cat처럼 봉고를 두드릴 수 있음",
-    "심벌즈, 카우벨, 탬버린 도 각각 지정된 키로 연주할 수 있음"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=39291": {
-   "id": "https://news.hada.io/topic?id=39291",
-   "title": "Anthropic, Claude를 활용한 AI 연구에 대한 안전장치 확대",
-   "link": "https://news.hada.io/topic?id=39291",
-   "published": "2026-12-19T14:34:19+09:00",
-   "summary": [
-    "Anthropic은 차기 Opus 모델부터 연구 대상 모델의 크기와 관계없이 대규모 언어 모델(LLM) 사전학습 연구를 차단할 계획이다. 이는 AI가 더 적은 연산으로 강력한 모델을 만드는 알고리듬을 찾아낼 경우 안전장치 없는 모델이 확산되거나 AI 발전이 인간의 통제를 벗어날 수 있다는 판단에 따른 조치다.",
-    "Claude Fable 5.2 출시 이후에는 공개 모델의 학습 방식도 바꿔, LLM 연구개발 역량이 Claude Opus 5.5 수준을 크게 넘어서지 않도록 역량 향상 속도를 늦추고 있다. 본문에 제시된 범위는 이 정도이며, 구체적인 기술 세부 사항은 확인되지 않았다.",
-    "요청이 차단되면 사용자에게 알리고, 이전 Claude 모델에서 작업을 이어갈 수 있도록 한다. 이는 연구자가 자동화된 AI 연구 도구를 쓸 때 안전 한계를 명시적으로 적용하는 사례로 볼 수 있다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
   },
   "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html": {
    "id": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
@@ -202,22 +127,6 @@
     "사용자가 거부를 눌러도 추적이 멈추지 않는 경우가 흔하므로, 동의 관리 도구의 실제 작동을 점검하고 배너 설정을 검증할 필요가 있다."
    ],
    "source": "GeekNews",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://opendingo.com/research/2026-11-popular-websites": {
-   "id": "https://opendingo.com/research/2026-11-popular-websites",
-   "title": "‘모두 거부’ 클릭이 작동한 인기 웹사이트에서도 추적이 멈추지 않았다",
-   "link": "https://opendingo.com/research/2026-11-popular-websites",
-   "published": "2026-12-19T14:17:10+09:00",
-   "summary": [
-    "EU 법상 웹사이트는 광고·분석 쿠키 저장 전 동의를 받아야 하며 거부도 수락만큼 쉬워야 한다. OpenDingo는 2026년 11~12월 EU에서 40,215개 사이트를 점검했다.",
-    "거부 클릭이 확인된 9,260개 중 42%가 클릭 후에도 주요 추적 서비스를 계속 불러왔으며, 이 중 3,747곳은 배너 대기 중 이미 추적기를 로드했다.",
-    "추적기 재로드 비율은 서비스별 27~87%였고, 사이트 28%는 결함 있는 JavaScript 라이브러리를, 12%는 공격에 악용된 구버전 jQuery를 사용했다.",
-    "사이트의 48%가 D·F 등급을 받았고 A·B는 4분의 1뿐이었다. 거부 버튼이 있어도 추적 중단이 보장되지 않으므로 배너 동작 검증과 라이브러리 업데이트가 필요하다."
-   ],
-   "source": "HN",
    "cat": "security",
    "score": 3,
    "sent": true
@@ -5083,6 +4992,226 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 2,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39488": {
+   "id": "https://news.hada.io/topic?id=39488",
+   "title": "Show GN: Appcanto - 스토어·광고 수익을 한곳에 모으고 Claude·Cursor에서 조회하는 앱",
+   "link": "https://news.hada.io/topic?id=39488",
+   "published": "2026-12-22T13:50:59+09:00",
+   "summary": [
+    "앱을 여러 개 운영하다보니 수익을 보려고 App Store Connect, Play Console, AdMob, AdSense를 돌아다니는 게 번거로워서 한곳에 모으는 앱을 만들었습니다. 스토어·광고 수익과 입금 예정일, GA4 지표를 모아 봅니다. 홈 화면 위젯도 있습니다. 원격 MCP를 붙이면 Claude Code등에서 \"이번 달 앱별 수익 알려줘\"처럼 물어볼 수 있습니다. 읽기 전용 키로 연결할 수 있습니다. ASO 툴과 리뷰 답변 생성, 언어별 생성 기능도 있습니다. 그리고 로그인 없이 웹에서 쓰는 도구도 만들었으니 1인 앱 운영하시는 분들 사용해보시면 좋을 것 같 …"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39487": {
+   "id": "https://news.hada.io/topic?id=39487",
+   "title": "DeepSeek의 저가 공세가 Anthropic의 AI 규제 로비를 부추겼을까?",
+   "link": "https://news.hada.io/topic?id=39487",
+   "published": "2026-12-22T13:44:14+09:00",
+   "summary": [
+    "AI 추론 비용을 추적해 온 글쓴이는 Anthropic이 오픈 모델과의 가격 경쟁에서 밀리자 정부 규제로 경쟁사를 견제하려는 것 아니냐 는 의문을 제기함",
+    "일반적인 코딩 작업에서 성능이 비슷하다고 본 두 모델을 비교한 결과, Claude Sonnet 5.5의 요청당 추정 비용은 DeepSeek v4.1 Flash 1214의 구독 기준 약 3.5배, API 기준 33.7~56.5배임"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39486": {
+   "id": "https://news.hada.io/topic?id=39486",
+   "title": "Claude Sonnet 5.6과 Opus 5.6 출시, 단 Opus로는 LLM 사전학습 연구를 못 한다",
+   "link": "https://news.hada.io/topic?id=39486",
+   "published": "2026-12-22T13:41:14+09:00",
+   "summary": [
+    "Anthropic이 전작과 같은 가격으로 Claude Sonnet 5.6과 Opus 5.6을 출시했으며, 일반 사용자용 Claude의 무료 모델로는 Sonnet 5.6이 제공된다. 개발 쪽에서는 모델 성능과 가격 구조가 그대로 유지되면서 선택지가 넓어진 점이 눈에 띈다.",
+    "Anthropic은 Opus 5.6부터 대규모 언어 모델(LLM) 사전학습 연구를 이용 약관에서 차단했지만, 자사 연구용 모델에는 같은 제한을 적용하지 않는다. 외부 연구자는 Claude로 사전학습 연구를 할 수 없게 된 반면 내부 연구는 계속 가능한 구조다.",
+    "Simon Willison은 이를 안전을 명분으로 외부 연구자가 Claude를 활용해 Anthropic을 따라잡는 사다리를 걷어차는 조치라고 비판했다. 외부 연구 생태계와 독립 검증 가능성이 줄어들 수 있다는 점에서 실무자와 연구자가 주의 깊게 볼 사안이다.",
+    "본문에는 Opus 5.6에 샌프란시스코 공항 터미널이 거대 로봇으로 변해 걷는 애니메이션을 주문했더니 물리적으로 그럴듯하게 만들어 달라는 요청을 받는 사례도 소개됐다. 다만 구체적인 벤치마크 수치는 본문에 나오지 않는다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 5,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39485": {
+   "id": "https://news.hada.io/topic?id=39485",
+   "title": "Kimi K3.2 Flash 출시 - 일상 업무의 처리 속도와 비용에 초점을 맞춘 경량 모델",
+   "link": "https://news.hada.io/topic?id=39485",
+   "published": "2026-12-22T13:38:15+09:00",
+   "summary": [
+    "Kimi가 자사 첫 Flash 계열 경량 모델인 Kimi K3.2 Flash를 공개했다. 100만 토큰 컨텍스트를 기본 지원하며 이미지와 영상 입력도 받아, 일상 업무의 처리 속도와 비용 절감에 초점을 맞춘 모델이다.",
+    "API 요금은 100만 토큰당 입력 0.30달러, 출력 1.20달러이고, 캐시된 입력은 일반 입력보다 98% 저렴한 0.006달러로 책정됐다. 반복 호출이 많은 에이전트 워크플로에서 캐시 적용 여부가 비용을 크게 좌우할 수 있다.",
+    "코딩 작업에서는 K3.1 Pro가 계획과 코드 리뷰를 맡고, 여러 Flash 하위 에이전트가 코드베이스 탐색, 구현, 테스트를 병렬로 수행하는 구조를 제시했다. 상위 모델과 경량 모델을 역할별로 나눠 쓰는 방식이 실무 설계의 참고가 될 수 있다.",
+    "Kimi 자체 평가에 따르면 고난도 작업은 여전히 K3.1 Pro가 더 뛰어나며, K3.2 Flash와 다른 최상위 모델 사이에도 성능 격차가 남아 있다. 따라서 단가 중심의 대량 처리에는 Flash를, 어려운 판단에는 상위 모델을 쓰는 혼합 전략이 현실적이다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39483": {
+   "id": "https://news.hada.io/topic?id=39483",
+   "title": "Show GN: ctrbute - 올해 오픈소스 기여자 한 분 한 분께 감사 인사를 전하고 싶어서 만든 GitHub 연감·결산",
+   "link": "https://news.hada.io/topic?id=39483",
+   "published": "2026-12-22T13:13:06+09:00",
+   "summary": [
+    "안녕하세요. 한국에서 오픈소스 프로젝트를 만들고 유지보수하는 대학생 개발자입니다. 올 한 해 제가 함께 참여하고 있는 오픈소스 한글 문서 편집기( edwardkim/rhwp )에 320명이 넘는 기여자분들이 도움을 주셨습니다. 올해 3월 첫 커밋을 시작으로 21,600여 건의 커밋, 2,100여 개의 병합 PR, 3,500여 개의 이슈가 쌓이며 프로젝트가 자라났습니다. 한 해를 돌아보며 이 많은 분들께 어떻게 감사한 마음을 전할 수 있을지 오래 고민했습니다. 누군가는 시간을 내어 미처 발견하지 못한 문제를 제보해 주셨고, 또 다른 누군가는 함께 해결책을 찾아 수정해 주셨습니다. 결국 마음을 전하는 가장 좋은 방법은 한 분 한 분의 이름을 언급해 드리고, “ 그때 함께해 주신 일을 기억하고 있습니다 ”라고 …"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39481": {
+   "id": "https://news.hada.io/topic?id=39481",
+   "title": "Meta, Anna’s Archive에서 받은 불법 복제 도서 82TiB를 토렌트로 재배포한 의혹",
+   "link": "https://news.hada.io/topic?id=39481",
+   "published": "2026-12-22T12:36:54+09:00",
+   "summary": [
+    "출판사와 작가들이 Meta가 Llama 학습을 위해 Anna's Archive에서 받은 도서를 다른 토렌트 이용자에게도 전송했다며 소송을 제기했다. 쟁점은 학습 목적의 수집을 넘어 파일 배포 행위까지 저작권 침해에 해당하는지 여부다.",
+    "원고 측 전문가들은 Meta가 약 333TiB를 다운로드하고 약 82TiB를 업로드한 것으로 추산했다. 소장에 따르면 Meta는 2022년 10월부터 2024년 6월까지 21개월간 AWS 서버 약 2,000대를 토렌트에 사용했다.",
+    "원고 측은 Meta가 사용한 프로그램 모두 업로드 없이 다운로드만 할 수 있었는데도 파일을 공유하도록 설정했다고 주장한다. 이는 단순 수집과 배포를 구분하는 핵심 근거가 된다.",
+    "법원은 앞서 Meta가 저작권이 있는 텍스트로 Llama를 학습시킨 행위를 적법하다고 판단한 바 있다. 그럼에도 데이터 취득과 재배포 문제는 별도로 다뤄질 수 있어, AI 학습 데이터 출처 관리에 대한 법적 기준이 다시 주목받고 있다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39480": {
+   "id": "https://news.hada.io/topic?id=39480",
+   "title": "Daniel Litt “Opus 5.6에 산술기하학 질문하자 곧바로 5.5로 강등”",
+   "link": "https://news.hada.io/topic?id=39480",
+   "published": "2026-12-22T12:33:56+09:00",
+   "summary": [
+    "Daniel Litt이 Opus 5.6 에 산술기하학(arithmetic geometry) 질문을 하나 했더니 곧바로 사용 모델이 5.5로 바뀌었다고 X에 밝힘",
+    "Litt은 이전 버전으로 강등된 일을 두고 “정말 터무니없다”고 비판함"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://kevinnbass.github.io/anthropic-network-money-congress/": {
+   "id": "https://kevinnbass.github.io/anthropic-network-money-congress/",
+   "title": "Anthropic 네트워크와 미국 의회의 연결고리",
+   "link": "https://kevinnbass.github.io/anthropic-network-money-congress/",
+   "published": "2026-12-22T12:33:41+09:00",
+   "summary": [
+    "이 자료는 Anthropic의 직원, PAC, 이사, 투자자, 관련 AI 안전 펀딩 단체와 그 지원 단체, 로비스트를 포함한 네트워크가 의회와 어떻게 연결되는지 정리한 초안으로 보인다. 본문에서 533명 중 459명이 Anthropic 네트워크와 관련된 기록에 나타난다고 표시한다.",
+    "해당 기록은 외부 지출(특정 의원에 대한 찬반 지출)이나 로비스트의 개인 선물 등 특정 유형의 기록을 포함한다. 자료에는 독립 감사가 진행 중이라고 명시되어 있어 최종 결론으로 보기는 어렵다.",
+    "Hacker News 게시물 정보에 따르면 점수는 204점, 댓글은 48개다. 원문 본문 대부분이 시각화 코드 조각으로 채워져 있어 세부 집계 방법과 기준은 확인하기 어렵다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.ycombinator.com/item?id=51000903": {
+   "id": "https://news.ycombinator.com/item?id=51000903",
+   "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+   "link": "https://news.ycombinator.com/item?id=51000903",
+   "published": "2026-12-22T11:25:42+09:00",
+   "summary": [
+    "Ran this gist verbatim for my family tree: https://gist.github.com/steveruizok/9741dbc3726334adbc037f7316aa1914 \"Opus 5.6's safeguards stopped the response above\" Comments URL: https://news.ycombinator.com/item?id=51000903 Points: 163 # Comments: 22"
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://google.github.io/GNM/": {
+   "id": "https://google.github.io/GNM/",
+   "title": "Google의 새 오픈소스 3D 디지털 휴먼 헤드 엔진 GNM",
+   "link": "https://google.github.io/GNM/",
+   "published": "2026-12-22T05:41:55+09:00",
+   "summary": [
+    "Google이 3D 파라메트릭 인간 모델 생태계 GNM을 공개했다. 머리와 몸을 모델링하는 통계 기반 모델과, 실제 영상과 이미지에서 GNM 파라미터를 추정하는 인식 모듈로 구성된다.",
+    "GNM Head는 식별, 표정, 자세를 분리해 제어하는 모델로 눈, 치아, 혀까지 관절 단위로 표현한다. GNM Body는 프리뷰 단계로, 얼굴, 손, 몸 형태를 통합한 전신 모델이다.",
+    "코드와 모델 자산은 GitHub에서 Apache 2.0 라이선스로 공개되어 비상업적 연구와 상업적 활용이 모두 가능하다. 설치는 pip install -e \".[all]\" 명령으로 하며 Python 3.13에서 테스트되었다.",
+    "Hacker News 게시물 기준으로 점수는 103점, 댓글은 16개다. 디지털 휴먼, 아바타, 3D 얼굴 추적 개발자가 참고할 수 있는 공개 기반이다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210435": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210435",
+   "title": "애플, 아이폰 제로데이 긴급 패치…특정 개인 겨냥한 정교한 해킹에 악용 의심",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210435",
+   "published": "2026-12-22T14:59:29+09:00",
+   "summary": [
+    "애플이 특정 개인을 겨냥한 고도로 정교한 공격에 악용됐을 가능성이 있는 아이폰 제로데이 취약점을 패치했다. 21일 iOS 27.3.1과 iPadOS 27.3.1을 배포해 모바일백업, 웹킷, 보링SSL 취약점을 해결했다.",
+    "가장 주목되는 CVE-2026-145459(CVSS 7.0)는 모바일백업 구성요소의 결함으로, 악성 SQLite 데이터베이스를 처리하는 과정에서 임의 코드 실행이 가능하다. 애플은 백업 과정에서 SQLite 데이터베이스를 처리할 수 있는 폴더를 제한해 수정했다.",
+    "웹킷의 CVE-2026-145443(CVSS 6.5)은 프라이빗 릴레이를 켜도 방문 사이트가 실제 IP 주소를 알아낼 수 있는 결함이다. 올해 8월 수정됐다가 iOS 27.3에서 다시 나타났으며, 27.3.1에서 IP 노출은 해결됐지만 DNS 설정 노출 문제는 남아 있다.",
+    "보링SSL의 CVE-2026-114015(CVSS 8.1)는 인증서 검증 결함으로 중간자 공격(MITM)에 이용될 수 있다. 취약점은 OpenAI 보안 연구원 매디 스톤과 시티즌랩의 빌 마르착 등이 제보했으며, 특히 정부 관계자, 기업 경영진, 언론인은 최신 패치 적용과 잠금 모드 활성화를 고려해야 한다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210434": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210434",
+   "title": "팀스톤, 제조·금융권 ‘onTune V5’ 통합 모니터링 공급 확대",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210434",
+   "published": "2026-12-22T14:50:47+09:00",
+   "summary": [
+    "IT 인프라 모니터링 전문기업 팀스톤(대표 윤인욱)이 통합 모니터링 솔루션 ‘온튠 V5(onTune V5)’를 기반으로 국내 주요 제조기업과 금융권의 신규 구축 및 업그레이드 사업을 확대하고 있다.팀스톤은 국내 S제조사 AI센터의 생산관리시스템 서버 1,000여 대를 대상으로 온튠 V5 기반 모니터링 시스템을 구축했다. 국내 손해보험사 S화재에도 약 2,000대의 서버와 GPU, 쿠버네티스, 클라우드 환경을 통합 관리할 수 있는 모니터링 솔루션을 공급했다.온튠 V5는 CPU, 메모리, 디스크, 네트워크 등 주요 성능 지표를 실시간으"
+   ],
+   "source": "데일리시큐",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210433": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210433",
+   "title": "대기업 해킹 신고 9.7배 급증…황정아 의원, ‘AI 화이트해커 제도화법’ 대표발의",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210433",
+   "published": "2026-12-22T13:38:56+09:00",
+   "summary": [
+    "AI를 활용한 사이버 공격이 고도화되면서 대기업 침해사고 신고가 급증했고, 이에 맞춰 화이트해커의 사전 신고 기반 취약점 점검을 제도화하는 법안이 발의됐다. 더불어민주당 황정아 의원이 대표발의한 'AI 화이트해커 제도화법'이 핵심이다.",
+    "KISA 자료에 따르면 올해 12월 1~15일 대기업 침해사고 신고는 68건으로 지난해 같은 기간 7건보다 9.7배, 2024년 2건보다 34배 늘었다. 68건 중 63건(92.6%)은 시스템 해킹으로 분류됐으며, LG에너지솔루션은 사이버 공격으로 국내외 생산시설 15곳을 87시간 만에 재개했다.",
+    "개정안은 일정 등록기준을 갖춘 자를 과기정통부 장관에게 '취약점점검자'로 등록하게 하고, 운영자 허락 없이 점검할 때는 점검 개시 14일 전까지 KISA에 신고하도록 했다. AI 등 자동화 도구로 한 점검도 등록자가 직접 한 행위로 간주된다.",
+    "보완 기한을 지킨 기업은 과징금 감경을 받을 수 있고, 미보완 기업은 공개될 수 있다. 점검 정보를 악용해 금품이나 계약을 요구하면 5년 이하 징역 또는 5,000만원 이하 벌금에 처하도록 했다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://yozm.wishket.com/magazine/detail/4119": {
+   "id": "https://yozm.wishket.com/magazine/detail/4119",
+   "title": "AI로 배울수록 멍청해지는 중입니다",
+   "link": "https://yozm.wishket.com/magazine/detail/4119",
+   "published": "2026-12-22T15:01:10.145399+09:00",
+   "summary": [
+    "AX 교육 사업 을 만들고 있습니다. 으레 해오던 일입니다. 머릿속에 떠오르는 것들을 붙잡아 현실의 것, 그러니까 여기서는 랜딩 페이지나 소개서 등으로 짜내는 일입니다. 방향을 잡는 것부터 시작해, 저는 곧 제 AI와 조금은 긴 기획안을 준비했습니다. 열흘 정도 걸렸습니다. 기획안을 돌리자 이해관계자들에게서 질문이 돌아왔습니다. 그래서 이 교육은 정확히 누구의 어떤 문제를 푸는 거냐고. 핵심 타깃으로 지목한 사람의 특정 상황에 대한 제안 구조는 어떻게 되냐고. 평소와 다르게 답이 언뜻 떠오르지 않았습니다. 문서를 다시 열고, 마치 그 대목을 처음 보는 사람처럼 읽었습니다. 그때 깨달았습니다. 저는 그 기획안을 쓴 적이 없었습니다. 스치듯 보고, 뭔가 어색한 걸 골라, 다시 써 달라 시켰을 뿐입니다. 그러면…"
+   ],
+   "source": "요즘IT",
+   "cat": "ai",
+   "score": 1,
+   "sent": false
+  },
+  "https://yozm.wishket.com/magazine/detail/4107": {
+   "id": "https://yozm.wishket.com/magazine/detail/4107",
+   "title": "AI로 누구나 화면을 만드는 지금, 토스는 디자이너를 어떻게 뽑았을까",
+   "link": "https://yozm.wishket.com/magazine/detail/4107",
+   "published": "2026-12-22T15:01:10.145399+09:00",
+   "summary": [
+    "요즘 프로덕트 메이커 뉴스레터는 이번 호에서 맥킨지 스타일 발표 자료를 만드는 클로드 스킬 hire-your-mck를 소개했다. AI가 만든 슬라이드는 그럴듯해 보여도 숫자의 출처를 다시 찾아야 하고 제목이 차트 이름에 머무는 문제가 있어, 이를 보완하는 도구로 설명된다.",
+    "hire-your-mck는 브라이언 리가 11월 깃허브에 공개했으며 1,500개 넘는 스타를 받았다. 결론에서 출발하는 컨설팅 방식으로 작동해, 대상과 결정 사항을 정하면 세 번의 객관식 확인을 거쳐 스토리라인과 슬라이드를 만든다.",
+    "슬라이드 제목은 차트를 읽은 문장이 아니라 의미를 담아야 하며, 영어 기준 25단어를 넘거나 제목의 숫자가 슬라이드에 없으면 통과하지 못한다. 숫자 출처는 슬라이드별 시트가 있는 엑셀 파일로 따로 남고, 찾지 못한 숫자는 '?'와 '데이터 필요' 표시로 남긴다.",
+    "설치는 클로드 코드에서 플러그인 명령으로 하고, 클로드 웹에서는 zip 업로드와 코드 실행 설정이 필요하다. MIT 라이선스이나 웹 요금제별 지원 범위와 한국어 자료 품질은 확인되지 않았다."
+   ],
+   "source": "요즘IT",
+   "cat": "ai",
+   "score": 3,
    "sent": false
   }
  },
