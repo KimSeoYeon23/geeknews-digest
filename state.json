@@ -1,92 +1,5 @@
 {
  "items": {
-  "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/": {
-   "id": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
-   "title": "GitHub 버그 리포트에 가짜 수정안 위장…Codex·Claude Code 겨냥 악성코드 유포",
-   "link": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
-   "published": "2026-12-20T00:26:32+09:00",
-   "summary": [
-    "위협 행위자들이 GitHub 버그 리포트마다 맞춤형 가짜 수정안 댓글을 달아, 사용자가 PowerShell 명령을 실행해 악성코드를 설치하도록 유도하고 있다. 댓글은 OpenAI Codex, Anthropic Claude Code 저장소를 비롯한 여러 프로젝트에서 발견됐다.",
-    "BleepingComputer 조사에서 36개 계정이 45개 저장소에 작성한 악성 댓글 50개가 확인됐다. 대상에는 Codex, Claude Code, Bambu Studio, 프록시 클라이언트 v2rayN이 포함됐고, Audacity의 댓글은 관리자가 신고 후 삭제했다. 댓글은 원본 오류 문자열과 버전 번호를 재활용해 그럴듯하게 작성됐다.",
-    "명령은 도메인을 조각으로 조합해 숨긴 뒤 메모리에서 원격 스크립트를 실행하며, 이후 두 번째 서버에서 ZIP을 받아 WinObj로 위장한 runtime.exe를 실행한다. 최종 페이로드는 아직 확인되지 않았고, VirusTotal에서는 7개 보안업체만 해당 도메인을 악성으로 분류했다. Claude Code 이슈 제보자는 명령 실행 후 문제가 사라졌다고 답해 실제 피해 가능성이 있으므로, 출처가 불분명한 수정 명령은 실행하지 않아야 한다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/": {
-   "id": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
-   "title": "코나미, 2003년부터 최대 224만 계정 정보 유출 침해 사고 공개",
-   "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
-   "published": "2026-12-20T00:17:34+09:00",
-   "summary": [
-    "일본 게임사 코나미는 온라인 스토어 Konami Style 시스템이 해킹되어 2003년 7월 24일부터 2026년 12월 16일 사이의 고객 데이터가 유출됐다고 발표했다. 회원 등록 정보 최대 224만 건과 배송 거래 기록 최대 600만 건이 영향을 받았다.",
-    "유출 가능 항목은 이름, 생년월일, 전화번호, 주소, 이메일, 구매 이력, 로그인 ID이며 비밀번호는 포함되지 않았다. 신용카드 정보는 유출되지 않았다고 밝혔다. 배송 기록에는 이름, 전화번호, 주소만 포함되며, 이미 판매된 디지털 게임 코드도 탈취됐을 수 있다.",
-    "코나미는 공격자를 차단하고 서비스를 중단했으며 일본 개인정보보호위원회에 신고했다. 이메일로 개별 안내할 예정이며, 회사를 사칭한 메일의 URL 접속이나 개인정보 회신을 피하라고 당부했다. 최근 캡콤(1,170만 계정), 세가(220만 구독자) 등 일본 게임사 유출이 잇따르고 있어 이용자 주의가 필요하다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://twitter.com/mark_k/status/2134189805395120497": {
-   "id": "https://twitter.com/mark_k/status/2134189805395120497",
-   "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-   "link": "https://twitter.com/mark_k/status/2134189805395120497",
-   "published": "2026-12-19T23:06:24+09:00",
-   "summary": [
-    "Article URL: https://twitter.com/mark_k/status/2134189805395120497 Comments URL: https://news.ycombinator.com/item?id=50965083 Points: 261 # Comments: 73"
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39309": {
-   "id": "https://news.hada.io/topic?id=39309",
-   "title": "Ask HN: AI 시대에 라이선스가 무슨 의미가 있나요?",
-   "link": "https://news.hada.io/topic?id=39309",
-   "published": "2026-12-20T00:43:30+09:00",
-   "summary": [
-    "모두가 AI를 사용하는 상황 에서 여전히 라이선스를 지켜야 할 이유가 있는지 의문임",
-    "거의 모든 AI 연구소 가 라이선스를 노골적으로 무시한 채 사람이 만든 지식을 수집한다고 가정함"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39308": {
-   "id": "https://news.hada.io/topic?id=39308",
-   "title": "GitLab.com, 양자내성 SSH 키 지원 시작",
-   "link": "https://news.hada.io/topic?id=39308",
-   "published": "2026-12-20T00:40:31+09:00",
-   "summary": [
-    "GitLab.com이 OpenSSH 10.6 이상 클라이언트에서 양자내성 SSH 키 지원을 시작했다. 충분히 강력한 양자컴퓨터가 등장하면 RSA, ECDSA, Ed25519 공개키에서 개인키를 역산해 다른 사용자 명의로 코드를 푸시할 위험이 있기 때문이다.",
-    "새 알고리듬은 키 교환에 ML-KEM, 서명에 ML-DSA를 쓰며 기존 고전 암호와 결합한 하이브리드 방식이다. 공격자가 두 알고리듬을 모두 깨야 하므로 한쪽이 뚫려도 보호가 유지된다. OpenSSH 10.0부터 양자내성 키 교환이 기본값이다.",
-    "실무에서는 호스트 키와 사용자 키를 별도로 등록하고 SSH 설정을 바꿔야 적용된다. 10.6 미만 클라이언트는 업그레이드가 필요하다. 본문이 일부만 제공되어 세부 설정 절차는 여기서 다루지 않는다."
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/": {
-   "id": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
-   "title": "OpenAI Codex·Claude Code GitHub 이슈에 가짜 수정안을 단 악성코드 유포",
-   "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
-   "published": "2026-12-20T00:26:32+09:00",
-   "summary": [
-    "위협 행위자들이 GitHub 버그 리포트에 맞춤형 가짜 수정 댓글을 달아 사용자가 PowerShell 명령을 실행하도록 유도하고 있다. 연구자는 36개 계정이 45개 저장소에 올린 악성 댓글 50개를 확인했다.",
-    "댓글은 OpenAI Codex, Anthropic Claude Code, Bambu Studio, 스타 12만 3천 개 이상인 v2rayN 등에서 발견됐다. 명령어는 syslog[.]sbs 도메인을 조각으로 조합해 숨기고 메모리에서 원격 스크립트를 실행하며, 두 번째 서버 135.126.63[.]96에서 runtime.exe를 내려받는다. 이 파일은 Sysinternals WinObj로 위장했으며 최종 페이로드는 아직 확인되지 않았다.",
-    "일부 이슈 작성자는 명령을 실행한 뒤 문제가 해결됐다고 답했다. Audacity의 악성 댓글은 메인테이너가 삭제했고 다른 곳의 댓글은 남아 있다. 표적이 3D 프린팅 슬라이서, 오디오 편집기 등으로 넓어졌으므로 버그 수정 댓글의 명령어는 실행하지 않는 것이 좋다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=39314": {
    "id": "https://news.hada.io/topic?id=39314",
    "title": "전 직원들 “OpenAI와 Anthropic은 안전보다 경쟁에서 이기는 걸 우선했다”",
@@ -341,22 +254,6 @@
    "score": 0,
    "sent": false
   },
-  "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662": {
-   "id": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
-   "title": "1Password, 가짜 채용 면접 침해 사고 후 사내 Linux 기기 사용 중단",
-   "link": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
-   "published": "2026-12-20T00:15:45+09:00",
-   "summary": [
-    "1Password 개발자가 링크드인에서 유럽 핀테크 기업의 백엔드 엔지니어 채용을 사칭한 가짜 채용 담당자에게 접근당했다. 11월 14일 개발자가 개인 PC에서 악성 코딩 과제를 실행하면서 침해가 시작됐다.",
-    "공격자는 기존 SSH 연결을 이용해 필수 보안 도구가 모두 설치되지 않은 사내 Linux 장비로 이동했다. 11월 17일 개발자의 GitHub 인증 토큰을 탈취해 비공개 소스코드 저장소를 내려받았고, 이틀 뒤 자신의 코드를 운영 환경에서 실행시켰다.",
-    "릴리스 프로세스가 코드 리뷰를 거치지 않고 배포 태그를 붙일 수 있게 되어 있었고, 검토되지 않은 브랜치의 워크플로에서 저장소 수준 시크릿도 노출됐다. 악성 코드는 24분간 가동된 뒤 롤백됐으며, 그 사이 미국 환경의 고객 이름, 이메일, 계정 메타데이터, 일부 계정 복구·초대 메일용 토큰이 유출됐다.",
-    "1Password는 암호화된 비밀번호 보관함에 접근하거나 내려받은 증거는 없다고 밝혔다. 복구 확인 코드는 6자리 숫자에서 10자리 영숫자로 강화됐고, 사내 Linux 장비는 퇴역 전까지 전체 보안 도구를 갖춰야 하며 외부에서의 원격 연결도 기술적으로 차단됐다."
-   ],
-   "source": "HN",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
   "https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege": {
    "id": "https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege",
    "title": "남가주 경찰관, 플록 카메라로 아내를 2년간 추적했다는 검찰 주장",
@@ -457,19 +354,6 @@
    "cat": "security",
    "score": 3,
    "sent": true
-  },
-  "https://quin.fyi/posts/what-code-looks-like.html": {
-   "id": "https://quin.fyi/posts/what-code-looks-like.html",
-   "title": "What code looks like when you're blind",
-   "link": "https://quin.fyi/posts/what-code-looks-like.html",
-   "published": "2026-12-19T23:10:05+09:00",
-   "summary": [
-    "Article URL: https://quin.fyi/posts/what-code-looks-like.html Comments URL: https://news.ycombinator.com/item?id=50965110 Points: 147 # Comments: 20"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://news.hada.io/topic?id=39329": {
    "id": "https://news.hada.io/topic?id=39329",
@@ -1495,19 +1379,6 @@
    "published": "2026-12-21T01:57:50+09:00",
    "summary": [
     "Article URL: https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html Comments URL: https://news.ycombinator.com/item?id=50978800 Points: 150 # Comments: 56"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.youtube.com/watch?v=t78lDbjub_c": {
-   "id": "https://www.youtube.com/watch?v=t78lDbjub_c",
-   "title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
-   "link": "https://www.youtube.com/watch?v=t78lDbjub_c",
-   "published": "2026-12-19T23:15:53+09:00",
-   "summary": [
-    "Article URL: https://www.youtube.com/watch?v=t78lDbjub_c Comments URL: https://news.ycombinator.com/item?id=50965179 Points: 109 # Comments: 13"
    ],
    "source": "HN",
    "cat": null,
@@ -5350,6 +5221,128 @@
    "source": "HN",
    "cat": "ai",
    "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39511": {
+   "id": "https://news.hada.io/topic?id=39511",
+   "title": "Apple Container - Apple Silicon Mac에서 리눅스 컨테이너를 경량 가상 머신으로 실행 (2025)",
+   "link": "https://news.hada.io/topic?id=39511",
+   "published": "2026-12-22T23:31:14+09:00",
+   "summary": [
+    "Apple의 container 는 Mac에서 리눅스 컨테이너를 경량 가상 머신(VM) 형태로 만들고 실행하는 명령줄 도구",
+    "OCI 호환 이미지 를 사용해 표준 컨테이너 레지스트리에서 이미지를 받아 실행하고, 직접 빌드한 이미지를 다른 OCI 호환 앱에서도 실행할 수 있음"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39509": {
+   "id": "https://news.hada.io/topic?id=39509",
+   "title": "Show GN: 아이의 서재 - 영유아를 위한 나이별 대출 순위",
+   "link": "https://news.hada.io/topic?id=39509",
+   "published": "2026-12-22T22:49:54+09:00",
+   "summary": [
+    "아이와 도서관에 갈 때 지금 나이에 어떤 책을 빌려주면 좋을지 찾기 어려워서 직접 만든 사이트입니다. 도서관 정보나루에서 연령별 대출 순위를 보면 0-5세까지 영유아가 하나로 묶여 있습니다. 한살차이가 어느 연령대보다도 큰 차이가 나는 영유아시기인데 너무 격차가 커서 참고할 수가 없었습니다. 그래서 이를 한살 단위로 자료를 다시 수집하여 정리한 사이트 입니다. 도서관정보나루의 실제 대출 기록을 활용해 어린이책 약 9만 2천 권을 분석했습니다. 0~1세, 2세, 3세처럼 세분화해서 또래가 많이 빌린 책과 해당 나이에서 …"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39508": {
+   "id": "https://news.hada.io/topic?id=39508",
+   "title": "Show HN: EU의 MiFID II 규정 덕분에 개별 체결 내역까지 무료로 제공하는 주가 API, Sparcero",
+   "link": "https://news.hada.io/topic?id=39508",
+   "published": "2026-12-22T22:31:56+09:00",
+   "summary": [
+    "Sparcero는 영국을 포함한 유럽 38개 거래소와 거래 플랫폼이 체결 15분 뒤 공개하는 가격, 수량, 시각을 모아 동일한 JSON 형식으로 무료 제공함",
+    "주식 외에 ETF, 채권, 워런트, 옵션, 선물도 지원하며, API 키로 최신 가격부터 개별 체결 내역, 분봉과 일봉까지 조회 가능"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/": {
+   "id": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+   "title": "USPS, 'The Cabal' 데이터 탈취 주장에 사이버 공격 사실 확인",
+   "link": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+   "published": "2026-12-23T00:36:47+09:00",
+   "summary": [
+    "미국 우정공사(USPS)는 데이터 탈취 갈취 그룹 'The Cabal'이 고객, 직원, 금융 데이터를 훔쳤다고 주장한 데 대해 사이버 보안 사고가 있었음을 확인했다. 이 그룹은 12월 19일 자사 유출 사이트에 USPS를 올렸다.",
+    "그룹은 고객 기록, 주소, 직원 디렉터리, 우편 거래 및 수표 결제 기록과 약 5,700개의 평문 비밀번호를 포함한 수천 개의 자격 증명을 탈취했다고 주장했다. 7.7MB 분량의 샘플 공개를 막는 대가로 금전을 요구하고 있으며, BleepingComputer는 이를 독자적으로 검증하지 못했고 USPS도 데이터 유출 여부를 확인하지 않았다.",
+    "USPS는 의심스러운 활동을 발견한 즉시 사고 대응 절차를 가동했고, 사고는 격리되었으며 개선 조치가 시행됐다고 밝혔다. 전사적 공격의 징후는 없다고 설명했고, 연말 배송 성수기에도 시스템은 정상 운영 중이다.",
+    "The Cabal은 DoorDash(약 2억 7,400만 개 이메일)와 Nestlé(약 100만 개 이메일) 침해도 주장한 신생 그룹이다. 최근 미 정부기관을 노린 공격이 이어지는 가운데 AI 도구가 사용되었는지와 연관성은 확인되지 않아, 기관들은 공급망과 자격 증명 관리 점검을 강화할 필요가 있다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.intechopen.com/chapters/1241764": {
+   "id": "https://www.intechopen.com/chapters/1241764",
+   "title": "Endometriosis: A Cancer-Like Phenomenon",
+   "link": "https://www.intechopen.com/chapters/1241764",
+   "published": "2026-12-22T23:08:25+09:00",
+   "summary": [
+    "Article URL: https://www.intechopen.com/chapters/1241764 Comments URL: https://news.ycombinator.com/item?id=51006911 Points: 145 # Comments: 27"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://aurorasilicon.org/": {
+   "id": "https://aurorasilicon.org/",
+   "title": "Linux on Apple Silicon M1-M6",
+   "link": "https://aurorasilicon.org/",
+   "published": "2026-12-22T22:38:26+09:00",
+   "summary": [
+    "Article URL: https://aurorasilicon.org/ Comments URL: https://news.ycombinator.com/item?id=51006486 Points: 234 # Comments: 128"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://developer.bosch-homecomfortgroup.com/": {
+   "id": "https://developer.bosch-homecomfortgroup.com/",
+   "title": "Bosch launches official heat pump APIs for local and remote access",
+   "link": "https://developer.bosch-homecomfortgroup.com/",
+   "published": "2026-12-22T20:36:06+09:00",
+   "summary": [
+    "Article URL: https://developer.bosch-homecomfortgroup.com/ Comments URL: https://news.ycombinator.com/item?id=51005157 Points: 208 # Comments: 109"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.zotero.org/blog/zotero-11/": {
+   "id": "https://www.zotero.org/blog/zotero-11/",
+   "title": "Zotero 11",
+   "link": "https://www.zotero.org/blog/zotero-11/",
+   "published": "2026-12-22T16:32:58+09:00",
+   "summary": [
+    "Article URL: https://www.zotero.org/blog/zotero-11/ Comments URL: https://news.ycombinator.com/item?id=51002970 Points: 113 # Comments: 14"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.virtu.is/p/simulated-violin": {
+   "id": "https://www.virtu.is/p/simulated-violin",
+   "title": "Simulated Violin",
+   "link": "https://www.virtu.is/p/simulated-violin",
+   "published": "2026-12-21T19:33:00+09:00",
+   "summary": [
+    "Article URL: https://www.virtu.is/p/simulated-violin Comments URL: https://news.ycombinator.com/item?id=50988579 Points: 128 # Comments: 31"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
    "sent": false
   }
  },
