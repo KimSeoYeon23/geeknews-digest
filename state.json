@@ -1,79 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=39300": {
-   "id": "https://news.hada.io/topic?id=39300",
-   "title": "눈이 보이지 않으면 코드는 어떻게 보일까",
-   "link": "https://news.hada.io/topic?id=39300",
-   "published": "2026-12-19T20:02:13+09:00",
-   "summary": [
-    "앞을 전혀 볼 수 없는 한 개발자는 화면 낭독기로 코드를 분당 약 910단어 속도로 듣고, 머릿속에서는 자신만의 6점 점자 로 떠올림",
-    "화면 낭독기가 읽지 않는 문장부호는 코드의 맥락과 익숙한 문법으로 채워 넣되, 중괄호 는 항상 읽도록 설정함"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=39299": {
-   "id": "https://news.hada.io/topic?id=39299",
-   "title": "M5 Max 맥북의 Linux 환경에서 Cyberpunk 2077을 70 FPS로 플레이 가능",
-   "link": "https://news.hada.io/topic?id=39299",
-   "published": "2026-12-19T19:57:12+09:00",
-   "summary": [
-    "M5 Max 탑재 16인치 MacBook Pro에서 Cyberpunk 2077을 2560×1600 네이티브 해상도, High 설정 으로 실행한 결과, Linux가 70.65 FPS로 macOS의 96.6% 에 도달함",
-    "Linux 커널과 Borealis GPU 드라이버 , FEX, vkd3d-proton을 최적화해 약 한 달 만에 초기 17.22 FPS의 4.10배 로 성능을 높임"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=39298": {
-   "id": "https://news.hada.io/topic?id=39298",
-   "title": "Git, 3.0 출시 준비 중",
-   "link": "https://news.hada.io/topic?id=39298",
-   "published": "2026-12-19T19:02:12+09:00",
-   "summary": [
-    "Git 3.0 은 2027년 4월 출시 예정으로, 새 저장소의 기본 해시 함수를 SHA-1에서 SHA-256 으로 변경할 계획임",
-    "현재 SHA-256 저장소와 SHA-1 저장소 간에는 푸시/풀이 불가능 하며, 기존 저장소의 해시 형식을 제자리에서 변환하는 방법도 공식적으로 지원하지 않음"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210365": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210365",
-   "title": "[단독] 한국수자원공사 정보유출 발표 하루 뒤…다크웹에 해커 “조달·설계 파일 20만여 개 보유” 주장",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210365",
-   "published": "2026-12-19T19:17:09+09:00",
-   "summary": [
-    "한국수자원공사가 개인정보 유출을 발표한 다음 날인 12월 19일, 해외 해킹 포럼 다크포럼스에 Noiem 계정이 공사 전자조달 문서와 설계도면 등 파일 20만여 개를 보유했다고 주장하는 글을 올렸다. 공사 발표 직후 나온 주장이라 유출 가능성에 대한 우려가 커졌다.",
-    "게시자가 제시한 수량은 XML 75,998개, PDF 61,645개, 한글 문서 28,736개, 엑셀 10,331개, ZIP 9,398개, DWG 10개로 합계 203,335개다. 입찰 확인서와 서약서, 과업지시서, 위험성평가표, 수돗물 안전방침 등 문서명이 거론됐지만 실제 파일 보유와 이번 사고와의 연관성은 확인되지 않았다.",
-    "공사는 12월 16일부터 전산시스템 개인정보 유출을 확인했으며 발표 당시 인사시스템 8,429명, 전자조달시스템 7,173명, 지방상수도시스템 1,000명 규모가 확인됐다. 게시물의 Noiem 계정은 2026년 11월 가입했고 평판 점수가 0이라 신뢰도 판단에 제약이 있다.",
-    "국가 기반시설인 수자원 시설의 설계도면과 안전관리 문서가 포함되어 있어 파장이 클 수 있다. 공사는 국가정보원과 KISA 등과 공동 조사를 통해 시스템 접근 기록과 입찰 원본을 대조하고, 개인정보 피해와 시설 문서 유출 여부를 구분해 공개해야 한다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210364": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210364",
-   "title": "한국수자원공사, 1만5,602명 개인정보 유출 확인…상수도 고객 1,000명도 유출 정황",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210364",
-   "published": "2026-12-19T19:01:11+09:00",
-   "summary": [
-    "한국수자원공사는 12월 18일 전자조달시스템과 인사시스템에서 기업 고객과 임직원의 개인정보가 유출됐다고 밝혔다. 전자조달시스템에서 7,173명, 인사시스템에서 8,429명, 합계 15,602명의 정보가 확인됐고 주민등록번호가 유출된 사람은 85명이다.",
-    "전자조달시스템 유출 정보는 11개 항목으로 성명, 휴대전화번호, 주민등록번호, 생년월일, 도장, 기업체 직원의 소속과 직위, 이메일, 서명 등이 포함됐다. 인사시스템은 성명, 사원번호, 소속, 직급, 사내전화번호, 사내이메일 등 6개 항목이다.",
-    "지방상수도 요금 조회와 납부에 쓰이는 시스템에서도 고객 1,000명의 정보가 유출된 정황이 발견됐다. 유출 항목은 고객 성명, 수용가번호, 휴대전화번호, 주소 등 4개다.",
-    "공사는 12월 16일 유출을 확인한 직후 외부 IP의 접속을 차단하고 인터넷 서비스 취약점에 긴급 보안조치를 했다. 대상자에게 개별 안내하고 개인정보보호위원회에 신고할 예정이며, 국가정보원과 기후에너지환경부 사이버안전센터와 함께 공격 경로를 점검하고 있다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=39305": {
    "id": "https://news.hada.io/topic?id=39305",
    "title": "서로의 모델을 도입하는 빅테크, AI 영상 시장은 ‘경쟁과 협력의 시대’에 접어들었나?",
@@ -128,20 +54,6 @@
    "summary": [
     "한 이용자가 수년간 보유한 .com 도메인 을 Wix로 옮긴 뒤, 도메인 이전에만 사용한 신규 계정 이 차단됨",
     "Wix는 이전 비용을 환불 했으므로 이제 도메인이 이용자가 아닌 Wix 소유라고 주장함"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=39301": {
-   "id": "https://news.hada.io/topic?id=39301",
-   "title": "Show GN: nest-ultrafast - NestJS 앱을 코드 수정 없이 실행 파일 하나로 빌드하기",
-   "link": "https://news.hada.io/topic?id=39301",
-   "published": "2026-12-19T20:44:29+09:00",
-   "summary": [
-    "nest build 대신 npx nest-ultrafast build 를 쓰면 ./dist/app 실행 파일 하나가 나옵니다.",
-    "실행할 때 Node.js와 node_modules 가 필요 없습니다. 기본 빌드는 미리 빌드한 엔진을 npm으로 받아 앱을 붙이는 방식이라 Rust 설치도 필요 없습니다."
    ],
    "source": "GeekNews",
    "cat": null,
@@ -5340,6 +5252,206 @@
    "source": "HN",
    "cat": "ai",
    "score": 2,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39503": {
+   "id": "https://news.hada.io/topic?id=39503",
+   "title": "Show GN: MUMU – 코딩 에이전트가 MCP로 그리고 사람이 화면에서 고치는 업무 흐름도",
+   "link": "https://news.hada.io/topic?id=39503",
+   "published": "2026-12-22T19:55:35+09:00",
+   "summary": [
+    "절차를 한 줄에 하나씩 쓰면 흐름도가 그려지고, 그림에서 단계 이름을 고치면 원문 줄도 함께 바뀌는 오픈소스 편집기",
+    "브라우저(WebAssembly)와 CLI가 같은 Rust 엔진으로 렌더링과 경로 검사 수행"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39501": {
+   "id": "https://news.hada.io/topic?id=39501",
+   "title": "Anthropic Max 구독을 해지합니다",
+   "link": "https://news.hada.io/topic?id=39501",
+   "published": "2026-12-22T19:30:58+09:00",
+   "summary": [
+    "Anthropic이 최근 수학, 연구, 생물학, 보안 분야에 도입한 제한을 Max 구독 해지 이유로 꼽음",
+    "더 이상 구독료를 내며 Anthropic의 매출에 기여할 수 없다고 판단함"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/": {
+   "id": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+   "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+   "link": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+   "published": "2026-12-22T20:11:31+09:00",
+   "summary": [
+    "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]"
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/": {
+   "id": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+   "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+   "published": "2026-12-22T19:05:05+09:00",
+   "summary": [
+    "Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices. [...]"
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://news.ycombinator.com/item?id=51004044": {
+   "id": "https://news.ycombinator.com/item?id=51004044",
+   "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+   "link": "https://news.ycombinator.com/item?id=51004044",
+   "published": "2026-12-22T18:36:14+09:00",
+   "summary": [
+    "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site. Comments URL: https://news.ycombinator.com/item?id=51004044 Points: 291 # Comments: 123"
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 1,
+   "sent": false
+  },
+  "https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act": {
+   "id": "https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act",
+   "title": "ASML Statement on Match Act",
+   "link": "https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act",
+   "published": "2026-12-22T16:36:41+09:00",
+   "summary": [
+    "Article URL: https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act Comments URL: https://news.ycombinator.com/item?id=51002999 Points: 124 # Comments: 100"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210445": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210445",
+   "title": "개인정보위, 공공·민간 CPO에 20개 보안조치 긴급 점검 주문…CEO 책임 강화",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210445",
+   "published": "2026-12-22T21:00:35+09:00",
+   "summary": [
+    "개인정보보호위원회(위원장 송경희)가 국내 주요 기업과 공공기관의 개인정보보호책임자(CPO)들에게 개인정보 유출 예방을 위한 20개 우선조치 사항을 제시하고 긴급 보안 점검을 주문했다. 최고경영자(CEO) 책임 아래 전사적·상시적 개인정보 위험관리 체계를 구축하도록 하고, 선제적인 개인정보보호 활동은 향후 과징금 투자 감경에도 반영할 방침이다.개인정보위는 22일 오후 4시 서울 롯데호텔에서 기업 27곳과 공공기관 13곳의 CPO가 참석한 정책 소통 간담회를 개최했다.이날 간담회에는 네이버, 카카오, 메타코리아, 우아한형제들, 삼성카드"
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210444": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210444",
+   "title": "SPC 계열 섹타나인, 개인정보 추가 유출 확인…주민등록번호·계좌번호·카드정보까지",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210444",
+   "published": "2026-12-22T20:06:30+09:00",
+   "summary": [
+    "SPC그룹의 IT·마케팅 계열사 섹타나인이 지난 11월 발생한 가맹점 관리자 계정 침해사고를 조사하는 과정에서 추가 개인정보 유출 사실을 확인했다. 이번 추가 유출 공지에는 주민등록번호와 계좌번호, 카드번호, 카드 유효기간, 가맹점 계정 비밀번호 등 금융거래 및 계정 보안과 직결되는 정보가 포함됐다.섹타나인은 전자지급결제대행(PG) 서비스 고객을 대상으로 개인정보 추가 유출 안내 및 사과문을 공개하고 금융정보 악용에 따른 2차 피해에 각별히 주의해 달라고 당부했다.■ 사고 발생 44일 만에 추가 유출 확인…금융정보 포함 14개 항목"
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210443": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210443",
+   "title": "AI 기업 업스테이지, 개발자 콘솔 이용자 개인정보·결제정보 유출",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210443",
+   "published": "2026-12-22T19:53:55+09:00",
+   "summary": [
+    "국내 인공지능 전문기업 업스테이지가 외부 해킹 공격을 받아 개발자용 서비스 이용자들의 개인정보와 일부 결제 관련 정보가 유출되는 사고가 발생했다.이번 사고는 업스테이지의 AI 응용프로그램 인터페이스(API)를 이용하는 개발자와 기업 고객을 위한 콘솔 서비스와 관련된 것으로, 전체 콘솔 이용자의 약 1%가 영향을 받은 것으로 파악됐다.■ 사내 운영용 사이트 통해 침입…내부 업무용 로그에 남아 있던 고객정보 노출업스테이지는 지난 12월 15일 신원 미상의 공격자가 내부 시스템에 접근해 콘솔 이용자들의 개인정보와 결제 기록 등을 무단으로"
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210442": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210442",
+   "title": "글로벌 사모펀드 운용사 아디안 해킹…한국 고객 개인정보 유출 가능성",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210442",
+   "published": "2026-12-22T19:38:59+09:00",
+   "summary": [
+    "프랑스에 본사를 둔 글로벌 사모투자 운용사 아디안(Ardian)이 외부 해킹 공격을 받아 고객관계관리시스템(CRM)이 침해되는 사고가 발생했다. 아디안은 한국에 소재한 정보주체의 개인정보도 영향을 받았을 가능성이 있다며 공식 홈페이지를 통해 한국어 개인정보 유출 가능성 안내문을 공개했다.아디안에 따르면 지난 12월 17일 오전 8시 50분(파리 현지시간) 권한 없는 제3자가 자사의 CRM에 무단으로 접근한 사실을 인지했다. 현재 외부 사이버보안 전문가를 투입해 침해 경위와 피해 범위를 조사하고 있으며, 구체적으로 어떤 개인정보가 영"
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210441": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210441",
+   "title": "스위스 롤렉스 본사 해킹…한국 고객도 개인정보 유출 피해",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210441",
+   "published": "2026-12-22T19:32:22+09:00",
+   "summary": [
+    "스위스 명품 시계 제조기업 롤렉스(Rolex)가 외부 해킹 공격을 받아 고객 개인정보가 유출되는 사고가 발생했다. 스위스 본사가 운영하는 IT시스템이 침해되면서 한국을 비롯해 영국, 호주, 싱가포르 등 각국 고객에게도 개인정보 유출 관련 통지가 이뤄지고 있다.롤렉스는 2026년 12월 초 외부의 제3자가 자사 IT시스템에 무단으로 접근해 데이터를 외부로 반출한 사실을 확인했다. 이후 침해사고 조사와 보안조치를 진행했으며 지난 18일부터 개인정보 유출 피해 가능성이 있는 고객들에게 개별 통지를 시작했다.■ 스위스 본사 IT시스템 침해"
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210440": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210440",
+   "title": "국립국제교육원 해킹…한국유학종합시스템 회원 개인정보 유출",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210440",
+   "published": "2026-12-22T19:20:35+09:00",
+   "summary": [
+    "교육부 소속 국립국제교육원이 운영하는 한국유학종합시스템(Study in Korea)이 외부 해킹 공격을 받아 회원 개인정보가 유출되는 사고가 발생했다. 국립국제교육원은 개인정보 유출 사실을 회원들에게 통지하고 추가 피해 방지를 위한 긴급 보안조치에 나섰다.국립국제교육원 한국유학지원팀은 개인정보 유출 통지문을 통해 지난 12월 18일 한국유학종합시스템 홈페이지가 비정상적인 외부 공격을 받아 회원들의 개인정보가 유출된 사실을 확인했다고 밝혔다.한국유학종합시스템은 외국인 유학생을 대상으로 국내 대학과 교육기관의 유학 정보, 입학 지원,"
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73343": {
+   "id": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73343",
+   "title": "VMware 제품 보안 업데이트 권고",
+   "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73343",
+   "published": "2026-12-22T00:00:00+09:00",
+   "summary": [],
+   "source": "KISA",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73342": {
+   "id": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73342",
+   "title": "Keycloak 제품 보안 업데이트 권고",
+   "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73342",
+   "published": "2026-12-22T00:00:00+09:00",
+   "summary": [
+    "Red Hat이 자사 제품의 취약점을 해결한 보안 업데이트를 발표했고, 이에 따라 KISA가 Keycloak 관련 업데이트를 권고했다. 대상은 Keycloak과 Red Hat build of Keycloak, Red Hat Single Sign-On 제품이다.",
+    "두 취약점은 CVE-2026-127227(Improper Enforcement of Behavioral Workflow)과 CVE-2026-114461(Improper Authentication)이다. Keycloak은 26.8.3 미만, Red Hat build of Keycloak은 26.4 이상 26.4.19 미만과 26.6 이상 26.6.10 미만, Red Hat Single Sign-On은 7.6 이상 7.6.15 미만이 영향 범위다.",
+    "영향을 받는 버전을 쓰는 경우 Keycloak 26.8.3, Red Hat build of Keycloak 26.4.19 또는 26.6.10, Red Hat Single Sign-On 7.6.15 이상으로 올려야 한다. 자세한 내용은 Keycloak 릴리스 공지와 Red Hat errata(RHSA-2026:115616, 115617, 115628, 115640)를 참고한다."
+   ],
+   "source": "KISA",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://yozm.wishket.com/magazine/detail/4118": {
+   "id": "https://yozm.wishket.com/magazine/detail/4118",
+   "title": "디자이너 없이 클로드 코드와 'Mobbin MCP'로 앱 고친 후기",
+   "link": "https://yozm.wishket.com/magazine/detail/4118",
+   "published": "2026-12-22T21:01:25.283254+09:00",
+   "summary": [
+    "디자이너 없이 React Native로 교회 행사 신청 앱 ‘잇다’를 만들던 개발자가, 화면이 밋밋하고 사용 흐름이 불편하다는 문제를 느껴 Claude Code에 Mobbin MCP를 연결했다. Mobbin은 실제 서비스 앱 화면을 모아 둔 서비스로, 유료 요금제에서 AI 에이전트가 대화 중 참고 화면을 찾아올 수 있다.",
+    "수련회 일정은 시작 시각 열과 다음 순서까지 남은 시간을 함께 적는 방식으로 바꿨고, ClassPass의 날짜 탭을 참고해 사흘 치 일정을 날짜별로 나눴다. 장소 안내 화면에는 지도와 문의 전화 버튼을 행사 소개 아래에 나란히 배치했다.",
+    "사진 자동 넘김과 일시정지 버튼을 없애고, 사진 한 줄 섬네일과 현재 사진 테두리 표시로 바꿨다. 달력은 선택 날짜를 짙은 초록으로, 오늘은 테두리로 구분하고 소식이 있는 날에 팀별 점을 찍었으며, 필터는 기간과 팀을 두 줄로 나눠 옆으로 밀 때 기간이 사라지지 않도록 했다.",
+    "회원가입 폼의 성별 선택지는 한 줄에 하나씩 두면 공간을 낭비하므로 한 줄로 줄였다. 결과적으로 AI가 만든 화면을 실제 사용 흐름 관점에서 다시 점검하는 과정이 디자인 개선의 핵심이었다는 점이 실무적 시사점이다."
+   ],
+   "source": "요즘IT",
+   "cat": "ai",
+   "score": 3,
    "sent": false
   }
  },
