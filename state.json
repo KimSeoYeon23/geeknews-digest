@@ -1,34 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=39323": {
-   "id": "https://news.hada.io/topic?id=39323",
-   "title": "학술대회는 과부하에 걸렸고 동료 심사는 망가졌다",
-   "link": "https://news.hada.io/topic?id=39323",
-   "published": "2026-12-20T05:40:56+09:00",
-   "summary": [
-    "컴퓨터 과학 학술대회는 연구의 타당성 검증, 연구자 멘토링, 실적 평가, 발표 기회 배분 을 한 번의 논문 채택 결정으로 처리해 동료 심사에 과도한 부담을 지우고 있음",
-    "논문 수로 연구자를 평가하는 기존 관행에 AI를 통한 연구 자동화 가 더해지면서 투고가 급증하고, 심사위원의 전문성에 맞게 논문을 배정하기도 어려워짐"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39322": {
-   "id": "https://news.hada.io/topic?id=39322",
-   "title": "Google에서 AI 해석 가능성 팀을 3년간 이끌고 오늘 사임했습니다",
-   "link": "https://news.hada.io/topic?id=39322",
-   "published": "2026-12-20T05:37:56+09:00",
-   "summary": [
-    "Google에서 AI 해석 가능성(interpretability) 팀을 3년간 이끌던 Neel Nanda가 오늘 사임했다. 그는 AI가 지나치게 빠르게 발전하고 있다고 판단해 사임 이유를 밝혔다.",
-    "그는 현재 추세로는 AI 안전성과 해석 가능성 문제를 제때 해결하기 어렵다고 봤다. 이에 AI 개발 속도를 늦추는 것이 시급하며, 동시에 AI 안전성 확보에 더 속도를 내야 한다고 주장했다.",
-    "앞으로 그는 시간을 확보하는 일에 집중하겠다는 입장이다. 본문에는 구체적인 후속 계획이나 소속 변경 정보는 나와 있지 않다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=39326": {
    "id": "https://news.hada.io/topic?id=39326",
    "title": "이제 Claude를 떠날 때다",
@@ -587,19 +558,6 @@
    "published": "2026-12-20T16:48:49+09:00",
    "summary": [
     "Article URL: https://colinhacks.com/essays/typescript-content-mappers Comments URL: https://news.ycombinator.com/item?id=50974454 Points: 101 # Comments: 12"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html": {
-   "id": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
-   "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
-   "link": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
-   "published": "2026-12-20T05:02:01+09:00",
-   "summary": [
-    "Article URL: https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html Comments URL: https://news.ycombinator.com/item?id=50969462 Points: 100 # Comments: 8"
    ],
    "source": "HN",
    "cat": null,
@@ -5367,6 +5325,61 @@
    "source": "HN",
    "cat": "security",
    "score": 4,
+   "sent": false
+  },
+  "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt": {
+   "id": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+   "title": "Starship Caught",
+   "link": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+   "published": "2026-12-23T04:46:26+09:00",
+   "summary": [
+    "https://www.bbc.com/news/live/c6y9948vyq7xt https://www.cnn.com/2026/12/21/science/live-news/spacex-star... Starship Flight 16 - https://news.ycombinator.com/item?id=50997451 (135 comments) Comments URL: https://news.ycombinator.com/item?id=51012156 Points: 424 # Comments: 178"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.ycombinator.com/item?id=51010557": {
+   "id": "https://news.ycombinator.com/item?id=51010557",
+   "title": "Anthropic is speedrunning the \"trust\" problem",
+   "link": "https://news.ycombinator.com/item?id=51010557",
+   "published": "2026-12-23T03:00:00+09:00",
+   "summary": [
+    "Anthropic was once the golden child; the antithesis to OpenAI. I’ve read Empire of AI and the various literature that covered the infamous formation of OpenAI and split by the founders. “Claude” has become both a household and professional term, and for most of the modern era with their custom harness in Claude Code and combination of powerful models (Opus in particular, also Fable/Mythos) they’v…"
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://www.gradiated.com/library/train-your-own-decision-model/": {
+   "id": "https://www.gradiated.com/library/train-your-own-decision-model/",
+   "title": "당신은 아마 자체 결정 모델을 학습시키고 싶을 것이다",
+   "link": "https://www.gradiated.com/library/train-your-own-decision-model/",
+   "published": "2026-12-23T01:53:20+09:00",
+   "summary": [
+    "배경: 대형 언어 모델(LLM)이 자유 텍스트 대신 구조화된 분류 결과를 반환하도록 만든 '결정 모델(decision model)'이 빠르게 확산되고 있다. OpenRouter에서 가장 먼저 등장한 결정 모델 Jev는 13주 만에 OpenRouter 전체 요청의 21%를 차지할 만큼 사용이 늘었다. 저자들은 이를 새로운 모델 범주라기보다 전통적 머신러닝 분류기의 진화로 보는 것이 이해하기 쉽다고 주장한다.",
+    "핵심 내용: 저자들은 콘텐츠 모더레이션이나 보안 점검처럼 반복적이고 처리량이 큰 작업에는 작은 모델을 잘 학습시키는 편이 가장 빠르고 정확하다고 본다. 이를 검증하기 위해 Gemma 4 31B 기반의 linden-1을 학습했고, 하루 학습 만에 Jev보다 성능이 높았다고 밝힌다. 현재 linden-1은 더 특화된 결정 모델을 만드는 기반으로 쓰인다.",
+    "기술적 차이: 가장 많이 쓰이는 공개 가중치 결정 모델은 Qwen 계열 27B 채팅 모델을 기반으로 하며, linden-1은 비슷한 규모의 Gemma 4 31B를 기반으로 한다. 예시에서 Gemma는 '개를 위한 우버' 질문에 171개의 출력 토큰으로 장황하게 설명한 뒤 답했지만, linden-1은 출력 토큰 없이 'No' 선택지와 신뢰도 0.162 등의 확률 분포를 구조화된 형태로 반환했다.",
+    "실무 시사점: 결정 모델을 직접 학습하면 응답 파싱과 검증 부담이 줄고 추론 비용과 지연 시간도 낮출 수 있다. 다만 원문은 학습 비용과 평가 데이터 구성에 대한 세부 수치를 충분히 제시하지 않으므로, 도입 전 자체 데이터로 정확도를 검증해야 한다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.ycombinator.com/item?id=51008888": {
+   "id": "https://news.ycombinator.com/item?id=51008888",
+   "title": "Tell HN: Upvote interesting stories on /newest",
+   "link": "https://news.ycombinator.com/item?id=51008888",
+   "published": "2026-12-23T01:16:01+09:00",
+   "summary": [
+    "Friendly reminder: You can influence what appears on the HN frontpage. Use the \"upvote\" triangle button next to any story to boost its points. The /newest page is the best place to catch stories early. [0] https://news.ycombinator.com/newest There are no \"downvote\" buttons on stories, but you can promote content that you personally prefer. If there are no interesting stories on /newest, consider …"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
    "sent": false
   }
  },
