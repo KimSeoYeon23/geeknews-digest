@@ -1,80 +1,5 @@
 {
  "items": {
-  "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html": {
-   "id": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
-   "title": "Multipath TCP 없이도 리눅스 커널의 치명적 결함을 유발하는 새로운 방법 발견",
-   "link": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
-   "published": "2026-12-19T16:23:54+09:00",
-   "summary": [
-    "구글 프로젝트 제로의 얀 혼(Jann Horn)은 리눅스 커널 TCP 코드의 치명적 결함이 일반적인 TCP 연결 하나만으로도 발동될 수 있음을 실험실 테스트로 공개했다. 이 결함은 CVE-2026-98432로 추적되며, CVSS 9.8점으로 평가된다. 커널 수정 패치는 10월부터 제공되고 있다.",
-    "결함은 IPv4 TCP 연결을 설정하는 코드에서 발생하는 경쟁 상태(race)로, 연결 요청의 IP 옵션을 복사 없이 새 소켓에 넘기면서 해제된 메모리를 읽는 use-after-free 취약점이다. 커널 4.4 이후 버전에 존재하며, 패치되지 않은 시스템은 IPv4 TCP 연결을 수락하는 모든 곳에서 노출된다.",
-    "혼은 Broadcom 2개 수신 큐 네트워크 카드에서 단편화된 패킷이 서로 다른 코어로 분산되는 점을 이용해 두 코어가 같은 연결을 동시에 처리하게 만들었다. 커널 7.2.9에 KASAN을 켜고 200ms 지연을 주입해 경쟁 구간을 인위적으로 넓혔으며, 실제 공격이나 코드 실행은 보고되지 않았다. Red Hat은 MPTCP를 끄는 것만으로는 완전한 방어가 되지 않는다고 경고했으므로 커널 업데이트가 필요하다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html": {
-   "id": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
-   "title": "페이스북 2단계 인증 우회까지 노린 가짜 Meta Muse 앱 5종, 애플 앱스토어 등장",
-   "link": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
-   "published": "2026-12-19T15:57:04+09:00",
-   "summary": [
-    "Meta는 AI 에이전트 Muse에 선택 기능인 Interests를 도입해 사용자의 대화 요약을 Facebook과 Instagram과 공유하고, 이를 맞춤 콘텐츠와 광고, 쇼핑 추천에 활용하겠다고 밝혔다. 신규 사용자는 기본값으로 켜지며, 2027년 3월 31일 전까지는 이 정보로 개인화 광고를 제공하지 않는다고 했다.",
-    "보안 연구원 Hussein Saleh는 Meta Muse를 사칭한 앱 5종이 애플 앱스토어에서 발견됐다고 밝혔다. 앱은 Muse Agent - Advertisers, Agen AI – Profit Tracker, Business Manager Pilot AI, Muse: AI Agent - AI Assistant, Muse Ai Prompt Helper: Agent로 모두 같은 백엔드를 사용하며, 현재는 스토어에서 제거된 상태다.",
-    "앱은 심사 시에는 무해한 AI 도구처럼 보이다가, 원격 설정으로 support-url.fly.dev 서버에서 Facebook 로그인 키트를 받아 실제 Facebook 로그인 페이지를 띄운다. 사용자가 입력한 자격 증명과 세션이 공격자에게 전달되며, 사용자는 공식 로그인 화면을 보고 있다고 믿게 된다. Meta 로고를 사용하는 앱이 검색 상단에 노출될 수 있어 사용자는 발행자를 반드시 확인해야 한다."
-   ],
-   "source": "THN",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html": {
-   "id": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
-   "title": "Acronis 백업 플러그인 결함 2종 악용 확인, 리눅스 호스팅 서버 위협",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
-   "published": "2026-12-19T15:49:06+09:00",
-   "summary": [
-    "미국 CISA는 cPanel 및 WHM용 Acronis 백업 플러그인의 권한 관련 취약점 2종을 KEV 카탈로그에 추가했다. 대상은 빌드 1.9.3.1039 이전의 Linux용 제품으로, CVE-2026-152070은 시스템 로그 수집 구성요소의 부적절한 권한 검증 문제이며, CVE-2026-152079는 운영체제 명령 주입 문제다. 두 취약점 모두 CVSS 8.8점이며 로컬 권한 상승이 가능하다.",
-    "캐나다 사이버안보센터도 두 취약점이 실제 악용되고 있다고 밝혔다. 공격 방식과 배후 주체는 아직 공개되지 않았다. 9월 이후 이 제품의 결함 4건이 KEV에 등록됐으며, 나머지는 CVE-2026-87886(CVSS 7.8)과 CVE-2026-87887(CVSS 7.5)이다.",
-    "Acronis는 1.9.3 HF5에서 이 두 결함을 패치했고, 이후 HF6(빌드 1.9.3.1040)에서 CVE-2026-155513, CVE-2026-152080, CVE-2026-155514를 추가로 수정했다. 업데이트 전 Acronis Cyber Cloud와 보호 에이전트를 C26.11로 올려야 하며, 1.9.4 사용자는 1.9.3으로 다운그레이드하라는 권고가 있다. 미 연방 민간 기관은 BOD 26-04에 따라 2027년 1월 1일까지 패치를 적용해야 한다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210363": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210363",
-   "title": "개인정보위, 스마트 글래스 개인정보 보호 안내서 첫 공개…AI 안경 사생활 침해 예방",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210363",
-   "published": "2026-12-19T16:26:52+09:00",
-   "summary": [
-    "카메라, 마이크, AI가 결합된 스마트 글래스 상용화가 확대되면서, 주변인의 촬영 사실 인지가 어렵고 수집 정보가 AI 학습에 쓰여 개인정보가 침해될 수 있다는 우려가 제기돼 왔다. 개인정보보호위원회는 2026년 12월 18일 구글, 메타, 삼성전자 등이 참여한 가운데 스마트 글래스 개인정보 보호 안내서를 처음 공개했다.",
-    "안내서는 비례성, 적법성, 투명성 등 8가지 기본 원칙을 제시하고, 수집, 이용, AI 분석과 학습, 전송, 저장, 파기까지 개인정보의 전 생애주기별 보호 기준을 담았다. 착용자 얼굴과 음성뿐 아니라 주변인의 정보가 외부 서버로 전송되거나 학습에 쓰일 때의 목적 외 이용과 유출 위험도 다룬다.",
-    "적용 대상은 제조사, 서비스 제공자, 업무용으로 도입하는 기업이며, 각자의 책임을 명확히 했다. 법적 의무 사항과 권고 사항을 구분해 제시했으며, 기업 내부에서는 업무 화면이나 생산시설 같은 민감 정보가 의도치 않게 촬영될 위험도 고려해야 한다. 이는 제품 설계 초기부터 보호 조치를 반영하도록 유도하는 기준이 될 전망이다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210362": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210362",
-   "title": "금감원, 금융권 해킹 일상화 경고…“고강도 실전훈련 정례화해야”",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210362",
-   "published": "2026-12-19T16:23:43+09:00",
-   "summary": [
-    "금융감독원은 AI를 활용한 사이버 공격이 금융권 전반으로 확산하고 있다고 경고했다. 이세훈 수석부원장은 2026년 12월 18일 CISO 등 150여 명이 참석한 제24차 금융정보보호협의회 정기총회에서, 해킹을 완벽히 막기 어려운 환경에서는 사고 후 금융서비스를 신속히 정상화하는 사이버 복원력이 중요하다고 강조했다.",
-    "금감원은 최근 침해사고의 원인을 공격 기술의 고도화에서만 찾아서는 안 되며, IT 자산 식별과 관리 소홀, 외부 접점의 취약점 관리 미흡 같은 기본 보안 통제 실패가 주요 원인이라고 분석했다. 상대적으로 보안 역량이 약한 업권과 주변부 시스템으로도 위협이 번지고 있다는 점도 지적했다.",
-    "금융회사에는 정보보호 예산과 전문 인력을 확충하고, 형식적 점검에서 벗어나 실효성 있는 취약점 분석과 평가를 실시할 것을 주문했다. 또한 실제 해킹 상황을 가정한 고강도 실전훈련을 정례화하고, 위협 탐지부터 복구까지 전 과정의 대응 능력을 갖추도록 요구했다. 박상원 금융보안원장은 금융회사 간 공동 대응을 강화하겠다고 밝혔다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=39297": {
    "id": "https://news.hada.io/topic?id=39297",
    "title": "Ask HN: 오픈 모델 개선에 어떻게 기여할 수 있을까요?",
@@ -5272,6 +5197,107 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 2,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39492": {
+   "id": "https://news.hada.io/topic?id=39492",
+   "title": "Anthropic의 Opus 5.6, 사용자가 자신의 가계도를 조사하던 중 안전장치로 응답 중단",
+   "link": "https://news.hada.io/topic?id=39492",
+   "published": "2026-12-22T16:31:08+09:00",
+   "summary": [
+    "배경: Hacker News 게시자가 자신의 가계도를 조사하려고 GitHub Gist에 공개된 프롬프트를 수정 없이 그대로 Anthropic의 Opus 5.6에 실행했다.",
+    "결과: Opus 5.6의 안전장치가 응답을 중단했고, 'Opus 5.6's safeguards stopped the response above'라는 안내 메시지가 표시됐다.",
+    "시사점: 공개된 프롬프트를 그대로 실행해도 안전장치가 작동할 수 있음을 보여준다. 차단 기준이나 프롬프트 내용의 어떤 부분이 문제였는지는 본문에 나타나 있지 않다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39491": {
+   "id": "https://news.hada.io/topic?id=39491",
+   "title": "미 연방의원 533명 중 459명, Anthropic 네트워크 관련 기록에 등장",
+   "link": "https://news.hada.io/topic?id=39491",
+   "published": "2026-12-22T15:33:25+09:00",
+   "summary": [
+    "배경: 2026년 11월 26일 기준 미 연방의원 533명 중 459명이 Anthropic과 그 투자자, AI 안전 분야 후원자, 이들이 지원하는 단체, 로비스트 관련 기록에 등장했다.",
+    "세부: 459명 중 116명은 외부 정치단체의 선거 지출이나 로비스트 개인 후원 기록만 있으며, 이 중 11명은 자신을 낙선시키기 위한 지출만 확인됐다.",
+    "추이와 자금: Anthropic 직원이나 회사 정치활동위원회(PAC)가 후원한 현직 의원은 2024년 말 10명에서 2026년 9월 말 202명으로 늘었다. 직원 개인 자금 후원금은 600만 달러이며 92%가 2026년에 집중됐다. 본문이 여기서 끊겨 나머지 분석은 담기지 않았다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html": {
+   "id": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+   "title": "미 법무부, 60여 개 기업 해킹 혐의 ShinyHunters 조직원 기소장 공개",
+   "link": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+   "published": "2026-12-22T16:33:08+09:00",
+   "summary": [
+    "배경: 미 법무부(DoJ)는 악명 높은 해킹·갈취 조직 ShinyHunters 구성원 두 명의 신원을 담은 기소장을 공개했다. 기소장은 2025년 12월 발부됐으며, 피고인은 프랑스 거주자 Adel Zohair El Mainy(Yuro, YuroSH, 23세)와 Rafael Lenoir(Hollow, Clown Piece, Trihash, 27세)다.",
+    "범행: 두 사람은 2020~2021년 미국 기업 등 60여 개 회사에 침입해 민감 데이터를 빼냈다. El Mainy는 2023~2025년 최소 30개 피해 기업을 갈취하며 3,000만 달러 넘게 요구했고, 690만 달러 이상을 받은 것으로 알려졌다. 또 통신사에서 빼낸 사회보장번호 포함 7,000만 건의 고객 정보 데이터베이스를 판매한 혐의도 있다.",
+    "플랫폼과 시사점: 두 사람은 2023~2025년 BreachForums를 운영해 도난 정보를 사고팔게 했으며, 2025년 6월과 9월 프랑스에서 체포됐다. 미 연방수사국(FBI)과 프랑스 당국의 공조 수사이며, 갈취를 서비스로 제공하면서 ShinyHunters 명성을 이용했다는 점이 지적됐다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27": {
+   "id": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+   "title": "'Defense Access' 없이는 Claude가 내 웹사이트 XSS 보안 감사를 끝내지 않음",
+   "link": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+   "published": "2026-12-22T15:05:14+09:00",
+   "summary": [
+    "배경: Hacker News 게시글은 Claude에게 자신의 웹사이트 보안 감사를 요청했지만 'Defense Access'가 없으면 XSS(크로스사이트 스크립팅) 감사를 완료하지 않았다는 불만을 다룬다.",
+    "확인된 내용: 본문에는 작성자의 불만 문구와 커뮤니티 페이지 정보만 있다. 해당 글은 262 포인트와 댓글 77개를 받았다.",
+    "한계: 'Defense Access'의 정의, Claude의 구체적인 응답 내용, 적용된 정책 근거는 본문에 나타나 있지 않아 판단하기 어렵다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://sparcero.com/apis/eu-uk-exchanges/": {
+   "id": "https://sparcero.com/apis/eu-uk-exchanges/",
+   "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
+   "link": "https://sparcero.com/apis/eu-uk-exchanges/",
+   "published": "2026-12-21T17:55:01+09:00",
+   "summary": [
+    "This is a project I started building in mid 2025 and I believe could be of interest for people building stock related apps or do backtesting on EU and UK stock market data. Under MiFIR and the older MiFID II rules stock exchanges in the EU and the UK are required to publish free of charge post-trade stock data. One example here: dmd.lseg.com/dmd/TurquoiseUKPost-TradeDocuments The catch is that th…"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210439": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210439",
+   "title": "현대차증권 해킹…고객 1만9225명 개인정보 유출, 계좌번호·암호화된 계좌 비밀번호 포함",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210439",
+   "published": "2026-12-22T16:02:40+09:00",
+   "summary": [
+    "배경: 현대차증권이 외부 해킹 공격을 받아 고객 1만9225명의 개인정보가 유출됐다. 유출 항목은 아이디, 계좌번호, 한글·영문 성명, 생년월일, 휴대전화 번호, 주소, 이메일, 암호화된 실명확인번호, 암호화된 계좌 비밀번호 등 11개다.",
+    "경위: 12월 18일 오후 11시경 비로그인 조회 서비스에 단시간 반복적인 비정상 접속이 발생했고, 약 30분 뒤 해당 IP를 차단했다. 19일 오후 3시 30분경 유출을 확인했으며, 20일 오후 2시 5분부터 홈페이지 이용을 중단했다.",
+    "대응과 시사점: 회사는 실명확인번호와 계좌 비밀번호가 복호화할 수 없는 방식으로 처리돼 추가 금융거래는 어렵다고 설명했고, 현재 금전 피해는 확인되지 않았다. 다만 공격에 쓰인 취약점과 암호화 알고리즘은 공개되지 않았으며, 계좌번호와 개인정보를 결합한 보이스피싱 등 2차 피해 가능성은 남아 있다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://toss.tech/article/paper-zero-4": {
+   "id": "https://toss.tech/article/paper-zero-4",
+   "title": "페이퍼 제로 #4: 스캐너에 올리면 끝, 버튼 한 번으로 OCR까지",
+   "link": "https://toss.tech/article/paper-zero-4",
+   "published": "2026-12-22T15:52:00+09:00",
+   "summary": [
+    "법원이나 기관이 등기로 보내는 서류는 종이로 오고, 토스뱅크도 은행이라 이런 서류가 매일 들어옵니다. 다른 기관이 보내는 서류라 토스뱅크가 문서 형식을 정할 수 없고, 한 장도 빠뜨리면 안 됩니다. 은행은 이 서류를 파일로 남기려고 스캔합니다. 그런데 스캔하는 과정이 붙자, 종이 서류를 그대로 처리하고 보관할 때보다 오히려 할 일이 늘었습니다. 급지대에 올리기 전에 서류를 건별로 나누고, 나눈 묶음마다 따로 급지대에 올려 스캔하고, 스캔이 끝나면 PC에 저장된 파일을 찾아 업무 시스템에 하나하나 올려야 했기 때문입니다. 올린 뒤에도 종이에 적힌 값을 전산에 입력하고 고객번호를 찾아 분류하는 일이 남았습니다. 그래서 저희는 서류 뭉치를 급지대에 통째로 올리기만 하면 나머지 일이 끝나는 방법을 고민했습니다. …"
+   ],
+   "source": "토스",
+   "cat": null,
+   "score": 0,
    "sent": false
   }
  },
