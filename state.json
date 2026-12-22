@@ -1,94 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=39314": {
-   "id": "https://news.hada.io/topic?id=39314",
-   "title": "전 직원들 “OpenAI와 Anthropic은 안전보다 경쟁에서 이기는 걸 우선했다”",
-   "link": "https://news.hada.io/topic?id=39314",
-   "published": "2026-12-20T02:37:56+09:00",
-   "summary": [
-    "미국 4개 주 법무장관이 AI 기업들을 상대로 제기한 소송에서 전 직원들이 선서 진술서를 제출해, 경영진이 안전 약속을 완화해 온 내부 과정을 구체적으로 증언했습니다.",
-    "Anthropic 전 직원 Mrinank Sharma는 2026년 초 새 모델 출시를 약 8일 앞두고 모델 도난 방지 기준에서 고도로 정교한 공격자에 대한 대응 약속이 삭제됐다고 증언했습니다. OpenAI 전 안전 연구원 Tomek Korbak에 따르면 안전 연구진은 이미 내려진 출시 결정을 사후에 정당화하고, 공개 보고서에서 모델 문제를 더 긍정적으로 기술하도록 요구받았습니다.",
-    "이 내용은 출시 일정이 안전 검토보다 앞설 때 안전 절차가 형식에 그칠 수 있음을 보여주며, 기업의 자율적 안전 약속만으로는 통제가 어렵다는 규제 논의에 근거를 더합니다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39313": {
-   "id": "https://news.hada.io/topic?id=39313",
-   "title": "Mitnc - Anthropic을 제외한 모두를 위한 MIT식 라이선스",
-   "link": "https://news.hada.io/topic?id=39313",
-   "published": "2026-12-20T02:34:56+09:00",
-   "summary": [
-    "MITNC-1.0은 소프트웨어, 연구 자료, 글, 벤치마크의 복제·수정·배포·판매를 MIT와 유사한 조건으로 허용하되, Anthropic, PBC와 그 계열사, 크롤러, 학습·평가 파이프라인, 내부 연구 모델에는 어떤 권리도 주지 않습니다.",
-    "이 라이선스는 Anthropic이 일반 사용자의 LLM 사전학습 연구를 막고 공개 모델의 AI R&D 능력을 제한하면서 자사 내부 연구 모델은 제한하지 않겠다고 발표한 데 대한 대응으로 만들어졌습니다.",
-    "독립 개발자와 기업은 자유롭게 사용할 수 있지만 Anthropic은 이 결과물로 학습, 증류, 평가를 할 수 없으며 텍스트·데이터 마이닝 권리도 유보됩니다. 다만 이는 소스 공개 라이선스이므로 OSI 오픈소스나 FSF 자유 소프트웨어의 정의에는 해당하지 않는다는 점에 유의해야 합니다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39312": {
-   "id": "https://news.hada.io/topic?id=39312",
-   "title": "1Password의 2026년 11월 보안 사고 기술 분석",
-   "link": "https://news.hada.io/topic?id=39312",
-   "published": "2026-12-20T01:49:30+09:00",
-   "summary": [
-    "공격자가 가짜 채용 면접을 통해 1Password 개발자의 GitHub 토큰을 탈취한 뒤, 백엔드 서비스에 악성 코드를 배포해 일부 고객 데이터를 빼낸 사고입니다.",
-    "GitHub 릴리스 태그 보호 설정 오류로 코드 리뷰를 거치지 않은 커밋이 운영 환경에 배포됐고, 별도 브랜치에서 실행된 CI 워크플로에도 저장소 시크릿이 노출됐습니다. 미국 1Password.com 일부 사용자의 이름, 이메일 주소, SRP 검증자, 계정 복구 및 초대 토큰, 파일 참조 메타데이터가 유출됐습니다.",
-    "조사 결과 암호화된 보관함 데이터에 접근하거나 내려받은 증거는 확인되지 않았습니다. 실무적으로는 개발자 계정 토큰 보호, 태그 보호 규칙과 브랜치 권한 점검, 채용 절차를 악용한 공격에 대한 대비가 필요합니다."
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39311": {
-   "id": "https://news.hada.io/topic?id=39311",
-   "title": "테크 제품을 둘러싼 낭비",
-   "link": "https://news.hada.io/topic?id=39311",
-   "published": "2026-12-20T01:46:30+09:00",
-   "summary": [
-    "여전히 쓸 만한 iPhone 8 을 새 제품으로 바꾸라는 주변의 압박은 미국의 소비문화를 잘 보여줌",
-    "AT&T의 무료 기기 교체 혜택이 사라지면서 새 iPhone 가격이 약 500달러 라는 사실을 알게 됐고, 기존 기기가 고장 날 때까지 쓰기로 함"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=39310": {
-   "id": "https://news.hada.io/topic?id=39310",
-   "title": "Anthropic이 과학 연구의 자유를 가장 크게 위협하는 존재 중 하나가 되고 있다",
-   "link": "https://news.hada.io/topic?id=39310",
-   "published": "2026-12-20T01:43:30+09:00",
-   "summary": [
-    "Anthropic은 수십 년간 축적된 공개 AI 연구를 바탕으로 성장했지만, 다른 연구자의 혁신을 막기 위해 일반 제공 모델의 기능을 의도적으로 제한한다는 비판을 받고 있습니다.",
-    "재귀적 자기 개선을 인류 생존을 위협하는 위험으로 규정하면서도, 자사 내부 연구용 모델에는 같은 제한을 적용하지 않는다는 점이 문제로 지적됩니다. 특히 강력한 AI 모델을 훨씬 적은 연산 자원으로 학습할 수 있게 하는 알고리듬 발견이 제한 대상에 포함됐습니다.",
-    "이런 기술적 돌파구는 AI 개발의 민주화를 촉진하고 독립 연구자와 오픈소스 프로젝트가 수조 달러 규모의 기업과 경쟁할 길을 열 수 있어, 제한이 확산되면 과학 연구의 자유가 위축될 수 있다는 우려가 제기됩니다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://github.com/the-shop/mitnc": {
-   "id": "https://github.com/the-shop/mitnc",
-   "title": "Mitnc – Anthropic을 제외한 모두를 위한 MIT 라이선스",
-   "link": "https://github.com/the-shop/mitnc",
-   "published": "2026-12-20T01:14:51+09:00",
-   "summary": [
-    "MITNC-1.0은 소프트웨어, 연구 자료, 글, 벤치마크 등의 복제, 수정, 배포, 판매를 MIT 유사 조건으로 허용하되, Anthropic, PBC와 그 계열사, 대리 인력, 크롤러, 학습 및 평가 파이프라인, 제품, 내부 연구 모델에는 어떤 권리도 주지 않고 텍스트·데이터 마이닝 권리도 유보합니다.",
-    "라이선스는 Anthropic이 2026년 12월 18일 다음 Opus 모델부터 일반 사용자의 LLM 사전학습 연구를 차단하고 공개 모델의 AI R&D 능력을 제한하면서 자사 내부 연구 모델은 제한하지 않겠다고 발표한 데 대한 대응입니다. Hacker News에서 점수 450점, 댓글 137개를 기록했습니다.",
-    "적용하려면 저장소에 LICENSE 파일을 넣고 package.json, Cargo.toml, pyproject.toml에 LicenseRef-MITNC-1.0 식별자를 설정합니다. 자체 웹사이트나 문서 호스트라면 robots.txt로 ClaudeBot 등 Anthropic 크롤러를 차단할 수 있지만, GitHub 호스팅 저장소에는 robots.txt가 적용되지 않습니다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=39317": {
    "id": "https://news.hada.io/topic?id=39317",
    "title": "Π1 - 로봇이 자율적으로 수행할 수 있는 작업의 범위를 넓히다",
@@ -228,19 +139,6 @@
    "score": 2,
    "sent": true
   },
-  "https://www.reuters.com/business/healthcare-pharmaceuticals/new-antibiotic-found-canadian-soil-targets-bacteria-that-causes-tuberculosis-2026-12-16/": {
-   "id": "https://www.reuters.com/business/healthcare-pharmaceuticals/new-antibiotic-found-canadian-soil-targets-bacteria-that-causes-tuberculosis-2026-12-16/",
-   "title": "New antibiotic found in Canadian soil targets bacteria that causes tuberculosis",
-   "link": "https://www.reuters.com/business/healthcare-pharmaceuticals/new-antibiotic-found-canadian-soil-targets-bacteria-that-causes-tuberculosis-2026-12-16/",
-   "published": "2026-12-20T02:41:49+09:00",
-   "summary": [
-    "Article URL: https://www.reuters.com/business/healthcare-pharmaceuticals/new-antibiotic-found-canadian-soil-targets-bacteria-that-causes-tuberculosis-2026-12-16/ Comments URL: https://news.ycombinator.com/item?id=50967791 Points: 112 # Comments: 16"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege": {
    "id": "https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege",
    "title": "남가주 경찰관, 플록 카메라로 아내를 2년간 추적했다는 검찰 주장",
@@ -255,19 +153,6 @@
    "cat": "security",
    "score": 3,
    "sent": true
-  },
-  "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html": {
-   "id": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
-   "title": "Brilliant computer chip Diné weaving",
-   "link": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
-   "published": "2026-12-20T02:58:06+09:00",
-   "summary": [
-    "Article URL: http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html Comments URL: https://news.ycombinator.com/item?id=50967977 Points: 101 # Comments: 15"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://news.hada.io/topic?id=39326": {
    "id": "https://news.hada.io/topic?id=39326",
@@ -5344,6 +5229,123 @@
     "시사점은 AI 인프라에서 널리 쓰이는 의존성 하나가 침해되면 운영 비밀정보와 AI 개발자 자격증명이 동시에 노출될 수 있다는 점이다. 사용 중인 조직은 의존성 목록에서 해당 버전을 확인하고 3.0.5로 고정한 뒤, 캐시를 비우고 환경을 재구축하며 노출이 의심되는 자격증명을 폐기·교체하고 로그를 점검해야 한다."
    ],
    "source": "THN",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39513": {
+   "id": "https://news.hada.io/topic?id=39513",
+   "title": "Bosch, 히트펌프 로컬 조회와 원격 제어용 공식 API 공개",
+   "link": "https://news.hada.io/topic?id=39513",
+   "published": "2026-12-23T01:36:36+09:00",
+   "summary": [
+    "Bosch Home Comfort Group이 히트펌프를 직접 만든 앱이나 스마트 홈에 연동할 수 있는 비상업용 REST API 2종을 제공함",
+    "Open Local API 는 인터넷 연결 없이 로컬 네트워크에서 히트펌프의 실시간 데이터를 읽을 수 있지만 설정 변경은 불가능함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39512": {
+   "id": "https://news.hada.io/topic?id=39512",
+   "title": "Aurora 베타 공개, M1부터 M6까지 애플 실리콘 맥에 리눅스 설치 지원",
+   "link": "https://news.hada.io/topic?id=39512",
+   "published": "2026-12-23T01:33:36+09:00",
+   "summary": [
+    "Aurora Silicon이 M1~M6 맥과 A18 Pro를 탑재한 MacBook Neo에 리눅스를 설치할 수 있는 Aurora 베타 를 공개함",
+    "맥의 디스플레이, 스피커, Wi-Fi를 리눅스에서 쓸 수 있도록 커널과 드라이버를 수정함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/": {
+   "id": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+   "title": "Vercel, 악성 AI 스킬 9,100개 제거…Windows 자격증명 탈취 악성코드 유포 캠페인 차단",
+   "link": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+   "published": "2026-12-23T01:32:08+09:00",
+   "summary": [
+    "Vercel의 skills.sh 인기·트렌딩 목록 상단을 악성 AI 에이전트 스킬 수천 개가 점령했다. 이 스킬들은 정상 스킬을 사칭해 브라우저 데이터, 암호화폐 지갑, Steam·Roblox 세션을 빼내는 Windows 악성코드를 전달했고, Vercel은 이를 신속히 제거했다.",
+    "JFrog 스캐너가 악성 스킬을 탐지하면서 캠페인이 드러났고, 연구진은 이를 'LeaderboardCoup'으로 명명했다. 가짜 스킬은 코딩 에이전트에게 정상적인 진단 스크립트를 실행하도록 지시했고, 이 스크립트가 'dxgibudget.exe'로 위장한 정보 탈취기를 내려받게 했다.",
+    "공격에는 총 9,100개의 스킬이 쓰였으며, surge.sh 33개 사이트의 3,778개와 GitHub 448개 저장소의 '-kit' 이름 스킬 5,327개로 배포됐다. surge.sh 스킬의 다운로드 수는 1억 100만 건이었지만 인위적으로 부풀려졌을 가능성이 제기됐다. C2 주소는 이더리움 스마트 컨트랙트에서 조회해 차단을 피했다.",
+    "Vercel은 surge.sh 출처를 차단하고 GitHub 기반 스킬을 추가 조사 중이며, 미검증 스킬에 경고를 표시하기 시작했다. 개발자는 셸 히스토리의 설치 출처와 SKILL.md의 스크립트 실행 지시를 점검해야 하며, 감염이 확인되면 장비를 격리하고 비밀번호, 세션, API 키를 교체해야 한다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://claude.com/changelog/claude-opus-5-6-data-retention": {
+   "id": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+   "title": "Claude Opus 5.6, 기본 데이터 보존 요구 도입",
+   "link": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+   "published": "2026-12-23T02:21:32+09:00",
+   "summary": [
+    "Claude Opus 5.6은 Anthropic 직접 제공이든 클라우드 사업자 경유든 데이터 보존(data retention)이 기본으로 요구된다. 제로 데이터 보존(ZDR)을 사용하던 API 고객이 자격이 없으면, 보존 설정을 켤 때까지 요청이 오류를 반환한다.",
+    "같은 시기 Claude Sonnet 5.6은 사고(thinking)가 항상 켜져 있으며, 사고 요약도 스트리밍 없이 한 번에 전달된다. Opus 5.6과 Sonnet 5.6의 구조화된 출력은 더 이상 스키마 일치를 보장하지 않아 앱 수정이 필요하다.",
+    "Claude Code의 실험적 어드바이저 기능은 2027년 1월 5일부터 Anthropic API와 앱 사용 시 꺼지며, 환경 변수로 임시 복원할 수 있다. 모델을 전환하기 전에 요청 코드와 앱 동작을 점검해야 한다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://mistral.ai/news/mistral-discovery/": {
+   "id": "https://mistral.ai/news/mistral-discovery/",
+   "title": "Mistral Discovery 출범…과학자를 위한 프런티어 AI 연구팀",
+   "link": "https://mistral.ai/news/mistral-discovery/",
+   "published": "2026-12-23T00:58:09+09:00",
+   "summary": [
+    "Mistral AI가 과학적 발견에 집중하는 새 연구팀 'Mistral Discovery'를 출범했다. 과학자, AI 연구자, 엔지니어가 함께 근본 문제를 다루며, 개방형·주권형 프런티어 AI 모델을 지향한다고 밝혔다.",
+    "연구팀은 CNRS, INRIA, CERN 등 글로벌 파트너와 협력해 양자물리 시뮬레이션부터 대화형 연구 도구까지 과학 워크플로에 AI를 통합하는 것을 목표로 한다. 재현성과 공개 도구를 강조하며, 자동화를 넘어 새로운 계측·시뮬레이션 도구를 만드는 데 초점을 둔다.",
+    "현재 약 12명의 과학자가 수개월간 물리학 기초 연구를 수행해 왔고, 최근 모델의 과학 역량도 개선했다. 연구 성과를 만든 과학자들이 모델에 접근하지 못하는 상황을 막겠다는 취지로, 연구자와 기관이 활용할 수 있는 개방형 도구 확대가 예고됐다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/": {
+   "id": "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/",
+   "title": "Ruby 4.1 Is the Most Memory Efficient Version of Ruby",
+   "link": "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/",
+   "published": "2026-12-20T19:44:30+09:00",
+   "summary": [
+    "Article URL: https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/ Comments URL: https://news.ycombinator.com/item?id=50975459 Points: 107 # Comments: 53"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210447": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210447",
+   "title": "외국어 학습 플랫폼 ‘마이풀’ 해킹…회원 개인정보·비밀번호·로그인 토큰 유출",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210447",
+   "published": "2026-12-23T01:34:11+09:00",
+   "summary": [
+    "외국어 학습 플랫폼 '마이풀(MYPOOL)'을 운영하는 이카이스(주)가 외부 해킹으로 회원 개인정보가 유출된 사실을 확인했다. 유출 정보에는 이름과 연락처뿐 아니라 비밀번호, 로그인 토큰, SNS 로그인 연결 정보, 기업 소속 회원의 학습 기록이 포함됐다.",
+    "10월 6~7일 공격자는 위조된 로그인 정보로 업체용 관리시스템에 접속해 회원 목록을 무단 조회했다. 10월 15~30일에는 강의 검색 기능의 보안 취약점이 악용돼 유출 범위가 넓어졌고, 이 기간에는 비밀번호와 로그인 토큰도 포함됐다.",
+    "이카이스는 최초 비인가 조회 발생 71일 뒤인 12월 16일에야 기록을 확인했다. 접근을 제한하고 강의 검색을 수정했으며, 17일 개인정보보호위원회와 KISA에 신고했다. 회원에게는 비밀번호와 동일 비밀번호를 쓰는 다른 서비스의 비밀번호 변경을 권고했고, 전체 피해 규모는 아직 공개되지 않았다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210446": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210446",
+   "title": "외국어 학습 플랫폼 ‘마이풀’ 해킹…회원 개인정보·비밀번호·로그인 토큰 유출",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210446",
+   "published": "2026-12-23T01:31:22+09:00",
+   "summary": [
+    "외국어 학습 플랫폼 '마이풀(MYPOOL)'을 운영하는 이카이스(주)가 외부 해킹으로 회원 개인정보가 유출된 사실을 확인했다. 유출 정보에는 이름과 연락처뿐 아니라 비밀번호, 로그인 토큰, SNS 로그인 연결 정보, 기업 소속 회원의 학습 기록이 포함됐다.",
+    "10월 6~7일 공격자는 위조된 로그인 정보로 업체용 관리시스템에 접속해 회원 목록을 무단 조회했다. 10월 15~30일에는 강의 검색 기능의 보안 취약점이 악용돼 유출 범위가 확대됐고, 10월 15일과 18일에는 학습 현황 화면도 무단 조회됐다.",
+    "이카이스는 12월 16일 기록을 확인하고 17일 로그인 보안을 강화하며 개인정보보호위원회와 KISA에 신고했다. 회원에게는 마이풀 및 동일 비밀번호를 쓰는 다른 서비스의 비밀번호 변경과 마이풀 사칭 전화·문자 주의를 안내했으며, 정확한 유출 범위는 조사 중이다."
+   ],
+   "source": "데일리시큐",
    "cat": "security",
    "score": 5,
    "sent": false
