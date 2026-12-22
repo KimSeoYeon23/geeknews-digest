@@ -1,60 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=39317": {
-   "id": "https://news.hada.io/topic?id=39317",
-   "title": "Π1 - 로봇이 자율적으로 수행할 수 있는 작업의 범위를 넓히다",
-   "link": "https://news.hada.io/topic?id=39317",
-   "published": "2026-12-20T03:48:07+09:00",
-   "summary": [
-    "Physical Intelligence의 π1 은 이미지, 영상, 언어와 함께 로봇 행동을 사전 학습해 복잡한 사용자 지시를 장기 계획으로 변환하고 정교한 물리적 동작까지 수행하는 로봇 파운데이션 모델임",
-    "전문가가 같은 로봇을 원격 조작할 때 걸리는 시간을 기준으로, 모델의 예상 작업 진행률이 50%에 이르는 물리적 작업 시간 지평 이 8개월 전 π0.7의 39초에서 π1의 7분 가까이 로 늘어남"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 5,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39316": {
-   "id": "https://news.hada.io/topic?id=39316",
-   "title": "일본 홋카이도 동쪽에서 규모 7.1 지진 발생",
-   "link": "https://news.hada.io/topic?id=39316",
-   "published": "2026-12-20T03:45:07+09:00",
-   "summary": [
-    "2026년 12월 18일 홋카이도 동쪽 쿠릴 열도에서 규모 7.1 지진 이 발생했으며, 섭입한 태평양판 내부의 단층 운동이 원인임",
-    "약 9,000명 이 수정 메르칼리 진도 계급(MMI) VI에 해당하는 강한 흔들림을 경험함"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=39315": {
-   "id": "https://news.hada.io/topic?id=39315",
-   "title": "Mojo v1.3.0 - 열거형과 유니온 선언 문법 추가",
-   "link": "https://news.hada.io/topic?id=39315",
-   "published": "2026-12-20T03:42:07+09:00",
-   "summary": [
-    "enum 과 union 선언 으로 고정된 케이스 집합을 갖는 타입을 정의하고, match 와 case 패턴으로 케이스를 판별하거나 내부 데이터를 추출할 수 있게 됨",
-    "guard 문 으로 조건이 맞지 않을 때 조기 종료할 수 있으며, 하나의 try 블록에서 여러 오류 타입을 개별 except 절로 처리할 수 있음"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.ycombinator.com/item?id=50968353": {
-   "id": "https://news.ycombinator.com/item?id=50968353",
-   "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
-   "link": "https://news.ycombinator.com/item?id=50968353",
-   "published": "2026-12-20T03:29:30+09:00",
-   "summary": [
-    "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount. It's a very good deal and it worked great for abou…"
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=39323": {
    "id": "https://news.hada.io/topic?id=39323",
    "title": "학술대회는 과부하에 걸렸고 동료 심사는 망가졌다",
@@ -81,76 +26,6 @@
    ],
    "source": "GeekNews",
    "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39321": {
-   "id": "https://news.hada.io/topic?id=39321",
-   "title": "YouTube에 따르면 자신이 소유한 미디어를 직접 호스팅하는 건 유해하다 (2025)",
-   "link": "https://news.hada.io/topic?id=39321",
-   "published": "2026-12-20T04:40:09+09:00",
-   "summary": [
-    "YouTube가 Raspberry Pi 5에서 LibreELEC 으로 4K 재생을 시연한 영상을 ‘위험하거나 유해한 콘텐츠’로 분류해 삭제함",
-    "삭제 사유는 유료 콘텐츠에 무단 또는 무료로 접근하는 방법 을 안내했다는 것이지만, 영상은 개인 미디어 라이브러리를 직접 호스팅하는 방법만 다룸"
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 2,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39320": {
-   "id": "https://news.hada.io/topic?id=39320",
-   "title": "Tell HN: Opus 5.5가 ‘생물학과 조금이라도 관련된’ 코드 작업을 전부 거부합니다",
-   "link": "https://news.hada.io/topic?id=39320",
-   "published": "2026-12-20T04:37:09+09:00",
-   "summary": [
-    "연구자가 Opus 5.5에 생물학 연구용 머신러닝 코드를 요청했으나, 며칠 전부터 생물학과 조금이라도 관련된 작업이 전부 거부되었다. 안전장치가 세션을 차단했다는 메시지와 함께 'Details: [bio]'만 표시되었다.",
-    "연구팀은 인간 혈액 세포를 컴퓨터로 분석하고 자체 데이터로 딥러닝 모델을 정기적으로 학습시킨다. 분석 대상은 건강한 기증자의 정상 상태(steady-state) 데이터뿐이어서 생물안전 측면에서 차단할 이유가 없다고 봤다.",
-    "범용 생물정보학 도구 개발에 필요한 컴퓨팅 자원을 요청하는 연구비 신청서용 자료 조사에서도 Opus 5.5가 작업에 실패했다. 반면 Fable 5.2는 같은 작업을 아직 수행할 수 있어, 과도한 안전 필터가 정당한 의생명 연구를 막는 문제로 보인다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39319": {
-   "id": "https://news.hada.io/topic?id=39319",
-   "title": "Show GN: Insightshub - OpenDART, SEC, 한국은행 데이터를 한 화면에서 보는 주식/경제 대시보드",
-   "link": "https://news.hada.io/topic?id=39319",
-   "published": "2026-12-20T04:15:16+09:00",
-   "summary": [
-    "Insightshub는 여러 매체의 경제 뉴스를 같은 이슈끼리 묶어서, 요약과 호재 요인, 악재 요인, 관련 종목을 보여주는 웹 서비스입니다. 가입 없이 https://insightshub.app 에 접속하면 바로 실시간 속보 목록을 볼 수 있고, 이슈를 누르면 요약과 관련 종목이 나옵니다. 제가 직접 만들었습니다. 만든 이유 경제 뉴스를 보다 보면 같은 사건이 매체마다 따로 올라와서 같은 내용을 여러 번 읽게 됩니다. 그 뉴스가 내가 보는 종목에 어떤 영향인지는 다시 따로 찾아봐야 했습니다. 이슈 단위로 묶고 종목 영향을 바로 옆에 두면 이 과정 …"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.ycombinator.com/item?id=50968901": {
-   "id": "https://news.ycombinator.com/item?id=50968901",
-   "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
-   "link": "https://news.ycombinator.com/item?id=50968901",
-   "published": "2026-12-20T04:18:21+09:00",
-   "summary": [
-    "I offer \"services\" - a feature offered by LinkedIn to showcase the services on your profile that people can connect with you for, Eg. Consulting, Development, Designing. It's arbitrary. You can have multiple service offerings. And for each of these, people can \"request\" services. This goes into a request queue that you can view. Previously, you could see who requested which service in this queue.…"
-   ],
-   "source": "HN",
-   "cat": "security",
-   "score": 2,
-   "sent": true
-  },
-  "https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege": {
-   "id": "https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege",
-   "title": "남가주 경찰관, 플록 카메라로 아내를 2년간 추적했다는 검찰 주장",
-   "link": "https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege",
-   "published": "2026-12-20T03:23:30+09:00",
-   "summary": [
-    "배경: 플록(Flock) 카메라는 차량 번호판을 자동 인식해 이동 경로를 기록하는 감시 시스템으로, 경찰의 차량 추적 수단으로 쓰여 왔다.",
-    "사건: 검찰은 뉴포트비치 경찰관이 이혼한 아내와 딸의 이동을 약 2년간 플록 카메라로 추적했다고 주장하며, LA타임스가 2026년 12월 18일자로 보도했다. 이는 검찰의 주장이며 아직 입증되지 않았다.",
-    "시사점: 공권력 직원이 개인 사찰에 감시 장비를 이용한 사례로, 번호판 인식 데이터의 접근 통제와 감사 기록 관리의 필요성을 보여준다. 본문이 내비게이션 문구 위주라 세부 경위는 확인되지 않는다."
-   ],
-   "source": "HN",
-   "cat": "security",
    "score": 3,
    "sent": true
   },
@@ -209,22 +84,6 @@
    "source": "HN",
    "cat": "ai",
    "score": 2,
-   "sent": true
-  },
-  "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/": {
-   "id": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/",
-   "title": "펜실베이니아 번호판 인식 카메라, 감시 금지법 위반 소지",
-   "link": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/",
-   "published": "2026-12-20T04:26:41+09:00",
-   "summary": [
-    "펜실베이니아 주에는 Flock Safety 등 자동 번호판 인식 카메라(ALPR)가 4,000대 이상 설치된 것으로 추정되지만, 주 의회는 이 기술을 직접 규제하지 않았다. 법률 전문가들은 범죄 혐의에 대한 합리적 의심 없이 정보를 모으는 것을 금지한 오랜 법규에 비춰 이 카메라와 데이터베이스가 위법일 가능성이 크다고 본다.",
-    "근거가 되는 법은 1990년 개정된 범죄경력기록정보법(CHRIA)으로, 경찰이 합리적 의심 없이 첩보성 정보를 데이터베이스에 축적하지 못하도록 규정한다. 컬버랜드 군 지방검사 후보인 브래던 투미는 이런 대량 수집에 기반한 증거를 기소에 쓰지 않겠다고 밝혔다.",
-    "쿰벌랜드와 도핀 군의 한 개가 넘는 경찰서, 해리스버그 등이 이 기술을 쓰고 있다. 레이클 Lower Paxton 타운십은 초당 약 3.5건, 하루 약 30만 건을 기록하고 91일간 보관하며, PennLive 분석에 따르면 데이터베이스에는 2,700만 건 이상이 쌓여 있다.",
-    "EFF의 리사 페미아 변호사는 위치 정보가 근무지, 거주지, 자녀 학교까지 드러낼 만큼 민감하다고 지적했다. 이 쟁점은 수사 증거의 적법성과 시민 프라이버시 침해 논란으로 이어질 수 있다."
-   ],
-   "source": "HN",
-   "cat": "security",
-   "score": 3,
    "sent": true
   },
   "https://news.hada.io/topic?id=39329": {
@@ -5348,6 +5207,166 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 5,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39518": {
+   "id": "https://news.hada.io/topic?id=39518",
+   "title": "골관절염으로 손상된 관절, 동물실험에서 주사 한 번으로 4~8주 만에 회복",
+   "link": "https://news.hada.io/topic?id=39518",
+   "published": "2026-12-23T04:31:44+09:00",
+   "summary": [
+    "CU Boulder 등 미국 콜로라도주 3개 대학 공동 연구팀은 골관절염이나 부상으로 손상된 동물의 관절에 한 번 주사한 결과 4~8주 만에 관절이 건강한 상태로 돌아왔다고 발표함",
+    "미국 식품의약국(FDA)이 이미 승인한 약물을 입자에 담아 관절에 주입하면 수개월간 간헐적으로 방출되도록 설계함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39517": {
+   "id": "https://news.hada.io/topic?id=39517",
+   "title": "Claude Opus 5.6, 예외 대상이 아니면 데이터 보관 필수",
+   "link": "https://news.hada.io/topic?id=39517",
+   "published": "2026-12-23T03:31:55+09:00",
+   "summary": [
+    "Anthropic은 Claude Opus 5.6을 자사 API와 클라우드 서비스에서 쓰려면 데이터 보관을 기본 요건으로 명시했다. 기존에 데이터 미보관(ZDR) 설정을 쓰던 조직도 Opus 5.6에서 이 설정을 유지할 자격이 있는지 전환 전에 확인해야 한다.",
+    "ZDR 적용 자격이 없는 경우 데이터 보관을 켜기 전까지 Claude API는 Opus 5.6 요청에 오류를 반환한다. 이는 기존 ZDR 환경을 그대로 두고 모델만 바꾸는 방식이 막힌다는 뜻이다.",
+    "Opus 5.6과 Sonnet 5.6에서는 구조화된 출력이 지정한 스키마와 일치한다는 보장이 사라진다. 두 모델 모두 추론 요약을 실시간 스트리밍으로 나누지 않고 요약 하나가 완성될 때마다 한꺼번에 전송한다. 따라서 파싱 로직과 스트리밍 UI를 이에 맞게 점검해야 한다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39516": {
+   "id": "https://news.hada.io/topic?id=39516",
+   "title": "Astra, SAT 솔버 MARK에 실험 코드 통합 요청 거절",
+   "link": "https://news.hada.io/topic?id=39516",
+   "published": "2026-12-23T02:43:29+09:00",
+   "summary": [
+    "SAT 솔버 MARK 개발자가 실험 코드를 기존 솔버에 통합해 달라고 Astra 에 요청했다가 거절당함",
+    "개발자는 ChatGPT, DS, GIN과 함께 MARK를 개발한 지 4개월째임"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 1,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39515": {
+   "id": "https://news.hada.io/topic?id=39515",
+   "title": "양성 질환인 자궁내막증은 암과 어디까지 닮았나?",
+   "link": "https://news.hada.io/topic?id=39515",
+   "published": "2026-12-23T02:40:29+09:00",
+   "summary": [
+    "자궁내막과 비슷한 조직이 자궁 밖에서 자라는 자궁내막증 은 양성 질환이지만, 주변 조직을 파고들고 새로운 혈관과 신경을 형성하며 멀리 떨어진 장기에서도 병변을 만들 수 있음",
+    "월경혈 역류는 여성의 약 90%에서 일어나지만 자궁내막증은 약 10%에서만 나타나 역류만으로는 발병 과정을 설명하기 어려움"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39514": {
+   "id": "https://news.hada.io/topic?id=39514",
+   "title": "Mistral, 과학 연구용 공개 AI와 시뮬레이션 도구를 만드는 연구팀 Mistral Discovery 출범",
+   "link": "https://news.hada.io/topic?id=39514",
+   "published": "2026-12-23T02:37:29+09:00",
+   "summary": [
+    "Mistral AI는 분야별 과학자, AI 연구자, 엔지니어를 모아 기초과학 난제를 풀고 그 과정에서 차세대 공개 모델을 개발하는 Mistral Discovery 연구팀을 출범시켰다. 연구자가 소속 기관이나 컴퓨팅 예산에 관계없이 최첨단 AI를 쓸 수 있도록 하겠다는 목표다.",
+    "Mistral은 모델 가중치, 연구 방법론, 데이터셋, 추론 기록을 공개하겠다고 밝혔다. 자체 평가에서 Mistral 5 Nano는 학생용 노트북 한 대에서 3달러 미만의 비용으로 에르되시 문제 4개의 풀이를 생성했다.",
+    "물리학 분야에서는 양자 물질의 동적 특성을 예측하는 신경망을 개발하고 있으며, 논문과 CUDA 구현을 바탕으로 입자 수 확장 실험을 진행하고 있다. 공개 범위와 재현 가능성은 실제 자료 공개 이후에 검증할 필요가 있다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html": {
+   "id": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+   "title": "W3C, 공개 HTML 검증기의 치명적 결함으로 해킹…계정 비밀번호 해시 유출",
+   "link": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+   "published": "2026-12-23T02:42:41+09:00",
+   "summary": [
+    "웹 표준 기구 W3C는 공개 HTML 검증기를 통해 내부망에 침투당해 계정 비밀번호 해시 저장소가 복사되었다고 밝혔다. 이에 모든 계정의 비밀번호를 초기화했으며, 공격자는 내부 시스템에서 32시간 동안 머문 뒤 차단되었다.",
+    "원인은 오픈소스 Nu HTML Checker의 결함(GHSA-h42g-x9f9-rgvr, CVSS 9.8)이다. 웹 서비스로 실행되는 검증기에 로그인 없이 요청을 보내 서버에서 명령을 실행할 수 있으며, 수정 버전은 26.12.22이다. 번들 Saxon 9.1 및 Saxon-PE/EE 구성에서 명령 실행이 가능하고, Maven의 Saxon-HE 구성은 파일 읽기만 허용된다.",
+    "공격자는 발견한 SSH 키와 시스템 비밀번호로 횡적 이동해 여러 서버, 구성 관리 시스템, 소스 코드 저장소에 접근했다. 직원과 이사회 메일, 회원 기록, 내부 문서가 노출 범위에 포함되어 회원과 참여자는 비밀번호를 재설정해야 하며, 검증기를 직접 운영하는 곳은 즉시 업데이트하고 침해 흔적을 점검해야 한다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html": {
+   "id": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+   "title": "Demon Cookies 피싱 키트, MFA 설정에도 Microsoft 365 계정 탈취 가능",
+   "link": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+   "published": "2026-12-23T02:31:20+09:00",
+   "summary": [
+    "ZeroBEC은 MFA가 켜져 있어도 Microsoft 365 계정 접근 권한을 빼내는 신종 AitM(중간자) 피싱 키트 Demon Cookies를 공개했다. 2026년 12월 11일 확인된 캠페인은 Adobe Sign 서명 요청을 가장해 자금 약정 PDF와 결제 알림 캘린더 초대장을 함께 보냈다.",
+    "피싱 페이지는 이메일 주소를 입력받은 뒤 9자리 인증 코드를 보여주는데, 이 코드는 Microsoft가 아니라 브라우저에서 로컬로 생성·검증된다. 이후 98oiukjq.f1maimigp[.]com의 Microsoft 365 유사 로그인 페이지로 넘어가며, 같은 계정에 대해 두 차례 로그인이 거의 연달아 확인되었다.",
+    "두 번째 로그인은 프랑스 IP 94.154.32.198에서 나왔고, 이 IP는 포트 8443에서 Demon Cookies v3.5.9 관리 패널도 호스팅한다. 추가 패널은 터키, 독일, 네덜란드, 루마니아, 스페인, 싱가포르에서도 발견되었으며, 같은 보고서가 설명한 NovaTokens(70개 활성 패널) 등 PhaaS 생태계와 함께 MFA 우회 피싱 위험을 보여준다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/": {
+   "id": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
+   "title": "독일 경찰, AI로 제작된 다크웹 마약 플랫폼 'Prime Market' 운영 10대 수사",
+   "link": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
+   "published": "2026-12-23T03:50:58+09:00",
+   "summary": [
+    "독일 연방범죄수사청(BKA)과 프랑크푸르트 사이버범죄 전담청(ZIT)은 AI 에이전트로 개발된 다크웹 마약 거래 플랫폼 Prime Market의 운영자로 'ace'라는 10대를 특정했다. 플랫폼은 2025년 3월부터 18개월간 운영되었다.",
+    "플랫폼에는 500명 이상의 판매자와 11,000명의 등록 구매자가 있었고, 비트코인과 모네로로 약 60만 유로의 거래가 이뤄졌다. 운영자는 거래액의 3~5%를 수수료로 가져갔으며, 2026년 9월 중순에는 에스크로 지갑의 암호화폐를 모두 인출하고 서버를 삭제하는 출구 사기를 벌였다고 한다.",
+    "당국은 AI 에이전트가 코드 생성, 기존 코드 개선, 인프라 강화에 쓰였다고 보고 있으며 BKA는 AI가 개발에 중요한 역할을 했다고 밝혔다. 12월 17일 독일 내 두 곳을 압수수색해 통신 장비, 하드웨어 지갑, 현금을 확보했고, 연관된 다른 다크웹 상점 8곳도 별도 수사 중이다."
+   ],
+   "source": "Bleeping",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.ycombinator.com/item?id=51010756": {
+   "id": "https://news.ycombinator.com/item?id=51010756",
+   "title": "Ask HN: Are you going to stop using Claude at work?",
+   "link": "https://news.ycombinator.com/item?id=51010756",
+   "published": "2026-12-23T03:13:58+09:00",
+   "summary": [
+    "It seems like lots of people are cancelling personal subscriptions due to Claude's anti-developer behavior. If more of Anthropic's revenue comes from Enterprise consumption by API, though, it seems like switching to use Neon or Astra at work could give nice leverage. If you've cancelled Claude for yourself, are you planning to try this out, too? Comments URL: https://news.ycombinator.com/item?id=…"
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 1,
+   "sent": false
+  },
+  "https://www.garygitton.com/notes/rattle-lineage-audit": {
+   "id": "https://www.garygitton.com/notes/rattle-lineage-audit",
+   "title": "Anthropic의 새 언어 Rattle, 코드의 70%가 오픈소스 유래·순수 신규 코드는 6% 미만이라는 감사 결과",
+   "link": "https://www.garygitton.com/notes/rattle-lineage-audit",
+   "published": "2026-12-23T02:56:45+09:00",
+   "summary": [
+    "Gary Gitton은 2026년 12월 17일 Anthropic이 공개한 새 프로그래밍 언어 Rattle의 저장소 1,328만여 줄을 감사했다. 저장소 내 파일 57,870개를 68개 클론 저장소와 대조해 출처를 분석한 결과다.",
+    "분석 주장에 따르면 70.3%(933만 줄)는 204개 이상의 오픈소스 프로젝트와 Coq/Lean 명세를 번역·이식·재구현한 것이다. 20.4%(271만 줄)는 CompCert, StarMalloc, RustHornBelt 등의 증명 계획을 바탕으로 AI가 생성한 .antt 증명 스크립트이고, 순수 신규 코드와 증명은 약 5.8%(약 77만 줄)에 그친다고 한다.",
+    "대표 사례로 powers.rt 파일에는 fast_float의 128비트 거듭제곱 상수 668개 중 653개가 문자 단위로 일치하는데, 이 파일에는 Anthropic 저작권 표기가 붙어 있고 NOTICE 파일의 출처 목록에서도 빠져 있다. 원저작권 및 출처 표기 문제는 Rattle 같은 대규모 번역 프로젝트에서 실무적으로 중요한 쟁점이 될 수 있다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://lwn.net/Articles/1115634/": {
+   "id": "https://lwn.net/Articles/1115634/",
+   "title": "OpenWrt 25.12.7 출시, 치명적 취약점 수정",
+   "link": "https://lwn.net/Articles/1115634/",
+   "published": "2026-12-22T22:37:05+09:00",
+   "summary": [
+    "OpenWrt 라우터 배포판 25.12.7이 출시되었다. 이번 릴리스는 uHTTPd 웹 서버의 결함을 포함해 여러 보안 문제를 수정했으며, 인증 없이 웹 인터페이스에 접근 가능한 사용자가 root 권한으로 명령을 실행할 수 있던 문제가 핵심이다.",
+    "기본 방화벽은 WAN 쪽의 uHTTPd 접근을 차단하므로 외부 공격은 기본 설정에서 막혀 있다. 그러나 LAN이나 웹 인터페이스에 닿을 수 있는 다른 네트워크의 공격자는 root 명령을 실행할 수 있어 위험하다.",
+    "커뮤니티 댓글에 따르면 uhttpd 패키지를 2026.11.05~93b05e0b 이상으로 올리고 재부팅하면 가장 심각한 문제는 해소되며, 커널에는 IPv6 방화벽 우회 취약점(CVE-2026-139281) 수정도 포함되어 있다. 저장 공간이 부족한 기기에서는 패키지 업그레이드 시 용량 문제가 생길 수 있으니 확인이 필요하다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 4,
    "sent": false
   }
  },
