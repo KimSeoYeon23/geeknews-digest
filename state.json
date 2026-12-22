@@ -144,19 +144,6 @@
    "score": 2,
    "sent": true
   },
-  "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/": {
-   "id": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
-   "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
-   "link": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
-   "published": "2026-12-20T00:58:33+09:00",
-   "summary": [
-    "Article URL: https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/ Comments URL: https://news.ycombinator.com/item?id=50966333 Points: 190 # Comments: 55"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://news.hada.io/topic?id=39323": {
    "id": "https://news.hada.io/topic?id=39323",
    "title": "학술대회는 과부하에 걸렸고 동료 심사는 망가졌다",
@@ -5343,6 +5330,22 @@
    "source": "HN",
    "cat": null,
    "score": 0,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html": {
+   "id": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+   "title": "공격자, PyMilvus 릴리스 파이프라인을 악용해 클라우드·AI 개발자 자격증명 노려",
+   "link": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+   "published": "2026-12-22T23:53:38+09:00",
+   "summary": [
+    "PyMilvus는 Zilliz의 오픈소스 Milvus 벡터 데이터베이스를 위한 공식 Python SDK로, 이번 공급망 공격은 이 패키지의 정식 배포 경로를 노렸다. Aikido, Endor Labs, JFrog, SafeDep, Socket, StepSecurity 등의 보고에 따르면 PyPI 패키지 3.0.6 버전에 자격증명 탈취 악성코드가 포함되어 배포됐다.",
+    "악성 버전은 2026년 12월 22일 약 30분간 PyPI에 공개된 뒤 제거됐으며, 현재 안전한 최신 버전은 3.0.5다. 악성 코드는 GitHub 자동화 계정 sre-ci-robot의 단일 커밋을 통해 pymilvus/__init__.py에 160줄 이상 추가됐고, 기존 릴리스 워크플로와 PyPI Trusted Publishing을 악용해 배포됐다.",
+    "탈취 코드는 import pymilvus 실행 시 자동으로 동작하며 클라우드 자격증명, 소스 제어 토큰, 환경변수, Claude Code·Gemini CLI·OpenCode·OpenClaw 등 AI 개발 도구의 인증 정보를 겨냥했다. 공격자 서버 131.162.125[.]176:8080으로 암호화되지 않은 HTTP 전송을 시도했으나 수집 루틴의 구현 오류로 실제 유출은 일어나지 않은 것으로 보고됐다.",
+    "시사점은 AI 인프라에서 널리 쓰이는 의존성 하나가 침해되면 운영 비밀정보와 AI 개발자 자격증명이 동시에 노출될 수 있다는 점이다. 사용 중인 조직은 의존성 목록에서 해당 버전을 확인하고 3.0.5로 고정한 뒤, 캐시를 비우고 환경을 재구축하며 노출이 의심되는 자격증명을 폐기·교체하고 로그를 점검해야 한다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 5,
    "sent": false
   }
  },
