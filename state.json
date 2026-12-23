@@ -1,91 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=39335": {
-   "id": "https://news.hada.io/topic?id=39335",
-   "title": "30년 넘게 겨울마다 ‘동면과 비슷한 상태’에 빠진 여성",
-   "link": "https://news.hada.io/topic?id=39335",
-   "published": "2026-12-20T10:31:29+09:00",
-   "summary": [
-    "암스테르담대 의료센터 연구진이 30년 넘게 겨울마다 저체온증과 활동량 감소 를 겪은 여성 환자 사례를 확인함",
-    "환자의 체온은 때때로 31°C 까지 떨어졌지만 매번 합병증 없이 회복함"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=39334": {
-   "id": "https://news.hada.io/topic?id=39334",
-   "title": "도시 위키가 인터넷을 다시 좀 재미있게 만들 수 있지 않을까",
-   "link": "https://news.hada.io/topic?id=39334",
-   "published": "2026-12-20T10:03:22+09:00",
-   "summary": [
-    "위키백과에 실리기 어려운 동네의 소소한 정보와 독특한 이야기를 주민들이 함께 기록하는 도시 위키 를 뉴욕에서 만들 계획임",
-    "미국 캘리포니아주 데이비스의 DavisWiki 는 전성기에 주민 약 70%가 정기적으로 방문했고, 주민 약 25%가 기여해 문서 1만 5천 개가 쌓임"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=39333": {
-   "id": "https://news.hada.io/topic?id=39333",
-   "title": "Ming-Image Design Layer - 이미지 한 장을 편집 가능한 여러 레이어로 분리하는 AI 모델",
-   "link": "https://news.hada.io/topic?id=39333",
-   "published": "2026-12-20T09:40:02+09:00",
-   "summary": [
-    "하나로 합쳐진 이미지를 독립적으로 편집할 수 있도록 투명 배경의 RGBA 레이어로 분리하는 60억 파라미터 규모의 모델이다. 포스터, 상품 상세 이미지, 건축 그래픽에서 구성 요소를 개별적으로 추출해 디자인을 수정하는 데 활용할 수 있다.",
-    "사용자는 원하는 레이어 수를 지정하거나 프롬프트로 각 레이어에 담을 요소를 설명할 수 있다. 0.2 버전부터는 사각형 영역만 지정해 원하는 객체를 추출하는 기능이 추가되었다.",
-    "캐릭터 일러스트에서는 신체 부위와 의상을 각각 분리하는 기능을 지원해 애니메이션 제작에 활용할 수 있다. 캐릭터 부위끼리 서로 가리는 관계까지 고려해 레이어를 나눈다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39332": {
-   "id": "https://news.hada.io/topic?id=39332",
-   "title": "Claude API 요금을 내지 마세요",
-   "link": "https://news.hada.io/topic?id=39332",
-   "published": "2026-12-20T09:34:32+09:00",
-   "summary": [
-    "Artificial Analysis의 Intelligence Index 기준으로, Claude Fable 5.2를 제외한 모든 Claude 모델에는 가격은 더 낮으면서 점수는 더 높은 경쟁 모델이 존재한다고 주장한다.",
-    "토큰 단가가 같더라도 Claude는 같은 작업에 훨씬 많은 토큰을 소모하므로, 모델을 고를 때는 토큰 단가가 아니라 작업당 비용을 비교해야 한다.",
-    "Intelligence Index와 유사한 작업에 건당 0.25~25달러를 쓸 수 있다면 OpenAI 모델의 가격 대비 성능이 가장 높다고 한다. Claude Fable 5.2는 GPT-6.3 Astra보다 지수가 0.74점 높지만 작업당 비용은 4.3배에 달한다.",
-    "Claude API 사용자라면 다른 모델로의 전환을 검토할 만하다는 것이 글의 결론이다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39331": {
-   "id": "https://news.hada.io/topic?id=39331",
-   "title": "go-linux - Go 프로세스 안에서 실제 Linux 커널을 실행하는 라이브러리",
-   "link": "https://news.hada.io/topic?id=39331",
-   "published": "2026-12-20T09:30:02+09:00",
-   "summary": [
-    "linux.New 를 호출할 때마다 Go 프로세스 안에서 Linux가 부팅 되고 각 인스턴스가 자체 커널과 파일 시스템, 네트워크 스택을 갖게 됨",
-    "macOS와 Linux에서 별도의 데몬, 루트 권한, 하이퍼바이저나 cgo 없이 동작"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=39330": {
-   "id": "https://news.hada.io/topic?id=39330",
-   "title": "Show GN: 연봉체크 - 국민연금 데이터로 회사 추정 연봉과 퇴사율 찾아보기",
-   "link": "https://news.hada.io/topic?id=39330",
-   "published": "2026-12-20T09:10:59+09:00",
-   "summary": [
-    "회사 검"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://www.daniellitt.com/research-preview/": {
    "id": "https://www.daniellitt.com/research-preview/",
    "title": "Claudnt: A chatbot that refuses every request",
@@ -97,22 +11,6 @@
    "source": "HN",
    "cat": "ai",
    "score": 2,
-   "sent": true
-  },
-  "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture": {
-   "id": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
-   "title": "Birch·Swinnerton-Dyer 추측의 Q 위 타원곡선 순위(rank) 등식 증명 주장",
-   "link": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
-   "published": "2026-12-20T09:59:15+09:00",
-   "summary": [
-    "Birch와 Swinnerton-Dyer 추측은 1958년 케임브리지 컴퓨터 실험에서 출발한 난제로, 타원곡선의 유리수 해 순위(rank)가 L-함수의 s=1에서의 零점 차수와 같다고 본다. 이 추측은 클레이 연구소의 밀레니엄 난제 7개 중 하나이며 상금은 100만 달러다.",
-    "OpenAI 논문은 모든 타원곡선 E/Q에 대해 E(Q)의 순위가 L(E,s)의 s=1에서의 零점 차수와 같다고 증명했다고 주장한다. 이는 Birch–Swinnerton-Dyer 추측 중 순위 등식 부분에 해당하며, 선행계수에 관한 더 강한 공식은 별도의 정밀화로 분류되어 있다.",
-    "기존에는 Gross, Zagier, Kolyvagin이 1980년대에 분석적 순위 0과 1의 경우를 확립했고, 일반 경우는 거의 40년간 열려 있었다. 논문은 Lean으로 형식화되어 있다고 소개되며, 원본 893쪽이 896쪽으로 확장된 수정본이 2026년 12월 19일 OpenAI 저장소에 병합됐다.",
-    "이 주장이 검증되면 수학과 암호학 등에서 타원곡선 연구의 기준이 크게 바뀔 수 있다. 다만 제시된 자료는 초록과 소개문, 형식화 파일 링크에 한정되어 있어 독립적인 전문가 검토 결과는 확인되지 않았다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 3,
    "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210374": {
@@ -5382,6 +5280,428 @@
    "cat": "security",
    "score": 5,
    "sent": true
+  },
+  "https://news.hada.io/topic?id=39542": {
+   "id": "https://news.hada.io/topic?id=39542",
+   "title": "뉴욕 주지사, 웹 크롤러 운영자의 신원 공개를 의무화하는 법안에 거부권 행사",
+   "link": "https://news.hada.io/topic?id=39542",
+   "published": "2026-12-23T10:31:26+09:00",
+   "summary": [
+    "Kathy Hochul 뉴욕 주지사가 공개 웹에서 정보를 자동 수집할 때 운영자의 신원과 수집 목적을 밝히도록 한 Stealth Crawler Protection Act 에 거부권을 행사함",
+    "전자프런티어재단(EFF)과 시민권 단체 17곳은 이 법안이 보호하려는 독립 언론의 취재를 오히려 위축시킬 수 있다며 거부권 행사를 요청했음"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39541": {
+   "id": "https://news.hada.io/topic?id=39541",
+   "title": "성과는 그대로인데 보람이 사라졌다면, 번아웃이 아니라 러스트아웃일 수도",
+   "link": "https://news.hada.io/topic?id=39541",
+   "published": "2026-12-23T10:20:02+09:00",
+   "summary": [
+    "여전히 성실하게 일하면서도 자신의 능력을 의미 있게 쓸 기회가 줄어 서서히 활력을 잃는 상태가 러스트아웃 (rustout)임",
+    "번아웃은 과도한 압박 속에서 회복할 시간이 부족할 때, 러스트아웃은 지적 자극과 도전이 오랫동안 부족할 때 나타날 수 있음"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39540": {
+   "id": "https://news.hada.io/topic?id=39540",
+   "title": "대부분의 조언은 그 말을 한 사람에게는 맞다",
+   "link": "https://news.hada.io/topic?id=39540",
+   "published": "2026-12-23T10:10:02+09:00",
+   "summary": [
+    "마이크로서비스를 도입한 팀과 모놀리스로 돌아간 팀 모두 각자의 팀 규모와 당면한 문제에 맞는 선택 을 했을 수 있음",
+    "남의 조언을 따르기 전에 그 사람이 어떤 상황에서 무슨 문제를 해결했는지, 그 조건이 나에게도 해당하는지 먼저 따져 볼 것"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39539": {
+   "id": "https://news.hada.io/topic?id=39539",
+   "title": "연차를 이기는 건 의욕이다 - AI 시대의 주니어 엔지니어를 위한 조언",
+   "link": "https://news.hada.io/topic?id=39539",
+   "published": "2026-12-23T10:00:05+09:00",
+   "summary": [
+    "AI로 아이디어를 직접 구현하는 비용이 낮아지면서, 아직 조직에서 영향력이 크지 않은 엔지니어 도 작동하는 시제품으로 아이디어의 가치를 보여줄 수 있게 됨",
+    "새로 합류한 사람은 기존 구성원이 익숙해져서 놓친 불편을 발견하거나, 다들 불가능하다고 여긴 일에 의문을 제기하기 유리함"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39538": {
+   "id": "https://news.hada.io/topic?id=39538",
+   "title": "Show GN: PareKit - 파일을 서버로 보내지 않는 이미지·PDF 도구 모음",
+   "link": "https://news.hada.io/topic?id=39538",
+   "published": "2026-12-23T09:51:48+09:00",
+   "summary": [
+    "이미지 압축, 배경 제거, PDF 합치기, QR코드 만들기 같은 작업을 브라우저에서 바로 할 수 있는 도구 모음입니다. 이 밖에 JSON 정리나 정규식 테스트 같은 개발 도구, 단위 변환, 계산기도 있습니다. 가입이나 설치 없이, 첫 화면에 이미지나 PDF를 놓으면 그 파일에 맞는 도구가 나오도록 동작합니다. 일상이나 업무에서 자주 쓰는 기능인데, 매번 도구나 사이트를 찾아 쓰기가 번거롭고 퀄리티도 일정하지 않아 직접 만들었습니다. 기획과 결정, 확인은 제가 하고 코드는 AI의 도움을 많이 받았습니다. 파일을 서버로 올리지 않고 …"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39537": {
+   "id": "https://news.hada.io/topic?id=39537",
+   "title": "WeMM-Embedding-Omni - 문서와 이미지, 소리, 영상을 함께 검색하는 9억 파라미터 임베딩 모델",
+   "link": "https://news.hada.io/topic?id=39537",
+   "published": "2026-12-23T09:50:03+09:00",
+   "summary": [
+    "텍스트, 이미지, 문서 화면, 오디오, 동영상을 하나의 벡터 공간에 넣어 서로 다른 형식의 자료를 같은 검색어로 찾을 수 있게 한 9억 파라미터 임베딩 모델 WeMM-Embedding-Omni이며, Tencent WeChat 비전팀이 공개했다.",
+    "동영상은 화면과 사운드트랙을 함께 인코딩하고 여러 형식이 섞인 입력도 처리한다. 기본 출력은 1,024차원이며 512, 256, 128, 64차원으로 줄여 검색 인덱스 저장 공간을 아낄 수 있고, 순위는 코사인 유사도로 정한다.",
+    "Tencent가 BF16으로 측정한 MMEB-v3 190개 과제 평균은 58.1점이다. 이는 제조사 자체 측정치이므로 자사 데이터로 재검증이 필요하며, 사내 미디어 아카이브나 문서 검색에 적용할 때 차원 축소로 비용을 조절할 수 있다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39536": {
+   "id": "https://news.hada.io/topic?id=39536",
+   "title": "LangBot - 여러 메신저의 AI 봇과 자동화 작업을 한곳에서 관리하는 플랫폼",
+   "link": "https://news.hada.io/topic?id=39536",
+   "published": "2026-12-23T09:40:02+09:00",
+   "summary": [
+    "LangBot은 Slack, Discord, Telegram, WeChat, QQ, Lark 같은 여러 메신저에 AI 에이전트를 붙이고, 채널마다 따로 운영하던 봇을 한곳에서 관리하는 플랫폼이다.",
+    "모델 설정, 대화 테스트, 운영 상태 확인을 웹 대시보드에서 처리하며, 시각적 편집기로 정해진 시간이나 메신저 이벤트에 맞춘 알림과 참가 신청 워크플로를 구성할 수 있다.",
+    "사내 문서를 바탕으로 Slack에서 업무 질문에 답하거나 Discord 신규 회원에게 커뮤니티 가이드를 안내하는 봇을 만들 수 있다. 기존 Dify 에이전트와 n8n 워크플로를 연결하거나 플러그인으로 기능을 확장할 수 있고, macOS와 Windows 데스크톱 앱은 Python이나 Docker 설치 없이 실행된다고 소개됐다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39535": {
+   "id": "https://news.hada.io/topic?id=39535",
+   "title": "Blood - 네이티브 코드와 WebAssembly로 컴파일되는 시스템 프로그래밍 언어",
+   "link": "https://news.hada.io/topic?id=39535",
+   "published": "2026-12-23T09:31:58+09:00",
+   "summary": [
+    "Blood 는 가비지 컬렉터나 수명 매개변수 없이 컴파일 시점에 메모리 소유권을 검사하는 시스템 프로그래밍 언어",
+    "함수가 사용하는 파일 시스템이나 시계 같은 서비스를 명시하면 컴파일러가 호출 대상을 결정하며, 테스트에서는 다른 구현으로 교체할 수 있음"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39534": {
+   "id": "https://news.hada.io/topic?id=39534",
+   "title": "Vercel tui - TypeScript 터미널 앱을 Node.js 없이 실행할 수 있는 단일 파일로 빌드",
+   "link": "https://news.hada.io/topic?id=39534",
+   "published": "2026-12-23T09:30:02+09:00",
+   "summary": [
+    "Vercel Labs가 만든 터미널 UI 라이브러리로, 개발할 때는 Node.js로 실행하고 배포할 때는 같은 코드를 네이티브 실행 파일로 컴파일 할 수 있음",
+    "공식 벤치마크에서 첫 프레임까지 걸린 시간은 네이티브 1.7ms , Node.js 24는 94ms였음 이때 최대 상주 메모리는 네이티브 빌드 3.6MB , Node.js 24는 101MB"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39533": {
+   "id": "https://news.hada.io/topic?id=39533",
+   "title": "놓치는 즐거움: 기술 피드는 덜 읽고 내 데이터로 직접 검증하기",
+   "link": "https://news.hada.io/topic?id=39533",
+   "published": "2026-12-23T09:22:37+09:00",
+   "summary": [
+    "기술 블로그 Luminousmen의 Kirill Bobrov는 뒤처질까 봐 새 소식을 빠짐없이 읽다 보면 금세 잊을 정보에 집중력만 빼앗기기 쉽다고 봄",
+    "쓸 만해 보이는 소식도 몇 주 뒤까지 사람들이 계속 이야기하는지 보고 읽을지 결정하는 방법을 권함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39532": {
+   "id": "https://news.hada.io/topic?id=39532",
+   "title": "작은 웹사이트를 찾기 어렵다면, 각자의 북마크를 공개하자 (2021)",
+   "link": "https://news.hada.io/topic?id=39532",
+   "published": "2026-12-23T09:19:37+09:00",
+   "summary": [
+    "작은 웹사이트에 방문자가 줄어들면 사이트가 하나둘 사라지고, 그만큼 찾아오는 사람도 더 줄어드는 악순환이 생김",
+    "RSS와 Atom 덕분에 블로그는 명맥을 이어가지만, 피드에 의존하면 무엇을 쓰든 블로그 게시물 형식에 맞추게 됨"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39531": {
+   "id": "https://news.hada.io/topic?id=39531",
+   "title": "프로그래밍 언어 이론 연구에서 생성형 AI를 어디까지 쓸 것인가",
+   "link": "https://news.hada.io/topic?id=39531",
+   "published": "2026-12-23T09:16:36+09:00",
+   "summary": [
+    "Inria Paris의 Gabriel Scherer는 AI가 어려운 문제를 풀 수 있게 된 지금, 연구 성과를 평가할 때 연구자가 어떤 전문성을 길렀는지 도 따져야 한다고 제안함",
+    "연구자가 비용과 편익을 따져 AI 사용 여부를 스스로 결정하고, AI를 쓰지 않는 연구자도 학술 활동을 이어갈 수 있도록 학회와 학술지에 인간 전용 트랙 을 마련하자는 구상"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39530": {
+   "id": "https://news.hada.io/topic?id=39530",
+   "title": "LLM으로 쓴 제보가 몰리며 치솟는 hyper의 보안 유지 비용",
+   "link": "https://news.hada.io/topic?id=39530",
+   "published": "2026-12-23T09:13:36+09:00",
+   "summary": [
+    "Rust HTTP 라이브러리 hyper를 10년간 유지보수해 온 seanmonstar가 보안 제보가 급증하면서 한 분기 내내 대응에 매달리고 있다고 밝혔다.",
+    "예년에는 연간 10건도 안 되던 보안 제보가 2026년 12월 집계 시점까지 86건으로 늘었고, 11월에는 하루에만 12건이 들어왔다. 이 중 보안 권고문이 나간 것은 1건, 일반 버그 수정으로 이어진 것은 29건이며 나머지 56건은 잘못된 제보로 종결됐다.",
+    "제보와 후속 답변이 거의 모두 LLM으로 작성되어, 유지보수자가 HTTP 명세와 코드 변경 이력을 직접 뒤지며 주장을 검증해야 하는 부담이 커졌다. 오픈소스 프로젝트가 AI 생성 제보를 걸러내는 절차를 마련해야 할 필요성을 보여주는 사례다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39529": {
+   "id": "https://news.hada.io/topic?id=39529",
+   "title": "웹 콘텐츠에 Liquid Glass 효과를 적용하는 Apple의 비공개 CSS 속성",
+   "link": "https://news.hada.io/topic?id=39529",
+   "published": "2026-12-23T09:10:36+09:00",
+   "summary": [
+    "WebKit에서 iOS 26의 Liquid Glass 효과를 웹 요소에 적용할 수 있는 Apple의 비공개 CSS 속성 -apple-visual-effect 가 발견됨",
+    "일반 웹에서는 작동하지 않으며, 앱 내 WKWebView 에서도 WKPreferences 의 비공개 설정인 useSystemAppearance 를 켜야 함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/article/anthropic-kicking-away-the-ladder": {
+   "id": "https://news.hada.io/article/anthropic-kicking-away-the-ladder",
+   "title": "Claude의 사전학습 연구 제한, Anthropic은 사다리를 걷어차고 있나",
+   "link": "https://news.hada.io/article/anthropic-kicking-away-the-ladder",
+   "published": "2026-12-23T09:07:39+09:00",
+   "summary": [
+    "GPU를 더 살 돈이 없다면, 모델을 더 키우는 게 좋을까요? 아니면 작은 모델에 데이터를 더 많이 학습시키는 게 좋을까요? 2022년 딥마인드 연구진 은 이 질문에 답하려고 언어 모델을 400개 넘게 학습시켰습니다. 그 결과 나온 모델이 Chinchilla 입니다. 앞서 만든 Gopher와 같은 연산량을 쓰면서 매개변수는 4분의 1로 줄이고, 학습 데이터는 4배로 늘렸습니다. 여러 평가에서 이긴 쪽은 작은 모델인 Chinchilla였습니다. 이 논문을 잘 써먹은 곳 중 하나가 앤스로픽 입니다. 지난 7월 앤스로픽 CEO 다리오 아모데이는 오픈 웨이트 모델을 …"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39527": {
+   "id": "https://news.hada.io/topic?id=39527",
+   "title": "Claude의 안전장치가 오히려 Anthropic에 대한 신뢰를 해칠까?",
+   "link": "https://news.hada.io/topic?id=39527",
+   "published": "2026-12-23T08:58:34+09:00",
+   "summary": [
+    "한 Hacker News 이용자가 한때 OpenAI의 대안으로 신뢰했던 Anthropic의 안전 정책 에 의문을 갖게 된 과정을 공유함",
+    "초기에는 보안과 책임 있는 AI 사용을 위해 일부 요청을 제한한다는 설명에 수긍했지만, 올해 머신러닝 연구 작업이 사용자 모르게 방해받았다는 이야기를 접하면서 생각이 달라졌음"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39526": {
+   "id": "https://news.hada.io/topic?id=39526",
+   "title": "Ask HN: 2026년에 읽은 책 중 가장 좋았던 책은 무엇인가요?",
+   "link": "https://news.hada.io/topic?id=39526",
+   "published": "2026-12-23T08:56:26+09:00",
+   "summary": [
+    "연말 연휴를 앞두고 Hacker News에 올해 읽은 책 중 가장 좋았던 책 을 묻는 질문이 올라옴",
+    "긱뉴스 독자 여러분은 올해 읽은 책 중 어떤 책이 가장 기억에 남으셨나요? 추천하는 이유도 함께 들려주세요"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39524": {
+   "id": "https://news.hada.io/topic?id=39524",
+   "title": "Google이 밝힌 Gemini의 선두권 복귀 비결 - 오늘의 실패를 내일의 학습 과제로",
+   "link": "https://news.hada.io/topic?id=39524",
+   "published": "2026-12-23T08:53:37+09:00",
+   "summary": [
+    "Google DeepMind에서 Gemini 사후 학습을 이끄는 Melvin Johnson 부사장이 Gemini 3의 코딩 에이전트 약점 을 보완하기 위해 학습 데이터와 사후 학습 방식, 평가 체계를 어떻게 다시 설계했는지 설명함",
+    "Google 엔지니어 10만 명 이상 이 에이전트 중심으로 일하기 시작했고, 개발팀은 매일 블라인드 테스트에서 발견한 문제를 이튿날 학습 과제로 만듦"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39523": {
+   "id": "https://news.hada.io/topic?id=39523",
+   "title": "나는 AI 기업의 통치에 동의하지 않는다",
+   "link": "https://news.hada.io/topic?id=39523",
+   "published": "2026-12-23T08:50:43+09:00",
+   "summary": [
+    "Anthropic과 OpenAI가 강력한 AI의 이용 자격을 정해 경제적 승패까지 좌우한다면, 시민의 동의 없이 사실상 통치권을 행사하는 셈 이라는 주장",
+    "Claude나 ChatGPT를 쓰는 사람들과 경쟁해야 한다면, 폐쇄형 AI를 거부하고 싶어도 생계를 위해 결국 쓰게 될 수 있음"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39522": {
+   "id": "https://news.hada.io/topic?id=39522",
+   "title": "OpenRouter, AI 추론 제공사의 데이터 미보관 약속을 검증하는 Verified ZDR 도입",
+   "link": "https://news.hada.io/topic?id=39522",
+   "published": "2026-12-23T08:36:05+09:00",
+   "summary": [
+    "기존 Standard ZDR은 제공사와의 계약상 데이터 미보관 약속에 기반해, 실제로 보관하지 않는지 확인하기 어려운 한계가 있었다.",
+    "OpenRouter의 Verified ZDR은 추가 검증을 통과한 제공사에만 요청을 보내며, 출시 첫날부터 127개 모델에서 사용할 수 있다. 분기별 독립 감사에서 추론 요청이 거치는 전체 경로의 소스 코드와 실제 배포 설정을 대조해 로그, 캐시, 장애 덤프에 사용자 데이터가 남는지 확인한다.",
+    "법적으로 보관해야 하는 데이터 등 허용된 예외는 보관 기간과 함께 명시된다. 주요 클라우드 사업자와 모델 개발사는 Stripe의 공급업체 보안 평가로 감사를 대신할 수 있어, 민감한 데이터를 다루는 기업은 제공사 선택 기준으로 활용할 수 있다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.ycombinator.com/item?id=51016411": {
+   "id": "https://news.ycombinator.com/item?id=51016411",
+   "title": "Cloudflare, Responsible AI 페이지에서 'LLM 학습 안 함' 문구 삭제",
+   "link": "https://news.ycombinator.com/item?id=51016411",
+   "published": "2026-12-23T09:28:03+09:00",
+   "summary": [
+    "12월 8일자 아카이브 스냅샷에는 Cloudflare가 LLM을 직접 학습하지 않으므로 고객 데이터가 LLM 학습에 쓰일 일이 없다는 문구가 있었다.",
+    "12월 15일자 다음 스냅샷에서는 이 문장이 사라진 것으로 확인된다. 해당 내용은 Hacker News 게시물(108포인트, 댓글 8개)에서 공유된 것이다.",
+    "본문에서는 현재 고객 데이터로 어떤 LLM을 학습하는지, 문구를 삭제한 이유가 무엇인지 확인되지 않는다. 다만 고객 데이터의 AI 학습 사용 여부에 민감한 기업이라면 약관과 데이터 처리 계약을 직접 점검할 필요가 있다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://mistral.ai/pricing/": {
+   "id": "https://mistral.ai/pricing/",
+   "title": "Mistral, 바이브(Vibe) 최상위 요금제 Pro Max 출시",
+   "link": "https://mistral.ai/pricing/",
+   "published": "2026-12-23T07:02:33+09:00",
+   "summary": [
+    "Mistral 가격 페이지에 바이브 요금제가 Free, Pro, Max(Pro Max), Team으로 정리되어 있으며, 개인용 Pro는 월 14.99달러, 최상위 Pro Max는 월 74.99달러다.",
+    "Pro Max는 Pro보다 5배 많은 바이브 사용량과 피크 시간대 우선 접근을 제공하며, CLI, IDE, 웹에서 장시간 코딩 작업에 쓸 수 있다. Mistral 5 Flash와 Nano 모델이 포함된다.",
+    "팀 요금제는 사용자당 월 24.99달러이며 사용자당 30GB 저장 공간, 도메인 검증, 데이터 내보내기를 제공한다. API는 모델별 종량제로 별도 판매된다. 제목의 1.8k 달러 수치는 페이지 본문에서 확인되지 않는다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://github.com/anthropics/crypto-notes": {
+   "id": "https://github.com/anthropics/crypto-notes",
+   "title": "Anthropic's Crypto-Notes",
+   "link": "https://github.com/anthropics/crypto-notes",
+   "published": "2026-12-23T04:56:29+09:00",
+   "summary": [
+    "Article URL: https://github.com/anthropics/crypto-notes Comments URL: https://news.ycombinator.com/item?id=51012335 Points: 159 # Comments: 63"
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 2,
+   "sent": false
+  },
+  "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/": {
+   "id": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+   "title": "구글, Gemini를 다시 최전선 모델 수준으로 끌어올린 방법",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+   "published": "2026-12-23T04:47:35+09:00",
+   "summary": [
+    "구글 블로그에 게재된 글로, Google DeepMind의 Gemini 포스트트레이닝 품질 관리 과정을 Melvin Johnson과의 문답 형식으로 다룬 것으로 보인다.",
+    "Hacker News에서 251포인트, 댓글 98개를 얻었다. 수집된 본문에는 실제 글의 텍스트가 거의 없고 웹 페이지 스타일 코드만 남아 있어, 구체적인 학습 기법이나 벤치마크 수치는 확인되지 않는다.",
+    "정확한 기술 내용은 원문 글의 본문에서 직접 확인해야 한다. 최전선 모델 경쟁에서 포스트트레이닝 품질 관리가 핵심 변수가 되고 있다는 점을 보여주는 사례로 볼 수 있다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.ycombinator.com/item?id=51008021": {
+   "id": "https://news.ycombinator.com/item?id=51008021",
+   "title": "Ask HN: Best book you read in 2026?",
+   "link": "https://news.ycombinator.com/item?id=51008021",
+   "published": "2026-12-23T00:24:53+09:00",
+   "summary": [
+    "As we head into the holidays and people will have more time to pick up a book, this seems like an opportune time to do another \"best book\" thread :) Comments URL: https://news.ycombinator.com/item?id=51008021 Points: 219 # Comments: 343"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://bikenyc.netlify.app/": {
+   "id": "https://bikenyc.netlify.app/",
+   "title": "Bike Around NYC",
+   "link": "https://bikenyc.netlify.app/",
+   "published": "2026-12-22T10:48:30+09:00",
+   "summary": [
+    "Article URL: https://bikenyc.netlify.app/ Comments URL: https://news.ycombinator.com/item?id=51000559 Points: 153 # Comments: 44"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210451": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210451",
+   "title": "해킹조직 ‘실버폭스’, 텔레그램 피싱으로 공격 범위 확대…밸리 RAT 유포",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210451",
+   "published": "2026-12-23T10:39:53+09:00",
+   "summary": [
+    "해킹조직 실버폭스(Silver Fox)가 텔레그램으로 원격 접근 트로이목마 밸리 RAT를 유포하며 공격 범위를 넓히고 있다. 카스퍼스키는 지난 10월 벨라루스에서 실버폭스 연관 악성코드 감염 시도를 탐지했다고 밝혔다.",
+    "공격자는 텔레그램으로 악성 압축파일을 보냈고, 내부의 LNK 바로가기 파일을 실행하면 난독화된 파워셸 명령이 작동한다. 이후 재부팅 후에도 남는 지속성을 확보하고 다단계 로딩을 거쳐 밸리 RAT를 설치한다.",
+    "벨라루스용으로 새 악성코드를 만들었다기보다 기존 밸리 RAT를 재사용하면서 유포 경로만 현지 메신저에 맞게 바꾼 것으로 분석됐다. 이에 따라 CIS와 아시아 지역으로 피해가 확대될 가능성이 제기됐으며, 국내 피해 사례는 아직 확인되지 않았다. 카스퍼스키는 출처 불명 압축파일과 바로가기 파일 주의, EDR 이상행위 탐지, 임직원 보안 교육을 권고했다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210450": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210450",
+   "title": "메가존클라우드, 엔터프라이즈 AI OS ‘AIR Studio v3’ GS 1등급 인증 획득",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210450",
+   "published": "2026-12-23T10:37:21+09:00",
+   "summary": [
+    "AI·클라우드·보안 전문기업 메가존클라우드(대표 염동훈)는 엔터프라이즈 AI 운영체제(OS) ‘AIR Studio v3’가 국가 공인 소프트웨어 품질인증인 GS(Good Software) 1등급을 획득했다고 23일 밝혔다.메가존클라우드는 이번 인증을 기반으로 금융기관과 대기업을 대상으로 인공지능 전환(AX) 사업을 확대하고 공공기관의 AI 도입 수요에 대응해 조달시장 진출을 추진할 계획이다.GS 인증은 기능적합성, 성능효율성, 신뢰성, 보안성, 사용성, 유지보수성 등 소프트웨어의 품질을 종합적으로 평가해 부여하는 국가 공인 품질인증"
+   ],
+   "source": "데일리시큐",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210449": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210449",
+   "title": "넷스카우트, QKS 그룹 ‘2026 네트워크 탐지 및 대응’ 리더 선정",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210449",
+   "published": "2026-12-23T10:35:03+09:00",
+   "summary": [
+    "글로벌 네트워크 성능 모니터링 기업 넷스카우트(NETSCOUT, 한국지사장 김재욱)는 글로벌 시장 분석 기관 QKS 그룹의 ‘스파크 매트릭스: 네트워크 탐지 및 대응 2026’ 보고서에서 리더 및 신흥 혁신 기업으로 선정됐다고 23일 밝혔다.스파크 매트릭스는 글로벌 시장 동향과 주요 기술 트렌드, 공급업체 현황 및 경쟁 구도를 종합적으로 분석해 기술 기업의 경쟁력을 평가하는 보고서다. 이번 보고서는 네트워크 탐지 및 대응(NDR) 분야 주요 공급업체의 기술 역량과 차별화 요소, 시장 경쟁력을 분석했다.넷스카우트는 이번 평가에서 자사"
+   ],
+   "source": "데일리시큐",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210448": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210448",
+   "title": "플레인비트·성균관대, macOS 증거인멸 행위 탐지 기술 개발",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210448",
+   "published": "2026-12-23T10:19:11+09:00",
+   "summary": [
+    "디지털 포렌식 기업 플레인비트가 성균관대 연구진과 함께 macOS에서 안티포렌식 도구 사용 흔적을 수집하고 탐지하는 기술을 개발했다. 과학기술정보통신부 재원 IITP 연구사업의 일환이다.",
+    "수집기는 조사 대상 Mac에서 실행하고 분석기는 조사자 PC에서 돌린다. 지원 OS는 macOS 벤투라(13)부터 타호(26)까지이며, 라이브 명령 36종과 수집 대상 71종을 지원해 107종 아티팩트로 분류한다. 시험에서는 안티포렌식 도구 5종을 모두 탐지했고, 퍼머넌트 이레이저, 터널블릭, 오닉스 3종에서는 행위 13건을 모두 식별했다.",
+    "증거의 직접성에 따라 6단계로 분류하고 도구별 위험도를 점수화하며, 검색부터 설치와 실행까지를 시간순 타임라인으로 재구성한다. 다만 도구 설치나 실행 기록만으로 증거인멸을 단정할 수는 없어 전후 기록을 종합 분석해야 한다. GitHub 공개는 12월 22일로 제시됐고, 2027년에는 포렌식 이미지 입력을 지원할 계획이다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 3,
+   "sent": false
   }
  },
  "last_sent": "2026-12-23"
