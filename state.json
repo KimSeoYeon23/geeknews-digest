@@ -1,51 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=39366": {
-   "id": "https://news.hada.io/topic?id=39366",
-   "title": "Show HN: ESP-DECT, 별도 DECT 칩 없이 5달러짜리 ESP32-S3로 구현한 DECT 기지국",
-   "link": "https://news.hada.io/topic?id=39366",
-   "published": "2026-12-21T04:06:11+09:00",
-   "summary": [
-    "기존 DECT 무선전화 기지국은 전용 칩이 필요해 구현 비용이 높았는데, ESP-DECT는 약 5달러짜리 ESP32-S3만으로 DECT 기지국을 구현하는 프로젝트다.",
-    "ESP32-S3의 Wi-Fi 무선 회로를 소프트웨어 정의 무선(SDR)으로 구동해 DECT 주파수 대역에 맞추고, 일반 무선전화 단말기를 등록해 통화할 수 있다. ESP32-S3가 시간 제약이 엄격한 무선 통신과 통화 제어를 맡고, USB로 연결된 PC가 음성을 인터넷 라디오, Home Assistant Assist, SIP 계정 등과 연결한다.",
-    "M5Stamp S3와 Gigaset A415 조합에서 양방향 음성 통화를 확인했고, 최저 송신 출력 설정에서 통신 거리는 장애물에 따라 5~10m였다.",
-    "현재는 단말기 한 대만 사용할 수 있고 SIP 발신 통화는 작동하지만, 수신 통화는 발신자에 따라 동작이 달라지는 것으로 보인다. 본문이 잘려 있어 나머지 한계는 확인되지 않는다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39365": {
-   "id": "https://news.hada.io/topic?id=39365",
-   "title": "40C3 행사 일정표",
-   "link": "https://news.hada.io/topic?id=39365",
-   "published": "2026-12-21T04:03:12+09:00",
-   "summary": [
-    "40C3 가 2026년 12월 27일부터 30일까지 나흘간 열리며, 5개 발표장에서 총 204개 프로그램 이 진행됨",
-    "보안과 해킹 분야에서는 Signal과 WhatsApp의 보안 및 개인정보 보호 문제, iOS 커널, Starlink 단말기, AMD Zen 5 마이크로코드 등을 다룸"
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 2,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39364": {
-   "id": "https://news.hada.io/topic?id=39364",
-   "title": "차량 번호판 인식 카메라, 펜실베이니아주 감시 금지법을 위반하는 것으로 보여",
-   "link": "https://news.hada.io/topic?id=39364",
-   "published": "2026-12-21T04:00:11+09:00",
-   "summary": [
-    "펜실베이니아주 전역에 자동 번호판 인식(ALPR) 카메라가 널리 보급돼 있으며, 일부 추산으로 주 내 번호판 인식 카메라는 4,000대 이상이다. 이 수에는 Flock 카메라뿐 아니라 다른 자동 번호판 인식 장비도 포함된다.",
-    "서스쿼해나 타운십의 Front Street와 Linglestown Road 교차로에도 Flock Safety 카메라가 설치돼 있다는 사례가 제시됐다.",
-    "이 카메라들이 펜실베이니아주의 감시 금지법을 위반하는 것으로 보인다는 것이 본문의 핵심 주장이다.",
-    "주민 차량 이동 정보가 대규모로 수집될 수 있어 공공 감시의 범위와 법적 통제가 쟁점이 된다. 본문은 위반 가능성을 제기하는 수준이며 법원 판단 등 최종 결론은 담기지 않았다."
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=39374": {
    "id": "https://news.hada.io/topic?id=39374",
    "title": "Ask HN: AI의 미래는 어떨까요?",
@@ -102,49 +56,6 @@
    "cat": null,
    "score": 0,
    "sent": false
-  },
-  "https://news.hada.io/topic?id=39369": {
-   "id": "https://news.hada.io/topic?id=39369",
-   "title": "디지털 수채화 엽서",
-   "link": "https://news.hada.io/topic?id=39369",
-   "published": "2026-12-21T04:38:18+09:00",
-   "summary": [
-    "디지털 수채화 엽서"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=39368": {
-   "id": "https://news.hada.io/topic?id=39368",
-   "title": "엑스레이 필름과 메스로 그림을 그리는 90세 발명가 Mateo Flórez",
-   "link": "https://news.hada.io/topic?id=39368",
-   "published": "2026-12-21T04:35:18+09:00",
-   "summary": [
-    "은퇴한 의료전자기기 기술자 Flórez는 검게 변한 엑스레이 필름을 긁어 푸른빛의 사실적인 그림을 만드는 그라펠(grapel) 기법을 발명함",
-    "필름 표면을 메스로 조금씩 긁어 17단계의 명암 을 구현하며, 한 번 긁어낸 부분은 수정할 수 없어 30×40cm 작품 한 점에 100~150시간이 걸림"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://paul.koeck.dev/writeups/gemini-chat-titles": {
-   "id": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-   "title": "구글 Gemini 채팅 제목 실시간 노출 취약점",
-   "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-   "published": "2026-12-21T04:52:05+09:00",
-   "summary": [
-    "Gemini 웹앱은 채팅 작업이 진행되는 동안 Punctual 서비스에 watch 구독을 걸어 상태 업데이트를 받는다. 연구자는 IDOR 점검 중 구독 객체 경로에서 사용자 ID 필터를 빼도 업데이트가 수신되는 것을 발견했다.",
-    "로그아웃 상태에서 쿠키와 OAuth 토큰 없이 요청해도 같은 피드가 수신되었고, 비공개 객체 요청은 거부되었다. 그러나 Gemini의 사용자별 알림 객체는 owner가 is_public으로 설정되어 있어 접근 제어가 실질적으로 우회되었다.",
-    "오타가 든 토픽이나 존재하지 않는 사용자 ID는 수락되었지만 결과는 없었다. 반면 영향을 받은 Gemini 피드에서는 여러 계정의 채팅 제목과 ID가 노출되었으며, 연구자는 이벤트 수만 세고 타인의 채팅은 열람하지 않았다고 밝혔다.",
-    "채팅 제목은 objectPath.parts[2].string 경로에 실제 텍스트로 담겨 전달되었다. 작업 상태 정보와 함께 대화 식별 정보가 인증 없이 외부에 노출될 수 있어, 민감한 대화 주제가 유출되는 프라이버시 위험으로 이어질 수 있다."
-   ],
-   "source": "HN",
-   "cat": "security",
-   "score": 4,
-   "sent": true
   },
   "https://news.hada.io/topic?id=39380": {
    "id": "https://news.hada.io/topic?id=39380",
@@ -6144,6 +6055,106 @@
    "source": "HN",
    "cat": "ai",
    "score": 2,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39577": {
+   "id": "https://news.hada.io/topic?id=39577",
+   "title": "AI가 기후에 미치는 악영향, 기존에 알려진 것보다 크다는 연구 결과",
+   "link": "https://news.hada.io/topic?id=39577",
+   "published": "2026-12-24T04:38:31+09:00",
+   "summary": [
+    "AI가 화석연료 채굴 비용을 낮추고 경제 성장과 소비를 촉진하면서 발생하는 간접 배출량 이 데이터센터 전력 소비에 따른 배출량을 넘어설 수 있음",
+    "Nature Climate Change에 실린 연구에 따르면 기후 정책이 후퇴하는 최악의 시나리오에서는 향후 15년간 전 세계 온실가스 배출량이 최대 11% 증가 할 수 있지만, 강력한 기후 정책을 시행하면 오히려 감소할 수 있음"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39576": {
+   "id": "https://news.hada.io/topic?id=39576",
+   "title": "Show HN: Inferrax - 통합 메모리 약 23 GiB로 95B MoE를 실행하는 Rust와 Metal 4.1 기반 LLM 엔진",
+   "link": "https://news.hada.io/topic?id=39576",
+   "published": "2026-12-24T04:35:30+09:00",
+   "summary": [
+    "Apple Silicon 환경에서는 대형 MoE 모델을 실행하려면 통합 메모리 용량이 가장 큰 제약이 된다. Inferrax는 Mistral Large 5 95B-A7B처럼 디스크 용량이 46.55 GiB에 달하는 모델을 메모리에 전부 올리지 않고 필요한 가중치만 읽어 추론하는 전용 엔진이다.",
+    "MoE 모델은 토큰마다 레이어별 전문가 512개 중 10개만 활성화되는 특성이 있다. Inferrax는 이를 이용해 필요한 전문가만 SSD에서 읽고, GPU 전문가 캐시 크기에 상한을 두어 메모리 사용을 제한한다.",
+    "자체 벤치마크(M5 Max)에서 MXFP4 양자화와 19 GiB 전문가 캐시를 적용한 결과, 최대 물리 메모리 사용량은 Apple MLX 전체 로딩 시 42.6 GiB에서 23.19 GiB로 줄었다. 같은 환경에서 MTP를 적용한 토큰 생성 속도는 초당 58.8개에서 91.1개로 향상됐다.",
+    "이 결과는 대형 MoE 모델을 메모리가 제한된 개인용 맥에서 실험하려는 개발자에게 의미가 크다. 다만 수치는 제작자의 자체 측정이므로 다른 하드웨어와 작업 조건에서는 차이가 날 수 있어 재현 여부를 확인하는 것이 좋다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39575": {
+   "id": "https://news.hada.io/topic?id=39575",
+   "title": "발더스 게이트 II",
+   "link": "https://news.hada.io/topic?id=39575",
+   "published": "2026-12-24T03:43:30+09:00",
+   "summary": [
+    "2000년작 Baldur’s Gate II 는 복잡하고 글이 많은 컴퓨터 RPG를 다시 주류로 끌어올렸지만, 전작보다 더 많은 자유를 주려고 온갖 퀘스트를 채워 넣은 덕에 오히려 한가롭게 탐험할 여유는 줄어듦",
+    "BioWare는 60명 규모의 팀으로 1년 반도 안 돼 이 게임을 완성했으며, 끝없이 불어나는 개발 범위를 감당하다 못해 팀원들이 반기를 들고 배급사까지 개입"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39574": {
+   "id": "https://news.hada.io/topic?id=39574",
+   "title": "Shellvetica, 폰트 안에서 실행되는 운영체제",
+   "link": "https://news.hada.io/topic?id=39574",
+   "published": "2026-12-24T03:40:30+09:00",
+   "summary": [
+    "Shellvetica는 TrueType 글자 조형(shaping) 기능으로 폰트 안에서 실행되는 이식성 높은 유닉스 계열 운영체제",
+    "폰트 파일 하나 로 배포되며, 설치 후 텍스트 편집기에서 Shellvetica를 글꼴로 선택하면 사용 가능"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39573": {
+   "id": "https://news.hada.io/topic?id=39573",
+   "title": "GLM-5.4 - Z.ai의 첫 루프 트랜스포머 기반 플래그십 모델 가중치 공개",
+   "link": "https://news.hada.io/topic?id=39573",
+   "published": "2026-12-24T03:37:30+09:00",
+   "summary": [
+    "Z.ai가 플래그십 모델 GLM-5.4의 가중치를 Hugging Face에 공개해 개발자가 로컬 환경에서 직접 모델을 실행할 수 있게 됐다. 이 모델은 Z.ai 플래그십 라인업에서 처음으로 루프 트랜스포머(Loop Transformer) 아키텍처를 적용한 제품이다.",
+    "Z.ai는 GLM-5.4의 지능 수준이 매개변수 2조~3조 개 규모의 모델과 견줄 만하다고 평가했다. 이 수치는 회사의 자체 평가이므로 독립적인 검증 결과를 함께 확인할 필요가 있다.",
+    "회사는 GLM-5.4를 코드를 기반으로 더 다양한 분야의 문제를 해결하는 '범용 코딩(Generalized Coding)'의 출발점으로 제시했다. 코딩 능력을 넘어 여러 영역의 문제 해결로 확장하려는 방향을 보여준다.",
+    "로컬 배포는 SGLang, vLLM, TokenSpeed, Transformers 등 4개 프레임워크를 통해 지원된다. 기존 추론 환경을 쓰는 팀은 별도 전환 없이 모델을 시험해 볼 수 있어 도입 장벽이 낮다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.adriankrebs.ch/hn-lab-sentiment/": {
+   "id": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+   "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+   "link": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+   "published": "2026-12-24T02:46:50+09:00",
+   "summary": [
+    "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 130 # Comments: 52"
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://aartaka.me/curl.html": {
+   "id": "https://aartaka.me/curl.html",
+   "title": "C Appreciation: Curl",
+   "link": "https://aartaka.me/curl.html",
+   "published": "2026-12-22T12:05:33+09:00",
+   "summary": [
+    "Article URL: https://aartaka.me/curl.html Comments URL: https://news.ycombinator.com/item?id=51001215 Points: 119 # Comments: 26"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
    "sent": false
   }
  },
