@@ -1,77 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=39353": {
-   "id": "https://news.hada.io/topic?id=39353",
-   "title": "Show GN: pyRoad - 초등학생용 파이썬 학습 사이트",
-   "link": "https://news.hada.io/topic?id=39353",
-   "published": "2026-12-20T21:48:29+09:00",
-   "summary": [
-    "아이들은 주로 블록 코딩으로 입문하는데, 텍스트 코딩으로 넘어가는 지점에서 어려워하고 흥미를 잃는 경우가 많습니다. 이 구간을 이어 주는 서비스가 마땅치 않아 만들었습니다.",
-    "AI가 코드를 써 주는 시대에도 코딩에 대한 이해는 필요하다고 생각합니다. 무엇을 시킬지 정하고 결과가 맞"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://github.com/LEXUGE/robotic": {
-   "id": "https://github.com/LEXUGE/robotic",
-   "title": "웹사이트에서 Anthropic 트래픽 차단하기",
-   "link": "https://github.com/LEXUGE/robotic",
-   "published": "2026-12-20T21:37:23+09:00",
-   "summary": [
-    "배경: 이 프로젝트는 Anthropic이 2026년 12월 18일 발표한 AI 연구 안전장치 확대에 대응한다. 발표 내용은 차세대 Opus 모델부터 공개 사용자의 LLM 사전학습 연구(데이터, 토크나이저, 아키텍처, 옵티마이저, 스케일링)를 막고 공개 모델의 AI R&D 능력을 제한하는 것이며, 내부 연구 모델은 제한하지 않는다.",
-    "nftables 방식: anthropic.nft를 nft --check로 검증한 뒤 적용하면 inet block_anthropic 테이블만 교체되며, 알려진 Anthropic ASN과 크롤러 주소를 호스트 입력 트래픽에서 차단한다. 포워딩 트래픽은 대상이 아니다. 영구 적용은 /etc/nftables.d/anthropic.nft로 복사해 include하고, 제거는 nft delete table inet block_anthropic으로 한다.",
-    "Cloudflare 방식: WAF 커스텀 규칙에 rule-inline.txt를 넣어 Block하거나, 계정 단위 IP 목록 anthropic_sources에 sources.csv를 가져와 rule.txt 규칙으로 차단한다. 인라인 규칙이 크기 제한을 넘으면 목록 기반 규칙을 쓰며, 철회된 주소는 수동으로 삭제해야 하고 목록 쿼터는 요금제에 따라 다르다.",
-    "운영: data/update.py(Python 3.10+, curl 필요)로 데이터를 갱신하지만 방화벽은 변경하지 않는다. --render로 로컬 데이터에서 재생성하고 --check로 내보내기 일관성을 확인할 수 있으며, 배포 전 diff 검토가 권장된다."
-   ],
-   "source": "HN",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39356": {
-   "id": "https://news.hada.io/topic?id=39356",
-   "title": "Show GN: 오늘도 털렸어? - 국내 개인정보 유출 타임라인 및 공식 조회 링크 모음",
-   "link": "https://news.hada.io/topic?id=39356",
-   "published": "2026-12-20T22:55:16+09:00",
-   "summary": [
-    "요즘 쿠팡, 롯데온, 페이코, 준오헤어 등 국내 개인정보 유출이 너무 자주 터지는데 내가 쓰는 곳이 포함됐는지, 공식 조회 페이지가 어디인지 매번 검색하기 번거로워서 직접 정리해 둔 사이트입니다. 혹시 모를 2차 유출 우려가 없도록 이메일이나 전화번호 같은 개인정보는 일절 입력받지 않고, 각 기업이 올린 공식 유출 조회·공지 링크와 KISA 털린 내 정보 찾기·엠세이퍼 같은 정부 점검 페이지로만 연결했습니다. 2025~2026년 국내 유출 116건을 발생일/보도일 기준으로 볼 수 있고, 월별 추이와 유출 항목별(주민번호·계좌·비밀번호 등) 필터, 공지 지연일 확인 기능을 넣었습니다. 빠진 사건은 사이트 내 '유출 제보'로 남겨주시면 추가하고 있습니다. …"
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39355": {
-   "id": "https://news.hada.io/topic?id=39355",
-   "title": "Dario Amodei, 엿 먹어라 - 국가별 실시간 접속자 수를 보여주는 사이트",
-   "link": "https://news.hada.io/topic?id=39355",
-   "published": "2026-12-20T22:36:17+09:00",
-   "summary": [
-    "접속자를 Dario Amodei에게 욕설을 보내는 사람들 로 표시하고 국가별 인원수를 실시간으로 보여주는 웹사이트임",
-    "페이지 상단에 가운뎃손가락 이모지(🖕)와 함께 “ Dario, fuck you! ” 문구가 있음"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39354": {
-   "id": "https://news.hada.io/topic?id=39354",
-   "title": "웹사이트에서 Anthropic 트래픽 차단하기",
-   "link": "https://news.hada.io/topic?id=39354",
-   "published": "2026-12-20T22:33:17+09:00",
-   "summary": [
-    "Robotic은 Anthropic이 등록한 자율 시스템 번호(ASN)와 공개한 크롤러·서비스 IP 주소를 기준으로 트래픽을 차단하는 도구다. 개발 배경은 Anthropic이 자체 연구 모델에는 제한을 두지 않으면서 외부 사용자의 AI 연구개발은 제한하는 정책에 대한 반발이다.",
-    "nftables 규칙은 차단 대상 주소에서 오는 응답을 포함해 호스트로 들어오는 모든 포트와 프로토콜에 적용되며, 전달(forward) 트래픽은 제외한다. Cloudflare WAF에서는 인라인 규칙이나 재사용 가능한 IP 목록으로 차단할 수 있고, 기본적으로 해당 영역의 모든 프록시 호스트명에 적용된다.",
-    "웹사이트 운영자는 호스트 방화벽이나 Cloudflare 설정으로 특정 AI 기업의 크롤링을 차단할 수 있다. 다만 차단 범위가 ASN과 공개된 IP 주소에 의존하므로, 공개되지 않은 주소에서 오는 접근은 막지 못할 수 있다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=39359": {
    "id": "https://news.hada.io/topic?id=39359",
    "title": "Show GN: git-ai-lens - AI가 짠 코드, 2주 뒤에 몇 %나 살아남았을까?",
@@ -5875,6 +5803,141 @@
    "source": "HN",
    "cat": "ai",
    "score": 2,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39561": {
+   "id": "https://news.hada.io/topic?id=39561",
+   "title": "Show GN: JPyRust - Java ↔ Python 브릿지를 같이 고민하며 만들어 갈 개발자를 찾습니다!",
+   "link": "https://news.hada.io/topic?id=39561",
+   "published": "2026-12-23T21:36:05+09:00",
+   "summary": [
+    "JPyRust는 Java에서 별도의 Python 서버를 실행하지 않고 Python 함수를 호출할 수 있도록 만든 라이브러리입니다. Java에서 함수를 호출하면 JNI를 거쳐 Rust로 전달되고, Rust가 관리하는 Python 워커 프로세스에서 실행됩니다. 명령은 파이프로 주고받고, 데이터는 공유 메모리를 사용합니다. Python이 설치되지 않은 환경에서도 첫 초기화 과정에서 CPython을 내려받아 실행할 수 있습니다. 처음에는 Java에서 YOLOv8n을 실행할 때마다 Python 프로세스를 새로 띄우는 시간이 아까워서 시작했습니다. 당시 subprocess 방식으로 평균 2,330ms 정도 걸리던 작업을 미리 실행해 둔 Python 워커를 사용하면서 약 6ms까지 줄였습니다. …"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html": {
+   "id": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+   "title": "DNSSEC 결함으로 주요 DNS 리졸버가 위조 응답을 인증된 것으로 표시",
+   "link": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+   "published": "2026-12-23T21:56:04+09:00",
+   "summary": [
+    "DNSSEC은 서명 검증으로 응답 위조를 막지만, 리졸버가 캐시된 부재 증명을 재사용하는 '적극적 합성(aggressive synthesis)' 기능에 결함이 있었다. BIND, Knot Resolver, PowerDNS Recursor는 존재하지 않는 이름에 위조 주소를 반환하면서 AD(인증됨) 플래그까지 설정했다. 공격자는 DNSSEC 서명된 자체 도메인만 있으면 되며, 트래픽 가로채기나 키 탈취는 필요하지 않았다.",
+    "자식 존의 서명이 부모 존의 와일드카드를 덮는 것처럼 검증을 통과하는 방식이며, NSEC 기반 부재 증명을 쓰는 부모 존에서만 작동했다. Unbound는 기본 공격을 오류 응답으로 차단했고, 일부 변형은 AD 플래그 없이 위조 응답을 냈다. Technitium과 Hickory DNS는 위조 응답을 내지 않았다.",
+    "수정 버전은 BIND(CVE-2026-11721) 9.20.26, 9.21.24, Unbound(CVE-2026-44690) 1.25.2(aggressive-nsec 사용 시), PowerDNS Recursor(CVE-2026-52688) 5.2.12, 5.3.9, 5.4.4이다. Knot Resolver는 6.2.0이 취약했고 5.7.7과 6.4.1에서 수정되었으며 CVE가 발급되지 않았다. BIND 구버전 9.18 분기의 수정판은 명시되지 않았고 알려진 우회책도 없다.",
+    "실무적으로는 즉시 업데이트하고 DNSSEC 검증을 계속 켜 두어야 한다. Knot Resolver 수정에는 CVE가 없으므로 CVE 목록만 보는 패치 관리에서는 누락되기 쉽다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html": {
+   "id": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+   "title": "리눅스 커널 CVE 548건 하루에 발행, 14년 된 TUN 드라이버 커널 메모리 읽기 취약점 포함",
+   "link": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+   "published": "2026-12-23T21:16:48+09:00",
+   "summary": [
+    "리눅스 커널 프로젝트가 하루에 548건의 CVE를 발행했으며, 이는 직전 2주 합계보다 71% 많은 수치다. 다만 이것이 발견 일자를 뜻하지는 않는다. 커널 CVE는 수정이 안정 브랜치에 반영된 뒤 발급되며, 이번 대량 발행은 이 할당 정책에 따른 결과다. 보고된 공격 사례는 없다.",
+    "핵심은 TUN 네트워크 드라이버의 CVE-2026-146388로, 장치 파일을 닫은 뒤 해제된 메모리를 가리키는 포인터가 남아 사용 후 해제(use-after-free)가 발생한다. 사용자 및 네트워크 네임스페이스를 가진 비특권 로컬 사용자가 이를 이용하면 임의 주소의 커널 메모리 8바이트를 읽을 수 있다. 결함은 2012년 Linux 3.6에서 시작되어 3.4.9와 3.5.2에도 백포트되었다.",
+    "관련 TAP 드라이버 결함 CVE-2026-146391은 커널 2.6.34까지 거슬러 올라가며, 공격하려면 장치 네임스페이스 내 네트워크 관리자 권한이 필요해 상대적으로 접근이 어렵다. 또 다른 결함 CVE-2026-157425는 iSCSI 타깃의 로그인 협상 경쟁 상태로, 인증 없이 접근 가능한 호스트가 커널 충돌을 일으킬 수 있으며 무수정 Linux 6.12.117에서 재현되었다.",
+    "수정 패치는 11월 28일 Juan Agustin Niccolini가 제출했고 12월 7일 네트워킹 메인테이너가 반영했다. 최신 안정 커널에는 포함되어 있지만 Debian 보안 커널에는 아직 들어 있지 않으므로, 다중 사용자 환경이나 네임스페이스를 허용하는 시스템은 배포판 업데이트를 우선 점검해야 한다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html": {
+   "id": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+   "title": "Redis, 유출된 자격 증명이 침해 후 무단 접근에 사용된 사실 확인",
+   "link": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+   "published": "2026-12-23T21:09:21+09:00",
+   "summary": [
+    "Redis는 지난주 개발 시스템 침해 때 노출된 자격 증명이 실제로 무단 접근에 쓰였다고 밝혔다. 공격자는 12월 13일 테스트 결과를 관리하는 서비스에 탈취한 액세스 키로 접근해 저장된 자격 증명을 읽었고, 다음 날에는 탈취한 GitHub 토큰으로 저장소에 악성 워크플로를 심었다. 내부 저장소 워크플로가 실행되면서 일부 자격 증명이 노출되었다.",
+    "공격자는 제3자 서비스를 통해 구매된 엔트리급 고객 데이터베이스 26곳에서 8.4MB 분량의 백업 데이터를 가져갔다. 회사는 고객 데이터베이스를 운영하는 시스템에는 접근이 없었고 프로덕션 데이터베이스도 영향을 받지 않았다고 설명했다. 소프트웨어 릴리스는 검토 결과 변조되거나 게시되지 않았으며, 월요일에는 Redis Cloud 로그인에 대한 자동화된 비밀번호 추측 시도도 차단되었다.",
+    "현재 접근 자격 증명과 세션의 무효화를 확인하고 있으며, 어떤 시스템이 열렸는지, 접근이 언제 시작되었는지, 배후가 누구인지는 공개되지 않았다. 추가 고객 피해는 확인되지 않았다.",
+    "실무 권고로는 packages.redis.io에서 Redis 오픈 소스를 설치했다면 이전 서명 키를 제거하고 새 키를 설정해야 한다. Redis Cloud 계정은 MFA나 SSO를 켜고 다른 곳과 겹치지 않는 비밀번호를 써야 한다. 소프트웨어 롤백이나 재설치는 필요 없으며, 12월 14일 이전 버전으로 고정하라는 기존 안내는 더 이상 적용되지 않는다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html": {
+   "id": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
+   "title": "헬프데스크 검증은 양방향으로 작동해야 하는 이유",
+   "link": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
+   "published": "2026-12-23T20:43:04+09:00",
+   "summary": [
+    "공격자들은 IT 지원팀을 사칭해 직원을 속이는 방식으로 헬프데스크 신뢰를 악용하고 있다. 기존에는 공격자가 헬프데스크에 전화해 비밀번호 재설정이나 MFA 재등록을 받아내는 방식이 주를 이뤘고, MGM Resorts와 Marks & Spencer가 이런 방식으로 침해되었다. 이제는 공격자가 반대로 헬프데스크 역할을 맡아 직원의 장치 제어권이나 악성 파일을 넘기게 하는 식으로 바뀌었다.",
+    "Microsoft Threat Intelligence는 2026년 9월 캠페인을 보고했다. 공격자는 Teams 외부 협업 기능으로 접근해 보안 경고를 무시하도록 유도한 뒤 Quick Assist로 원격 제어를 얻었고, JavaScript 기반 백도어로 지속성을 확보한 뒤 도메인 컨트롤러와 인증 기관 쪽으로 이동했다. Google은 ShinyHunters 연계 그룹이 음성 통화와 가짜 로그인 페이지로 SSO 자격 증명과 MFA 코드를 빼내는 사례도 추적했다.",
+    "AI 어시스턴트에도 같은 문제가 있다. 2026년 6월 Meta는 Instagram AI 어시스턴트의 검증 결함이 악용된 사실을 공개했고, 피해자 고향 근처 IP의 VPN을 써서 새 이메일을 계정에 연결한 뒤 비밀번호 재설정 코드를 받은 사례가 보고되었다. 사람이 아닌 시스템에도 같은 검증 격차가 생긴다는 뜻이다.",
+    "실무적으로는 교육에만 의존하지 말고, 직원이 IT 요청을 다른 채널로 확인할 수 있는 절차와 원격 지원 승인 절차를 마련해야 한다. 헬프데스크 본인 확인과 함께 직원이 IT를 검증하는 방향도 함께 설계해야 한다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html": {
+   "id": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+   "title": "DarkSword 익스플로잇 킷, 뉴스 사이트로 아이폰 비밀번호·메시지·암호화폐 지갑 탈취 시도",
+   "link": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+   "published": "2026-12-23T20:41:17+09:00",
+   "summary": [
+    "UAE, 튀르키예, 아르헨티나, 베네수엘라, 나이지리아, 조지아의 뉴스 사이트 9곳이 Coruna와 DarkSword 익스플로잇 체인을 제공하는 것으로 관찰되었다. 이 중 Khaleej Times(khaleejtimes[.]com)는 걸프 지역의 대표 영문 신문이다. iVerify는 11월 Optimizely 공급망 공격으로 CNN, BBC 등 10개 매체가 영향을 받은 것까지 합하면 9개국 최소 19개 언론사가 연관되었다고 분석했다.",
+    "Khaleej Times는 11월 28일부터 12월 10일까지 CDN에서 불러오는 JavaScript 파일 37개 모두에 숨겨진 iframe이 삽입되어 iOS 익스플로잇 킷 라우터로 연결되었다. 대상 iOS 버전에 따라 iOS 13.0~17.2.1에는 Coruna 미끼 페이지만 보이고, iOS 18.4.0~18.6.2, 18.7.0~18.7.2, 18.1.1에는 DarkSword가 전달되며, iOS 26 이상에는 아무것도 전달되지 않는다. 최종 페이로드는 메시지, 키체인 비밀번호, 암호화폐 지갑을 노린다.",
+    "Chrome에서 아이폰으로 접속하면 'Safari에서 여세요' 대화상자가 뜨고, Safari로 열면 화면 밖에 숨겨진 1픽셀 iframe이 작동한다. 운영자는 악성 광고로도 피해자를 유도한 정황이 있으며, beacon-shim.js 스크립트로 원래 체인의 보고 주소를 공격자 서버로 바꿔 놓았다.",
+    "실무적으로는 iOS 18.7.2 이하를 쓰는 사용자가 가장 위험하므로 최신 iOS로 즉시 업데이트해야 한다. 뉴스 사이트를 방문했을 때 예기치 않은 Safari 전환 안내가 뜨면 주의가 필요하며, 웹사이트 운영자는 CDN에서 로드하는 스크립트의 무결성을 점검해야 한다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/": {
+   "id": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
+   "title": "인디 게임 마켓 itch.io, 초기 사용자 대상 데이터 침해 공개",
+   "link": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
+   "published": "2026-12-23T22:54:39+09:00",
+   "summary": [
+    "인디 게임 마켓플레이스 itch.io는 2015년 4월 이전에 등록된 계정 정보와 오래된 서버의 웹사이트 소스 코드가 해킹으로 유출되었다고 공개했다. 창립자 Leaf Corcoran은 2015년 4월 이후의 계정과 구매 정보는 빼가지 못했고, 현재 인프라와 데이터베이스에 접근한 증거도 없다고 설명했다.",
+    "공격자는 오래된 접근 정보를 이용해 일부 계정의 프로필, 게임 목록, 수익 정보를 읽었고, 오래된 이메일 인증 링크로 계정 10곳에 접근했다. 또 자신이 만든 계정으로 오래된 구매 575건을 주장했으나 itch.io가 이를 되돌리고 개발자에게 통지했다. 유출 데이터에는 사용자명, 이메일, 비밀번호 해시(bcrypt, 2015년 당시 낮은 작업 계수), 구매 이력, 일부 카드 번호, 판매자 정산 정보, API 키와 Steam 키 등이 포함되었다.",
+    "itch.io는 노출된 API 키, 로그인 링크, 액세스 토큰을 취소했고 약 43,000개 계정의 이전 비밀번호를 비활성화했다. 공격자 신원은 공개되지 않았으며 랜섬웨어 또는 갈취 그룹의 주장도 없다.",
+    "사용자는 2015년 4월 이전에 쓰던 비밀번호를 다른 사이트에서도 쓰고 있다면 즉시 변경하고 2단계 인증을 켜야 한다. 유출된 정보로 피싱 메일이 올 수 있으므로 주의가 필요하다. 이 사건은 게임사들이 올해 연이어 겪은 데이터 침해 사례 중 하나다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://tech.marksblogg.com/ms-buildings-2026-11.html": {
+   "id": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
+   "title": "Microsoft's 1.4B Buildings",
+   "link": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
+   "published": "2026-12-23T16:44:01+09:00",
+   "summary": [
+    "Article URL: https://tech.marksblogg.com/ms-buildings-2026-11.html Comments URL: https://news.ycombinator.com/item?id=51019777 Points: 121 # Comments: 22"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://bitblueten.de/posts/2026-01-24-github-ipv6/": {
+   "id": "https://bitblueten.de/posts/2026-01-24-github-ipv6/",
+   "title": "Using GitHub from IPv6-only hosts",
+   "link": "https://bitblueten.de/posts/2026-01-24-github-ipv6/",
+   "published": "2026-12-23T16:02:00+09:00",
+   "summary": [
+    "Article URL: https://bitblueten.de/posts/2026-01-24-github-ipv6/ Comments URL: https://news.ycombinator.com/item?id=51019417 Points: 109 # Comments: 47"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
    "sent": false
   }
  },
