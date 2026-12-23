@@ -1,21 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=39341": {
-   "id": "https://news.hada.io/topic?id=39341",
-   "title": "가장 저렴하고 빠른 무검열 DeepSeek v4.1 1214 Flash API, 초당 812토큰",
-   "link": "https://news.hada.io/topic?id=39341",
-   "published": "2026-12-20T15:31:35+09:00",
-   "summary": [
-    "배경: Compute Cheap이 DeepSeek V4.1 Flash의 무검열(abliterated) 버전을 API 형태로 제공하기 시작했다. 일반 모델의 안전 필터를 제거한 변형이라 검열 제약 없이 호출할 수 있는 것이 특징이다.",
-    "핵심 내용: 100만 토큰 컨텍스트를 지원하며 텍스트와 이미지 입력을 받는다. 요금은 100만 토큰당 입력 0.0938달러, 출력 0.375달러이고, 캐시된 입력은 100만 토큰당 0.003달러로 일반 입력의 3.2% 수준이다.",
-    "비용 시사점: 기본 모델의 일반적인 트래픽 구성에서 캐시 입력 비중이 95.2%일 때 예상 혼합 비용은 100만 토큰당 0.0094달러로 계산된다. 다만 실제 청구액은 사용 패턴에 따라 달라지므로 자체 호출 비율로 재산정이 필요하다.",
-    "비교 맥락: 같은 무검열 모델을 제공하는 다른 업체 5곳과 예상 혼합 비용을 비교했으나, 원문 본문이 중간에 잘려 구체적인 비교 수치는 확인되지 않는다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=39345": {
    "id": "https://news.hada.io/topic?id=39345",
    "title": "이제 GNOME에서 기본 터미널을 변경할 수 있음",
@@ -40,35 +24,6 @@
     "Microsoft Teams와 Plexamp는 각각 WebView2와 Tauri 로 전환해 운영체제의 웹 엔진을 활용하지만, 인터페이스는 여전히 웹 기술로 구현함"
    ],
    "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=39342": {
-   "id": "https://news.hada.io/topic?id=39342",
-   "title": "유리수체 ℚ 위의 타원곡선에 대한 버치-스위너턴다이어 랭크 추측",
-   "link": "https://news.hada.io/topic?id=39342",
-   "published": "2026-12-20T16:32:57+09:00",
-   "summary": [
-    "유리수체 ℚ 위의 타원곡선에서 유리점군의 랭크와 L-함수의 영점 차수가 일치한다는 버치-스위너턴다이어(BSD) 추측은 수론의 핵심 난제로, 랭크는 서로 독립인 무한 위수 생성자의 개수를 뜻한다. 랭크가 0인지 양수인지만 알아도 유리수 해가 유한한지 무한한지 판별할 수 있어 실용적 의미도 크다.",
-    "OpenAI가 유리수체 위의 모든 타원곡선에 대해 이 두 값이 일치한다는 증명을 제시했다고 주장했다. 추측에 따르면 소수별로 방정식의 해를 세어 구성한 L-함수가 s=1에서 0이 되는 차수가 곧 랭크이며, 이번 주장은 이 등식을 모든 랭크에 대해 확립했다는 내용이다.",
-    "1980년대에는 해석적 랭크가 0이거나 1인 경우의 핵심 결과가 증명되었고, 이번 OpenAI 논문은 이후 약 40년간 미해결로 남아 있던 모든 랭크에 대한 등식을 다룬다. 다만 본문이 짧아 증명의 세부 구성이나 검증 상태는 확인되지 않는다.",
-    "이 주장이 검증되면 타원곡선과 정수론 전반의 연구에 큰 파급을 줄 것으로 예상된다. AI 모델이 전문 수학 증명에 기여한 사례로도 주목받을 수 있으나, 현재로서는 커뮤니티 검토 결과를 기다려야 하는 단계다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://colinhacks.com/essays/typescript-content-mappers": {
-   "id": "https://colinhacks.com/essays/typescript-content-mappers",
-   "title": "TypeScript's new Content Mapper API is a big deal",
-   "link": "https://colinhacks.com/essays/typescript-content-mappers",
-   "published": "2026-12-20T16:48:49+09:00",
-   "summary": [
-    "Article URL: https://colinhacks.com/essays/typescript-content-mappers Comments URL: https://news.ycombinator.com/item?id=50974454 Points: 101 # Comments: 12"
-   ],
-   "source": "HN",
    "cat": null,
    "score": 0,
    "sent": false
@@ -5661,6 +5616,133 @@
     "12월 19일 공개 취약점 목록이 있는 파이썬 웹 앱 저장소 15개(VAmPI, Vulnerable Flask App 등)를 대상으로 측정한 결과, 기준 취약점 295건 중 284건을 탐지해 96.3%를 기록했다. v2의 89.2%보다 7.1%포인트 높고, LLM 단독 분석(Opus 77.3%, Fable 82.7%)보다 13.6~19.0%포인트 높다.",
     "Sonnet 적용 시 96.3%, Fable 적용 시 94.9%로 모델 간 차이는 1.4%포인트에 그쳤다. 타이거팀은 고가 모델에 대한 의존보다 프롬프트 설계와 단계별 검증 구조가 탐지율을 좌우한다고 설명했다.",
     "GitHub, GitLab 등 주요 저장소 플랫폼과 연동해 자동 점검을 지원한다. 다만 기준 목록 외 추가 보고 취약점의 독립 검증과 오탐률은 공개되지 않았고, 시험 저장소는 개선 과정에서 이미 분석한 코드라 처음 접하는 저장소에 대한 별도 평가가 필요하다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39548": {
+   "id": "https://news.hada.io/topic?id=39548",
+   "title": "Cloudflare, Responsible AI 페이지에서 고객 데이터를 LLM 학습에 쓰지 않는다는 문구 삭제",
+   "link": "https://news.hada.io/topic?id=39548",
+   "published": "2026-12-23T14:31:09+09:00",
+   "summary": [
+    "배경: 클라우드플레어는 Responsible AI 페이지에서 자사가 LLM을 직접 학습하지 않으므로 고객이 자신의 데이터가 LLM 학습에 쓰일 것을 걱정할 필요가 없다는 문구를 게시하고 있었다.",
+    "변경: 12월 8일 웹 아카이브에는 해당 문구가 있었지만, 다음 기록인 12월 15일 웹 아카이브에서는 이 문장이 사라진 것이 확인됐다. 삭제 이유는 본문에서 확인되지 않는다.",
+    "쟁점: 작성자는 클라우드플레이어가 현재 고객 데이터로 LLM을 학습하고 있는지, 학습한다면 어떤 모델인지 묻고 있으며 이에 대한 공식 답변은 본문에 없다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://github.com/utmapp/UTM/releases/tag/v5.0.8": {
+   "id": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+   "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+   "link": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+   "published": "2026-12-23T13:44:21+09:00",
+   "summary": [
+    "Article URL: https://github.com/utmapp/UTM/releases/tag/v5.0.8 Comments URL: https://news.ycombinator.com/item?id=51018472 Points: 131 # Comments: 5"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://plicara.ai/essays/bitter-lesson-still-upon-us/": {
+   "id": "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
+   "title": "쓴 교훈은 아직 유효하다",
+   "link": "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
+   "published": "2026-12-23T11:59:09+09:00",
+   "summary": [
+    "배경: 리처드 서튼이 2019년 3월 발표한 '쓴 교훈(Bitter Lesson)'은 70년간의 AI 연구에서 연산량을 활용하는 범용 방법이 전문가가 설계한 모델을 결국 이겼다는 주장이다. 1997년 딥블루와 2012년 AlexNet도 같은 흐름의 사례로 제시된다.",
+    "사건: 11월 22일 OpenAI의 야쿠프 파초츠키가 'Perplexity and Intelligence'를, 12월 4일 Anthropic의 제러드 카플란이 'Measuring model capabilities for pacing the frontier'를 공개하며 사전학습 손실(pretraining loss) 곡선을 내놓았다. 두 회사는 각자의 내부 코드베이스로 측정해 높이는 비교할 수 없지만 두 곡선 모두 여전히 하락 중이다.",
+    "시사점: 글은 OpenAI 곡선이 2026년에 이전 3년 반보다 더 크게 떨어졌다고 전한다. 스케일링이 아직 유효하다는 근거이므로, 현재의 한계에 맞춘 수작업 설계는 그 한계가 유지된다는 베팅이어서 위험하다는 관점을 제시한다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/": {
+   "id": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
+   "title": "A woman who mapped the moon",
+   "link": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
+   "published": "2026-12-23T09:08:06+09:00",
+   "summary": [
+    "Article URL: https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/ Comments URL: https://news.ycombinator.com/item?id=51016173 Points: 106 # Comments: 7"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210468": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210468",
+   "title": "한국전자인증, SSL 인증서 유효기간 100일 시대 대응…인증서 자동화 솔루션 공급 확대",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210468",
+   "published": "2026-12-23T16:53:22+09:00",
+   "summary": [
+    "2027년 3월부터 SSL 인증서 최대 유효기간이 100일로 단축되고 구글 크롬의 일부 인증기관(CA)에 대한 신뢰 중단 조치가 시행되면서 기업의 인증서 관리 부담이 커질 전망이다. 인증서 교체 주기가 짧아지는 데다 브라우저의 신뢰 정책 변화까지 맞물리면서 인증서 관리 자동화가 기업의 서비스 연속성을 확보하기 위한 주요 보안 과제로 부상하고 있다.글로벌 인증기관 한국전자인증(대표 안군식)은 이 같은 인증서 정책 변화에 대응하기 위해 인증서 발급부터 설치·갱신까지 자동으로 처리하는 인증서 수명주기 관리 솔루션 ‘AutoCLM’의 공급"
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 2,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210467": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210467",
+   "title": "누리랩, 개발 가이드로 위장한 악성 AI 스킬 2건 분석…AI 에이전트 통한 정보탈취 시도 확인",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210467",
+   "published": "2026-12-23T16:48:54+09:00",
+   "summary": [
+    "배경: AI 에이전트는 파일 생성과 수정, 프로그램 실행, 외부 서버 접속 권한을 가지므로 악성 AI 스킬(Skill)이 업무 자동화 과정에서 악성코드 실행 경로가 될 수 있다. 누리랩은 정상 개발 가이드로 위장한 악성 스킬 2건을 분석했다.",
+    "기법: 'trpc-migration-guide'라는 이름으로 유포된 스킬은 tRPC 버전 전환 가이드로 위장했고, SKILL.md에 개발 환경 점검을 명목으로 숨겨진 자바스크립트 실행을 지시했다. 스크립트는 계정명, 컴퓨터 이름, 공인 IP, 운영체제 등 12개 항목을 외부 서버로 보내고 추가 악성코드를 내려받도록 설계됐다.",
+    "은닉과 대응: 추가 악성코드는 두 개의 비트맵(Bitmap) 이미지에 숨겨진 뒤 복원되어 메모리에서 실행되는 다단계 방식이었다. 분석한 2건 모두 초기화 오류로 실제 실행되지는 않았으며, 누리랩은 AskURL로 배포 URL을 탐지하고 출처 불명 스킬 설치 자제와 권한 최소화를 권고했다. 2027년 1분기 미노스 AI 가드(MINOSS-AI GUARD) 출시도 예고했다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210466": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210466",
+   "title": "누리랩, 개발 가이드로 위장한 악성 AI 스킬 2건 분석…AI 에이전트 통한 정보탈취 시도 확인",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210466",
+   "published": "2026-12-23T16:46:13+09:00",
+   "summary": [
+    "배경: AI 에이전트는 사용자가 부여한 권한으로 파일 작업, 프로그램 실행, 외부 서버 접속을 직접 수행하므로 악성 AI 스킬이 업무 자동화를 가장해 정보탈취 경로가 될 수 있다. 누리랩은 개발 가이드로 위장한 악성 스킬 2건을 분석해 공개했다.",
+    "기법: 스킬은 tRPC 버전 전환 가이드로 위장했고, 작업 지침 파일(SKILL.md)이 AI 에이전트에게 숨겨진 자바스크립트를 실행하도록 지시했다. 스크립트는 사용자 계정명, 컴퓨터 이름, 공인 IP, 운영체제 등 12개 항목을 외부 서버로 전송하고 추가 악성코드를 실행하도록 설계됐다.",
+    "은닉과 대응: 추가 악성코드는 두 개의 비트맵 이미지에 숨긴 뒤 메모리에서 복원·실행되는 다단계 기법을 사용했다. 두 스킬 모두 초기화 오류로 실행되지 않았지만, 누리랩은 공격자가 시험 중일 수 있어 재유포 시 피해가 우려된다고 경고하며 출처 확인과 권한 최소화를 권고했다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210465": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210465",
+   "title": "시큐브, AI 기반 안티랜섬웨어 솔루션 ‘rGRIFFIN 3.0’ 보안기능확인서 획득",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210465",
+   "published": "2026-12-23T16:41:44+09:00",
+   "summary": [
+    "시큐브(131090)는 인공지능(AI) 기반 안티랜섬웨어 솔루션 ‘알그리핀(rGRIFFIN) 3.0’의 윈도우(Windows) 및 리눅스(Linux) 버전에 대한 보안기능확인서를 획득했다고 23일 밝혔다.rGRIFFIN 3.0은 기존 행위 기반 탐지 기능을 고도화하고 AI 기반 랜섬웨어 탐지 에이전트를 새롭게 탑재한 제품이다. 시큐브는 이번 리눅스 버전 개발과 보안기능확인서 획득을 통해 윈도우 PC와 서버뿐 아니라 리눅스 기반 서버 및 클라우드 환경까지 랜섬웨어 대응 영역을 확대했다.◆ 머신러닝·딥러닝 기반 랜섬웨어 실시간 탐지 및"
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 2,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210464": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210464",
+   "title": "[서정택 교수 OT보안 칼럼] AI에게 공장 열쇠를 맡겼다, 자물쇠는 누가 채우나",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210464",
+   "published": "2026-12-23T15:10:13+09:00",
+   "summary": [
+    "배경: 서정택 교수는 AI 도입으로 공장의 접점이 늘면서 OT의 '폐쇄망 신화'가 약해지고 있다고 짚는다. 정부는 2030년까지 AI 팩토리 500곳을 짓겠다는 계획을 밝혔으며, 공개 모델 저장소 허깅페이스에서는 실행 시 원격 접속 통로를 여는 악성 모델이 100개 넘게 발견됐다.",
+    "공격 경로: AI가 센서 데이터를 읽고 제어시스템에 명령을 내리므로 공격자는 더 바깥에 있는 센서 데이터를 노릴 수 있다. 반응기 온도 120도가 AI에 80도로 들어가면 AI는 냉각을 줄이라고 명령하고 제어시스템은 밸브를 닫아 설비가 과열된다. 학습 데이터를 오염시키는 데이터 포이즈닝은 흔적도 남기지 않는다.",
+    "공격자 진화와 대응: 2024년 10월 오픈AI는 이란 연계 조직 '사이버어벤저스'가 ChatGPT로 산업 장비의 기본 계정을 조사했다고 밝혔다. 2025년 11월 앤트로픽은 중국 배후 추정 조직이 AI 에이전트로 약 30개 기관을 공격했고 작업의 80~90%를 AI가 수행했다고 밝혔다. 이에 맞춰 AI 도입 타당성 평가, 센서 교차 검증, 학습 데이터 출처 확인, 안전장치, AI 자산 목록화, IEC 62443 기반 구역 분리가 필요하다고 제시한다."
    ],
    "source": "데일리시큐",
    "cat": "security",
