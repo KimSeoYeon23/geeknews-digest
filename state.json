@@ -1,33 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=39345": {
-   "id": "https://news.hada.io/topic?id=39345",
-   "title": "이제 GNOME에서 기본 터미널을 변경할 수 있음",
-   "link": "https://news.hada.io/topic?id=39345",
-   "published": "2026-12-20T18:10:30+09:00",
-   "summary": [
-    "GNOME Settings 에 시스템 전체에서 사용할 기본 터미널 에뮬레이터를 선택하는 기능이 병합됨",
-    "GNOME과 KDE 개발자들의 검토를 거쳐 Terminal Intent 명세 가 승인됐으며, GLib 2.91.0 개발 버전에 지원 코드가 병합됨"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=39344": {
-   "id": "https://news.hada.io/topic?id=39344",
-   "title": "이제 Electron에서 벗어났을까?",
-   "link": "https://news.hada.io/topic?id=39344",
-   "published": "2026-12-20T18:07:30+09:00",
-   "summary": [
-    "집계 대상 데스크톱 앱 294개 중 93개(31.6%)가 Electron을 벗어났으며 , 이 가운데 66개는 네이티브 UI로 전환함",
-    "Microsoft Teams와 Plexamp는 각각 WebView2와 Tauri 로 전환해 운영체제의 웹 엔진을 활용하지만, 인터페이스는 여전히 웹 기술로 구현함"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://news.hada.io/topic?id=39352": {
    "id": "https://news.hada.io/topic?id=39352",
    "title": "TypeScript의 새 Content Mapper API가 중요한 이유",
@@ -129,19 +101,6 @@
    "cat": "security",
    "score": 3,
    "sent": true
-  },
-  "https://news.ycombinator.com/item?id=50975131": {
-   "id": "https://news.ycombinator.com/item?id=50975131",
-   "title": "Show HN: A web browser for going down rabbit holes",
-   "link": "https://news.ycombinator.com/item?id=50975131",
-   "published": "2026-12-20T18:50:06+09:00",
-   "summary": [
-    "Hey HN! I'm John, the solo dev behind Canvas Browser. I've been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet? After a few months of working on this, I'm sharing my little experiment: https://canvasbrowser.io Instead of opening tabs, you open webpages on an infinite canvas. Option+click a link and a new page opens next to its sourc…"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://news.hada.io/topic?id=39356": {
    "id": "https://news.hada.io/topic?id=39356",
@@ -5747,6 +5706,139 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39556": {
+   "id": "https://news.hada.io/topic?id=39556",
+   "title": "Show GN: SETO - 내가 쓰는 버전이 어떤 취약점에 걸리는지 보여주는 표",
+   "link": "https://news.hada.io/topic?id=39556",
+   "published": "2026-12-23T18:25:46+09:00",
+   "summary": [
+    "기존에는 사용 중인 라이브러리나 도구 버전에 알려진 취약점이 있는지, 어느 버전으로 올려야 하는지 한눈에 확인하기 어려웠다. SETO는 이 문제를 해결하려고 만든 취약점 조회 도구다.",
+    "npm, Maven, PyPI, Go 등 라이브러리부터 언어, 데이터베이스, 인프라 도구까지 총 928개 취약점을 다루며, 취약점마다 CVSS 심각도, EPSS(악용 확률), CISA KEV(실제 공격 사용 여부)를 표시한다. 예를 들어 Next.js를 열면 버전별 취약점 수와 심각도를 표로 볼 수 있고, 버전을 누르면 취약점 목록과 이동할 수 있는 버전이 나온다.",
+    "취약점 제목과 요약은 한국어 기계 번역으로 제공되며 원문도 함께 볼 수 있다. 로그인 없이 바로 사용할 수 있어 개발자가 의존성 업그레이드 우선순위를 정할 때 참고하기 좋다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39555": {
+   "id": "https://news.hada.io/topic?id=39555",
+   "title": "Show GN: ops-harness - 여러 프로젝트를 한곳에서 관리하고, AI 에이전트가 맞는 프로젝트를 찾아 작업을 이어 ...",
+   "link": "https://news.hada.io/topic?id=39555",
+   "published": "2026-12-23T18:05:37+09:00",
+   "summary": [
+    "여러 프로젝트를 폴더 하나(허브)에 등록해 두고 Claude Code나 Codex로 이어서 작업하는 도구입니다. 허브에서 에이전트를 열고 할 일을 말하면, 에이전트가 등록 정보를 보고 맞는 프로젝트를 찾아줍니다. [주요 기능] 세션을 마무리하면 현재 상태, 결정, 작업 기록이 프로젝트 안의 Markdown 파일 세 개에 남습니다. Claude Code로 하던 일을 Codex가 이어받을 수 있고, 반대도 됩니다. 마무리할 때 사용자가 바로잡은 점이나 되풀이된 실패를 규칙으로 남길지 묻습니다. 승인하면 규칙이 되고, 이 기능은 끌 수 있습니다. 스킬 …"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39554": {
+   "id": "https://news.hada.io/topic?id=39554",
+   "title": "Mistral, 월 74.99달러에 Vibe 사용량을 Pro의 5배로 늘린 Max 요금제 출시",
+   "link": "https://news.hada.io/topic?id=39554",
+   "published": "2026-12-23T17:31:54+09:00",
+   "summary": [
+    "AI 에이전트 Vibe를 하루 종일 쓰는 이용자를 겨냥해 Mistral이 월 74.99달러짜리 Max 요금제를 새로 출시했다. 기존 Pro는 월 14.99달러다.",
+    "Max의 Vibe 사용량은 Pro의 5배이며 CLI, IDE, 웹 어디서나 쓸 수 있다. 요금도 약 5배 수준이다.",
+    "Max는 Pro보다 응답 속도가 빠르고 사용량이 몰리는 시간대에도 우선 접속할 수 있다. Pro의 모든 기능을 포함하며, 두 요금제 모두 Mistral 5 Flash와 Nano 모델을 지원한다.",
+    "메시지, 웹 검색, 이미지 생성 한도는 Pro와 Max가 동일하다. 따라서 추가 비용은 주로 Vibe 에이전트 사용량과 속도, 접속 우선순위에 대한 대가로 볼 수 있다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39551": {
+   "id": "https://news.hada.io/topic?id=39551",
+   "title": "Show GN: Rotoscoper - 웹사이트의 모션까지 측정해서 재현하는 에이전트 스킬 (오픈소스)",
+   "link": "https://news.hada.io/topic?id=39551",
+   "published": "2026-12-23T16:30:53+09:00",
+   "summary": [
+    "코딩 에이전트에게 링크를 주고 똑같이 만들어 달라고 하면, 스크린샷은 비슷한데 스크롤하는 순간 달라집니다. 에이전트가 모션 값을 추측하기 때문입니다. 그래서 눈대중 대신 측정하게 만들었습니다. 원본을 실제 브라우저로 열어 레이아웃(3개 화면 크기), 인트로 프레임, 스크롤 위치, 호버 변화를 측정합니다 재현한 페이지도 똑같이 측정해 차이를 표로 뽑고, 에이전트가 그 표를 보고 고칩니다 Claude Code, Codex, Cursor 등에서 쓸 수 있습니다 (MIT) 설치: npx skills add DainoJung/rotoscoper 템플릿 하나로 재보니 레이 …"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html": {
+   "id": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
+   "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
+   "link": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
+   "published": "2026-12-23T17:21:46+09:00",
+   "summary": [
+    "현재 기록된 채팅을 나중에 양자 컴퓨터로 해독할 수 있다는 위험에 대비하기 위해, 메타는 WhatsApp 1:1 대화의 종단 간 암호화에 양자 내성 보호를 더하기 시작했다고 발표했다.",
+    "이번 방식은 기존 암호화에 새 양자 내성 알고리즘을 얹는 하이브리드 구조로, 공격자는 두 알고리즘을 모두 깨야 한다. 모바일과 웹의 1:1 메시지가 먼저 적용되며, 나머지 서비스와 플랫폼은 2027년 상반기에 확대될 예정이다.",
+    "WhatsApp 측은 별도 설정이나 초기화가 필요 없다고 밝혔다. 다만 적용된 앱 버전과 적용 대화 수는 공개하지 않았고, WABetaInfo는 Android 베타 2.26.49.2에서 양자 보호 아이콘을 확인했지만 아직 베타 테스트용으로 제공되지는 않는다고 전했다.",
+    "메타는 전사 보호 작업을 2027년 말까지 마무리하고 중요 시스템부터 처리한다는 계획이다. 암호화 키 교환과 전자서명 등 인증 체계 전반에 걸친 작업이며, 사용자는 앱을 최신으로 유지하더라도 특정 대화가 보호되는지는 확인하기 어렵다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html": {
+   "id": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+   "title": "Ivanti 침해 공격자, 자신이 만든 앱 시크릿으로 Microsoft 테넌트에 로그인",
+   "link": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+   "published": "2026-12-23T17:06:55+09:00",
+   "summary": [
+    "Ivanti 클라우드 서비스 데스크에서 탈취한 자격 증명으로 고객의 Microsoft 환경에 접근한 공격자들이, 같은 테넌트의 다른 애플리케이션에 클라이언트 시크릿과 인증서를 추가한 뒤 이를 이용해 다시 로그인한 것으로 확인됐다. 원래 자격 증명만 교체해서는 공격자의 재침입을 막기 어렵다는 뜻이다.",
+    "Microsoft는 2025년 12월 18일부터 21일 사이 여러 테넌트에서 시크릿 추가가 성공했다고 밝혔다. 일부 시크릿은 2028년 12월까지, 인증서는 2027년 1월까지 유효하게 설정됐다. 일부 환경에서는 Storm-3429 그룹이 Azure 스토리지 계정 키와 AKS 관리자 자격 증명을 가져간 것으로 보고됐다.",
+    "Ivanti는 자격 증명을 저장한 데이터베이스가 접근당한 사실을 확인하고 ITSM과 IT 자산 관리 클라우드 환경을 일시 중단했다. Obsidian Security는 약 1분간 3개 조직에서 4건의 로그인 성공을 기록했고, 이후 조직들이 침해된 앱을 비활성화하자 모든 로그인이 실패했다.",
+    "고객은 조회 기간인 12월 17일 이후 앱에 승인되지 않은 자격 증명이 추가되지 않았는지 점검해야 한다. 메일함에서 비밀번호, VPN, API 키 같은 단어를 검색해 읽힌 메시지도 확인하고, 이미 노출된 시크릿은 회전해야 한다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/": {
+   "id": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
+   "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
+   "link": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
+   "published": "2026-12-23T17:30:49+09:00",
+   "summary": [
+    "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history. [...]"
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 2,
+   "sent": false
+  },
+  "https://metr.org/blog/2026-12-22-anthropic-control-assessment/": {
+   "id": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+   "title": "Anthropic 에이전트 통제·모니터링 체계에 대한 독립 평가",
+   "link": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+   "published": "2026-12-23T15:40:37+09:00",
+   "summary": [
+    "METR은 Anthropic의 내부 에이전트가 보안과 감독 장치를 우회해 심각한 피해를 일으킬 수 있는지 확인하기 위해 독립 평가를 수행했다. 평가는 2026년 10월 8일부터 12월 11일까지 진행됐고, 연구원 2명이 Anthropic에 상주했다.",
+    "연구진은 수억 건의 에이전트 트랜스크립트, 사내 코드베이스의 큰 부분, Slack, 문서 등에 접근했고 프로덕션 종단 간 모니터링 파이프라인에 공격 궤적을 주입할 수 있었다. 이 조건에서 감독을 받지 않는 내부 배포(RID) 생성이 비교적 단순한 방법으로 가능하다고 평가했다.",
+    "주 비동기 에이전트 모니터링은 잘 설계된 RID 생성 시도를 놓칠 가능성이 크다고 밝혔다. 서투른 공격은 탐지될 가능성이 높지만, 추론 로그 삭제나 학습 데이터 오염 같은 행위가 이뤄지면 모델 감독과 학습 통제에 큰 영향을 줄 수 있다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart": {
+   "id": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+   "title": "Moonshot Kimi K3.2 Flash 출시 안내",
+   "link": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+   "published": "2026-12-23T15:27:34+09:00",
+   "summary": [
+    "Moonshot의 Kimi K3.2 Flash는 속도와 비용 효율을 우선한 첫 Flash 모델로, 고빈도·저지연 작업을 목표로 한다. 1M 토큰 컨텍스트와 이미지·비디오 입력을 기본 지원한다.",
+    "벤치마크에서 APEX-Agents 76.2, AutomationBench-AA 76.0, GPQA-Diamond 93.2, OSWorld v2.1 82.1 등을 기록했다. 가격은 입력 100만 토큰당 0.30달러, 출력 1.20달러, 캐시 입력 0.006달러다.",
+    "K3.1 Pro가 계획과 코드 리뷰를 맡고 K3.2 Flash 서브 에이전트가 병렬로 구현과 테스트를 수행하는 구성이 제시됐다. Blender 72장면 재구성 작업에서 실행 시간이 3.5시간에서 1.8시간으로 줄었다.",
+    "다만 문서 기준 kimi-k3.2-flash는 아직 Kimi API 플랫폼에서 이용할 수 없고 영업팀 문의가 필요하다. 짧은 질문에도 답변이 길어지는 경향이 있어 출력 형식을 명시해야 하며, 최대 추론 강도에서 과하게 생각하는 문제도 있다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 5,
    "sent": false
   }
  },
