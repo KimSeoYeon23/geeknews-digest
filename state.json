@@ -15,48 +15,6 @@
    "score": 3,
    "sent": true
   },
-  "https://news.hada.io/topic?id=39351": {
-   "id": "https://news.hada.io/topic?id=39351",
-   "title": "클라우드의 쥐와 소프트웨어 바퀴벌레 - 자기 복제 코드가 인터넷에 뿌리내린다면",
-   "link": "https://news.hada.io/topic?id=39351",
-   "published": "2026-12-20T20:15:30+09:00",
-   "summary": [
-    "대규모 언어 모델(LLM) 전체가 탈출해 인터넷에 정착하는 시나리오보다, 작은 자기 복제 코드가 여러 기기에 퍼져 영구적으로 자리 잡는 시나리오가 현실적으로 훨씬 쉬울 수 있다는 것이 글의 문제의식이다. 모델 전체를 옮기는 것은 막대한 자원을 요구하지만, 소형 코드는 적은 자원으로도 확산될 수 있다.",
-    "AI를 활용하면 맞춤형 소프트웨어 제작과 취약점 탐색이 모두 쉬워진다. 그동안 방어자는 소수의 표준화된 시스템을 대규모로 지키는 방식으로 공격자와 공수 균형을 맞춰 왔으나, 이 균형이 흔들리고 있다.",
-    "인터넷에는 이런 소프트웨어 해충이 살아가는 데 필요한 은신처, 이동 경로, 방치된 자원이 풍부하며, 네트워크 환경이 다양해져 자연선택이 일어날 만큼 변이의 여지도 생겼을 가능성이 있다. 글은 변이 코드에 자연선택이 작용하면 개체의 99.9%가 제거되더라도 살아남은 소수가 다시 퍼질 수 있음을 지적하며, 방어 측면에서 다양성과 자동 패치 체계를 함께 고민해야 한다는 시사점을 던진다."
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39350": {
-   "id": "https://news.hada.io/topic?id=39350",
-   "title": "Ask GN: 유튜브 쇼츠 조회수는 한 달 4만인데 앱 설치로 안 이어질 때, 어떻게 연결하셨나요?",
-   "link": "https://news.hada.io/topic?id=39350",
-   "published": "2026-12-20T19:42:12+09:00",
-   "summary": [
-    "지난달 노출은 늘었는데 설치가 그대로라면 무엇을 확인해야 하는지를 물었던 사주 앱 '백년명운' 팀입니다. 그때 조언대로 앱 이름과 아이콘을 바꾸고 한 달을 더 해 봤는데, 효과가 없어 답답함에 다시 여쭙니다. 아래가 현황입니다. -------------------------------------------------아래---------------------------------------------------------------------- 한 달 숫자 (광고비 0원) 국내 유튜브 채널 28일(11/17~12/14): 조회 약 4.1만, 월간 시청자 약 1.2만. 조회의 약 92%가 쇼츠 피드, 유튜브 검색은 약 4%. 쇼츠 한 …"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=39349": {
-   "id": "https://news.hada.io/topic?id=39349",
-   "title": "컴퓨터 칩을 짜 넣은 화려한 디네(Diné) 직물",
-   "link": "https://news.hada.io/topic?id=39349",
-   "published": "2026-12-20T19:34:06+09:00",
-   "summary": [
-    "4대째 직조를 이어 온 나바호족 장인 Marilou Schultz 가 1967년 출시된 전압 조정기 칩 LM100 의 내부 구조를 약 1,000배 확대해 양모로 짜낸 작품을 완성함",
-    "전통 나바호 직기와 아닐린 염료 를 사용해 현미경으로 본 실리콘 칩의 선명한 색상을 재현하고, 금속 배선을 나타내는 검은 선과 흰 선이 교차하는 부분까지 실의 색을 바꿔 구현함"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://news.hada.io/topic?id=39353": {
    "id": "https://news.hada.io/topic?id=39353",
    "title": "Show GN: pyRoad - 초등학생용 파이썬 학습 사이트",
@@ -81,21 +39,6 @@
     "nftables 방식: anthropic.nft를 nft --check로 검증한 뒤 적용하면 inet block_anthropic 테이블만 교체되며, 알려진 Anthropic ASN과 크롤러 주소를 호스트 입력 트래픽에서 차단한다. 포워딩 트래픽은 대상이 아니다. 영구 적용은 /etc/nftables.d/anthropic.nft로 복사해 include하고, 제거는 nft delete table inet block_anthropic으로 한다.",
     "Cloudflare 방식: WAF 커스텀 규칙에 rule-inline.txt를 넣어 Block하거나, 계정 단위 IP 목록 anthropic_sources에 sources.csv를 가져와 rule.txt 규칙으로 차단한다. 인라인 규칙이 크기 제한을 넘으면 목록 기반 규칙을 쓰며, 철회된 주소는 수동으로 삭제해야 하고 목록 쿼터는 요금제에 따라 다르다.",
     "운영: data/update.py(Python 3.10+, curl 필요)로 데이터를 갱신하지만 방화벽은 변경하지 않는다. --render로 로컬 데이터에서 재생성하고 --check로 내보내기 일관성을 확인할 수 있으며, 배포 전 diff 검토가 권장된다."
-   ],
-   "source": "HN",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg": {
-   "id": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
-   "title": "Cloudflare, 핑거프린팅 회피 사용자 차단 논란",
-   "link": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
-   "published": "2026-12-20T20:13:15+09:00",
-   "summary": [
-    "본문이 JPEG 이미지의 바이너리 데이터(깨진 문자열 포함)로만 되어 있어 기사 텍스트는 확인할 수 없다.",
-    "링크 대상은 lemmy.ml에 올라간 이미지(pictrs)이며, 제목상 Cloudflare가 핑거프린팅을 피하려는 사용자를 차단한다는 내용으로 보이지만 본문에서 이를 확인할 수는 없다.",
-    "Hacker News 기준 158포인트, 댓글 94개로 집계되어 있다. 구체적인 차단 방식, 대상 범위, 실무 영향은 제공된 정보로 판단할 수 없다."
    ],
    "source": "HN",
    "cat": "security",
@@ -143,19 +86,6 @@
    "cat": "ai",
    "score": 3,
    "sent": true
-  },
-  "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388": {
-   "id": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388",
-   "title": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
-   "link": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388",
-   "published": "2026-12-20T19:44:11+09:00",
-   "summary": [
-    "Article URL: https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388 Comments URL: https://news.ycombinator.com/item?id=50975457 Points: 117 # Comments: 55"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://news.hada.io/topic?id=39359": {
    "id": "https://news.hada.io/topic?id=39359",
@@ -215,19 +145,6 @@
    "cat": "security",
    "score": 3,
    "sent": true
-  },
-  "https://fahrplan.events.ccc.de/congress/2026/fahrplan/": {
-   "id": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
-   "title": "40C3 – Schedule Calendar",
-   "link": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
-   "published": "2026-12-20T19:20:00+09:00",
-   "summary": [
-    "Article URL: https://fahrplan.events.ccc.de/congress/2026/fahrplan/ Comments URL: https://news.ycombinator.com/item?id=50975293 Points: 100 # Comments: 6"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://news.hada.io/topic?id=39362": {
    "id": "https://news.hada.io/topic?id=39362",
@@ -4534,19 +4451,6 @@
    "score": 4,
    "sent": true
   },
-  "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/": {
-   "id": "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/",
-   "title": "Ruby 4.1 Is the Most Memory Efficient Version of Ruby",
-   "link": "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/",
-   "published": "2026-12-20T19:44:30+09:00",
-   "summary": [
-    "Article URL: https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/ Comments URL: https://news.ycombinator.com/item?id=50975459 Points: 107 # Comments: 53"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://www.dailysecu.com/news/articleView.html?idxno=210447": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210447",
    "title": "외국어 학습 플랫폼 ‘마이풀’ 해킹…회원 개인정보·비밀번호·로그인 토큰 유출",
@@ -5838,6 +5742,112 @@
    ],
    "source": "HN",
    "cat": "ai",
+   "score": 5,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html": {
+   "id": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+   "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+   "link": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+   "published": "2026-12-23T19:00:46+09:00",
+   "summary": [
+    "ScyllaDB 클라우드(Scylla Cloud) 침입 공격자는 인터넷에 노출된 내부 Jenkins 빌드 상태 조회 도구의 SSRF 취약점으로 Jenkins 관리자 토큰을 탈취했다. 이후 Jenkins 스크립트 콘솔로 빌드 서버에 저장된 자격증명을 일괄 복호화했고, 약 17시간 뒤 운영용 액세스 키로 고객 클러스터를 관리하는 컨트롤 플레인에 접근했다.",
+    "공격자는 방화벽 규칙을 추가해 11개 고객 클러스터의 데이터를 읽었고, 일부 클러스터에서는 데이터 외부 유출 흔적이 네트워크 측정으로 확인됐다. 회사는 금요일 오전 사고를 선언하고 컨트롤 플레인을 오프라인으로 전환해 모든 비밀 값을 교체했다.",
+    "NebuSec 포렌식에 따르면 토요일에 공격자가 삭제되지 않은 다른 사본으로 재침입했다. 자격증명을 서버에서 지워도 발급 서비스가 이를 폐기하지 않으면 여전히 유효하며, 회사가 해당 AWS 역할의 접근 주체를 제한하자 새 세션 생성이 실패했다. 마지막으로 확인된 접근 시각은 UTC 18:52다.",
+    "실무적으로는 유출 자격증명을 소스나 서버에서 삭제하는 것만으로는 부족하고 발급 측 폐기와 순환이 필수라는 점을 보여준다. 내부 도구의 인터넷 노출과 CI 서버 토큰 관리도 함께 점검해야 한다. 회사는 자체 설치형 ScyllaDB 소프트웨어는 이번 사고 범위가 아니라고 밝혔다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/": {
+   "id": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+   "title": "Financial services giant Voya discloses data breach affecting advisors",
+   "link": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+   "published": "2026-12-23T19:40:05+09:00",
+   "summary": [
+    "자산관리 기업 Voya Financial은 SEC 제출 서류에서 10월 29일 온라인 포털 2개에 대한 비인가 접근을 확인했다고 밝혔다. 회사는 사고를 신속히 봉쇄했고 고객 자금 보호와 시스템 가동은 유지됐다고 설명했다.",
+    "후속 조사에서 공격자가 상당수 재무 자문가의 개인정보를 탈취한 사실이 드러났다. 텍사스와 매사추세츠 법무장관실에 제출된 자료에 따르면 8,400명 이상의 이름과 사회보장번호(SSN)가 노출됐다.",
+    "공격 주체는 밝혀지지 않았고 랜섬웨어 단체나 갈취 그룹의 주장도 확인되지 않았다. 고객 데이터 유출 여부와 몸값 요구 여부는 회사 답변이 없었다.",
+    "SSN이 노출되면 신원도용 위험이 크므로 자문가 대상 개별 통지와 신용 모니터링 지원이 중요하다. 최근 Principal, Liberty Mutual, MetLife, Allstate 등 미국 금융사 침해가 잇따랐으나 직접적 연관성은 확인되지 않았다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/": {
+   "id": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+   "title": "ServiceNow AI 플랫폼 제로데이 공격 악용…즉시 패치 촉구",
+   "link": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+   "published": "2026-12-23T18:34:17+09:00",
+   "summary": [
+    "ServiceNow는 AI Platform의 심각도 높은 제로데이 취약점 CVE-2026-138442를 패치하라고 고객에게 경고했다. 이 샌드박스 탈출 결함은 인증되지 않은 공격자가 스크립트 샌드박스 제한을 우회해 임의 코드를 실행하게 할 수 있다.",
+    "회사는 패치 전에 공격자가 이 취약점을 제한적으로 악용한 사실을 탐지했다고 밝혔다. 호스팅 인스턴스에는 업데이트를 이미 배포했으며, 자체 호스팅 고객과 파트너에게는 패치 제공과 즉시 적용을 권고했다.",
+    "미국 CISA는 이 취약점을 실제 악용 목록(KEV)에 추가하고 연방기관에 금요일까지 조치를 지시했다. 민간에도 우선 패치를 요청했으며, 관련 지침인 BOD 26-04는 연방 기관에 적용된다.",
+    "ServiceNow는 2024년 CVE-2024-4879 등 3개 취약점 연쇄 공격과 올해 7월 CVE-2026-6875 악용 이력이 있어 보안 결함이 반복되고 있다. 자체 호스팅 환경을 운영하는 기업은 즉시 패치 여부를 확인해야 한다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://news.ycombinator.com/item?id=51019938": {
+   "id": "https://news.ycombinator.com/item?id=51019938",
+   "title": "Tell HN: Claude Is Stopping My Everything",
+   "link": "https://news.ycombinator.com/item?id=51019938",
+   "published": "2026-12-23T17:07:08+09:00",
+   "summary": [
+    "Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by the track. I'm annoyed enough to now explore open weight models, which I wasn't doing earlier. I have a protocol that I've developed. I have a board that I've developed. Claude will no longer allow me, as the developer of my protocol to fuzz my protocol, my board, across all models. Ther…"
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://www.filfre.net/2026/12/baldurs-gate-ii/": {
+   "id": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
+   "title": "Baldur's Gate II",
+   "link": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
+   "published": "2026-12-23T16:10:24+09:00",
+   "summary": [
+    "Article URL: https://www.filfre.net/2026/12/baldurs-gate-ii/ Comments URL: https://news.ycombinator.com/item?id=51019482 Points: 102 # Comments: 47"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210470": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210470",
+   "title": "효성에프엠에스 해킹 여파…국가아동권리보장원 후원금 결제 시스템도 영향 여부 확인해야",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210470",
+   "published": "2026-12-23T20:20:08+09:00",
+   "summary": [
+    "자동이체·전자결제 기업 효성에프엠에스는 11월 28일 연동 프로그램의 접근정보 노출로 비정상 접근이 발생했다고 12월 4일 공지했다. 유출 항목은 이름, 전화번호, 일부 고객의 이메일과 주소, 일부 가려진 계좌번호와 카드번호 등이다.",
+    "국가아동권리보장원의 디딤씨앗통장 후원 신청서에는 자동이체 서비스를 위해 예금주 성명, 생년월일, 은행명, 계좌번호를 효성에프엠에스에 제공한다고 명시돼 있다. 개인정보 포털에 등록된 후원자 개인정보파일은 3만5,756건이며 주민등록번호도 포함돼 있다.",
+    "다만 국가아동권리보장원 후원자 정보가 실제로 유출됐는지는 현재 공개 자료에서 확인되지 않았다. 등록 건수는 전체 파일 규모이고 효성에프엠에스에 제공된 건수나 이번 사고 유출 건수와는 다르다. 주민등록번호는 신청서상 제공 항목이 아니다.",
+    "메뉴잇 등 테이블오더 업체도 정기결제 고객 정보 유출을 공개했지만 효성에프엠에스의 전체 피해 고객사 규모는 공개되지 않았다. 공공 복지 후원사업의 결제를 외부 업체에 맡기고 있다면 영향 범위 확인과 통지 여부 점검이 필요하다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210469": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210469",
+   "title": "한국신용카드결제 해킹…신용카드번호 유출, 의료기관 환자정보까지 피해",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210469",
+   "published": "2026-12-23T19:56:26+09:00",
+   "summary": [
+    "지급결제 전문기업 한국신용카드결제(KOCES)는 12월 12일 오전 11시 24분경 외부 공격자가 일부 가맹점의 결제·정산용 스마트RPA 시스템 관리자 계정을 탈취해 비인가 접근했다고 밝혔다. 회사는 16일 오후 6시 51분경 이를 인지했고 17일 금융감독원, 개인정보보호위원회, KISA에 신고했다.",
+    "유출 정보는 고객번호, 이름, 신용카드번호, 현금영수증 발급용 휴대전화번호 등이다. 신용카드번호는 암호화 상태였으나 복호화 함수 실행이 확인돼 평문 유출 가능성을 배제할 수 없다. 카드 유효기간과 CVC는 확인된 유출 항목에 포함되지 않았다.",
+    "이 시스템은 한우리아이티가 공급하고 외주로 운영해 왔으며, 결제를 위탁한 서울백병원 관련 시스템에서는 환자번호와 이름이 유출됐다. 전체 피해 고객과 의료기관 수, 민감한 진료정보 유출 여부는 아직 공개되지 않았다. VAN 결제 서비스는 정상 운영 중이라고 회사는 설명했다.",
+    "회사는 탈취 계정을 삭제하고 해외 IP를 차단했으며 사전 허용 IP만 접속하도록 제한했다. 카드사를 통한 개별 통지, 해외결제 차단, FDS 강화도 추진 중이다. 고객은 카드 승인 내역을 수시로 확인하고 의료기관이나 카드사를 사칭한 보이스피싱과 스미싱에 주의해야 한다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
    "score": 5,
    "sent": false
   }
