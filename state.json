@@ -1,20 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=39352": {
-   "id": "https://news.hada.io/topic?id=39352",
-   "title": "TypeScript의 새 Content Mapper API가 중요한 이유",
-   "link": "https://news.hada.io/topic?id=39352",
-   "published": "2026-12-20T20:33:36+09:00",
-   "summary": [
-    "TypeScript 7.1에 공식 컴파일러 플러그인 시스템인 Content Mappers가 도입되어, .sql, .toml, .vue 등 TypeScript가 기본적으로 다루지 않는 파일을 타입 정보와 함께 직접 가져올 수 있게 되었다. 기존에는 이런 파일을 쓰려면 별도 코드 생성 단계나 타입 선언 파일을 수동으로 관리해야 하는 경우가 많았다.",
-    "tsc와 편집기는 외부 매퍼 프로세스와 JSON-RPC로 통신하며, 매퍼는 원본 파일을 가상의 TypeScript 모듈로 변환해 반환한다. 이 과정에서 진단 정보와 소스 위치 매핑이 함께 전달되어, TypeScript가 아닌 파일에서도 오류 표시, 타입 확인, 정의로 이동, 이름 변경이 동작한다.",
-    "원본 파일을 수정하고 저장하면 별도의 코드 생성 명령이나 백그라운드 감시 프로세스 없이 이를 가져오는 TypeScript 코드에 새 타입이 바로 반영된다. 스키마나 설정 파일을 자주 바꾸는 프로젝트에서 타입 동기화 작업의 부담을 줄이는 효과가 기대된다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=39353": {
    "id": "https://news.hada.io/topic?id=39353",
    "title": "Show GN: pyRoad - 초등학생용 파이썬 학습 사이트",
@@ -5849,6 +5834,47 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 5,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39559": {
+   "id": "https://news.hada.io/topic?id=39559",
+   "title": "Tell HN: Claude가 내가 하는 일을 모조리 가로막는다",
+   "link": "https://news.hada.io/topic?id=39559",
+   "published": "2026-12-23T20:34:49+09:00",
+   "summary": [
+    "직접 개발한 프로토콜과 보드를 퍼징 하려는데, 이제는 Claude의 모든 모델이 요청을 거부함",
+    "Claude 사용자이자 과거 투자자로서 지금까지의 행보에 화가 나 나도 Claude를 그만 쓰기로 함"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39558": {
+   "id": "https://news.hada.io/topic?id=39558",
+   "title": "Show GN: 포토제니(PhotoJeni) - 각자의 휴대폰에서 함께 찍는 네컷 사진",
+   "link": "https://news.hada.io/topic?id=39558",
+   "published": "2026-12-23T20:28:11+09:00",
+   "summary": [
+    "앱 설치 및 회원가입 없이 이용",
+    "컬러·흑백 및 프레임 선택"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.ycombinator.com/item?id=51020354": {
+   "id": "https://news.ycombinator.com/item?id=51020354",
+   "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+   "link": "https://news.ycombinator.com/item?id=51020354",
+   "published": "2026-12-23T17:57:45+09:00",
+   "summary": [
+    "I suspect that within a decade or two, AI could very well become the primary interface we have with technology. All desktop programs, mobile apps, and most of the web will be subsumed by the direct use of AI for everything. AI will become the OS, and the OS will become an AI model that speaks machine language on one side and human language on the other side. It'll be more than just the everything…"
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 2,
    "sent": false
   }
  },
