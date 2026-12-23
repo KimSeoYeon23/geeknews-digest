@@ -1,18 +1,5 @@
 {
  "items": {
-  "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html": {
-   "id": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
-   "title": "It's already too late",
-   "link": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
-   "published": "2026-12-21T01:41:00+09:00",
-   "summary": [
-    "Article URL: https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html Comments URL: https://news.ycombinator.com/item?id=50978627 Points: 311 # Comments: 263"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://news.hada.io/topic?id=39366": {
    "id": "https://news.hada.io/topic?id=39366",
    "title": "Show HN: ESP-DECT, 별도 DECT 칩 없이 5달러짜리 ESP32-S3로 구현한 DECT 기지국",
@@ -57,20 +44,6 @@
    "source": "GeekNews",
    "cat": "security",
    "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39363": {
-   "id": "https://news.hada.io/topic?id=39363",
-   "title": "이미 너무 늦었다: AI와 지식재산권의 종말",
-   "link": "https://news.hada.io/topic?id=39363",
-   "published": "2026-12-21T02:32:38+09:00",
-   "summary": [
-    "AI로 모든 디지털 생산 비용이 0에 수렴 하면서, 미국 경제가 지난 40년간 보상해 온 지식재산권 중심의 사업 모델은 수명을 다할 전망",
-    "누구나 채용 절차나 인사 관리 부담 없이 기존 비용의 100분의 1 로 나만큼 실력 있는 소프트웨어 엔지니어를 고용할 수 있고, 미술, 음악, 영상 제작 분야의 일자리도 위협받음"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 2,
    "sent": true
   },
   "https://github.com/deepseek-ai/3fs": {
@@ -185,19 +158,6 @@
    "cat": "security",
    "score": 4,
    "sent": true
-  },
-  "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html": {
-   "id": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
-   "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
-   "link": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
-   "published": "2026-12-21T01:57:50+09:00",
-   "summary": [
-    "Article URL: https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html Comments URL: https://news.ycombinator.com/item?id=50978800 Points: 150 # Comments: 56"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug": {
    "id": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
@@ -508,19 +468,6 @@
    "cat": "security",
    "score": 3,
    "sent": true
-  },
-  "https://luxir.org/": {
-   "id": "https://luxir.org/",
-   "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
-   "link": "https://luxir.org/",
-   "published": "2026-12-21T02:54:24+09:00",
-   "summary": [
-    "Article URL: https://luxir.org/ Comments URL: https://news.ycombinator.com/item?id=50979538 Points: 112 # Comments: 19"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210386": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210386",
@@ -6008,6 +5955,134 @@
     "늦은 LCP: 페이지 전체가 데이터를 기다리는 동안 전체 화면 스피너만 보여서, 화면에서 가장 큰 콘텐츠가 그려지는 시점 (LCP) 이 API 응답 시간에 그대로 묶입니다."
    ],
    "source": "요즘IT",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39569": {
+   "id": "https://news.hada.io/topic?id=39569",
+   "title": "해커 뉴스의 문서화되지 않은 기능들",
+   "link": "https://news.hada.io/topic?id=39569",
+   "published": "2026-12-24T01:32:46+09:00",
+   "summary": [
+    "해커 뉴스에서 게시물이나 댓글 주소의 item 을 latest 로 바꾸면 해당 글에 달린 댓글을 최신순 으로 볼 수 있음",
+    "운영진은 처음에 주목받지 못한 글의 게시 시각을 재설정하거나 작성자에게 다시 올려 달라고 요청하며, 두 경우 모두 별도 목록에서 확인 가능"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39568": {
+   "id": "https://news.hada.io/topic?id=39568",
+   "title": "Show GN: ComfyUI 워크플로 한 번 실행 비용을 계산해 주는 도구",
+   "link": "https://news.hada.io/topic?id=39568",
+   "published": "2026-12-24T00:45:13+09:00",
+   "summary": [
+    "ComfyUI 소스 코드에 들어 있는 노드별 가격 계산식을 그대로 가져와서 계산합니다. 지금 데이터는 12월 22일 소스 기준입니다.",
+    "파일은 브라우저 안에서만 읽고 서버로 보내지 않습니다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html": {
+   "id": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+   "title": "새로운 WA Sync 악성코드, WhatsApp Web 세션과 브라우저 쿠키, 저장된 비밀번호 탈취",
+   "link": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+   "published": "2026-12-24T01:50:51+09:00",
+   "summary": [
+    "동남아시아를 포함한 아태 지역 중소기업을 노린 WhatsApp 계정 탈취 작전으로, 하나의 손상된 에이전트를 통해 기업 계정을 장악하고 가짜 청구서를 고객에게 보내 피해를 확산시킨다. Acronis 위협 연구팀이 분석했다.",
+    "공격은 가짜 비즈니스 문서를 WhatsApp으로 보내 열면 정상 원격 관리 도구인 ManageEngine Endpoint Central 에이전트를 설치하는 방식이다. 취약점 악용 없이 UAC 관리자 권한 요청 창을 최대 100회 반복 띄우며, 일부 변종은 알려진 UAC 우회 기법을 쓴다. 악성 서버 주소는 약 50개가 확인됐다.",
+    "WA Extractor는 Go에서 C로 재작성된 세션 탈취 도구로, WhatsApp Web 세션을 수집해 중국어 웹 패널로 업로드한 뒤 스스로 삭제한다. WA Sync(Visual C++)는 세션뿐 아니라 모든 브라우저 쿠키와 저장된 비밀번호까지 빼내고, restore-panel 모드로 공격자 브라우저에 세션을 올려 즉시 로그인하게 한다.",
+    "탈취된 쿠키와 비밀번호는 이메일, 클라우드, 은행 계정으로도 번질 수 있어 피해 범위가 WhatsApp을 넘어선다. 실무에서는 WhatsApp Web 세션 강제 종료, 출처 불명 문서 실행 금지, 직원 대상 피싱 교육과 UAC 프롬프트 반복 요청에 대한 주의가 필요하다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html": {
+   "id": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+   "title": "치명적 MongoDB Ops Manager 취약점, 인증 없는 공격자가 관리자 비밀번호 재설정 가능",
+   "link": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+   "published": "2026-12-24T01:09:00+09:00",
+   "summary": [
+    "MongoDB Ops Manager에서 인증 없이 로컬 콘솔 계정의 비밀번호를 재설정할 수 있는 치명적 취약점(CVE-2026-155101)이 공개됐다. 사용자 자가 가입이 기본 설정인 환경이 영향을 받으며, 최상위 Global Owner 계정도 탈취 대상이 될 수 있다.",
+    "원인은 비밀번호 재설정 기능에서 대소문자 유니코드 문자를 처리하는 방식의 불일치다. 대소문자만 다른 'case-fold twin' 계정의 재설정 토큰으로 Global Owner 비밀번호를 바꿀 수 있으며, CVSS 4.0 9.3, CVSS 3.1 9.8의 치명적 등급이다.",
+    "영향 범위에는 안정 버전인 8.0.29와 9.0.3이 포함되지만 수정 버전은 아직 공개되지 않았다. CISA는 현재 악용 사례를 확인하지 않았고 KEV 목록에도 없지만, 공격이 자동화될 수 있다고 평가했다.",
+    "대응으로 mms.user.invitationOnly 값을 true로 설정해 초대제로 전환하고, PASSWORD_RESET 관련 감사 로그를 점검해 비정상 재설정을 확인해야 한다. 초대제는 완전한 해결책이 아니므로 벤더에 수정 빌드 적용 여부를 확인하는 것이 필요하다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/": {
+   "id": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+   "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+   "link": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+   "published": "2026-12-24T02:40:49+09:00",
+   "summary": [
+    "서드파티 스크립트가 침해되어 DigiCert 결제 페이지와 Barnes & Noble 등 여러 사이트에서 카드 정보를 훔치는 스키밍 공격이 확인됐다. Sansec은 이 활동을 6월부터 이어진 QuickFetch 공격 그룹의 소행으로 분석했다.",
+    "12월 21일 개인정보 솔루션 업체 Clarip의 스크립트 2개가 침해되어 Barnes & Noble, SparkNotes 등 5개 사이트에 영향을 줬다. 22일에는 TransPerfect OneLink 번역 서비스를 통해 DigiCert 장바구니에 스키머가 주입됐다.",
+    "스키머는 카드 번호, 유효기간, CVV, 이름, 주소, 연락처를 수집해 RSA 공개키로 암호화한 뒤 WebRTC로 공격자에게 전송한다. Fandango, Gap, Lowe's, Spectrum 등 과거 피해 브랜드도 연결됐으나, 일부 사이트는 스키머 탐지가 확인되지 않았다.",
+    "소비자는 일회용 가상 카드를 쓰거나 결제 한도를 설정해 피해를 줄일 수 있다. 운영자는 Sansec이 공유한 침해 지표(IoC)로 관련 서버와 도메인을 점검하고, 서드파티 스크립트의 무결성 검증을 강화해야 한다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://eieio.games/shellvetica/": {
+   "id": "https://eieio.games/shellvetica/",
+   "title": "Shellvetica",
+   "link": "https://eieio.games/shellvetica/",
+   "published": "2026-12-24T02:13:48+09:00",
+   "summary": [
+    "Article URL: https://eieio.games/shellvetica/ Comments URL: https://news.ycombinator.com/item?id=51025885 Points: 117 # Comments: 21"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://yle.fi/a/74-20263893": {
+   "id": "https://yle.fi/a/74-20263893",
+   "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
+   "link": "https://yle.fi/a/74-20263893",
+   "published": "2026-12-23T23:00:19+09:00",
+   "summary": [
+    "Article URL: https://yle.fi/a/74-20263893 Comments URL: https://news.ycombinator.com/item?id=51023153 Points: 121 # Comments: 92"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.ycombinator.com/item?id=51021542": {
+   "id": "https://news.ycombinator.com/item?id=51021542",
+   "title": "Ask HN: What is your experience with DeepSeek harness?",
+   "link": "https://news.ycombinator.com/item?id=51021542",
+   "published": "2026-12-23T20:29:39+09:00",
+   "summary": [
+    "It got a lot of hype when it was announced, but I haven't seen many mentions or opinions about it since then. I'm wondering if anyone has been using it for a long time and could share their experience. Comments URL: https://news.ycombinator.com/item?id=51021542 Points: 130 # Comments: 100"
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://xorvoid.com/galois_fields_for_great_good_00.html": {
+   "id": "https://xorvoid.com/galois_fields_for_great_good_00.html",
+   "title": "Learn You Galois Fields for Great Good",
+   "link": "https://xorvoid.com/galois_fields_for_great_good_00.html",
+   "published": "2026-12-22T14:10:47+09:00",
+   "summary": [
+    "Article URL: https://xorvoid.com/galois_fields_for_great_good_00.html Comments URL: https://news.ycombinator.com/item?id=51002059 Points: 110 # Comments: 2"
+   ],
+   "source": "HN",
    "cat": null,
    "score": 0,
    "sent": false
