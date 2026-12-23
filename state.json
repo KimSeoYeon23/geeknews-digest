@@ -1,62 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=39374": {
-   "id": "https://news.hada.io/topic?id=39374",
-   "title": "Ask HN: AI의 미래는 어떨까요?",
-   "link": "https://news.hada.io/topic?id=39374",
-   "published": "2026-12-21T06:45:51+09:00",
-   "summary": [
-    "AI가 이미 모든 소프트웨어 업무 를 매우 잘 해내고 있다고 봄",
-    "AI가 수많은 스타트업 까지 집어삼키고 있다고 느낌"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39373": {
-   "id": "https://news.hada.io/topic?id=39373",
-   "title": "블루베리를 먹으면 인지 기능과 관련된 뇌 영역의 혈류가 증가함",
-   "link": "https://news.hada.io/topic?id=39373",
-   "published": "2026-12-21T06:42:51+09:00",
-   "summary": [
-    "캔자스대 의료센터 임상시험에서 블루베리를 매일 섭취한 고령자는 위약군보다 실행 기능과 인지 조절에 관여하는 전대상피질의 혈류 가 유의하게 증가함",
-    "65~89세 성인 60명이 완료한 이중맹검 임상시험 에서 3개월간 매일 블루베리 한 컵 분량의 동결건조 분말을 섭취한 그룹과 위약군을 비교함"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=39372": {
-   "id": "https://news.hada.io/topic?id=39372",
-   "title": "3FS: 고성능 분산 파일 시스템",
-   "link": "https://news.hada.io/topic?id=39372",
-   "published": "2026-12-21T05:45:11+09:00",
-   "summary": [
-    "AI 학습과 추론에는 대량의 데이터를 여러 노드에서 동시에 빠르게 읽고 써야 하는 요구가 있다. 3FS는 수천 개의 SSD와 수백 개 스토리지 노드의 RDMA 네트워크 대역폭을 결합해, 데이터의 물리적 위치와 관계없이 쓸 수 있는 공유 스토리지를 만드는 것을 목표로 한다.",
-    "일관성은 CRAQ 체인 복제로 보장하며, 익숙한 파일 인터페이스부터 사용자 공간의 고성능 I/O 인터페이스까지 지원한다. 학습 샘플에 무작위로 접근할 수 있어 데이터셋을 미리 읽거나 섞을 필요가 없고, 대규모 학습 시 고속 병렬 체크포인팅도 가능하다.",
-    "240개 노드로 구성한 프로덕션 클러스터에서 하루 동안 측정한 최대 읽기 대역폭은 4.67 TiB/s, 최대 쓰기 대역폭은 3.23 TiB/s를 기록했다. 대규모 AI 인프라에서 스토리지 처리량이 학습 효율을 좌우하는 만큼, 이러한 수치는 공유 스토리지 설계의 실무적 참고 자료가 된다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39371": {
-   "id": "https://news.hada.io/topic?id=39371",
-   "title": "Ask HN: 여러분은 2027년에 어떤 일이 일어날 것으로 예상하시나요?",
-   "link": "https://news.hada.io/topic?id=39371",
-   "published": "2026-12-21T05:42:11+09:00",
-   "summary": [
-    "2027년에 대한 예측은 긴 문단 대신 목록 형식 으로 작성하면 됨",
-    "목록의 각 항목에는 예측을 하나씩만 적어야 함"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://news.hada.io/topic?id=39380": {
    "id": "https://news.hada.io/topic?id=39380",
    "title": "Muse Video 2: 소리가 포함된 영상을 생성·편집하는 Meta의 AI 모델",
@@ -6151,6 +6094,147 @@
    "published": "2026-12-22T12:05:33+09:00",
    "summary": [
     "Article URL: https://aartaka.me/curl.html Comments URL: https://news.ycombinator.com/item?id=51001215 Points: 119 # Comments: 26"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39581": {
+   "id": "https://news.hada.io/topic?id=39581",
+   "title": "Anthropic의 새 언어 Rattle, 코드 출처를 추적해 보니 70%가 오픈소스에서 왔다",
+   "link": "https://news.hada.io/topic?id=39581",
+   "published": "2026-12-24T06:38:30+09:00",
+   "summary": [
+    "Gary Gitton은 Anthropic의 Rattle 저장소 1,328만 줄을 분석해, 전체의 70.3%가 오픈소스 이식분 52.0%와 기존 설계 및 형식 명세를 재구현한 18.3%로 이루어져 있다고 분류했다. 코드 출처를 추적하려는 시도로, 외부 저장소 68곳과 대조한 결과도 함께 제시됐다.",
+    "새 컴파일러 아키텍처는 전체의 약 5.8%인 77만 3천 줄이며, 이 수치에는 Anthropic이 새로 생성한 증명, 테스트, 문서 395만 줄(29.7%)이 포함되지 않았다. Lean 4 수학 라이브러리 Mathlib4 관련 자료 661만 줄을 제외하면 나머지 저장소의 59.2%가 새로 만든 증명, 테스트, 문서였다.",
+    "다른 언어로 다시 작성한 코드는 원본과 구조가 같더라도 정규 표현 기준의 단순 복제 탐지를 피해 가기 쉽다. 이 때문에 대규모 AI 생성 코드의 라이선스와 출처 판단에는 단순 유사도 검사보다 정밀한 계보 분석이 필요하다는 점을 보여준다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39580": {
+   "id": "https://news.hada.io/topic?id=39580",
+   "title": "핀란드, 영공 침범이 의심되는 드론 추정 비행체 격추",
+   "link": "https://news.hada.io/topic?id=39580",
+   "published": "2026-12-24T06:35:29+09:00",
+   "summary": [
+    "핀란드 공군이 12월 23일 동부 국경을 넘어온 것으로 보이는 비행체 한 대를 F/A-18 호넷 전투기 로 추적해 중부 Pihtipudas 인근에서 격추함",
+    "오전 11시 18분 레이더로 국경 통과를 포착한 뒤 11시 43분에 발포 명령을 내리고 11시 55분에 격추함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39579": {
+   "id": "https://news.hada.io/topic?id=39579",
+   "title": "Show HN: MesmerTools 무료 TTS 생성기 - 내 기기에서 10가지 목소리로 텍스트 읽기",
+   "link": "https://news.hada.io/topic?id=39579",
+   "published": "2026-12-24T05:33:21+09:00",
+   "summary": [
+    "MesmerTools의 무료 TTS 생성기는 브라우저에서 10가지 영어 목소리로 음성을 합성 하며, 가입이 필요 없고 입력한 텍스트가 기기 밖으로 나가지 않음",
+    "Kokoro-82M의 af_heart 목소리를 증류한 Paradee를 더 경량화한 Heart v4는 압축 모델이 405kB로, WebAssembly 엔진과 발음 변환기를 포함한 최초 다운로드 용량도 0.74MB"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39578": {
+   "id": "https://news.hada.io/topic?id=39578",
+   "title": "Show GN: Somewhere, 2AM - 수달이 되어 낯선 사람과 함께 쉬는 심야 마을 본문",
+   "link": "https://news.hada.io/topic?id=39578",
+   "published": "2026-12-24T05:12:25+09:00",
+   "summary": [
+    "심야 목욕탕에서 빗소리를 들으며 옆자리 수달에게 귤을 띄워 보내기",
+    "불가능한 우체국에서 편지 쓰기"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html": {
+   "id": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+   "title": "Anthropic, AI 스캐너가 찾은 오픈소스 취약점 21,337건 패치됐다고 발표",
+   "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+   "published": "2026-12-24T04:36:16+09:00",
+   "summary": [
+    "Anthropic은 AI 기반 취약점 스캐너 OSS Scanner의 업데이트 버전을 공개하며, 2026년 10월 출시 이후 유지관리자들이 이 도구로 보고된 취약점 21,337건을 수정했다고 밝혔다. 2026년 12월 15일 기준 총 85,077건의 취약점 보고서가 발송된 것으로 추정되며, 전체 평균 패치 소요 시간은 6.6일이다.",
+    "고위험·치명적 등급 취약점은 12,253건 중 4,378건(36%)이 수정됐고, 이 경우 중앙값 수정 기간은 4.7일이었다. 최신 버전은 동일 테스트 코드베이스에서 734건을 찾아내 10월의 369건, 11월의 584건보다 크게 늘었으며, 실행 간 결과 편차는 약 11%였다.",
+    "AI가 제시한 패치는 유지관리자가 약간만 수정한 경우가 49%, 전면 수정하거나 직접 작성한 경우가 34%였다. Anthropic은 Claude 패치가 새 버그를 만들지 않은 비율이 85%로, 유지관리자 패치의 62%보다 높다고 주장했으며, 오픈소스 보안 점검의 실무 활용 가능성을 보여주는 사례로 제시했다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/": {
+   "id": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+   "title": "Casio, 서드파티 Yotpo 침해로 고객 정보 135만 건 노출 확인",
+   "link": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+   "published": "2026-12-24T05:56:29+09:00",
+   "summary": [
+    "Casio는 리뷰와 고객 충성도 프로그램을 제공하는 e-커머스 마케팅 플랫폼 Yotpo의 침해 사고로 고객 정보가 노출됐다고 확인했다. Yotpo는 12월 10일 침해 사실을 공지했으며, Kmart, Ledger, Barnes & Noble 등 여러 기업이 함께 영향을 받았다.",
+    "Casio의 통지에 따르면 일본, 미국, 영국 온라인 스토어 고객의 이름, 이메일 주소, 전화번호 등 총 1,350,867건이 노출됐을 가능성이 있다. 회사는 자사 시스템은 침해되지 않았으며 신용카드 정보는 Casio가 저장하거나 Yotpo에 제공하지 않아 영향이 없다고 설명했다.",
+    "이번 사고는 고객 정보를 외부 서비스에 맡긴 기업의 공급망 위험을 보여준다. 고객은 피싱 이메일과 문자에 주의하고 의심스러운 링크나 첨부파일을 열지 말아야 하며, Casio는 영향받은 고객에게 개별 이메일로 안내할 예정이다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/": {
+   "id": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+   "title": "호주 정부기관, 연휴 기간 공격 차단 위해 온라인 서비스 일시 중단",
+   "link": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+   "published": "2026-12-24T05:19:22+09:00",
+   "summary": [
+    "호주 연방 기관들은 크리스마스와 새해 연휴 동안 사이버 공격을 예방하기 위해 일부 온라인 서비스를 중단한다. 이는 호주 신호국(ASD)이 지난주 중요 인프라 운영자에게 비필수 인터넷 노출 시스템 연결 해제를 권고한 데 따른 조치다.",
+    "ASD에 따르면 2026년 7월 1일부터 12월 21일까지 사이버 사고 신고는 1,089건으로 2025년 같은 기간 639건보다 70% 증가했다. 연휴에는 IT 인력이 부족해 이 추세가 이어질 것으로 예상됐으며, ASD는 의심 트래픽 차단 기준 하향과 기본 차단, 침해 가정 접근법도 제시했다.",
+    "ASIC은 12월 23일 오후 5시부터 2027년 1월 4일 오전 9시까지 온라인 등록부와 거래 서비스를 중단하며, 고용노동관계부(DEWR)도 12월 24일부터 고용 및 직업훈련 서비스를 중단한다. 다만 기관들은 현재까지 호주 정부기관에서 사이버 사고가 발생하지 않았으며 이번 조치는 공격 표면을 줄이기 위한 예방책이라고 밝혔다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.ycombinator.com/item?id=51027707": {
+   "id": "https://news.ycombinator.com/item?id=51027707",
+   "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+   "link": "https://news.ycombinator.com/item?id=51027707",
+   "published": "2026-12-24T04:26:21+09:00",
+   "summary": [
+    "Today I have been doing a fun, Christmas-themed mini CTF: https://rootkit.zone/challenges/ Separately, I have Daybreak Blue access, and thought I'd test to see if the Anthropic enshittification is contagious. tl;dr it is. Even with Daybreak enabled, 6.1-Sol refused to break the XOR \"encryption\" in challenge 2. To be clear, XOR encryption is not encryption, and it is trivial to defeat: https://cry…"
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device": {
+   "id": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
+   "title": "Companies Race to Make Their Cochlear Implants Invisible",
+   "link": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
+   "published": "2026-12-23T21:36:47+09:00",
+   "summary": [
+    "Article URL: https://spectrum.ieee.org/fully-implantable-cochlear-implant-device Comments URL: https://news.ycombinator.com/item?id=51022222 Points: 106 # Comments: 71"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes": {
+   "id": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes",
+   "title": "The UK Web Archive: continuing our work behind the scenes",
+   "link": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes",
+   "published": "2026-12-23T21:33:51+09:00",
+   "summary": [
+    "Article URL: https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes Comments URL: https://news.ycombinator.com/item?id=51022194 Points: 112 # Comments: 16"
    ],
    "source": "HN",
    "cat": null,
