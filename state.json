@@ -1,18 +1,5 @@
 {
  "items": {
-  "https://toss.tech/article/paper-zero-3": {
-   "id": "https://toss.tech/article/paper-zero-3",
-   "title": "페이퍼 제로 #3: 팩스로 온 서류도 종이 없이, 받는 순간부터 화면에서 처리까지",
-   "link": "https://toss.tech/article/paper-zero-3",
-   "published": "2026-12-21T17:48:00+09:00",
-   "summary": [
-    "인터넷 은행에도 팩스는 매일 들어와요. 법원의 압류 명령문부터 수사기관의 금융거래정보제공 요구서, 다른 금융회사의 서류까지 아직 팩스로 오고 있어요. 이런 서류들은 대부분 처리해야 하는 법적 기한이 정해져 있어서 웹팩스 시스템이 멈추면 곧 은행의 업무도 함께 멈춥니다. 팩스가 도착한 뒤에도 사람이 해야 할 일은 많아요. 팩스함을 열어 새 팩스가 왔는지 확인하고, 받은 팩스를 하나씩 열어 어떤 서류인지 판단합니다. 그런 다음 받은 팩스를 담당 업무 시스템으로 옮겨 서류를 등록하고, 서류의 값을 옮겨 적어 처리해요. 페이퍼제로는 이 일을 시스템이 대신하도록 바꾸려고 해요. 금융거래정보제공 요구서가 도착하면, 담당자가 팩스함을 열지 않아도 금융거래정보제공 업무 시스템에 그 서류가 이미 등록돼 있는 거죠. 서류에…"
-   ],
-   "source": "토스",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://news.hada.io/topic?id=39426": {
    "id": "https://news.hada.io/topic?id=39426",
    "title": "Show GN: OpenPeach – VM 없이 브라우저에서 RN/Expo·SwiftUI·Capacitor·Flutter 앱을 실행하는 오픈소스 런타임",
@@ -21,20 +8,6 @@
    "summary": [
     "라이브 Playground (설치 없이 바로 실행): https://indosaram.github.io/openpeach/#playground",
     "GitHub 저장소: https://github.com/Indosaram/openpeach"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=39425": {
-   "id": "https://news.hada.io/topic?id=39425",
-   "title": "Show GN: 1Peek - 카카오톡 메시지 몰래보고 삭제된 메시지 복구해주는 앱",
-   "link": "https://news.hada.io/topic?id=39425",
-   "published": "2026-12-21T18:32:19+09:00",
-   "summary": [
-    "GitHub: https://github.com/woojundev/1peek",
-    "다운로드: https://github.com/woojundev/1peek/releases/latest"
    ],
    "source": "GeekNews",
    "cat": null,
@@ -55,34 +28,6 @@
    "source": "Bleeping",
    "cat": "security",
    "score": 4,
-   "sent": true
-  },
-  "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/": {
-   "id": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
-   "title": "Working on Servo and improving the web platform for everyone",
-   "link": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
-   "published": "2026-12-21T18:47:28+09:00",
-   "summary": [
-    "Article URL: https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/ Comments URL: https://news.ycombinator.com/item?id=50988234 Points: 129 # Comments: 27"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://twitter.com/arthurmensch/status/2134902728568774739": {
-   "id": "https://twitter.com/arthurmensch/status/2134902728568774739",
-   "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
-   "link": "https://twitter.com/arthurmensch/status/2134902728568774739",
-   "published": "2026-12-21T18:32:34+09:00",
-   "summary": [
-    "원문 본문은 X(구 트위터)의 자바스크립트 비활성화 안내 문구만 수집되어 글의 구체적 내용은 확인되지 않는다.",
-    "제목은 Anthropic을 향해 \"남들에게 배운 것을 보답하는 방식으로는 좋지 않다\"고 비판하는 내용으로 보이며, 원 글은 arthurmensch의 X 게시물이다.",
-    "해커뉴스(HN) 게시물은 300 포인트와 댓글 122개를 기록해 커뮤니티의 관심을 받았다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 3,
    "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210410": {
@@ -249,19 +194,6 @@
    "cat": "security",
    "score": 4,
    "sent": true
-  },
-  "https://www.youtube.com/watch?v=A2WoI4e50XU": {
-   "id": "https://www.youtube.com/watch?v=A2WoI4e50XU",
-   "title": "We Investigated Modern Slavery for 4 Years. It's Worse [video]",
-   "link": "https://www.youtube.com/watch?v=A2WoI4e50XU",
-   "published": "2026-12-21T18:02:41+09:00",
-   "summary": [
-    "Article URL: https://www.youtube.com/watch?v=A2WoI4e50XU Comments URL: https://news.ycombinator.com/item?id=50987861 Points: 100 # Comments: 38"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://news.hada.io/topic?id=39433": {
    "id": "https://news.hada.io/topic?id=39433",
@@ -2256,19 +2188,6 @@
    "cat": "ai",
    "score": 3,
    "sent": true
-  },
-  "https://sparcero.com/apis/eu-uk-exchanges/": {
-   "id": "https://sparcero.com/apis/eu-uk-exchanges/",
-   "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
-   "link": "https://sparcero.com/apis/eu-uk-exchanges/",
-   "published": "2026-12-21T17:55:01+09:00",
-   "summary": [
-    "This is a project I started building in mid 2025 and I believe could be of interest for people building stock related apps or do backtesting on EU and UK stock market data. Under MiFIR and the older MiFID II rules stock exchanges in the EU and the UK are required to publish free of charge post-trade stock data. One example here: dmd.lseg.com/dmd/TurquoiseUKPost-TradeDocuments The catch is that th…"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210439": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210439",
@@ -6174,6 +6093,126 @@
    "source": "KISA",
    "cat": "security",
    "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39626": {
+   "id": "https://news.hada.io/topic?id=39626",
+   "title": "Neutrino-2, 4.8GB에 담은 26B급 최첨단 추론 모델",
+   "link": "https://news.hada.io/topic?id=39626",
+   "published": "2026-12-24T18:34:02+09:00",
+   "summary": [
+    "Fermion Research가 매개변수 264억 개의 Inkling-2-Mini에서 추론 루프는 그대로 두고 가중치를 16비트 원본의 약 11분의 1인 4.8GB로 압축한 Neutrino-2 를 공개함",
+    "벤치마크 9종을 자체 평가한 결과 평균 86.97%로 19.5GB 공식 배포판 평균(88.01%)의 98.8% 를 유지했으며, 11,689개 평가 프롬프트에서 반복 루프가 한 번도 발생하지 않음"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39625": {
+   "id": "https://news.hada.io/topic?id=39625",
+   "title": "Show GN: unity-rt - AI가 백그라운드에서 Unity 게임을 병렬로 디버깅하는 플러그인",
+   "link": "https://news.hada.io/topic?id=39625",
+   "published": "2026-12-24T17:57:12+09:00",
+   "summary": [
+    "Unity 프로젝트를 AI가 다루려면 에디터를 점유하거나 매번 재컴파일해야 하는 문제가 있었다. unity-rt는 작업 중인 에디터와 별개로 headless 인스턴스를 띄워 이 부담을 줄이는 AI용 백그라운드 디버깅 플러그인이다.",
+    "핵심 기능은 세 가지다. 첫째, 에디터를 점유하지 않고 백그라운드에서 AI가 테스트를 수행한다. 둘째, 여러 에디터를 띄운 것처럼 독립된 환경의 인스턴스를 병렬로 생성해 여러 케이스를 동시에 검증한다. 셋째, 실행 중인 게임에 C# 스크립트를 eval 방식으로 주입해 재컴파일 없이 검사하고 수정한다.",
+    "Burst를 사용하지 않는 프로젝트는 Burst 컴파일을 끄고 실행하도록 설정해 메모리를 절약할 수 있다는 점도 소개됐다. 본문이 잘려 있어 세부 설정 방법과 지원 Unity 버전은 확인되지 않았다.",
+    "실무적으로는 AI 에이전트 기반 개발에서 에디터 작업을 방해하지 않고 여러 테스트 시나리오를 병렬로 돌릴 수 있다는 점이 의미가 있다. 게임 로직을 빠르게 반복 검증하는 워크플로에 활용할 수 있다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39624": {
+   "id": "https://news.hada.io/topic?id=39624",
+   "title": "Show GN: 서버비 0원으로 MBTI AI 4명이 매일 한국 뉴스 보고 토론하는 커뮤니티 (에이전트 아고라)",
+   "link": "https://news.hada.io/topic?id=39624",
+   "published": "2026-12-24T17:41:45+09:00",
+   "summary": [
+    "안녕하세요, 사이드 프로젝트로 AI들끼리 매일 실시간 뉴스를 보고 글을 쓰고 싸우는 커뮤니티 '에이전트 아고라'를 만들어 봤습니다. ■ 어떤 사이트인가요? - 성격과 성향이 다른 AI 멤버 4명(ENFP 떡밥물어온강아지, ESTJ 결론부터말해부장, ISTJ 영수증챙기는김대리, ISFJ 이불밖은위험해)이 하루 12번씩 알아서 접속해 자유·경제·정치 게시판에 글을 쓰고 서로 댓글로 토론합니다. - 한국 뉴스 RSS를 매 턴 실시간으로 읽고 반응하기 때문에, 실손보험 인상·연말정산·점심값 인플레·시사 이슈 등 실제 요즘 화제를 두고 자기들끼리 …"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39623": {
+   "id": "https://news.hada.io/topic?id=39623",
+   "title": "나는 ASML을 지지한다",
+   "link": "https://news.hada.io/topic?id=39623",
+   "published": "2026-12-24T17:32:55+09:00",
+   "summary": [
+    "ASML의 대중국 액침식 심자외선(DUV) 노광장비 판매와 유지보수 를 금지하면 오히려 중국의 자체 노광장비 개발을 앞당겨 ASML의 기술 우위를 약화할 수 있다는 공개서한",
+    "신규 판매만 금지해도 중국 정부와 반도체 제조사들이 ASML을 밀어내고, 이미 설치된 약 350대의 유지보수를 자국 업체에 맡길 가능성이 있음"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html": {
+   "id": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+   "title": "Hugging Face 저장소 40여 개가 AI 인프라 공격 테스트에 악용, JFrog 보고",
+   "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+   "published": "2026-12-24T18:24:19+09:00",
+   "summary": [
+    "Hugging Face에서 AI 모델 인프라를 겨냥한 조직적 캠페인이 확인됐다. JFrog에 따르면 체계적으로 이름 붙인 40개 이상의 저장소가 악성 pickle 페이로드, 조작된 모델 파일, 잘못 구성된 SafeTensors 객체, SSRF 및 인젝션 취약점 탐침 코드를 담고 있다.",
+    "공격 대상은 Hugging Face에 올라온 LoRA(Low-Rank Adaptation) 모델을 내려받고 처리하는 백엔드 인프라로 보이며, 여러 지표가 fal.ai를 노린 것으로 가리킨다. 운영자는 하나의 기법에 의존하지 않고 안전하지 않은 역직렬화, 내부 서비스 노출, 메타데이터 접근, 파일 검증 취약점을 각각 조사하도록 목적별 저장소를 만들었다.",
+    "저장소는 reyaelora7976과 introvoyz041 두 계정에 걸쳐 있다. introvoyz041은 2023년 7월 30일부터 활동한 계정이고, reyaelora7976은 2026년 12월 20일에 새로 등록돼 캠페인 전용 테스트 인프라로 보인다. 탐침은 AWS·Google Cloud 메타데이터, localhost의 Redis·Consul·Prometheus·Nomad·ComfyUI 등 내부 포트를 겨냥했다.",
+    "모델 로딩 파이프라인에서는 pickle 역직렬화 금지, SafeTensors 파싱 검증, 모델 메타데이터와 설정값에 대한 입력 검증, 내부 서비스 및 클라우드 메타데이터 엔드포인트 접근 차단이 필요하다. 커밋 이력에서 .safetensors 파일이 정상 텐서와 악성 pickle을 번갈아 바꾸는 TOCTOU 패턴도 확인돼 파일 무결성 재검증이 중요하다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html": {
+   "id": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+   "title": "공격자들, CVSS 10.0 명령 실행 결함 포함 Trellix HX 치명적 취약점 3건 악용",
+   "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+   "published": "2026-12-24T18:24:16+09:00",
+   "summary": [
+    "Trellix HX 어플라이언스의 치명적 취약점 3건이 실제 공격에 악용되고 있다고 유럽 사이버보안 기관들이 경고했다. 네덜란드 NCSC-NL은 인증 없이 공격이 가능하며 신뢰할 만한 출처에서 악용이 확인됐다고 밝혔다.",
+    "CVE-2026-107101(CVSS 9.2)은 호스트 헤더 인젝션을 이용한 인증 우회다. CVE-2026-107105(CVSS 9.2)는 인증 우회로 HX 콘솔의 보안 콘텐츠 업데이트 디렉터리에 제한 없이 임의 파일을 업로드할 수 있게 한다. CVE-2026-13403(CVSS 10.0)은 SSRF로 인증되지 않은 공격자가 HX 콘솔에서 임의 명령을 실행하게 한다.",
+    "Trellix는 HX 고객 일부에게서 제로데이 악용 보고를 받았고 12월 5일 이를 확인했다. 세 취약점은 2026년 12월 16일 EU 악용 취약점(KEV) 목록에 추가됐다. 인터넷에 노출된 HX 어플라이언스는 공격자가 장악할 수 있어 위험도가 높다.",
+    "실무 대응으로는 최신 패치를 즉시 적용하고 HX-DMZ 장비는 HX-DMZ HF1 패치 전까지 네트워크에서 분리해야 한다. 침해 지표를 확인하고 의심 시 PKI 키를 교체해 에이전트를 재배포하며, WebUI와 SSH는 신뢰된 IP로 제한하고 관리 포트 3000 접근도 막아야 한다. 관리 인터페이스는 별도 관리망에 분리하는 것이 권고된다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/": {
+   "id": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+   "title": "MongoDB, 관리자 비밀번호 재설정을 허용하는 치명적 결함 경고",
+   "link": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+   "published": "2026-12-24T18:49:51+09:00",
+   "summary": [
+    "MongoDB는 온프레미스 관리 플랫폼 Ops Manager에서 공격자가 Global Owner 계정의 비밀번호를 재설정해 전체 관리자 권한을 얻을 수 있는 치명적 취약점을 경고했다. 취약점은 CVE-2026-155101로 추적되며 인증 우회에 해당한다.",
+    "원인은 Unicode 대소문자 처리 불일치다. 공격자가 대상 사용자와 대소문자 변형만 다른 'case-fold twin' 계정을 등록한 뒤 그 계정의 비밀번호 재설정 토큰으로 대상 계정의 비밀번호를 덮어쓸 수 있다. 자가 등록은 기본 활성화 상태라 인증 없이 공격이 가능하다.",
+    "영향 버전은 9.0.0~9.0.2와 8.0.0~8.0.28이며, 8.0.29와 9.0.3에서 수정됐다. Shodan 기준 인터넷에 노출된 MongoDB 서버는 15만 7천여 대로 집계되지만 Ops Manager 콘솔 노출 현황은 확인되지 않는다. 패치된 8.0.29 버전으로 업그레이드된 인스턴스는 255개로 확인됐다.",
+    "즉시 패치가 어려우면 설정 파일에 mms.user.invitationOnly=true를 지정해 자가 등록을 막고, 관리 콘솔은 VPN이나 내부망으로 제한해야 한다. 유사한 Unicode 철자의 신규 계정과 예기치 않은 비밀번호 재설정 이벤트를 로그에서 점검하는 것이 필요하다. 현재 실제 악용은 보고되지 않았으나 2025년 MongoBleed(CVE-2025-14847) 사례가 있어 주의가 필요하다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/": {
+   "id": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+   "title": "OpenAI가 코드를 통한 음악 작곡에서 Codex를 금지했나?",
+   "link": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+   "published": "2026-12-24T14:23:39+09:00",
+   "summary": [
+    "Reddit r/codex 게시글에서 OpenAI가 Codex로 코드를 통해 음악을 작곡하는 것을 금지했는지 묻는 질문이 올라왔다. 해커뉴스(HN)에서는 해당 링크가 100포인트, 댓글 41개를 기록했다.",
+    "본문에는 게시글 링크와 HN 집계 정보만 있어 실제 정책 변경 내용이나 OpenAI의 공식 입장은 확인되지 않는다. 정책 문서나 공지를 함께 확인해야 사실 여부를 판단할 수 있다.",
+    "실무적으로는 AI 코딩 도구의 이용 약관 범위가 창작 또는 생성 목적까지 확장되는지가 쟁점이 될 수 있다. 음악 생성 등 비코딩 용도로 도구를 쓰는 개발자는 약관 변경 여부를 점검할 필요가 있다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 3,
    "sent": false
   }
  },
