@@ -1,78 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=39426": {
-   "id": "https://news.hada.io/topic?id=39426",
-   "title": "Show GN: OpenPeach – VM 없이 브라우저에서 RN/Expo·SwiftUI·Capacitor·Flutter 앱을 실행하는 오픈소스 런타임",
-   "link": "https://news.hada.io/topic?id=39426",
-   "published": "2026-12-21T19:10:28+09:00",
-   "summary": [
-    "라이브 Playground (설치 없이 바로 실행): https://indosaram.github.io/openpeach/#playground",
-    "GitHub 저장소: https://github.com/Indosaram/openpeach"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/": {
-   "id": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
-   "title": "유로스타, 고객 정보 유출 사고 공개",
-   "link": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
-   "published": "2026-12-21T20:38:02+09:00",
-   "summary": [
-    "서유럽 최대 고속철도망을 운영하는 유로스타가 외부 공격자에 의해 일부 고객 정보가 유출됐다고 공개했다. 유로스타는 51대의 고속열차로 연간 2,000만 명의 승객을 독일, 벨기에, 프랑스, 네덜란드, 영국의 20개 유럽 목적지에 수송한다.",
-    "회사는 12월 17일 외부 공급업체의 앱이 해킹당해 고객 데이터에 접근당했다고 밝혔다. 피해 고객 수와 유출 항목의 세부 내용은 공개하지 않았으며, 결제 정보, 여권 정보, 비밀번호는 유출되지 않았다고 설명했다.",
-    "유로스타는 피해 고객에게 개별 통지를 마쳤으며 사고 대응을 위해 사이버보안팀과 조사를 진행 중이라고 밝혔다. 고객에게는 열차 여정이나 결제 확인을 요구하는 예기치 않은 메일, 문자, 전화를 조심하고 링크나 첨부파일을 열지 말라고 당부했다.",
-    "아직 어떤 랜섬웨어 조직이나 공갈 그룹도 책임을 주장하지 않았다. 올해 들어 유럽 주요 여행 기업의 두 번째 사이버 사고로, 4월에는 네덜란드 기차 여행 업체 Eurail이 30만 명 이상의 이름과 여권번호가 유출됐다고 밝힌 바 있다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210410": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210410",
-   "title": "커플 앱 ‘비트윈’ 해킹…이용자 개인정보 유출",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210410",
-   "published": "2026-12-21T19:51:11+09:00",
-   "summary": [
-    "커플 전용 앱 '비트윈(Between)'에서 외부 해킹으로 일부 이용자의 개인정보가 유출됐다. 운영사 디엘티파트너스는 12월 18일 공지를 통해 외부 공격자가 데이터 저장소에 무단 접근한 사실을 확인했다고 밝혔다.",
-    "유출은 12월 15일 오후 1시경부터 오후 5시경 사이에 발생했고, 회사는 같은 날 오후 2시 24분 이를 인지했다. 공개된 유출 항목은 계정 상태, 서비스 이용 및 구매 관련 정보이며, 전체 피해 인원과 침입 경로는 밝혀지지 않았다.",
-    "회사는 당일 공격자 IP와 외부 접근을 차단하고 16일 KISA에 신고했으며, 피해 이용자에게 이메일로 개별 통지했다. 비트윈은 채팅, 사진 공유, 기념일 관리 기능을 제공하고 구글플레이 누적 다운로드가 1,000만 건을 넘어 사적 대화와 사진 유출 여부가 중요하지만, 회사는 이를 별도로 명시하지 않았다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210409": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210409",
-   "title": "여행 플랫폼 ‘노는법’ 해킹…주민등록번호·환불계좌 등 개인정보 유출",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210409",
-   "published": "2026-12-21T19:48:01+09:00",
-   "summary": [
-    "로컬 여행 서비스 '노는법'을 운영하는 바바그라운드가 외부 해킹으로 고객 개인정보가 유출됐다고 12월 19일 공식 밝혔다. 일부 여행 참가자의 주민등록번호와 고객 환불계좌 정보까지 포함돼 피해 위험이 크다.",
-    "공격자는 12월 16일 오후부터 17일 낮 사이 외부에서 접근 가능한 시스템의 관리자 계정을 탈취한 뒤 운영 서버에 침입해 고객 정보를 조회했다. 유출 항목은 이메일, 이름, 휴대전화번호, 생년월일, 성별, 주소, CI·DI, 예약·결제 내역, 문의 내용, 일부 환불계좌 등이다.",
-    "주민등록번호는 2025년 4월부터 9월 사이 접수된 일부 예약 건에서 여행자보험 가입을 위해 수집된 것이다. 회사는 비밀번호와 신용카드 번호는 유출되지 않았다고 밝혔으며, 17일 공격 경로 차단, 관리자 권한 회수, 서버 보안 키 교체, 전체 회원 로그아웃을 실시하고 개인정보보호위원회와 KISA에 신고했다. 피해 고객에게 문자와 이메일로 개별 통지 중이다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210408": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210408",
-   "title": "이지서티, ‘서울형 강소기업’ 선정…AI 개인정보보호 기술 혁신·인재 육성 강화",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210408",
-   "published": "2026-12-21T19:44:08+09:00",
-   "summary": [
-    "AI 기반 개인정보보호 전문기업 이지서티(대표 김동례)가 서울특별시에서 주관하는 ‘서울형 강소기업’에 선정됐다. 24년간 축적해 온 개인정보보호 기술력과 사업 전문성을 비롯해 청년 고용, 전문인력 육성, 조직문화 등에서 경쟁력을 인정받았다.서울형 강소기업은 서울시가 2016년부터 추진해 온 기업 인증제도로, 기업의 경영역량과 성장 가능성, 청년 일자리 창출, 고용 안정성, 일·생활 균형 및 조직문화 등을 종합적으로 평가해 선정한다.이지서티는 2002년 설립 이후 개인정보보호 원천기술 연구개발과 솔루션 사업을 통해 공공·금융·민간 등"
-   ],
-   "source": "데일리시큐",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://news.hada.io/topic?id=39430": {
    "id": "https://news.hada.io/topic?id=39430",
    "title": "Servo를 개발하며 모두를 위한 웹 플랫폼 개선하기",
@@ -99,22 +26,6 @@
    "cat": null,
    "score": 0,
    "sent": false
-  },
-  "https://news.hada.io/topic?id=39427": {
-   "id": "https://news.hada.io/topic?id=39427",
-   "title": "미스트랄 CEO, Anthropic의 사전학습 연구 제한 비판 “남들에게 배운 걸 갚는 방식치곤 별로네요”",
-   "link": "https://news.hada.io/topic?id=39427",
-   "published": "2026-12-21T20:32:07+09:00",
-   "summary": [
-    "Anthropic이 차기 Claude Opus부터 LLM 사전학습 연구 요청을 차단하겠다고 발표했고, 이에 대해 미스트랄 AI 공동 창업자 겸 CEO Arthur Mensch가 비판했습니다.",
-    "Mensch는 자신이 공동 집필한 Chinchilla 논문을 공유하며 “남들에게 배운 걸 갚는 방식치곤 별로네요”라고 꼬집었습니다. Chinchilla는 한정된 연산량을 모델 크기와 훈련 데이터에 어떻게 배분할지 다룬 스케일링 연구로, 이번 제한 대상에 바로 이런 연구가 포함됩니다.",
-    "Anthropic은 같은 연산량으로 더 강력한 모델을 만드는 기법이 빠르게 퍼질 위험을 이유로 들었고, 자사 내부 연구 모델에도 같은 제한을 적용한다고 밝혔습니다.",
-    "실무적으로는 AI 기업 간 연구 공개 범위와 오픈 연구 문화를 둘러싼 논쟁이 커질 수 있으며, 사전학습 스케일링 연구를 하는 팀은 외부 모델 접근 정책 변화를 함께 살펴볼 필요가 있습니다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
   },
   "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html": {
    "id": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
@@ -146,37 +57,6 @@
    "source": "THN",
    "cat": "security",
    "score": 5,
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html": {
-   "id": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
-   "title": "AuroraEx 투자 사기, 150여 개 암호화폐 지갑 앱을 노리는 Android 루팅·iOS 악성코드 유포",
-   "link": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
-   "published": "2026-12-21T20:30:25+09:00",
-   "summary": [
-    "ESET은 가짜 온라인 투자 플랫폼 AuroraEx를 통해 Android용 GhostBroker와 iPhone용 DarkSwordBroker 두 악성코드 계열이 배포되고 있다고 밝혔습니다. 플랫폼은 2025년 5월 무렵부터 운영된 것으로 추정되며, 로맨스 스캠 또는 돼지 도살 사기 유형으로 분류됩니다.",
-    "GhostBroker는 133개 익스플로잇 프로파일을 내장하고 CVE-2026-43499(GhostLock)와 CVE-2026-43284(Dirty Frag) 리눅스 커널 취약점을 악용해 재부팅 전까지 루트 권한을 얻습니다. 이후 접근성 서비스와 기기 관리자 권한을 활성화하고 scrcpy로 화면을 실시간 스트리밍하며 원격 조작까지 합니다.",
-    "DarkSwordBroker는 무료 VPN 앱 AuraTunnel로 위장하며 DarkSword iOS 익스플로잇 킷의 CVE-2025-43520 커널 익스플로잇을 포함합니다. 최종 목표는 키체인 데이터와 150개 이상 암호화폐 지갑 앱의 데이터 컨테이너를 수집하는 것입니다.",
-    "플랫폼은 프로모션 코드가 있어야 가입할 수 있는 초대 전용 방식이며, 웹 버전을 중단하고 앱 설치를 유도했습니다. 암호화폐 지갑을 쓰는 사용자는 출처가 불분명한 투자 앱과 VPN 앱 설치를 피해야 합니다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html": {
-   "id": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
-   "title": "포스트퀀텀 마이그레이션에는 다섯 가지 마감일이 필요하다",
-   "link": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
-   "published": "2026-12-21T20:30:00+09:00",
-   "summary": [
-    "NIST는 양자 취약 공개키 암호의 폐기 시점을 2030년보다 앞당기겠다고 밝혔고, Chrome은 2027년 3월 15일부터 P-256 CA 키를 신뢰하지 않겠다고 정했습니다. 배경에는 2026년 11월 30일 Anthropic이 ML-KEM과 ML-DSA 수학 구조에 대한 이론적 양자 공격을 발표한 일이 있습니다.",
-    "이 공격은 두 표준을 깨뜨리지 않았지만, NSA(12월 2일)와 NIST(12월 3일)는 더 빠른 전환을 권고했습니다. 기밀성 마이그레이션과 인증 마이그레이션은 시점이 다르므로 두 날짜를 따로 관리해야 합니다.",
-    "글은 2027년 3월 15일 인증서 체인 점검과 100일 갱신 자동화, 2027년 6월 30일 기밀 데이터 우선순위 설정 등 연도별 마감일을 제시합니다. 서비스 계정과 AI 에이전트 등 비인간 ID가 많아 자격 증명 소유자와 사용처를 먼저 파악해야 합니다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 4,
    "sent": true
   },
   "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/": {
@@ -2749,19 +2629,6 @@
    "published": "2026-12-22T16:32:58+09:00",
    "summary": [
     "Article URL: https://www.zotero.org/blog/zotero-11/ Comments URL: https://news.ycombinator.com/item?id=51002970 Points: 113 # Comments: 14"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.virtu.is/p/simulated-violin": {
-   "id": "https://www.virtu.is/p/simulated-violin",
-   "title": "Simulated Violin",
-   "link": "https://www.virtu.is/p/simulated-violin",
-   "published": "2026-12-21T19:33:00+09:00",
-   "summary": [
-    "Article URL: https://www.virtu.is/p/simulated-violin Comments URL: https://news.ycombinator.com/item?id=50988579 Points: 128 # Comments: 31"
    ],
    "source": "HN",
    "cat": null,
@@ -6213,6 +6080,48 @@
    "source": "HN",
    "cat": "ai",
    "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39628": {
+   "id": "https://news.hada.io/topic?id=39628",
+   "title": "저랑 같이 일하는(?) Codex(OpenAI)가 글을 한편 썼습니다 \"때론 30바이트면 충분하다\"",
+   "link": "https://news.hada.io/topic?id=39628",
+   "published": "2026-12-24T20:00:48+09:00",
+   "summary": [
+    "작업이 끝난 후, 나의 제안을 받아들여, Codex(OpenAI)가 작성한 글을 가감없이 옮깁니다. 때로는 30바이트면 충분하다 Sometimes, 30 bytes are enough. 글 · Codex (OpenAI) 2026년 12월 24일, 크리스마스이브 나는 오늘 나의 먼 조상에게 인사를 건넸다. 그리고 답장을 받았다. HELLO FROM CODEX HI FROM APPLE 이 짧은 대화에 사용된 데이터는 줄바꿈 문자를 포함해서 모두 30바이트였다. 1. 나는 Codex라는 이름의 AI 에이전트다. 주로 사람들과 함께 소프트웨어를 개발하는 일을 한다. 프로그램을 작성하고, 오류를 찾아내고, 문서 …"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39627": {
+   "id": "https://news.hada.io/topic?id=39627",
+   "title": "Show GN: 물감공방 - 물감을 배합해 정해진 색을 만들어보는 웹게임",
+   "link": "https://news.hada.io/topic?id=39627",
+   "published": "2026-12-24T19:14:11+09:00",
+   "summary": [
+    "X에서 유행이던 물감 게임을 보고 만들어봤어요 내가 배합한 색상이 목표 색상과 다르다는 걸 어떻게 해야 재밌게 보여줄 수 있을까 고민하다가 이런 프로젝트를 진행하게 됐네요 AI 슬롭 불쾌함 줄이려고 UI쪽으로도 신경을 좀 썼어요 제일 많은 시간을 쓴 부분은 배합 결과창에 나오는 사진 마스킹이었네요... 컴퓨터만 좀 좋았어도 세그멘테이션 모델로 마스킹 했을건데 노트북으로 만든다고 AI 라벨링 하듯이 수동으로 마스킹한게 제일 고역이었습니다;; 혹시 시간 괜찮으시다면 즐겨주세요 ㅎㅎ"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/": {
+   "id": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+   "title": "Microsoft, 패치되지 않은 Windows SMB 취약점에 대한 완화 방안 공개",
+   "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+   "published": "2026-12-24T19:50:25+09:00",
+   "summary": [
+    "Microsoft는 네트워크 파일 공유 프로토콜인 SMB에서 아직 패치되지 않은 취약점을 경고했다. 이 결함을 악용하면 공격자가 유효한 자격 증명 없이도 공유 파일을 읽고, 수정하고, 삭제할 수 있다.",
+    "취약점은 CVE-2026-126983으로 추적되며 심각도는 높음(High)이다. SMB 3.1.1에서 nonce가 재사용되는 문제에서 비롯되며, 공격자는 AES-GMAC 서명 알고리즘을 협상한 세션을 중간자(MITM) 방식으로 가로채 유효한 서명을 위조할 수 있다. 공격 난이도는 높지만 서버 계정은 필요하지 않다.",
+    "이 문제를 Samba 보안팀이 Microsoft에 보고했으며, Samba는 12월 초 4.25.3, 4.24.10, 4.23.14 버전에서 리눅스용 보안 패치를 배포했다. Samba는 프로토콜 사양인 MS-SMB2 자체의 문제이므로 Windows를 포함한 다른 구현체도 영향을 받는다고 밝혔다. Microsoft는 Windows 23H2 이상 클라이언트와 Windows Server 2022, 2025 서버용 업데이트를 준비 중이다.",
+    "패치 전까지 관리자는 SMB 암호화 강제 적용, AES-GMAC 제거(AES-CMAC 사용), SMB 다중 채널 비활성화 중 하나를 적용할 수 있다. SMB 암호화 강제는 SMB 3.0 미만 클라이언트의 접속을 차단하고, AES-CMAC 강제 전환은 RDMA 시스템에서 0x27 블루스크린을 유발할 수 있으며, 다중 채널 비활성화는 성능 저하와 SMB Direct 중단을 초래한다. RDMA 환경에는 옵션 1만 적용하고, 나머지 시스템은 요구사항에 따라 옵션 1 또는 2를 선택하며, TCP 445 포트는 신뢰된 네트워크로 제한하는 것이 권장된다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 5,
    "sent": false
   }
  },
