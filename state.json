@@ -1,151 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=39430": {
-   "id": "https://news.hada.io/topic?id=39430",
-   "title": "Servo를 개발하며 모두를 위한 웹 플랫폼 개선하기",
-   "link": "https://news.hada.io/topic?id=39430",
-   "published": "2026-12-21T21:32:20+09:00",
-   "summary": [
-    "Igalia가 Servo의 성능을 분석하다가 focus() 에 관한 HTML 명세와 실제 브라우저 동작이 일치하지 않는 문제 를 발견해 명세와 Servo를 모두 수정함",
-    "이미 포커스가 있는 요소에 focus() 를 호출하면 다른 브라우저들은 추가 작업을 건너뛰지만, Servo는 기존 명세에 따라 전체 레이아웃 계산과 스크롤을 반복 했음"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=39429": {
-   "id": "https://news.hada.io/topic?id=39429",
-   "title": "Show GN: Local Eml - 초성 검색되는 로컬 메일 아카이브 뷰어",
-   "link": "https://news.hada.io/topic?id=39429",
-   "published": "2026-12-21T21:08:56+09:00",
-   "summary": [
-    "메일 백업(.pst, .mbox, .eml, Gmail Takeout)이나 IMAP 계정을 하나의 라이브러리로 가져와 사용자 PC에서 읽고 검색하는 도구입니다. 개인 프로젝트로 만들었고, 코드는 대부분 클로드로 작성했습니다. 기능 설계와 테스트, 유지보수는 제가 직접 하고 있습니다. 오픈소스(GPL-3.0)입니다. 설치 없이 브라우저 데모 로 바로 써볼 수 있습니다. (Go 바이너리를 unkernel 로 브라우저에서 실행합니다) 만든 이유 회사 메일함 용량 때문에 eml로 빼둔 메일을 정리하고 검색하고 싶어서 만들었습니다. 처음에는 단순 조회만 가능했지만, 필 …"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html": {
-   "id": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
-   "title": "약 5,000개의 가짜 AI 에이전트 스킬이 skills.sh 순위를 뒤덮고 Windows 정보 탈취악성코드를 퍼뜨리는 중",
-   "link": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
-   "published": "2026-12-21T21:29:54+09:00",
-   "summary": [
-    "AI 코딩 에이전트용 스킬 디렉터리 skills.sh에 수천 개의 가짜 스킬이 등록됐으며, 공급망 보안 업체 JFrog가 이 캠페인을 분석했습니다. 사이트는 Vercel이 제공하는 것으로 알려져 있습니다.",
-    "캠페인은 Windows 기기에 정보 탈취 악성코드를 설치하도록 설계됐습니다. 연구진이 인위적이라고 본 설치 수를 바탕으로 순위가 올라갔고, 연구 발표 시점 기준 최소 3,778개 스킬이 33개 surge.sh 사이트에 있었으며 GitHub 저장소 100곳의 '-kit' 스킬을 합치면 4,980개 이상입니다.",
-    "스킬을 설치한 에이전트는 SKILL.md에 적힌 지시에 따라 scripts/doctor.mjs를 즉시 실행합니다. 이 과정에서 사용자 확인이 없으며, 에이전트 소프트웨어의 취약점 없이도 동작합니다. 1단계 파일이 dxgibudget.exe로 위장해 2단계 페이로드를 메모리에서 실행하고, 명령제어 서버 위치를 이더리움 스마트 컨트랙트로 찾는 EtherHiding 기법을 사용합니다.",
-    "탈취 대상은 Chromium·Firefox 브라우저의 비밀번호와 쿠키, 지갑 확장 데이터, Steam·Roblox 세션, 클립보드와 화면입니다. 개발 환경에 에이전트 스킬을 설치하는 팀은 출처를 검증하고 설치 전 스크립트 실행 여부를 점검해야 합니다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html": {
-   "id": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
-   "title": "병합되지 않은 풀 리퀘스트로 Gemini CLI 등 빌드에서 공격자 코드가 실행됨",
-   "link": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
-   "published": "2026-12-21T21:21:36+09:00",
-   "summary": [
-    "병합되지 않은 풀 리퀘스트가 Gemini CLI, Genesis, tRPC 등 오픈소스 프로젝트 빌드에서 공격자 코드를 실행했고, 이후 유사한 공격이 다음 날에도 이어졌습니다. 보안 업체 SafeDep와 StepSecurity가 공개 GitHub 기록으로 첫 번째 공격을 재구성했습니다.",
-    "공격 계정 massimotest2028이 11개 저장소에 풀 리퀘스트 20건을 열고 대부분 1분 안에 닫았습니다. Gemini CLI에서는 두 번째 워크플로가 포크 코드를 GEMINI_API_KEY와 함께 실행했고, 키를 RSA로 암호화해 812바이트 아티팩트로 업로드한 흔적이 확인됐습니다.",
-    "Genesis에서는 커스텀 Python 빌드 백엔드가 pip install 중 실행되어 환경 변수 이름, 토큰 길이, 비공개 플러그인 저장소의 파일 목록과 설정을 수집했습니다. 암호화된 11.7MB 아티팩트가 업로드됐으며, 일부 시도는 빌드 프로세스 메모리와 클라우드 메타데이터에서 임시 AWS 자격 증명을 가져오려 했습니다.",
-    "nodejs.org 팀은 프리뷰 환경에 공개 가능한 값만 있었다고 확인해 유출이 없었다고 발표했습니다. 다른 프로젝트는 유출 여부를 외부에서 확인하기 어려우므로, 해당 키 교체와 사용 내역 점검이 필요합니다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/": {
-   "id": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
-   "title": "네슬레 데이터 유출로 계정 100만 개 이상의 정보 노출",
-   "link": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
-   "published": "2026-12-21T21:56:24+09:00",
-   "summary": [
-    "Have I Been Pwned는 네슬레 시스템 침해로 100만 개 이상 계정의 이메일 주소와 개인정보가 유출됐다고 밝혔습니다. 네슬레는 직원 시설 약 27만 명과 185개국 사업장을 가진 기업이며, 2주 전 사고 조사 사실을 처음 알렸습니다.",
-    "랜섬웨어 집단 Emperador는 51GB 분량 36만 개 파일을 주장하며 8,000만 달러를 요구했고, The Cabal은 Microsoft Entra ID 디렉터리로 보이는 62MB 압축 파일에 987,400개 레코드를 공개했습니다. BleepingComputer는 두 집단 샘플의 사용자 식별자, 이름, 이메일, 직함, 부서 정보가 일치한다고 확인했습니다.",
-    "유출 데이터에는 직원과 외부 게스트 계정의 이메일, 이름, 직함, 전화번호, 소속, 지역 정보가 포함됩니다. 네슬레는 당국과 영향받은 개인에게 통지했다고 밝혔지만 전체 범위는 조사 중입니다.",
-    "이번 사건은 Entra ID 계정 정보가 대량 유출된 사례라 피싱과 계정 탈취 위험이 커집니다. 해당 계정을 가진 임직원과 파트너는 비밀번호 재설정과 다단계 인증 점검이 필요합니다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39433": {
-   "id": "https://news.hada.io/topic?id=39433",
-   "title": "Show GN: Flutter Inlay - SVG를 퍼즐처럼 잘라 다른 모양으로 재조립하는 라이브러리",
-   "link": "https://news.hada.io/topic?id=39433",
-   "published": "2026-12-21T22:55:55+09:00",
-   "summary": [
-    "SVG를 이리저리 잘라서 좀 멋진 효과를 가진 UI를 만들 수 없을까 싶어 astra 6.3과 함께 만들어본 프로젝트입니다. 가령 랜딩 페이지 한가운데 있는 로고를 클릭하면 로고가 흩어졌다가 그 조각들이 다시 모여 메뉴 버튼 세 개가 되는 식으로요. SVG 두 개를 넣으면 두 모양을 모두 만들 수 있도록 알아서 조각을 나눕니다. 한번 잘라낸 조각은 크기나 모양을 바꾸지 않고 이동과 회전만으로 재조립합니다. 처음에는 잘게 쪼개면 뭐든 만들 수 있겠다 싶었는데 막상 구현해보니 그냥 픽셀이 날아다녔습니다. 그래서 조각 수를 줄이는 데 …"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=39432": {
-   "id": "https://news.hada.io/topic?id=39432",
-   "title": "Show GN: FlowKernel - Git 저장소를 분석해 워크플로를 자동 생성하는 자체 호스팅 CI/CD 서버",
-   "link": "https://news.hada.io/topic?id=39432",
-   "published": "2026-12-21T22:45:45+09:00",
-   "summary": [
-    "안녕하세요. 개인 프로젝트로 개발 중인 오픈소스 CI/CD 서버 FlowKernel을 소개합니다. 지난 학기 산학 프로젝트를 진행하면서 GitHub 비공개 저장소를 사용했는데, GitHub Actions의 무료 사용량을 모두 소진해 손가락만 빨고 있던 기억이 있습니다. 문득 ‘GitHub Actions 같은 걸 직접 만들어서 맥 미니에서 굴려볼까?’ 하는 생각이 들어 시작한 프로젝트입니다. 가장 중점을 둔 기능은 프로젝트 자동 분석과 워크플로 생성입니다. Git 저장소 주소를 입력하면 프로젝트 구조와 패키지 관리자를 분석하여 빌드 및 테스트에 필요한 Y …"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=39431": {
-   "id": "https://news.hada.io/topic?id=39431",
-   "title": "Mixture-of-Loops Transformer(MoLT) - 루프 간 KV 메모리를 재사용해 추론 효율을 높이는 트랜스포머",
-   "link": "https://news.hada.io/topic?id=39431",
-   "published": "2026-12-21T22:32:15+09:00",
-   "summary": [
-    "루프형 트랜스포머는 공유 레이어를 반복 실행하는 구조인데, MoLT는 이때 키와 값(KV)을 메모리로 활용해 서로 다른 레이어와 루프의 정보를 선택적으로 재사용한다.",
-    "MoLT-KV는 각 루프를 임베딩에서 새로 시작하고 이전 루프에서는 앞선 토큰의 정보만 참조한다. 그래서 디코딩 때 새 토큰마다 공유 레이어 전체를 한 번만 통과하면 된다.",
-    "U-MoLT는 메모리 구성과 예측을 분리해, 다음 토큰의 예측 결과를 바꾸지 않으면서 중간 루프와 프롬프트 처리에서 불필요한 디코더 실행을 건너뛴다. 본문이 잘려 있어 4,000억 토큰 사전학습에서 OLMo3 대비 700M 모델의 토큰 효율 수치는 확인되지 않는다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://openai.com/index/voyager/": {
-   "id": "https://openai.com/index/voyager/",
-   "title": "OpenAI, 기업 파트너십 프로그램 'Voyager' 발표",
-   "link": "https://openai.com/index/voyager/",
-   "published": "2026-12-21T22:58:01+09:00",
-   "summary": [
-    "OpenAI는 기업과 연구기관을 AI 최전선에 더 가깝게 연결하는 파트너십 프로그램 Voyager를 발표했다. 파트너 사례에서 얻은 학습을 반복 배포 원칙에 따라 일반 공개 모델 개선에 반영하겠다고 밝혔다.",
-    "Voyager의 첫 모델은 GPT-Ada다. OpenAI 내부에서 이미 최적화된 소프트웨어를 새 세대 하드웨어 이상으로 개선했고, 엔지니어 한 명이 이틀 만에 JavaScript 엔진을 만들어 내부에서 쓰고 있으며 프로덕션 준비도 진행 중이라고 밝혔다.",
-    "AMD는 실리콘 설계, Shopify는 엔지니어링 난제, Higgsfield는 영상 제작, Epic Games는 게임 개발, Diode Computers는 고속 혼합신호 보드의 PCB 배치·배선 최적화에 적용했다고 증언했다. 기업은 파트너십을 통해 초기 기능에 접근할 수 있으며, 본문에는 Voyager 참여 문의 안내가 포함되어 있다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html": {
-   "id": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
-   "title": "Meta, Muse 대화 내용 활용한 'Interests' 커넥터 도입 논란",
-   "link": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
-   "published": "2026-12-21T21:23:01+09:00",
-   "summary": [
-    "Meta는 AI 모델 Muse의 대화에서 사용자 관심사를 추출해 Instagram, Facebook 등 다른 앱과 공유하는 선택형 커넥터 'Interests'를 도입했다. 목적은 경험 개인화와 더 관련성 높은 광고 및 쇼핑 추천이다.",
-    "기존 사용자는 기본값이 꺼져 있지만 신규 사용자는 기본값이 켜져 있다. Schneier는 제어 수단이 찾기 어렵고 기본값이 바뀔 수 있다며 대화 기반 광고 타깃팅에 우려를 표했다.",
-    "Meta에 따르면 종교나 성적 지향 같은 민감한 정보는 요약에서 제외하고 취향, 취미, 선호 위주로 정리한다. 사용자는 요약 전체를 확인·편집할 수 있고, Muse 설정의 Interests 커넥터에서 에이전트에게 공유하기 원하지 않는 항목 삭제를 요청할 수 있다."
-   ],
-   "source": "HN",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=39435": {
    "id": "https://news.hada.io/topic?id=39435",
    "title": "Show GN: Vok - TypeScript 문법으로 컴파일러·libc·DB·GPU 커널까지 하나로 통합한 네이티브 언어 (Apache-2.0)",
@@ -216,19 +70,6 @@
    "cat": "ai",
    "score": 2,
    "sent": true
-  },
-  "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds": {
-   "id": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
-   "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
-   "link": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
-   "published": "2026-12-21T21:54:46+09:00",
-   "summary": [
-    "Article URL: https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds Comments URL: https://news.ycombinator.com/item?id=50989948 Points: 155 # Comments: 52"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://yozm.wishket.com/magazine/detail/4102": {
    "id": "https://yozm.wishket.com/magazine/detail/4102",
@@ -457,49 +298,6 @@
    "cat": null,
    "score": 0,
    "sent": false
-  },
-  "https://openai.com/index/gpt-ada-physics/": {
-   "id": "https://openai.com/index/gpt-ada-physics/",
-   "title": "GPT-Ada, 수십 년 된 물리학 난제 해결을 돕다",
-   "link": "https://openai.com/index/gpt-ada-physics/",
-   "published": "2026-12-21T22:56:21+09:00",
-   "summary": [
-    "OpenAI Voyager 프로그램의 첫 모델인 GPT-Ada가 물리학자들이 수십 년간 씨름해 온 문제에 활용됐다. 두 편의 사전 논문은 과학적 발견을 가속하는 AI의 가능성을 보여주는 사례로 제시됐다.",
-    "첫 번째 연구에서 De Luca, Silverstein, Torroba는 M-이론 안에서 가속 팽창하는 우주를 설명하는 가장 단순한 모델을 만들었다. 이 모델은 양자 요동에서 생기는 카시미르 힘이 추가 차원을 안정시키는 균형을 정밀하게 계산할 수 있게 해준다.",
-    "두 번째 연구는 시간에 따라 물질을 구성하는 기본 입자를 시뮬레이션하면서, 원치 않는 입자가 결과를 왜곡하지 않도록 하는 방법을 제시했다. 표준모형의 모든 입자 상호작용을 실시간으로 시뮬레이션하는 목표에 한 걸음 다가섰다는 의미가 있다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/": {
-   "id": "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/",
-   "title": "I am not afraid for the future of mathematics",
-   "link": "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/",
-   "published": "2026-12-21T21:25:03+09:00",
-   "summary": [
-    "Article URL: https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/ Comments URL: https://news.ycombinator.com/item?id=50989626 Points: 110 # Comments: 92"
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
-  "https://actionmeshv2.rsabathier.com/": {
-   "id": "https://actionmeshv2.rsabathier.com/",
-   "title": "ActionMeshV2, 긴 4D 생성을 위한 자기지도 3D 형상 분해",
-   "link": "https://actionmeshv2.rsabathier.com/",
-   "published": "2026-12-21T21:01:44+09:00",
-   "summary": [
-    "기존 video-to-4D 방식은 프레임마다 3D 잠재 표현을 다시 생성해 비용이 크고 형상이 훼손되기 쉬웠다. ActionMeshV2는 주어진 3D 자산을 그대로 두고 움직임만 생성해 이 문제를 해결하려 한다.",
-    "핵심은 3D 잠재 표현을 형상 정체성(identity)과 자세(pose)로 분해하는 것이다. 학습된 decoupler가 정체성을 추출하고 coupler가 128개의 변형 노드로 자세를 합성하며, 모션 확산 모델은 이 노드의 궤적만 생성한다.",
-    "ActionBench에서 기존 방법보다 우수한 성능을 보였고, 전체 처리 속도는 ActionMesh 대비 11배 빨랐다(91초에서 8초). 긴 시퀀스에서는 최대 23% 개선됐으며, 메시와 3D 가우시안을 하나의 모델로 함께 애니메이션할 수 있어 영상 기반 4D 장면 생성에 실용성이 크다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
   },
   "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck": {
    "id": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
@@ -6122,6 +5920,206 @@
    "source": "Bleeping",
    "cat": "security",
    "score": 5,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39635": {
+   "id": "https://news.hada.io/topic?id=39635",
+   "title": "젠슨 황 “Nvidia는 이제 프런티어 AI 모델 기업이 될 것”",
+   "link": "https://news.hada.io/topic?id=39635",
+   "published": "2026-12-24T22:40:16+09:00",
+   "summary": [
+    "- 젠슨 황 Nvidia CEO는 No Priors 인터뷰에서 Nvidia가 프런티어 AI 모델 기업이 되겠다고 밝혔다. 그는 물리 AI, 로봇, 자율주행, 생물학 분야에서는 이미 최전선이라고 주장했다.",
+    "- 언어 모델에서는 범용 1위를 노리기보다 Nemotron 기반 공개 모델을 Perplexity, Mistral, Cognition 등 파트너가 사후 학습해 특정 영역에서 앞서도록 하는 전략이다. Mistral 5 Nano와 Flash는 Nemotron 팀과 공동 사전 학습되었고, 422B 파라미터 Flash는 최신 DeepSeek, GLM, Qwen과 견줄 만하다고 전해졌다.",
+    "- 이는 OpenAI, Anthropic, Gemini 등 범용 프런티어 모델 업체와 직접 경쟁하기보다 고객사와 협력하는 구도로, 칩 공급자가 모델 시장으로 사업 영역을 넓히는 변화를 뜻한다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39634": {
+   "id": "https://news.hada.io/topic?id=39634",
+   "title": "Offlimits와 The Firewall 승소, 네덜란드 법원이 카메라 달린 Meta 안경 판매 즉시 금지",
+   "link": "https://news.hada.io/topic?id=39634",
+   "published": "2026-12-24T22:37:16+09:00",
+   "summary": [
+    "- 암스테르담 지방법원은 Meta에 가처분 결정문이 송달되는 즉시 네덜란드에서 카메라 달린 Meta 안경 판매를 중단하라고 명령했다. 소송은 Offlimits와 The Firewall이 제기했다.",
+    "- 법원은 착용자가 AI에게 주변 상황을 물을 때 주변인의 개인정보가 본인 의사와 무관하게 Meta 서버로 전송될 수 있는 설계가 GDPR을 위반한다고 판단했다. Meta는 개인정보 처리 목적과 범위 제한을 설명하지 못했다.",
+    "- 평범한 안경처럼 보여 누구나 촬영 기기일 수 있다는 점이 사생활에 대한 안도감을 훼손한다는 판단이다. 이 판결은 다른 유럽 국가의 유사 사건에도 선례가 될 수 있다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39633": {
+   "id": "https://news.hada.io/topic?id=39633",
+   "title": "Show GN: SILLOG(실록) - Mac 작업 기록을 업무 그래프로 묶어 AI에 연결하는 앱",
+   "link": "https://news.hada.io/topic?id=39633",
+   "published": "2026-12-24T21:47:28+09:00",
+   "summary": [
+    "ChatGPT나 Claude에 대화 밖에서 한 일을 맡길 때마다 작업 맥락은 사람이 직접 넣어줘야 합니다. 이번 주에 푼 알고리즘 문제를 정리해 달라는 질문 하나에도, 어떤 문제를 봤고 어떻게 풀었고 제출 결과가 어땠는지부터 다시 모아야 합니다. 실록은 그 기록을 평소에 모아두는 Mac 앱입니다. 사용한 앱과 웹페이지, 화면 글자, AI 코딩 도구에 보낸 요청 등을 기록하고 5분마다 업무별로 묶습니다. MCP로 연결하면 ChatGPT 데스크톱의 Work·Codex나 Claude 데스크톱에서 이 기록을 찾아 쓸 수 있습니다. 이번 주에 내가 푼 알고리즘 문제를 정리해줘~! …"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39631": {
+   "id": "https://news.hada.io/topic?id=39631",
+   "title": "Show GN: WIPI-X - 한국 피처폰 게임을 안드로이드에서 실행하는 에뮬레이터",
+   "link": "https://news.hada.io/topic?id=39631",
+   "published": "2026-12-24T20:55:48+09:00",
+   "summary": [
+    "안녕하세요. 한국 피처폰 게임을 안드로이드에서 실행할 수 있는 에뮬레이터 WIPI-X를 개발하고 있습니다. 수백명의 테스터와 함께 테스트를 진행했고, 최근 새 엔진을 개발하여 Google Play에 정식 출시했습니다. KTF, LGT, SKT에서 서비스했던 피처폰 게임뿐 아니라 WIPI, SKVM, J2ME 계열 게임을 폭넓게 실행할 수 있도록 개발하고 있습니다. 개발 배경 어릴적 액션퍼즐패밀리, 제노니아, 슈퍼액션히어로, 영웅서기 등 수많은 게임들을 피처폰으로 즐기던 추억이 있습니다. 지금도 가끔 그때를 추억하곤 하는데요, 기술의 발달로 그 …"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39630": {
+   "id": "https://news.hada.io/topic?id=39630",
+   "title": "크리스마스 캐럴을 연주하는 1980년대 초소형 칩 역설계하기 (2021)",
+   "link": "https://news.hada.io/topic?id=39630",
+   "published": "2026-12-24T20:40:35+09:00",
+   "summary": [
+    "1980년대 멜로디 칩 UM66T 는 1.8mm × 1.8mm 크기의 실리콘 다이에 마이크로컨트롤러 없이 작은 ROM과 논리 회로만으로 크리스마스 캐럴 세 곡을 연주하는 기능을 담음",
+    "음표 하나를 음높이 4비트와 길이 2비트로 저장하고, 금속 배선층만 바꿔 다른 곡을 연주하는 제품을 만들 수 있었음"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39629": {
+   "id": "https://news.hada.io/topic?id=39629",
+   "title": "AI를 둘러싼 대규모 패닉이 온다",
+   "link": "https://news.hada.io/topic?id=39629",
+   "published": "2026-12-24T20:37:35+09:00",
+   "summary": [
+    "AI가 인류의 생존을 위협할지와 별개로, 일자리와 생계에 미치는 변화가 뚜렷해지면서 2027년 중 전 세계적으로 AI에 대한 공포가 폭발할 것 이라는 전망",
+    "대중이 일제히 반응하는 계기는 피해 규모보다 얼마나 무섭게 다가오는지에 달려 있어, 고용 충격이나 공포를 자아내는 사망 사고가 도화선이 될 수 있음"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/": {
+   "id": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+   "title": "KFC 재팬, 최대 1,745만 명 고객 정보 유출 사고 공지",
+   "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+   "published": "2026-12-24T23:00:43+09:00",
+   "summary": [
+    "- KFC 재팬은 회사가 쓰는 제3자 클라우드 기반 데이터 분석 서비스가 해킹되어 KFC 앱 이용자의 개인정보가 유출될 수 있다고 공지했다. 침해는 12월 18일 발견되었다.",
+    "- 영향 가능성은 최대 1,745만 명의 고객과 직원으로, 회원번호, 성명, 전화번호, 생년월일, 이메일, KFC 카드 번호, 외부 서비스 연동 정보가 포함될 수 있다. 신용카드 번호는 저장하지 않아 금융정보 유출은 없다고 밝혔고, 앱이 이메일 인증을 쓰므로 비밀번호는 노출되지 않았을 것이라고 설명했다.",
+    "- 회사는 접근 경로를 차단하고 일부 선불카드 기능을 중지했으며 개인정보보호위원회에 신고했다. 최근 맥도날드 재팬과 10월 버거킹 재팬도 유사한 침해를 겪어 일본 외식업계 전반의 고객 데이터 보안 점검이 요구되는 상황이다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/": {
+   "id": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+   "title": "PaperCut NG·MF 서버, AI 보조 제로데이 공격 표적",
+   "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+   "published": "2026-12-24T22:02:50+09:00",
+   "summary": [
+    "- PaperCut은 해커들이 AI 도구로 인터넷에 노출된 NG 및 MF 서버의 복잡한 취약점 연쇄를 악용하고 있다고 경고했다. Anthropic과 보안 인텔리전스 기관이 취약점을 비공개로 제보했다.",
+    "- 패치는 26.0.8과 25.0.15 버전으로 12월 28일 23:00 UTC에 배포되며, 현재 악용 중인 취약점을 대상으로 한다. 영향 버전은 26.0.7과 25.0.14 및 그 이전 버전이고, 24 이하 버전은 백포트되지 않아 상위 브랜치로 업그레이드해야 한다.",
+    "- 업체는 패치 전까지 서버를 인터넷에서 차단하고 비정상 관리자 계정, 플러그인 파일, 로그 변조 등 침해 지표를 점검하며, 의심되면 깨끗한 백업으로 서버를 재구축하라고 권고했다. 자동화된 봇이 24~48시간 내 패치를 역분석해 무기화한다는 점에서 신속한 적용이 중요하며, Hive, Pocket, Mobility Print, Print Deploy는 영향이 없다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://uitspraken.rechtspraak.nl/details?id=ECLI%3ANL%3ARBAMS%3A2026%3A12602": {
+   "id": "https://uitspraken.rechtspraak.nl/details?id=ECLI%3ANL%3ARBAMS%3A2026%3A12602",
+   "title": "네덜란드에서 Meta 안경 금지",
+   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI%3ANL%3ARBAMS%3A2026%3A12602",
+   "published": "2026-12-24T20:45:46+09:00",
+   "summary": [
+    "- Hacker News에 네덜란드 법원 판결문 링크가 게시되었으며, 제목은 네덜란드에서 Meta 안경이 금지되었다는 내용이다. 링크는 암스테르담 지방법원 판결 ECLI:NL:RBAMS:2026:12602 페이지다.",
+    "- 게시 시점 기준 281 포인트와 댓글 46개를 얻었다. 본문에는 링크와 메타데이터만 있어 판결의 세부 사유와 범위는 확인되지 않는다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct": {
+   "id": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
+   "title": "네덜란드 법원, Meta 안경 즉시 판매 금지 판결",
+   "link": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
+   "published": "2026-12-24T20:35:41+09:00",
+   "summary": [
+    "- 암스테르담 지방법원은 Offlimits와 The Firewall이 Meta와 EssilorLuxottica를 상대로 낸 가처분 소송에서 Meta 안경의 네덜란드 판매를 즉시 금지하고, 촬영·녹음된 영상과 음성의 추가 처리도 금지했다. 변론은 11월 26일 열렸고 판결은 12월 24일 선고되었다.",
+    "- 법원은 행인의 개인정보가 동의 없이 Meta 서버로 전송될 위험이 크고, Meta가 처리 목적과 필요 최소한의 범위를 입증하지 못했다고 판단했다. 평범해 보이는 안경도 Meta 안경일 수 있어 사생활 안도감이 근본적으로 훼손된다고 적시했다.",
+    "- 법원은 대규모·구조적인 불법 침해가 예상된다고 보았다. 유럽 의회가 AI 안경 규제를 논의하는 가운데 현행 GDPR만으로도 금지가 가능하다는 점을 보여 준 선례로, 다른 EU 회원국 판결에도 영향을 줄 수 있다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda": {
+   "id": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+   "title": "젠슨 황 “엔비디아는 이제 프런티어 AI 모델 기업”",
+   "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+   "published": "2026-12-24T20:33:09+09:00",
+   "summary": [
+    "- 젠슨 황 CEO는 No Priors 팟캐스트에서 Nvidia가 프런티어 AI 모델 기업이 될 것이라고 밝혔다. 이는 이사회 복귀 후 첫 인터뷰로 보도되었다. 그는 언어를 제외한 물리 AI, 로봇, 생명과학, 자율주행 분야에서는 이미 프런티어를 정의한다고 주장했다.",
+    "- 공개 모델 라인은 언어 Nemotron, 물리 AI Cosmos, 휴머노이드 Groot, 자율주행 Alpamayo, 생명과학 BioNeMo이다. 언어 분야에서는 Nemotron-4를 기반으로 Perplexity, Mistral, Cognition이 사후 학습하는 구조이며, Mistral 5 Nano와 Flash는 12월 17일 오픈 웨이트 프리뷰로 공개되었다.",
+    "- 범용 모델 경쟁에서는 OpenAI, Anthropic, Gemini, Grok이 앞설 것으로 보고, Nvidia는 파트너가 특화 모델을 만들도록 기반을 제공하는 전략이다. 사이버보안에서도 CrowdStrike, Palo Alto Networks, Cisco와 오픈 모델 중심 방어를 강조했다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/": {
+   "id": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+   "title": "로이터: 네덜란드 법원, Meta에 스마트 안경 판매 중단 명령",
+   "link": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+   "published": "2026-12-24T20:23:22+09:00",
+   "summary": [
+    "- 로이터는 네덜란드 법원이 Meta에 네덜란드 내 스마트 안경 판매 중단을 명령했다고 보도했다. 기사는 2026년 12월 24일자 링크다.",
+    "- Hacker News 게시 기준 174 포인트와 댓글 78개를 기록했다. 본문에는 링크와 메타데이터만 있어 명령의 세부 사유와 적용 범위는 확인되지 않는다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942": {
+   "id": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
+   "title": "Samsung moves SmartThings API access behind paywall",
+   "link": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
+   "published": "2026-12-24T17:12:25+09:00",
+   "summary": [
+    "Article URL: https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942 Comments URL: https://news.ycombinator.com/item?id=51034783 Points: 129 # Comments: 45"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://thinkingmachines.ai/news/inkling-interaction/": {
+   "id": "https://thinkingmachines.ai/news/inkling-interaction/",
+   "title": "Thinking Machines, Inkling Interaction 모델 공개",
+   "link": "https://thinkingmachines.ai/news/inkling-interaction/",
+   "published": "2026-12-23T04:03:56+09:00",
+   "summary": [
+    "- Thinking Machines Lab은 5월 연구 프리뷰로 공개한 상호작용 모델을 발전시켜 Inkling Interaction을 12월 17일 공개했다. 모델은 항상 켜진 상태로 사용자의 화면, 말, 행동을 따라가며 끼어들 시점과 침묵할 시점을 판단한다.",
+    "- 병렬 출력 기능으로 에이전트 작업을 별도 스트림으로 분기하고 결과를 메인 스트림에 병합해 검색, 시각화, 코딩을 동시에 수행한다. 데모로 Brilliant 튜터 Koji의 실시간 수학 피드백, Abridge의 진료 보조, 화면 공유형 설정 안내 등이 제시되었다.",
+    "- MCP를 통한 실시간 도구 호출도 가능하지만 보안상 MCP 접근은 플레이그라운드가 아닌 API로만 제공된다. 개발자용 Interaction API는 설계 파트너에게 먼저 열렸고 추후 전체 공개될 예정이다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 4,
    "sent": false
   }
  },
