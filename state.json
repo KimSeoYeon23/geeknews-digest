@@ -157,21 +157,6 @@
    "score": 0,
    "sent": false
   },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210386": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210386",
-   "title": "[김승주 교수 칼럼] AI 해킹의 시대, 우리 전자정부도 프로그래밍 언어부터 바꿔야 한다",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210386",
-   "published": "2026-12-21T09:05:48+09:00",
-   "summary": [
-    "AI를 활용한 취약점 탐색과 공격이 빨라지면서 사후 패치 중심의 보안 방식만으로는 대응이 어려워졌고, 취약점이 애초에 생기지 않도록 설계하는 접근이 필요해졌다는 문제의식으로 글이 시작된다.",
-    "Rust는 C/C++ 수준의 성능을 내면서 버퍼 오버플로, Use-After-Free, Double Free 같은 메모리 취약점을 언어 차원에서 막는다. 마이크로소프트와 구글 분석에서 보안 취약점의 약 70%가 메모리 안전성 문제와 관련되었다는 점이 근거로 제시된다. 다만 접근제어 오류나 인증·인가의 논리적 결함까지 막지는 못한다.",
-    "앤트로픽의 연구용 언어 Rattle은 Rust와 유사한 문법에 정형검증을 결합해 조건을 수학적으로 명세하고 증명하도록 설계되었다. 애플은 2026년 5월 corecrypto의 ML-KEM과 ML-DSA를 5만 단계 이상의 증명으로 검증했다. 이에 글쓴이는 전자정부 개발에서 메모리 안전 언어 우선 채택, 핵심 보안 기능의 정형검증 요구, 발주·검수 시 보안 속성 입증 요구를 제안한다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=39404": {
    "id": "https://news.hada.io/topic?id=39404",
    "title": "내부 모델 사용 중 발생한 예상 밖의 목표 이탈",
