@@ -1,134 +1,5 @@
 {
  "items": {
-  "https://yozm.wishket.com/magazine/detail/4102": {
-   "id": "https://yozm.wishket.com/magazine/detail/4102",
-   "title": "초보 AX 담당자가 놓치는 AX 순서: 유통 회사 8곳 사례",
-   "link": "https://yozm.wishket.com/magazine/detail/4102",
-   "published": "2026-12-22T01:01:16.737339+09:00",
-   "summary": [
-    "판매 한 건을 ERP, 엑셀 등 다섯 곳에 다시 적습니다.",
-    "누구도 계산이 틀리지 않았는데, 같은 달 매출이 기준마다 다릅니다."
-   ],
-   "source": "요즘IT",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://yozm.wishket.com/magazine/detail/4101": {
-   "id": "https://yozm.wishket.com/magazine/detail/4101",
-   "title": "피클부터 버드까지, 요즘 쏟아지는 AI 에이전트 6개 총정리",
-   "link": "https://yozm.wishket.com/magazine/detail/4101",
-   "published": "2026-12-22T01:01:16.737339+09:00",
-   "summary": [
-    "AI 에이전트는 챗봇과 달리 메일, 캘린더, 쇼핑몰에 연결해 예약과 주문을 직접 처리하고, 앱을 닫은 뒤에도 일을 이어갑니다. 12월 한 달 사이 피클, 오픈AI 닷츠, 메타 뮤즈, 앤트로픽 클로드 듀엣, 구글 제미나이 에이전트, 네이버 버드가 차례로 나왔습니다. 여섯 에이전트 모두 결제나 메일 발송 같은 되돌릴 수 없는 작업에는 이용자 승인을 받도록 설계됐습니다.",
-    "피클은 전화를 대신 걸어주는 것이 강점으로, 10월 중순 시범 서비스를 시작했고 한국에서는 모든 계정이 무료입니다. 와이즈앱·리테일 추정으로 12월 15일 하루 이용자는 약 150만 명이며, 통신 3사가 고객센터 상담을 막고 네이버가 블로그 작성과 로그인 연동을 차단하는 등 제약도 생겼습니다. 디지털데일리 기자는 KTX 한 장 예매에 약 20분이 걸렸다고 평가했습니다.",
-    "닷츠는 플러스(월 20달러) 이상 유료 이용자가 쓸 수 있고, 올리브영, 무신사, 컬리, 교보문고 등 8곳과 연동해 상품 검색과 장바구니 담기를 해줍니다. 메타 뮤즈는 인스타그램과 메타 계정 센터로 연결되며 18세 이상만 쓸 수 있고, 유료 요금은 월 20달러와 월 100달러 두 종류입니다. 뮤즈의 하루 이용자는 약 58만 명으로 집계됐습니다."
-   ],
-   "source": "요즘IT",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://yozm.wishket.com/magazine/detail/4100": {
-   "id": "https://yozm.wishket.com/magazine/detail/4100",
-   "title": "OpenCode는 왜 Tauri 대신 Electron을 선택했나",
-   "link": "https://yozm.wishket.com/magazine/detail/4100",
-   "published": "2026-12-22T01:01:16.737339+09:00",
-   "summary": [
-    "OpenCode는 터미널 기반 AI 코딩 에이전트의 데스크톱 앱을 2026년 5월 Tauri에서 Electron으로 바꿨습니다. 두 버전은 v1.14.33(5월 2일)과 v1.14.34(5월 4일)로 이틀 차이이며, 측정은 2026년 11월 23일 리눅스 VM에서 진행했습니다. Tauri는 시스템 웹뷰를 쓰기 때문에 리눅스에서는 WebKitGTK를 따로 설치해야 실행됐습니다.",
-    "번들 크기는 Electron이 확실히 큽니다. .deb 파일은 73.6MB에서 106.3MB로 45% 늘었고, 설치 후 크기는 202MB에서 394MB로 약 2배가 됐습니다. 대부분은 번들된 Chromium이 차지합니다. 반면 Electron은 내장 Node로 서버를 실행해 별도 설치가 필요 없습니다.",
-    "시작 시간은 측정 구간에 따라 달랐습니다. 데스크톱 창이 뜨는 데는 Tauri가 평균 1.06초, Electron이 6.01초로 Tauri가 빠릅니다. 반면 서버 준비는 Tauri 4.60초, Electron 3.03초로 Electron이 빠르고, TUI 프롬프트는 6.61초와 6.67초로 거의 같습니다. OpenCode가 밝힌 이전 이유 중 렌더링 불일치는 리눅스 실측만으로는 검증되지 않아 맥과 윈도우 비교가 더 필요합니다."
-   ],
-   "source": "요즘IT",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39443": {
-   "id": "https://news.hada.io/topic?id=39443",
-   "title": "집에 protobuf 있잖아 - C23 구조체에서 직렬화와 역직렬화 코드 생성하기",
-   "link": "https://news.hada.io/topic?id=39443",
-   "published": "2026-12-22T02:02:08+09:00",
-   "summary": [
-    "멀티플레이어 게임의 네트워크 메시지를 별도 언어로 다시 정의하지 않고, C23 구조체 에서 직렬화와 역직렬화 코드를 자동 생성하는 도구를 개발함",
-    "컴파일러가 알 수 없는 속성을 무시하는 C23 규칙을 활용해 사용자 정의 속성 으로 요청, 응답, 배열의 구조를 지정함"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=39442": {
-   "id": "https://news.hada.io/topic?id=39442",
-   "title": "뇌, 로봇 엄지손가락 ‘Third Thumb’에 거의 즉시 적응한다는 연구 결과",
-   "link": "https://news.hada.io/topic?id=39442",
-   "published": "2026-12-22T01:37:38+09:00",
-   "summary": [
-    "케임브리지대가 100명 이상을 대상으로 실험한 결과, 뇌는 처음 착용한 로봇 엄지손가락의 감각 정보를 기존 신체 지도에 거의 즉시 통합 할 수 있었음",
-    "Third Thumb에는 촉각 센서가 없지만 , 뇌는 장치와 손의 피부가 맞닿는 부위를 통해 자연스럽게 전달되는 감각 신호를 활용함"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=39441": {
-   "id": "https://news.hada.io/topic?id=39441",
-   "title": "Anthropic은 인류가 누려 온 행운에 종지부를 찍으려 한다",
-   "link": "https://news.hada.io/topic?id=39441",
-   "published": "2026-12-22T01:34:37+09:00",
-   "summary": [
-    "인류가 대규모 언어 모델 (LLM)을 발명할 수 있었던 건 수많은 작은 선택이 맞아떨어진 행운이었음",
-    "전 세계적으로 과학 연구를 공개하고 공유하는 문화 가 자리 잡지 않았다면 트랜스포머는 탄생하지 못했을 수도 있음"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/": {
-   "id": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
-   "title": "LastPass, 마스터 비밀번호와 MFA 코드를 노리는 새로운 피싱 공격 경고",
-   "link": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
-   "published": "2026-12-22T01:01:21+09:00",
-   "summary": [
-    "LastPass는 보안 알림을 가장한 메시지로 마스터 비밀번호와 다단계 인증(MFA) 코드를 노리는 피싱 캠페인을 경고했다. 연구진은 이 캠페인을 LimoLane으로 추적하며, 이전 공격인 DontCallMeBaby와 같은 운영자의 소행으로 중간 수준의 확신을 두고 보고 있다.",
-    "캠페인은 2026년 12월 16일 시작됐으며, 침해된 정상 이메일 계정에서 발송되어 스팸 필터를 우회하기 쉽다. 가짜 알림은 비밀번호 변경, 계정 복구, MFA 비활성화, 비상 접근 요청, 무단 금고 접근을 사칭하고, 링크는 오래된 두 비즈니스 도메인의 하위 도메인을 사용한다.",
-    "피해자는 가짜 Cloudflare 확인 화면을 거쳐 my[.]lastpass[.]co[.]com의 로그인 페이지로 이동하며, 입력한 마스터 비밀번호와 일회용 인증 코드는 실시간으로 정상 LastPass 서비스에 전달된다. 이용자는 보안 알림 링크를 피하고 직접 접속해 확인하며, FIDO2 보안키나 패스키 같은 피싱 저항성 MFA를 사용하는 것이 권장된다. 정보를 입력했다면 다른 기기에서 비밀번호를 바꾸고 모든 세션을 종료해야 한다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://pi.dev/roam": {
-   "id": "https://pi.dev/roam",
-   "title": "Pi Roam",
-   "link": "https://pi.dev/roam",
-   "published": "2026-12-22T02:05:56+09:00",
-   "summary": [
-    "Article URL: https://pi.dev/roam Comments URL: https://news.ycombinator.com/item?id=50993391 Points: 141 # Comments: 39"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck": {
-   "id": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-   "title": "Microduck, Isaac Sim과 Jetson Orin Nano로 프롬프트에서 동작까지: 에이전트 제어",
-   "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-   "published": "2026-12-22T02:08:49+09:00",
-   "summary": [
-    "NVIDIA Isaac Sim 6.2.0이 Microduck의 네이티브 API를 지원해, 실제 로봇과 같은 인터페이스로 시뮬레이션에서 로봇 애플리케이션을 개발하고 테스트할 수 있게 됐다. 이 튜토리얼은 텍스트 요청과 카메라 관찰을 해석해 로봇을 제어하는 에이전트 앱을 만드는 과정을 다룬다.",
-    "Jetson Orin Nano Super에서 에이전트 앱과 Pollen 로봇 컨트롤러를 실행하고, Linux GPU 워크스테이션에서는 Newton Physics 엔진과 Isaac Sim으로 Microduck과 환경을 시뮬레이션한다. 이 하드웨어 인 더 루프 구성으로 실제 타깃 하드웨어에서 동일 작업을 반복 평가할 수 있다.",
-    "언어 이해와 도구 선택에는 Nemotron 3.5 Bolt E2B 2GB를, 카메라 영상에서 객체를 식별하는 시각언어모델에는 NVIDIA Cosmos 3 Edge를 사용한다. 실제 로봇을 투입하기 전에 시뮬레이션에서 안전하게 검증할 수 있다는 점이 실무적 이점이다."
-   ],
-   "source": "HF",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
   "https://www.dailysecu.com/news/articleView.html?idxno=210415": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210415",
    "title": "랜섬웨어 조직 ‘엠페라도르’, 보안제품 무력화 도구 활용…글로벌 기업 60곳 이상 공격 주장",
@@ -6075,6 +5946,90 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 5,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html": {
+   "id": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+   "title": "PaperCut, 인터넷 노출 NG/MF 서버 겨냥 AI 생성 공격 경고",
+   "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+   "published": "2026-12-25T01:02:30+09:00",
+   "summary": [
+    "PaperCut은 공격자들이 AI 도구로 인터넷에 노출된 PaperCut NG/MF 서버를 겨냥한 정교한 다단계 공격을 설계하고 있다고 사전 경고했다. 이 정보는 보안 인텔리전스 그룹과 Anthropic 보안 연구소의 분석을 근거로 한다.",
+    "PaperCut은 Anthropic 연구소와 외부 보안 전문가가 찾아낸 공격 체인에 대한 수정을 마련했으며, PaperCut NG/MF 26.0.8과 25.0.15를 2026년 12월 28일 23시(UTC)에 배포할 예정이다. 공격은 연말 연휴를 노리고 있으며, 자동화된 봇이 패치를 24~48시간 안에 역공학해 무기화하는 것으로 보고됐다.",
+    "수정 전까지는 인터넷 노출 서버를 망에서 분리하라고 권고했다. 침해 지표로는 알 수 없는 관리자 또는 사용자 계정, 관리자 권한 변경, server/lib-ext 폴더의 미확인 플러그인, 누락되거나 수정된 server.log, 원인 불명의 서비스 재시작, 애플리케이션 서버에서 미확인 IP로의 아웃바운드 연결이 제시됐다.",
+    "24 이하 버전에는 수정 사항을 백포트하는 것이 기술적으로 어려워, 가능한 한 빨리 26 버전으로 업그레이드한 뒤 새 릴리스를 적용하라고 안내했다. 같은 해 9월에도 러시아어권 공격자가 CVE-2026-81578과 CVE-2026-82078을 악용해 수백 개 인스턴스를 AI 에이전트 군집으로 침투한 사례가 있어 실무자는 패치 준비를 서둘러야 한다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.ycombinator.com/item?id=51039205": {
+   "id": "https://news.ycombinator.com/item?id=51039205",
+   "title": "Merry Christmas!",
+   "link": "https://news.ycombinator.com/item?id=51039205",
+   "published": "2026-12-25T00:58:26+09:00",
+   "summary": [
+    "Virtual UM66T -- melody ROM dump (reconstruction) Source: Ken Shirriff, 'Reverse-engineering a tiny 1980s chip that plays Christmas tunes' Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half) w00: 000100 START/loop code w01: 011100 E5 eighth Jingle Bells w02: 011100 E5 eighth w03: 011101 E5 quarter w04: 011100 E5 eighth w05: 011100 E5 eighth w06: 011101 E5 quarter w07: 0…"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/": {
+   "id": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+   "title": "The Hackintosh Is Back",
+   "link": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+   "published": "2026-12-25T00:42:51+09:00",
+   "summary": [
+    "Article URL: https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/ Comments URL: https://news.ycombinator.com/item?id=51039008 Points: 120 # Comments: 52"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/": {
+   "id": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
+   "title": "Rust 1.101.0",
+   "link": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
+   "published": "2026-12-24T23:10:34+09:00",
+   "summary": [
+    "Article URL: https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/ Comments URL: https://news.ycombinator.com/item?id=51037898 Points: 108 # Comments: 13"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://loyal.ai/puli1.5": {
+   "id": "https://loyal.ai/puli1.5",
+   "title": "Loyal Puli 1.5",
+   "link": "https://loyal.ai/puli1.5",
+   "published": "2026-12-24T22:33:24+09:00",
+   "summary": [
+    "Article URL: https://loyal.ai/puli1.5 Comments URL: https://news.ycombinator.com/item?id=51037432 Points: 113 # Comments: 33"
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://fedemagnani.github.io/llm/2026/12/07/ugly-but-fast-dot-product.html": {
+   "id": "https://fedemagnani.github.io/llm/2026/12/07/ugly-but-fast-dot-product.html",
+   "title": "Ugly (But Fast) 내적: 누산기 분할로 11.7배 빨라지는 이유",
+   "link": "https://fedemagnani.github.io/llm/2026/12/07/ugly-but-fast-dot-product.html",
+   "published": "2026-12-23T06:57:43+09:00",
+   "summary": [
+    "내적은 메모리 바운드 연산이라 메모리에서 데이터를 읽는 속도가 성능을 좌우한다. 저자는 5,120개 f32 원소 벡터에서 단순한 Rust 내적이 Apple M4 Pro에서 약 4.2 GFLOP/s에 그친다고 측정했다.",
+    "단순 구현은 ((a+b)+c)+d 형태의 하나의 긴 의존 사슬이라 LLVM이 자동 벡터화하지 못하고 CPU도 파이프라이닝하기 어렵다. 부동소수점 덧셈은 결합법칙이 성립하지 않으므로 이 순서를 바꿀 수 없다.",
+    "TOT_LANES를 16으로 두고 16개의 독립 누산기로 나누면 (a+b)+(c+d) 같은 독립 사슬이 생겨 자동 벡터화와 파이프라이닝이 가능해지고, 처리량이 49.7 GFLOP/s로 약 11.7배 빨라진다.",
+    "누산기를 더 늘리는 이득은 메모리 대역폭 한계, 레지스터 스필, 누산기 수평 합산 비용에 부딪히면 사라진다. 이 글은 Hacker News에서 102점과 댓글 28개를 얻었다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 3,
    "sent": false
   }
  },
