@@ -1,76 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=39435": {
-   "id": "https://news.hada.io/topic?id=39435",
-   "title": "Show GN: Vok - TypeScript 문법으로 컴파일러·libc·DB·GPU 커널까지 하나로 통합한 네이티브 언어 (Apache-2.0)",
-   "link": "https://news.hada.io/topic?id=39435",
-   "published": "2026-12-21T23:46:37+09:00",
-   "summary": [
-    "자체 호스팅 LLVM 컴파일러 + 자체 Linux libc: TS 문법으로 네이티브 컴파일하며 2단계 LLVM 고정"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html": {
-   "id": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
-   "title": "Oracle 치명적 DB 취약점, 위챗 제로클릭 공격, Microsoft 365 브랜드 스푸핑 등 주간 보안 동향",
-   "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
-   "published": "2026-12-22T00:10:41+09:00",
-   "summary": [
-    "Oracle 데이터베이스의 치명적 취약점 CVE-2026-127507(별칭 Oracle24Shell)이 패치됐습니다. 데이터베이스 사용자명과 비밀번호 없이 원격 코드 실행이 가능한 결함으로, 2002년 출시된 Oracle Database 9.2.0.1까지 거슬러 올라갑니다. 위협 인텔리전스 업체 Lupovis는 51개 이상 IP에서 이 취약점을 노린 탐색 시도를 확인했지만 성공 사례는 보고되지 않았습니다.",
-    "Citizen Lab은 위챗과 웨이신 안드로이드 앱을 겨냥한 제로클릭 원격 코드 실행 익스플로잇 BADFRIEND를 공개했습니다. 이스라엘 스파이웨어 업체 Candiru와 연관된 것으로 추정되며, 취약점 6개를 연쇄로 사용합니다. 피해자는 WeChat 앱을 열기만 하면 되고, 이스라엘, 핀란드, 중국, 예멘의 전화번호가 공격 대상이었습니다.",
-    "Microsoft 365의 결함으로 GitHub, Cisco, Accenture, Hilton 등 100여 개 브랜드를 사칭한 메일이 이메일 인증 검사를 우회해 수신함에 도달했습니다. Guardio가 SoftSeal이라 명명한 수개월간의 캠페인으로, 공격자가 소유하지 않은 도메인의 메시지를 Microsoft가 릴레이하도록 속였습니다. 기업은 이메일 인증 설정을 점검하고 관련 패치를 적용해야 합니다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/": {
-   "id": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
-   "title": "Coinbase, 신원확인 업체 AU10TIX 해킹으로 고객 KYC 정보 유출",
-   "link": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
-   "published": "2026-12-22T00:26:55+09:00",
-   "summary": [
-    "가상자산 거래소 Coinbase의 고객 KYC(본인확인) 정보가 신원확인 서비스 업체 AU10TIX 해킹으로 유출됐습니다. AU10TIX는 12월 5일 자사 플랫폼의 취약점이 악용됐다고 밝혔고, Coinbase는 AU10TIX가 11월 25일 침해를 발견했다고 설명했습니다.",
-    "텍사스 법무장관실 신고에 따르면 17,382명의 텍사스 주민 정보가 접근됐습니다. 유출 항목은 이름, 정부 발급 신분증 번호와 생년월일, 신분증 이미지와 본인 사진 링크이며, Coinbase는 자사 시스템이 침해되지 않았다고 강조했습니다.",
-    "사회보장번호, 카드와 계좌번호, 비밀번호 등 계정에 직접 접근할 정보는 확인되지 않았습니다. 다만 신원 도용이나 계정 개설, 피싱 메시지의 정교화에 악용될 수 있어 이용자는 Coinbase를 사칭한 연락을 경계해야 합니다. 이번 사건은 2025년 이후 이어진 Coinbase 보안 사고의 연장선입니다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/": {
-   "id": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
-   "title": "인포스틸러가 탈취한 비밀번호가 감염 이후에도 오래 살아남는 이유",
-   "link": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
-   "published": "2026-12-22T00:01:11+09:00",
-   "summary": [
-    "인포스틸러로 탈취된 비밀번호는 감염을 치료한 뒤에도 수개월에서 수년간 악용될 수 있습니다. 독일 DEUTZ AG의 엔진 진단 소프트웨어 SerDia 업데이트 채널이 공급망 공격에 쓰였고, Microsoft Threat Intelligence는 수백 개 기업의 1,000대 이상 장비가 영향을 받았다고 밝혔습니다.",
-    "탈취 대상에는 저장된 브라우저 비밀번호, 세션 쿠키, Windows 자격 증명 관리자 데이터, SSH 키, 클라우드 자격증명, VPN 설정이 포함됐습니다. Outpost24 2026 보고서가 분석한 3,150만 건의 노출 자격증명 중 인포스틸러에서 직접 나온 것은 3% 미만이지만, 조사 대상 조직의 72%에서 이런 자격증명이 발견됐습니다.",
-    "Mandiant는 Snowflake 공격에 사용된 계정의 최소 79.7%가 이전에 노출된 이력이 있었고, 가장 이른 감염은 2020년 11월까지 거슬러 올라간다고 분석했습니다. 2026년 6월 IGN의 트위치 채널이 해킹된 사례처럼 유출 자격증명은 재설정하기 전까지 계속 유효하므로, 기업은 즉시 비밀번호를 바꾸고 다중인증을 도입해야 합니다. Verizon DBIR은 탈취된 자격증명이 침해 사고의 44.7%에 관여했다고 밝혔습니다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://simmsreeve.com/blog/lucky/": {
-   "id": "https://simmsreeve.com/blog/lucky/",
-   "title": "Anthropic Wants to End Humanity's Good Fortunes",
-   "link": "https://simmsreeve.com/blog/lucky/",
-   "published": "2026-12-21T23:47:45+09:00",
-   "summary": [
-    "Article URL: https://simmsreeve.com/blog/lucky/ Comments URL: https://news.ycombinator.com/item?id=50991352 Points: 209 # Comments: 79"
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
   "https://yozm.wishket.com/magazine/detail/4102": {
    "id": "https://yozm.wishket.com/magazine/detail/4102",
    "title": "초보 AX 담당자가 놓치는 AX 순서: 유통 회사 8곳 사례",
@@ -157,66 +86,6 @@
    "score": 2,
    "sent": true
   },
-  "https://news.hada.io/topic?id=39440": {
-   "id": "https://news.hada.io/topic?id=39440",
-   "title": "방글라데시 여러 은행, 사이버공격 위험에 대응해 디지털 서비스 중단",
-   "link": "https://news.hada.io/topic?id=39440",
-   "published": "2026-12-22T00:54:40+09:00",
-   "summary": [
-    "방글라데시 여러 은행이 사이버공격에 대비해 디지털 뱅킹 서비스를 일시 중단하거나 제한하면서 온라인 결제와 금융 거래에 차질이 생겼다. Sonali Bank는 온라인 결제 관련 서비스를 전면 중단했지만 핵심 은행 시스템(CBS)과 내부 업무 시스템은 계속 운영하고 있다.",
-    "City Bank와 United Commercial Bank(UCB)는 별도 공지 전까지 디지털 뱅킹과 전자상거래 결제를 중단했다. 반면 City Bank의 ATM과 POS 거래는 정상적으로 이용할 수 있어 서비스별로 영향 범위가 다르다.",
-    "Bangladesh Development Bank(BDBL)에서는 고객 계좌 최소 6개가 사이버공격의 표적이 됐다. 금융기관 전반에 위협이 현실화된 만큼, 이용자는 온라인 거래 시 계정 보안을 강화하고 은행의 공지를 확인할 필요가 있다."
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39439": {
-   "id": "https://news.hada.io/topic?id=39439",
-   "title": "yubikey-agent, 이제 양자 내성 SSH 키 지원",
-   "link": "https://news.hada.io/topic?id=39439",
-   "published": "2026-12-22T00:51:41+09:00",
-   "summary": [
-    "yubikey-agent v0.2.0은 기존 YubiKey 4/5와 출시 예정인 YubiKey 6에서 양자 내성 SSH 키를 생성하고, 서버별로 가장 안전한 키를 선택하도록 안내한다. 양자 컴퓨터 위협에 대비한 SSH 인증 체계 전환을 돕는 것이 목적이다.",
-    "하드웨어와 OpenSSH 버전에 따라 지원하는 키 유형이 달라, 기존의 단일 P-256 키 대신 여러 유형의 키를 생성하는 방식으로 바뀌었다. 하이브리드 키를 사용해 기존 YubiKey에서는 타원곡선 연산을, YubiKey 6에서는 양자 내성 알고리듬인 ML-DSA 연산을 하드웨어에서 처리한다.",
-    "하드웨어에서 처리하지 않는 쪽의 개인 키는 PIV 토큰에 암호화해 저장하며, PIN 보호와 YubiKey 터치로 로그인을 승인하는 구조다. 관리자는 서버 환경에 맞는 키 유형을 확인해 단계적으로 도입하는 것이 좋다."
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39438": {
-   "id": "https://news.hada.io/topic?id=39438",
-   "title": "Meta, 사용자가 Muse와 나눈 대화를 엿본다",
-   "link": "https://news.hada.io/topic?id=39438",
-   "published": "2026-12-22T00:48:40+09:00",
-   "summary": [
-    "Meta가 AI 서비스 Muse와의 대화에서 파악한 사용자의 관심사를 Instagram과 Facebook에 공유하는 Interests 커넥터를 도입했다. 이는 AI 대화 내용이 소셜 서비스의 개인화에 활용되는 구조라는 점에서 프라이버시 논란의 소지가 있다.",
-    "공유된 관심사를 바탕으로 콘텐츠와 쇼핑 추천을 개인화하고 맞춤형 광고를 노출한다. 관심사 공유는 선택 사항이지만 기본 설정은 기존 사용자에게는 꺼짐, 신규 사용자에게는 켜짐으로 설정되어 있다.",
-    "Meta에 따르면 관심사 요약에는 취향, 취미, 선호도가 담기며 종교적 신념이나 성적 지향 같은 민감한 개인정보는 포함되지 않는다. 사용자는 요약을 확인하고 수정할 수 있지만 설정 위치가 앞으로 찾기 어려워질 수 있어, 직접 설정을 점검할 필요가 있다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39437": {
-   "id": "https://news.hada.io/topic?id=39437",
-   "title": "OpenAI Voyager 발표 - 기업과 연구기관의 난제 해결에 최신 AI 모델을 활용하는 협력 프로그램",
-   "link": "https://news.hada.io/topic?id=39437",
-   "published": "2026-12-22T00:45:41+09:00",
-   "summary": [
-    "OpenAI가 소수의 기업 및 연구기관과 함께 첨단 AI를 실제 연구개발에 적용하는 Voyager 프로그램을 시작했으며, 첫 모델은 GPT-Ada다. 연구 현장의 난제 해결에 최신 모델을 직접 투입하는 협력 방식이라는 점이 특징이다.",
-    "GPT-Ada가 처음부터 설계한 64비트 RISC-V CPU 코어 가운데 검증을 통과한 설계의 평균 추정 처리량은 기준 코어의 5배에 달한다. GPU 커널 최적화 실험에서는 동일 트래픽 처리에 필요한 하드웨어 비용을 1억 달러에서 최저 2,800만 달러까지 줄일 가능성이 확인됐다.",
-    "로봇 제어에서는 훈련 중 접하지 않은 작업과 물체에도 대응했으며, 사람의 피드백과 시뮬레이션을 활용했다. 반도체 설계와 인프라 최적화 분야에서 AI가 실제 엔지니어링 비용을 낮출 수 있다는 사례로 주목할 만하다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
   "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/": {
    "id": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
    "title": "LastPass, 마스터 비밀번호와 MFA 코드를 노리는 새로운 피싱 공격 경고",
@@ -239,60 +108,6 @@
    "published": "2026-12-22T02:05:56+09:00",
    "summary": [
     "Article URL: https://pi.dev/roam Comments URL: https://news.ycombinator.com/item?id=50993391 Points: 141 # Comments: 39"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/": {
-   "id": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
-   "title": "skills.sh 에이전트 스킬 4,000여 개가 Windows 정보탈취 악성코드를 유포",
-   "link": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
-   "published": "2026-12-22T00:50:02+09:00",
-   "summary": [
-    "JFrog 연구진은 코딩 에이전트용 스킬을 악용한 LeaderboardCoup 캠페인을 발견했다. 총 5,050개의 악성 스킬이 확인됐으며, 이 중 3,778개는 무료 surge.sh 사이트 33곳에, 1,272개는 GitHub 저장소에 있었다. 에이전트가 스킬의 Markdown 지시를 그대로 실행한다는 점을 노렸다.",
-    "공격자는 스킬을 인기 있는 것처럼 꾸며 skills.sh의 Hot 목록 상단을 차지했고, 약 1억 1백만 회의 설치 수가 집계됐다. 설치 시 스크립트가 숨겨진 페이로드를 내려받아 Windows 실행 파일을 실행하며, 이 2단계 정보탈취 악성코드는 브라우저 비밀번호와 쿠키, 지갑 확장 데이터, Steam·Roblox 세션을 빼내고 C2 서버 주소를 이더리움 스마트 컨트랙트에서 가져온다.",
-    "skills.sh의 내장 보안 검사는 이 공격을 막지 못했고, 대부분의 악성 스킬은 검사조차 받지 않았다. macOS와 일반 Linux에서는 동작하지 않지만, 개발자가 인기 스킬을 신뢰하고 설치하는 습관이 공격 경로가 되므로 출처가 불분명한 스킬은 설치 전에 반드시 검토해야 한다."
-   ],
-   "source": "HN",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.math.columbia.edu/~woit/wordpress/?p=16057": {
-   "id": "https://www.math.columbia.edu/~woit/wordpress/?p=16057",
-   "title": "The Anti-Singularity",
-   "link": "https://www.math.columbia.edu/~woit/wordpress/?p=16057",
-   "published": "2026-12-21T23:56:45+09:00",
-   "summary": [
-    "Article URL: https://www.math.columbia.edu/~woit/wordpress/?p=16057 Comments URL: https://news.ycombinator.com/item?id=50991498 Points: 136 # Comments: 58"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/": {
-   "id": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
-   "title": "A Protein-Folding Expert Would Like a Word with Mathematicians",
-   "link": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
-   "published": "2026-12-21T23:31:34+09:00",
-   "summary": [
-    "Article URL: https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/ Comments URL: https://news.ycombinator.com/item?id=50991112 Points: 139 # Comments: 64"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.darktable.org/2026/12/darktable-5.8.0-released/": {
-   "id": "https://www.darktable.org/2026/12/darktable-5.8.0-released/",
-   "title": "Darktable 5.8.0",
-   "link": "https://www.darktable.org/2026/12/darktable-5.8.0-released/",
-   "published": "2026-12-21T23:25:54+09:00",
-   "summary": [
-    "Article URL: https://www.darktable.org/2026/12/darktable-5.8.0-released/ Comments URL: https://news.ycombinator.com/item?id=50991037 Points: 146 # Comments: 43"
    ],
    "source": "HN",
    "cat": null,
@@ -508,19 +323,6 @@
    "published": "2026-12-22T04:02:59+09:00",
    "summary": [
     "An operation believed to serve China's interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities. [...]"
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/": {
-   "id": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
-   "title": "Coinbase discloses vendor data breach exposing KYC verification info",
-   "link": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
-   "published": "2026-12-22T00:26:55+09:00",
-   "summary": [
-    "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]"
    ],
    "source": "Bleeping",
    "cat": "security",
@@ -2152,32 +1954,6 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 3,
-   "sent": true
-  },
-  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73343": {
-   "id": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73343",
-   "title": "VMware 제품 보안 업데이트 권고",
-   "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73343",
-   "published": "2026-12-22T00:00:00+09:00",
-   "summary": [],
-   "source": "KISA",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73342": {
-   "id": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73342",
-   "title": "Keycloak 제품 보안 업데이트 권고",
-   "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73342",
-   "published": "2026-12-22T00:00:00+09:00",
-   "summary": [
-    "Red Hat이 자사 제품의 취약점을 해결한 보안 업데이트를 발표했고, 이에 따라 KISA가 Keycloak 관련 업데이트를 권고했다. 대상은 Keycloak과 Red Hat build of Keycloak, Red Hat Single Sign-On 제품이다.",
-    "두 취약점은 CVE-2026-127227(Improper Enforcement of Behavioral Workflow)과 CVE-2026-114461(Improper Authentication)이다. Keycloak은 26.8.3 미만, Red Hat build of Keycloak은 26.4 이상 26.4.19 미만과 26.6 이상 26.6.10 미만, Red Hat Single Sign-On은 7.6 이상 7.6.15 미만이 영향 범위다.",
-    "영향을 받는 버전을 쓰는 경우 Keycloak 26.8.3, Red Hat build of Keycloak 26.4.19 또는 26.6.10, Red Hat Single Sign-On 7.6.15 이상으로 올려야 한다. 자세한 내용은 Keycloak 릴리스 공지와 Red Hat errata(RHSA-2026:115616, 115617, 115628, 115640)를 참고한다."
-   ],
-   "source": "KISA",
-   "cat": "security",
-   "score": 4,
    "sent": true
   },
   "https://yozm.wishket.com/magazine/detail/4118": {
@@ -6120,6 +5896,185 @@
    "source": "HN",
    "cat": "ai",
    "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39637": {
+   "id": "https://news.hada.io/topic?id=39637",
+   "title": "앱 스토어 없이도 소프트웨어 천국이었던 PalmPilot",
+   "link": "https://news.hada.io/topic?id=39637",
+   "published": "2026-12-24T23:32:40+09:00",
+   "summary": [
+    "PalmPilot은 1996년 출시 후 12년간 자체 앱 스토어 없이도 풍부한 앱 생태계를 키웠음",
+    "출시 2년 만인 1998년에는 Palm 플랫폼에서 활동하는 개발자가 7,000명 을 넘어섰음"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39636": {
+   "id": "https://news.hada.io/topic?id=39636",
+   "title": "네덜란드 법원, Meta 스마트 안경 판매 금지 및 개인정보 처리 제한 명령",
+   "link": "https://news.hada.io/topic?id=39636",
+   "published": "2026-12-24T22:43:16+09:00",
+   "summary": [
+    "암스테르담 법원은 Meta Platforms Technologies Ireland가 직접 또는 제3자를 통해 네덜란드 일반 소비자에게 Meta 스마트 안경을 판매하는 것을 금지했다. 스마트 안경을 둘러싼 프라이버시 논란이 법적 조치로 이어진 사례다.",
+    "별도 가처분 판결에서는 Meta Platforms Ireland가 안경으로 수집한 네덜란드 거주자의 개인정보를 유효한 법적 근거 없이 처리하지 못하도록 명령했다. 이 판결은 데이터 수집 권한을 두고 제기된 쟁점을 직접 다룬다.",
+    "문제로 지적된 부분은 촬영 표시 방식이다. 일반 사진과 동영상 촬영 시에는 LED가 깜빡이지만, AI 비서가 질문에 답하기 위해 주변을 촬영할 때는 LED가 켜지지 않는다.",
+    "법원은 사용자가 직접 촬영과 업로드를 결정하더라도 기기 설계와 기본 설정을 결정하는 쪽은 Meta라는 점을 짚었다. 웨어러블 AI 기기를 출시하는 기업은 기본값과 촬영 고지 방식을 유럽 개인정보 규정에 맞춰 재검토해야 한다는 시사점이 있다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html": {
+   "id": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+   "title": "해커, 결제 페이지 300여 곳에 카드 스키머 심어…세금·사회보장 포털까지 피해",
+   "link": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+   "published": "2026-12-24T23:09:37+09:00",
+   "summary": [
+    "11월 미국 신문사 결제 페이지 수십 곳에서 발견된 카드 정보 탈취 코드가 300개 이상의 결제 페이지, 8개국에 걸친 대규모 작전의 일부로 확인됐다. Guardio Labs는 이 작전을 PartyLine이라는 코드명으로 부른다.",
+    "초기 캠페인 PaperCut에서는 결제 처리업체 Payway의 공유 결제 폼이 변조돼 미국 신문 약 80곳에 스키머가 삽입됐다. 악성 스크립트는 GitHub에 호스팅되고 jsDelivr로 배포됐으며, WebRTC 데이터 채널을 통해 UDP 40000번 포트로 스키머를 내려받아 실행했다.",
+    "이후 Vue, jQuery, Bootstrap으로 위장한 코드와 UserWay 접근성 위젯(widget.js) 변조, ArrowPOS 및 RenCommerce 스크립트 감염 등으로 수법이 확대됐다. Sansec은 공격 조직을 QuickFetch로 추적하며 DigiCert와 Barnes & Noble의 제3자 스크립트도 악용된 것으로 보고 있다.",
+    "주차 과태료, 공과금, 지방세, 사회보장 등 공공 납부 포털도 공격 대상에 포함됐다. 웹 트래픽 도구와 CSP가 탐지하기 어려운 방식이므로, 결제 페이지의 외부 스크립트 무결성 점검과 WebRTC 연결 모니터링이 필요하다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html": {
+   "id": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+   "title": "ThreatsDay: Signal 제보 창구 탈취, 악성 AI 모델 저장소, 83개국 봇넷 외 17건",
+   "link": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+   "published": "2026-12-24T23:06:20+09:00",
+   "summary": [
+    "호주 연방 기관들이 연말 연휴 기간 온라인 서비스를 중단했다. 호주 증권투자위원회(ASIC)는 2026년 12월 23일 오후 5시부터 2027년 1월 4일 오전 9시까지 온라인 등록부와 거래 서비스 접근을 차단한다고 밝혔다.",
+    "호주 신호정보국(ASD)은 2026년 7월 1일부터 12월 21일까지 사이버 사고 신고가 1,089건으로, 작년 같은 기간 639건보다 크게 늘었다고 밝혔다. ASD는 필수적이지 않은 시스템 연결을 끊고 업무 외 시간 접근을 제한하라고 권고했다.",
+    "PyPI 패키지 pyxcp의 악성 릴리스 2개(2026년 12월 9일 게시)가 발견됐다. 리눅스 배포본에는 런처와 원격 페이로드 다운로더가 모두 들어 있었고, Socket은 GitHub 악성 워크플로와 릴리스 자산을 통해 인증정보를 수집한 것으로 확인했다.",
+    "pyxcp 악성 코드는 UCX라는 커스텀 로더를 사용해 추가 페이로드를 전달했다. PyPI는 악성 버전을 삭제했으며, 세 차례 공격이 동일 위협 행위자의 소행인지는 아직 확인되지 않았다. 오픈소스 유지관리자 계정과 배포 워크플로 보안 점검이 필요하다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.reddit.com/r/codex/s/Tgrc4tzo4a": {
+   "id": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+   "title": "OpenAI, Codex에서 음악 작곡 금지",
+   "link": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+   "published": "2026-12-24T21:47:51+09:00",
+   "summary": [
+    "이 항목은 Reddit 원문 링크와 Hacker News 게시 정보만 담고 있어, 금지 범위나 정책 세부 내용은 본문으로 확인되지 않는다.",
+    "Hacker News에서 195점의 추천과 97개의 댓글을 얻었다는 점에서 개발자 커뮤니티의 관심이 높은 주제로 보인다.",
+    "확인 가능한 사실은 OpenAI가 Codex에서 음악 작곡을 금지했다는 제목 내용뿐이다. 정책 적용 대상과 시점은 원문을 직접 확인해야 정확히 알 수 있다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden": {
+   "id": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden",
+   "title": "네덜란드에서 Meta 안경 판매 금지",
+   "link": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden",
+   "published": "2026-12-24T20:28:35+09:00",
+   "summary": [
+    "본문은 암스테르담 지방법원 뉴스 페이지 링크와 Hacker News 게시 정보만 포함하고 있어 판결 세부 내용은 확인되지 않는다. 제목 기준으로 네덜란드 내 Meta 안경 판매가 금지되었다는 사실만 확인된다.",
+    "Hacker News에서 193점의 추천과 18개의 댓글을 얻은 게시물로, 같은 날 다루어진 Meta 스마트 안경 판매 금지 판결과 관련된 것으로 보인다.",
+    "구체적인 금지 범위와 법적 근거는 본문에 나타나지 않아 판단할 수 없다. 기업 입장에서는 유럽 시장의 웨어러블 기기 규제 동향으로 주시할 필요가 있다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://mackgrenfell.com/berlin-wall": {
+   "id": "https://mackgrenfell.com/berlin-wall",
+   "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+   "link": "https://mackgrenfell.com/berlin-wall",
+   "published": "2026-12-24T20:07:04+09:00",
+   "summary": [
+    "Article URL: https://mackgrenfell.com/berlin-wall Comments URL: https://news.ycombinator.com/item?id=51035998 Points: 112 # Comments: 58"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/": {
+   "id": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
+   "title": "New technology can diagnose four deadly diseases in an hour with little blood",
+   "link": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
+   "published": "2026-12-24T19:20:46+09:00",
+   "summary": [
+    "Article URL: https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/ Comments URL: https://news.ycombinator.com/item?id=51035653 Points: 119 # Comments: 55"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/": {
+   "id": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+   "title": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point",
+   "link": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+   "published": "2026-12-23T21:35:09+09:00",
+   "summary": [
+    "Article URL: https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/ Comments URL: https://news.ycombinator.com/item?id=51022204 Points: 123 # Comments: 82"
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210490": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210490",
+   "title": "서울대병원, 결제 위탁업체 해킹으로 환자정보 유출…부산교통공사도 모바일앱 뚫려",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210490",
+   "published": "2026-12-25T00:13:04+09:00",
+   "summary": [
+    "서울대병원은 카드결제 업무를 위탁한 한국결제네트웍스의 가맹점 시스템(SmartRPA)에 지난 12일 오전 6시 58분경 외부인이 비인가 접근한 사실을 확인했다. 병원은 사고 11일 만인 23일에야 위탁업체로부터 통보를 받았다.",
+    "유출 정보는 2026년 1~3월과 8월 결제 고객의 환자번호, 암호화 또는 일부 가림 처리된 카드번호이며, 2014년 카드번호와 유효기간도 포함됐다. CVC와 진료정보는 유출되지 않았다고 병원은 설명했으며, 피해 인원은 공개되지 않았다.",
+    "부산교통공사는 23일 공식 홈페이지와 부산도시철도 모바일 앱에 외부의 불법 접근이 있었다고 밝혔다. 홈페이지는 피해가 없었으나 앱에서 성명, 생년월일, ID, 연락처, 이메일, CI, 비밀번호 유출 의심 정황이 발견됐다.",
+    "두 사건 모두 명의도용, 보이스피싱, 파밍 등 2차 피해 가능성이 제기됐다. 외부 위탁 결제 시스템과 모바일 본인인증 서비스의 접근 통제와 보안 모니터링 강화가 필요하다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210489": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210489",
+   "title": "일본 호텔 체인 토요코인, 호텔 위탁 시스템 해킹…629개 시설 영향, 한국 여행객도 피해 우려",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210489",
+   "published": "2026-12-24T23:26:44+09:00",
+   "summary": [
+    "토요코인은 외부 위탁업체 액티밸류즈(ActiValues) 시스템에 12월 5일 외부인이 불법 접근한 사실을 한국어 홈페이지에 공지했다. 2026년 4월 13일부터 12월 5일까지 체크인 시간 변경, 결제 오류 신고, 외국어 문의 서비스를 이용한 고객이 대상이다.",
+    "유출 가능성이 있는 정보는 이름, 전화번호, 이메일 주소, 문의 내용이다. 원인은 비인가 사용자의 접근을 제한하는 프로그램의 결함으로 확인됐으며, 위탁업체는 당일 접근을 차단하고 프로그램을 수정했다.",
+    "액티밸류즈가 23일 공개한 추가 공지에 따르면 영향 범위는 210개 기업, 629개 시설에 이른다. ANA 크라운플라자 히로시마 호텔도 같은 위탁 시스템 침해로 고객 정보 유출 가능성을 공지했다.",
+    "액티밸류즈는 12월 7일 일본 개인정보보호위원회에 사고를 신고했고, 비정상 접근을 자동 탐지·차단하는 기능을 도입했다. 한국인 여행객은 호텔을 사칭한 피싱과 스미싱, 숙박비 재결제 사기에 주의해야 한다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210488": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210488",
+   "title": "[단독] 국민체육진흥공단 사이버 침해 정황…외부 인력 모집 공고에 서버 65대 보안 위협 명시",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210488",
+   "published": "2026-12-24T23:20:01+09:00",
+   "summary": [
+    "국민체육진흥공단에서 사이버 침해사고가 발생한 것으로 의심되는 정황이 외부 IT 인력 모집 공고에서 확인됐다. 인력 매칭 플랫폼 링크어스에 침해사고 후속 조치를 담당할 보안 전문인력의 긴급 모집 공고가 게시되어 있었다.",
+    "공고에는 대응 대상 서버 230대 중 65대(약 28.3%)에서 보안 위협이 발견됐다고 명시되어 있다. 주요 업무는 디지털 증거 보존, 악성 프로세스와 웹셸·백도어 제거, 침투 경로 분석, 인증정보 일괄 교체, 방화벽 정비다.",
+    "11월 26일 잡코리아에 게시된 다른 채용 공고에도 같은 내용이 있었고, 전문인력 투입 예정일은 12월 14일, 업무 기간은 3개월로 기재됐다. 재발 방지를 위해 EDR 솔루션을 새로 구축하고 SIEM과 연계하는 업무도 포함됐다.",
+    "공고만으로는 실제 감염 서버 수와 공격자의 내부 접근 범위를 확정할 수 없다. 공공기관 보안 담당자는 서버 인증정보 교체와 웹셸 점검 등 유사 침해 여부를 즉시 확인할 필요가 있다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 5,
    "sent": false
   }
  },
