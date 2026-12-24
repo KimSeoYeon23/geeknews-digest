@@ -1,34 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=39461": {
-   "id": "https://news.hada.io/topic?id=39461",
-   "title": "나는 수학의 미래가 두렵지 않다",
-   "link": "https://news.hada.io/topic?id=39461",
-   "published": "2026-12-22T07:44:04+09:00",
-   "summary": [
-    "AI가 수학 난제를 인간보다 빠르게 풀기 시작하면서 수학자의 역할이 사라질지에 대한 우려가 커졌지만, 글쓴이는 수학의 탐구 영역이 무한하고 스스로 이해하고 능력을 시험하려는 인간의 욕구는 사라지지 않는다고 주장한다.",
-    "글은 OpenAI가 발표한 나비에-스토크스 밀레니엄 난제 해결 성과가 사실이라면 특이점 발생 조건과 새로운 물리 모델을 연구할 길이 열린다고 짚는다. 또한 AI 자체가 수학에서 탄생한 도구이며 그 성과도 수백 년간 축적된 인간의 수학 연구에 기반한다고 강조한다.",
-    "AI가 논문과 학위 연구 성과를 먼저 내놓아 대학원생과 연구자의 진로를 위협하는 만큼, 학위 수여 기준과 연구 성과 평가 방식을 재검토할 필요가 있다는 점이 실무적 시사점으로 제시된다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39460": {
-   "id": "https://news.hada.io/topic?id=39460",
-   "title": "구독을 취소하지 말고 코딩 에이전트 실행 기록을 오픈소스로 공개하자",
-   "link": "https://news.hada.io/topic?id=39460",
-   "published": "2026-12-22T07:35:38+09:00",
-   "summary": [
-    "선도 AI 연구소의 우위를 줄이는 데는 Anthropic 구독을 취소하는 것보다 코딩 에이전트 실행 기록 (trace)을 공개하는 편이 훨씬 효과적일 수 있음",
-    "실행 기록을 공유하면 오픈 모델 연구소가 선도 연구소와의 실제 사용 데이터 격차 를 좁히는 데 도움이 됨"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
   "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/": {
    "id": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
    "title": "Yazio 데이터 유출, 2,650만 명 개인정보 노출",
@@ -1898,19 +1869,6 @@
    "cat": "ai",
    "score": 3,
    "sent": true
-  },
-  "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web": {
-   "id": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
-   "title": "New York governor vetoes threat to the open web",
-   "link": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
-   "published": "2026-12-22T07:11:36+09:00",
-   "summary": [
-    "See also https://blog.archive.org/2026/12/21/internet-archive-welcome... Comments URL: https://news.ycombinator.com/item?id=50998293 Points: 140 # Comments: 20"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://news.hada.io/topic?id=39520": {
    "id": "https://news.hada.io/topic?id=39520",
@@ -5672,6 +5630,75 @@
    "source": "Bleeping",
    "cat": "security",
    "score": 5,
+   "sent": false
+  },
+  "https://github.com/openai/codex/issues/70477": {
+   "id": "https://github.com/openai/codex/issues/70477",
+   "title": "OpenAI Codex, 'sound' 플러그인 없이는 MIDI·악보·음악 작곡 거부",
+   "link": "https://github.com/openai/codex/issues/70477",
+   "published": "2026-12-25T05:02:13+09:00",
+   "summary": [
+    "OpenAI Codex CLI의 GitHub 이슈 #70477은 'sound' 플러그인을 사용하지 않으면 모델이 MIDI, 악보 표기, 또는 음악 자체를 작곡하지 못하는 동작을 보고한다. 이슈 본문은 해당 기능이 모델 행동(model-behavior) 라벨과 CLI 라벨로 분류되어 있으며, 현재 상태는 Backlog 단계의 열린 이슈로 표시되어 있다.",
+    "본문에 드러난 정보는 이슈 페이지의 메타데이터와 라벨 구성에 한정되어 있어, 거부가 적용되는 정확한 조건이나 재현 절차, 모델 버전은 확인되지 않는다. 댓글은 약 37건으로 집계되어 있으나 본문 일부만 수집되었다.",
+    "실무적으로는 음악 생성 목적의 코드 작업을 Codex로 진행할 때 플러그인 의존 여부를 미리 확인해야 한다는 점이 시사된다. 다만 이는 커뮤니티 논의가 많았다는 신호(Hacker News 372포인트)에 기반한 것이며, 공식 해결 방침은 본문에서 확인되지 않는다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.openwall.com/lists/oss-security/2026/12/24/12": {
+   "id": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+   "title": "2025년 12월부터 upstream anacron에 존재한 백도어",
+   "link": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+   "published": "2026-12-25T04:48:05+09:00",
+   "summary": [
+    "구글 보안 연구진이 Debian 패키지 감사 중 anacron 2.3-46부터 2.3-53 버전에 백도어를 발견했다고 oss-security 메일링 리스트에 보고했다. 이 백도어는 특정 sha256 해시와 일치하는 4KB 페이로드를 root 권한으로 실행할 수 있게 한다.",
+    "백도어는 Debian 버그 1120956을 고치는 커밋(2ae4c00)에 해시 검증 기능을 추가하면서 숨겨졌다. readtab.c의 err_msgs 배열에 Base64로 인코딩된 해시가 포함된 오류 메시지가 들어 있고, read_tab 함수가 /tmp/anacron-XXXXXXX 파일이 정확히 4KB인지 확인한 뒤 이 값을 sha256 해시로 디코딩한다.",
+    "main.c의 fake_jobs와 explain_intentions 함수 수정으로 백도어 작업(sen_job_rec)이 로그 출력에서 숨겨진다. 공격 페이로드 내용은 확인되지 않았으나, 관리자 권한 탈취에 쓰일 수 있으므로 영향받는 버전 사용 여부를 즉시 점검하고 패키지를 신뢰할 수 있는 버전으로 교체해야 한다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records": {
+   "id": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+   "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+   "link": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+   "published": "2026-12-25T02:05:01+09:00",
+   "summary": [
+    "Article URL: https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records Comments URL: https://news.ycombinator.com/item?id=51040075 Points: 151 # Comments: 63"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness": {
+   "id": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
+   "title": "The hard problem of consciousness doesn't correlate with anything",
+   "link": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
+   "published": "2026-12-24T08:50:16+09:00",
+   "summary": [
+    "Article URL: https://www.astralcodexten.com/p/the-hard-problem-of-consciousness Comments URL: https://news.ycombinator.com/item?id=51030842 Points: 118 # Comments: 187"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://adam.am/saysans/": {
+   "id": "https://adam.am/saysans/",
+   "title": "Show HN: Say Sans – see how English sounds",
+   "link": "https://adam.am/saysans/",
+   "published": "2026-12-24T05:34:29+09:00",
+   "summary": [
+    "Article URL: https://adam.am/saysans/ Comments URL: https://news.ycombinator.com/item?id=51028540 Points: 127 # Comments: 68"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
    "sent": false
   }
  },
