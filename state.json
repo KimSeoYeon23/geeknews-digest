@@ -13,19 +13,6 @@
    "score": 0,
    "sent": false
   },
-  "https://toss.tech/article/dw-pipeline-automation": {
-   "id": "https://toss.tech/article/dw-pipeline-automation",
-   "title": "사람 손을 덜 타는 데이터 파이프라인",
-   "link": "https://toss.tech/article/dw-pipeline-automation",
-   "published": "2026-12-21T17:08:00+09:00",
-   "summary": [
-    "들어가며 안녕하세요, 토스 Data Warehouse 팀에서 Data Analytics Engineer로 일하고 있는 김문수입니다. 첫 글 에서는 단일 DW Airflow를 멈추지 않고 도메인별 클러스터와 dbt 기반의 선언적 파이프라인으로 옮긴 이야기를 했습니다. 실행 순서를 일일이 적지 않고, 테이블이 어디서 만들어지는지는 Source yml에 적어 두면 Wrapper가 Sensor와 Task를 알아서 만들어 주는 구조였습니다. 그런데 이 구조는 yml에 적힌 것이 틀리면 실행도 그대로 틀리게 돕니다. 원천 테이블은 계속 바뀌고 클러스터는 계속 늘어나는데, 사람이 손으로 맞춰 두는 값은 언젠가 어긋나기 마련이고요. 이번 글은 그 어긋남을 사람이 매번 수정하지 않아도 되게 만든 작업 이야기입니다. 먼저 …"
-   ],
-   "source": "토스",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://news.hada.io/topic?id=39426": {
    "id": "https://news.hada.io/topic?id=39426",
    "title": "Show GN: OpenPeach – VM 없이 브라우저에서 RN/Expo·SwiftUI·Capacitor·Flutter 앱을 실행하는 오픈소스 런타임",
@@ -6157,6 +6144,36 @@
    "source": "데일리시큐",
    "cat": null,
    "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39622": {
+   "id": "https://news.hada.io/topic?id=39622",
+   "title": "Paged Out! 10호 [PDF]",
+   "link": "https://news.hada.io/topic?id=39622",
+   "published": "2026-12-24T16:33:51+09:00",
+   "summary": [
+    "기술 잡지 Paged Out! 10호 발간, 알고리즘과 어셈블리부터 레트로 게임, 리버스 엔지니어링, 보안까지 각 기사를 한 페이지에 담은 총 80쪽 분량으로 전자판은 무료",
+    "1992년 세가 제네시스판 모노폴리에서 주사위 두 개가 모두 2이거나 모두 3인 경우가 보이지 않는 이유를 게임의 난수 생성 코드에서 추적"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73345": {
+   "id": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73345",
+   "title": "연말연시·설 연휴 기간 사이버공격 대비 주의사항",
+   "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73345",
+   "published": "2026-12-24T00:00:00+09:00",
+   "summary": [
+    "연말연시와 설 연휴는 보안 관리가 느슨해지기 쉬운 시기여서, 공격자가 계정과 인증키를 탈취하거나 랜섬웨어를 유포하는 침해사고가 늘어날 우려가 있다. 국민에게는 이커머스 사칭, 택배 배송, 연말정산을 빙자한 스미싱이 집중될 수 있어 기업과 개인 모두의 사전 대비가 요구된다.",
+    "기업에는 인증키를 안전하게 보관하고 주기적으로 교체하며, 소스코드 내 인증키 하드코딩과 인증·권한 검증이 없는 API 배포를 금지할 것을 권고한다. 관리자와 원격접속 계정에는 다중인증(MFA)과 로그인 실패 횟수 제한을 적용하고, actuator·swagger 같은 진단·개발용 경로의 외부 접근을 차단해야 한다. 노출된 인증키는 즉시 폐기·교체하고 사용 이력을 확인해야 한다.",
+    "랜섬웨어 예방을 위해 가상화·백업 관리 콘솔의 외부 노출을 차단하고 관리 계정을 운영 계정과 분리할 필요가 있다. 중요 자료는 네트워크와 분리된 저장소에 보관하고 정기 백업 후 복구 가능 여부를 점검해야 하며, 협력사 계정은 최소 권한으로 제한하고 계약 종료 업체의 권한은 즉시 회수해야 한다. 최신 보안패치 적용과 CISA known exploited vulnerabilities 목록 확인도 병행하라고 안내한다.",
+    "침해사고 의심 징후로는 비정상 로그인과 인증키 사용, 미인가 관리자 계정 생성, 비정상 대량 조회, 미인가 원격접속, 비정상 백업 삭제·변조 등이 제시되었다. 연휴 기간 모니터링을 강화하고 담당자와 유지보수 업체의 비상 연락체계를 미리 점검하며, 침해사고 발생 또는 의심 시 한국인터넷진흥원 종합상황실(02-405-4911~5)로 즉시 신고해야 한다. 개인은 텔레그램 계정탈취 피싱과 스미싱에 대비해 2단계 인증과 패스키를 설정하고 의심 링크를 클릭하지 않아야 한다."
+   ],
+   "source": "KISA",
+   "cat": "security",
+   "score": 4,
    "sent": false
   }
  },
