@@ -1,135 +1,5 @@
 {
  "items": {
-  "https://www.dailysecu.com/news/articleView.html?idxno=210438": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210438",
-   "title": "국가안보실, 범정부 ‘해커 무력화 협의체’ 출범…해커 추적·검거부터 범죄수익 동결까지",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210438",
-   "published": "2026-12-22T15:17:52+09:00",
-   "summary": [
-    "배경: 국내외 해커의 사이버 공격과 기업·공공기관·금융회사의 해킹 및 개인정보 유출이 잇따르면서, 개별 기관 대응만으로는 초국경 사이버범죄에 한계가 있어 범정부 대응체계를 가동했다.",
-    "체계: 국가안보실 송기호 제3차장 주재로 21일 '해커 무력화 협의체'를 발족했으며, 수사·조사·국제협력 3개 분과로 구성됐다. 수사분과에는 경찰청과 중대범죄수사청, 조사분과에는 과기정통부, KISA, 국방부, 사이버작전사령부, 국정원, 금융위, 금융보안원, 국제협력분과에는 외교부, 법무부, 공소청이 참여한다.",
-    "기능: 침해사고 초기부터 정보를 공유해 국내외 해커를 추적·검거하고, 공격에 쓰이는 인프라를 차단하며 범죄수익을 동결하는 역할을 맡는다. 랜섬웨어와 개인정보 탈취가 국경을 넘는 만큼 해외 수사기관과의 공조가 핵심 과제다.",
-    "시사점: 협의체가 실효를 거두려면 민간 피해기업과의 신속한 정보 공유, 디지털 증거 확보, 기관별 권한과 책임, 침해사고 신고 이후 공동 대응 절차를 명확히 해야 한다는 분석이다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210437": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210437",
-   "title": "과기정통부, 정보보호 공시 고시 개정 추진…공공기관 검증 예외 근거 마련·심의위원회 기능 확대",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210437",
-   "published": "2026-12-22T15:12:40+09:00",
-   "summary": [
-    "과학기술정보통신부가 2027년 정보보호 공시 의무 대상 확대를 앞두고 공공기관의 정보보호 공시 관리체계를 명확히 하고 심의위원회의 기능과 구성 인원을 확대하는 등 제도 운영체계 정비에 나섰다.과기정통부는 22일 ‘정보보호 공시에 관한 고시 일부개정고시안’을 행정예고했다. 지난 10월 27일 개정된 정보보호 공시 고시에 대한 후속 조치로, 공시제도 운영의 전문성과 효율성을 높이고 기업의 원활한 공시 이행을 지원하는 것이 주요 목적이다.■ 공공기관 정보보호 공시 관리체계 명확화…공시내용 검증 제외 근거 마련이번 개정안의 주요 내용은 △"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 2,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210436": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210436",
-   "title": "펜타시큐리티·크립토랩, 양자내성암호 사업 협력…서울·도쿄에 ‘PQC 전환 센터’ 개소",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210436",
-   "published": "2026-12-22T15:05:04+09:00",
-   "summary": [
-    "사이버보안 전문기업 펜타시큐리티(대표 김태균)가 암호 원천기술 기업 크립토랩(대표 천정희)과 ‘미래 보안 기술 협력 계약’을 체결하고 양자내성암호(PQC)와 동형암호의 상용화 및 사업 확대에 나선다. 양사는 서울과 도쿄에 ‘PQC 전환 센터’를 개소하고 국내외 기업의 암호체계 전환을 지원한다.양자컴퓨터의 발전으로 기존 공개키 암호체계의 안전성에 대한 우려가 커지면서 주요 국가와 산업계의 PQC 전환 움직임도 빨라지고 있다. 국내에서도 정부의 PQC 시범 전환 사업이 에너지·의료·행정 분야에서 통신·금융·교통·국방·우주 분야로 확대되"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 2,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39492": {
-   "id": "https://news.hada.io/topic?id=39492",
-   "title": "Anthropic의 Opus 5.6, 사용자가 자신의 가계도를 조사하던 중 안전장치로 응답 중단",
-   "link": "https://news.hada.io/topic?id=39492",
-   "published": "2026-12-22T16:31:08+09:00",
-   "summary": [
-    "배경: Hacker News 게시자가 자신의 가계도를 조사하려고 GitHub Gist에 공개된 프롬프트를 수정 없이 그대로 Anthropic의 Opus 5.6에 실행했다.",
-    "결과: Opus 5.6의 안전장치가 응답을 중단했고, 'Opus 5.6's safeguards stopped the response above'라는 안내 메시지가 표시됐다.",
-    "시사점: 공개된 프롬프트를 그대로 실행해도 안전장치가 작동할 수 있음을 보여준다. 차단 기준이나 프롬프트 내용의 어떤 부분이 문제였는지는 본문에 나타나 있지 않다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39491": {
-   "id": "https://news.hada.io/topic?id=39491",
-   "title": "미 연방의원 533명 중 459명, Anthropic 네트워크 관련 기록에 등장",
-   "link": "https://news.hada.io/topic?id=39491",
-   "published": "2026-12-22T15:33:25+09:00",
-   "summary": [
-    "배경: 2026년 11월 26일 기준 미 연방의원 533명 중 459명이 Anthropic과 그 투자자, AI 안전 분야 후원자, 이들이 지원하는 단체, 로비스트 관련 기록에 등장했다.",
-    "세부: 459명 중 116명은 외부 정치단체의 선거 지출이나 로비스트 개인 후원 기록만 있으며, 이 중 11명은 자신을 낙선시키기 위한 지출만 확인됐다.",
-    "추이와 자금: Anthropic 직원이나 회사 정치활동위원회(PAC)가 후원한 현직 의원은 2024년 말 10명에서 2026년 9월 말 202명으로 늘었다. 직원 개인 자금 후원금은 600만 달러이며 92%가 2026년에 집중됐다. 본문이 여기서 끊겨 나머지 분석은 담기지 않았다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html": {
-   "id": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
-   "title": "미 법무부, 60여 개 기업 해킹 혐의 ShinyHunters 조직원 기소장 공개",
-   "link": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
-   "published": "2026-12-22T16:33:08+09:00",
-   "summary": [
-    "배경: 미 법무부(DoJ)는 악명 높은 해킹·갈취 조직 ShinyHunters 구성원 두 명의 신원을 담은 기소장을 공개했다. 기소장은 2025년 12월 발부됐으며, 피고인은 프랑스 거주자 Adel Zohair El Mainy(Yuro, YuroSH, 23세)와 Rafael Lenoir(Hollow, Clown Piece, Trihash, 27세)다.",
-    "범행: 두 사람은 2020~2021년 미국 기업 등 60여 개 회사에 침입해 민감 데이터를 빼냈다. El Mainy는 2023~2025년 최소 30개 피해 기업을 갈취하며 3,000만 달러 넘게 요구했고, 690만 달러 이상을 받은 것으로 알려졌다. 또 통신사에서 빼낸 사회보장번호 포함 7,000만 건의 고객 정보 데이터베이스를 판매한 혐의도 있다.",
-    "플랫폼과 시사점: 두 사람은 2023~2025년 BreachForums를 운영해 도난 정보를 사고팔게 했으며, 2025년 6월과 9월 프랑스에서 체포됐다. 미 연방수사국(FBI)과 프랑스 당국의 공조 수사이며, 갈취를 서비스로 제공하면서 ShinyHunters 명성을 이용했다는 점이 지적됐다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27": {
-   "id": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-   "title": "'Defense Access' 없이는 Claude가 내 웹사이트 XSS 보안 감사를 끝내지 않음",
-   "link": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-   "published": "2026-12-22T15:05:14+09:00",
-   "summary": [
-    "배경: Hacker News 게시글은 Claude에게 자신의 웹사이트 보안 감사를 요청했지만 'Defense Access'가 없으면 XSS(크로스사이트 스크립팅) 감사를 완료하지 않았다는 불만을 다룬다.",
-    "확인된 내용: 본문에는 작성자의 불만 문구와 커뮤니티 페이지 정보만 있다. 해당 글은 262 포인트와 댓글 77개를 받았다.",
-    "한계: 'Defense Access'의 정의, Claude의 구체적인 응답 내용, 적용된 정책 근거는 본문에 나타나 있지 않아 판단하기 어렵다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210439": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210439",
-   "title": "현대차증권 해킹…고객 1만9225명 개인정보 유출, 계좌번호·암호화된 계좌 비밀번호 포함",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210439",
-   "published": "2026-12-22T16:02:40+09:00",
-   "summary": [
-    "배경: 현대차증권이 외부 해킹 공격을 받아 고객 1만9225명의 개인정보가 유출됐다. 유출 항목은 아이디, 계좌번호, 한글·영문 성명, 생년월일, 휴대전화 번호, 주소, 이메일, 암호화된 실명확인번호, 암호화된 계좌 비밀번호 등 11개다.",
-    "경위: 12월 18일 오후 11시경 비로그인 조회 서비스에 단시간 반복적인 비정상 접속이 발생했고, 약 30분 뒤 해당 IP를 차단했다. 19일 오후 3시 30분경 유출을 확인했으며, 20일 오후 2시 5분부터 홈페이지 이용을 중단했다.",
-    "대응과 시사점: 회사는 실명확인번호와 계좌 비밀번호가 복호화할 수 없는 방식으로 처리돼 추가 금융거래는 어렵다고 설명했고, 현재 금전 피해는 확인되지 않았다. 다만 공격에 쓰인 취약점과 암호화 알고리즘은 공개되지 않았으며, 계좌번호와 개인정보를 결합한 보이스피싱 등 2차 피해 가능성은 남아 있다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://toss.tech/article/paper-zero-4": {
-   "id": "https://toss.tech/article/paper-zero-4",
-   "title": "페이퍼 제로 #4: 스캐너에 올리면 끝, 버튼 한 번으로 OCR까지",
-   "link": "https://toss.tech/article/paper-zero-4",
-   "published": "2026-12-22T15:52:00+09:00",
-   "summary": [
-    "법원이나 기관이 등기로 보내는 서류는 종이로 오고, 토스뱅크도 은행이라 이런 서류가 매일 들어옵니다. 다른 기관이 보내는 서류라 토스뱅크가 문서 형식을 정할 수 없고, 한 장도 빠뜨리면 안 됩니다. 은행은 이 서류를 파일로 남기려고 스캔합니다. 그런데 스캔하는 과정이 붙자, 종이 서류를 그대로 처리하고 보관할 때보다 오히려 할 일이 늘었습니다. 급지대에 올리기 전에 서류를 건별로 나누고, 나눈 묶음마다 따로 급지대에 올려 스캔하고, 스캔이 끝나면 PC에 저장된 파일을 찾아 업무 시스템에 하나하나 올려야 했기 때문입니다. 올린 뒤에도 종이에 적힌 값을 전산에 입력하고 고객번호를 찾아 분류하는 일이 남았습니다. 그래서 저희는 서류 뭉치를 급지대에 통째로 올리기만 하면 나머지 일이 끝나는 방법을 고민했습니다. …"
-   ],
-   "source": "토스",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://news.hada.io/topic?id=39497": {
    "id": "https://news.hada.io/topic?id=39497",
    "title": "Ask HN: Claude Code에서 어디로 갈아타셨나요?",
@@ -159,19 +29,6 @@
    "cat": "security",
    "score": 4,
    "sent": true
-  },
-  "https://news.hada.io/topic?id=39494": {
-   "id": "https://news.hada.io/topic?id=39494",
-   "title": "Show GN: Snowpost - 친구 트리에 편지를 걸면 트리가 자라는 크리스마스 게임",
-   "link": "https://news.hada.io/topic?id=39494",
-   "published": "2026-12-22T16:51:44+09:00",
-   "summary": [
-    "크리스마스에 친구한테 편지를 남기는 서비스는 그동안 많았는데요, 여기에 게임 요소를 많이 넣어 보면 어떨까 해서 만들어 보았습니다~! 작고 간단한 마음과 아이디어로 시작해서 만들었는데 만들다보니 어느새 엄청나게 애정을 쏟아붇게 되더라구요. 케릭터들도 너무 귀엽게 나오고, 코스튬도 찰떡같이 너무잘어울립니다. 특히 친구들과 소소하게 플레이하면서 개발하는 과정이 너무 재미있었습니다! ai 덕분에 피드백도 받자마자 바로바로 반영해서 같이 구현된것 확인도하고 이렇게 즐겁게 개발?(ai가 하긴했지만) 한 기억이 언제인지 가물가물했는데 너무 즐겁게 만들게된것같습니다. …"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html": {
    "id": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
@@ -203,32 +60,6 @@
    "source": "Bleeping",
    "cat": "security",
    "score": 4,
-   "sent": true
-  },
-  "https://news.ycombinator.com/item?id=51002983": {
-   "id": "https://news.ycombinator.com/item?id=51002983",
-   "title": "I'm canceling my Anthropic Max subscription",
-   "link": "https://news.ycombinator.com/item?id=51002983",
-   "published": "2026-12-22T16:34:38+09:00",
-   "summary": [
-    "In light of Anthropic’s recent restrictions on mathematics, research, biology, and security, I’ve decided I can no longer contribute to its revenue. Comments URL: https://news.ycombinator.com/item?id=51002983 Points: 274 # Comments: 33"
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
-  "https://news.ycombinator.com/item?id=51002896": {
-   "id": "https://news.ycombinator.com/item?id=51002896",
-   "title": "Ask HN: Where did you move to from Claude Code",
-   "link": "https://news.ycombinator.com/item?id=51002896",
-   "published": "2026-12-22T16:21:28+09:00",
-   "summary": [
-    "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent guardrails changes, I no longer trust the model to write secure code. Where did you move your agentic coding to? Do you pay subscription or per token? What harness do you use? Thanks! Comments URL: https://news.ycombinator.com/item?id=51002896 Points: 285 # Comments: 149"
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 2,
    "sent": true
   },
   "https://news.hada.io/topic?id=39503": {
@@ -297,19 +128,6 @@
    "cat": "ai",
    "score": 1,
    "sent": true
-  },
-  "https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act": {
-   "id": "https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act",
-   "title": "ASML Statement on Match Act",
-   "link": "https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act",
-   "published": "2026-12-22T16:36:41+09:00",
-   "summary": [
-    "Article URL: https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act Comments URL: https://news.ycombinator.com/item?id=51002999 Points: 124 # Comments: 100"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210445": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210445",
@@ -594,19 +412,6 @@
    "published": "2026-12-22T20:36:06+09:00",
    "summary": [
     "Article URL: https://developer.bosch-homecomfortgroup.com/ Comments URL: https://news.ycombinator.com/item?id=51005157 Points: 208 # Comments: 109"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.zotero.org/blog/zotero-11/": {
-   "id": "https://www.zotero.org/blog/zotero-11/",
-   "title": "Zotero 11",
-   "link": "https://www.zotero.org/blog/zotero-11/",
-   "published": "2026-12-22T16:32:58+09:00",
-   "summary": [
-    "Article URL: https://www.zotero.org/blog/zotero-11/ Comments URL: https://news.ycombinator.com/item?id=51002970 Points: 113 # Comments: 14"
    ],
    "source": "HN",
    "cat": null,
@@ -5264,6 +5069,84 @@
    "source": "요즘IT",
    "cat": "security",
    "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39667": {
+   "id": "https://news.hada.io/topic?id=39667",
+   "title": "TPM으로 SSH 키를 내 노트북에 묶어 두기",
+   "link": "https://news.hada.io/topic?id=39667",
+   "published": "2026-12-25T16:01:41+09:00",
+   "summary": [
+    "ssh-tpm-agent를 쓰면 노트북의 신뢰 플랫폼 모듈(TPM) 안에서 SSH 키를 만들 수 있고, 이렇게 만든 키는 생성한 노트북에서만 사용할 수 있다. 공격자가 ~/.ssh 디렉터리 전체를 빼내도 다른 기기에서는 인증할 수 없다.",
+    "키의 일부가 TPM 내부에 남기 때문에 개인 키 파일만으로는 인증이 불가능하다. 다만 노트북을 도난당하고 저장 장치 복호화가 풀리면 키를 쓸 수 있는 위험이 있어, 이 설정에서는 키에 암호(패스프레이즈)를 추가로 건다.",
+    "리눅스에서는 사용자에게 TPM 접근 권한을 부여하고, systemd로 에이전트를 활성화한 뒤 SSH 설정에 공개 키 경로와 에이전트 소켓 경로를 지정한다.",
+    "이 구성은 키 유출에 따른 SSH 인증 위험을 크게 낮추지만, 키가 특정 기기에 묶이므로 다른 기기로 옮겨 쓰거나 TPM이 고장 났을 때의 복구 계획을 따로 마련해야 한다. 원문 본문이 중간에서 끊겨 이후 세부 내용은 확인되지 않는다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39666": {
+   "id": "https://news.hada.io/topic?id=39666",
+   "title": "Show HN: Say Sans - 영어 발음을 눈으로 보여주는 글꼴",
+   "link": "https://news.hada.io/topic?id=39666",
+   "published": "2026-12-25T15:31:46+09:00",
+   "summary": [
+    "Say Sans는 영어 단어를 입력하면 본문에 발음 힌트를 직접 표시하는 글꼴 임",
+    "같은 철자라도 소리에 따라 sit 의 i는 i 로, night 의 i는 eye 로 구분함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html": {
+   "id": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+   "title": "iOS 인증서 결함으로 근처 공격자가 탭 없이 AirDrop PDF를 열게 할 수 있어",
+   "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+   "published": "2026-12-25T15:53:34+09:00",
+   "summary": [
+    "보안업체 Calif가 iOS의 인증서 결함을 공개했다. 근처에 있는 공격자가 AirDrop에서 아이폰 소유자인 척하며 파일을 보내면, 연락처에서만 수신하도록 설정된 기기에서도 사용자가 탭하지 않은 채 파일이 열릴 수 있다. Apple은 이를 CVE-2026-114015로 추적하며 월요일 iOS 27.3.1에서 수정했고, 함께 공개된 권고문에는 트래픽 가로채기 위험만 적혀 있었다.",
+    "Calif의 Stefan Esser는 Apple 빌드의 BoringSSL에서 파싱에 실패한 인증서를 조용히 버리고 다음 인증서를 실제 인증서로 취급하는 문제를 확인했다. 깨진 리프 인증서 뒤에 소유자의 정상 인증서와 검증 레코드를 붙이면 AirDrop TLS 핸드셰이크의 신원 확인을 통과했고, 그 결과 수신 확인 창이 사라졌다. 소유자의 개인 키는 필요 없었다고 한다.",
+    "공격에는 AirDrop이 켜진 아이폰의 근접 거리와 소유자 Apple 계정에 연결된 인증서 및 서명 검증 레코드 두 개가 필요하다. 저장된 연락처는 AirDrop 탐색 단계에서 이 레코드를 화면 표시 없이 수집할 수 있고, 같은 계정의 다른 기기에서 얻은 자료도 쓸 수 있다.",
+    "실험에서 iPhone 18 Pro(iOS 27.3, 연락처만 허용)와 iPhone 15 Pro(iOS 27.2.1)가 자동으로 파일을 열었다. Calif는 이후 세 가지 추가 익스플로잇으로 테스트 기기를 장악했다고 주장하지만 해당 기법은 공개하지 않았고 독립 검증도 되지 않았다. CVSS 점수는 8.1이며, 인증서 결함 자체에 대한 평가이므로 최신 iOS 업데이트를 바로 적용하는 것이 필요하다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html": {
+   "id": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+   "title": "유출된 Adoptium 키로 Temurin 17 마켓플레이스 항목 서명과 다운로드 URL 변조",
+   "link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+   "published": "2026-12-25T15:09:38+09:00",
+   "summary": [
+    "Eclipse Adoptium의 봇 계정 adoptium-bot이 Temurin 17 Linux 빌드의 마켓플레이스 다운로드 링크를 외부 호스트로 바꿔 4분 남짓 유지했다. 변경 사항은 공개 GitHub 로그에 출력된 마켓플레이스 서명 키로 검증되는 새 서명을 달고 있었고, 프로젝트는 해당 키와 CI 시크릿을 교체했다.",
+    "변경은 marketplace-data 저장소에 풀 리퀘스트로 올라와 검토 없이 15:26:50 UTC에 병합되었고, 15:31:00 UTC에 되돌려졌다. 링크는 93ymtz.dnslog[.]cn의 HTTP 주소로 바뀌었지만 아카이브 이름과 SHA-256 체크섬은 그대로여서, 체크섬을 검사하는 클라이언트는 외부 파일을 거부했을 것이라고 연구진은 설명했다. 마켓플레이스가 실제로 변조본을 제공했는지는 확인되지 않았다.",
+    "원인은 eclipse-temurin-bot과 adoptium-bot 워크플로가 CI 시크릿을 10진수 숫자 목록으로 바꿔 GitHub Actions 로그에 출력한 데 있다. GitHub의 로그 마스킹이 이 형식을 인식하지 못해 마켓플레이스 서명 키, Artifactory, Docker Hub, Jenkins, Slack, Codecov 토큰 등이 노출되었다. SafeDep은 두 봇 계정이 모두 탈취된 것으로 보인다고 밝혔다.",
+    "Adoptium은 다운로드 API를 오프라인으로 전환하고 빌드 시스템과 Temurin 릴리스를 검증 중이며, 복구 일정은 제시되지 않았다. Temurin 릴리스 파일은 검사 대상 JDK 6개 버전에서 12월 8일 이후 바뀌지 않았고, 릴리스에는 별도의 GPG 서명이 있다. Datadog 조사에서 Temurin은 Java 서비스의 35%에서 쓰여 영향 범위가 넓으므로, API 연동 CI가 실패할 수 있음을 고려해야 한다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html": {
+   "id": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+   "title": "우분투와 데비안에 배포된 anacron 패키지에서 Linux 백도어 발견",
+   "link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+   "published": "2026-12-25T14:46:28+09:00",
+   "summary": [
+    "Google 보안 연구원 Charlie Schaezlein이 데비안 패키지 감사 중 anacron에 삽입된 백도어를 발견해 oss-security 메일링 리스트에 보고했다. anacron은 전원이 꺼져 있던 동안 놓친 주기 작업을 나중에 실행하는 리눅스 작업 스케줄러다. 영향을 받는 버전은 2.3-46부터 2.3-53까지이다.",
+    "백도어는 2025년 12월 16일 커밋에서 해시 검사 기능을 추가하는 버그 수정으로 위장되어 readtab.c에 들어갔다. /tmp/anacron-XXXXXXX 파일이 정확히 4KB이고 특정 SHA-256 해시와 일치하면, 그 내용이 root 권한으로 실행된다. main.c의 변경으로 이 작업은 로그 출력에서 숨겨졌다.",
+    "실행되는 페이로드의 정확한 기능은 알려지지 않았으나, 해시는 d7f2db3b224f3a5fe4365534d3c64bbf893f5329beabd698d3c65fb93964d01d이며 추가 코드를 내려받는 스테이저로 추정된다. 취약점은 CVE-2026-159651(CVSS 7.0)로 등록되었고, 2.3-53.1 버전에서 해당 코드가 되돌려졌다. Ubuntu 26.10의 2.3-50ubuntu1도 영향을 받는다.",
+    "공격에는 /tmp에 해시가 맞는 내용을 만들 수 있는 로컬 접근이 필요해 원격 공격 위험은 낮다. 그러나 기본 설치 상태에서 root로 실행되므로, 공유 서버나 다중 사용자 환경에서는 즉시 패키지를 업데이트해야 한다. 2024년 XZ Utils 백도어와 같이 신뢰된 경로로 들어온 변경이 공급망 공격으로 이어질 수 있음을 보여 준다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 5,
    "sent": false
   }
  },
