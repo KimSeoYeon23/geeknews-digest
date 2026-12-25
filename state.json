@@ -14,19 +14,6 @@
    "score": 0,
    "sent": false
   },
-  "https://news.hada.io/topic?id=39509": {
-   "id": "https://news.hada.io/topic?id=39509",
-   "title": "Show GN: 아이의 서재 - 영유아를 위한 나이별 대출 순위",
-   "link": "https://news.hada.io/topic?id=39509",
-   "published": "2026-12-22T22:49:54+09:00",
-   "summary": [
-    "아이와 도서관에 갈 때 지금 나이에 어떤 책을 빌려주면 좋을지 찾기 어려워서 직접 만든 사이트입니다. 도서관 정보나루에서 연령별 대출 순위를 보면 0-5세까지 영유아가 하나로 묶여 있습니다. 한살차이가 어느 연령대보다도 큰 차이가 나는 영유아시기인데 너무 격차가 커서 참고할 수가 없었습니다. 그래서 이를 한살 단위로 자료를 다시 수집하여 정리한 사이트 입니다. 도서관정보나루의 실제 대출 기록을 활용해 어린이책 약 9만 2천 권을 분석했습니다. 0~1세, 2세, 3세처럼 세분화해서 또래가 많이 빌린 책과 해당 나이에서 …"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/": {
    "id": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
    "title": "USPS, 'The Cabal' 데이터 탈취 주장에 사이버 공격 사실 확인",
@@ -50,19 +37,6 @@
    "published": "2026-12-22T23:08:25+09:00",
    "summary": [
     "Article URL: https://www.intechopen.com/chapters/1241764 Comments URL: https://news.ycombinator.com/item?id=51006911 Points: 145 # Comments: 27"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://aurorasilicon.org/": {
-   "id": "https://aurorasilicon.org/",
-   "title": "Linux on Apple Silicon M1-M6",
-   "link": "https://aurorasilicon.org/",
-   "published": "2026-12-22T22:38:26+09:00",
-   "summary": [
-    "Article URL: https://aurorasilicon.org/ Comments URL: https://news.ycombinator.com/item?id=51006486 Points: 234 # Comments: 128"
    ],
    "source": "HN",
    "cat": null,
@@ -332,21 +306,6 @@
    "source": "HN",
    "cat": "ai",
    "score": 3,
-   "sent": true
-  },
-  "https://lwn.net/Articles/1115634/": {
-   "id": "https://lwn.net/Articles/1115634/",
-   "title": "OpenWrt 25.12.7 출시, 치명적 취약점 수정",
-   "link": "https://lwn.net/Articles/1115634/",
-   "published": "2026-12-22T22:37:05+09:00",
-   "summary": [
-    "OpenWrt 라우터 배포판 25.12.7이 출시되었다. 이번 릴리스는 uHTTPd 웹 서버의 결함을 포함해 여러 보안 문제를 수정했으며, 인증 없이 웹 인터페이스에 접근 가능한 사용자가 root 권한으로 명령을 실행할 수 있던 문제가 핵심이다.",
-    "기본 방화벽은 WAN 쪽의 uHTTPd 접근을 차단하므로 외부 공격은 기본 설정에서 막혀 있다. 그러나 LAN이나 웹 인터페이스에 닿을 수 있는 다른 네트워크의 공격자는 root 명령을 실행할 수 있어 위험하다.",
-    "커뮤니티 댓글에 따르면 uhttpd 패키지를 2026.11.05~93b05e0b 이상으로 올리고 재부팅하면 가장 심각한 문제는 해소되며, 커널에는 IPv6 방화벽 우회 취약점(CVE-2026-139281) 수정도 포함되어 있다. 저장 공간이 부족한 기기에서는 패키지 업그레이드 시 용량 문제가 생길 수 있으니 확인이 필요하다."
-   ],
-   "source": "HN",
-   "cat": "security",
-   "score": 4,
    "sent": true
   },
   "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt": {
@@ -2431,19 +2390,6 @@
    "published": "2026-12-24T02:58:39+09:00",
    "summary": [
     "Article URL: https://quin.fyi/posts/skymall.html Comments URL: https://news.ycombinator.com/item?id=51026488 Points: 108 # Comments: 32"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://spectrum.ieee.org/tonga-offshore-geothermal": {
-   "id": "https://spectrum.ieee.org/tonga-offshore-geothermal",
-   "title": "Why Tonga Is Betting on Underwater Volcano Power",
-   "link": "https://spectrum.ieee.org/tonga-offshore-geothermal",
-   "published": "2026-12-22T22:59:05+09:00",
-   "summary": [
-    "Article URL: https://spectrum.ieee.org/tonga-offshore-geothermal Comments URL: https://news.ycombinator.com/item?id=51006769 Points: 106 # Comments: 15"
    ],
    "source": "HN",
    "cat": null,
