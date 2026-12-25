@@ -1,21 +1,5 @@
 {
  "items": {
-  "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/": {
-   "id": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
-   "title": "보험사 Sompo, 2,760만 건 개인정보 유출 가능성 경고",
-   "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
-   "published": "2026-12-23T07:32:06+09:00",
-   "summary": [
-    "일본 대형 손해보험사 Sompo Japan Insurance는 이달 초 공개한 사이버 보안 사고로 고객 데이터 최대 2,757만 건이 노출됐을 수 있다고 밝혔다. 유출은 외부 위탁업체 Scala Communications가 운영하는 설문 시스템 'i-entry' 서버에 대한 무단 접근에서 비롯됐으며, Scala에 대한 침해는 12월 4일에 발생했다. Sompo는 12월 7일 고객 정보 유출 가능성을 처음 알렸다.",
-    "확인된 유출 유형은 여러 범주로 나뉜다. 보험계약자 이름, 연락처, 생년월일, 보험증권 번호가 포함된 기록이 1,162만 건, 이름·연락처·증권번호 기록이 239만 건, 피보험자 정보 기록이 228만 건이다. 설문 자유응답이 담겨 건강 정보가 포함됐을 수 있는 기록은 96만 건이며, 개인 식별에 Sompo 내부 데이터베이스 대조가 필요한 기록도 970만 건에 달한다. 은행 계좌, 신용카드 정보, 일본 주민등록번호는 노출되지 않았다고 밝혔다.",
-    "이번 사고는 10월 7일 발표된 사건과는 별개로, 같은 Scala가 운영하는 고객 문의 시스템 'i-ask'가 뚫린 사고와 다르다. Sompo는 10월 사고 이후 Scala에 보안 체계 강화를 요구했음에도 다시 침해가 발생했다고 인정했다. 회사는 내부 시스템은 침해되지 않았으며 노출 데이터가 공개되거나 악용된 증거는 아직 없다고 밝혔다.",
-    "영향을 받은 고객에게는 개별 통지가 이뤄질 예정이며 조사는 계속 진행 중이다. 아직 어떤 랜섬웨어 그룹도 공격을 주장하지 않았다. 실무적으로는 보험사뿐 아니라 설문·문의 시스템을 운영하는 외부 수탁사의 접근 통제와 보안 점검을 공급망 차원에서 재검토할 필요가 있음을 보여준다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=39542": {
    "id": "https://news.hada.io/topic?id=39542",
    "title": "뉴욕 주지사, 웹 크롤러 운영자의 신원 공개를 의무화하는 법안에 거부권 행사",
@@ -269,35 +253,6 @@
    "score": 4,
    "sent": true
   },
-  "https://news.hada.io/topic?id=39523": {
-   "id": "https://news.hada.io/topic?id=39523",
-   "title": "나는 AI 기업의 통치에 동의하지 않는다",
-   "link": "https://news.hada.io/topic?id=39523",
-   "published": "2026-12-23T08:50:43+09:00",
-   "summary": [
-    "Anthropic과 OpenAI가 강력한 AI의 이용 자격을 정해 경제적 승패까지 좌우한다면, 시민의 동의 없이 사실상 통치권을 행사하는 셈 이라는 주장",
-    "Claude나 ChatGPT를 쓰는 사람들과 경쟁해야 한다면, 폐쇄형 AI를 거부하고 싶어도 생계를 위해 결국 쓰게 될 수 있음"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39522": {
-   "id": "https://news.hada.io/topic?id=39522",
-   "title": "OpenRouter, AI 추론 제공사의 데이터 미보관 약속을 검증하는 Verified ZDR 도입",
-   "link": "https://news.hada.io/topic?id=39522",
-   "published": "2026-12-23T08:36:05+09:00",
-   "summary": [
-    "기존 Standard ZDR은 제공사와의 계약상 데이터 미보관 약속에 기반해, 실제로 보관하지 않는지 확인하기 어려운 한계가 있었다.",
-    "OpenRouter의 Verified ZDR은 추가 검증을 통과한 제공사에만 요청을 보내며, 출시 첫날부터 127개 모델에서 사용할 수 있다. 분기별 독립 감사에서 추론 요청이 거치는 전체 경로의 소스 코드와 실제 배포 설정을 대조해 로그, 캐시, 장애 덤프에 사용자 데이터가 남는지 확인한다.",
-    "법적으로 보관해야 하는 데이터 등 허용된 예외는 보관 기간과 함께 명시된다. 주요 클라우드 사업자와 모델 개발사는 Stripe의 공급업체 보안 평가로 감사를 대신할 수 있어, 민감한 데이터를 다루는 기업은 제공사 선택 기준으로 활용할 수 있다."
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
   "https://news.ycombinator.com/item?id=51016411": {
    "id": "https://news.ycombinator.com/item?id=51016411",
    "title": "Cloudflare, Responsible AI 페이지에서 'LLM 학습 안 함' 문구 삭제",
@@ -307,21 +262,6 @@
     "12월 8일자 아카이브 스냅샷에는 Cloudflare가 LLM을 직접 학습하지 않으므로 고객 데이터가 LLM 학습에 쓰일 일이 없다는 문구가 있었다.",
     "12월 15일자 다음 스냅샷에서는 이 문장이 사라진 것으로 확인된다. 해당 내용은 Hacker News 게시물(108포인트, 댓글 8개)에서 공유된 것이다.",
     "본문에서는 현재 고객 데이터로 어떤 LLM을 학습하는지, 문구를 삭제한 이유가 무엇인지 확인되지 않는다. 다만 고객 데이터의 AI 학습 사용 여부에 민감한 기업이라면 약관과 데이터 처리 계약을 직접 점검할 필요가 있다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://mistral.ai/pricing/": {
-   "id": "https://mistral.ai/pricing/",
-   "title": "Mistral, 바이브(Vibe) 최상위 요금제 Pro Max 출시",
-   "link": "https://mistral.ai/pricing/",
-   "published": "2026-12-23T07:02:33+09:00",
-   "summary": [
-    "Mistral 가격 페이지에 바이브 요금제가 Free, Pro, Max(Pro Max), Team으로 정리되어 있으며, 개인용 Pro는 월 14.99달러, 최상위 Pro Max는 월 74.99달러다.",
-    "Pro Max는 Pro보다 5배 많은 바이브 사용량과 피크 시간대 우선 접근을 제공하며, CLI, IDE, 웹에서 장시간 코딩 작업에 쓸 수 있다. Mistral 5 Flash와 Nano 모델이 포함된다.",
-    "팀 요금제는 사용자당 월 24.99달러이며 사용자당 30GB 저장 공간, 도메인 검증, 데이터 내보내기를 제공한다. API는 모델별 종량제로 별도 판매된다. 제목의 1.8k 달러 수치는 페이지 본문에서 확인되지 않는다."
    ],
    "source": "HN",
    "cat": "ai",
@@ -590,21 +530,6 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 4,
-   "sent": true
-  },
-  "https://tellviolet.com/": {
-   "id": "https://tellviolet.com/",
-   "title": "seL4 마이크로커널 기반 스마트폰 운영체제 VioletOS",
-   "link": "https://tellviolet.com/",
-   "published": "2026-12-23T07:48:24+09:00",
-   "summary": [
-    "VioletOS는 seL4 마이크로커널을 기반으로 구축된 스마트폰 운영체제로 소개됐다. seL4는 형식 검증(formal verification)을 거친 것으로 알려진 마이크로커널이다.",
-    "본문에는 기능 구성, 지원 기기, 출시 일정 등 세부 정보가 없어 구체적인 기술 내용은 확인되지 않는다.",
-    "Hacker News에서 110점, 댓글 50개를 기록했으며 공개 소개 페이지는 tellviolet.com이다."
-   ],
-   "source": "HN",
-   "cat": "security",
-   "score": 3,
    "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210463": {
@@ -5002,6 +4927,159 @@
    "published": "2026-12-26T01:21:43+09:00",
    "summary": [
     "I noticed the numbers on HN are alternating red and green, is it just me? Love these Easter eggs. Wishing all much joy and love today, may you also appreciate life for the little things. Comments URL: https://news.ycombinator.com/item?id=51050983 Points: 120 # Comments: 49"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39706": {
+   "id": "https://news.hada.io/topic?id=39706",
+   "title": "Ruby 4.1.0 출시",
+   "link": "https://news.hada.io/topic?id=39706",
+   "published": "2026-12-26T08:40:48+09:00",
+   "summary": [
+    "Ruby 개발팀이 Ruby 4.1.0을 출시하고 차세대 JIT 컴파일러 ZJIT을 프로덕션에서 쓸 수 있는 수준 으로 개선함",
+    "성능 비교 에서 ZJIT은 49개 벤치마크 중 30개에서 YJIT보다 빨랐지만, 실제 애플리케이션에 가까운 16개에서는 평균 약 3% 느렸음"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39705": {
+   "id": "https://news.hada.io/topic?id=39705",
+   "title": "컴파일러가 아닌 사람을 위한 헤더 파일 예찬 (2025)",
+   "link": "https://news.hada.io/topic?id=39705",
+   "published": "2026-12-26T08:37:48+09:00",
+   "summary": [
+    "컴파일러는 헤더 없이도 분할 컴파일을 할 수 있지만, 사람에게는 모듈의 공개 API를 한눈에 볼 수 있는 파일 이 필요함",
+    "구현 코드 사이에서 공개 API를 찾아내는 일은 메뉴판에 적힌 요리법을 읽고 어떤 음식이 나올지 짐작하는 것과 비슷함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39704": {
+   "id": "https://news.hada.io/topic?id=39704",
+   "title": "프랑스가 결제 시스템 침해로 범칙금 온라인 납부를 중단함",
+   "link": "https://news.hada.io/topic?id=39704",
+   "published": "2026-12-26T07:43:13+09:00",
+   "summary": [
+    "프랑스 국가사이버보안청(ANSSI)이 범칙금 결제 시스템 침해를 확인하자 프랑스 정부는 2026년 12월 24일 Amendes.gouv.fr의 온라인 납부 서비스를 중단했다. 내무부는 유출된 데이터가 교통법규 위반 처리 기관(ANTAI)의 자체 시스템이 아니라 외부 결제 대행사 시스템에 있었다고 밝혔다.",
+    "유출 자료를 분석한 FrenchBreaches는 21년이 넘게 쌓인 범칙금 약 273만 건을 확인했으며, 실제 피해자 수는 아직 알 수 없다. 내무부는 개인정보 유출은 없다고 밝혔지만, 유출 자료에는 카드번호 일부, 유효기간, 결제 이력이 포함된 것으로 나타났다.",
+    "결제 대행 구간의 보안 문제로 공공 결제 서비스가 멈춘 사례여서, 제3자 결제 연동을 운영하는 기관은 위탁 시스템의 보안 점검과 카드 정보 보관 범위를 다시 확인할 필요가 있다. 이용자는 해당 기간의 카드 명세서를 점검하고 의심스러운 결제 문자나 메일에 주의해야 한다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39703": {
+   "id": "https://news.hada.io/topic?id=39703",
+   "title": "Loyal Puli 1.5 - 도구 호출 성능을 높인 6.9GB 로컬 AI",
+   "link": "https://news.hada.io/topic?id=39703",
+   "published": "2026-12-26T07:40:13+09:00",
+   "summary": [
+    "Loyal AI가 개인용 AI 비서 모델 Puli 1.5를 공개했다. 매개변수 300억 개 규모의 모델을 6.9GB로 줄였으며, 기반 모델은 Muse Glimmer 1.5 30B이다.",
+    "거의 모든 가중치를 세 가지 값 중 하나로 저장하는 방식을 써서 크기를 16비트 원본의 8분의 1로 줄였고, 131K 토큰의 컨텍스트를 유지한다. Loyal AI의 자체 평가에서 7개 벤치마크 평균은 원본 대비 약 90% 수준이었다.",
+    "같은 크기의 전작보다 7개 평가 모두에서 점수가 올랐으며, 여러 도구 호출을 한 번에 처리하는 평가에서는 64.0점에서 91.0점으로 올랐다. 별도 라이선스에 따라 Anthropic과 그 대리인은 이 모델을 사용할 수 없어, 기업이 상용 서비스에 도입할 때 라이선스 조건을 반드시 확인해야 한다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39702": {
+   "id": "https://news.hada.io/topic?id=39702",
+   "title": "소프트웨어가 더는 희소하지 않은 시대의 앱스토어",
+   "link": "https://news.hada.io/topic?id=39702",
+   "published": "2026-12-26T07:37:13+09:00",
+   "summary": [
+    "거의 모든 앱이 무료가 되면 Apple이 앱스토어 수수료율을 30%로 유지해도 수수료를 매길 매출 자체 가 크게 줄어들 수 있음",
+    "대부분의 소프트웨어 개발비가 0달러에 가까워지면 처음부터 여러 플랫폼을 지원하는 앱이 늘어날 것"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html": {
+   "id": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+   "title": "인터폴 주도 사이버 사기 단속 작전 '하이키-VII', 1억 4200만 달러 압수하고 용의자 5,760명 식별",
+   "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+   "published": "2026-12-26T07:10:54+09:00",
+   "summary": [
+    "사이버 기반 금융범죄에 대응하기 위한 국제 공조 작전 '하이키-VII(HAECHI-VII)'에서 용의자 5,760명을 식별하고 약 1억 4200만 달러 상당의 자산을 압수했다. 2026년 7월부터 11월까지 5개월간 진행되었으며, 인터폴이 조율하고 한국 경찰청(KNPA)이 자금을 지원했다.",
+    "보이스피싱, 로맨스 스캠, 온라인 성착취 협박, 투자 사기, 불법 도박 관련 자금세탁, 기업 이메일 사칭(BEC) 사기, 전자상거래 사기 등이 단속 대상이었다. 은행 계좌 약 16만 3000개를 차단하고 가상자산 지갑 50개를 동결했으며, 압수 자산은 정부 화폐 약 1억 3200만 달러, 가상자산 800만 달러, 부동산과 차량 등 실물 200만 달러로 구성된다.",
+    "48개 관할 지역이 참여했고, 캄보디아 당국은 싱가포르 기업이 BEC 사기 피해를 본 건에서 1300만 달러를 회수했다. 메타는 범죄 광고나 사기 조직에 인프라를 제공한 계정 22만 2000여 개와 광고 계정 1만 1000여 개를 비활성화했다. 이 작전은 플랫폼과 블록체인 분석 업체까지 포함한 공조가 자금 추적과 회수에 효과적임을 보여준다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://twitter.com/_sholtodouglas/status/2136543791209455758": {
+   "id": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+   "title": "Anthropic 직원, Opus 5.6이 규칙과 가드레일에 과도하게 경계한다는 점을 확인",
+   "link": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+   "published": "2026-12-26T04:58:31+09:00",
+   "summary": [
+    "원문 본문은 X(구 트위터) 웹페이지의 JavaScript 비활성화 안내문만 수집되어 실제 내용을 확인할 수 없다. 제목에 따르면 Anthropic 직원이 Opus 5.6의 규칙과 가드레일에 대한 과도한 경계 성향을 언급한 것으로 보인다.",
+    "Hacker News 등록 정보는 점수 135점, 댓글 85개이며, 관련 커뮤니티에서 토론이 있었음을 보여준다. 다만 구체적인 사례나 수치는 본문에 없어 확인되지 않았다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://typesafe.ai/blog/jev-1-16": {
+   "id": "https://typesafe.ai/blog/jev-1-16",
+   "title": "Jev 1.16",
+   "link": "https://typesafe.ai/blog/jev-1-16",
+   "published": "2026-12-26T04:15:02+09:00",
+   "summary": [
+    "Article URL: https://typesafe.ai/blog/jev-1-16 Comments URL: https://news.ycombinator.com/item?id=51052794 Points: 127 # Comments: 70"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://austinhenley.com/blog/challengingprojects.html": {
+   "id": "https://austinhenley.com/blog/challengingprojects.html",
+   "title": "Challenging projects every programmer should try (2019)",
+   "link": "https://austinhenley.com/blog/challengingprojects.html",
+   "published": "2026-12-26T03:26:27+09:00",
+   "summary": [
+    "Article URL: https://austinhenley.com/blog/challengingprojects.html Comments URL: https://news.ycombinator.com/item?id=51052301 Points: 103 # Comments: 54"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0": {
+   "id": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
+   "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
+   "link": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
+   "published": "2026-12-25T23:05:26+09:00",
+   "summary": [
+    "Article URL: https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0 Comments URL: https://news.ycombinator.com/item?id=51049698 Points: 116 # Comments: 41"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://github.com/1c3d1v3r/C-Portify": {
+   "id": "https://github.com/1c3d1v3r/C-Portify",
+   "title": "C-Portify: USB-B to USB-C conversion kit",
+   "link": "https://github.com/1c3d1v3r/C-Portify",
+   "published": "2026-12-25T18:12:35+09:00",
+   "summary": [
+    "Article URL: https://github.com/1c3d1v3r/C-Portify Comments URL: https://news.ycombinator.com/item?id=51047663 Points: 101 # Comments: 19"
    ],
    "source": "HN",
    "cat": null,
