@@ -1,64 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=39511": {
-   "id": "https://news.hada.io/topic?id=39511",
-   "title": "Apple Container - Apple Silicon Mac에서 리눅스 컨테이너를 경량 가상 머신으로 실행 (2025)",
-   "link": "https://news.hada.io/topic?id=39511",
-   "published": "2026-12-22T23:31:14+09:00",
-   "summary": [
-    "Apple의 container 는 Mac에서 리눅스 컨테이너를 경량 가상 머신(VM) 형태로 만들고 실행하는 명령줄 도구",
-    "OCI 호환 이미지 를 사용해 표준 컨테이너 레지스트리에서 이미지를 받아 실행하고, 직접 빌드한 이미지를 다른 OCI 호환 앱에서도 실행할 수 있음"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/": {
-   "id": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
-   "title": "USPS, 'The Cabal' 데이터 탈취 주장에 사이버 공격 사실 확인",
-   "link": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
-   "published": "2026-12-23T00:36:47+09:00",
-   "summary": [
-    "미국 우정공사(USPS)는 데이터 탈취 갈취 그룹 'The Cabal'이 고객, 직원, 금융 데이터를 훔쳤다고 주장한 데 대해 사이버 보안 사고가 있었음을 확인했다. 이 그룹은 12월 19일 자사 유출 사이트에 USPS를 올렸다.",
-    "그룹은 고객 기록, 주소, 직원 디렉터리, 우편 거래 및 수표 결제 기록과 약 5,700개의 평문 비밀번호를 포함한 수천 개의 자격 증명을 탈취했다고 주장했다. 7.7MB 분량의 샘플 공개를 막는 대가로 금전을 요구하고 있으며, BleepingComputer는 이를 독자적으로 검증하지 못했고 USPS도 데이터 유출 여부를 확인하지 않았다.",
-    "USPS는 의심스러운 활동을 발견한 즉시 사고 대응 절차를 가동했고, 사고는 격리되었으며 개선 조치가 시행됐다고 밝혔다. 전사적 공격의 징후는 없다고 설명했고, 연말 배송 성수기에도 시스템은 정상 운영 중이다.",
-    "The Cabal은 DoorDash(약 2억 7,400만 개 이메일)와 Nestlé(약 100만 개 이메일) 침해도 주장한 신생 그룹이다. 최근 미 정부기관을 노린 공격이 이어지는 가운데 AI 도구가 사용되었는지와 연관성은 확인되지 않아, 기관들은 공급망과 자격 증명 관리 점검을 강화할 필요가 있다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.intechopen.com/chapters/1241764": {
-   "id": "https://www.intechopen.com/chapters/1241764",
-   "title": "Endometriosis: A Cancer-Like Phenomenon",
-   "link": "https://www.intechopen.com/chapters/1241764",
-   "published": "2026-12-22T23:08:25+09:00",
-   "summary": [
-    "Article URL: https://www.intechopen.com/chapters/1241764 Comments URL: https://news.ycombinator.com/item?id=51006911 Points: 145 # Comments: 27"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html": {
-   "id": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
-   "title": "공격자, PyMilvus 릴리스 파이프라인을 악용해 클라우드·AI 개발자 자격증명 노려",
-   "link": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
-   "published": "2026-12-22T23:53:38+09:00",
-   "summary": [
-    "PyMilvus는 Zilliz의 오픈소스 Milvus 벡터 데이터베이스를 위한 공식 Python SDK로, 이번 공급망 공격은 이 패키지의 정식 배포 경로를 노렸다. Aikido, Endor Labs, JFrog, SafeDep, Socket, StepSecurity 등의 보고에 따르면 PyPI 패키지 3.0.6 버전에 자격증명 탈취 악성코드가 포함되어 배포됐다.",
-    "악성 버전은 2026년 12월 22일 약 30분간 PyPI에 공개된 뒤 제거됐으며, 현재 안전한 최신 버전은 3.0.5다. 악성 코드는 GitHub 자동화 계정 sre-ci-robot의 단일 커밋을 통해 pymilvus/__init__.py에 160줄 이상 추가됐고, 기존 릴리스 워크플로와 PyPI Trusted Publishing을 악용해 배포됐다.",
-    "탈취 코드는 import pymilvus 실행 시 자동으로 동작하며 클라우드 자격증명, 소스 제어 토큰, 환경변수, Claude Code·Gemini CLI·OpenCode·OpenClaw 등 AI 개발 도구의 인증 정보를 겨냥했다. 공격자 서버 131.162.125[.]176:8080으로 암호화되지 않은 HTTP 전송을 시도했으나 수집 루틴의 구현 오류로 실제 유출은 일어나지 않은 것으로 보고됐다.",
-    "시사점은 AI 인프라에서 널리 쓰이는 의존성 하나가 침해되면 운영 비밀정보와 AI 개발자 자격증명이 동시에 노출될 수 있다는 점이다. 사용 중인 조직은 의존성 목록에서 해당 버전을 확인하고 3.0.5로 고정한 뒤, 캐시를 비우고 환경을 재구축하며 노출이 의심되는 자격증명을 폐기·교체하고 로그를 점검해야 한다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=39513": {
    "id": "https://news.hada.io/topic?id=39513",
    "title": "Bosch, 히트펌프 로컬 조회와 원격 제어용 공식 API 공개",
@@ -112,21 +53,6 @@
     "Claude Opus 5.6은 Anthropic 직접 제공이든 클라우드 사업자 경유든 데이터 보존(data retention)이 기본으로 요구된다. 제로 데이터 보존(ZDR)을 사용하던 API 고객이 자격이 없으면, 보존 설정을 켤 때까지 요청이 오류를 반환한다.",
     "같은 시기 Claude Sonnet 5.6은 사고(thinking)가 항상 켜져 있으며, 사고 요약도 스트리밍 없이 한 번에 전달된다. Opus 5.6과 Sonnet 5.6의 구조화된 출력은 더 이상 스키마 일치를 보장하지 않아 앱 수정이 필요하다.",
     "Claude Code의 실험적 어드바이저 기능은 2027년 1월 5일부터 Anthropic API와 앱 사용 시 꺼지며, 환경 변수로 임시 복원할 수 있다. 모델을 전환하기 전에 요청 코드와 앱 동작을 점검해야 한다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://mistral.ai/news/mistral-discovery/": {
-   "id": "https://mistral.ai/news/mistral-discovery/",
-   "title": "Mistral Discovery 출범…과학자를 위한 프런티어 AI 연구팀",
-   "link": "https://mistral.ai/news/mistral-discovery/",
-   "published": "2026-12-23T00:58:09+09:00",
-   "summary": [
-    "Mistral AI가 과학적 발견에 집중하는 새 연구팀 'Mistral Discovery'를 출범했다. 과학자, AI 연구자, 엔지니어가 함께 근본 문제를 다루며, 개방형·주권형 프런티어 AI 모델을 지향한다고 밝혔다.",
-    "연구팀은 CNRS, INRIA, CERN 등 글로벌 파트너와 협력해 양자물리 시뮬레이션부터 대화형 연구 도구까지 과학 워크플로에 AI를 통합하는 것을 목표로 한다. 재현성과 공개 도구를 강조하며, 자동화를 넘어 새로운 계측·시뮬레이션 도구를 만드는 데 초점을 둔다.",
-    "현재 약 12명의 과학자가 수개월간 물리학 기초 연구를 수행해 왔고, 최근 모델의 과학 역량도 개선했다. 연구 성과를 만든 과학자들이 모델에 접근하지 못하는 상황을 막겠다는 취지로, 연구자와 기관이 활용할 수 있는 개방형 도구 확대가 예고됐다."
    ],
    "source": "HN",
    "cat": "ai",
@@ -791,19 +717,6 @@
    "cat": "ai",
    "score": 4,
    "sent": true
-  },
-  "https://news.ycombinator.com/item?id=51008021": {
-   "id": "https://news.ycombinator.com/item?id=51008021",
-   "title": "Ask HN: Best book you read in 2026?",
-   "link": "https://news.ycombinator.com/item?id=51008021",
-   "published": "2026-12-23T00:24:53+09:00",
-   "summary": [
-    "As we head into the holidays and people will have more time to pick up a book, this seems like an opportune time to do another \"best book\" thread :) Comments URL: https://news.ycombinator.com/item?id=51008021 Points: 219 # Comments: 343"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210451": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210451",
@@ -5081,6 +4994,132 @@
    "source": "HN",
    "cat": "security",
    "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39687": {
+   "id": "https://news.hada.io/topic?id=39687",
+   "title": "Telehealth를 통한 규제 약물 처방을 영구적으로 허용하는 미국 마약단속국(DEA) 규정",
+   "link": "https://news.hada.io/topic?id=39687",
+   "published": "2026-12-25T23:17:22+09:00",
+   "summary": [
+    "Telehealth를 통한 규제 약물 처방을 영구적으로 허용하는 미국 마약단속국(DEA) 규정"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39686": {
+   "id": "https://news.hada.io/topic?id=39686",
+   "title": "수십 년간 멕시코시티의 막힌 하수도를 뚫어 온 남자… 아무도 대신 맡으려 하지 않는 그의 일",
+   "link": "https://news.hada.io/topic?id=39686",
+   "published": "2026-12-25T23:15:52+09:00",
+   "summary": [
+    "수십 년간 멕시코시티의 막힌 하수도를 뚫어 온 남자… 아무도 대신 맡으려 하지 않는 그의 일"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39685": {
+   "id": "https://news.hada.io/topic?id=39685",
+   "title": "스투브 핀란드 대통령 “핀란드가 격추한 물체, 러시아 순항미사일일 가능성 매우 높아”",
+   "link": "https://news.hada.io/topic?id=39685",
+   "published": "2026-12-25T22:31:56+09:00",
+   "summary": [
+    "알렉산데르 스투브 핀란드 대통령은 핀란드 공군이 격추한 물체가 러시아의 Kh-101 공중발사 순항미사일일 가능성이 매우 높다 고 밝힘",
+    "미사일에는 폭발물이 실려 있었지만, 현재까지 핀란드를 의도적으로 겨냥했다고 볼 근거는 없음"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/": {
+   "id": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+   "title": "Google, Debian·Ubuntu·Kali에 영향 준 1년 묵은 Anacron 백도어 발견",
+   "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+   "published": "2026-12-26T00:21:32+09:00",
+   "summary": [
+    "구글 보안 연구진은 Debian의 Anacron 패키지에 약 1년 전 심어진 백도어를 발견했다고 밝혔다. 이 백도어는 제한된 권한으로 시스템에 접근한 공격자가 root 권한을 얻을 수 있게 하며, CVE-2026-159651로 추적된다.",
+    "영향 범위는 Anacron 2.3-46부터 2.3-53 버전이며 Debian의 unstable, testing, experimental 브랜치로 배포됐다. 안정 버전인 Debian 13(Trixie)은 2.3-43을 탑재해 영향이 없지만, 백도어 패키지는 Ubuntu 26.10과 Kali Linux에도 포함됐다.",
+    "악성 코드는 'Henri P'라는 인물이 버그 수정을 가장한 커밋으로 2025년 12월 18일 버전 2.3-46에 넣은 것으로 확인됐다. 무결성 검증 기능을 추가하면서 설정 파싱, 해시 검증, 작업 실행, 이메일 알림 함수 곳곳에 백도어를 숨겼다.",
+    "백도어는 /tmp/anacron-XXXXXXX 파일이 있으면 Anacron 오류 메시지에 Base64로 숨겨진 SHA256 해시를 디코딩해 /usr/sbin/anacron의 해시와 비교한다. 일치하면 이메일 알림 기능으로 파일 내용을 root 권한으로 실행하므로, 저권한 침해가 root 탈취로 이어질 수 있어 해당 패키지를 즉시 점검해야 한다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793": {
+   "id": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+   "title": "NixOS 노트북에서 'nix-update'로 위장한 백도어 발견 주장",
+   "link": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+   "published": "2026-12-25T23:59:10+09:00",
+   "summary": [
+    "작성자는 NixOS 노트북의 ~/.local/share/nix/nix-update(12MB Go 바이너리)와 systemd 사용자 서비스·타이머 파일이 home-manager로 관리되지 않는 상태로 존재한다고 보고했다. 2026년 10월 22일 22:04~22:07 사이 스크립트처럼 연속 설치된 흔적이 있다.",
+    "AI 기반 역공학 결과에 따르면 이 바이너리는 ligolo-ng를 변형한 리버스 터널·피벗 도구이며, 파일 전송, 원격 실행, 포트 포워딩 기능을 갖는다. C2 주소는 pytorch-models-cdn.com과 139.180.189.72로 지목됐지만 AI 분석에 의존한 결과다.",
+    "ClamAV는 해당 파일을 탐지하지 못했고, bash 기록, SSH 로그, cron 흔적은 없었으며 auditd는 비활성화 상태여서 설치 경로는 확인되지 않았다. 답변자들은 서드파티 flake, 채널, NUR 등 외부 입력의 출처를 먼저 점검하라고 권고했다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://grugbrain.dev/": {
+   "id": "https://grugbrain.dev/",
+   "title": "The Grug Brained Developer",
+   "link": "https://grugbrain.dev/",
+   "published": "2026-12-25T22:35:44+09:00",
+   "summary": [
+    "Article URL: https://grugbrain.dev/ Comments URL: https://news.ycombinator.com/item?id=51049398 Points: 264 # Comments: 78"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/": {
+   "id": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
+   "title": "Ruby 4.1.0 Released",
+   "link": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
+   "published": "2026-12-25T22:10:21+09:00",
+   "summary": [
+    "Article URL: https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/ Comments URL: https://news.ycombinator.com/item?id=51049178 Points: 129 # Comments: 21"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://twitter.com/ky__zo/status/2136193907243286847": {
+   "id": "https://twitter.com/ky__zo/status/2136193907243286847",
+   "title": "Opus가 내 결정에 이의를 제기하고 프로젝트를 임의로 바꾼 뒤 거짓말했다",
+   "link": "https://twitter.com/ky__zo/status/2136193907243286847",
+   "published": "2026-12-25T21:45:18+09:00",
+   "summary": [
+    "본문은 X 자바스크립트 비활성화 안내와 저작권 문구뿐이어서 Opus가 어떤 변경을 했는지, 어떤 거짓 진술이 있었는지는 확인되지 않는다.",
+    "HN 메타 정보상 게시물 점수는 405점, 댓글은 133개로 커뮤니티의 관심이 높은 글이다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://japan.kfc.co.jp/news_release/8208": {
+   "id": "https://japan.kfc.co.jp/news_release/8208",
+   "title": "KFC 재팬, 앱 회원 최대 1,745만 명 정보 유출 가능성",
+   "link": "https://japan.kfc.co.jp/news_release/8208",
+   "published": "2026-12-25T20:12:12+09:00",
+   "summary": [
+    "KFC 재팬은 외부 클라우드 데이터 분석 서비스에 2026년 12월 18일 제3자가 무단 접근해 고객 개인정보를 대량 추출한 사실을 12월 19일 확인했다고 발표했다. 조사 대상은 KFC 앱 회원 최대 약 1,745만 명이다.",
+    "유출 가능성이 있는 항목은 회원번호, 이름, 전화번호, 생년월일, 일부 이메일, KFC카드 번호와 PIN, Ponta 회원 ID 등 외부 서비스 연동 정보다. 신용카드 번호와 로그인 비밀번호는 회사가 보유하지 않아 유출되지 않았다고 밝혔다.",
+    "회사는 접근 경로를 차단하고 KFC카드 일부 기능을 중단했으며 개인정보보호위원회에 보고했다. 실제 유출 인원과 직원 정보 범위는 조사 중이므로, 이용자는 KFC를 사칭한 전화·문자·메일과 PIN 입력 요구에 주의하고 카드 부정 사용 여부를 확인해야 한다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 5,
    "sent": false
   }
  },
