@@ -1,63 +1,5 @@
 {
  "items": {
-  "https://www.dailysecu.com/news/articleView.html?idxno=210435": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210435",
-   "title": "애플, 아이폰 제로데이 긴급 패치…특정 개인 겨냥한 정교한 해킹에 악용 의심",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210435",
-   "published": "2026-12-22T14:59:29+09:00",
-   "summary": [
-    "애플이 특정 개인을 겨냥한 고도로 정교한 공격에 악용됐을 가능성이 있는 아이폰 제로데이 취약점을 패치했다. 21일 iOS 27.3.1과 iPadOS 27.3.1을 배포해 모바일백업, 웹킷, 보링SSL 취약점을 해결했다.",
-    "가장 주목되는 CVE-2026-145459(CVSS 7.0)는 모바일백업 구성요소의 결함으로, 악성 SQLite 데이터베이스를 처리하는 과정에서 임의 코드 실행이 가능하다. 애플은 백업 과정에서 SQLite 데이터베이스를 처리할 수 있는 폴더를 제한해 수정했다.",
-    "웹킷의 CVE-2026-145443(CVSS 6.5)은 프라이빗 릴레이를 켜도 방문 사이트가 실제 IP 주소를 알아낼 수 있는 결함이다. 올해 8월 수정됐다가 iOS 27.3에서 다시 나타났으며, 27.3.1에서 IP 노출은 해결됐지만 DNS 설정 노출 문제는 남아 있다.",
-    "보링SSL의 CVE-2026-114015(CVSS 8.1)는 인증서 검증 결함으로 중간자 공격(MITM)에 이용될 수 있다. 취약점은 OpenAI 보안 연구원 매디 스톤과 시티즌랩의 빌 마르착 등이 제보했으며, 특히 정부 관계자, 기업 경영진, 언론인은 최신 패치 적용과 잠금 모드 활성화를 고려해야 한다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210434": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210434",
-   "title": "팀스톤, 제조·금융권 ‘onTune V5’ 통합 모니터링 공급 확대",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210434",
-   "published": "2026-12-22T14:50:47+09:00",
-   "summary": [
-    "IT 인프라 모니터링 전문기업 팀스톤(대표 윤인욱)이 통합 모니터링 솔루션 ‘온튠 V5(onTune V5)’를 기반으로 국내 주요 제조기업과 금융권의 신규 구축 및 업그레이드 사업을 확대하고 있다.팀스톤은 국내 S제조사 AI센터의 생산관리시스템 서버 1,000여 대를 대상으로 온튠 V5 기반 모니터링 시스템을 구축했다. 국내 손해보험사 S화재에도 약 2,000대의 서버와 GPU, 쿠버네티스, 클라우드 환경을 통합 관리할 수 있는 모니터링 솔루션을 공급했다.온튠 V5는 CPU, 메모리, 디스크, 네트워크 등 주요 성능 지표를 실시간으"
-   ],
-   "source": "데일리시큐",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://yozm.wishket.com/magazine/detail/4119": {
-   "id": "https://yozm.wishket.com/magazine/detail/4119",
-   "title": "AI로 배울수록 멍청해지는 중입니다",
-   "link": "https://yozm.wishket.com/magazine/detail/4119",
-   "published": "2026-12-22T15:01:10.145399+09:00",
-   "summary": [
-    "AX 교육 사업 을 만들고 있습니다. 으레 해오던 일입니다. 머릿속에 떠오르는 것들을 붙잡아 현실의 것, 그러니까 여기서는 랜딩 페이지나 소개서 등으로 짜내는 일입니다. 방향을 잡는 것부터 시작해, 저는 곧 제 AI와 조금은 긴 기획안을 준비했습니다. 열흘 정도 걸렸습니다. 기획안을 돌리자 이해관계자들에게서 질문이 돌아왔습니다. 그래서 이 교육은 정확히 누구의 어떤 문제를 푸는 거냐고. 핵심 타깃으로 지목한 사람의 특정 상황에 대한 제안 구조는 어떻게 되냐고. 평소와 다르게 답이 언뜻 떠오르지 않았습니다. 문서를 다시 열고, 마치 그 대목을 처음 보는 사람처럼 읽었습니다. 그때 깨달았습니다. 저는 그 기획안을 쓴 적이 없었습니다. 스치듯 보고, 뭔가 어색한 걸 골라, 다시 써 달라 시켰을 뿐입니다. 그러면…"
-   ],
-   "source": "요즘IT",
-   "cat": "ai",
-   "score": 1,
-   "sent": true
-  },
-  "https://yozm.wishket.com/magazine/detail/4107": {
-   "id": "https://yozm.wishket.com/magazine/detail/4107",
-   "title": "AI로 누구나 화면을 만드는 지금, 토스는 디자이너를 어떻게 뽑았을까",
-   "link": "https://yozm.wishket.com/magazine/detail/4107",
-   "published": "2026-12-22T15:01:10.145399+09:00",
-   "summary": [
-    "요즘 프로덕트 메이커 뉴스레터는 이번 호에서 맥킨지 스타일 발표 자료를 만드는 클로드 스킬 hire-your-mck를 소개했다. AI가 만든 슬라이드는 그럴듯해 보여도 숫자의 출처를 다시 찾아야 하고 제목이 차트 이름에 머무는 문제가 있어, 이를 보완하는 도구로 설명된다.",
-    "hire-your-mck는 브라이언 리가 11월 깃허브에 공개했으며 1,500개 넘는 스타를 받았다. 결론에서 출발하는 컨설팅 방식으로 작동해, 대상과 결정 사항을 정하면 세 번의 객관식 확인을 거쳐 스토리라인과 슬라이드를 만든다.",
-    "슬라이드 제목은 차트를 읽은 문장이 아니라 의미를 담아야 하며, 영어 기준 25단어를 넘거나 제목의 숫자가 슬라이드에 없으면 통과하지 못한다. 숫자 출처는 슬라이드별 시트가 있는 엑셀 파일로 따로 남고, 찾지 못한 숫자는 '?'와 '데이터 필요' 표시로 남긴다.",
-    "설치는 클로드 코드에서 플러그인 명령으로 하고, 클로드 웹에서는 zip 업로드와 코드 실행 설정이 필요하다. MIT 라이선스이나 웹 요금제별 지원 범위와 한국어 자료 품질은 확인되지 않았다."
-   ],
-   "source": "요즘IT",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
   "https://www.dailysecu.com/news/articleView.html?idxno=210438": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210438",
    "title": "국가안보실, 범정부 ‘해커 무력화 협의체’ 출범…해커 추적·검거부터 범죄수익 동결까지",
@@ -561,19 +503,6 @@
    "cat": "ai",
    "score": 2,
    "sent": true
-  },
-  "https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks": {
-   "id": "https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks",
-   "title": "A simple shot shows promise to reverse osteoarthritis within weeks",
-   "link": "https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks",
-   "published": "2026-12-22T14:48:35+09:00",
-   "summary": [
-    "Article URL: https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks Comments URL: https://news.ycombinator.com/item?id=51002321 Points: 152 # Comments: 35"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://news.hada.io/topic?id=39511": {
    "id": "https://news.hada.io/topic?id=39511",
