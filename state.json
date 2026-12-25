@@ -1,64 +1,5 @@
 {
  "items": {
-  "https://yozm.wishket.com/magazine/detail/4118": {
-   "id": "https://yozm.wishket.com/magazine/detail/4118",
-   "title": "디자이너 없이 클로드 코드와 'Mobbin MCP'로 앱 고친 후기",
-   "link": "https://yozm.wishket.com/magazine/detail/4118",
-   "published": "2026-12-22T21:01:25.283254+09:00",
-   "summary": [
-    "디자이너 없이 React Native로 교회 행사 신청 앱 ‘잇다’를 만들던 개발자가, 화면이 밋밋하고 사용 흐름이 불편하다는 문제를 느껴 Claude Code에 Mobbin MCP를 연결했다. Mobbin은 실제 서비스 앱 화면을 모아 둔 서비스로, 유료 요금제에서 AI 에이전트가 대화 중 참고 화면을 찾아올 수 있다.",
-    "수련회 일정은 시작 시각 열과 다음 순서까지 남은 시간을 함께 적는 방식으로 바꿨고, ClassPass의 날짜 탭을 참고해 사흘 치 일정을 날짜별로 나눴다. 장소 안내 화면에는 지도와 문의 전화 버튼을 행사 소개 아래에 나란히 배치했다.",
-    "사진 자동 넘김과 일시정지 버튼을 없애고, 사진 한 줄 섬네일과 현재 사진 테두리 표시로 바꿨다. 달력은 선택 날짜를 짙은 초록으로, 오늘은 테두리로 구분하고 소식이 있는 날에 팀별 점을 찍었으며, 필터는 기간과 팀을 두 줄로 나눠 옆으로 밀 때 기간이 사라지지 않도록 했다.",
-    "회원가입 폼의 성별 선택지는 한 줄에 하나씩 두면 공간을 낭비하므로 한 줄로 줄였다. 결과적으로 AI가 만든 화면을 실제 사용 흐름 관점에서 다시 점검하는 과정이 디자인 개선의 핵심이었다는 점이 실무적 시사점이다."
-   ],
-   "source": "요즘IT",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39507": {
-   "id": "https://news.hada.io/topic?id=39507",
-   "title": "Flash를 죽인 공은 왜 Steve Jobs가 다 가져갔나?",
-   "link": "https://news.hada.io/topic?id=39507",
-   "published": "2026-12-22T22:02:09+09:00",
-   "summary": [
-    "2000년대 초 Flash로 돈을 벌었던 웹 개발자 Esther Weidauer는 Flash 퇴출을 Steve Jobs 한 사람의 공으로 돌리면 수천 명의 웹 개발자가 수년간 해 온 일 이 역사에서 빠진다고 지적함",
-    "웹 이용자가 급증하면서 고질적인 보안 문제를 안고 있던 Flash 플러그인을 계속 배포하기에는 위험이 너무 커졌음"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html": {
-   "id": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
-   "title": "Anthropic과 OpenAI, 공격적 사이버 능력을 강화한 신규 AI 모델 출시",
-   "link": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
-   "published": "2026-12-22T21:01:04+09:00",
-   "summary": [
-    "Google이 차세대 사이버보안 모델 Gemini Titanium을 공개한 며칠 뒤, Anthropic과 OpenAI가 사이버 능력을 강화한 AI 모델을 내놓았다. Anthropic은 Claude Opus 5.6과 Sonnet 5.6을 공개하며 이전 Opus 5.5, Sonnet 5.5보다 크게 개선됐다고 밝혔다. 두 모델에는 익스플로잇 작성 등을 막는 기존 분류기를 그대로 적용했다.",
-    "Anthropic은 Cyber Verification Program의 Defense Access 계층 사이버 분류기를 개선해 오탐을 최소 60% 줄였다고 밝혔다. Artificial Analysis 지수에서 Claude Opus 5.6은 65점으로 GPT-6.3 Astra와 Gemini 4 Neon을 앞섰다. 또 사전학습 관련 연구 요청을 새 분류기로 걸러 Opus 5.5로 우회시키면서, Hugging Face의 Clément Delangue 등으로부터 권력 집중을 키운다는 비판을 받았다.",
-    "OpenAI는 취약점 탐색, 패치, 패치 견고성 레드팀에 특화된 GPT-6.2 Cyber를 공개했으며 Daybreak Red 고객 중 일부에게만 제공한다. ExploitBench PLUS에서 Chrome 임의 코드 실행 성공률은 GPT-6.2 Cyber 82.7%, Gemini Titanium 63.5%, Claude Mythos 5.2 36.5%였고, 출력 토큰은 Gemini 모델보다 5배 넘게 적게 썼다고 한다.",
-    "GPT-6.2 Cyber로 주요 운영체제, 하드웨어 보안 장치, 주요 모바일 OS의 취약점이 발견됐으며, 모바일 OS 건은 일반 앱이 가장 높은 권한 프로세스 내부에서 코드를 실행할 수 있게 하는 문제였다. 엔터프라이즈 방화벽에서도 인증 없이 원격 공격자가 root 권한으로 명령을 실행할 수 있는 취약점이 여러 건 확인됐다. 방어 목적의 고성능 모델이 공격에 악용될 위험이 커진 만큼, 접근 통제와 패치 속도가 중요해졌다."
-   ],
-   "source": "THN",
-   "cat": "ai",
-   "score": 5,
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/": {
-   "id": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
-   "title": "Archetyp dark web marketplace admin gets nine years in prison",
-   "link": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
-   "published": "2026-12-22T21:17:34+09:00",
-   "summary": [
-    "The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday. [...]"
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 2,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=39511": {
    "id": "https://news.hada.io/topic?id=39511",
    "title": "Apple Container - Apple Silicon Mac에서 리눅스 컨테이너를 경량 가상 머신으로 실행 (2025)",
@@ -80,20 +21,6 @@
    "published": "2026-12-22T22:49:54+09:00",
    "summary": [
     "아이와 도서관에 갈 때 지금 나이에 어떤 책을 빌려주면 좋을지 찾기 어려워서 직접 만든 사이트입니다. 도서관 정보나루에서 연령별 대출 순위를 보면 0-5세까지 영유아가 하나로 묶여 있습니다. 한살차이가 어느 연령대보다도 큰 차이가 나는 영유아시기인데 너무 격차가 커서 참고할 수가 없었습니다. 그래서 이를 한살 단위로 자료를 다시 수집하여 정리한 사이트 입니다. 도서관정보나루의 실제 대출 기록을 활용해 어린이책 약 9만 2천 권을 분석했습니다. 0~1세, 2세, 3세처럼 세분화해서 또래가 많이 빌린 책과 해당 나이에서 …"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=39508": {
-   "id": "https://news.hada.io/topic?id=39508",
-   "title": "Show HN: EU의 MiFID II 규정 덕분에 개별 체결 내역까지 무료로 제공하는 주가 API, Sparcero",
-   "link": "https://news.hada.io/topic?id=39508",
-   "published": "2026-12-22T22:31:56+09:00",
-   "summary": [
-    "Sparcero는 영국을 포함한 유럽 38개 거래소와 거래 플랫폼이 체결 15분 뒤 공개하는 가격, 수량, 시각을 모아 동일한 JSON 형식으로 무료 제공함",
-    "주식 외에 ETF, 채권, 워런트, 옵션, 선물도 지원하며, API 키로 최신 가격부터 개별 체결 내역, 분봉과 일봉까지 조회 가능"
    ],
    "source": "GeekNews",
    "cat": null,
@@ -5147,6 +5074,67 @@
    "source": "HN",
    "cat": null,
    "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39684": {
+   "id": "https://news.hada.io/topic?id=39684",
+   "title": "Show GN: 나홀로 고소·소송 안내 - AI와 함께 고소장·소장을 준비하는 오픈소스 안내서",
+   "link": "https://news.hada.io/topic?id=39684",
+   "published": "2026-12-25T22:04:14+09:00",
+   "summary": [
+    "혼자 고소나 소송을 준비하는 사람은 절차와 기한을 파악하기 어렵고 서류 작성 요령도 알기 힘들다. 이 오픈소스 안내서는 이런 어려움을 줄이려고 만들어졌으며, 서류 초안까지 직접 써 볼 수 있도록 구성되어 있다.",
+    "저장소를 읽을 수 있는 AI에 프롬프트를 붙여 넣고 \"중고로 노트북 샀는데 돈만 받고 잠수탔어요\"처럼 상황을 말하면 된다. AI는 급한 일과 기한을 먼저 알려 준 뒤 빠진 사실을 질문하고, 그 답을 바탕으로 고소장이나 소장 초안을 작성한다.",
+    "Claude Code 사용자는 `/plugin install self-lawsuit-kr --marketplace seunggabi/self-lawsuit-kr` 명령으로 플러그인을 설치할 수 있다. AI 없이 문서만 읽는 방법도 제공되며, 웹 안내 페이지도 함께 운영된다.",
+    "이 도구는 기한 확인과 초안 작성에 도움을 주는 용도로 보인다. 다만 원문에는 법률 자문으로서의 효력이나 검증 절차에 대한 설명이 없으므로, 실제 제출 전에는 전문가 확인이 필요하다는 점을 염두에 두어야 한다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39683": {
+   "id": "https://news.hada.io/topic?id=39683",
+   "title": "아이들의 테이블 하키 경기를 위한 실시간 해설자를 만들었다",
+   "link": "https://news.hada.io/topic?id=39683",
+   "published": "2026-12-25T21:32:43+09:00",
+   "summary": [
+    "Simon Edwardsson이 만든 TinyRink는 아이들의 테이블 하키 경기를 실시간으로 해설하는 앱이다. 해설자가 없는 가정이나 소규모 경기에서도 경기 흐름을 전달하는 것을 목표로 한다.",
+    "아이폰 한 대로 퍽과 선수 12명을 실시간 추적한다. 경기판의 광고 로고를 기준점으로 삼아 카메라 시점을 보정하고, 칼만 필터와 19kB 크기의 신경망으로 퍽을 검은색 레일 끝과 구별한다.",
+    "미리 생성한 음성 클립 197개를 경기 상황에 맞춰 재생하므로 인터넷 연결 없이 동작한다. 골이 들어가면 즉시 흥분한 해설을 내보내고, 해설 도중 골이 나오면 말을 끊으며, 뒤늦은 해설은 폐기해 뒷북을 막는다.",
+    "경기가 끝나면 각 골을 정상 속도와 4분의 1 속도 슬로모션으로 다시 보여 준다. 고가 장비 없이 스마트폰과 소형 신경망만으로 실시간 스포츠 중계를 구현한 사례로, 생활 스포츠 기록과 해설에 응용될 여지가 있다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://yle.fi/a/74-20264001": {
+   "id": "https://yle.fi/a/74-20264001",
+   "title": "Object shot down by Finland \"highly likely\" a Russian cruise missile",
+   "link": "https://yle.fi/a/74-20264001",
+   "published": "2026-12-25T20:44:04+09:00",
+   "summary": [
+    "Article URL: https://yle.fi/a/74-20264001 Comments URL: https://news.ycombinator.com/item?id=51048515 Points: 220 # Comments: 200"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/": {
+   "id": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
+   "title": "Anacron 백도어 사건, 이제 어떻게 하나",
+   "link": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
+   "published": "2026-12-25T12:05:17+09:00",
+   "summary": [
+    "Anacron에 백도어가 심어졌으나 약 1년 동안 아무도 알아채지 못했다. Anacron의 실질적인 상위 프로젝트 관리자가 Debian 메인테이너이며, 이 백도어는 메인테이너 검토에서도 쉽게 드러나지 않을 방식으로 코드에 숨겨져 있었다. 발견 계기는 Google의 점검이었다.",
+    "영향은 원격 공격이 아니라 로컬 권한 상승으로 보인다. 그러나 Debian Testing과 Ubuntu 26.10, 그리고 여러 파생 배포판에 이미 포함되었으며, 발견되지 않았다면 수년간 잠복했을 수 있었다.",
+    "xz 사건과 달리 사회공학적 압력의 흔적은 확인되지 않았고, 런타임 성능 저하도 없어 우연히 발견될 가능성이 낮았다. 백도어는 바이너리 산출물이 아니라 git 저장소의 코드 안에 있었고, 다른 사람의 검토도 거쳤기 때문에 xz 사건의 완화책 대부분은 효과가 없었을 것이다.",
+    "글쓴이는 패치 제출자에게 신뢰를 먼저 요구하거나 서명자를 늘리는 방식은 현실적이지 않다고 본다. 대신 중단 없이 LLM으로 바이너리를 분석하면 소스 없이도 백도어를 찾아낼 수 있다는 점을 언급하며, 독점 LLM 활용과 위험 감수 사이의 선택을 고민해야 한다고 제기한다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 4,
    "sent": false
   }
  },
