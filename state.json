@@ -1,137 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=39503": {
-   "id": "https://news.hada.io/topic?id=39503",
-   "title": "Show GN: MUMU – 코딩 에이전트가 MCP로 그리고 사람이 화면에서 고치는 업무 흐름도",
-   "link": "https://news.hada.io/topic?id=39503",
-   "published": "2026-12-22T19:55:35+09:00",
-   "summary": [
-    "절차를 한 줄에 하나씩 쓰면 흐름도가 그려지고, 그림에서 단계 이름을 고치면 원문 줄도 함께 바뀌는 오픈소스 편집기",
-    "브라우저(WebAssembly)와 CLI가 같은 Rust 엔진으로 렌더링과 경로 검사 수행"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39501": {
-   "id": "https://news.hada.io/topic?id=39501",
-   "title": "Anthropic Max 구독을 해지합니다",
-   "link": "https://news.hada.io/topic?id=39501",
-   "published": "2026-12-22T19:30:58+09:00",
-   "summary": [
-    "Anthropic이 최근 수학, 연구, 생물학, 보안 분야에 도입한 제한을 Max 구독 해지 이유로 꼽음",
-    "더 이상 구독료를 내며 Anthropic의 매출에 기여할 수 없다고 판단함"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/": {
-   "id": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
-   "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
-   "link": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
-   "published": "2026-12-22T20:11:31+09:00",
-   "summary": [
-    "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]"
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/": {
-   "id": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
-   "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
-   "published": "2026-12-22T19:05:05+09:00",
-   "summary": [
-    "Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices. [...]"
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210445": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210445",
-   "title": "개인정보위, 공공·민간 CPO에 20개 보안조치 긴급 점검 주문…CEO 책임 강화",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210445",
-   "published": "2026-12-22T21:00:35+09:00",
-   "summary": [
-    "개인정보보호위원회(위원장 송경희)가 국내 주요 기업과 공공기관의 개인정보보호책임자(CPO)들에게 개인정보 유출 예방을 위한 20개 우선조치 사항을 제시하고 긴급 보안 점검을 주문했다. 최고경영자(CEO) 책임 아래 전사적·상시적 개인정보 위험관리 체계를 구축하도록 하고, 선제적인 개인정보보호 활동은 향후 과징금 투자 감경에도 반영할 방침이다.개인정보위는 22일 오후 4시 서울 롯데호텔에서 기업 27곳과 공공기관 13곳의 CPO가 참석한 정책 소통 간담회를 개최했다.이날 간담회에는 네이버, 카카오, 메타코리아, 우아한형제들, 삼성카드"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210444": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210444",
-   "title": "SPC 계열 섹타나인, 개인정보 추가 유출 확인…주민등록번호·계좌번호·카드정보까지",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210444",
-   "published": "2026-12-22T20:06:30+09:00",
-   "summary": [
-    "SPC그룹의 IT·마케팅 계열사 섹타나인이 지난 11월 발생한 가맹점 관리자 계정 침해사고를 조사하는 과정에서 추가 개인정보 유출 사실을 확인했다. 이번 추가 유출 공지에는 주민등록번호와 계좌번호, 카드번호, 카드 유효기간, 가맹점 계정 비밀번호 등 금융거래 및 계정 보안과 직결되는 정보가 포함됐다.섹타나인은 전자지급결제대행(PG) 서비스 고객을 대상으로 개인정보 추가 유출 안내 및 사과문을 공개하고 금융정보 악용에 따른 2차 피해에 각별히 주의해 달라고 당부했다.■ 사고 발생 44일 만에 추가 유출 확인…금융정보 포함 14개 항목"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210443": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210443",
-   "title": "AI 기업 업스테이지, 개발자 콘솔 이용자 개인정보·결제정보 유출",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210443",
-   "published": "2026-12-22T19:53:55+09:00",
-   "summary": [
-    "국내 인공지능 전문기업 업스테이지가 외부 해킹 공격을 받아 개발자용 서비스 이용자들의 개인정보와 일부 결제 관련 정보가 유출되는 사고가 발생했다.이번 사고는 업스테이지의 AI 응용프로그램 인터페이스(API)를 이용하는 개발자와 기업 고객을 위한 콘솔 서비스와 관련된 것으로, 전체 콘솔 이용자의 약 1%가 영향을 받은 것으로 파악됐다.■ 사내 운영용 사이트 통해 침입…내부 업무용 로그에 남아 있던 고객정보 노출업스테이지는 지난 12월 15일 신원 미상의 공격자가 내부 시스템에 접근해 콘솔 이용자들의 개인정보와 결제 기록 등을 무단으로"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210442": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210442",
-   "title": "글로벌 사모펀드 운용사 아디안 해킹…한국 고객 개인정보 유출 가능성",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210442",
-   "published": "2026-12-22T19:38:59+09:00",
-   "summary": [
-    "프랑스에 본사를 둔 글로벌 사모투자 운용사 아디안(Ardian)이 외부 해킹 공격을 받아 고객관계관리시스템(CRM)이 침해되는 사고가 발생했다. 아디안은 한국에 소재한 정보주체의 개인정보도 영향을 받았을 가능성이 있다며 공식 홈페이지를 통해 한국어 개인정보 유출 가능성 안내문을 공개했다.아디안에 따르면 지난 12월 17일 오전 8시 50분(파리 현지시간) 권한 없는 제3자가 자사의 CRM에 무단으로 접근한 사실을 인지했다. 현재 외부 사이버보안 전문가를 투입해 침해 경위와 피해 범위를 조사하고 있으며, 구체적으로 어떤 개인정보가 영"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210441": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210441",
-   "title": "스위스 롤렉스 본사 해킹…한국 고객도 개인정보 유출 피해",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210441",
-   "published": "2026-12-22T19:32:22+09:00",
-   "summary": [
-    "스위스 명품 시계 제조기업 롤렉스(Rolex)가 외부 해킹 공격을 받아 고객 개인정보가 유출되는 사고가 발생했다. 스위스 본사가 운영하는 IT시스템이 침해되면서 한국을 비롯해 영국, 호주, 싱가포르 등 각국 고객에게도 개인정보 유출 관련 통지가 이뤄지고 있다.롤렉스는 2026년 12월 초 외부의 제3자가 자사 IT시스템에 무단으로 접근해 데이터를 외부로 반출한 사실을 확인했다. 이후 침해사고 조사와 보안조치를 진행했으며 지난 18일부터 개인정보 유출 피해 가능성이 있는 고객들에게 개별 통지를 시작했다.■ 스위스 본사 IT시스템 침해"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210440": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210440",
-   "title": "국립국제교육원 해킹…한국유학종합시스템 회원 개인정보 유출",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210440",
-   "published": "2026-12-22T19:20:35+09:00",
-   "summary": [
-    "교육부 소속 국립국제교육원이 운영하는 한국유학종합시스템(Study in Korea)이 외부 해킹 공격을 받아 회원 개인정보가 유출되는 사고가 발생했다. 국립국제교육원은 개인정보 유출 사실을 회원들에게 통지하고 추가 피해 방지를 위한 긴급 보안조치에 나섰다.국립국제교육원 한국유학지원팀은 개인정보 유출 통지문을 통해 지난 12월 18일 한국유학종합시스템 홈페이지가 비정상적인 외부 공격을 받아 회원들의 개인정보가 유출된 사실을 확인했다고 밝혔다.한국유학종합시스템은 외국인 유학생을 대상으로 국내 대학과 교육기관의 유학 정보, 입학 지원,"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
   "https://yozm.wishket.com/magazine/detail/4118": {
    "id": "https://yozm.wishket.com/magazine/detail/4118",
    "title": "디자이너 없이 클로드 코드와 'Mobbin MCP'로 앱 고친 후기",
@@ -162,33 +30,6 @@
    "score": 0,
    "sent": false
   },
-  "https://news.hada.io/topic?id=39505": {
-   "id": "https://news.hada.io/topic?id=39505",
-   "title": "Git 2.98 출시 - 3.0 기본값 변경 예고와 대규모 저장소 푸시 성능 개선",
-   "link": "https://news.hada.io/topic?id=39505",
-   "published": "2026-12-22T20:38:08+09:00",
-   "summary": [
-    "Git 프로젝트가 3.0 출시가 가까워졌음을 알리기 위해 2.56.1 이후 중간 버전 번호를 건너뛰고 Git 2.98 을 출시함",
-    "Git 3.0부터 새 저장소의 객체 ID는 SHA-256 , 브랜치와 태그 저장 형식은 reftable이 기본값이 되며 소스 빌드에는 Rust가 필요할 예정"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=39504": {
-   "id": "https://news.hada.io/topic?id=39504",
-   "title": "Ask HN: AI 관련 글을 제외한 첫 페이지를 하나 더 만들 수 없을까요?",
-   "link": "https://news.hada.io/topic?id=39504",
-   "published": "2026-12-22T20:35:08+09:00",
-   "summary": [
-    "AI 관련 토론 을 걸러내고 예전처럼 Hacker News에서 다양한 주제의 글을 즐기고 싶음"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html": {
    "id": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
    "title": "Anthropic과 OpenAI, 공격적 사이버 능력을 강화한 신규 AI 모델 출시",
@@ -203,22 +44,6 @@
    "source": "THN",
    "cat": "ai",
    "score": 5,
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html": {
-   "id": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
-   "title": "Tophant의 MopMonk 보안 LLM, ExploitGym에서 DeepSeek 점수 58% 향상",
-   "link": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
-   "published": "2026-12-22T21:00:00+09:00",
-   "summary": [
-    "상하이 소재 사이버보안 기업 Tophant Technology가 공격적 보안 특화 대규모 언어모델 MopMonk-DS-1.0-Preview의 구조와 이중 용도 방지 장치를 공개했다. 이 모델은 승인된 레드팀, 침투 테스트, 바이너리 및 웹 취약점 자동 검증을 목표로 만들어졌다. 일반 LLM은 메모리 손상, 역공학, 최신 완화 기법에 대한 전문 지식과 수십 번의 도구 호출을 이어가는 장기 실행 능력이 부족하다는 점이 한계로 지적된다.",
-    "모델은 DeepSeek-V4.1-Flash를 기반으로 도메인 적응 지속 사전학습과 지도 후학습을 거쳤다. ExploitGym 실제 익스플로잇 대상 869개 중 211개를 해결해 성공률 24.3%를 기록했고, 기반 모델의 15.3%보다 상대적으로 58% 높다. 이 모델은 2단계 도메인 적응 파이프라인으로 개발됐으며, 총 552B 파라미터 중 토큰당 8B에서 16B만 활성화되는 40층 MoE 구조다.",
-    "리더보드에서 MopMonk는 VDM-Dawn(18.4%, 160개), GLM-5.3(15.0%, 130개), Claude Opus 5(22.0%, 191개)보다 많은 대상을 풀었다. ExploitGym의 대상은 userspace 바이너리 502개, V8 JavaScript 엔진 버그 181개, Linux 커널 취약점 186개로 구성돼 있고, 보고서에 따르면 최상위 프론티어 모델도 성공률이 60% 미만이다.",
-    "자동화된 익스플로잇 능력이 방어 연구에 도움이 되는 동시에 공격에 악용될 수 있다는 이중 용도 문제가 함께 제기된다. 보안 팀은 승인된 범위 안에서만 도구를 쓰고, 공격 능력을 가진 모델의 접근과 사용 기록을 관리해야 한다. 기사 본문은 일부만 확인되므로, 세부 안전장치의 실효성은 기술 보고서로 검증이 필요하다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 4,
    "sent": true
   },
   "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/": {
@@ -311,19 +136,6 @@
    "published": "2026-12-22T22:38:26+09:00",
    "summary": [
     "Article URL: https://aurorasilicon.org/ Comments URL: https://news.ycombinator.com/item?id=51006486 Points: 234 # Comments: 128"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://developer.bosch-homecomfortgroup.com/": {
-   "id": "https://developer.bosch-homecomfortgroup.com/",
-   "title": "Bosch launches official heat pump APIs for local and remote access",
-   "link": "https://developer.bosch-homecomfortgroup.com/",
-   "published": "2026-12-22T20:36:06+09:00",
-   "summary": [
-    "Article URL: https://developer.bosch-homecomfortgroup.com/ Comments URL: https://news.ycombinator.com/item?id=51005157 Points: 208 # Comments: 109"
    ],
    "source": "HN",
    "cat": null,
@@ -5175,6 +4987,166 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 5,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39682": {
+   "id": "https://news.hada.io/topic?id=39682",
+   "title": "Ruby 4.1에서 달라진 점",
+   "link": "https://news.hada.io/topic?id=39682",
+   "published": "2026-12-25T20:32:55+09:00",
+   "summary": [
+    "Ruby 4.1 에서는 ZJIT가 프로덕션에 쓸 수 있는 수준 에 도달해 실제 워크로드에서 YJIT와 성능을 비교해 선택할 수 있음",
+    "Ractor로 새로 생성한 Rails 앱을 렌더링할 수 있지만, 복잡한 앱을 프로덕션에서 실행하기에는 아직 이른 단계임"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39681": {
+   "id": "https://news.hada.io/topic?id=39681",
+   "title": "오픈 웨이트 AI 모델 입문 가이드 - 모델 선택부터 로컬 실행, API 비용 관리까지",
+   "link": "https://news.hada.io/topic?id=39681",
+   "published": "2026-12-25T20:09:15+09:00",
+   "summary": [
+    "오픈 웨이트 AI 모델을 쓰려면 에이전트 하네스(Claude Code, Codex 등), 추론 API 서버, AI 모델을 각각 독립적으로 고를 수 있다는 점이 출발점이다. 이 글은 이 세 요소를 오픈소스 도구와 오픈 웨이트 모델로 구성하는 방법을 정리했다.",
+    "입문자에게는 OpenRouter에서 여러 대형 모델을 시험해 보고, LM Studio로 개인 장비에서 모델을 직접 실행해 보는 순서를 권한다. 용도별 추천으로 복잡한 코딩 작업에는 Kimi K3, 일상 작업에는 DeepSeek V4.1 Flash와 GLM 5.3 Flash, Apple Silicon Mac에서는 Qwen4-35B-A3B를 제시했다.",
+    "비용은 모델 단가만이 아니라 하네스의 토큰 효율과 입력 캐시 적중률에 따라 크게 달라진다고 짚었다. 같은 작업이라도 도구 구성에 따라 API 비용 차이가 커지므로 사용 전에 토큰 사용량과 캐시 동작을 확인해야 한다.",
+    "로컬 모델은 API 비용을 줄일 수 있지만 장비 사양과 응답 속도의 제약이 따른다. 원문 본문이 중간에서 끝나 로컬 모델 관련 세부 내용은 확인된 범위에서만 정리했다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39679": {
+   "id": "https://news.hada.io/topic?id=39679",
+   "title": "2026년의 데이터 시각화",
+   "link": "https://news.hada.io/topic?id=39679",
+   "published": "2026-12-25T20:04:01+09:00",
+   "summary": [
+    "2026년을 가장 잘 보여준 그래프는 디자인이 거의 바뀌지 않은 기존 관측 범위를 벗어난 기온 그래프 로, 매번 경고는 분명했지만 세상은 그에 걸맞게 행동하지 않았음",
+    "요나스 파르노가 데이터를 전달하는 아이디어와 표현 방식의 독창성, 시각적 아름다움을 기준으로 올해 가장 마음에 든 시각화 10편 을 선정"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39678": {
+   "id": "https://news.hada.io/topic?id=39678",
+   "title": "이게 비둘기인가요? (×300) - 새 사진 수백 장으로 탐조 목록을 만드는 WingDex 개발기",
+   "link": "https://news.hada.io/topic?id=39678",
+   "published": "2026-12-25T20:01:14+09:00",
+   "summary": [
+    "존 리안이 만든 WingDex는 웹과 iOS에서 새 사진 수백 장을 기기 안에서 한꺼번에 분석해, 촬영 시각과 장소별로 관찰한 새 목록을 만들어 준다. 사진을 먼저 찍고 나중에 목록을 만드는 ‘역순 탐조’를 지원하는 앱이 없어서 주말 프로젝트로 시작됐다.",
+    "사진마다 비용이 드는 GPT API를 피하려고, 집에 있는 RTX 3080으로 BioCLIP-2를 두 단계에 걸쳐 증류해 조류 전용 모델 WingCLIP-0.3을 만들었다. 이 방식으로 클라우드 호출 비용 없이 기기에서 분류가 가능해졌다.",
+    "직접 진행한 NABirds 평가에서 WingCLIP-0.3의 1순위 정답률은 86.8%로, 매개변수가 7.9배 많은 BioCLIP-2의 86.3%를 근소하게 앞섰다. 작은 모델을 증류해도 조류 분류 정확도를 유지하거나 높일 수 있음을 보여준 결과다.",
+    "촬영지의 월별 관찰 빈도 정보를 함께 활용해 분류 결과의 현실성을 높이는 방식도 쓰였다. 사진 기반 개인 기록을 자동 정리하려는 개발자에게 증류 모델과 온디바이스 처리가 실용적인 대안이 될 수 있다는 시사점을 준다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39677": {
+   "id": "https://news.hada.io/topic?id=39677",
+   "title": "Parquet 파일 해부",
+   "link": "https://news.hada.io/topic?id=39677",
+   "published": "2026-12-25T19:56:23+09:00",
+   "summary": [
+    "작은 테이블을 Parquet 파일로 저장해 파일 내부 구조와 쿼리가 데이터를 읽는 과정 을 살펴볼 수 있는 대화형 시각화 도구",
+    "매직 바이트부터 행 그룹, 열 청크, 딕셔너리 페이지와 데이터 페이지, 페이지 인덱스, 푸터까지 각 구조를 클릭해 확인 가능"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39676": {
+   "id": "https://news.hada.io/topic?id=39676",
+   "title": "IBM 메인프레임은 어떻게 작동하며 왜 살아남았나 (2023)",
+   "link": "https://news.hada.io/topic?id=39676",
+   "published": "2026-12-25T19:33:57+09:00",
+   "summary": [
+    "IBM 메인프레임은 대량 거래를 중단 없이 처리하는 능력 과 수십 년간 쌓인 업무 시스템을 교체할 때 따르는 위험 때문에 반세기 넘게 살아남음",
+    "2023년 기준 세계 50대 은행 중 45곳이 메인프레임을 사용함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39674": {
+   "id": "https://news.hada.io/topic?id=39674",
+   "title": "Show GN: Desk Knob - 다이얼을 돌려 고르는 앱별 원형 단축키 메뉴 (ESP32-S3 펌웨어 + Windows)",
+   "link": "https://news.hada.io/topic?id=39674",
+   "published": "2026-12-25T19:01:15+09:00",
+   "summary": [
+    "개발 취지: 처음 접근은 엑셀의 좌/우 스크롤을 해야 하는 경우가 꽤 있는데, 마우스로 하기에는 좀 불편했습니다. 그래서 이리저리 찾아보다가, 노브베이스 입력도구를 찾아볼까? 해서 알리에서 찾았고, 마침 적당한 기기가 있길래 구매 후 펌웨어를 지우고 커스텀 펌웨어를 개발, 적용하였습니다. 진행: 처음에는 PC 볼륨, 마우스 상하, 좌우 스크롤만 써야지 라고 생각했고, 해당 기능만 구현하였습니다. 그러다가 점점 기능이 덧붙여져서 PC agent 기반으로 마치 \"서피스 다이얼\" ui 를 적용하여 스크롤, 복잡한 단축키(파워포인트의 …"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39673": {
+   "id": "https://news.hada.io/topic?id=39673",
+   "title": "SkyMall의 IP 주소는 도대체 어디로 갔을까?",
+   "link": "https://news.hada.io/topic?id=39673",
+   "published": "2026-12-25T18:32:35+09:00",
+   "summary": [
+    "항공기 좌석 주머니에 쇼핑 카탈로그를 꽂아 두던 SkyMall의 IPv4 주소 2,048개가 모두 Starlink로 넘어감",
+    "전 세계 5개 지역 인터넷 등록기관의 이전 기록을 모은 CLI 도구 ipstory 로 Enron의 IP 주소를 추적하다가 SkyMall의 흔적을 발견함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html": {
+   "id": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+   "title": "북한 라자루스, 재작성한 BLINDINGCAN 백도어로 Chrome·Edge 비밀번호 탈취 도구 가동",
+   "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+   "published": "2026-12-25T19:01:01+09:00",
+   "summary": [
+    "북한과 연계된 라자루스 그룹이 사용하는 원격 접근 트로이목마 BLINDINGCAN의 새 세대 버전이 확인됐다. Gen Digital 연구진은 2026년 11월 일본의 한 장비를 겨냥한 사례를 보고했으며, 이 악성코드는 2020년 초부터 이어진 ‘Operation Dream Job’ 캠페인과 연결된다.",
+    "새 버전은 이전 빌드의 명령 체계와 응답 형식을 유지하면서 코드를 처음부터 다시 작성했다. 키 합의에 X25519, 암호화에 ChaCha20, 압축에 LZMA, 전송에 libcurl을 사용하고 간접 시스템 호출을 적용해 탐지를 피하도록 설계됐다.",
+    "초기 스테이저는 svchost.exe 안에서 실행되는 서비스로 등록되어 C2 서버와 HTTPS POST로 통신하며, 세션 키를 협상한 뒤 0x1C 명령으로 64비트 DLL 백도어(Core)를 내려받는다. 백도어는 파일·프로세스 관리, 인젝션, PE/DLL 실행, 플러그인 호스팅을 지원하고 netsvcs 그룹 서비스나 LSA 보안 패키지로 지속성을 확보한다.",
+    "원문 본문이 중간에서 끝나 Chrome과 Edge 비밀번호 복호화 도구의 세부 동작은 제목에 나온 내용 외에 확인하기 어렵다. 다만 자격 증명 탈취 기능이 포함된 만큼, 해당 IOC와 서비스 등록 이상 여부를 점검할 필요가 있다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html": {
+   "id": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+   "title": "wolfSSL 클라이언트 인증서 우회 취약점 3건 발견, 모두 패치됐으나 CVE 미부여",
+   "link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+   "published": "2026-12-25T18:15:38+09:00",
+   "summary": [
+    "보안 연구자 Abhinav Agarwal은 TLS 라이브러리 wolfSSL에서 클라이언트 인증서 인증(mTLS)을 우회하는 방법 3가지를 공개했다. 한 사례에서는 nginx 서버가 인증서를 거부한 클라이언트의 다음 요청을 허용했는데, 실패한 첫 시도가 서버가 신뢰하는 인증 기관 목록을 바꾼 것이 원인이었다.",
+    "세 가지 결함은 각각 다른 방식으로 검증을 빠져나간다. 신뢰된 인증 기관이 실패 후에도 유지되는 문제, 서버 체인의 인증서가 클라이언트 발급자로 간주되는 문제, TLS 1.3 세션 재개 시 키 소유 증명 없이 신원이 수락되는 문제다. 테스트는 nginx 1.28.1과 wolfSSL 통합 환경에서 진행됐다.",
+    "영향 범위는 wolfSSL 4.2.0~5.9.4(인증 기관 유지), 3.11.0~5.9.2(체인 인증서 신뢰), 5.2.0~5.9.2(세션 재개)로 제시됐다. 수정 버전은 5.9.4가 두 건을, 5.9.6이 나머지 한 건을 해결했으며 세 건 모두 별도 CVE는 확인되지 않았다.",
+    "실무적으로는 wolfSSL로 클라이언트 인증서를 검사하는 서비스를 찾아 라이브러리 버전과 빌드를 확인하고, 5.9.6 이상으로 옮겨야 한다. 5.9.4 기본 빌드에도 신뢰 문제가 남아 있으며, nginx 버전만으로는 노출 여부를 판단할 수 없다. 공개된 공격 사례나 독립 검증은 아직 없다고 보고됐다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code": {
+   "id": "https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code",
+   "title": "Windows 3.1 source code from OS/2 leaked",
+   "link": "https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code",
+   "published": "2026-12-25T13:43:34+09:00",
+   "summary": [
+    "Article URL: https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code Comments URL: https://news.ycombinator.com/item?id=51046210 Points: 108 # Comments: 21"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
    "sent": false
   }
  },
