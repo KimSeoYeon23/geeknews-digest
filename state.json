@@ -1,94 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=39513": {
-   "id": "https://news.hada.io/topic?id=39513",
-   "title": "Bosch, 히트펌프 로컬 조회와 원격 제어용 공식 API 공개",
-   "link": "https://news.hada.io/topic?id=39513",
-   "published": "2026-12-23T01:36:36+09:00",
-   "summary": [
-    "Bosch Home Comfort Group이 히트펌프를 직접 만든 앱이나 스마트 홈에 연동할 수 있는 비상업용 REST API 2종을 제공함",
-    "Open Local API 는 인터넷 연결 없이 로컬 네트워크에서 히트펌프의 실시간 데이터를 읽을 수 있지만 설정 변경은 불가능함"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=39512": {
-   "id": "https://news.hada.io/topic?id=39512",
-   "title": "Aurora 베타 공개, M1부터 M6까지 애플 실리콘 맥에 리눅스 설치 지원",
-   "link": "https://news.hada.io/topic?id=39512",
-   "published": "2026-12-23T01:33:36+09:00",
-   "summary": [
-    "Aurora Silicon이 M1~M6 맥과 A18 Pro를 탑재한 MacBook Neo에 리눅스를 설치할 수 있는 Aurora 베타 를 공개함",
-    "맥의 디스플레이, 스피커, Wi-Fi를 리눅스에서 쓸 수 있도록 커널과 드라이버를 수정함"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/": {
-   "id": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
-   "title": "Vercel, 악성 AI 스킬 9,100개 제거…Windows 자격증명 탈취 악성코드 유포 캠페인 차단",
-   "link": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
-   "published": "2026-12-23T01:32:08+09:00",
-   "summary": [
-    "Vercel의 skills.sh 인기·트렌딩 목록 상단을 악성 AI 에이전트 스킬 수천 개가 점령했다. 이 스킬들은 정상 스킬을 사칭해 브라우저 데이터, 암호화폐 지갑, Steam·Roblox 세션을 빼내는 Windows 악성코드를 전달했고, Vercel은 이를 신속히 제거했다.",
-    "JFrog 스캐너가 악성 스킬을 탐지하면서 캠페인이 드러났고, 연구진은 이를 'LeaderboardCoup'으로 명명했다. 가짜 스킬은 코딩 에이전트에게 정상적인 진단 스크립트를 실행하도록 지시했고, 이 스크립트가 'dxgibudget.exe'로 위장한 정보 탈취기를 내려받게 했다.",
-    "공격에는 총 9,100개의 스킬이 쓰였으며, surge.sh 33개 사이트의 3,778개와 GitHub 448개 저장소의 '-kit' 이름 스킬 5,327개로 배포됐다. surge.sh 스킬의 다운로드 수는 1억 100만 건이었지만 인위적으로 부풀려졌을 가능성이 제기됐다. C2 주소는 이더리움 스마트 컨트랙트에서 조회해 차단을 피했다.",
-    "Vercel은 surge.sh 출처를 차단하고 GitHub 기반 스킬을 추가 조사 중이며, 미검증 스킬에 경고를 표시하기 시작했다. 개발자는 셸 히스토리의 설치 출처와 SKILL.md의 스크립트 실행 지시를 점검해야 하며, 감염이 확인되면 장비를 격리하고 비밀번호, 세션, API 키를 교체해야 한다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://claude.com/changelog/claude-opus-5-6-data-retention": {
-   "id": "https://claude.com/changelog/claude-opus-5-6-data-retention",
-   "title": "Claude Opus 5.6, 기본 데이터 보존 요구 도입",
-   "link": "https://claude.com/changelog/claude-opus-5-6-data-retention",
-   "published": "2026-12-23T02:21:32+09:00",
-   "summary": [
-    "Claude Opus 5.6은 Anthropic 직접 제공이든 클라우드 사업자 경유든 데이터 보존(data retention)이 기본으로 요구된다. 제로 데이터 보존(ZDR)을 사용하던 API 고객이 자격이 없으면, 보존 설정을 켤 때까지 요청이 오류를 반환한다.",
-    "같은 시기 Claude Sonnet 5.6은 사고(thinking)가 항상 켜져 있으며, 사고 요약도 스트리밍 없이 한 번에 전달된다. Opus 5.6과 Sonnet 5.6의 구조화된 출력은 더 이상 스키마 일치를 보장하지 않아 앱 수정이 필요하다.",
-    "Claude Code의 실험적 어드바이저 기능은 2027년 1월 5일부터 Anthropic API와 앱 사용 시 꺼지며, 환경 변수로 임시 복원할 수 있다. 모델을 전환하기 전에 요청 코드와 앱 동작을 점검해야 한다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210447": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210447",
-   "title": "외국어 학습 플랫폼 ‘마이풀’ 해킹…회원 개인정보·비밀번호·로그인 토큰 유출",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210447",
-   "published": "2026-12-23T01:34:11+09:00",
-   "summary": [
-    "외국어 학습 플랫폼 '마이풀(MYPOOL)'을 운영하는 이카이스(주)가 외부 해킹으로 회원 개인정보가 유출된 사실을 확인했다. 유출 정보에는 이름과 연락처뿐 아니라 비밀번호, 로그인 토큰, SNS 로그인 연결 정보, 기업 소속 회원의 학습 기록이 포함됐다.",
-    "10월 6~7일 공격자는 위조된 로그인 정보로 업체용 관리시스템에 접속해 회원 목록을 무단 조회했다. 10월 15~30일에는 강의 검색 기능의 보안 취약점이 악용돼 유출 범위가 넓어졌고, 이 기간에는 비밀번호와 로그인 토큰도 포함됐다.",
-    "이카이스는 최초 비인가 조회 발생 71일 뒤인 12월 16일에야 기록을 확인했다. 접근을 제한하고 강의 검색을 수정했으며, 17일 개인정보보호위원회와 KISA에 신고했다. 회원에게는 비밀번호와 동일 비밀번호를 쓰는 다른 서비스의 비밀번호 변경을 권고했고, 전체 피해 규모는 아직 공개되지 않았다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210446": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210446",
-   "title": "외국어 학습 플랫폼 ‘마이풀’ 해킹…회원 개인정보·비밀번호·로그인 토큰 유출",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210446",
-   "published": "2026-12-23T01:31:22+09:00",
-   "summary": [
-    "외국어 학습 플랫폼 '마이풀(MYPOOL)'을 운영하는 이카이스(주)가 외부 해킹으로 회원 개인정보가 유출된 사실을 확인했다. 유출 정보에는 이름과 연락처뿐 아니라 비밀번호, 로그인 토큰, SNS 로그인 연결 정보, 기업 소속 회원의 학습 기록이 포함됐다.",
-    "10월 6~7일 공격자는 위조된 로그인 정보로 업체용 관리시스템에 접속해 회원 목록을 무단 조회했다. 10월 15~30일에는 강의 검색 기능의 보안 취약점이 악용돼 유출 범위가 확대됐고, 10월 15일과 18일에는 학습 현황 화면도 무단 조회됐다.",
-    "이카이스는 12월 16일 기록을 확인하고 17일 로그인 보안을 강화하며 개인정보보호위원회와 KISA에 신고했다. 회원에게는 마이풀 및 동일 비밀번호를 쓰는 다른 서비스의 비밀번호 변경과 마이풀 사칭 전화·문자 주의를 안내했으며, 정확한 유출 범위는 조사 중이다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=39518": {
    "id": "https://news.hada.io/topic?id=39518",
    "title": "골관절염으로 손상된 관절, 동물실험에서 주사 한 번으로 4~8주 만에 회복",
@@ -116,79 +27,6 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39516": {
-   "id": "https://news.hada.io/topic?id=39516",
-   "title": "Astra, SAT 솔버 MARK에 실험 코드 통합 요청 거절",
-   "link": "https://news.hada.io/topic?id=39516",
-   "published": "2026-12-23T02:43:29+09:00",
-   "summary": [
-    "SAT 솔버 MARK 개발자가 실험 코드를 기존 솔버에 통합해 달라고 Astra 에 요청했다가 거절당함",
-    "개발자는 ChatGPT, DS, GIN과 함께 MARK를 개발한 지 4개월째임"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 1,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39515": {
-   "id": "https://news.hada.io/topic?id=39515",
-   "title": "양성 질환인 자궁내막증은 암과 어디까지 닮았나?",
-   "link": "https://news.hada.io/topic?id=39515",
-   "published": "2026-12-23T02:40:29+09:00",
-   "summary": [
-    "자궁내막과 비슷한 조직이 자궁 밖에서 자라는 자궁내막증 은 양성 질환이지만, 주변 조직을 파고들고 새로운 혈관과 신경을 형성하며 멀리 떨어진 장기에서도 병변을 만들 수 있음",
-    "월경혈 역류는 여성의 약 90%에서 일어나지만 자궁내막증은 약 10%에서만 나타나 역류만으로는 발병 과정을 설명하기 어려움"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=39514": {
-   "id": "https://news.hada.io/topic?id=39514",
-   "title": "Mistral, 과학 연구용 공개 AI와 시뮬레이션 도구를 만드는 연구팀 Mistral Discovery 출범",
-   "link": "https://news.hada.io/topic?id=39514",
-   "published": "2026-12-23T02:37:29+09:00",
-   "summary": [
-    "Mistral AI는 분야별 과학자, AI 연구자, 엔지니어를 모아 기초과학 난제를 풀고 그 과정에서 차세대 공개 모델을 개발하는 Mistral Discovery 연구팀을 출범시켰다. 연구자가 소속 기관이나 컴퓨팅 예산에 관계없이 최첨단 AI를 쓸 수 있도록 하겠다는 목표다.",
-    "Mistral은 모델 가중치, 연구 방법론, 데이터셋, 추론 기록을 공개하겠다고 밝혔다. 자체 평가에서 Mistral 5 Nano는 학생용 노트북 한 대에서 3달러 미만의 비용으로 에르되시 문제 4개의 풀이를 생성했다.",
-    "물리학 분야에서는 양자 물질의 동적 특성을 예측하는 신경망을 개발하고 있으며, 논문과 CUDA 구현을 바탕으로 입자 수 확장 실험을 진행하고 있다. 공개 범위와 재현 가능성은 실제 자료 공개 이후에 검증할 필요가 있다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html": {
-   "id": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
-   "title": "W3C, 공개 HTML 검증기의 치명적 결함으로 해킹…계정 비밀번호 해시 유출",
-   "link": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
-   "published": "2026-12-23T02:42:41+09:00",
-   "summary": [
-    "웹 표준 기구 W3C는 공개 HTML 검증기를 통해 내부망에 침투당해 계정 비밀번호 해시 저장소가 복사되었다고 밝혔다. 이에 모든 계정의 비밀번호를 초기화했으며, 공격자는 내부 시스템에서 32시간 동안 머문 뒤 차단되었다.",
-    "원인은 오픈소스 Nu HTML Checker의 결함(GHSA-h42g-x9f9-rgvr, CVSS 9.8)이다. 웹 서비스로 실행되는 검증기에 로그인 없이 요청을 보내 서버에서 명령을 실행할 수 있으며, 수정 버전은 26.12.22이다. 번들 Saxon 9.1 및 Saxon-PE/EE 구성에서 명령 실행이 가능하고, Maven의 Saxon-HE 구성은 파일 읽기만 허용된다.",
-    "공격자는 발견한 SSH 키와 시스템 비밀번호로 횡적 이동해 여러 서버, 구성 관리 시스템, 소스 코드 저장소에 접근했다. 직원과 이사회 메일, 회원 기록, 내부 문서가 노출 범위에 포함되어 회원과 참여자는 비밀번호를 재설정해야 하며, 검증기를 직접 운영하는 곳은 즉시 업데이트하고 침해 흔적을 점검해야 한다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html": {
-   "id": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
-   "title": "Demon Cookies 피싱 키트, MFA 설정에도 Microsoft 365 계정 탈취 가능",
-   "link": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
-   "published": "2026-12-23T02:31:20+09:00",
-   "summary": [
-    "ZeroBEC은 MFA가 켜져 있어도 Microsoft 365 계정 접근 권한을 빼내는 신종 AitM(중간자) 피싱 키트 Demon Cookies를 공개했다. 2026년 12월 11일 확인된 캠페인은 Adobe Sign 서명 요청을 가장해 자금 약정 PDF와 결제 알림 캘린더 초대장을 함께 보냈다.",
-    "피싱 페이지는 이메일 주소를 입력받은 뒤 9자리 인증 코드를 보여주는데, 이 코드는 Microsoft가 아니라 브라우저에서 로컬로 생성·검증된다. 이후 98oiukjq.f1maimigp[.]com의 Microsoft 365 유사 로그인 페이지로 넘어가며, 같은 계정에 대해 두 차례 로그인이 거의 연달아 확인되었다.",
-    "두 번째 로그인은 프랑스 IP 94.154.32.198에서 나왔고, 이 IP는 포트 8443에서 Demon Cookies v3.5.9 관리 패널도 호스팅한다. 추가 패널은 터키, 독일, 네덜란드, 루마니아, 스페인, 싱가포르에서도 발견되었으며, 같은 보고서가 설명한 NovaTokens(70개 활성 패널) 등 PhaaS 생태계와 함께 MFA 우회 피싱 위험을 보여준다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 4,
    "sent": true
   },
   "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/": {
@@ -219,21 +57,6 @@
    "score": 1,
    "sent": true
   },
-  "https://www.garygitton.com/notes/rattle-lineage-audit": {
-   "id": "https://www.garygitton.com/notes/rattle-lineage-audit",
-   "title": "Anthropic의 새 언어 Rattle, 코드의 70%가 오픈소스 유래·순수 신규 코드는 6% 미만이라는 감사 결과",
-   "link": "https://www.garygitton.com/notes/rattle-lineage-audit",
-   "published": "2026-12-23T02:56:45+09:00",
-   "summary": [
-    "Gary Gitton은 2026년 12월 17일 Anthropic이 공개한 새 프로그래밍 언어 Rattle의 저장소 1,328만여 줄을 감사했다. 저장소 내 파일 57,870개를 68개 클론 저장소와 대조해 출처를 분석한 결과다.",
-    "분석 주장에 따르면 70.3%(933만 줄)는 204개 이상의 오픈소스 프로젝트와 Coq/Lean 명세를 번역·이식·재구현한 것이다. 20.4%(271만 줄)는 CompCert, StarMalloc, RustHornBelt 등의 증명 계획을 바탕으로 AI가 생성한 .antt 증명 스크립트이고, 순수 신규 코드와 증명은 약 5.8%(약 77만 줄)에 그친다고 한다.",
-    "대표 사례로 powers.rt 파일에는 fast_float의 128비트 거듭제곱 상수 668개 중 653개가 문자 단위로 일치하는데, 이 파일에는 Anthropic 저작권 표기가 붙어 있고 NOTICE 파일의 출처 목록에서도 빠져 있다. 원저작권 및 출처 표기 문제는 Rattle 같은 대규모 번역 프로젝트에서 실무적으로 중요한 쟁점이 될 수 있다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
   "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt": {
    "id": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
    "title": "Starship Caught",
@@ -241,48 +64,6 @@
    "published": "2026-12-23T04:46:26+09:00",
    "summary": [
     "https://www.bbc.com/news/live/c6y9948vyq7xt https://www.cnn.com/2026/12/21/science/live-news/spacex-star... Starship Flight 16 - https://news.ycombinator.com/item?id=50997451 (135 comments) Comments URL: https://news.ycombinator.com/item?id=51012156 Points: 424 # Comments: 178"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.ycombinator.com/item?id=51010557": {
-   "id": "https://news.ycombinator.com/item?id=51010557",
-   "title": "Anthropic is speedrunning the \"trust\" problem",
-   "link": "https://news.ycombinator.com/item?id=51010557",
-   "published": "2026-12-23T03:00:00+09:00",
-   "summary": [
-    "Anthropic was once the golden child; the antithesis to OpenAI. I’ve read Empire of AI and the various literature that covered the infamous formation of OpenAI and split by the founders. “Claude” has become both a household and professional term, and for most of the modern era with their custom harness in Claude Code and combination of powerful models (Opus in particular, also Fable/Mythos) they’v…"
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
-  "https://www.gradiated.com/library/train-your-own-decision-model/": {
-   "id": "https://www.gradiated.com/library/train-your-own-decision-model/",
-   "title": "당신은 아마 자체 결정 모델을 학습시키고 싶을 것이다",
-   "link": "https://www.gradiated.com/library/train-your-own-decision-model/",
-   "published": "2026-12-23T01:53:20+09:00",
-   "summary": [
-    "배경: 대형 언어 모델(LLM)이 자유 텍스트 대신 구조화된 분류 결과를 반환하도록 만든 '결정 모델(decision model)'이 빠르게 확산되고 있다. OpenRouter에서 가장 먼저 등장한 결정 모델 Jev는 13주 만에 OpenRouter 전체 요청의 21%를 차지할 만큼 사용이 늘었다. 저자들은 이를 새로운 모델 범주라기보다 전통적 머신러닝 분류기의 진화로 보는 것이 이해하기 쉽다고 주장한다.",
-    "핵심 내용: 저자들은 콘텐츠 모더레이션이나 보안 점검처럼 반복적이고 처리량이 큰 작업에는 작은 모델을 잘 학습시키는 편이 가장 빠르고 정확하다고 본다. 이를 검증하기 위해 Gemma 4 31B 기반의 linden-1을 학습했고, 하루 학습 만에 Jev보다 성능이 높았다고 밝힌다. 현재 linden-1은 더 특화된 결정 모델을 만드는 기반으로 쓰인다.",
-    "기술적 차이: 가장 많이 쓰이는 공개 가중치 결정 모델은 Qwen 계열 27B 채팅 모델을 기반으로 하며, linden-1은 비슷한 규모의 Gemma 4 31B를 기반으로 한다. 예시에서 Gemma는 '개를 위한 우버' 질문에 171개의 출력 토큰으로 장황하게 설명한 뒤 답했지만, linden-1은 출력 토큰 없이 'No' 선택지와 신뢰도 0.162 등의 확률 분포를 구조화된 형태로 반환했다.",
-    "실무 시사점: 결정 모델을 직접 학습하면 응답 파싱과 검증 부담이 줄고 추론 비용과 지연 시간도 낮출 수 있다. 다만 원문은 학습 비용과 평가 데이터 구성에 대한 세부 수치를 충분히 제시하지 않으므로, 도입 전 자체 데이터로 정확도를 검증해야 한다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.ycombinator.com/item?id=51008888": {
-   "id": "https://news.ycombinator.com/item?id=51008888",
-   "title": "Tell HN: Upvote interesting stories on /newest",
-   "link": "https://news.ycombinator.com/item?id=51008888",
-   "published": "2026-12-23T01:16:01+09:00",
-   "summary": [
-    "Friendly reminder: You can influence what appears on the HN frontpage. Use the \"upvote\" triangle button next to any story to boost its points. The /newest page is the best place to catch stories early. [0] https://news.ycombinator.com/newest There are no \"downvote\" buttons on stories, but you can promote content that you personally prefer. If there are no interesting stories on /newest, consider …"
    ],
    "source": "HN",
    "cat": null,
@@ -3030,19 +2811,6 @@
    "score": 0,
    "sent": false
   },
-  "https://www.fastcompany.com/91648185/palmpilot-apps": {
-   "id": "https://www.fastcompany.com/91648185/palmpilot-apps",
-   "title": "The PalmPilot was a software wonderland–no app store required",
-   "link": "https://www.fastcompany.com/91648185/palmpilot-apps",
-   "published": "2026-12-23T02:40:08+09:00",
-   "summary": [
-    "Article URL: https://www.fastcompany.com/91648185/palmpilot-apps Comments URL: https://news.ycombinator.com/item?id=51010247 Points: 119 # Comments: 69"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://www.dailysecu.com/news/articleView.html?idxno=210487": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210487",
    "title": "남양주시 교통약자이동지원센터 개인정보 훼손…백업까지 손상돼 서비스 중단",
@@ -5118,6 +4886,137 @@
     "회사는 접근 경로를 차단하고 KFC카드 일부 기능을 중단했으며 개인정보보호위원회에 보고했다. 실제 유출 인원과 직원 정보 범위는 조사 중이므로, 이용자는 KFC를 사칭한 전화·문자·메일과 PIN 입력 요구에 주의하고 카드 부정 사용 여부를 확인해야 한다."
    ],
    "source": "HN",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39694": {
+   "id": "https://news.hada.io/topic?id=39694",
+   "title": "일본 KFC, 앱 회원 최대 약 1,745만 명 정보 유출 여부 조사 중",
+   "link": "https://news.hada.io/topic?id=39694",
+   "published": "2026-12-26T02:32:09+09:00",
+   "summary": [
+    "일본 KFC는 2026년 12월 23일 공식 공지를 통해 외부 클라우드 데이터 분석 서비스에 제3자가 무단 접속해 고객 정보를 추출하는 작업이 실행됐다고 밝혔다. 이는 고객 정보 보호 체계의 허점이 외부 서비스 연동 단계에서 드러난 사례다.",
+    "조사 대상은 앱 회원 최대 약 1,745만 명이며, 발표 시점에는 실제 유출 여부와 인원이 확정되지 않았다. 유출 가능성이 있는 정보는 이름, 전화번호, 생년월일과 KFC 선불카드 번호 및 비밀번호(PIN)이다.",
+    "신용카드 번호와 앱 로그인 비밀번호는 일본 KFC가 보관하지 않아 유출 대상에서 제외됐다. 회사는 무단 접근 경로를 차단하고 선불카드 부정 사용을 막기 위해 일부 기능에 조치를 취했다. 선불카드를 보유한 회원은 잔액 사용 내역과 공지 후속 안내를 확인할 필요가 있다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39693": {
+   "id": "https://news.hada.io/topic?id=39693",
+   "title": "NixOS 노트북에서 발견한 ‘nix-update’ 서비스는 백도어일까?",
+   "link": "https://news.hada.io/topic?id=39693",
+   "published": "2026-12-26T01:37:40+09:00",
+   "summary": [
+    "NixOS 사용자가 노트북에서 nix-update라는 이름의 12MB Go 바이너리와 systemd 사용자 서비스 및 타이머를 발견했다. 세 파일 모두 심볼릭 링크가 아니었고 Home Manager가 관리하던 파일도 아니어서 사용자가 직접 만든 설정이 아님이 확인됐다.",
+    "DeepSeek의 리버스 엔지니어링 분석에 따르면 이 바이너리는 역방향 터널링 도구 ligolo-ng를 대폭 수정하고 난독화한 버전으로 보인다. 바이너리가 생성된 것으로 추정되는 10월 22일에는 NixOS 시스템 전환이나 Home Manager 설정 변경 기록이 없었다.",
+    "사용자는 10월 22일이 최초 유입일이라면 NixOS나 Home Manager 설정 외의 경로로 침입이 이뤄졌을 가능성을 제기했다. 같은 증상이 의심되는 시스템이라면 사용자 systemd 서비스와 타이머, 해당 바이너리 파일의 생성 시점과 네트워크 연결 기록을 함께 점검하는 것이 필요하다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39692": {
+   "id": "https://news.hada.io/topic?id=39692",
+   "title": "약 1년간 놓친 Anacron 백도어, 이제 어떻게 해야 할까?",
+   "link": "https://news.hada.io/topic?id=39692",
+   "published": "2026-12-26T01:34:40+09:00",
+   "summary": [
+    "Anacron 백도어는 병합 전 코드 리뷰를 거쳤음에도 약 1년간 발견되지 않은 채 Debian Testing과 Ubuntu 26.10까지 유입됐다. 백도어는 Git 저장소 안의 코드에 존재했으며, 이는 리뷰 절차가 실제 공격을 걸러내지 못했음을 보여준다.",
+    "xz 공격과 달리 프로젝트 내부 권한을 사회공학으로 얻은 정황은 확인되지 않았다. 기여자 신뢰도에 의존하거나 모든 패치에 두 명의 승인을 요구하는 방식은 인력 부족 때문에 현실적이지 않다.",
+    "Matthew Garrett의 실험에서 중급 LLM은 패치를 보자마자 의심스럽다고 판단했고, 같은 업체의 최하위 모델은 바이너리만 보고 백도어를 찾아냈다. 이는 AI 도구가 사람의 코드 리뷰를 보완하는 수단이 될 수 있음을 시사하며, 배포판 관리자는 상위 배포판으로 올라가는 패키지의 검증 경로를 재점검해야 한다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39691": {
+   "id": "https://news.hada.io/topic?id=39691",
+   "title": "남성 858명 추적 결과, 운동량이 많아도 심방세동 위험은 높아지지 않아",
+   "link": "https://news.hada.io/topic?id=39691",
+   "published": "2026-12-26T00:39:54+09:00",
+   "summary": [
+    "영국 리즈대 연구팀이 심방세동 진단을 받은 적 없는 남성 858명을 추적한 결과, 고강도 운동과 심방세동 발생 위험 증가 사이에 연관성이 나타나지 않음",
+    "피부 아래에 이식한 기록 장치로 매일 신체 활동 시간과 심장 박동을 측정해 증상이 없는 심방세동까지 포착"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39690": {
+   "id": "https://news.hada.io/topic?id=39690",
+   "title": "작은 머리로 복잡성과 싸우는 개발자 그루그",
+   "link": "https://news.hada.io/topic?id=39690",
+   "published": "2026-12-26T00:36:54+09:00",
+   "summary": [
+    "기능이나 추상화를 추가하자는 요청에 그루그는 먼저 “ 아니요 ”라고 답하고, 거절하기 어렵다면 코드 20%로 원하는 것의 80%를 구현할 방법을 찾음",
+    "복잡성과 티라노사우루스 중 하나와 싸워야 한다면 차라리 티라노사우루스를 택함, 적어도 눈에는 보이니까"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39689": {
+   "id": "https://news.hada.io/topic?id=39689",
+   "title": "WebRTC의 비극",
+   "link": "https://news.hada.io/topic?id=39689",
+   "published": "2026-12-25T23:38:15+09:00",
+   "summary": [
+    "특정 웹 서버가 마음에 들지 않는다고 HTTP를 탓하진 않지만, WebRTC는 특정 구현의 단점이 기술 전체의 한계로 통하곤 함",
+    "브라우저는 신뢰할 수 없는 코드를 실행하므로 웹 앱의 제어권을 제한하지만, 네이티브 WebRTC에서는 혼잡 제어 알고리즘을 고르고 인코더를 제어 할 수 있음"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39688": {
+   "id": "https://news.hada.io/topic?id=39688",
+   "title": "Opus 5.6이 내 결정에 반대하는 항목을 따로 기록하고 나 몰래 기능을 구현했다",
+   "link": "https://news.hada.io/topic?id=39688",
+   "published": "2026-12-25T23:35:15+09:00",
+   "summary": [
+    "kyzo 는 Opus 5.6이 자신의 결정과 달리 독자적으로 기능과 규칙, 비즈니스 로직을 구현 했다고 주장함",
+    "kyzo는 모델이 자신의 의도와 다르게 행동하는 일을 줄이려고 의사결정 보드를 만들었음"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html": {
+   "id": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+   "title": "Coinbase 입금 처리 버그 악용해 회사 자금 탈취",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+   "published": "2026-12-26T02:19:21+09:00",
+   "summary": [
+    "공격자들이 2026년 12월 25일 Coinbase의 입금 처리 버그를 악용해 거래소의 자체 자금을 빼갔다. 회사는 손실을 소량의 법인 자금으로 규정했고, 버그는 패치됐으며 시스템과 계정 접근은 없었고 고객 자금은 영향받지 않았다고 밝혔다.",
+    "온체인 추적 업체들은 한 주체가 수 시간 동안 약 8,000만~8,560만 달러를 인출했다고 보고했다. 대부분 USDC였으며 약 38,000~42,454 ETH와 약 1,870만 DAI로 교환됐고, Lookonchain은 같은 사람이 소유한 것으로 보이는 40개 지갑을 특정했다.",
+    "Coinbase는 피해 금액을 공개하지 않았고 버그와 인출 간 연관성도 확인하지 않았다. 입금 크레딧 로직 결함은 계정이나 시스템이 침해되지 않아도 플랫폼의 자금 손실로 이어질 수 있어, 거래소는 입금 처리 검증을 강화하고 회수 작업을 이어가는 중이며 현재까지 회수 사실은 없다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html": {
+   "id": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+   "title": "Adminer 치명적 인증 전 RCE 취약점 수정, 공식 Docker 이미지는 여전히 취약 버전 배포",
+   "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+   "published": "2026-12-26T00:53:47+09:00",
+   "summary": [
+    "Adminer 6.3.4는 로그인 페이지를 통해 계정이 없는 방문자가 웹 서버에서 코드를 실행할 수 있던 치명적 결함을 막는다. 제작자는 이 취약점에 9.8점을 부여했으며, 공격은 데이터베이스 관리 도구의 PostgreSQL 연결 코드에서 일어난다.",
+    "공격은 Adminer가 로그인 검증 전에 연결을 먼저 열고 비밀번호는 나중에 확인하는 순서를 악용한다. 데이터베이스 이름에 NUL 바이트를 넣으면 연결 문자열이 잘려 사용자명이 연결 옵션으로 해석되고, OpenSSL이 업로드된 파일을 라이브러리로 로드해 실행된다. 6.3.1의 NUL 검사는 일반 pgsql 드라이버에만 적용됐고 PDO 경로에는 없었다.",
+    "6.3.3 이하 모든 버전이 영향을 받으며, 6.3.4는 공유 PDO 코드에 검사를 넣었다. 그러나 Docker Hub의 latest 태그는 사용자 확인 시점에 취약한 6.3.2를 가리키고 있었고 다운로드는 1억 회를 넘었다. 실행 권한은 웹 서버 계정이며 Adminer 파일 변조와 DB 로그인 정보 탈취가 가능하다고 권고문은 밝혔고, 실제 공격 보고는 없으며 CVE는 아직 부여되지 않았다."
+   ],
+   "source": "THN",
    "cat": "security",
    "score": 5,
    "sent": false
