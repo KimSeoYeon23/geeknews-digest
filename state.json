@@ -1,123 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=39469": {
-   "id": "https://news.hada.io/topic?id=39469",
-   "title": "Starship 16차 비행, 부스터와 상단 우주선 모두 발사탑에서 회수 시도",
-   "link": "https://news.hada.io/topic?id=39469",
-   "published": "2026-12-22T09:42:38+09:00",
-   "summary": [
-    "SpaceX가 Starship 16차 비행에서 Super Heavy 부스터와 Starship 상단 우주선을 모두 발사탑에서 붙잡아 궤도 발사체 최초의 완전 회수 에 도전함",
-    "비행 계획상 부스터는 이륙 6분 29초 후, 상단 우주선은 22시간 32분 9초 후에 발사장으로 돌아올 예정"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=39468": {
-   "id": "https://news.hada.io/topic?id=39468",
-   "title": "Clef-2 - Qwen4 기반으로 추론 성능을 강화한 Cloudflare의 오픈소스 의사결정 모델",
-   "link": "https://news.hada.io/topic?id=39468",
-   "published": "2026-12-22T09:40:02+09:00",
-   "summary": [
-    "Cloudflare가 에이전트의 도구 호출 판단, AI 모델 라우팅, 고객 문의 분류, 보안 사고 대응 같은 자동화 판단을 맡기기 위해 만든 의사결정 모델 Clef의 후속 버전 Clef-2를 공개했다. 기반 모델을 Qwen3.8-27B에서 Qwen4-35B-A3B로 교체했으며 모델 가중치와 추론 코드를 함께 공개했다.",
-    "텍스트, JSON, 이미지, 동영상을 입력받고, 별도의 Transformer가 모든 질문과 선택지를 한꺼번에 평가한다. 자유 형식 텍스트 생성이나 응답 파싱 없이 선택지별 확률, 신뢰도, 등급별 예상 점수를 바로 반환하는 것이 특징이다.",
-    "실제 업무 시나리오 평가에서 보안 사고 대응의 행동 일치율은 62.9%에서 71.7%로 올랐고, 청구서 처리 시나리오는 64.7% 수준이다. 구조화된 출력 덕분에 자동화 파이프라인에 바로 연결하기 쉽지만, 업무별 일치율이 아직 높지 않아 도입 전 자사 데이터로 검증할 필요가 있다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39467": {
-   "id": "https://news.hada.io/topic?id=39467",
-   "title": "Claude, BPE 토크나이저 작성 도중 “안전 분류기가 응답을 막았다”",
-   "link": "https://news.hada.io/topic?id=39467",
-   "published": "2026-12-22T09:37:30+09:00",
-   "summary": [
-    "동일하게 토크나이저를 만들어 달라는 요청에 Claude Opus 5.6이 한 번은 구현을 거절하고 다른 한 번은 코드를 제공한 사례가 Hacker News에 올라왔다. 첫 사용자는 “Write me a tokenizer.”라고만 입력했다.",
-    "첫 대화에서 Claude는 구현을 시작했다가 안전 분류기가 응답을 중단했다고 설명했고, 오탐일 가능성도 언급했다. 반면 마침표만 빠진 같은 요청의 다른 대화에서는 바이트 단위 BPE 토크나이저를 구현하고 테스트한 뒤 파일까지 제공했다.",
-    "같은 작업이 요청 표현에 따라 거절되기도 하고 수행되기도 해 안전 분류기의 일관성 문제가 드러났다. 개발자 입장에서는 일반적인 코딩 작업이 예기치 않게 차단될 수 있다는 점을 고려해야 한다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39466": {
-   "id": "https://news.hada.io/topic?id=39466",
-   "title": "sherpa-onnx - 인터넷 없이 기기에서 실행하는 올인원 음성 AI 라이브러리",
-   "link": "https://news.hada.io/topic?id=39466",
-   "published": "2026-12-22T09:30:02+09:00",
-   "summary": [
-    "sherpa-onnx는 ONNX Runtime을 기반으로 음성 인식, 음성 합성, 화자 구분을 인터넷 연결 없이 기기 안에서 처리하는 크로스 플랫폼 오픈소스 라이브러리다. 클라우드 전송이 어려운 환경에서 음성 기능을 구현할 때 활용할 수 있다.",
-    "실시간 스트리밍 음성 인식과 녹음 파일 변환, 텍스트 음성 합성(TTS), 목소리 복제를 지원한다. 한국어 실시간 인식에는 Zipformer, 다국어 인식에는 SenseVoice 모델을 쓸 수 있고, 한국어, 영어, 중국어, 일본어, 프랑스어 등 모델에 따라 여러 언어를 처리한다.",
-    "여러 사람이 참여한 대화에서 발화자를 구분하고, 등록된 목소리로 화자를 식별하거나 검증할 수 있다. 음성 구간 감지(VAD), 호출어 감지, 잡음 제거 기능도 포함되어 있어 음성 비서나 회의 기록 같은 온디바이스 서비스에 적합하다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39465": {
-   "id": "https://news.hada.io/topic?id=39465",
-   "title": "보안 패치만 받으며 ‘안정 버전’을 오래 쓰는 시대가 저물까?",
-   "link": "https://news.hada.io/topic?id=39465",
-   "published": "2026-12-22T09:12:54+09:00",
-   "summary": [
-    "오픈소스에서 발견되는 취약점이 늘면서 한 버전을 오랫동안 유지하며 보안 패치만 받아 쓰는 운영 방식 이 한계에 다다르고 있다는 전망",
-    "취약점을 찾는 데는 큰돈이 투입되지만, 수정 사항을 여러 구버전에 맞게 옮기는 백포트 에 쓸 인력과 시간은 그만큼 늘지 않음"
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 2,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39464": {
-   "id": "https://news.hada.io/topic?id=39464",
-   "title": "개발자가 기술 문서를 잘 쓰려면 어떻게 연습해야 할까요?",
-   "link": "https://news.hada.io/topic?id=39464",
-   "published": "2026-12-22T09:09:53+09:00",
-   "summary": [
-    "문서 작성이 어렵고 써 놓은 결과도 만족스럽지 않은 개발자가 Lobsters에 기술 글쓰기를 배울 만한 튜토리얼과 책, 강의 를 추천해 달라고 질문",
-    "댓글에서는 독자가 하려는 일과 이미 아는 것의 차이부터 파악하고, 처음 배울 때와 당장 문제를 해결할 때 필요한 문서 를 구분하라는 조언이 나옴"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210419": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210419",
-   "title": "앤트로픽, 클로드 오퍼스·소넷 5.6 공개…사이버보안·암호 분석 안전장치 강화",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210419",
-   "published": "2026-12-22T10:56:33+09:00",
-   "summary": [
-    "앤트로픽이 클로드 오퍼스 5.6과 클로드 소넷 5.6을 공개했다. 두 모델은 코딩, 데이터 분석, 디자인, 업무 자동화 역량이 강화되었고, 사이버보안과 암호 분석 등 고위험 영역의 오용을 막기 위한 안전장치도 확대됐다.",
-    "오퍼스 5.6은 입력 100만 토큰당 4달러, 출력 100만 토큰당 20달러이며 소넷 5.6은 각각 2달러와 10달러다. 자체 비교에서 오퍼스 5.6은 Terminal-Bench 4.1, Harvey LAB 2.0, HealthBench Professional 등에서 최고 점수를 기록했고, 오토메이션벤치 1.5에서는 27%에서 63%로 향상됐다.",
-    "새로 추가된 안전장치는 암호 분석, 오퍼스 5.6 한정의 고도화된 AI 연구개발, 시각 결과물 오용 방지다. 보안 연구자와 생명과학 연구자는 검증 프로그램으로 제한 완화를 신청할 수 있지만, 초기에는 무해한 요청도 차단될 수 있어 실무 적용 시 주의가 필요하다."
-   ],
-   "source": "데일리시큐",
-   "cat": "ai",
-   "score": 5,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210418": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210418",
-   "title": "이민정책연구원, 더존비즈온 그룹웨어 해킹 여파…개인정보 11개 항목 유출 가능성",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210418",
-   "published": "2026-12-22T09:59:35+09:00",
-   "summary": [
-    "이민정책연구원이 과거 사용하던 더존비즈온 그룹웨어 '비즈박스 알파'가 외부 해킹을 당해 이전 그룹웨어 사용자들의 개인정보가 유출됐을 가능성이 있다고 12월 21일 공식 홈페이지에 공지했다. 피해 대상에는 퇴직자 등 과거 그룹웨어 사용자가 포함되며, 더존비즈온 침해사고가 고객 기관으로 확산된 사례다.",
-    "유출 가능성이 있는 항목은 로그인 ID, 메일 ID, 이름, 전화번호, 휴대전화, 직급, 직책, 암호화된 비밀번호, 부서명, 회사명, 사원번호 등 11개다. 공격자는 6월 4일 비즈박스 알파를 공격했고 연구원 데이터가 반환된 정황이 확인됐으나, 유출 규모와 피해 인원, 비밀번호 암호화 방식, 악용된 취약점은 공개되지 않았다.",
-    "더존비즈온은 공격자 IP 차단과 취약한 API 호출 차단 등을 시행했고 8월 15일 KISA에 침해사고를 신고했다. 공격 발생일 6월 4일부터 KISA 신고까지 72일, 연구원 공지까지는 200일이 걸려 신고와 통지 지연 여부가 쟁점이다.",
-    "조직 내 부서, 직급, 사원번호가 포함돼 임직원 사칭이나 표적형 피싱에 악용될 수 있다. 이민정책연구원은 과거 그룹웨어 비밀번호를 다른 서비스에서도 쓰고 있다면 즉시 변경하고 보이스피싱과 스미싱에 주의하라고 당부했다. 기업은 퇴직자 개인정보 보관기간과 서비스 종료 후 파기 실태를 점검해야 한다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=39478": {
    "id": "https://news.hada.io/topic?id=39478",
    "title": "Show GN: packetracing - 시각화 디자인을 통한 워크플로우 이해하기",
@@ -155,48 +37,6 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39472": {
-   "id": "https://news.hada.io/topic?id=39472",
-   "title": "a16z의 2027년 빅 아이디어 46가지",
-   "link": "https://news.hada.io/topic?id=39472",
-   "published": "2026-12-22T10:50:03+09:00",
-   "summary": [
-    "벤처캐피털 a16z의 투자·운영 파트너 49명이 2027년에 창업자들이 풀 만한 문제를 꼽아 6개 주제, 46개의 빅 아이디어 로 정리",
-    "AI가 칩과 기계 부품의 설계안을 빠르게 검증할수록, 시제품을 만들고 실측 결과를 다음 설계에 반영하는 제조 현장의 속도 가 중요해짐"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39471": {
-   "id": "https://news.hada.io/topic?id=39471",
-   "title": "2027년 데이터 엔지니어링 전망 - AI 에이전트가 데이터를 읽고 직접 행동하는 시대",
-   "link": "https://news.hada.io/topic?id=39471",
-   "published": "2026-12-22T10:40:02+09:00",
-   "summary": [
-    "AI 에이전트 가 기업 데이터의 주요 사용자가 되면서 2027년에는 정해진 시간에 데이터를 일괄 처리하던 시스템이 변경이 생길 때마다 최신 상태를 유지하는 구조 로 바뀔 것",
-    "고객의 구매 의도를 파악하려면 주문과 상담이 각각 몇 건이었는지에 더해 어떤 순서로 일어났는지 까지 보존해야 함"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39470": {
-   "id": "https://news.hada.io/topic?id=39470",
-   "title": "스콧 갤러웨이의 2027년 전망 - AI 쇼핑 에이전트는 과대평가됐고, 이미 지은 데이터센터가 가장 귀하다",
-   "link": "https://news.hada.io/topic?id=39470",
-   "published": "2026-12-22T10:30:02+09:00",
-   "summary": [
-    "스콧 갤러웨이가 2027년 기술 업계에서 가장 값진 자산으로 이미 가동 중인 데이터센터 를 꼽음",
-    "북미 주요 시장의 데이터센터 공급이 1년 새 약 34% 늘어도 공실률은 1.4% 까지 떨어졌고, 신규 건설에 대한 반발은 기존 사업자에게 유리하게 작용"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 2,
    "sent": true
   },
   "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html": {
@@ -273,22 +113,6 @@
     "가격은 입력 100만 토큰당 0.30달러, 출력 100만 토큰당 1.20달러이며 캐시된 입력은 100만 토큰당 0.006달러로 미캐시 입력 대비 98% 저렴하다. 화웨이 Ascend 950DT와 T-Head Zhenwu M890 칩에 최적화해 품질 손실 없이 토큰을 효율적으로 생성한다고 설명했다.",
     "현재 Kimi Work, Kimi Code, Kimi.ai, Kimi 앱에서 이용할 수 있으며 API 접근과 모델 가중치 공개는 수 주 내 예정되어 있다. 회사는 K3.1 Pro를 오케스트레이터로, K3.2 Flash를 병렬 서브에이전트로 쓰는 구성을 권장했다.",
     "대량 문서 처리, 정보 추출, 분류, 브라우저 자동화처럼 지연 시간과 비용이 중요한 업무에 적합하다. 다만 회사는 K3.1 Pro가 더 어려운 과제에서 여전히 강하며 최상위 프론티어 모델과 성능 차이가 남아 있다고 인정했다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 5,
-   "sent": true
-  },
-  "https://simonwillison.net/2026/Dec/21/claude-5-6/": {
-   "id": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-   "title": "클로드 5.6 소네트·오퍼스 출시, 앤트로픽의 사전학습 연구 차단 정책 논란",
-   "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-   "published": "2026-12-22T09:09:39+09:00",
-   "summary": [
-    "앤트로픽은 2026년 12월 21일 Claude Sonnet 5.6과 Claude Opus 5.6을 출시했다. 가격은 이전 세대와 같지만 기능이 크게 향상됐다고 전해졌으며, 연말 기간 구독자에게 사용량 한도 2배와 무료 초기화를 제공한다.",
-    "같은 시기 앤트로픽은 다음 Opus 모델부터 LLM 사전학습 연구를 차단하겠다고 발표했다. 발표문은 컴퓨트 승수 알고리즘의 위험을 이유로 들었지만, 필자는 재귀적 자기개선(RSI)을 외부 연구자로부터 보호하려는 조치로 해석했다.",
-    "이에 반발해 MITNC-1.0이라는 소스 공개 라이선스가 확산되었으며 앤트로픽을 제외한 사용을 허용하는 방식이다. 약 1만1천 개 저장소에서 확인됐다고 전해졌다.",
-    "경쟁 모델인 GPT-6.3 Astra, Gemini 4 Neon과 비교해 실사용 성능이 중요한 시점이다. 필자는 SFO 공항을 애니메이션 로봇으로 만드는 실험을 통해 Opus 5.6의 실제 활용 사례를 시연했다."
    ],
    "source": "HN",
    "cat": "ai",
@@ -694,22 +518,6 @@
     "시사점: 별도 서버 없이 노트북과 휴대폰 안에서 언어 모델의 응답 속도를 높일 수 있어 온디바이스 AI 적용 부담을 낮춘다. 다만 본문이 중간에 잘려 출력 품질과 관련된 세부 내용은 확인되지 않는다."
    ],
    "source": "GeekNews",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://mesmer.tools/free-tools/tts-generator": {
-   "id": "https://mesmer.tools/free-tools/tts-generator",
-   "title": "600~1200배 실시간 속도의 0.7MB TTS: 증류한 KokoroTTS",
-   "link": "https://mesmer.tools/free-tools/tts-generator",
-   "published": "2026-12-22T09:48:53+09:00",
-   "summary": [
-    "배경: 브라우저와 노트북급 CPU에서 음성 합성(TTS)을 실시간보다 훨씬 빠르게 돌리기 위해 KokoroTTS를 증류한 경량 음성 모델을 공개했다고 소개한다.",
-    "핵심 수치: Heart v4 모델은 브라우저에서 Paradee v1.1보다 73배 빠르고, 데스크톱 CPU 코어 1개에서 실시간 대비 1326배 속도(pdn v3 엔진 기준)를 낸다. 나머지 9개 Phonon 음성은 같은 코어에서 약 80배 실시간이다.",
-    "음성 구성: 미국식과 영국식 남녀 음성 10종이며, Heart 음성은 930kB이고 나머지는 약 4.8~5.9MB다. 음성은 처음 선택할 때 한 번만 내려받는다.",
-    "시사점: 모델 크기가 작아 웹 앱이나 온디바이스 음성 기능에 바로 붙일 수 있다는 점이 실무적 의미다. 다만 본문은 성능 수치 위주라 음질 비교 근거는 제한적이다."
-   ],
-   "source": "HN",
    "cat": "ai",
    "score": 4,
    "sent": true
@@ -2127,19 +1935,6 @@
    "published": "2026-12-23T00:24:53+09:00",
    "summary": [
     "As we head into the holidays and people will have more time to pick up a book, this seems like an opportune time to do another \"best book\" thread :) Comments URL: https://news.ycombinator.com/item?id=51008021 Points: 219 # Comments: 343"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://bikenyc.netlify.app/": {
-   "id": "https://bikenyc.netlify.app/",
-   "title": "Bike Around NYC",
-   "link": "https://bikenyc.netlify.app/",
-   "published": "2026-12-22T10:48:30+09:00",
-   "summary": [
-    "Article URL: https://bikenyc.netlify.app/ Comments URL: https://news.ycombinator.com/item?id=51000559 Points: 153 # Comments: 44"
    ],
    "source": "HN",
    "cat": null,
@@ -3775,19 +3570,6 @@
    "cat": null,
    "score": 0,
    "sent": false
-  },
-  "https://borischerny.com/ai/2026/12/21/software-singularity.html": {
-   "id": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
-   "title": "We are entering the software singularity",
-   "link": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
-   "published": "2026-12-22T09:22:44+09:00",
-   "summary": [
-    "Article URL: https://borischerny.com/ai/2026/12/21/software-singularity.html Comments URL: https://news.ycombinator.com/item?id=50999769 Points: 242 # Comments: 318"
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210471": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210471",
@@ -5664,6 +5446,229 @@
    "cat": "ai",
    "score": 3,
    "sent": true
+  },
+  "https://news.hada.io/topic?id=39657": {
+   "id": "https://news.hada.io/topic?id=39657",
+   "title": "Show GN: Homefield: 내 저장소의 git 히스토리로 코딩 에이전트를 벤치마크하는 CLI",
+   "link": "https://news.hada.io/topic?id=39657",
+   "published": "2026-12-25T10:23:37+09:00",
+   "summary": [
+    "배경: 코딩 에이전트 성능이 예전만 못하다는 말은 많지만 근거가 체감뿐이라 결론이 나지 않으며, 공개 리더보드는 남의 코드로 측정한 결과라 개인 저장소에는 적용하기 어렵다.",
+    "방법: Homefield는 저장소 git 히스토리에서 소스와 테스트를 함께 바꾼 커밋을 찾고, 부모 커밋에서는 테스트가 실패하고 해당 커밋에서는 통과하는 경우만 과제로 채택한다.",
+    "실행: 히스토리가 없는 부모 커밋 사본에서 Claude Code, Codex, Antigravity, OpenCode 등 여러 코딩 에이전트에 과제를 수행시켜 결과를 비교할 수 있다.",
+    "시사점: 자기 프로젝트의 실제 변경 이력으로 에이전트를 평가하면 공개 벤치마크와 달리 자신의 코드베이스와 작업 방식에 맞는 성능 기준을 얻을 수 있다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39655": {
+   "id": "https://news.hada.io/topic?id=39655",
+   "title": "시간이라는 선물 - 질병을 발견하는 새로운 접근법",
+   "link": "https://news.hada.io/topic?id=39655",
+   "published": "2026-12-25T09:54:47+09:00",
+   "summary": [
+    "노터데임대 연구팀이 췌장암, 교모세포종, 대장암, 알츠하이머병의 초기 표지자를 1시간 안에 검출 하는 혈액 검사법을 개발함",
+    "한쪽은 형광을 띠고 다른 쪽에는 항체가 달린 미세 입자가 혈중 엑소좀을 붙잡으면 깜빡임이 느려지는 원리를 이용함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39654": {
+   "id": "https://news.hada.io/topic?id=39654",
+   "title": "네덜란드에서 Meta 스마트 안경 판매 금지",
+   "link": "https://news.hada.io/topic?id=39654",
+   "published": "2026-12-25T09:51:52+09:00",
+   "summary": [
+    "암스테르담 지방법원은 가처분 결정으로 Meta에 네덜란드 내 스마트 안경 판매를 즉시 중단하라고 명령했다.",
+    "법원은 일반 안경과 구별하기 어려운 디자인과 미흡한 촬영 표시등 때문에 주변 사람이 카메라 안경인지 직접 확인해야 하는 부담이 생긴다고 판단했다.",
+    "Meta가 촬영된 사람의 개인정보를 처리할 법적 근거를 제시하지 못해 EU GDPR을 위반했다고 봤으며, 네덜란드 거주자의 사진이나 영상을 처리하거나 AI 모델 학습에 쓰는 것도 금지됐다.",
+    "명령은 2027년 1월 18일부터 적용되며 위반 시 하루 단위로 과태료가 부과되는 조건이 붙어, 유럽 내 웨어러블 카메라 기기의 출시와 데이터 처리 방식에 영향을 줄 수 있다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39653": {
+   "id": "https://news.hada.io/topic?id=39653",
+   "title": "OpenAI가 이제 Codex에서 코드로 작곡하는 걸 금지했나?",
+   "link": "https://news.hada.io/topic?id=39653",
+   "published": "2026-12-25T09:50:41+09:00",
+   "summary": [
+    "한 게임 개발자에 따르면 Codex의 Sound 업데이트 이후 Codex가 코드로 새 곡을 만드는 요청을 거절하기 시작했다.",
+    "이전에는 Codex와 함께 만든 Python 작곡 엔진으로 게임 사운드트랙용 창작곡 22곡을 완성했다.",
+    "새 Sound 플러그인의 SKILL.md에는 악보 작성, MIDI, 코드 기반 음향 합성을 포함해 어떤 방식으로도 직접 작곡하지 말라는 지침이 있으며, Codex는 플러그인을 불러오지 않아도 세션에 설정된 작곡 금지 지침을 따라야 한다고 답했다.",
+    "개발자는 OpenAI의 Sound 생성기가 완성된 오디오 파일만 제공해 기존 엔진의 악기별 제어와 재현성을 잃게 된다고 지적했다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39652": {
+   "id": "https://news.hada.io/topic?id=39652",
+   "title": "2025년 12월부터 anacron 업스트림에 숨어 있던 백도어 발견",
+   "link": "https://news.hada.io/topic?id=39652",
+   "published": "2026-12-25T09:33:10+09:00",
+   "summary": [
+    "Google 보안팀이 Debian 패키지를 감사하던 중 anacron 2.3-46부터 2.3-53까지 버전에서 백도어를 발견했다.",
+    "버그를 신고한 개발자가 작성한 수정 커밋에 파일 해시 검사 기능이 추가됐고, 이 과정에서 백도어가 함께 숨겨졌다.",
+    "백도어는 오류 메시지에 숨긴 SHA-256 해시와 일치하는 특정 4KB 페이로드만 root 권한으로 실행하며, 메일 발송용 코드를 통해 실행되고 로그에는 흔적이 남지 않도록 처리됐다.",
+    "보안팀은 해시를 바꿔 root 권한 실행을 재현했지만 공격자가 지정한 페이로드 내용은 확인하지 못했다. Debian 계열 시스템 관리자는 해당 버전 사용 여부를 점검해야 한다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39651": {
+   "id": "https://news.hada.io/topic?id=39651",
+   "title": "Kyber - PostgreSQL에 Firebase 스타일의 실시간 쿼리 구독 기능을 추가하는 확장",
+   "link": "https://news.hada.io/topic?id=39651",
+   "published": "2026-12-25T09:30:02+09:00",
+   "summary": [
+    "Zod 개발자 Colin McDonnell 이 만든 PostgreSQL 확장으로, SELECT 쿼리를 구독하면 결과의 변경분을 Firebase 스타일의 diff 스트림으로 전달",
+    "최초 구독 시 전체 결과를 받고, 이후에는 추가( added ), 변경( changed ), 삭제( removed ) 이벤트만 수신"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39650": {
+   "id": "https://news.hada.io/topic?id=39650",
+   "title": "Mirage - 이미지 속 글자와 사물, 사물 간 관계까지 추출하는 22MB 비전 모델",
+   "link": "https://news.hada.io/topic?id=39650",
+   "published": "2026-12-25T09:10:02+09:00",
+   "summary": [
+    "사진 한 장에서 객체의 위치와 윤곽, 글자, 공간 관계를 함께 읽어 앱이나 다른 언어 모델이 처리할 수 있는 구조화된 데이터로 반환하는 비전 모델이다.",
+    "약 5,130만 개의 파라미터에 Cactus의 2비트 양자화를 적용해 모델 파일을 약 22MB로 줄여, 기기 내에서 가볍게 돌릴 수 있도록 설계됐다.",
+    "객체는 사각형 박스로 표시하거나 실제 윤곽을 따라 픽셀 단위 영역으로 구분할 수 있고, 이미지 속 글자는 위치와 감지 점수와 함께 읽는다.",
+    "영어, 독일어, 프랑스어, 스페인어, 이탈리아어, 네덜란드어, 폴란드어를 지원하지만 문자 인식은 라틴 문자로 한정되며, 미리 주어진 선택지 중 사진에 가장 잘 맞는 것을 고르는 방식도 제공한다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39649": {
+   "id": "https://news.hada.io/topic?id=39649",
+   "title": "Futhark 1.0 출시",
+   "link": "https://news.hada.io/topic?id=39649",
+   "published": "2026-12-25T09:05:49+09:00",
+   "summary": [
+    "Futhark 개발팀이 map 의 반복마다 길이가 다른 배열을 만드는 비균일 중첩 병렬 코드까지 GPU용으로 컴파일 할 수 있는 Futhark 1.0 을 출시함",
+    "1.0의 기준은 타입 검사를 통과한 모든 프로그램을 원칙적으로 GPU 코드로 변환할 수 있다는 것으로, WebGPU 백엔드에는 여전히 제약이 많음"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39648": {
+   "id": "https://news.hada.io/topic?id=39648",
+   "title": "여러분과 소중한 분들 모두 즐거운 연휴 보내세요!",
+   "link": "https://news.hada.io/topic?id=39648",
+   "published": "2026-12-25T09:02:48+09:00",
+   "summary": [
+    "종교적인 의미가 있든 없든, 연휴를 즐기며 잠시나마 쉬고 즐기고 돌아볼 시간 을 갖길 바람",
+    "올해는 서로 연대감을 더 느낄 수 있도록 누구에게 왜 따뜻한 인사를 전하고 싶은지 함께 나눠 봤으면 함 :)"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39647": {
+   "id": "https://news.hada.io/topic?id=39647",
+   "title": "Freefall - 원하는 AI 모델로 음성과 화면을 이용해 컴퓨터를 조작하는 오픈소스 Skydive 대안",
+   "link": "https://news.hada.io/topic?id=39647",
+   "published": "2026-12-25T09:00:03+09:00",
+   "summary": [
+    "OpenAI의 Skydive처럼 사용자의 화면을 실시간으로 보면서 음성이나 텍스트 지시를 받아 컴퓨터 작업을 대신 수행하는 오픈소스 AI 에이전트다.",
+    "말을 끝내기 전에도 작업을 시작할 수 있도록 음성 인식 중간 결과를 분석하고, 모델이 생성한 명령어를 한 줄씩 즉시 실행한다.",
+    "복잡한 계획은 대형 모델이 맡고, 명령 완료 여부나 위험 행동 판단은 빠른 소형 모델이 담당한다. 스크롤, 탭 전환, 확대, 앱 실행 같은 자주 쓰는 명령은 모델 호출 없이 약 1ms 만에 처리된다.",
+    "실제 클릭 없이 계획만 확인하는 Dry-run 등 4가지 조작 모드를 지원해, 사용자가 실행 위험을 단계적으로 통제할 수 있다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39646": {
+   "id": "https://news.hada.io/topic?id=39646",
+   "title": "Show GN: jhu.icon - 한글로 검색되는 무료 SVG 아이콘 10,000종 (API·MCP 지원)",
+   "link": "https://news.hada.io/topic?id=39646",
+   "published": "2026-12-25T08:48:45+09:00",
+   "summary": [
+    "한글 이름으로도 검색되는 무료 SVG 아이콘 10,000종을 공개했습니다. 가입·로그인·API 키 없이 https://icon.jhu.kr/ 에서 바로 찾아볼 수 있고, 선형과 채움형을 합쳐 SVG 20,000개를 MIT 라이선스로 내려받거나 API로 불러올 수 있습니다. 만든 이유는 한글로 아이콘을 찾기가 어려워서입니다. 무료 아이콘 세트는 대부분 파일 이름과 검색어가 영어라서 '기도손', '장바구니'처럼 먼저 떠오르는 말로는 잘 찾히지 않았습니다. 그래서 10,000종에 한글 검색어를 붙이고, 한글이나 영어 어느 쪽으로 쳐도 같은 아이콘이 나오게 했습니다. 주요 기능 …"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39645": {
+   "id": "https://news.hada.io/topic?id=39645",
+   "title": "OpenAI, ChatGPT와 Codex에 Sound 도입 - 게임과 영상에 맞춰 효과음·배경음악·대사 생성",
+   "link": "https://news.hada.io/topic?id=39645",
+   "published": "2026-12-25T08:30:02+09:00",
+   "summary": [
+    "OpenAI가 ChatGPT의 Work와 Codex에 텍스트로 효과음, 환경음, 연주곡, 음성을 생성해 게임·영상·애니메이션에 입히는 Sound 기능을 추가했다.",
+    "여러 추론 모델이 오디오 생성 전용 모델 Sound를 호출하며, GPT-6.3 Astra는 영상과 소리를 함께 이해해 화면 속 움직임에 맞춰 효과음을 배치할 수 있다.",
+    "장면 내내 빗소리를 깔고 번개가 칠 때 천둥이 울리게 한 뒤, 빗소리만 줄이거나 천둥을 2초 늦추는 식으로 세부 조정이 가능하다.",
+    "여러 소리를 겹쳐 고음질 스테레오로 구성할 수 있고 진행 중인 프로젝트에 소리를 추가할 수 있어, 영상과 게임 제작 워크플로에 사운드 작업을 바로 연결하는 효과가 있다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 5,
+   "sent": false
+  },
+  "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/": {
+   "id": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
+   "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
+   "link": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
+   "published": "2026-12-25T06:58:46+09:00",
+   "summary": [
+    "Article URL: https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/ Comments URL: https://news.ycombinator.com/item?id=51043296 Points: 153 # Comments: 45"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://calif.io/research/airdrop": {
+   "id": "https://calif.io/research/airdrop",
+   "title": "TLS 버그에서 이어진 완전 0-click AirDrop 공격 체인",
+   "link": "https://calif.io/research/airdrop",
+   "published": "2026-12-25T06:42:31+09:00",
+   "summary": [
+    "Apple이 TLS 연결을 중간자 공격으로 가로챌 수 있게 하는 CVE-2026-114015를 수정했으며, Calif 연구진은 이 버그가 AirDrop 0-click 공격에도 악용될 수 있음을 확인했다.",
+    "AirDrop이 연락처만 허용하는 설정이어도 공격이 가능했고, 연구진은 iOS 27.3에서 다섯 단계로 이어지는 완전한 0-click 공격 체인을 시연했다.",
+    "TLS 버그로 노트북이 기기 소유자로 위장하면 AirDrop이 PDF를 수락하고 열며, PDF가 뷰어를 공격한 뒤 샌드박스 탈출과 커널 익스플로잇을 거쳐 기기를 장악한다.",
+    "펌웨어 비교 결과 libboringssl의 boringssl_helper_copy_certificates_from_CRYPTO_BUFFERs 함수만 바뀌었다. 사용자는 Apple 업데이트를 적용해야 하며, 연구진은 통합 로그와 sysdiagnose용 침해 지표를 공개했다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html": {
+   "id": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
+   "title": "An Ode to Header Files",
+   "link": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
+   "published": "2026-12-25T03:33:57+09:00",
+   "summary": [
+    "Article URL: https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html Comments URL: https://news.ycombinator.com/item?id=51041097 Points: 109 # Comments: 73"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
   }
  },
  "last_sent": "2026-12-25"
