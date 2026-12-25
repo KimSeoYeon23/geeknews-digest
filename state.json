@@ -1,62 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=39518": {
-   "id": "https://news.hada.io/topic?id=39518",
-   "title": "골관절염으로 손상된 관절, 동물실험에서 주사 한 번으로 4~8주 만에 회복",
-   "link": "https://news.hada.io/topic?id=39518",
-   "published": "2026-12-23T04:31:44+09:00",
-   "summary": [
-    "CU Boulder 등 미국 콜로라도주 3개 대학 공동 연구팀은 골관절염이나 부상으로 손상된 동물의 관절에 한 번 주사한 결과 4~8주 만에 관절이 건강한 상태로 돌아왔다고 발표함",
-    "미국 식품의약국(FDA)이 이미 승인한 약물을 입자에 담아 관절에 주입하면 수개월간 간헐적으로 방출되도록 설계함"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=39517": {
-   "id": "https://news.hada.io/topic?id=39517",
-   "title": "Claude Opus 5.6, 예외 대상이 아니면 데이터 보관 필수",
-   "link": "https://news.hada.io/topic?id=39517",
-   "published": "2026-12-23T03:31:55+09:00",
-   "summary": [
-    "Anthropic은 Claude Opus 5.6을 자사 API와 클라우드 서비스에서 쓰려면 데이터 보관을 기본 요건으로 명시했다. 기존에 데이터 미보관(ZDR) 설정을 쓰던 조직도 Opus 5.6에서 이 설정을 유지할 자격이 있는지 전환 전에 확인해야 한다.",
-    "ZDR 적용 자격이 없는 경우 데이터 보관을 켜기 전까지 Claude API는 Opus 5.6 요청에 오류를 반환한다. 이는 기존 ZDR 환경을 그대로 두고 모델만 바꾸는 방식이 막힌다는 뜻이다.",
-    "Opus 5.6과 Sonnet 5.6에서는 구조화된 출력이 지정한 스키마와 일치한다는 보장이 사라진다. 두 모델 모두 추론 요약을 실시간 스트리밍으로 나누지 않고 요약 하나가 완성될 때마다 한꺼번에 전송한다. 따라서 파싱 로직과 스트리밍 UI를 이에 맞게 점검해야 한다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/": {
-   "id": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
-   "title": "독일 경찰, AI로 제작된 다크웹 마약 플랫폼 'Prime Market' 운영 10대 수사",
-   "link": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
-   "published": "2026-12-23T03:50:58+09:00",
-   "summary": [
-    "독일 연방범죄수사청(BKA)과 프랑크푸르트 사이버범죄 전담청(ZIT)은 AI 에이전트로 개발된 다크웹 마약 거래 플랫폼 Prime Market의 운영자로 'ace'라는 10대를 특정했다. 플랫폼은 2025년 3월부터 18개월간 운영되었다.",
-    "플랫폼에는 500명 이상의 판매자와 11,000명의 등록 구매자가 있었고, 비트코인과 모네로로 약 60만 유로의 거래가 이뤄졌다. 운영자는 거래액의 3~5%를 수수료로 가져갔으며, 2026년 9월 중순에는 에스크로 지갑의 암호화폐를 모두 인출하고 서버를 삭제하는 출구 사기를 벌였다고 한다.",
-    "당국은 AI 에이전트가 코드 생성, 기존 코드 개선, 인프라 강화에 쓰였다고 보고 있으며 BKA는 AI가 개발에 중요한 역할을 했다고 밝혔다. 12월 17일 독일 내 두 곳을 압수수색해 통신 장비, 하드웨어 지갑, 현금을 확보했고, 연관된 다른 다크웹 상점 8곳도 별도 수사 중이다."
-   ],
-   "source": "Bleeping",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.ycombinator.com/item?id=51010756": {
-   "id": "https://news.ycombinator.com/item?id=51010756",
-   "title": "Ask HN: Are you going to stop using Claude at work?",
-   "link": "https://news.ycombinator.com/item?id=51010756",
-   "published": "2026-12-23T03:13:58+09:00",
-   "summary": [
-    "It seems like lots of people are cancelling personal subscriptions due to Claude's anti-developer behavior. If more of Anthropic's revenue comes from Enterprise consumption by API, though, it seems like switching to use Neon or Astra at work could give nice leverage. If you've cancelled Claude for yourself, are you planning to try this out, too? Comments URL: https://news.ycombinator.com/item?id=…"
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 1,
-   "sent": true
-  },
   "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt": {
    "id": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
    "title": "Starship Caught",
@@ -3305,21 +3248,6 @@
    "score": 0,
    "sent": false
   },
-  "https://thinkingmachines.ai/news/inkling-interaction/": {
-   "id": "https://thinkingmachines.ai/news/inkling-interaction/",
-   "title": "Thinking Machines, Inkling Interaction 모델 공개",
-   "link": "https://thinkingmachines.ai/news/inkling-interaction/",
-   "published": "2026-12-23T04:03:56+09:00",
-   "summary": [
-    "- Thinking Machines Lab은 5월 연구 프리뷰로 공개한 상호작용 모델을 발전시켜 Inkling Interaction을 12월 17일 공개했다. 모델은 항상 켜진 상태로 사용자의 화면, 말, 행동을 따라가며 끼어들 시점과 침묵할 시점을 판단한다.",
-    "- 병렬 출력 기능으로 에이전트 작업을 별도 스트림으로 분기하고 결과를 메인 스트림에 병합해 검색, 시각화, 코딩을 동시에 수행한다. 데모로 Brilliant 튜터 Koji의 실시간 수학 피드백, Abridge의 진료 보조, 화면 공유형 설정 안내 등이 제시되었다.",
-    "- MCP를 통한 실시간 도구 호출도 가능하지만 보안상 MCP 접근은 플레이그라운드가 아닌 API로만 제공된다. 개발자용 Interaction API는 설계 파트너에게 먼저 열렸고 추후 전체 공개될 예정이다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=39637": {
    "id": "https://news.hada.io/topic?id=39637",
    "title": "앱 스토어 없이도 소프트웨어 천국이었던 PalmPilot",
@@ -5019,6 +4947,107 @@
    "source": "THN",
    "cat": "security",
    "score": 5,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39695": {
+   "id": "https://news.hada.io/topic?id=39695",
+   "title": "Coinbase, 회사 자금 도난 확인했으나 피해액은 공개하지 않아",
+   "link": "https://news.hada.io/topic?id=39695",
+   "published": "2026-12-26T03:32:05+09:00",
+   "summary": [
+    "Coinbase는 암호화폐 거래 플랫폼의 버그를 악용해 회사 자금이 탈취된 사실을 공식 발표로 확인했다. 당초 보도된 약 8,000만 달러는 암호화폐 출금액 기준이며, 이 전액이 이번 취약점과 관련됐는지는 확인되지 않았다.",
+    "출금된 자산은 이후 약 38,000 ETH와 1,870만 DAI로 교환된 것으로 알려졌다. Coinbase는 도난당한 금액이 회사 보유 현금의 일부이며 고객 자금과 계정에는 영향이 없다고 밝혔다.",
+    "Coinbase는 취약점 패치를 마쳤고 자금을 탈취한 주체를 추적하며 피해 자금 회수를 추진 중이라고 밝혔다. 다만 취약점이 어떤 기능에서 발생했고 얼마나 오래 존재했는지는 공개하지 않아, 거래소를 이용하는 기업과 사용자는 후속 발표를 확인할 필요가 있다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html": {
+   "id": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+   "title": "대학 방화벽을 악용한 워드프레스 공격 캠페인, 35만 1천여 사이트 스캔",
+   "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+   "published": "2026-12-26T03:28:52+09:00",
+   "summary": [
+    "Censys 연구진에 따르면 한 위협 행위자가 인도네시아 대학 네트워크의 FreeBSD 기반 OPNsense 방화벽(103.69.197[.]43, 103.69.197[.]44)을 공격 인프라로 사용해 워드프레스 사이트를 노렸다. 2026년 12월 22일부터 이 방화벽이 작업 디렉터리, 웹셸 페이로드, 콜백 리스너를 제공했다.",
+    "단일 작업으로 Contact Form 7용 Drag and Drop Multiple File Upload 플러그인 대상 35만 1천여 사이트를 스캔했으며, Forminator 5만 4,029곳, File Manager 2만 4,995곳이 뒤를 이었다. 공격자는 파일 업로드 취약점(CVE-2026-5718, CVE-2026-15748, CVE-2026-32475 등)을 이용해 Alfa Team 웹셸을 설치했고, 침해 사이트 정보는 텔레그램으로 전송됐다.",
+    "Censys 데이터에 따르면 DNA 검사 업체, 컨설팅 회사, 소프트웨어 기업 등 5개 기관의 6개 사이트에 웹셸이 설치됐다. 공격자는 웹셸 복제본을 플러그인 정리 대상 밖에 두고 .htaccess로 업로드 폴더의 PHP 실행을 되살리는 방식으로 지속성을 확보했다. 공격 도구에는 AI 코딩 에이전트 OpenCode의 흔적도 발견돼, 운영 hardening과 플러그인 업데이트 점검이 시급하다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://docs.inference.coop/": {
+   "id": "https://docs.inference.coop/",
+   "title": "Inference Cooperative is AI under users' control",
+   "link": "https://docs.inference.coop/",
+   "published": "2026-12-26T00:49:54+09:00",
+   "summary": [
+    "Inference Cooperative는 회원이 슬라이딩 스케일 회비를 내고 공동 운영 인프라를 통해 AI 채팅과 API를 이용하는 회원 주도형 프로젝트로 소개됐다. 비영리단체 Metagov의 재정 후원을 받으며 Open Collective로 운영 자금을 조달한다.",
+    "문서에는 사용 가능한 모델 목록, 데이터 처리 방식, 요금제(회비, 월간 할당량, 크레딧 팩), Matrix federated 채팅 서버 이용법이 정리돼 있다. 본문에 제시된 정보가 이 정도로 제한적이어서 성능이나 실제 이용자 규모에 대한 수치는 확인되지 않는다.",
+    "HN 게시물 기준 점수 163, 댓글 63개로 관심을 받았다. 데이터 통제와 거버넌스를 중시하는 사용자에게는 대안이 될 수 있으나, 실무 도입 전에는 약관과 개인정보 처리방침을 직접 확인하는 것이 필요하다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.ycombinator.com/item?id=51050528": {
+   "id": "https://news.ycombinator.com/item?id=51050528",
+   "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+   "link": "https://news.ycombinator.com/item?id=51050528",
+   "published": "2026-12-26T00:34:21+09:00",
+   "summary": [
+    "Just read through Anthropic’s privacy policy https://www.anthropic.com/legal/privacy Section 10 says about my inputs and outputs: To improve the Services and conduct research (excluding model training) Section 2 says: ...to train and improve Anthropic AI models, unless you opt out through your account settings. Q: If I opt out, can they still use my traces to build RL environments to solve proble…"
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 2,
+   "sent": false
+  },
+  "https://crypto.news/coinbase-confirms-corporate-funds-theft/": {
+   "id": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
+   "title": "Coinbase Hack – $80M+ Stolen",
+   "link": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
+   "published": "2026-12-25T23:24:43+09:00",
+   "summary": [
+    "Coinbase는 암호화폐 거래 플랫폼의 취약점을 이용해 개인이 회사 자금을 빼돌렸다고 확인했으며, 고객 자산에는 영향이 없다고 밝혔다. 외부 보도는 약 8,000만 달러 규모의 출금을 언급했지만 Coinbase는 이 금액을 확인하지 않았다.",
+    "출금된 USDC와 소량의 cbBTC는 약 38,000 ETH(당시 6,100만 달러 상당)와 1,870만 DAI로 교환된 것으로 알려졌다. Coinbase는 회사 현금의 작은 부분이 빠져나갔다고 설명했으며, 취약점이 있던 플랫폼 기능과 존재 기간은 공개하지 않았다.",
+    "Coinbase는 버그를 패치했고 책임자를 추적하며 자금 회수를 진행 중이라고 밝혔다. 2026년 9월 30일 기준 현금 및 현금성 자산은 86억 달러, 고객 보관 자금은 44.6억 달러로 보고돼, 이번 사건이 고객 자산 규모에 직접 영향을 주지 않았다는 설명과 맞물려 있다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://hol.org/blog/france-antai-amendes-fine-payment-suspended": {
+   "id": "https://hol.org/blog/france-antai-amendes-fine-payment-suspended",
+   "title": "France suspends online fine payments after ANSSI confirms compromise",
+   "link": "https://hol.org/blog/france-antai-amendes-fine-payment-suspended",
+   "published": "2026-12-25T21:52:34+09:00",
+   "summary": [
+    "프랑스는 2026년 12월 24일 Amendes.gouv.fr의 온라인 벌금 납부를 중단했다. 사이버범죄 포럼에 6.31GB 분량의 벌금 및 결제 정보 아카이브가 게시됐고, 프랑스 국가사이버보안국 ANSSI가 결제 시스템 침해를 확인했다.",
+    "FrenchBreaches가 확인한 아카이브에는 700만 행 이상의 원시 데이터, 273만여 건의 고유 벌금 참조번호, 부분 마스킹된 카드번호 약 112만 건이 포함됐다. 2005년 3월부터 2026년 12월까지의 기록이며, 완전한 카드번호는 확인되지 않았다.",
+    "내무부는 유출 데이터가 ANTAI 자체 시스템이 아닌 온라인 결제 대행사의 시스템에 있었고 개인정보는 관련이 없다고 주장했다. 그러나 카드 유형, 만료일, 결제 이력이 포함된 점을 고려하면 개인정보 해당 여부를 수사로 가려야 하며, 결제 대행 업체 식별과 피싱 위험에 대한 대응이 필요하다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.ycombinator.com/item?id=51048950": {
+   "id": "https://news.ycombinator.com/item?id=51048950",
+   "title": "Tell HN: Bitbucket deleted my years old repositories without warning",
+   "link": "https://news.ycombinator.com/item?id=51048950",
+   "published": "2026-12-25T21:47:03+09:00",
+   "summary": [
+    "I have several hobby projects dating back few years ago in 2012. I didn't log in for few years I would say that's my fault but today, to my surprise, all my repositories were deleted and there's no communication in my email inbox warning me about my repositories being deleted. Support is of course useless and unreachable. Comments URL: https://news.ycombinator.com/item?id=51048950 Points: 138 # C…"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
    "sent": false
   }
  },
