@@ -1,53 +1,5 @@
 {
  "items": {
-  "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/": {
-   "id": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
-   "title": "Yazio 데이터 유출, 2,650만 명 개인정보 노출",
-   "link": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
-   "published": "2026-12-22T08:00:16+09:00",
-   "summary": [
-    "칼로리 추적 앱 Yazio(독일 Yazio GmbH, 150여 개국 서비스, 구글 플레이 다운로드 5,000만 건 이상)의 내부 데이터 분석 환경이 침해돼 2,650만 명 이상의 개인정보가 노출됐다. 침해는 11월 15일 발생해 3일 뒤 탐지됐고, 회사는 12월 2일 사고를 처음 공개했다.",
-    "유출 가능 항목은 이름, 이메일, 생년월일, 체중·키·식이 목표, 구독 및 송장 정보, 도시와 우편번호, Polar 연동 서비스 데이터다. 회사는 비밀번호, 전체 신용카드 번호, 계좌번호는 유출되지 않았다고 밝혔다.",
-    "Yazio는 무단 접근을 차단하고 자격 증명과 키를 교체했으며 Polar 연동 토큰을 취소하고 외부 보안 전문가를 투입했다고 밝혔다. 공개 게시나 악용 증거는 없다고 하지만 송장 정보를 활용한 피싱 위험이 있어 의심 메일은 help@yazio.com으로 신고하라고 안내했다.",
-    "비밀번호 재설정은 권고되지 않지만 Polar 연동 사용자는 재연결이 필요하다. 계정이 없거나 탈퇴한 사용자는 연락이 닿지 않을 수 있으며, 침투 경로와 공격 주체는 공개되지 않았다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210417": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210417",
-   "title": "영국 국세청, 데이터센터 이전 앞두고 패치 미뤘다가 850만 명 개인정보 유출",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210417",
-   "published": "2026-12-22T08:58:12+09:00",
-   "summary": [
-    "영국 국세청이 데이터센터 이전을 앞두고 서버 보안 패치를 미룬 사이 공격자가 침입해 약 850만 명의 개인정보를 빼낸 사실이 드러났다. 영국 정보감독기구(ICO)는 2026년 12월 18일 견책 처분을 내렸다.",
-    "공격자는 오라클 웹로직 서버의 CVE-2017-10271(CVSS 7.5)을 악용했다. 국세청은 2023년 3월 외부 제보로 취약점을 알았지만 내부 방침의 30일 수정 기준을 넘겨 연말 이전 계획을 이유로 방치했다. 공격자는 2023년 9월 1일 침입해 10월 25일까지 활동하며 콜센터 기록을 여러 차례 반출했다.",
-    "유출 정보는 대부분 이름, 주소, 국세청 문의 일시 등 콜센터 기록이며, 1명은 생년월일, 성별, 전화번호, 국민보험번호까지 노출돼 신원 도용 위험이 있다. 국세청은 납세 계정 무단 접근과 사기 증거는 없었다고 밝혔고 피해자 개별 통지는 하지 않았다.",
-    "ICO는 취약점 관리와 모니터링 실패가 UK GDPR의 개인정보 보호 원칙과 보안조치 의무를 위반했다고 판단했다. 국내 기관에도 이전이나 폐기를 이유로 패치를 유예한 서버는 일정 변경 때 우선 점검해야 한다는 시사점을 준다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210416": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210416",
-   "title": "영어교육 플랫폼 리드앤톡 해킹 사고…회원 개인정보 노출 우려",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210416",
-   "published": "2026-12-22T08:47:10+09:00",
-   "summary": [
-    "영어교육 및 학습 프로그램 운영사 리드앤톡(Read&Talk)이 외부의 불법 접근으로 서버 침해사고를 당했다. 사고는 11월 25일 발생했고 회사는 22일 뒤인 12월 17일에야 이를 확인했으며, 회원에게 사과했다.",
-    "노출 가능 항목은 아이디, 회원 등급, 이름, 이메일, 휴대전화 번호, 암호화된 비밀번호 등 6개다. 회원에 따라 항목은 다를 수 있다. 다만 피해 회원 수, 실제 반출 여부, 침입 경로, 암호화 방식은 공개하지 않았다.",
-    "학생, 교육센터 원장, 강사가 이용하는 서비스라 미성년 학생 정보 포함 여부 확인이 필요한 사안이다. 회사는 추가 피해 예방을 위해 12월 24일 23시 59분까지 비밀번호 변경을 요청했다.",
-    "미변경 계정은 이후 학습 프로그램 접속이 제한되며, 새 비밀번호는 8~20자 영문·숫자·특수문자 조합으로 기존 비밀번호, 아이디, 휴대전화 번호와 달라야 한다. 암호화된 비밀번호까지 노출될 수 있으므로 다른 서비스와 같은 비밀번호를 쓰지 않도록 주의해야 한다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=39469": {
    "id": "https://news.hada.io/topic?id=39469",
    "title": "Starship 16차 비행, 부스터와 상단 우주선 모두 발사탑에서 회수 시도",
@@ -134,50 +86,6 @@
    "cat": null,
    "score": 0,
    "sent": false
-  },
-  "https://news.hada.io/topic?id=39463": {
-   "id": "https://news.hada.io/topic?id=39463",
-   "title": "Show GN: artifact-renderer - AI에게 HTML 대신 JSON 스펙을 쓰게 하는 로컬 아티팩트 렌더러",
-   "link": "https://news.hada.io/topic?id=39463",
-   "published": "2026-12-22T08:44:12+09:00",
-   "summary": [
-    "AI와 설계 문서를 검토할 때 아티팩트 형태로 주고받는 방식이 유용하지만, 클라우드 플랫폼에 묶이고 Local LLM에서는 사용할 수 없다는 한계가 있었다. 이를 해결하려고 로컬에서 동작하는 아티팩트 렌더러 artifact-renderer를 만들었다.",
-    "핵심은 AI가 HTML을 직접 쓰지 않고 선언적인 JSON spec만 작성하도록 한 것이다. 렌더링은 Stack, Card, Stat, DataTable, Mermaid, Chart 등 19개 컴포넌트 카탈로그가 담당한다.",
-    "이 구조에서는 AI가 매번 CSS를 새로 만들지 않아 디자인이 일관되게 유지되고, 출력 형식이 고정되어 검증과 재사용이 쉬워진다. 로컬 모델을 쓰는 팀이 문서 자동 생성 워크플로를 구성할 때 참고할 만한 접근이다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39462": {
-   "id": "https://news.hada.io/topic?id=39462",
-   "title": "commontraces - 코딩 에이전트의 실제 작업 기록을 모아 CC0으로 공개하는 프로젝트",
-   "link": "https://news.hada.io/topic?id=39462",
-   "published": "2026-12-22T08:32:14+09:00",
-   "summary": [
-    "commontraces는 Claude Code, Codex 등 코딩 에이전트로 진행한 실제 작업 세션을 기부받아 누구나 내려받고 모델 학습에 쓸 수 있도록 공개하는 오픈소스 프로젝트다. 공개된 기록은 CC0 라이선스로 배포되어 개인과 기업 모두 무료로 이용할 수 있다.",
-    "에이전트 제품을 직접 운영하는 기업과 달리 오픈 모델 개발팀과 연구자는 실제 작업 데이터를 구하기 어렵다. 이 프로젝트는 그 격차를 줄이는 것을 목표로 한다.",
-    "기여자는 터미널에서 공유할 세션을 직접 고르거나 에이전트에게 후보를 추천받을 수 있다. 내 기기에서 키와 개인정보를 가린 뒤 결과를 검토하고 공개하는 절차를 거치므로, 민감한 정보 유출을 막기 위해 공개 전 검토 과정이 중요하다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1": {
-   "id": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
-   "title": "Opus 5.6은 토크나이저를 작성하지 못하는가",
-   "link": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
-   "published": "2026-12-22T08:34:20+09:00",
-   "summary": [
-    "Hacker News에 Claude Opus 5.6의 토크나이저 작성 관련 대화 공유 링크가 올라왔고, 약 746포인트와 댓글 241개를 기록했다. 본문은 웹 페이지 소스 위주로 수집되어 대화 내용은 확인되지 않았다.",
-    "게시글 정보만으로는 모델이 구현을 거절했는지 또는 어떤 방식으로 코드를 작성했는지 확인하기 어렵다. 같은 주제를 다룬 다른 게시물과 비교해 보는 것이 필요하다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210419": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210419",
@@ -386,34 +294,6 @@
    "cat": "ai",
    "score": 5,
    "sent": true
-  },
-  "https://twitter.com/littmath/status/2135122318204526837": {
-   "id": "https://twitter.com/littmath/status/2135122318204526837",
-   "title": "Opus 5.6, 수론·대수기하 연구를 차단한다는 주장 제기",
-   "link": "https://twitter.com/littmath/status/2135122318204526837",
-   "published": "2026-12-22T08:59:00+09:00",
-   "summary": [
-    "X에 게시된 글은 Opus 5.6이 수론과 대수기하 분야의 모든 연구를 차단한다는 주장을 담고 있다. 해커뉴스에서 221점과 댓글 59개를 기록했다.",
-    "제공된 본문은 X의 자바스크립트 비활성화 안내 문구뿐이어서 차단 범위나 구체적 사례, 공식 입장은 확인되지 않는다.",
-    "같은 차단 정책이 사전학습 연구 제한과 연관되는지도 본문만으로는 판단할 수 없다. 해당 주장은 사용자 게시글 수준의 정보로 보는 것이 적절하다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://github.com/apple/container": {
-   "id": "https://github.com/apple/container",
-   "title": "Apple Container (2025)",
-   "link": "https://github.com/apple/container",
-   "published": "2026-12-22T08:42:42+09:00",
-   "summary": [
-    "Article URL: https://github.com/apple/container Comments URL: https://news.ycombinator.com/item?id=50999318 Points: 147 # Comments: 24"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210432": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210432",
@@ -3965,7 +3845,7 @@
    "source": "GeekNews",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39597": {
    "id": "https://news.hada.io/topic?id=39597",
@@ -3979,7 +3859,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39595": {
    "id": "https://news.hada.io/topic?id=39595",
@@ -3993,7 +3873,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39592": {
    "id": "https://news.hada.io/topic?id=39592",
@@ -4007,7 +3887,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39591": {
    "id": "https://news.hada.io/topic?id=39591",
@@ -4021,7 +3901,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39590": {
    "id": "https://news.hada.io/topic?id=39590",
@@ -4062,7 +3942,7 @@
    "source": "GeekNews",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39585": {
    "id": "https://news.hada.io/topic?id=39585",
@@ -4076,7 +3956,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 2,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39584": {
    "id": "https://news.hada.io/topic?id=39584",
@@ -4090,7 +3970,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 2,
-   "sent": false
+   "sent": true
   },
   "https://micjm.com/blog/opus-5.6-most-condescending/": {
    "id": "https://micjm.com/blog/opus-5.6-most-condescending/",
@@ -4103,7 +3983,7 @@
    "source": "HN",
    "cat": "ai",
    "score": 2,
-   "sent": false
+   "sent": true
   },
   "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e": {
    "id": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
@@ -4129,7 +4009,7 @@
    "source": "HN",
    "cat": "ai",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://www.baseten.co/blog/inference-engineering-for-decision-models/": {
    "id": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
@@ -4142,7 +4022,7 @@
    "source": "HN",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210472": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210472",
@@ -4155,7 +4035,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39606": {
    "id": "https://news.hada.io/topic?id=39606",
@@ -4168,7 +4048,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39605": {
    "id": "https://news.hada.io/topic?id=39605",
@@ -4182,7 +4062,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39604": {
    "id": "https://news.hada.io/topic?id=39604",
@@ -4196,7 +4076,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 2,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39602": {
    "id": "https://news.hada.io/topic?id=39602",
@@ -4225,7 +4105,7 @@
    "source": "토스",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39614": {
    "id": "https://news.hada.io/topic?id=39614",
@@ -4240,7 +4120,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39613": {
    "id": "https://news.hada.io/topic?id=39613",
@@ -4255,7 +4135,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39612": {
    "id": "https://news.hada.io/topic?id=39612",
@@ -4270,7 +4150,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39611": {
    "id": "https://news.hada.io/topic?id=39611",
@@ -4283,7 +4163,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39610": {
    "id": "https://news.hada.io/topic?id=39610",
@@ -4298,7 +4178,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39609": {
    "id": "https://news.hada.io/topic?id=39609",
@@ -4312,7 +4192,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39608": {
    "id": "https://news.hada.io/topic?id=39608",
@@ -4326,7 +4206,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 2,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39607": {
    "id": "https://news.hada.io/topic?id=39607",
@@ -4355,7 +4235,7 @@
    "source": "HN",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://devin.ai/blog/neon-vs-opus": {
    "id": "https://devin.ai/blog/neon-vs-opus",
@@ -4370,7 +4250,7 @@
    "source": "HN",
    "cat": "ai",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://lithowar.com/stand-with-asml/": {
    "id": "https://lithowar.com/stand-with-asml/",
@@ -4411,7 +4291,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210477": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210477",
@@ -4437,7 +4317,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 2,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210475": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210475",
@@ -4465,7 +4345,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210473": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210473",
@@ -4480,7 +4360,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73344": {
    "id": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73344",
@@ -4495,7 +4375,7 @@
    "source": "KISA",
    "cat": "security",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://toss.tech/article/data-platform-kubernetes": {
    "id": "https://toss.tech/article/data-platform-kubernetes",
@@ -4521,7 +4401,7 @@
    "source": "네이버D2",
    "cat": "ai",
    "score": 2,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39621": {
    "id": "https://news.hada.io/topic?id=39621",
@@ -4547,7 +4427,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html": {
    "id": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
@@ -4563,7 +4443,7 @@
    "source": "THN",
    "cat": "security",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html": {
    "id": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
@@ -4576,7 +4456,7 @@
    "source": "THN",
    "cat": "security",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://www.fermionresearch.com/research/neutrino-2/": {
    "id": "https://www.fermionresearch.com/research/neutrino-2/",
@@ -4589,7 +4469,7 @@
    "source": "HN",
    "cat": "ai",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://news.ycombinator.com/item?id=51031812": {
    "id": "https://news.ycombinator.com/item?id=51031812",
@@ -4654,7 +4534,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210486": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210486",
@@ -4667,7 +4547,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210485": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210485",
@@ -4680,7 +4560,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210484": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210484",
@@ -4693,7 +4573,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210483": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210483",
@@ -4706,7 +4586,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210482": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210482",
@@ -4719,7 +4599,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210481": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210481",
@@ -4732,7 +4612,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210480": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210480",
@@ -4788,7 +4668,7 @@
    "source": "KISA",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39626": {
    "id": "https://news.hada.io/topic?id=39626",
@@ -4802,7 +4682,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39625": {
    "id": "https://news.hada.io/topic?id=39625",
@@ -4818,7 +4698,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39624": {
    "id": "https://news.hada.io/topic?id=39624",
@@ -4831,7 +4711,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 2,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39623": {
    "id": "https://news.hada.io/topic?id=39623",
@@ -4861,7 +4741,7 @@
    "source": "THN",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html": {
    "id": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
@@ -4877,7 +4757,7 @@
    "source": "THN",
    "cat": "security",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/": {
    "id": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
@@ -4893,7 +4773,7 @@
    "source": "Bleeping",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/": {
    "id": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
@@ -4908,7 +4788,7 @@
    "source": "HN",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39628": {
    "id": "https://news.hada.io/topic?id=39628",
@@ -4921,7 +4801,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39627": {
    "id": "https://news.hada.io/topic?id=39627",
@@ -4950,7 +4830,7 @@
    "source": "Bleeping",
    "cat": "security",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39635": {
    "id": "https://news.hada.io/topic?id=39635",
@@ -4965,7 +4845,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39634": {
    "id": "https://news.hada.io/topic?id=39634",
@@ -4980,7 +4860,7 @@
    "source": "GeekNews",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39633": {
    "id": "https://news.hada.io/topic?id=39633",
@@ -4993,7 +4873,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39631": {
    "id": "https://news.hada.io/topic?id=39631",
@@ -5034,7 +4914,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 2,
-   "sent": false
+   "sent": true
   },
   "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/": {
    "id": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
@@ -5049,7 +4929,7 @@
    "source": "Bleeping",
    "cat": "security",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/": {
    "id": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
@@ -5064,7 +4944,7 @@
    "source": "Bleeping",
    "cat": "security",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://uitspraken.rechtspraak.nl/details?id=ECLI%3ANL%3ARBAMS%3A2026%3A12602": {
    "id": "https://uitspraken.rechtspraak.nl/details?id=ECLI%3ANL%3ARBAMS%3A2026%3A12602",
@@ -5078,7 +4958,7 @@
    "source": "HN",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct": {
    "id": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
@@ -5093,7 +4973,7 @@
    "source": "HN",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda": {
    "id": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
@@ -5108,7 +4988,7 @@
    "source": "HN",
    "cat": "ai",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/": {
    "id": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
@@ -5122,7 +5002,7 @@
    "source": "HN",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942": {
    "id": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
@@ -5150,7 +5030,7 @@
    "source": "HN",
    "cat": "ai",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39637": {
    "id": "https://news.hada.io/topic?id=39637",
@@ -5180,7 +5060,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html": {
    "id": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
@@ -5196,7 +5076,7 @@
    "source": "THN",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html": {
    "id": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
@@ -5212,7 +5092,7 @@
    "source": "THN",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://www.reddit.com/r/codex/s/Tgrc4tzo4a": {
    "id": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
@@ -5227,7 +5107,7 @@
    "source": "HN",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden": {
    "id": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden",
@@ -5242,7 +5122,7 @@
    "source": "HN",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://mackgrenfell.com/berlin-wall": {
    "id": "https://mackgrenfell.com/berlin-wall",
@@ -5281,7 +5161,7 @@
    "source": "HN",
    "cat": "ai",
    "score": 2,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210490": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210490",
@@ -5297,7 +5177,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210489": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210489",
@@ -5313,7 +5193,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210488": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210488",
@@ -5329,7 +5209,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html": {
    "id": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
@@ -5345,7 +5225,7 @@
    "source": "THN",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://news.ycombinator.com/item?id=51039205": {
    "id": "https://news.ycombinator.com/item?id=51039205",
@@ -5397,7 +5277,7 @@
    "source": "HN",
    "cat": "ai",
    "score": 2,
-   "sent": false
+   "sent": true
   },
   "https://fedemagnani.github.io/llm/2026/12/07/ugly-but-fast-dot-product.html": {
    "id": "https://fedemagnani.github.io/llm/2026/12/07/ugly-but-fast-dot-product.html",
@@ -5413,7 +5293,7 @@
    "source": "HN",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39639": {
    "id": "https://news.hada.io/topic?id=39639",
@@ -5427,7 +5307,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 2,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39638": {
    "id": "https://news.hada.io/topic?id=39638",
@@ -5483,7 +5363,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210492": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210492",
@@ -5499,7 +5379,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210491": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210491",
@@ -5515,7 +5395,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39641": {
    "id": "https://news.hada.io/topic?id=39641",
@@ -5571,7 +5451,7 @@
    "source": "HN",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210494": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210494",
@@ -5586,7 +5466,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39643": {
    "id": "https://news.hada.io/topic?id=39643",
@@ -5600,7 +5480,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39642": {
    "id": "https://news.hada.io/topic?id=39642",
@@ -5615,7 +5495,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/": {
    "id": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
@@ -5630,7 +5510,7 @@
    "source": "Bleeping",
    "cat": "security",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://github.com/openai/codex/issues/70477": {
    "id": "https://github.com/openai/codex/issues/70477",
@@ -5645,7 +5525,7 @@
    "source": "HN",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://www.openwall.com/lists/oss-security/2026/12/24/12": {
    "id": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
@@ -5660,7 +5540,7 @@
    "source": "HN",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records": {
    "id": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
@@ -5700,7 +5580,91 @@
    "cat": null,
    "score": 0,
    "sent": false
+  },
+  "https://news.hada.io/topic?id=39644": {
+   "id": "https://news.hada.io/topic?id=39644",
+   "title": "OpenAI Codex와 ChatGPT, Sound 플러그인을 거치지 않는 MIDI, 악보, 코드 기반 작곡 요청 거부",
+   "link": "https://news.hada.io/topic?id=39644",
+   "published": "2026-12-25T07:33:12+09:00",
+   "summary": [
+    "Sound 플러그인 도입 이후 ChatGPT와 Codex가 저작권과 무관한 오리지널 음악의 직접 작곡까지 거부한다는 문제가 GitHub 이슈로 제기되었습니다. 사용자들은 이 제한이 AI 음악 생성 기능 전반에 걸쳐 일관되게 나타난다고 보고 있습니다.",
+    "config.toml에서 Sound를 비활성화하거나 플러그인 없이 실행해도 작곡 제한은 그대로 유지되며, 오히려 Sound를 다시 설치하라는 안내가 나온다고 합니다. 즉 설정 문제가 아니라 제품 정책 차원의 제약으로 보입니다.",
+    "Sound가 만드는 결과물은 완성된 오디오 파일이어서 개별 음표와 악기를 고치거나 입력에 따라 곡을 바꾸기 어렵습니다. 편집 가능한 MIDI나 소스 코드 형태의 작곡 결과물을 대체하기 힘들다는 점이 이 문제의 핵심입니다.",
+    "GPT-6.3 Astra 모델을 OpenAI Playground에서 쓰면 멀티트랙 MIDI 생성에 성공한 사례도 있어, 모델 자체의 능력보다는 제품 측 정책과 플러그인 구성이 제한의 원인일 가능성이 큽니다. 편집 가능한 음악 산출물이 필요한 작업자는 대체 경로를 미리 검토해야 합니다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": true
+  },
+  "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/": {
+   "id": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
+   "title": "The IBM mainframe: How it runs and why it survives (2023)",
+   "link": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
+   "published": "2026-12-24T12:58:11+09:00",
+   "summary": [
+    "Article URL: https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/ Comments URL: https://news.ycombinator.com/item?id=51032936 Points: 107 # Comments: 38"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html": {
+   "id": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
+   "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
+   "link": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
+   "published": "2026-12-24T05:50:59+09:00",
+   "summary": [
+    "https://archive.ph/oKuMH Comments URL: https://news.ycombinator.com/item?id=51028723 Points: 105 # Comments: 58"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://yozm.wishket.com/magazine/detail/4127": {
+   "id": "https://yozm.wishket.com/magazine/detail/4127",
+   "title": "이케아는 AI 시대 오프라인 UX를 어떻게 실험할까?",
+   "link": "https://yozm.wishket.com/magazine/detail/4127",
+   "published": "2026-12-25T09:01:11.398264+09:00",
+   "summary": [
+    "이케아 엑스플로어 스튜디오 오픈 행사 현장 <출처: 이케아 코리아 프레스 키트> 2026년 12월 16일, 이케아 코리아가 연 엑스플로어 스튜디오 (Xplore Studio) 오픈 행사에 다녀왔다. 엑스플로어 스튜디오는 완성된 제품이나 서비스를 선보이는 쇼룸이 아니라 매장과 온라인몰 등 실제 구매가 일어나는 현장에서 아이디어를 직접 실험하고 검증하는 곳이다. 현장에서 이케아가 시도하는 다양한 도전과 인사이트를 살펴보며 가장 먼저 든 생각은, 이케아가 아이디오 (IDEO) 의 인간 중심 디자인 (HCD, Human-Centered Design) 프레임워크를 굉장히 교과서적으로 잘 실천하고 있다는 것이다. 아이디오는 인간 중심 디자인과 디자인 씽킹을 대중화한 미국의 디자인 컨설팅 기업이다. 인간 중심 디자인 …"
+   ],
+   "source": "요즘IT",
+   "cat": "ai",
+   "score": 2,
+   "sent": true
+  },
+  "https://yozm.wishket.com/magazine/detail/4125": {
+   "id": "https://yozm.wishket.com/magazine/detail/4125",
+   "title": "FDE 해커톤 대상 수상자가 구현보다 먼저 한 일",
+   "link": "https://yozm.wishket.com/magazine/detail/4125",
+   "published": "2026-12-25T09:01:11.398264+09:00",
+   "summary": [
+    "편집자 주 요즘IT는 올해 FDE(Forward Deployed Engineer)라는 일을 여러 방향에서 다뤄 왔습니다. 그 연장선에서 지난 12월 12일에는 위시켓 AIDP와 함께 FDE 해커톤 '포워드톤'을 열었습니다. 이 인터뷰는 행사가 끝난 뒤 대상 수상자를 만나 나눈 이야기입니다. 포워드톤 행사 전반의 이야기는 포워드톤 현장 스케치 에서 확인하실 수 있습니다. 참가 기업의 내부 정보와 과제 세부 내용은 기사에서 제외했습니다. 해커톤이라고 하면 보통 정해진 시간 안에 누가 더 완성도 높은 결과물을 만드는지 겨루는 자리를 떠올립니다. 그렇다면 실제 기업의 과제를 풀어야 하는 FDE 해커톤에서 대상을 받으려면, 무엇을 만들어야 할까요? 이번 포워드톤 대상 수상자 정정훈 님의 답은 조금 달랐습니다. 그는…"
+   ],
+   "source": "요즘IT",
+   "cat": "ai",
+   "score": 2,
+   "sent": true
+  },
+  "https://yozm.wishket.com/magazine/detail/4123": {
+   "id": "https://yozm.wishket.com/magazine/detail/4123",
+   "title": "공공 SI 표준정의서, 이제는 클로드 코드에게 줍니다",
+   "link": "https://yozm.wishket.com/magazine/detail/4123",
+   "published": "2026-12-25T09:01:11.398264+09:00",
+   "summary": [
+    "AI로 화면을 설계하면 한 화면씩 볼 때는 괜찮아 보여도 여러 화면을 이어 붙이면 UX 흐름이 어긋나는 문제가 자주 발생합니다. 필자는 클로드 코드(Claude Code)로 사내 데이터 분석 대시보드를 만들 때 필터 변경 시 차트가 즉시 갱신되는 화면과 조회 버튼을 눌러야 하는 화면이 섞여 있던 경험을 들었습니다.",
+    "이 문제는 공공 SI 사업에서 수십 명의 개발자가 화면을 나눠 만들 때 생기던 문제와 같아서, 필자는 기획 PL로서 전 화면에 공통 적용할 UI·UX 기준을 담은 표준정의서를 운영했습니다. 초기에는 입력창, 테이블, 팝업 같은 요소를 빠짐없이 넣었으나 문서가 두꺼워 실제로 읽히지 않았습니다.",
+    "그래서 표준정의서는 자주 쓰이는 요소보다 사람마다 판단이 갈리는 지점을 우선 담았습니다. 예를 들어 초기화 버튼이 조회 기간까지 되돌릴지 검색어만 비울지, 버튼 배치 순서를 어떻게 할지, 필수값 누락 시 경고 팝업을 띄울지 안내 문구를 둘지 같은 기준이 대상입니다.",
+    "규칙만 적으면 해석이 갈리므로 규칙과 적용 예시 샘플 화면을 함께 제공했고, 교육 후 하루 작업 결과에서 공통으로 틀린 지점을 모아 추가 기준을 만들었습니다. 특정 화면에만 해당하는 예외와 여러 화면에 걸친 패턴을 구분해 판단하는 것이 AI에게 명확한 기준을 건네는 핵심이라는 점을 강조합니다."
+   ],
+   "source": "요즘IT",
+   "cat": "ai",
+   "score": 3,
+   "sent": true
   }
  },
- "last_sent": "2026-12-24"
+ "last_sent": "2026-12-25"
 }
