@@ -1,18 +1,5 @@
 {
  "items": {
-  "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt": {
-   "id": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
-   "title": "Starship Caught",
-   "link": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
-   "published": "2026-12-23T04:46:26+09:00",
-   "summary": [
-    "https://www.bbc.com/news/live/c6y9948vyq7xt https://www.cnn.com/2026/12/21/science/live-news/spacex-star... Starship Flight 16 - https://news.ycombinator.com/item?id=50997451 (135 comments) Comments URL: https://news.ycombinator.com/item?id=51012156 Points: 424 # Comments: 178"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://news.hada.io/topic?id=39519": {
    "id": "https://news.hada.io/topic?id=39519",
    "title": "SpaceX, Starship 16차 비행에서 발사탑 하나로 1단과 2단 모두 회수",
@@ -412,34 +399,6 @@
    "source": "HN",
    "cat": "ai",
    "score": 3,
-   "sent": true
-  },
-  "https://github.com/anthropics/crypto-notes": {
-   "id": "https://github.com/anthropics/crypto-notes",
-   "title": "Anthropic's Crypto-Notes",
-   "link": "https://github.com/anthropics/crypto-notes",
-   "published": "2026-12-23T04:56:29+09:00",
-   "summary": [
-    "Article URL: https://github.com/anthropics/crypto-notes Comments URL: https://news.ycombinator.com/item?id=51012335 Points: 159 # Comments: 63"
-   ],
-   "source": "HN",
-   "cat": "security",
-   "score": 2,
-   "sent": true
-  },
-  "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/": {
-   "id": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
-   "title": "구글, Gemini를 다시 최전선 모델 수준으로 끌어올린 방법",
-   "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
-   "published": "2026-12-23T04:47:35+09:00",
-   "summary": [
-    "구글 블로그에 게재된 글로, Google DeepMind의 Gemini 포스트트레이닝 품질 관리 과정을 Melvin Johnson과의 문답 형식으로 다룬 것으로 보인다.",
-    "Hacker News에서 251포인트, 댓글 98개를 얻었다. 수집된 본문에는 실제 글의 텍스트가 거의 없고 웹 페이지 스타일 코드만 남아 있어, 구체적인 학습 기법이나 벤치마크 수치는 확인되지 않는다.",
-    "정확한 기술 내용은 원문 글의 본문에서 직접 확인해야 한다. 최전선 모델 경쟁에서 포스트트레이닝 품질 관리가 핵심 변수가 되고 있다는 점을 보여주는 사례로 볼 수 있다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 4,
    "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210451": {
