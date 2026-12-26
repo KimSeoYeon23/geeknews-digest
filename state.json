@@ -1,18 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=39561": {
-   "id": "https://news.hada.io/topic?id=39561",
-   "title": "Show GN: JPyRust - Java ↔ Python 브릿지를 같이 고민하며 만들어 갈 개발자를 찾습니다!",
-   "link": "https://news.hada.io/topic?id=39561",
-   "published": "2026-12-23T21:36:05+09:00",
-   "summary": [
-    "JPyRust는 Java에서 별도의 Python 서버를 실행하지 않고 Python 함수를 호출할 수 있도록 만든 라이브러리입니다. Java에서 함수를 호출하면 JNI를 거쳐 Rust로 전달되고, Rust가 관리하는 Python 워커 프로세스에서 실행됩니다. 명령은 파이프로 주고받고, 데이터는 공유 메모리를 사용합니다. Python이 설치되지 않은 환경에서도 첫 초기화 과정에서 CPython을 내려받아 실행할 수 있습니다. 처음에는 Java에서 YOLOv8n을 실행할 때마다 Python 프로세스를 새로 띄우는 시간이 아까워서 시작했습니다. 당시 subprocess 방식으로 평균 2,330ms 정도 걸리던 작업을 미리 실행해 둔 Python 워커를 사용하면서 약 6ms까지 줄였습니다. …"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
   "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html": {
    "id": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
    "title": "DNSSEC 결함으로 주요 DNS 리졸버가 위조 응답을 인증된 것으로 표시",
@@ -23,38 +10,6 @@
     "자식 존의 서명이 부모 존의 와일드카드를 덮는 것처럼 검증을 통과하는 방식이며, NSEC 기반 부재 증명을 쓰는 부모 존에서만 작동했다. Unbound는 기본 공격을 오류 응답으로 차단했고, 일부 변형은 AD 플래그 없이 위조 응답을 냈다. Technitium과 Hickory DNS는 위조 응답을 내지 않았다.",
     "수정 버전은 BIND(CVE-2026-11721) 9.20.26, 9.21.24, Unbound(CVE-2026-44690) 1.25.2(aggressive-nsec 사용 시), PowerDNS Recursor(CVE-2026-52688) 5.2.12, 5.3.9, 5.4.4이다. Knot Resolver는 6.2.0이 취약했고 5.7.7과 6.4.1에서 수정되었으며 CVE가 발급되지 않았다. BIND 구버전 9.18 분기의 수정판은 명시되지 않았고 알려진 우회책도 없다.",
     "실무적으로는 즉시 업데이트하고 DNSSEC 검증을 계속 켜 두어야 한다. Knot Resolver 수정에는 CVE가 없으므로 CVE 목록만 보는 패치 관리에서는 누락되기 쉽다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html": {
-   "id": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
-   "title": "리눅스 커널 CVE 548건 하루에 발행, 14년 된 TUN 드라이버 커널 메모리 읽기 취약점 포함",
-   "link": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
-   "published": "2026-12-23T21:16:48+09:00",
-   "summary": [
-    "리눅스 커널 프로젝트가 하루에 548건의 CVE를 발행했으며, 이는 직전 2주 합계보다 71% 많은 수치다. 다만 이것이 발견 일자를 뜻하지는 않는다. 커널 CVE는 수정이 안정 브랜치에 반영된 뒤 발급되며, 이번 대량 발행은 이 할당 정책에 따른 결과다. 보고된 공격 사례는 없다.",
-    "핵심은 TUN 네트워크 드라이버의 CVE-2026-146388로, 장치 파일을 닫은 뒤 해제된 메모리를 가리키는 포인터가 남아 사용 후 해제(use-after-free)가 발생한다. 사용자 및 네트워크 네임스페이스를 가진 비특권 로컬 사용자가 이를 이용하면 임의 주소의 커널 메모리 8바이트를 읽을 수 있다. 결함은 2012년 Linux 3.6에서 시작되어 3.4.9와 3.5.2에도 백포트되었다.",
-    "관련 TAP 드라이버 결함 CVE-2026-146391은 커널 2.6.34까지 거슬러 올라가며, 공격하려면 장치 네임스페이스 내 네트워크 관리자 권한이 필요해 상대적으로 접근이 어렵다. 또 다른 결함 CVE-2026-157425는 iSCSI 타깃의 로그인 협상 경쟁 상태로, 인증 없이 접근 가능한 호스트가 커널 충돌을 일으킬 수 있으며 무수정 Linux 6.12.117에서 재현되었다.",
-    "수정 패치는 11월 28일 Juan Agustin Niccolini가 제출했고 12월 7일 네트워킹 메인테이너가 반영했다. 최신 안정 커널에는 포함되어 있지만 Debian 보안 커널에는 아직 들어 있지 않으므로, 다중 사용자 환경이나 네임스페이스를 허용하는 시스템은 배포판 업데이트를 우선 점검해야 한다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html": {
-   "id": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
-   "title": "Redis, 유출된 자격 증명이 침해 후 무단 접근에 사용된 사실 확인",
-   "link": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
-   "published": "2026-12-23T21:09:21+09:00",
-   "summary": [
-    "Redis는 지난주 개발 시스템 침해 때 노출된 자격 증명이 실제로 무단 접근에 쓰였다고 밝혔다. 공격자는 12월 13일 테스트 결과를 관리하는 서비스에 탈취한 액세스 키로 접근해 저장된 자격 증명을 읽었고, 다음 날에는 탈취한 GitHub 토큰으로 저장소에 악성 워크플로를 심었다. 내부 저장소 워크플로가 실행되면서 일부 자격 증명이 노출되었다.",
-    "공격자는 제3자 서비스를 통해 구매된 엔트리급 고객 데이터베이스 26곳에서 8.4MB 분량의 백업 데이터를 가져갔다. 회사는 고객 데이터베이스를 운영하는 시스템에는 접근이 없었고 프로덕션 데이터베이스도 영향을 받지 않았다고 설명했다. 소프트웨어 릴리스는 검토 결과 변조되거나 게시되지 않았으며, 월요일에는 Redis Cloud 로그인에 대한 자동화된 비밀번호 추측 시도도 차단되었다.",
-    "현재 접근 자격 증명과 세션의 무효화를 확인하고 있으며, 어떤 시스템이 열렸는지, 접근이 언제 시작되었는지, 배후가 누구인지는 공개되지 않았다. 추가 고객 피해는 확인되지 않았다.",
-    "실무 권고로는 packages.redis.io에서 Redis 오픈 소스를 설치했다면 이전 서명 키를 제거하고 새 키를 설정해야 한다. Redis Cloud 계정은 MFA나 SSO를 켜고 다른 곳과 겹치지 않는 비밀번호를 써야 한다. 소프트웨어 롤백이나 재설치는 필요 없으며, 12월 14일 이전 버전으로 고정하라는 기존 안내는 더 이상 적용되지 않는다."
    ],
    "source": "THN",
    "cat": "security",
@@ -672,32 +627,6 @@
    "cat": "ai",
    "score": 2,
    "sent": true
-  },
-  "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device": {
-   "id": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
-   "title": "Companies Race to Make Their Cochlear Implants Invisible",
-   "link": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
-   "published": "2026-12-23T21:36:47+09:00",
-   "summary": [
-    "Article URL: https://spectrum.ieee.org/fully-implantable-cochlear-implant-device Comments URL: https://news.ycombinator.com/item?id=51022222 Points: 106 # Comments: 71"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes": {
-   "id": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes",
-   "title": "The UK Web Archive: continuing our work behind the scenes",
-   "link": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes",
-   "published": "2026-12-23T21:33:51+09:00",
-   "summary": [
-    "Article URL: https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes Comments URL: https://news.ycombinator.com/item?id=51022194 Points: 112 # Comments: 16"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://news.hada.io/topic?id=39583": {
    "id": "https://news.hada.io/topic?id=39583",
@@ -2111,19 +2040,6 @@
    "cat": null,
    "score": 0,
    "sent": false
-  },
-  "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/": {
-   "id": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
-   "title": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point",
-   "link": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
-   "published": "2026-12-23T21:35:09+09:00",
-   "summary": [
-    "Article URL: https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/ Comments URL: https://news.ycombinator.com/item?id=51022204 Points: 123 # Comments: 82"
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210490": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210490",
@@ -4786,6 +4702,22 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210511": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210511",
+   "title": "SANS 전문가가 전망한 2027년 사이버보안 7대 변화…“AI 해킹 속도에 맞춰 방어체계 재설계해야”",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210511",
+   "published": "2026-12-26T21:17:33+09:00",
+   "summary": [
+    "AI가 취약점 발견부터 공격까지 자동화하면서 기업 보안 운영 체계가 근본적으로 바뀌어야 하는 상황이다. 공격자가 기계 속도로 취약점을 찾고 악용하는 환경에서는 정기 점검, 패치, 수일 걸리는 내부 승인 절차만으로는 방어가 어렵다는 전망이 나왔다. SANS의 에드 스쿠디스는 2027년 사이버보안 7대 전망을 발표하며 이런 구조적 전환을 제시했다.",
+    "모의해킹은 일회성 점검에서 AI 에이전트가 공격 표면을 지속 탐색하는 상시 검증 체계로 바뀔 것으로 전망된다. 취약점 발견, 검증, 우선순위 설정, 조치, 재검증을 반복하는 취약점 운영관리(VulnOps) 체계가 부상하며, 인간 전문가는 AI 작업 조율과 창의적 공격 시나리오 설계, 실제 위험 분석에 집중하게 된다. 다만 자동화가 놓치는 사각지대를 검증하는 인간 주도 모의해킹의 역할은 여전히 중요하다.",
+    "취약점 평가도 CVSS 같은 개별 점수에서 공격 경로 중심으로 바뀌어야 한다. 개별적으로 위험도가 낮은 취약점 5개가 결합되면 도메인 관리자 권한 탈취 경로가 생길 수 있으며, 스쿠디스는 공격 경로, 권한 상승 가능성, 피해 확산 범위(Blast Radius), 핵심 업무 영향을 종합 평가해야 한다고 강조했다.",
+    "성과 지표도 패치 완료 시간에서 실질적 위험 감소 시간(Time to Risk Reduction)으로 옮겨가야 한다. 패치가 어려울 때는 네트워크 격리, 접근 권한 제한, 보완 통제, 취약 기능 일시 비활성화로 공격 가능성을 낮춰야 하며, 경영진 승인에 3일이 걸리는 구조는 AI 공격 속도에 뒤처지므로 긴급 차단과 격리 권한을 사전에 명확히 위임해야 한다. 예산은 AI 솔루션 구매보다 전문인력 양성과 숙련 인력 보상을 함께 투자하는 방향이 바람직하다."
+   ],
+   "source": "데일리시큐",
+   "cat": "ai",
+   "score": 4,
    "sent": false
   }
  },
