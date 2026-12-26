@@ -1,33 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=39583": {
-   "id": "https://news.hada.io/topic?id=39583",
-   "title": "일반 Rust 코드로 최적화된 CUDA보다 18% 더 빠르게",
-   "link": "https://news.hada.io/topic?id=39583",
-   "published": "2026-12-24T07:38:27+09:00",
-   "summary": [
-    "VectorWare가 CPU용 Rust 라이브러리 hyalite 를 수정해 NVIDIA GPU 5종에서 스미스 워터먼 알고리즘의 핵심 검색 구간을 측정한 결과, 최적화된 CUDA 라이브러리 CUDASW++ 4.0 보다 처리량이 4~18% 높았음",
-    "Rust 스레드 하나를 GPU의 워프 하나 에, SIMD 레인을 워프의 32개 레인에 각각 대응시켜 CPU용 병렬 코드를 GPU에서도 효율적으로 실행"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=39582": {
-   "id": "https://news.hada.io/topic?id=39582",
-   "title": "Show HN: AI 연구소에 대한 해커뉴스 여론",
-   "link": "https://news.hada.io/topic?id=39582",
-   "published": "2026-12-24T07:35:27+09:00",
-   "summary": [
-    "해커뉴스 댓글에서 AI 연구소에 대한 여론과 개별 모델 평가 를 따로 집계한 결과, 대부분의 연구소는 비판이, 대부분의 모델은 호평이 우세했음",
-    "Anthropic의 긍정 댓글 비율에서 부정 댓글 비율을 뺀 순점수는 2026년 3월 −7%p에서 12월 잠정치 −34%p로 하락해 OpenAI의 −33%p와 비슷해짐"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
   "https://www.dailysecu.com/news/articleView.html?idxno=210471": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210471",
    "title": "[김승주 교수 칼럼] 각국의 사이버 위기 대비 권고, 국가 붕괴가 아닌 일시적 마비에 대비하라는 것",
@@ -452,19 +424,6 @@
    "score": 4,
    "sent": true
   },
-  "https://lithowar.com/stand-with-asml/": {
-   "id": "https://lithowar.com/stand-with-asml/",
-   "title": "I Stand with ASML",
-   "link": "https://lithowar.com/stand-with-asml/",
-   "published": "2026-12-24T08:10:10+09:00",
-   "summary": [
-    "Article URL: https://lithowar.com/stand-with-asml/ Comments URL: https://news.ycombinator.com/item?id=51030446 Points: 170 # Comments: 133"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://www.dailysecu.com/news/articleView.html?idxno=210478": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210478",
    "title": "완전동형암호 첫 ISO·IEC 국제표준 제정…디사일로 연구진 핵심 역할",
@@ -650,19 +609,6 @@
    "published": "2026-12-24T10:38:28+09:00",
    "summary": [
     "Just an FYI in case anyone is relying on Vultr: One of our production servers has been down for 3 days and counting. We've opened numerous support tickets and received zero response or explanation. The instance is still being billed. The error is entirely on the Vultr side, we haven't changed anything. The instance is accessible via web console but not receiving a DHCP lease, and thus can't be ac…"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://pion.ly/blog/the-tragedy-of-webrtc/": {
-   "id": "https://pion.ly/blog/the-tragedy-of-webrtc/",
-   "title": "The Tragedy of WebRTC",
-   "link": "https://pion.ly/blog/the-tragedy-of-webrtc/",
-   "published": "2026-12-24T07:12:22+09:00",
-   "summary": [
-    "Article URL: https://pion.ly/blog/the-tragedy-of-webrtc/ Comments URL: https://news.ycombinator.com/item?id=51029680 Points: 119 # Comments: 44"
    ],
    "source": "HN",
    "cat": null,
@@ -4534,6 +4480,75 @@
    "source": "HN",
    "cat": "security",
    "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39755": {
+   "id": "https://news.hada.io/topic?id=39755",
+   "title": "Ask HN: 전화망은 왜 아직 뚫리지 않았을까요?",
+   "link": "https://news.hada.io/topic?id=39755",
+   "published": "2026-12-27T06:42:43+09:00",
+   "summary": [
+    "요즘은 너도나도 해킹을 당하는 것 같은데 기존 전화망 은 어떻게 여전히 안전한지 궁금함",
+    "아직까지 전화망에서 대규모 해킹 사고 가 났다는 소식을 듣지 못한 이유도 궁금함"
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 2,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39754": {
+   "id": "https://news.hada.io/topic?id=39754",
+   "title": "생물학의 쓰라린 교훈 - 연산량을 늘리는 게 항상 답은 아니다",
+   "link": "https://news.hada.io/topic?id=39754",
+   "published": "2026-12-27T06:39:43+09:00",
+   "summary": [
+    "바둑 AI는 연산량을 늘려 스스로 수없이 대국할 수 있지만, 생물학에서는 실험 데이터의 부족 을 연산만으로 메우기 어려움",
+    "후보 물질이 실험실에서 표적에 강하게 결합해도 세포 안에서는 제 기능을 못 할 수 있고, 실제 치료제는 서로 충돌하는 여러 조건을 동시에 만족해야 함"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39753": {
+   "id": "https://news.hada.io/topic?id=39753",
+   "title": "방사성 금속 제거용 알약이 첫 임상시험에서 양호한 내약성을 보였다",
+   "link": "https://news.hada.io/topic?id=39753",
+   "published": "2026-12-27T06:36:43+09:00",
+   "summary": [
+    "방사성 금속 제거용 알약이 첫 임상시험에서 양호한 내약성을 보였다"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr": {
+   "id": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
+   "title": "런던의 안면인식 카메라, 보안과 사생활 사이의 경계를 흐리다",
+   "link": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
+   "published": "2026-12-26T20:10:31+09:00",
+   "summary": [
+    "런던에 새로 도입된 실시간 안면인식(LFR) 카메라가 공공장소에서 범죄 예방과 치안 강화에 쓰인다는 점이 배경이다. 이 기술은 공공 안전을 높이는 수단이자 시민의 사생활을 침해할 수 있는 감시 수단이라는 상반된 평가를 받고 있다.",
+    "원문 본문은 CNN 기사 페이지의 광고 설정 스크립트만 포함되어 있어 구체적인 설치 대수, 운영 기관, 데이터 보관 기간, 정확도 같은 세부 수치는 확인할 수 없다. 확인되는 것은 기사 제목과 원문 링크(CNN, 2026년 12월 24일자)뿐이다.",
+    "Hacker News에 공유되어 114포인트와 댓글 133개를 얻었다는 점에서 기술 커뮤니티의 관심이 높은 주제임을 알 수 있다. 실무적으로는 공공 감시 기술의 법적 근거와 사생활 보호 장치를 함께 살펴볼 필요가 있다는 시사점이 있다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://github.com/bazelbuild/bazel/issues/32824": {
+   "id": "https://github.com/bazelbuild/bazel/issues/32824",
+   "title": "Project Skymetal: Incrementally Porting Bazel from Java to Rust",
+   "link": "https://github.com/bazelbuild/bazel/issues/32824",
+   "published": "2026-12-26T04:02:26+09:00",
+   "summary": [
+    "Article URL: https://github.com/bazelbuild/bazel/issues/32824 Comments URL: https://news.ycombinator.com/item?id=51052680 Points: 100 # Comments: 18"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
    "sent": false
   }
  },
