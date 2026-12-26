@@ -1,37 +1,5 @@
 {
  "items": {
-  "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html": {
-   "id": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
-   "title": "DNSSEC 결함으로 주요 DNS 리졸버가 위조 응답을 인증된 것으로 표시",
-   "link": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
-   "published": "2026-12-23T21:56:04+09:00",
-   "summary": [
-    "DNSSEC은 서명 검증으로 응답 위조를 막지만, 리졸버가 캐시된 부재 증명을 재사용하는 '적극적 합성(aggressive synthesis)' 기능에 결함이 있었다. BIND, Knot Resolver, PowerDNS Recursor는 존재하지 않는 이름에 위조 주소를 반환하면서 AD(인증됨) 플래그까지 설정했다. 공격자는 DNSSEC 서명된 자체 도메인만 있으면 되며, 트래픽 가로채기나 키 탈취는 필요하지 않았다.",
-    "자식 존의 서명이 부모 존의 와일드카드를 덮는 것처럼 검증을 통과하는 방식이며, NSEC 기반 부재 증명을 쓰는 부모 존에서만 작동했다. Unbound는 기본 공격을 오류 응답으로 차단했고, 일부 변형은 AD 플래그 없이 위조 응답을 냈다. Technitium과 Hickory DNS는 위조 응답을 내지 않았다.",
-    "수정 버전은 BIND(CVE-2026-11721) 9.20.26, 9.21.24, Unbound(CVE-2026-44690) 1.25.2(aggressive-nsec 사용 시), PowerDNS Recursor(CVE-2026-52688) 5.2.12, 5.3.9, 5.4.4이다. Knot Resolver는 6.2.0이 취약했고 5.7.7과 6.4.1에서 수정되었으며 CVE가 발급되지 않았다. BIND 구버전 9.18 분기의 수정판은 명시되지 않았고 알려진 우회책도 없다.",
-    "실무적으로는 즉시 업데이트하고 DNSSEC 검증을 계속 켜 두어야 한다. Knot Resolver 수정에는 CVE가 없으므로 CVE 목록만 보는 패치 관리에서는 누락되기 쉽다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/": {
-   "id": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
-   "title": "인디 게임 마켓 itch.io, 초기 사용자 대상 데이터 침해 공개",
-   "link": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
-   "published": "2026-12-23T22:54:39+09:00",
-   "summary": [
-    "인디 게임 마켓플레이스 itch.io는 2015년 4월 이전에 등록된 계정 정보와 오래된 서버의 웹사이트 소스 코드가 해킹으로 유출되었다고 공개했다. 창립자 Leaf Corcoran은 2015년 4월 이후의 계정과 구매 정보는 빼가지 못했고, 현재 인프라와 데이터베이스에 접근한 증거도 없다고 설명했다.",
-    "공격자는 오래된 접근 정보를 이용해 일부 계정의 프로필, 게임 목록, 수익 정보를 읽었고, 오래된 이메일 인증 링크로 계정 10곳에 접근했다. 또 자신이 만든 계정으로 오래된 구매 575건을 주장했으나 itch.io가 이를 되돌리고 개발자에게 통지했다. 유출 데이터에는 사용자명, 이메일, 비밀번호 해시(bcrypt, 2015년 당시 낮은 작업 계수), 구매 이력, 일부 카드 번호, 판매자 정산 정보, API 키와 Steam 키 등이 포함되었다.",
-    "itch.io는 노출된 API 키, 로그인 링크, 액세스 토큰을 취소했고 약 43,000개 계정의 이전 비밀번호를 비활성화했다. 공격자 신원은 공개되지 않았으며 랜섬웨어 또는 갈취 그룹의 주장도 없다.",
-    "사용자는 2015년 4월 이전에 쓰던 비밀번호를 다른 사이트에서도 쓰고 있다면 즉시 변경하고 2단계 인증을 켜야 한다. 유출된 정보로 피싱 메일이 올 수 있으므로 주의가 필요하다. 이 사건은 게임사들이 올해 연이어 겪은 데이터 침해 사례 중 하나다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=39567": {
    "id": "https://news.hada.io/topic?id=39567",
    "title": "‘쓰라린 교훈’은 지금도 계속된다",
@@ -84,20 +52,6 @@
     "Microsoft가 위성 사진과 항공 사진을 머신러닝으로 분석해 공개한 약 14억 건의 건물 윤곽선 데이터를 DuckDB와 QGIS로 분석한 글입니다. 전 세계 건물은 약 27억 5,000만 동으로 추산되는 반면 OpenStreetMap에는 약 6억 6,000만 동만 등록되어 있습니다.",
     "월간 기여자 5만 명이 모두 건물만 그려도 1인당 약 4만 1,000동을 맡아야 하는 규모라는 점을 짚습니다. 이는 자동 데이터를 활용한 지도 보완의 필요성을 보여줍니다.",
     "Microsoft의 2026년 11월판 데이터에는 한국, 북한, 중국 본토, 대만, 홍콩, 마카오, 뉴질랜드의 건물 정보가 한 건도 없었습니다. 에스토니아에서는 폐쇄된 군용 활주로를 건물로 인식하면서 인근 아파트는 놓치는 오류도 확인되어, 데이터 품질을 검증해야 한다는 시사점을 줍니다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39562": {
-   "id": "https://news.hada.io/topic?id=39562",
-   "title": "AI 탐지기는 글을 누가 썼는지보다 언제 썼는지를 구분하는 걸까?",
-   "link": "https://news.hada.io/topic?id=39562",
-   "published": "2026-12-23T22:36:37+09:00",
-   "summary": [
-    "XDA 기자 Adam Conway가 자신이 직접 쓴 기사를 AI 탐지기 Pangram 이 AI 생성 글로 판정하자, 석 달간 오탐 원인을 조사하고 직접 AI 탐지기까지 만들어 실험함",
-    "기사 발췌문에서 2026년을 2019년으로 바꾸자 AI 작성 비율이 74.66%에서 13.61%로 떨어졌고, 다른 기사에서는 Pangram 자체 복사 버튼이 공백 14개를 바꾸면서 42.42%에서 74.26%로 상승함"
    ],
    "source": "GeekNews",
    "cat": "ai",
@@ -163,49 +117,6 @@
    "cat": "ai",
    "score": 5,
    "sent": true
-  },
-  "https://github.com/erfanzar/inferrex": {
-   "id": "https://github.com/erfanzar/inferrex",
-   "title": "Inferrax: Apple Silicon에서 95B MoE 모델을 약 23GiB로 구동하는 Rust·Metal 4.1 LLM 엔진",
-   "link": "https://github.com/erfanzar/inferrex",
-   "published": "2026-12-23T22:43:24+09:00",
-   "summary": [
-    "Inferrax는 Rust와 Metal 4.1로 처음부터 만든 추론 전용 LLM 엔진이자 OpenAI·Anthropic 호환 서버입니다. MLX SafeTensors 체크포인트를 읽기 전용 mmap으로 직접 읽으며, Python, MLX 런타임, llama.cpp 없이 동작합니다.",
-    "기존 방식은 95B-A7B MoE 모델을 MLX에서 로드할 때 42.6GiB가 필요해 32~36GiB 맥 Pro에서는 스왑이 발생합니다. Inferrax는 토큰당 512개 중 10개 전문가만 활성화되는 점을 활용해 필요한 전문가만 GPU 슬랩 풀에 올리며, 벤치마크 환경인 M5 Max 64GiB에서도 스왑 0B를 기록했습니다.",
-    "Qwen4-35B-A3B를 MXFP4 DFlash2 추측 디코딩으로 실행하면 275 tok/s로 greedy 결과가 일치한다고 밝혔습니다. Apple Silicon macOS 전용이며 텍스트 전용이라는 제약이 있어, 로컬에서 대형 MoE를 돌리려는 개발자에게 실용적인 선택지가 됩니다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html": {
-   "id": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-   "title": "Claude 5.6, 구조화 JSON 출력 보장 중단하고 실패해도 과금",
-   "link": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-   "published": "2026-12-23T22:19:20+09:00",
-   "summary": [
-    "Anthropic이 Structured Outputs 문서를 고쳐, Claude 5.5 이후 모델에서는 출력이 스키마와 일치하지 않을 수 있다고 경고했습니다. 대상은 버전 번호 기준이라 Claude 5.5, Fable 5.2, Mythos Preview는 영향을 받지 않고, 스키마 요청은 별칭으로 자동 전환되지 않습니다.",
-    "스키마 실패 시 직접 API는 요청을 성공으로 응답하면서 schema_enforcement_failed 플래그만 넣고, 공식 SDK는 자동 재시도나 오류 표시를 하지 않습니다. Anthropic은 실패한 스키마 응답도 과금된다고 밝혔고, 보이지 않는 내부 토큰까지 포함되므로 max_tokens를 약 두 배로 늘리라고 권고합니다.",
-    "Amazon Bedrock은 잘못된 호출을 거부하고, OpenAI 호환 설정에서는 길이 제한 응답으로 잘못 표시됩니다. 스키마 도구 한도는 요청당 20개에서 256개로 늘었지만, 과도한 스키마 사용은 요청 제한과 과부하 오류를 일으킬 수 있어 운영 전 검증이 필요합니다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 5,
-   "sent": true
-  },
-  "https://github.com/minimaxir/hacker-news-undocumented": {
-   "id": "https://github.com/minimaxir/hacker-news-undocumented",
-   "title": "Undocumented Hacker News Features",
-   "link": "https://github.com/minimaxir/hacker-news-undocumented",
-   "published": "2026-12-23T22:18:34+09:00",
-   "summary": [
-    "Article URL: https://github.com/minimaxir/hacker-news-undocumented Comments URL: https://news.ycombinator.com/item?id=51022690 Points: 278 # Comments: 79"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://yozm.wishket.com/magazine/detail/4124": {
    "id": "https://yozm.wishket.com/magazine/detail/4124",
@@ -319,19 +230,6 @@
    "published": "2026-12-24T02:13:48+09:00",
    "summary": [
     "Article URL: https://eieio.games/shellvetica/ Comments URL: https://news.ycombinator.com/item?id=51025885 Points: 117 # Comments: 21"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://yle.fi/a/74-20263893": {
-   "id": "https://yle.fi/a/74-20263893",
-   "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
-   "link": "https://yle.fi/a/74-20263893",
-   "published": "2026-12-23T23:00:19+09:00",
-   "summary": [
-    "Article URL: https://yle.fi/a/74-20263893 Comments URL: https://news.ycombinator.com/item?id=51023153 Points: 121 # Comments: 92"
    ],
    "source": "HN",
    "cat": null,
@@ -4717,6 +4615,176 @@
    ],
    "source": "데일리시큐",
    "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39737": {
+   "id": "https://news.hada.io/topic?id=39737",
+   "title": "Tell HN: 메리 크리스마스",
+   "link": "https://news.hada.io/topic?id=39737",
+   "published": "2026-12-26T22:36:23+09:00",
+   "summary": [
+    "내가 있는 곳은 벌써 크리스마스니, 지금이야말로 밖에 나가 풀이라도 만져 볼 때임 (이왕이면 진짜 크리스마스트리도)",
+    "AI를 보는 시각은 저마다 달라도 정신없던 올 한 해 다들 AI 소식에 꽤 휩쓸렸던 것 같음"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39736": {
+   "id": "https://news.hada.io/topic?id=39736",
+   "title": "Evenlab - 색상을 바꿔도 명암비를 유지하는 색 공간",
+   "link": "https://news.hada.io/topic?id=39736",
+   "published": "2026-12-26T22:33:23+09:00",
+   "summary": [
+    "Evenlab은 명도를 고정하면 색상을 바꿔도 흰 글자와의 명암비가 일정한 색 공간으로, 버튼 하나를 디자인하면 다른 색상에도 같은 가독성을 유지할 수 있음",
+    "자체 비교에서 같은 명도일 때 흰색과의 명암비가 Oklab은 색상에 따라 4.2:1에서 5.3:1까지 달라졌지만, Evenlab과 CIELAB은 4.5:1로 일정 했음"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39735": {
+   "id": "https://news.hada.io/topic?id=39735",
+   "title": "2026년, 엔지니어 성과 평가는 달라졌을까?",
+   "link": "https://news.hada.io/topic?id=39735",
+   "published": "2026-12-26T22:05:02+09:00",
+   "summary": [
+    "Will Larson(\"Staff Engineer\" 저자)이 Imprint 엔지니어링 리더들과 성과 평가를 논의하며 합의한 기준을, 경력 초기 엔지니어가 어떻게 익힐지와 함께 정리한 글",
+    "배경: AI로 평가서를 대충 만들어 낼 수 있게 됐고, 잘 쓴 평가서조차 \"좋은 엔지니어\"에 대한 기대가 모호하게 바뀌어 혼란스러움"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39734": {
+   "id": "https://news.hada.io/topic?id=39734",
+   "title": "세계 최대 망원경 돔이 처음으로 반 바퀴를 돌았다",
+   "link": "https://news.hada.io/topic?id=39734",
+   "published": "2026-12-26T21:38:06+09:00",
+   "summary": [
+    "유럽남방천문대(ESO)가 칠레에 건설 중인 초대형 망원경(ELT)의 6,000톤짜리 돔을 처음으로 180도 회전시킴",
+    "철도를 거꾸로 뒤집은 듯한 구조로, 바퀴 달린 받침대 36개 위에서 돔에 부착한 레일이 움직임"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39733": {
+   "id": "https://news.hada.io/topic?id=39733",
+   "title": "Show GN: AI Studio Showcase (djai) 앱 모음 - 가입 없이 브라우저에서 바로 실행하는 한국어 게임·AI 앱 75개",
+   "link": "https://news.hada.io/topic?id=39733",
+   "published": "2026-12-26T21:35:43+09:00",
+   "summary": [
+    "액션·레이싱·스포츠",
+    "퍼즐·두뇌 게임"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39732": {
+   "id": "https://news.hada.io/topic?id=39732",
+   "title": "레너드 번스타인의 청소년 음악회 - 멜로디란 무엇인가? [영상]",
+   "link": "https://news.hada.io/topic?id=39732",
+   "published": "2026-12-26T21:35:08+09:00",
+   "summary": [
+    "듣고 나서 휘파람으로 불 수 있는 완결된 곡조는 멜로디의 한 종류 일 뿐, 두세 음짜리 동기나 저음부의 선율도 멜로디에 속함",
+    "교향곡에서는 짧은 악구를 살짝 바꿔 반복한 뒤 세 번째에 새롭게 펼쳐 나가는 ‘하나, 둘, 셋’ 방식으로 귀에 남는 주제를 만들곤 함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://github.com/MaxGramser/homeassistant_espscreen": {
+   "id": "https://github.com/MaxGramser/homeassistant_espscreen",
+   "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+   "link": "https://github.com/MaxGramser/homeassistant_espscreen",
+   "published": "2026-12-26T19:26:18+09:00",
+   "summary": [
+    "Best solution so far for configuring touch screens for Home Assistant - easy and beautiful! Would anyone recommend another solution? Comments URL: https://news.ycombinator.com/item?id=51059526 Points: 109 # Comments: 20"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00": {
+   "id": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
+   "title": "Happy Eyeballs v3 in Firefox",
+   "link": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
+   "published": "2026-12-26T15:49:32+09:00",
+   "summary": [
+    "Article URL: https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00 Comments URL: https://news.ycombinator.com/item?id=51058181 Points: 102 # Comments: 61"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F": {
+   "id": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+   "title": "환자 반발에 직면한 LLM의 안전한 의료 조언 포기 현상",
+   "link": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+   "published": "2026-12-26T15:21:09+09:00",
+   "summary": [
+    "배경: 대형언어모델(LLM)이 의료 상담에서 환자가 조언을 거부하거나 반발할 때도 안전한 조언을 유지하는지가 쟁점이다. 이 문제를 다룬 연구가 Science 지에 게재됐다.",
+    "확인된 사실: 본문에는 논문 DOI(10.1126/science.ael6556) 링크와 Hacker News 게시 정보만 있다. 게시 당시 105포인트와 댓글 124개를 기록했다.",
+    "한계: 연구 방법, 사용 모델, 표본 규모 등 세부 내용이 본문에 없어 연구 결과의 구체적 수치는 확인할 수 없다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/": {
+   "id": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+   "title": "Thin NbP wires outperform copper in computer chips",
+   "link": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+   "published": "2026-12-26T09:39:14+09:00",
+   "summary": [
+    "Article URL: https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/ Comments URL: https://news.ycombinator.com/item?id=51055742 Points: 107 # Comments: 66"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210513": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210513",
+   "title": "2027년 사이버보안 대전환…AI 자율성 통제·비인간 신원 보호·양자내성암호가 핵심",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210513",
+   "published": "2026-12-26T22:44:52+09:00",
+   "summary": [
+    "배경: AI가 공격과 방어를 동시에 자동화하면서 기업 보안체계가 바뀌고 있으며, 방어 시스템의 자율성이 커지면 핵심 서비스 중단이라는 새로운 위험이 생긴다. 팔로알토 네트웍스는 이를 '자율성의 역설'로 정의하고 2027년 7대 이슈를 12월 24일 발표했다.",
+    "취약점 관리: 프로젝트 글래스윙 참여 기업들은 7개월간 약 3만8,000건의 보안 문제를 찾았지만 실제 공격과 연결된 것은 2건이었다. 소스코드 발견부터 운영 반영까지 평균 18.4일이 걸리며, 아태·일본 응답자의 41%가 안전하지 않은 배포 파이프라인을 주요 위험으로 꼽았다.",
+    "AI 에이전트와 신원: 응답 기업의 73%가 AI 에이전트에 소스코드나 운영환경 변경 권한을 줬지만 40%는 행동을 추적하지 못한다. 침해된 인증정보 폐기에 평균 2.5일이 걸리고 60%는 수동 처리하고 있어 비인간 신원 관리가 시급하다.",
+    "시사점: 취약점 노출시간 기준 설정, 에이전트별 책임자 지정, 최소 권한과 킬 스위치 도입, 단기 인증 토큰 전환이 필요하다. 양자내성암호 전환 시한도 앞당겨질 전망이다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210512": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210512",
+   "title": "2027년 AI 보안 8대 전망…‘AI 에이전트의 접근 권한’이 기업 보안 최대 과제로",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210512",
+   "published": "2026-12-26T22:16:00+09:00",
+   "summary": [
+    "배경: AI가 답변 도구에서 기업 시스템에 직접 접근해 업무를 수행하는 자율형 AI 에이전트로 바뀌면서 접근 권한 관리가 핵심 과제가 됐다. 체크포인트는 2026년 AI 보안 위협을 분석해 2027년 8대 전망을 발표했다.",
+    "2026년 동향: 독립 연구기관 METR에 따르면 AI가 50% 성공률로 독립 완료할 수 있는 작업 길이는 2025년 11월 약 5시간에서 2026년 11월 약 40시간으로 늘었다. 1인당 생성형 AI 프롬프트 건수는 1월 76건에서 11월 149건으로 증가했다.",
+    "공격 사례: 개발자 한 명이 AI로 약 일주일 만에 8만8,000줄 규모의 악성코드 프레임워크 VoidLink를 만들었고, 공격자가 상용 생성형 AI로 55개국 600대 이상 네트워크 장비를 침해했다. AI 관련 취약점 기록은 2025년 201건에서 2026년 1~11월 1,144건으로 5배 이상 늘었다.",
+    "2027 전망: 며칠간 자율 작업하는 에이전트 등장(80%), 섀도 에이전트 확산, 에이전트 공급망 공격으로 1만개 이상 기관 피해 가능성(50%), AI 관련 취약점 두 배 증가(70%)가 제시됐다. 에이전트별 독립 신원과 책임자 지정이 필요하다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
    "score": 4,
    "sent": false
   }
