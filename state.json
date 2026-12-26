@@ -1,184 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=39545": {
-   "id": "https://news.hada.io/topic?id=39545",
-   "title": "Show GN: SIHo-K200 - 알리에서 9만 원에 파는 AI 가속기로 CPU 모델 연산 없이 27B LLM 구동하기",
-   "link": "https://news.hada.io/topic?id=39545",
-   "published": "2026-12-23T12:25:49+09:00",
-   "summary": [
-    "개인 취미로 추론 백엔드 SIHo-K200을 개발하는 작성자가 버려진 하드웨어를 재활용하는 관점에서 알리익스프레스의 바이두 Kunlun K200 AI 가속기를 찾아냈다. 현재 약 9만 원에 구매할 수 있는 카드다.",
-    "하드웨어 사양은 16GB HBM 메모리, 512GB/s 메모리 대역폭, INT8 기준 256 TOPS 연산 성능, PCIe 4.0 x8 인터페이스로 소개된다. 본문이 잘려 있어 실제 구동 모델의 세부 설정과 성능 측정 결과는 확인되지 않는다.",
-    "제목에 제시된 것처럼 CPU 모델 연산 없이 27B급 LLM을 이 카드로 구동하는 것이 핵심 목표다. 저가 중고 AI 가속기를 로컬 LLM 추론에 활용할 수 있는지 보여주는 사례로, 비용에 민감한 개인 연구자나 소규모 팀에게 참고가 될 수 있다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210462": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210462",
-   "title": "미·유럽 방산 공급사 130여 곳, AI 활용 공격 표적에…항공업체 서버서 명령 실행 흔적",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210462",
-   "published": "2026-12-23T12:57:23+09:00",
-   "summary": [
-    "미국과 유럽의 방산·항공우주 공급사 130여 곳을 노린 공격자의 작업환경 4곳에서 AI 에이전트 운용 기록이 발견됐다. 보안기업 헌트아이오(Hunt.io)는 12월 21일 보고서를 통해 이를 공개했다.",
-    "공격자 보고서에는 130여 곳 중 42곳을 시험해 26곳에서 보안 문제를 찾았다고 적혀 있으나, 이는 공격자 자체 기록이며 침해 기업 수는 공개되지 않았다. 원격 코드 실행 주장 2건은 기록이 없어 검증되지 않았다.",
-    "유럽 항공우주 제조사의 제이프로그 아티팩토리(JFrog Artifactory) 서버에서 명령 실행 흔적이 7월 30~31일 기록으로 확인됐다. 미국 대형 방산업체 사내 AI 비서는 로그인 화면 녹화 영상만 발견됐고 인증 통과나 내부 대화 열람 증거는 없었다.",
-    "사람이 최초 표적과 범위를 정하고 AI가 우선순위를 매겨 결과를 평가했으며, 모델이 거부한 작업은 운영자가 바꾸기도 했다. 국내 방산 협력사는 외부 노출 개발 저장소의 관리자 로그인과 패키지 변경 이력을 대조하고, 사내 AI 서비스의 접속과 인증, 자료 조회 로그를 구분해 남겨야 한다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210461": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210461",
-   "title": "W3C, HTML 검사 서버 통해 내부망 침해…전체 계정 비밀번호 초기화",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210461",
-   "published": "2026-12-23T12:13:21+09:00",
-   "summary": [
-    "W3C는 웹페이지 HTML 문법을 검사하는 공개 서비스 누 HTML 체커(Nu HTML Checker)의 취약점을 통해 내부망 일부가 침해됐다고 12월 21일 밝혔다. 공격자는 19~20일 검사 서버에서 명령을 실행하고 W3C 계정 비밀번호 해시가 담긴 디렉터리를 복사했다.",
-    "W3C는 20일 침입을 탐지해 접근을 차단하고 전체 계정의 비밀번호를 초기화했다. 회원·참여자 기록을 담은 내부 데이터베이스, 일부 직원과 이사의 이메일, 비공개 문서, 내부 소스코드와 서버 설정 정보도 영향을 받았다.",
-    "누 HTML 체커 개발팀은 22일 보안 권고 GHSA-h42g-x9f9-rgvr를 공개하고 CVSS 9.8점으로 평가했다. 26.12.22 이전 버전이 영향을 받으며 수정판은 26.12.22이고, 로그인 없이 검사기 권한으로 명령 실행이나 파일 읽기가 가능하다.",
-    "W3C는 웹 표준 규격과 공개 문서의 변조는 확인되지 않았다고 밝혔다. 공격자가 이메일에서 결제·은행 관련 용어를 검색한 정황이 있어 송금 계좌 변경 사칭에 주의해야 하며, 자체 서버에 검사기를 설치한 기관은 패치와 침해 흔적 점검, 노출된 인증정보 교체가 필요하다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210460": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210460",
-   "title": "프라이빗에이아이, ‘MobiSec 2026’ 선도 기업상 수상…제로트러스트·AI 거버넌스 기술력 인정",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210460",
-   "published": "2026-12-23T12:05:05+09:00",
-   "summary": [
-    "프라이빗에이아이(대표 김영랑)가 제로트러스트 보안 기술과 인공지능 거버넌스 역량을 인정받아 국제 보안 학술대회에서 선도 기업상을 수상했다.프라이빗에이아이는 지난 15일부터 17일까지 대만 타이중 스플렌더 호텔에서 열린 제10회 모바일인터넷보안 국제학술대회(MobiSec 2026)에서 ‘MobiSec 선도 기업상(MobiSec Pioneer Company Award)’을 수상했다고 23일 밝혔다.이번 수상은 제로트러스트 네트워크 접근(ZTNA)과 데이터 플로우 거버넌스(Data Flow Governance) 분야의 기술력과 사업 성과"
-   ],
-   "source": "데일리시큐",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210459": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210459",
-   "title": "라온시큐어, PQC 스캐너·게이트웨이 출시…암호 자산 진단부터 양자전환까지 지원",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210459",
-   "published": "2026-12-23T11:54:47+09:00",
-   "summary": [
-    "AI 보안·인증 기업 라온시큐어가 암호 자산 진단 솔루션 PQC 스캐너와 웹 서비스용 양자내성암호(PQC) 전환 솔루션 PQC 게이트웨이를 23일 출시했다. 기업과 공공기관이 기존 IT 인프라를 유지하면서 단계적으로 암호체계를 전환하도록 돕는 것이 목적이다.",
-    "PQC 스캐너는 네트워크, 서버, 애플리케이션, 소스코드에 분산된 암호 자산을 자동 탐지해 암호 자산 명세서(CBOM)를 만들고, 데이터 민감도와 시스템 중요도를 반영해 위험도와 전환 우선순위를 제시한다. 국내외 PQC 표준과 국산 알고리즘을 지원하며 폐쇄망에서도 쓸 수 있고, 무상으로 제공된다.",
-    "PQC 게이트웨이는 기존 웹서버 앞단에 설치해 서버 변경 없이 외부 접속 구간에 NIST 표준 ML-KEM과 기존 암호를 결합한 하이브리드 키 교환을 적용한다. 금융·의료·공공 분야에서 선수집·후해독(HNDL) 공격에 대비해 장기 보관 데이터를 보호하는 데 쓰일 수 있다.",
-    "라온시큐어는 자체 암호모듈 키샵 크립토를 기반으로 PQC 기술을 적용해 왔으며, 2025년 세브란스병원 실증과 KDB생명, NH농협손해보험 등 금융권 레퍼런스를 확보했다. 앞으로 암호 자산 진단부터 실제 전환까지 전 과정을 지원하는 방향으로 사업을 넓힐 계획이다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210458": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210458",
-   "title": "SK쉴더스, ‘2026 안전보건 파트너스 데이’ 개최…협력사 안전관리 역량 강화",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210458",
-   "published": "2026-12-23T11:52:22+09:00",
-   "summary": [
-    "SK쉴더스(대표 민기식)는 협력사와 안전한 작업환경을 조성하고 현장 중심의 안전문화를 확산하기 위해 ‘2026 SK쉴더스 안전보건 파트너스 데이’를 개최했다고 23일 밝혔다.이번 행사에는 협력사 대표이사와 관리감독자 등 안전보건 관계자 70여 명이 참석해 안전보건 주요 현안을 공유하고 실질적인 현장 개선방안을 논의했다.SK쉴더스는 지난 10월부터 11월까지 설치 협력사 27개사를 대상으로 실시한 안전보건관리체계 이행점검 결과를 발표했다. 주요 개선 항목으로는 비상조치 및 비상연락체계, 근로자 건강관리, 위험성평가 등이 확인됐다.이를"
-   ],
-   "source": "데일리시큐",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210457": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210457",
-   "title": "아우토크립트, 양자내성암호 적용 차량용 HSM 출시…자동차 보안 양자전환 대응",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210457",
-   "published": "2026-12-23T11:50:15+09:00",
-   "summary": [
-    "피지컬 AI 보안 기업 아우토크립트가 양자내성암호(PQC)를 적용한 차량용 보안 소프트웨어 오토크립트 HSM(AutoCrypt HSM) 신규 버전을 23일 출시했다. 양자컴퓨터 발전으로 자동차 공개키 암호체계의 위협이 커지는 데 대응하는 제품이다.",
-    "AutoCrypt HSM 3세대에 PQC를 적용했으며 NIST 표준인 ML-KEM, ML-DSA, LMS, XMSS 4종을 지원한다. PQC 연산은 하드웨어 보안 모듈 코어 내부에서 수행하도록 설계해 차량 소프트웨어 전자서명 검증과 암호 키 설정에 쓸 수 있다.",
-    "제품은 차량용 MCU의 하드웨어 보안 영역을 활용하며 AUTOSAR Classic과 Non-AUTOSAR 환경을 모두 지원한다. 시큐어 부트, 시큐어 플래싱, 시큐어 스토리지 기능을 구성할 수 있다.",
-    "아우토크립트는 2027년 상반기 출시를 목표로 4세대 제품을 개발 중이며, 일렉트로비트의 AUTOSAR 도구 EB tresos와의 연동과 PQC 연산 성능 최적화, 지원 칩셋 확대를 추진한다. 완성차와 부품사가 차량 개발 단계에서 양자 전환을 준비할 기반이 마련된 셈이다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210456": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210456",
-   "title": "AI스페라, ISO 27001 인증 획득…30개국 글로벌 보안시장 공략 가속",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210456",
-   "published": "2026-12-23T11:47:16+09:00",
-   "summary": [
-    "사이버 위협 인텔리전스(CTI) 전문기업 AI스페라(대표 강병탁)가 정보보호 관리체계 국제표준인 ‘ISO/IEC 27001:2022’ 인증을 취득하며 글로벌 사업 확대에 나섰다.ISO 27001은 국제표준화기구(ISO)와 국제전기기술위원회(IEC)가 공동 제정한 정보보호 관리체계 국제표준으로, 조직의 정보보호 정책과 인적·물리적·기술적 보안 및 위험관리 역량을 종합적으로 평가한다.이번 인증 범위는 인터넷 위협 정보 수집·분석을 기반으로 한 AI 사이버 위협 인텔리전스 및 보안 위험관리 서비스의 개발, 운영, 유지보수 전반이다. AI"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 2,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210455": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210455",
-   "title": "오픈베이스, 고객사 IT 리더 초청 세미나 개최…AI 보안 전략 공유",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210455",
-   "published": "2026-12-23T11:43:14+09:00",
-   "summary": [
-    "오픈베이스(대표 황철이)는 지난 22일 서울 용산 아이파크몰 CGV 씨네드쉐프에서 고객사 IT 리더 60여 명을 초청해 ‘오픈베이스 무비 세미나(Movie Seminar)’를 개최했다고 밝혔다.‘AI 시대의 보안: 새로운 위협, 새로운 방어선’을 주제로 열린 이번 세미나는 생성형 AI의 기업 내 활용이 확대되면서 발생하는 보안 위협을 살펴보고 이에 대한 대응 전략을 공유하기 위해 마련됐다.행사는 오픈베이스 디지털사업부문 전도영 전무의 개회사와 백기욱 상무의 기조강연으로 시작됐다. 기조강연에서는 AI 활용 과정에서 발생하는 데이터 유"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 1,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210454": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210454",
-   "title": "스마트카라, A/S 관리시스템 해킹으로 고객정보 유출…기존 시스템 폐쇄 결정",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210454",
-   "published": "2026-12-23T11:35:35+09:00",
-   "summary": [
-    "음식물처리기 전문기업 스마트카라가 A/S 접수 관리시스템에 대한 외부 해킹으로 고객 개인정보가 유출되는 사고를 당했다. 회사는 12월 21일 대표 명의로 사과문을 게시하고 사고 경위와 대응 조치를 공개했다.",
-    "12월 18일 A/S 접수 시스템의 접속 정보가 외부에 노출돼 비인가 접근이 발생했으며, 2022년 1월 1일부터 2026년 9월 11일까지 A/S를 신청한 고객의 이름, 휴대전화번호, 우편번호, 주소, A/S 문의 내용, 처리 상태, 신청일이 유출됐다. 주민번호와 카드·계좌정보는 수집하지 않아 제외됐다.",
-    "회사는 노출된 접속 정보를 폐기하고 시스템과 DB를 중단했으며, 개인정보보호위원회와 한국인터넷진흥원에 신고를 마쳤다. 해당 기존 시스템은 재가동하지 않고 저장된 고객정보는 파기할 예정이다.",
-    "처리 상태와 수리 내용까지 유출돼 A/S를 사칭한 피싱이나 스미싱 등 2차 피해가 우려된다. 약 4년 8개월간 축적된 고객정보를 기존 시스템에 남겨둔 경위와 보관 기간의 적정성은 후속 조사에서 확인돼야 한다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210453": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210453",
-   "title": "교보문고 학회 홈페이지 해킹 여파…한국외국어교육학회도 개인정보 유출",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210453",
-   "published": "2026-12-23T11:30:41+09:00",
-   "summary": [
-    "교보문고 학회 홈페이지 서비스의 개인정보 유출 사고와 관련해 한국외국어교육학회도 회원 정보 유출 사실을 공식 공지했다. 학회는 12월 20일 홈페이지에 교보문고 학술논문 담당 명의의 안내문을 게시했다.",
-    "교보문고는 9일 이상 징후를 발견해 보안기관에 분석을 의뢰했고, 16일 유출을 확인했다. 17일 KISA에 침해사고를 신고했고 18일 개인정보보호위원회에 유출을 신고했다.",
-    "유출 항목은 회원번호, 학회 홈페이지 아이디, 암호화된 비밀번호(일부 평문 포함), 이름, 영문 이름, 이메일, 생년월일, 전화번호, 온라인 논문투고서비스 아이디, 직위, 부서 등 11개다. 주민번호와 본인인증 정보는 수집하지 않아 제외됐으며, 일부 평문 비밀번호 유출로 다른 서비스 계정 탈취 우려가 있다.",
-    "사고는 학회 홈페이지 운영을 맡은 외부 업체의 침해가 여러 학술단체로 번진 공급망 사고다. 교보문고는 공격 IP를 차단하고 취약점을 보완했으며, 회원에게는 학회 및 동일 계정을 쓰는 다른 사이트의 비밀번호 변경을 권고했다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210452": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210452",
-   "title": "[단독] 랜섬웨어 조직 ‘건라’, 국내 채용 전문기업 해킹 주장…50GB 데이터 유출 의혹",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210452",
-   "published": "2026-12-23T11:22:18+09:00",
-   "summary": [
-    "랜섬웨어 조직 건라(Gunra)가 국내 취업 포털 커리어를 운영하는 커리어넷(careernet.co.kr)을 해킹해 50GB 규모의 데이터를 확보했다고 주장했다. 해외 위협 인텔리전스 플랫폼 팔콘피즈가 12월 22일 이를 공개했다.",
-    "해외 랜섬웨어 모니터링 플랫폼 두 곳에도 커리어넷이 건라의 신규 피해 주장 기업으로 등재됐다. 다만 침입 시점, 공격 경로, 암호화 여부, 금전 요구, 데이터 세부 항목과 실제 반출 여부, 개인정보 포함 여부는 확인되지 않았다.",
-    "건라는 2025년 4월 등장한 RaaS 방식 랜섬웨어로, 데이터를 탈취한 뒤 암호화하고 공개를 협박하는 이중 갈취 수법을 쓴다. 백업을 무력화하고 재해복구센터 데이터까지 삭제한 사례도 있어 한미 수사·보안기관이 8월 공동 권고문을 낸 바 있다.",
-    "커리어 홈페이지에 공개된 ISMS 인증은 2024년 1월 20일부터 2027년 1월 19일까지 유효하다. 채용업무를 위탁받는 기업인 만큼 자체 시스템뿐 아니라 위탁 채용관리시스템과 고객사 데이터에 미친 영향도 함께 확인해야 한다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=39547": {
    "id": "https://news.hada.io/topic?id=39547",
    "title": "JetBrains, “기존 IDE는 사라지고 있다” — 차세대 통합 개발 환경 Focus와 IDE CLI 발표",
@@ -238,21 +59,6 @@
    "cat": null,
    "score": 0,
    "sent": false
-  },
-  "https://plicara.ai/essays/bitter-lesson-still-upon-us/": {
-   "id": "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
-   "title": "쓴 교훈은 아직 유효하다",
-   "link": "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
-   "published": "2026-12-23T11:59:09+09:00",
-   "summary": [
-    "배경: 리처드 서튼이 2019년 3월 발표한 '쓴 교훈(Bitter Lesson)'은 70년간의 AI 연구에서 연산량을 활용하는 범용 방법이 전문가가 설계한 모델을 결국 이겼다는 주장이다. 1997년 딥블루와 2012년 AlexNet도 같은 흐름의 사례로 제시된다.",
-    "사건: 11월 22일 OpenAI의 야쿠프 파초츠키가 'Perplexity and Intelligence'를, 12월 4일 Anthropic의 제러드 카플란이 'Measuring model capabilities for pacing the frontier'를 공개하며 사전학습 손실(pretraining loss) 곡선을 내놓았다. 두 회사는 각자의 내부 코드베이스로 측정해 높이는 비교할 수 없지만 두 곡선 모두 여전히 하락 중이다.",
-    "시사점: 글은 OpenAI 곡선이 2026년에 이전 3년 반보다 더 크게 떨어졌다고 전한다. 스케일링이 아직 유효하다는 근거이므로, 현재의 한계에 맞춘 수작업 설계는 그 한계가 유지된다는 베팅이어서 위험하다는 관점을 제시한다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210468": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210468",
@@ -4867,6 +4673,203 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39720": {
+   "id": "https://news.hada.io/topic?id=39720",
+   "title": "Ladybird 2026.52.0 알파 - Bitwarden 자동 입력 개선",
+   "link": "https://news.hada.io/topic?id=39720",
+   "published": "2026-12-26T11:36:45+09:00",
+   "summary": [
+    "Ladybird 2026.52.0 알파에서 로그인 입력란 아래에 Bitwarden 자동 입력 후보 가 목록으로 표시됨",
+    "HTTP 인증을 사용하는 사이트에 접속하면 사용자 이름과 비밀번호를 묻는 로그인 창이 열림"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39719": {
+   "id": "https://news.hada.io/topic?id=39719",
+   "title": "C-Portify - USB-B 단자를 USB-C로 교체하는 키트",
+   "link": "https://news.hada.io/topic?id=39719",
+   "published": "2026-12-26T11:33:45+09:00",
+   "summary": [
+    "C-Portify는 기기 기판에서 스루홀 방식 USB-B 단자 를 떼어낸 자리에 USB-C 단자를 장착할 수 있는 변환 키트",
+    "기존 기판의 구멍에 변환 기판을 맞춰 납땜하고, 작은 구멍 4개는 전선이나 부품 핀으로 연결함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39718": {
+   "id": "https://news.hada.io/topic?id=39718",
+   "title": "한 시대의 끝 - 내 손으로 코드를 쓰는 건 내년이 마지막일지도",
+   "link": "https://news.hada.io/topic?id=39718",
+   "published": "2026-12-26T10:39:25+09:00",
+   "summary": [
+    "코딩 에이전트가 커널부터 대형 게임까지 다른 플랫폼으로 옮길 수 있다면, 기능과 플랫폼 독점으로 경쟁사를 막던 시대 도 끝날 수 있음",
+    "3월 이후 Xcode에서 직접 코드를 쓰며 새 프로젝트를 시작한 적이 없고, 에이전트가 작성한 코드는 읽지도 않았음"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39717": {
+   "id": "https://news.hada.io/topic?id=39717",
+   "title": "Ask HN: 2026년에는 어떤 소설을 읽고 계신가요?",
+   "link": "https://news.hada.io/topic?id=39717",
+   "published": "2026-12-26T10:36:25+09:00",
+   "summary": [
+    "다른 독서 토론은 거의 논픽션 일색이라 해커들이 올해 어떤 소설을 읽었는지 궁금함. 고대 고전부터 19세기 작가의 작품과 신작까지, 진지한 문학 작품이든 여름에 가볍게 읽을 소설이든 모두 환영함",
+    "올해는 드디어 Charles Dickens의 A Tale of Two Cities를 읽었고, James Joyce의 Ulysses는 세 번째로 도전해 보니 이제는 나와 맞지 않는 작품이라고 인정할 때가 된 듯함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39716": {
+   "id": "https://news.hada.io/topic?id=39716",
+   "title": "구글, 사진과 영상으로 3D 얼굴을 복원하고 전신을 제어하는 오픈소스 모델 GNM 공개",
+   "link": "https://news.hada.io/topic?id=39716",
+   "published": "2026-12-26T10:30:02+09:00",
+   "summary": [
+    "구글이 공개한 GNM(Generative aNthropometric Model)은 사람의 외형, 표정, 자세를 각각 독립적으로 제어할 수 있는 3D 인체 모델이다. 이름은 인간의 유전체를 뜻하는 Genome과 같은 발음으로 지었다.",
+    "GNM Prediction은 사진 한 장이나 단일 카메라로 촬영한 영상만으로 편집 가능한 3D 얼굴 모델을 생성한다. 별도의 모션 캡처 장비가 필요하지 않다는 점이 특징이다.",
+    "GNM Body 프리뷰는 머리, 몸, 손을 하나의 모델로 통합했다. 단순히 인물 이미지나 영상을 생성하는 기존 방식과 달리, 개발자가 형태와 움직임을 직접 조작할 수 있다.",
+    "이 기술은 아바타, 디지털 휴먼, 영상 제작 등에서 3D 인물 콘텐츠를 낮은 비용으로 만드는 데 활용될 수 있다. 다만 얼굴 복원 기술이 개인 식별과 딥페이크 악용으로 이어질 가능성도 함께 고려해야 한다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms": {
+   "id": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+   "title": "LLM에서 나타나는 악성 어트랙터 상태",
+   "link": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+   "published": "2026-12-26T08:17:07+09:00",
+   "summary": [
+    "LessWrong에 게시된 'Evil Attractor States in LLMs' 글이 Hacker News에 공유되었고, 해당 시점에 점수 118점과 댓글 62개를 기록했다.",
+    "수집된 본문에는 LessWrong 사이트의 스타일과 목차 등 페이지 구성 코드만 포함되어 있어 글의 실제 실험 내용이나 결론은 확인되지 않는다.",
+    "따라서 LLM이 특정 악성 상태로 수렴하는 현상의 구체적 조건, 재현 방법, 영향 범위는 이 정보만으로 판단할 수 없다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://github.com/daedlock/hyperbox": {
+   "id": "https://github.com/daedlock/hyperbox",
+   "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+   "link": "https://github.com/daedlock/hyperbox",
+   "published": "2026-12-26T05:26:59+09:00",
+   "summary": [
+    "Article URL: https://github.com/daedlock/hyperbox Comments URL: https://news.ycombinator.com/item?id=51053511 Points: 137 # Comments: 69"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/": {
+   "id": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+   "title": "I Built a Ruby Compiler",
+   "link": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+   "published": "2026-12-26T05:05:39+09:00",
+   "summary": [
+    "Article URL: https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/ Comments URL: https://news.ycombinator.com/item?id=51053272 Points: 113 # Comments: 63"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.ycombinator.com/item?id=51053147": {
+   "id": "https://news.ycombinator.com/item?id=51053147",
+   "title": "Ask HN: What fiction books have you been reading in 2026?",
+   "link": "https://news.ycombinator.com/item?id=51053147",
+   "published": "2026-12-26T04:53:20+09:00",
+   "summary": [
+    "Other book threads lean heavily, almost exclusively, towards non-fiction. However I'm interested in fiction novels hackers are reading. Whether they be ancient classics, 19th century authors, recently published novels, serious literary works or lighthearted fun summer readings. What have you read this year? As for myself, I've finally read A Tale of Two Cities, by Charles Dickens. The Power of th…"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://github.com/Tencent-Hunyuan/Hy4.1-flash": {
+   "id": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+   "title": "Hy4.1 Flash 모델 공개",
+   "link": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+   "published": "2026-12-26T04:50:33+09:00",
+   "summary": [
+    "텐센트 Hunyuan팀이 공개한 Hy4.1 Flash는 Hy 시리즈 중 비용 효율이 가장 높은 모델로 소개되었다. 전체 파라미터는 220B(Engram 64B 포함)이며, 토큰당 활성 파라미터는 12B이다.",
+    "텍스트와 이미지 입력을 받아 텍스트를 생성하며, 최대 컨텍스트 창은 1M(1,048,576) 토큰이다. 42개 레이어 중 1개는 Dense, 41개는 MoE 레이어이며, 비전 인코더는 SigLIP2-So400m-Patch16-Res512 기반이다.",
+    "주요 구조 변경으로 희소 어텐션(IndexPool)과 슬라이딩 윈도우 어텐션(SWA)을 1:3 비율로 교차 배치하는 하이브리드 어텐션, 라우팅 전문가가 저차원 잠재 공간에서 동작하는 LatentMoE, 바이그램과 트라이그램 표현을 해시 조회로 가져오는 N-gram 임베딩(Engram)이 도입되었다.",
+    "내장된 5레이어 드래프터 DFly2.1(0.85B)은 대상 모델의 KV 캐시와 희소 인덱스를 재사용해 긴 컨텍스트에서도 낮은 일정 비용으로 추론 가속을 지원한다. 본문 표에서 Engram을 제외한 총 파라미터는 155.5B로 표기되어 있다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/": {
+   "id": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+   "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+   "link": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+   "published": "2026-12-26T03:32:19+09:00",
+   "summary": [
+    "https://www.space.com/space-exploration/international-space-... Comments URL: https://news.ycombinator.com/item?id=51052363 Points: 135 # Comments: 9"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/": {
+   "id": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/",
+   "title": "Post-Millennium Problem 1",
+   "link": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/",
+   "published": "2026-12-25T23:11:51+09:00",
+   "summary": [
+    "Article URL: https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/ Comments URL: https://news.ycombinator.com/item?id=51049767 Points: 118 # Comments: 49"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/": {
+   "id": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
+   "title": "A proposal for a new KDE design system",
+   "link": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
+   "published": "2026-12-25T13:38:21+09:00",
+   "summary": [
+    "Article URL: https://thelibre.news/a-proposal-for-a-new-kde-styling-system/ Comments URL: https://news.ycombinator.com/item?id=51046184 Points: 125 # Comments: 74"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210498": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210498",
+   "title": "[단독 후속-1] 네이버클라우드 해킹 이후 민간·금융·공공 전체 고객 임시 인증키 비활성화…계정관리 API 긴급 제한",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210498",
+   "published": "2026-12-26T12:16:18+09:00",
+   "summary": [
+    "데일리시큐 단독 보도에 따르면 네이버클라우드는 12월 22일 발생한 해킹 사고 이후 민간, 금융, 공공 클라우드 전체 고객을 대상으로 긴급 보안조치를 시행했다. 공공기관용 관리형 쿠버네티스 서비스(NKS)가 침해 대상이었고, 일부 고객사 관리자의 이메일 주소와 전화번호가 유출된 것으로 파악되었다.",
+    "회사는 기존에 발급된 보안 토큰 서비스(STS) 임시 인증키를 일괄 비활성화했다. 또한 접근키 생성, 하위 계정 생성·수정·비밀번호 재설정 API를 별도 안내 전까지 제한했으며, 관리 콘솔은 계속 이용할 수 있고 신규 STS 키 발급도 가능하다.",
+    "네이버클라우드는 12월 24일 검색 API에 비정상적인 대량 호출이 지속된다고 공지했다. 이에 따라 2027년 1월 25일부터 애플리케이션당 하루 5,000건, 초당 20건으로 호출 한도를 두고 날짜순 정렬과 뉴스 eBool 질의 기능을 중단한다. 다만 이 호출 문제와 해킹 사고의 직접 연관성은 확인되지 않았다.",
+    "접근키와 임시 인증키가 탈취되면 서버, 데이터베이스, 저장소에 대한 비인가 접근과 데이터 유출이 가능하므로, 고객사는 접속 기록과 접근키 발급 이력, 권한 변경 내역을 점검해야 한다. 전체 고객 대상 조치의 배경과 실제 침해 범위는 아직 추가 조사가 필요하다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 5,
    "sent": false
   }
  },
