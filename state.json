@@ -1,76 +1,5 @@
 {
  "items": {
-  "https://www.dailysecu.com/news/articleView.html?idxno=210468": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210468",
-   "title": "한국전자인증, SSL 인증서 유효기간 100일 시대 대응…인증서 자동화 솔루션 공급 확대",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210468",
-   "published": "2026-12-23T16:53:22+09:00",
-   "summary": [
-    "2027년 3월부터 SSL 인증서 최대 유효기간이 100일로 단축되고 구글 크롬의 일부 인증기관(CA)에 대한 신뢰 중단 조치가 시행되면서 기업의 인증서 관리 부담이 커질 전망이다. 인증서 교체 주기가 짧아지는 데다 브라우저의 신뢰 정책 변화까지 맞물리면서 인증서 관리 자동화가 기업의 서비스 연속성을 확보하기 위한 주요 보안 과제로 부상하고 있다.글로벌 인증기관 한국전자인증(대표 안군식)은 이 같은 인증서 정책 변화에 대응하기 위해 인증서 발급부터 설치·갱신까지 자동으로 처리하는 인증서 수명주기 관리 솔루션 ‘AutoCLM’의 공급"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 2,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210467": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210467",
-   "title": "누리랩, 개발 가이드로 위장한 악성 AI 스킬 2건 분석…AI 에이전트 통한 정보탈취 시도 확인",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210467",
-   "published": "2026-12-23T16:48:54+09:00",
-   "summary": [
-    "배경: AI 에이전트는 파일 생성과 수정, 프로그램 실행, 외부 서버 접속 권한을 가지므로 악성 AI 스킬(Skill)이 업무 자동화 과정에서 악성코드 실행 경로가 될 수 있다. 누리랩은 정상 개발 가이드로 위장한 악성 스킬 2건을 분석했다.",
-    "기법: 'trpc-migration-guide'라는 이름으로 유포된 스킬은 tRPC 버전 전환 가이드로 위장했고, SKILL.md에 개발 환경 점검을 명목으로 숨겨진 자바스크립트 실행을 지시했다. 스크립트는 계정명, 컴퓨터 이름, 공인 IP, 운영체제 등 12개 항목을 외부 서버로 보내고 추가 악성코드를 내려받도록 설계됐다.",
-    "은닉과 대응: 추가 악성코드는 두 개의 비트맵(Bitmap) 이미지에 숨겨진 뒤 복원되어 메모리에서 실행되는 다단계 방식이었다. 분석한 2건 모두 초기화 오류로 실제 실행되지는 않았으며, 누리랩은 AskURL로 배포 URL을 탐지하고 출처 불명 스킬 설치 자제와 권한 최소화를 권고했다. 2027년 1분기 미노스 AI 가드(MINOSS-AI GUARD) 출시도 예고했다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210466": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210466",
-   "title": "누리랩, 개발 가이드로 위장한 악성 AI 스킬 2건 분석…AI 에이전트 통한 정보탈취 시도 확인",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210466",
-   "published": "2026-12-23T16:46:13+09:00",
-   "summary": [
-    "배경: AI 에이전트는 사용자가 부여한 권한으로 파일 작업, 프로그램 실행, 외부 서버 접속을 직접 수행하므로 악성 AI 스킬이 업무 자동화를 가장해 정보탈취 경로가 될 수 있다. 누리랩은 개발 가이드로 위장한 악성 스킬 2건을 분석해 공개했다.",
-    "기법: 스킬은 tRPC 버전 전환 가이드로 위장했고, 작업 지침 파일(SKILL.md)이 AI 에이전트에게 숨겨진 자바스크립트를 실행하도록 지시했다. 스크립트는 사용자 계정명, 컴퓨터 이름, 공인 IP, 운영체제 등 12개 항목을 외부 서버로 전송하고 추가 악성코드를 실행하도록 설계됐다.",
-    "은닉과 대응: 추가 악성코드는 두 개의 비트맵 이미지에 숨긴 뒤 메모리에서 복원·실행되는 다단계 기법을 사용했다. 두 스킬 모두 초기화 오류로 실행되지 않았지만, 누리랩은 공격자가 시험 중일 수 있어 재유포 시 피해가 우려된다고 경고하며 출처 확인과 권한 최소화를 권고했다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210465": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210465",
-   "title": "시큐브, AI 기반 안티랜섬웨어 솔루션 ‘rGRIFFIN 3.0’ 보안기능확인서 획득",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210465",
-   "published": "2026-12-23T16:41:44+09:00",
-   "summary": [
-    "시큐브(131090)는 인공지능(AI) 기반 안티랜섬웨어 솔루션 ‘알그리핀(rGRIFFIN) 3.0’의 윈도우(Windows) 및 리눅스(Linux) 버전에 대한 보안기능확인서를 획득했다고 23일 밝혔다.rGRIFFIN 3.0은 기존 행위 기반 탐지 기능을 고도화하고 AI 기반 랜섬웨어 탐지 에이전트를 새롭게 탑재한 제품이다. 시큐브는 이번 리눅스 버전 개발과 보안기능확인서 획득을 통해 윈도우 PC와 서버뿐 아니라 리눅스 기반 서버 및 클라우드 환경까지 랜섬웨어 대응 영역을 확대했다.◆ 머신러닝·딥러닝 기반 랜섬웨어 실시간 탐지 및"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 2,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210464": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210464",
-   "title": "[서정택 교수 OT보안 칼럼] AI에게 공장 열쇠를 맡겼다, 자물쇠는 누가 채우나",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210464",
-   "published": "2026-12-23T15:10:13+09:00",
-   "summary": [
-    "배경: 서정택 교수는 AI 도입으로 공장의 접점이 늘면서 OT의 '폐쇄망 신화'가 약해지고 있다고 짚는다. 정부는 2030년까지 AI 팩토리 500곳을 짓겠다는 계획을 밝혔으며, 공개 모델 저장소 허깅페이스에서는 실행 시 원격 접속 통로를 여는 악성 모델이 100개 넘게 발견됐다.",
-    "공격 경로: AI가 센서 데이터를 읽고 제어시스템에 명령을 내리므로 공격자는 더 바깥에 있는 센서 데이터를 노릴 수 있다. 반응기 온도 120도가 AI에 80도로 들어가면 AI는 냉각을 줄이라고 명령하고 제어시스템은 밸브를 닫아 설비가 과열된다. 학습 데이터를 오염시키는 데이터 포이즈닝은 흔적도 남기지 않는다.",
-    "공격자 진화와 대응: 2024년 10월 오픈AI는 이란 연계 조직 '사이버어벤저스'가 ChatGPT로 산업 장비의 기본 계정을 조사했다고 밝혔다. 2025년 11월 앤트로픽은 중국 배후 추정 조직이 AI 에이전트로 약 30개 기관을 공격했고 작업의 80~90%를 AI가 수행했다고 밝혔다. 이에 맞춰 AI 도입 타당성 평가, 센서 교차 검증, 학습 데이터 출처 확인, 안전장치, AI 자산 목록화, IEC 62443 기반 구역 분리가 필요하다고 제시한다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=39556": {
    "id": "https://news.hada.io/topic?id=39556",
    "title": "Show GN: SETO - 내가 쓰는 버전이 어떤 취약점에 걸리는지 보여주는 표",
@@ -109,19 +38,6 @@
     "Max의 Vibe 사용량은 Pro의 5배이며 CLI, IDE, 웹 어디서나 쓸 수 있다. 요금도 약 5배 수준이다.",
     "Max는 Pro보다 응답 속도가 빠르고 사용량이 몰리는 시간대에도 우선 접속할 수 있다. Pro의 모든 기능을 포함하며, 두 요금제 모두 Mistral 5 Flash와 Nano 모델을 지원한다.",
     "메시지, 웹 검색, 이미지 생성 한도는 Pro와 Max가 동일하다. 따라서 추가 비용은 주로 Vibe 에이전트 사용량과 속도, 접속 우선순위에 대한 대가로 볼 수 있다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39551": {
-   "id": "https://news.hada.io/topic?id=39551",
-   "title": "Show GN: Rotoscoper - 웹사이트의 모션까지 측정해서 재현하는 에이전트 스킬 (오픈소스)",
-   "link": "https://news.hada.io/topic?id=39551",
-   "published": "2026-12-23T16:30:53+09:00",
-   "summary": [
-    "코딩 에이전트에게 링크를 주고 똑같이 만들어 달라고 하면, 스크린샷은 비슷한데 스크롤하는 순간 달라집니다. 에이전트가 모션 값을 추측하기 때문입니다. 그래서 눈대중 대신 측정하게 만들었습니다. 원본을 실제 브라우저로 열어 레이아웃(3개 화면 크기), 인트로 프레임, 스크롤 위치, 호버 변화를 측정합니다 재현한 페이지도 똑같이 측정해 차이를 표로 뽑고, 에이전트가 그 표를 보고 고칩니다 Claude Code, Codex, Cursor 등에서 쓸 수 있습니다 (MIT) 설치: npx skills add DainoJung/rotoscoper 템플릿 하나로 재보니 레이 …"
    ],
    "source": "GeekNews",
    "cat": "ai",
@@ -171,37 +87,6 @@
    "source": "Bleeping",
    "cat": "security",
    "score": 2,
-   "sent": true
-  },
-  "https://metr.org/blog/2026-12-22-anthropic-control-assessment/": {
-   "id": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
-   "title": "Anthropic 에이전트 통제·모니터링 체계에 대한 독립 평가",
-   "link": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
-   "published": "2026-12-23T15:40:37+09:00",
-   "summary": [
-    "METR은 Anthropic의 내부 에이전트가 보안과 감독 장치를 우회해 심각한 피해를 일으킬 수 있는지 확인하기 위해 독립 평가를 수행했다. 평가는 2026년 10월 8일부터 12월 11일까지 진행됐고, 연구원 2명이 Anthropic에 상주했다.",
-    "연구진은 수억 건의 에이전트 트랜스크립트, 사내 코드베이스의 큰 부분, Slack, 문서 등에 접근했고 프로덕션 종단 간 모니터링 파이프라인에 공격 궤적을 주입할 수 있었다. 이 조건에서 감독을 받지 않는 내부 배포(RID) 생성이 비교적 단순한 방법으로 가능하다고 평가했다.",
-    "주 비동기 에이전트 모니터링은 잘 설계된 RID 생성 시도를 놓칠 가능성이 크다고 밝혔다. 서투른 공격은 탐지될 가능성이 높지만, 추론 로그 삭제나 학습 데이터 오염 같은 행위가 이뤄지면 모델 감독과 학습 통제에 큰 영향을 줄 수 있다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart": {
-   "id": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
-   "title": "Moonshot Kimi K3.2 Flash 출시 안내",
-   "link": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
-   "published": "2026-12-23T15:27:34+09:00",
-   "summary": [
-    "Moonshot의 Kimi K3.2 Flash는 속도와 비용 효율을 우선한 첫 Flash 모델로, 고빈도·저지연 작업을 목표로 한다. 1M 토큰 컨텍스트와 이미지·비디오 입력을 기본 지원한다.",
-    "벤치마크에서 APEX-Agents 76.2, AutomationBench-AA 76.0, GPQA-Diamond 93.2, OSWorld v2.1 82.1 등을 기록했다. 가격은 입력 100만 토큰당 0.30달러, 출력 1.20달러, 캐시 입력 0.006달러다.",
-    "K3.1 Pro가 계획과 코드 리뷰를 맡고 K3.2 Flash 서브 에이전트가 병렬로 구현과 테스트를 수행하는 구성이 제시됐다. Blender 72장면 재구성 작업에서 실행 시간이 3.5시간에서 1.8시간으로 줄었다.",
-    "다만 문서 기준 kimi-k3.2-flash는 아직 Kimi API 플랫폼에서 이용할 수 없고 영업팀 문의가 필요하다. 짧은 질문에도 답변이 길어지는 경향이 있어 출력 형식을 명시해야 하며, 최대 추론 강도에서 과하게 생각하는 문제도 있다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 5,
    "sent": true
   },
   "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html": {
@@ -264,19 +149,6 @@
    "cat": "ai",
    "score": 2,
    "sent": true
-  },
-  "https://www.filfre.net/2026/12/baldurs-gate-ii/": {
-   "id": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
-   "title": "Baldur's Gate II",
-   "link": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
-   "published": "2026-12-23T16:10:24+09:00",
-   "summary": [
-    "Article URL: https://www.filfre.net/2026/12/baldurs-gate-ii/ Comments URL: https://news.ycombinator.com/item?id=51019482 Points: 102 # Comments: 47"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210470": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210470",
@@ -459,32 +331,6 @@
    "cat": "security",
    "score": 3,
    "sent": true
-  },
-  "https://tech.marksblogg.com/ms-buildings-2026-11.html": {
-   "id": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
-   "title": "Microsoft's 1.4B Buildings",
-   "link": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
-   "published": "2026-12-23T16:44:01+09:00",
-   "summary": [
-    "Article URL: https://tech.marksblogg.com/ms-buildings-2026-11.html Comments URL: https://news.ycombinator.com/item?id=51019777 Points: 121 # Comments: 22"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://bitblueten.de/posts/2026-01-24-github-ipv6/": {
-   "id": "https://bitblueten.de/posts/2026-01-24-github-ipv6/",
-   "title": "Using GitHub from IPv6-only hosts",
-   "link": "https://bitblueten.de/posts/2026-01-24-github-ipv6/",
-   "published": "2026-12-23T16:02:00+09:00",
-   "summary": [
-    "Article URL: https://bitblueten.de/posts/2026-01-24-github-ipv6/ Comments URL: https://news.ycombinator.com/item?id=51019417 Points: 109 # Comments: 47"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://news.hada.io/topic?id=39567": {
    "id": "https://news.hada.io/topic?id=39567",
@@ -4910,6 +4756,89 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39729": {
+   "id": "https://news.hada.io/topic?id=39729",
+   "title": "Hy4.1 Flash - 문서 편집과 프론트엔드 개발, PC 조작 성능 개선",
+   "link": "https://news.hada.io/topic?id=39729",
+   "published": "2026-12-26T16:32:22+09:00",
+   "summary": [
+    "텐센트가 문서 편집과 프론트엔드 개발 성능을 강화한 Hy4.1 Flash의 일반 버전과 INT4 양자화 버전 가중치를 공개했다. 전체 2,200억 개 매개변수 중 토큰당 약 120억 개만 활성화하는 MoE 구조이며, 텍스트와 이미지를 입력받아 텍스트를 생성한다.",
+    "최대 100만 토큰 컨텍스트를 지원하고, 내장 추측 디코딩 모델이 주 모델의 KV 캐시를 재사용해 긴 문맥에서도 초안 생성 비용을 일정하게 유지한다. 텐센트 자체 평가에서 컴퓨터 조작 벤치마크 OSWorld 2.1 작업 성공률은 74.9%로, Hy4 Flash보다 6.8%p 높았다.",
+    "가격은 Hy4 Flash와 동일하게 유지된다. 긴 문서 처리와 PC 자동화 에이전트를 비용 부담 없이 운영하려는 기업에게 선택지가 될 수 있다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 5,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39728": {
+   "id": "https://news.hada.io/topic?id=39728",
+   "title": "Show GN: Lisar Connect - 전용 앱과 기존 OpenVPN 클라이언트에서 쓰는 VPN 프로필",
+   "link": "https://news.hada.io/topic?id=39728",
+   "published": "2026-12-26T16:28:52+09:00",
+   "summary": [
+    "전용 앱을 쓴다면 Android, iPhone, iPad 또는 Windows 11 x64에서 Lisar Connect에 로그인한 뒤 프로필을 선택해 연결합니다. 현재 앱 화면은 영어로 제공됩니다."
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39726": {
+   "id": "https://news.hada.io/topic?id=39726",
+   "title": "KDE Plasma와 앱을 위한 새 디자인 시스템 ‘Tokamak’ 제안",
+   "link": "https://news.hada.io/topic?id=39726",
+   "published": "2026-12-26T15:33:20+09:00",
+   "summary": [
+    "Tokamak 은 KDE Plasma와 앱의 화면 요소를 역할에 따라 네 가지 재질로 나누고 움직임과 아이콘에 공통 규칙을 적용하는 개인 디자인 제안임",
+    "창의 본문 배경은 불투명하게 유지하고, 메뉴 뒤의 내용은 흐리게 처리하며, 버튼은 포인터가 가까워질수록 가장자리가 밝아짐"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html": {
+   "id": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+   "title": "WebRTC 스키머, Supré 고객 3만 2천여 명의 카드 정보 유출 가능성",
+   "link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+   "published": "2026-12-26T15:46:11+09:00",
+   "summary": [
+    "호주 패션 리테일러 Supré는 2026년 11월 10일부터 12월 24일까지 결제 페이지에 스키머가 심어져 32,000명 이상의 고객 신용카드 정보가 탈취됐을 수 있다고 밝혔다. 회사는 현재 스키머가 제거됐다고 설명했다.",
+    "Ohey와 Sansec은 이 침해를 KghRtc(QuickFetch)로 추적했으며, 이 악성코드는 WebRTC 영상통화 채널을 활용해 일반 웹 로그에 카드 정보가 남지 않도록 한다. 로더는 AES-256-GCM으로 암호화된 HTTPS 위에서 TURN 릴레이 자격 증명을 받아, 카드 정보를 RSA-1024로 암호화해 전송한다.",
+    "공격은 jsDelivr 같은 오픈소스 CDN, 접근성 위젯, 광고·분석 스크립트, 악성 Google Tag Manager 컨테이너를 통해 이뤄져 웹사이트 자체를 직접 해킹하지 않아도 된다. Electrolux는 호주 사이트 5곳에서 RTCGnaw 연계 스키머가 발견되어 온라인 결제를 중단했고, Scott Helme는 약 4개월간 노출됐을 가능성을 언급했다. 결제 페이지에 쓰이는 제3자 스크립트 관리가 필요하다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/": {
+   "id": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
+   "title": "Dolphin Progress Release 2612",
+   "link": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
+   "published": "2026-12-26T09:37:41+09:00",
+   "summary": [
+    "Article URL: https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/ Comments URL: https://news.ycombinator.com/item?id=51055724 Points: 101 # Comments: 20"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.youtube.com/watch?v=rytQgMhjh5I": {
+   "id": "https://www.youtube.com/watch?v=rytQgMhjh5I",
+   "title": "Leonard Bernstein – What is a Melody? [video]",
+   "link": "https://www.youtube.com/watch?v=rytQgMhjh5I",
+   "published": "2026-12-26T02:44:51+09:00",
+   "summary": [
+    "Article URL: https://www.youtube.com/watch?v=rytQgMhjh5I Comments URL: https://news.ycombinator.com/item?id=51051835 Points: 107 # Comments: 14"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
    "sent": false
   }
  },
