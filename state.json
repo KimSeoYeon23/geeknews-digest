@@ -1,110 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=39556": {
-   "id": "https://news.hada.io/topic?id=39556",
-   "title": "Show GN: SETO - 내가 쓰는 버전이 어떤 취약점에 걸리는지 보여주는 표",
-   "link": "https://news.hada.io/topic?id=39556",
-   "published": "2026-12-23T18:25:46+09:00",
-   "summary": [
-    "기존에는 사용 중인 라이브러리나 도구 버전에 알려진 취약점이 있는지, 어느 버전으로 올려야 하는지 한눈에 확인하기 어려웠다. SETO는 이 문제를 해결하려고 만든 취약점 조회 도구다.",
-    "npm, Maven, PyPI, Go 등 라이브러리부터 언어, 데이터베이스, 인프라 도구까지 총 928개 취약점을 다루며, 취약점마다 CVSS 심각도, EPSS(악용 확률), CISA KEV(실제 공격 사용 여부)를 표시한다. 예를 들어 Next.js를 열면 버전별 취약점 수와 심각도를 표로 볼 수 있고, 버전을 누르면 취약점 목록과 이동할 수 있는 버전이 나온다.",
-    "취약점 제목과 요약은 한국어 기계 번역으로 제공되며 원문도 함께 볼 수 있다. 로그인 없이 바로 사용할 수 있어 개발자가 의존성 업그레이드 우선순위를 정할 때 참고하기 좋다."
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39555": {
-   "id": "https://news.hada.io/topic?id=39555",
-   "title": "Show GN: ops-harness - 여러 프로젝트를 한곳에서 관리하고, AI 에이전트가 맞는 프로젝트를 찾아 작업을 이어 ...",
-   "link": "https://news.hada.io/topic?id=39555",
-   "published": "2026-12-23T18:05:37+09:00",
-   "summary": [
-    "여러 프로젝트를 폴더 하나(허브)에 등록해 두고 Claude Code나 Codex로 이어서 작업하는 도구입니다. 허브에서 에이전트를 열고 할 일을 말하면, 에이전트가 등록 정보를 보고 맞는 프로젝트를 찾아줍니다. [주요 기능] 세션을 마무리하면 현재 상태, 결정, 작업 기록이 프로젝트 안의 Markdown 파일 세 개에 남습니다. Claude Code로 하던 일을 Codex가 이어받을 수 있고, 반대도 됩니다. 마무리할 때 사용자가 바로잡은 점이나 되풀이된 실패를 규칙으로 남길지 묻습니다. 승인하면 규칙이 되고, 이 기능은 끌 수 있습니다. 스킬 …"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39554": {
-   "id": "https://news.hada.io/topic?id=39554",
-   "title": "Mistral, 월 74.99달러에 Vibe 사용량을 Pro의 5배로 늘린 Max 요금제 출시",
-   "link": "https://news.hada.io/topic?id=39554",
-   "published": "2026-12-23T17:31:54+09:00",
-   "summary": [
-    "AI 에이전트 Vibe를 하루 종일 쓰는 이용자를 겨냥해 Mistral이 월 74.99달러짜리 Max 요금제를 새로 출시했다. 기존 Pro는 월 14.99달러다.",
-    "Max의 Vibe 사용량은 Pro의 5배이며 CLI, IDE, 웹 어디서나 쓸 수 있다. 요금도 약 5배 수준이다.",
-    "Max는 Pro보다 응답 속도가 빠르고 사용량이 몰리는 시간대에도 우선 접속할 수 있다. Pro의 모든 기능을 포함하며, 두 요금제 모두 Mistral 5 Flash와 Nano 모델을 지원한다.",
-    "메시지, 웹 검색, 이미지 생성 한도는 Pro와 Max가 동일하다. 따라서 추가 비용은 주로 Vibe 에이전트 사용량과 속도, 접속 우선순위에 대한 대가로 볼 수 있다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html": {
-   "id": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
-   "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
-   "link": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
-   "published": "2026-12-23T17:21:46+09:00",
-   "summary": [
-    "현재 기록된 채팅을 나중에 양자 컴퓨터로 해독할 수 있다는 위험에 대비하기 위해, 메타는 WhatsApp 1:1 대화의 종단 간 암호화에 양자 내성 보호를 더하기 시작했다고 발표했다.",
-    "이번 방식은 기존 암호화에 새 양자 내성 알고리즘을 얹는 하이브리드 구조로, 공격자는 두 알고리즘을 모두 깨야 한다. 모바일과 웹의 1:1 메시지가 먼저 적용되며, 나머지 서비스와 플랫폼은 2027년 상반기에 확대될 예정이다.",
-    "WhatsApp 측은 별도 설정이나 초기화가 필요 없다고 밝혔다. 다만 적용된 앱 버전과 적용 대화 수는 공개하지 않았고, WABetaInfo는 Android 베타 2.26.49.2에서 양자 보호 아이콘을 확인했지만 아직 베타 테스트용으로 제공되지는 않는다고 전했다.",
-    "메타는 전사 보호 작업을 2027년 말까지 마무리하고 중요 시스템부터 처리한다는 계획이다. 암호화 키 교환과 전자서명 등 인증 체계 전반에 걸친 작업이며, 사용자는 앱을 최신으로 유지하더라도 특정 대화가 보호되는지는 확인하기 어렵다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html": {
-   "id": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
-   "title": "Ivanti 침해 공격자, 자신이 만든 앱 시크릿으로 Microsoft 테넌트에 로그인",
-   "link": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
-   "published": "2026-12-23T17:06:55+09:00",
-   "summary": [
-    "Ivanti 클라우드 서비스 데스크에서 탈취한 자격 증명으로 고객의 Microsoft 환경에 접근한 공격자들이, 같은 테넌트의 다른 애플리케이션에 클라이언트 시크릿과 인증서를 추가한 뒤 이를 이용해 다시 로그인한 것으로 확인됐다. 원래 자격 증명만 교체해서는 공격자의 재침입을 막기 어렵다는 뜻이다.",
-    "Microsoft는 2025년 12월 18일부터 21일 사이 여러 테넌트에서 시크릿 추가가 성공했다고 밝혔다. 일부 시크릿은 2028년 12월까지, 인증서는 2027년 1월까지 유효하게 설정됐다. 일부 환경에서는 Storm-3429 그룹이 Azure 스토리지 계정 키와 AKS 관리자 자격 증명을 가져간 것으로 보고됐다.",
-    "Ivanti는 자격 증명을 저장한 데이터베이스가 접근당한 사실을 확인하고 ITSM과 IT 자산 관리 클라우드 환경을 일시 중단했다. Obsidian Security는 약 1분간 3개 조직에서 4건의 로그인 성공을 기록했고, 이후 조직들이 침해된 앱을 비활성화하자 모든 로그인이 실패했다.",
-    "고객은 조회 기간인 12월 17일 이후 앱에 승인되지 않은 자격 증명이 추가되지 않았는지 점검해야 한다. 메일함에서 비밀번호, VPN, API 키 같은 단어를 검색해 읽힌 메시지도 확인하고, 이미 노출된 시크릿은 회전해야 한다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/": {
-   "id": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
-   "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
-   "link": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
-   "published": "2026-12-23T17:30:49+09:00",
-   "summary": [
-    "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history. [...]"
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 2,
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html": {
-   "id": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
-   "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
-   "link": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
-   "published": "2026-12-23T19:00:46+09:00",
-   "summary": [
-    "ScyllaDB 클라우드(Scylla Cloud) 침입 공격자는 인터넷에 노출된 내부 Jenkins 빌드 상태 조회 도구의 SSRF 취약점으로 Jenkins 관리자 토큰을 탈취했다. 이후 Jenkins 스크립트 콘솔로 빌드 서버에 저장된 자격증명을 일괄 복호화했고, 약 17시간 뒤 운영용 액세스 키로 고객 클러스터를 관리하는 컨트롤 플레인에 접근했다.",
-    "공격자는 방화벽 규칙을 추가해 11개 고객 클러스터의 데이터를 읽었고, 일부 클러스터에서는 데이터 외부 유출 흔적이 네트워크 측정으로 확인됐다. 회사는 금요일 오전 사고를 선언하고 컨트롤 플레인을 오프라인으로 전환해 모든 비밀 값을 교체했다.",
-    "NebuSec 포렌식에 따르면 토요일에 공격자가 삭제되지 않은 다른 사본으로 재침입했다. 자격증명을 서버에서 지워도 발급 서비스가 이를 폐기하지 않으면 여전히 유효하며, 회사가 해당 AWS 역할의 접근 주체를 제한하자 새 세션 생성이 실패했다. 마지막으로 확인된 접근 시각은 UTC 18:52다.",
-    "실무적으로는 유출 자격증명을 소스나 서버에서 삭제하는 것만으로는 부족하고 발급 측 폐기와 순환이 필수라는 점을 보여준다. 내부 도구의 인터넷 노출과 CI 서버 토큰 관리도 함께 점검해야 한다. 회사는 자체 설치형 ScyllaDB 소프트웨어는 이번 사고 범위가 아니라고 밝혔다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
   "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/": {
    "id": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
    "title": "Financial services giant Voya discloses data breach affecting advisors",
@@ -119,35 +14,6 @@
    "source": "Bleeping",
    "cat": "security",
    "score": 4,
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/": {
-   "id": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
-   "title": "ServiceNow AI 플랫폼 제로데이 공격 악용…즉시 패치 촉구",
-   "link": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
-   "published": "2026-12-23T18:34:17+09:00",
-   "summary": [
-    "ServiceNow는 AI Platform의 심각도 높은 제로데이 취약점 CVE-2026-138442를 패치하라고 고객에게 경고했다. 이 샌드박스 탈출 결함은 인증되지 않은 공격자가 스크립트 샌드박스 제한을 우회해 임의 코드를 실행하게 할 수 있다.",
-    "회사는 패치 전에 공격자가 이 취약점을 제한적으로 악용한 사실을 탐지했다고 밝혔다. 호스팅 인스턴스에는 업데이트를 이미 배포했으며, 자체 호스팅 고객과 파트너에게는 패치 제공과 즉시 적용을 권고했다.",
-    "미국 CISA는 이 취약점을 실제 악용 목록(KEV)에 추가하고 연방기관에 금요일까지 조치를 지시했다. 민간에도 우선 패치를 요청했으며, 관련 지침인 BOD 26-04는 연방 기관에 적용된다.",
-    "ServiceNow는 2024년 CVE-2024-4879 등 3개 취약점 연쇄 공격과 올해 7월 CVE-2026-6875 악용 이력이 있어 보안 결함이 반복되고 있다. 자체 호스팅 환경을 운영하는 기업은 즉시 패치 여부를 확인해야 한다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://news.ycombinator.com/item?id=51019938": {
-   "id": "https://news.ycombinator.com/item?id=51019938",
-   "title": "Tell HN: Claude Is Stopping My Everything",
-   "link": "https://news.ycombinator.com/item?id=51019938",
-   "published": "2026-12-23T17:07:08+09:00",
-   "summary": [
-    "Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by the track. I'm annoyed enough to now explore open weight models, which I wasn't doing earlier. I have a protocol that I've developed. I have a board that I've developed. Claude will no longer allow me, as the developer of my protocol to fuzz my protocol, my board, across all models. Ther…"
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 2,
    "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210470": {
@@ -209,19 +75,6 @@
    "cat": null,
    "score": 0,
    "sent": false
-  },
-  "https://news.ycombinator.com/item?id=51020354": {
-   "id": "https://news.ycombinator.com/item?id=51020354",
-   "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-   "link": "https://news.ycombinator.com/item?id=51020354",
-   "published": "2026-12-23T17:57:45+09:00",
-   "summary": [
-    "I suspect that within a decade or two, AI could very well become the primary interface we have with technology. All desktop programs, mobile apps, and most of the web will be subsumed by the direct use of AI for everything. AI will become the OS, and the OS will become an AI model that speaks machine language on one side and human language on the other side. It'll be more than just the everything…"
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
   },
   "https://news.hada.io/topic?id=39561": {
    "id": "https://news.hada.io/topic?id=39561",
@@ -501,19 +354,6 @@
    "published": "2026-12-23T22:18:34+09:00",
    "summary": [
     "Article URL: https://github.com/minimaxir/hacker-news-undocumented Comments URL: https://news.ycombinator.com/item?id=51022690 Points: 278 # Comments: 79"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/": {
-   "id": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/",
-   "title": "The PhD System in Mathematics",
-   "link": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/",
-   "published": "2026-12-23T18:36:47+09:00",
-   "summary": [
-    "Article URL: https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/ Comments URL: https://news.ycombinator.com/item?id=51020661 Points: 111 # Comments: 51"
    ],
    "source": "HN",
    "cat": null,
@@ -4839,6 +4679,101 @@
    "source": "HN",
    "cat": null,
    "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39730": {
+   "id": "https://news.hada.io/topic?id=39730",
+   "title": "6년간 만든 Ruby 컴파일러를 AI에 맡겨 Rust로 다시 썼다",
+   "link": "https://news.hada.io/topic?id=39730",
+   "published": "2026-12-26T18:33:19+09:00",
+   "summary": [
+    "Natalie는 손으로 짠 Ruby 컴파일러로, 아무도 쓰지 않는다면 코드의 의미가 없다는 판단에 따라 사람들이 실제로 쓸 수 있게 만드는 일을 우선하기로 했다. 개발자는 Claude가 자신보다 디버깅을 잘하는 것을 보고 한동안 개발을 쉬었지만, AI를 활용해 기능을 빠르게 추가하는 과정에서 다시 재미를 찾았다고 밝혔다.",
+    "Codex를 이용해 기존 C++ 구현을 Rust로 다시 작성했으며, 이 과정에서 기존 구현의 여러 오류와 성능 문제를 고치고 Ruby 호환성을 높였다.",
+    "Natalie는 Ruby 앱을 미리 컴파일해 Ruby 런타임을 따로 설치하지 않아도 되는 실행 파일로 만드는 것이 특징이다. Bundler와 Sinatra 등을 지원 대상으로 언급했으나, 원문이 일부만 제공되어 구체적인 버전과 성능 수치는 확인되지 않는다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html": {
+   "id": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+   "title": "Nexi 침해사고로 약 42,000건 거래의 카드 정보 노출…일부 CVV 포함",
+   "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+   "published": "2026-12-26T17:47:44+09:00",
+   "summary": [
+    "이탈리아 결제 기업 Nexi가 시스템에 대한 무단 접근을 탐지했다고 밝혔으며, 공격자가 제한된 수의 고객에 대한 카드 정보 등 결제 거래 데이터를 탈취했다. 사고는 2026년 12월 10일 탐지됐다.",
+    "일부 사례에서는 카드 검증값(CVV)이 노출됐고, 극소수 건에서는 고객 연락처까지 유출됐다. Nexi는 앱 알림과 생체인증 같은 강력한 결제 인증 절차 때문에 유출된 정보만으로는 해당 거래를 완료할 수 없다고 설명했다.",
+    "12월 25일 후속 공지에서 영향 범위는 약 42,000건의 거래로, 연간 약 420억 건을 처리하는 Nexi 그룹 전체의 0.0001%에 해당한다고 밝혔다. 회사는 결제 제휴사와 영향받은 고객에게 알리고 사기 탐지와 모니터링을 강화했으며, 이탈리아 개인정보 감독기관에도 통지했다.",
+    "고객에게는 의심스러운 거래를 발견하면 즉시 발급 은행에 신고하라고 권고했다."
+   ],
+   "source": "THN",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210503": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210503",
+   "title": "주식교육 플랫폼 ‘나주다 스쿨’ 해킹…회원 7,017명 개인정보 유출",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210503",
+   "published": "2026-12-26T18:07:00+09:00",
+   "summary": [
+    "온라인 주식·금융교육 플랫폼 ‘나주다 스쿨’을 운영하는 나인뷰가 외부 해킹으로 회원 7,017명의 개인정보가 유출된 사실을 공지했다. 공격자는 12월 17일 22시 35분부터 18일 11시 사이 홈페이지 강좌 게시판 검색 기능의 보안 취약점을 악용해 회원 데이터베이스를 무단 조회했다.",
+    "유출 항목은 이름, 아이디, 닉네임, 이메일, 생년월일, 회원번호, 가입·최근 로그인 일시, 회원 등급, 탈퇴 및 구매 여부 등 12개이며, 2022년부터 2026년까지 수집한 현금영수증 발급용 연락처 7,055건도 포함됐다. 비밀번호, 카드번호, 자동결제 정보, 계좌정보와 주민등록번호는 유출되지 않았다고 회사는 밝혔다.",
+    "나인뷰는 취약점을 차단하고 동일 유형의 홈페이지 코드 198곳을 전수점검했으며, DB 접근 권한 축소와 비밀번호 교체, Tor 접속 차단 등을 진행했다. 다만 취약점의 구체적 유형과 최초 인지 시점은 공개하지 않았다.",
+    "투자교육 회원을 노린 리딩방 초대, 수강료 환불 사칭 등 금융사기가 우려되므로 회원은 비밀번호를 바꾸고 이메일 이중인증을 설정해야 한다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210502": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210502",
+   "title": "중원대학교 학사시스템 해킹…주민등록번호·계좌번호·보호자 정보 유출 추정",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210502",
+   "published": "2026-12-26T18:03:57+09:00",
+   "summary": [
+    "중원대학교가 외부 해킹으로 학사 데이터베이스에 보관된 개인정보가 유출된 것으로 추정된다고 밝혔다. 대학 측은 12월 22일 오전 10시 37분 학사 DB 접근 기록을 점검하던 중 외부 서버에서 개인정보를 조회한 흔적을 발견했다.",
+    "유출 가능성이 있는 항목은 이름, 주민등록번호, 휴대전화번호, 일반전화번호, 이메일, 주소, 계좌번호, 보호자 정보(이름·관계·전화번호), 사진, 아이디, 비밀번호 등이다. 학교는 24일 총장 명의의 안내문과 사과문을 게시했다.",
+    "대학은 공격자 IP와 관련 시스템의 통신을 차단하고 로그를 확보해 원인을 조사 중이며, 교육부와 개인정보보호위원회에 신고했다. 다만 공격 시점, 침투 경로, 실제 유출 여부와 피해 인원, 비밀번호 암호화 여부는 공개되지 않았다.",
+    "구성원에게는 통합정보시스템과 포털 비밀번호, 동일 비밀번호를 쓰는 외부 서비스의 비밀번호를 교체하고, 기관을 사칭한 전화와 문자에 주의하며 명의도용방지서비스로 휴대전화 개통 여부를 확인하라고 권고했다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210501": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210501",
+   "title": "교육부, 전국 대학에 긴급 보안권고…연세대·경희대 잇단 해킹에 악성 해외 IP 차단 요청",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210501",
+   "published": "2026-12-26T18:00:33+09:00",
+   "summary": [
+    "연세대와 경희대 등 국내 대학을 겨냥한 사이버 공격이 잇따르자 교육부가 12월 25일 밤 전국 대학과 한국대학교육협의회에 공격에 악용된 해외 IP의 접속을 제한하도록 긴급 권고했다. 수도권 주요 대학에서 해외 IP를 이용한 랜섬웨어와 웹셸 공격이 확인된 데 따른 조치다.",
+    "연세대는 24일 대표 홈페이지에 대한 비정상 접근을 확인했고 금전을 요구하는 협박 메일과 일부 개인정보 유출 가능성이 제기됐다. 경희대는 11일 포털과 학사시스템 인포21에 비인가 접근이 있었고, 주민등록번호와 외국인등록번호, 암호화된 비밀번호 등이 유출됐다.",
+    "숭실대는 NHN클라우드 침해사고로 3만1,718명의 개인정보가 유출됐고, 네이버클라우드 침해사고에서는 국내 최소 40개 대학의 인프라 이용 이력이 확인됐다. 다만 이 사고와 연세대 등 해킹의 직접적 연관성은 확인되지 않았다.",
+    "해외 IP 차단은 국내 서버나 VPN, 탈취된 정상 계정을 이용한 공격을 막지 못한다. 교육부와 KISA는 웹 취약점, 관리자 계정, 위탁업체 보안, 클라우드 인증정보와 백업 체계를 종합 점검해야 한다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210500": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210500",
+   "title": "[단독] 카카오 자회사 디케이테크인 또 해킹…스마트민원행정·마을방송 관리자 비밀번호 유출",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210500",
+   "published": "2026-12-26T17:54:23+09:00",
+   "summary": [
+    "카카오 IT 자회사 디케이테크인이 외부 공격으로 스마트민원행정 시연용 서비스와 스마트마을방송 관리자 시스템의 개인정보가 유출된 사실을 12월 21일 확인하고 24일 공지했다. 지난 11월 카카오워크 침해사고 이후 약 한 달 만에 다시 발생한 사고다.",
+    "스마트민원행정 시연용에서는 이름, 생년월일, 휴대전화번호, 카카오톡 채널 이용자 식별값, 지역 정보가 유출됐다. 스마트마을방송 관리자 시스템에서는 성명, 아이디, 이메일, 휴대전화번호, 부서, 직위, 비밀번호와 일부 관리자의 권한그룹 정보가 유출됐다.",
+    "스마트마을방송은 양평군과 공동 개발해 재난과 행정정보 전달에 쓰이는 서비스라서 관리자 계정 도용과 공공기관 사칭 공격 우려가 크다. 회사는 무단 접근 경로를 차단하고 관리자 비밀번호 교체와 접속·방송 설정 변경 이력 점검을 권고했다.",
+    "다만 정확한 공격 시점과 침투 경로, 피해 인원, 비밀번호 암호화 여부, 신고 현황은 공개되지 않았다. 실제 운영 중인 민원 시스템의 침해 여부도 확인되지 않아 전사적 보안 점검이 요구된다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
    "sent": false
   }
  },
