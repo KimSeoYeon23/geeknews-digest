@@ -1,123 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=39567": {
-   "id": "https://news.hada.io/topic?id=39567",
-   "title": "‘쓰라린 교훈’은 지금도 계속된다",
-   "link": "https://news.hada.io/topic?id=39567",
-   "published": "2026-12-24T00:35:19+09:00",
-   "summary": [
-    "AI 모델이 빠르게 발전할수록, 지금의 약점을 보완하려고 설계한 에이전트 작업 절차가 다음 세대 모델의 성능을 오히려 제한할 수 있다는 주장이 제기되었습니다. 이 글은 덜어낼 대상이 모델에 사고 방식을 지시하는 절차라고 봅니다.",
-    "OpenAI와 Anthropic의 자체 측정에서 2026년 들어 사전학습 손실이 더 빠르게 줄었고, 몇 달 전까지 거의 불가능했던 신경망 가중치 복구 능력도 등장했다고 전합니다.",
-    "Freehand 실험에서는 Bash만 도구로 제공한 간소한 실행 환경이 최상위 모델을 쓴 11개 설정 모두에서 개발사 실행 환경보다 높은 점수를 냈고, 비용도 45% 줄었습니다. 실무에서는 복잡한 에이전트 하네스를 점검하고 단순화할 필요가 있다는 시사점이 나옵니다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39566": {
-   "id": "https://news.hada.io/topic?id=39566",
-   "title": "Ask HN: ‘AI 안전과 가드레일’은 결국 우리를 디스토피아로 이끌까?",
-   "link": "https://news.hada.io/topic?id=39566",
-   "published": "2026-12-23T23:36:28+09:00",
-   "summary": [
-    "앞으로 10~20년 안에 AI가 우리가 기술과 상호작용하는 주된 인터페이스 가 되고, 데스크톱 프로그램과 모바일 앱, 웹의 상당 부분을 대체할 수 있음",
-    "인간의 언어와 기계어를 잇는 AI 모델 자체가 운영체제가 되어 별도 앱 없이 메시지 전송부터 결제와 은행 업무까지 모든 상호작용을 중개하는 세상"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39565": {
-   "id": "https://news.hada.io/topic?id=39565",
-   "title": "UTM 5, macOS 27의 Apple Virtualization에서 스냅샷과 일회용 VM 지원",
-   "link": "https://news.hada.io/topic?id=39565",
-   "published": "2026-12-23T23:33:28+09:00",
-   "summary": [
-    "UTM 5에서는 macOS 27의 Apple Virtualization으로 실행하는 가상 머신(VM)의 상태를 스냅샷 으로 저장하고 나중에 그 시점으로 되돌릴 수 있음",
-    "같은 환경에서 변경 사항을 저장하지 않고 실행 하는 옵션을 선택하면 VM을 종료할 때 해당 세션의 변경 사항을 버릴 수 있음"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=39564": {
-   "id": "https://news.hada.io/topic?id=39564",
-   "title": "Microsoft의 건물 윤곽선 데이터 14억 건을 분석해 보니",
-   "link": "https://news.hada.io/topic?id=39564",
-   "published": "2026-12-23T23:19:00+09:00",
-   "summary": [
-    "Microsoft가 위성 사진과 항공 사진을 머신러닝으로 분석해 공개한 약 14억 건의 건물 윤곽선 데이터를 DuckDB와 QGIS로 분석한 글입니다. 전 세계 건물은 약 27억 5,000만 동으로 추산되는 반면 OpenStreetMap에는 약 6억 6,000만 동만 등록되어 있습니다.",
-    "월간 기여자 5만 명이 모두 건물만 그려도 1인당 약 4만 1,000동을 맡아야 하는 규모라는 점을 짚습니다. 이는 자동 데이터를 활용한 지도 보완의 필요성을 보여줍니다.",
-    "Microsoft의 2026년 11월판 데이터에는 한국, 북한, 중국 본토, 대만, 홍콩, 마카오, 뉴질랜드의 건물 정보가 한 건도 없었습니다. 에스토니아에서는 폐쇄된 군용 활주로를 건물로 인식하면서 인근 아파트는 놓치는 오류도 확인되어, 데이터 품질을 검증해야 한다는 시사점을 줍니다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html": {
-   "id": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
-   "title": "Grafana, 뷰어도 임의 코드 실행 가능한 SQL 표현식 치명적 결함 패치",
-   "link": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
-   "published": "2026-12-24T00:43:25+09:00",
-   "summary": [
-    "Grafana Labs가 모니터링·대시보드 소프트웨어 Grafana에서 서버 충돌과 Grafana 프로세스 권한의 임의 코드 실행으로 이어질 수 있는 치명적 취약점을 패치했습니다. 추적 번호는 CVE-2026-142621이며 CVSS 점수는 9.2입니다.",
-    "결함은 데이터 소스 쿼리 결과에 서버에서 SQL을 실행하는 SQL Expressions 기능의 경쟁 조건(race condition)입니다. Grafana 13.1.0에서는 기본 활성화되어 있고, 이전 버전은 sqlExpressions 토글을 켠 경우에만 취약합니다.",
-    "Viewer 권한 사용자와 익명 Viewer 접근이 허용된 설치에서 계정 없이 접근한 방문자도 공격 대상이 될 수 있습니다. 업데이트가 어려우면 sqlExpressions 기능 토글을 false로 설정하라고 권고되며, 12.1~12.3 라인은 패치 대상에서 빠져 업그레이드가 필요합니다. CISA는 현재 악용 사례가 확인되지 않았다고 밝혔습니다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html": {
-   "id": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
-   "title": "공격자, AI로 게임·소프트웨어 다운로드 사이트 5곳을 장악해 윈도우 악성코드 유포",
-   "link": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
-   "published": "2026-12-24T00:29:06+09:00",
-   "summary": [
-    "러시아어를 사용하는 공격자가 AI 기반 침투 테스트 도구 PentestCode를 활용해 게임과 소프트웨어 다운로드 사이트 5곳을 침해했습니다. 대상은 Vimm's Lair, MyRealGames, Ziperto, Windows10Download, ETS2World이며, 전체적으로는 36개 도메인을 노린 활동입니다.",
-    "공격자는 다운로드 링크를 자신의 Windows 실행 파일로 바꿔 원격 접근 악성코드를 퍼뜨렸습니다. Vimm's Lair에서는 관리자 코드의 SQL 인젝션과 7-Zip 옵션 인젝션을 이용해 게임 아카이브 59개를 교체했고, 모든 게임 페이지에 스크립트를 삽입했습니다.",
-    "Ziperto는 WP Rocket의 원격 코드 실행 취약점(CVE-2026-125812, CVSS 9.8)으로 게시글 18,792개의 링크를 바꿨습니다. Censys는 공격자 인프라에서 3,060개 이상의 파일이 공개된 상태로 발견되어 캠페인이 드러났다고 밝혔으며, 다운로드 사이트 이용자는 설치 파일 출처를 반드시 확인해야 합니다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/": {
-   "id": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
-   "title": "InfraTrust, 악용되는 네트워크 장비 취약점과 AI 기반 공격 경고",
-   "link": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
-   "published": "2026-12-24T00:00:10+09:00",
-   "summary": [
-    "Eclypsium의 12월 InfraTrust 보고서는 Fortinet, F5, Cisco, Palo Alto Networks 등 네트워크 장비를 노리는 공격을 경고했습니다. 위협 행위자들이 AI 에이전트를 활용해 취약점을 점점 더 빠르게 악용하고 있다는 분석입니다.",
-    "11월 20일부터 12월 15일까지 18개 인프라 벤더가 낸 141건의 보안 권고를 집계했으며, 여기에는 4,499개의 취약점이 포함됩니다. 이 중 49건은 치명적 등급이고 92건은 인증 없이 원격에서 악용 가능합니다.",
-    "12월 16일 CISA KEV 카탈로그에 추가된 22개 취약점 중 15개는 이탈리아 CSIRT가 AI 에이전트 공격에 쓰인 것으로 먼저 확인한 항목입니다. 우선 패치 대상으로는 FortiManager/FortiAnalyzer, F5 BIG-IP APM, Cisco ASA/FTD, Citrix NetScaler, PAN-OS 등이 꼽혔으며, 관리 패널을 인터넷에서 분리하라고 권고합니다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://huggingface.co/zai-org/GLM-5.4": {
-   "id": "https://huggingface.co/zai-org/GLM-5.4",
-   "title": "GLM-5.4 가중치 공개",
-   "link": "https://huggingface.co/zai-org/GLM-5.4",
-   "published": "2026-12-23T23:42:01+09:00",
-   "summary": [
-    "Z.ai(zai-org)의 GLM-5.4 모델 가중치가 Hugging Face에 공개되었고, 해커뉴스에서 121점을 얻으며 22개의 댓글이 달렸습니다. 원문 본문은 모델 설정과 채팅 템플릿 코드 위주로 수집되어 세부 성능 수치는 확인되지 않습니다.",
-    "채팅 템플릿에는 추론 강도(reasoning effort) 설정이 있으며, low와 high 값이 지정되지 않으면 max가 기본값으로 적용되는 구조가 확인됩니다. 도구 호출은 함수 시그니처를 tools 태그로 제공하고 XML 형식으로 호출하도록 되어 있습니다.",
-    "자체 배포 환경에서 가중치를 내려받아 실행하려는 개발자는 채팅 템플릿과 도구 호출 형식을 먼저 확인해야 합니다. 원문에 벤치마크 결과가 없으므로 성능 비교는 별도 검증이 필요합니다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 5,
-   "sent": true
-  },
   "https://yozm.wishket.com/magazine/detail/4124": {
    "id": "https://yozm.wishket.com/magazine/detail/4124",
    "title": "AI 에이전트 10개를 MCP 공용 기억으로 묶은 관제 구축기",
@@ -160,20 +42,6 @@
    "cat": null,
    "score": 0,
    "sent": false
-  },
-  "https://news.hada.io/topic?id=39568": {
-   "id": "https://news.hada.io/topic?id=39568",
-   "title": "Show GN: ComfyUI 워크플로 한 번 실행 비용을 계산해 주는 도구",
-   "link": "https://news.hada.io/topic?id=39568",
-   "published": "2026-12-24T00:45:13+09:00",
-   "summary": [
-    "ComfyUI 소스 코드에 들어 있는 노드별 가격 계산식을 그대로 가져와서 계산합니다. 지금 데이터는 12월 22일 소스 기준입니다.",
-    "파일은 브라우저 안에서만 읽고 서버로 보내지 않습니다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
   },
   "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html": {
    "id": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
@@ -1179,21 +1047,6 @@
    "score": 5,
    "sent": true
   },
-  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73344": {
-   "id": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73344",
-   "title": "ServiceNow 제품 보안 업데이트 권고",
-   "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73344",
-   "published": "2026-12-24T00:00:00+09:00",
-   "summary": [
-    "ServiceNow가 AI Platform 제품의 보안 취약점을 해결한 업데이트를 발표했다. 대상 취약점은 Cross-site Scripting(CVE-2026-129922)과 Unsafe Reflection(CVE-2026-138442)이다.",
-    "영향 버전은 Yokohama, Zurich, Australia, Brazil 계열의 여러 패치 단계이며, 예를 들어 Yokohama Patch 13 Hot Fix 5a 미만, Zurich Patch 12 미만 등 버전별로 해결 버전이 다르다.",
-    "사용자는 ServiceNow 지식base 문서 KB3241765를 확인해 해당 버전의 최신 패치로 업데이트할 것이 권고된다. 문의는 한국인터넷진흥원 사이버민원센터(국번없이 118)로 하면 된다."
-   ],
-   "source": "KISA",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
   "https://toss.tech/article/data-platform-kubernetes": {
    "id": "https://toss.tech/article/data-platform-kubernetes",
    "title": "토스증권 데이터 플랫폼 쿠버네티스의 Capacity Engineering",
@@ -1457,22 +1310,6 @@
    "cat": null,
    "score": 0,
    "sent": false
-  },
-  "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73345": {
-   "id": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73345",
-   "title": "연말연시·설 연휴 기간 사이버공격 대비 주의사항",
-   "link": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73345",
-   "published": "2026-12-24T00:00:00+09:00",
-   "summary": [
-    "연말연시와 설 연휴는 보안 관리가 느슨해지기 쉬운 시기여서, 공격자가 계정과 인증키를 탈취하거나 랜섬웨어를 유포하는 침해사고가 늘어날 우려가 있다. 국민에게는 이커머스 사칭, 택배 배송, 연말정산을 빙자한 스미싱이 집중될 수 있어 기업과 개인 모두의 사전 대비가 요구된다.",
-    "기업에는 인증키를 안전하게 보관하고 주기적으로 교체하며, 소스코드 내 인증키 하드코딩과 인증·권한 검증이 없는 API 배포를 금지할 것을 권고한다. 관리자와 원격접속 계정에는 다중인증(MFA)과 로그인 실패 횟수 제한을 적용하고, actuator·swagger 같은 진단·개발용 경로의 외부 접근을 차단해야 한다. 노출된 인증키는 즉시 폐기·교체하고 사용 이력을 확인해야 한다.",
-    "랜섬웨어 예방을 위해 가상화·백업 관리 콘솔의 외부 노출을 차단하고 관리 계정을 운영 계정과 분리할 필요가 있다. 중요 자료는 네트워크와 분리된 저장소에 보관하고 정기 백업 후 복구 가능 여부를 점검해야 하며, 협력사 계정은 최소 권한으로 제한하고 계약 종료 업체의 권한은 즉시 회수해야 한다. 최신 보안패치 적용과 CISA known exploited vulnerabilities 목록 확인도 병행하라고 안내한다.",
-    "침해사고 의심 징후로는 비정상 로그인과 인증키 사용, 미인가 관리자 계정 생성, 비정상 대량 조회, 미인가 원격접속, 비정상 백업 삭제·변조 등이 제시되었다. 연휴 기간 모니터링을 강화하고 담당자와 유지보수 업체의 비상 연락체계를 미리 점검하며, 침해사고 발생 또는 의심 시 한국인터넷진흥원 종합상황실(02-405-4911~5)로 즉시 신고해야 한다. 개인은 텔레그램 계정탈취 피싱과 스미싱에 대비해 2단계 인증과 패스키를 설정하고 의심 링크를 클릭하지 않아야 한다."
-   ],
-   "source": "KISA",
-   "cat": "security",
-   "score": 4,
-   "sent": true
   },
   "https://news.hada.io/topic?id=39626": {
    "id": "https://news.hada.io/topic?id=39626",
@@ -2718,21 +2555,6 @@
    "cat": null,
    "score": 0,
    "sent": false
-  },
-  "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/": {
-   "id": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
-   "title": "Pangram 오탐 3개월 조사: 직접 만든 AI 탐지기가 드러낸 문제",
-   "link": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
-   "published": "2026-12-23T23:39:11+09:00",
-   "summary": [
-    "배경: XDA의 기술 편집장 Adam Conway가 AI 생성 텍스트 탐지 서비스 Pangram의 오탐(false positive) 문제를 3개월간 조사했다.",
-    "내용: 조사 과정에서 직접 AI 탐지기를 만들었고, 예상보다 많은 문제를 발견했다고 밝혔다. 본문은 작성자 소개와 사이트 안내 위주라 구체적인 오탐 사례나 수치는 확인되지 않는다.",
-    "반응: 2026년 12월 21일 XDA에 게재되었으며, Hacker News에서 109포인트와 댓글 57개를 기록했다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
   },
   "https://news.hada.io/topic?id=39665": {
    "id": "https://news.hada.io/topic?id=39665",
@@ -4786,6 +4608,106 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39741": {
+   "id": "https://news.hada.io/topic?id=39741",
+   "title": "nami - Nix 없이 nixpkgs를 쓰는 선언형 패키지 관리자",
+   "link": "https://news.hada.io/topic?id=39741",
+   "published": "2026-12-27T00:38:33+09:00",
+   "summary": [
+    "nami는 Linux와 macOS에서 Nix나 Nix 언어 없이 nixpkgs의 사전 빌드 패키지 를 설치할 수 있는 Rust 기반 패키지 관리자",
+    "자체 설정 언어로 nixpkgs, Flathub, Homebrew, AUR 등 여러 출처의 패키지와 환경 변수, 서비스를 한 파일에 선언"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39740": {
+   "id": "https://news.hada.io/topic?id=39740",
+   "title": "“데이터센터를 위한 토지 수용으로 조지아주에서 집을 잃었다”",
+   "link": "https://news.hada.io/topic?id=39740",
+   "published": "2026-12-27T00:35:33+09:00",
+   "summary": [
+    "미국 조지아주 주민이 데이터센터를 위한 토지 수용 으로 집을 잃었다는 사연을 X에 올림",
+    "본인의 영상과 비영리단체 자원봉사 활동을 제외하면 이 게시글이 유일한 항의 라고 밝힘"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39738": {
+   "id": "https://news.hada.io/topic?id=39738",
+   "title": "Show HN: ESPHome과 LVGL로 만든 Home Assistant 터치 패널",
+   "link": "https://news.hada.io/topic?id=39738",
+   "published": "2026-12-26T23:32:57+09:00",
+   "summary": [
+    "Tessera는 저렴한 ESP32 컬러 LCD를 방마다 스마트홈 제어판으로 쓰고 Home Assistant 안에서 한꺼번에 관리 하는 오픈소스 프로젝트",
+    "처음 한 번 USB로 펌웨어를 설치하면 이후에는 YAML 작성이나 펌웨어 재설치 없이 타일을 드래그해 배치하고 전송할 수 있음"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/": {
+   "id": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+   "title": "코인베이스, 크리스마스 취약점 악용으로 8,000만 달러 이상 암호화폐 출금 사고 확인",
+   "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+   "published": "2026-12-27T00:32:34+09:00",
+   "summary": [
+    "코인베이스는 크리스마스 당일 플랫폼의 취약점을 악용한 공격자가 법인 자금을 탈취했다고 확인했다. 앞서 블록체인 연구자들은 약 8,000만~8,600만 달러 규모의 의심스러운 암호화폐 출금이 몇 시간 동안 이어졌다고 보고했다.",
+    "출금의 대부분은 달러 연동 스테이블코인 USDC와 cbBTC였다. Lookonchain은 같은 주체로 보이는 지갑 40개가 8,600만 달러 이상을 인출했다고 분석했으며, 이후 상당액이 41,791 ETH(약 6,679만 달러)와 1,868만 DAI로 교환됐다. 코인베이스는 탈취액을 소액이라고만 밝혔고 정확한 금액과 출금과 취약점의 연관성은 공개하지 않았다.",
+    "코인베이스 최고보안책임자 제프 룽글호퍼는 입금 처리 과정의 버그가 악용됐다고 밝혔다. 회사는 버그를 패치했으며 책임자 추적과 자금 회수를 진행 중이라고 설명했고, 고객 자금과 기업 운영에는 영향이 없다고 강조했다.",
+    "보고된 8,600만 달러가 모두 이번 공격과 관련된다면 약 84억 달러 규모의 현금성 자산 대비 약 1% 수준이다. 별도로 신원 확인 업체 AU10TIX 공격으로 고객 이름과 정부 발급 신분 정보가 노출된 침해도 같은 주에 공개됐으며, 공격 준비가 두 달 이상 전부터 이뤄졌을 가능성도 제기됐다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/": {
+   "id": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+   "title": "칼리 리눅스 2026.4 출시, 새 도구 5종과 GNOME 51 포함",
+   "link": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+   "published": "2026-12-26T23:31:40+09:00",
+   "summary": [
+    "칼리 리눅스 2026.4는 올해 마지막 정기 업데이트로, 침투 테스트와 레드팀 작업을 위한 배포판이다. 이번 릴리스는 새 해킹 도구 5종, GNOME 51 데스크톱 환경, 다수의 보안 업데이트를 포함한다.",
+    "새 도구는 cryptolyzer(암호 프로토콜 및 설정 분석), koi(다중 세션 리버스 셸 핸들러), rekono(공격 표면 탐색 자동화), scrappy(PDF 문서 기반 타깃 워드리스트 생성), zeditor(협업 기능을 갖춘 코드 편집기)다. 148개 패키지가 갱신됐고 리눅스 커널은 7.1.5에서 7.2.15로 올라갔다.",
+    "GNOME 51은 성능 개선, 부하 상황에서의 부드러운 애니메이션, 스크린샷 키보드 영역 선택, DNS 검색 도메인 설정, 소켓 활성화 SSH 서버, 원격 데스크톱의 Kerberos 인증 지원을 추가했다. 반면 네트워크 설정에서 구형 WEP 무선 보안 프로토콜 지원은 제거됐다.",
+    "모바일 침투 테스트 플랫폼 NetHunter는 원형 스마트워치 디스플레이를 지원하고 TicWatch Pro 3에서 앱 설치와 업데이트가 가능해졌다. Nothing Phone 3와 Samsung Galaxy A13의 내장 Wi-Fi 칩셋으로 무선 패킷 인젝션을 지원하며, Ruby, Node.js, PHP 8.4, NGINX 등의 보안 업데이트도 포함됐다. 출시 후 Google이 발견한 1년 묵은 Anacron 백도어(root 권한 상승 가능)를 제거한 업데이트도 배포됐다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://namios.dev/": {
+   "id": "https://namios.dev/",
+   "title": "Simpler, Faster, Alternative to Nix",
+   "link": "https://namios.dev/",
+   "published": "2026-12-26T22:08:10+09:00",
+   "summary": [
+    "Article URL: https://namios.dev/# Comments URL: https://news.ycombinator.com/item?id=51060641 Points: 152 # Comments: 78"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://twitter.com/Ansleysgarden/status/2135831753877016946": {
+   "id": "https://twitter.com/Ansleysgarden/status/2135831753877016946",
+   "title": "Lost our home in Georgia to eminent domain for a data center",
+   "link": "https://twitter.com/Ansleysgarden/status/2135831753877016946",
+   "published": "2026-12-26T22:05:59+09:00",
+   "summary": [
+    "Article URL: https://twitter.com/Ansleysgarden/status/2135831753877016946 Comments URL: https://news.ycombinator.com/item?id=51060623 Points: 191 # Comments: 168"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
    "sent": false
   }
  },
