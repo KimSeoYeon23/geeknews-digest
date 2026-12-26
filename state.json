@@ -1,92 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=39581": {
-   "id": "https://news.hada.io/topic?id=39581",
-   "title": "Anthropic의 새 언어 Rattle, 코드 출처를 추적해 보니 70%가 오픈소스에서 왔다",
-   "link": "https://news.hada.io/topic?id=39581",
-   "published": "2026-12-24T06:38:30+09:00",
-   "summary": [
-    "Gary Gitton은 Anthropic의 Rattle 저장소 1,328만 줄을 분석해, 전체의 70.3%가 오픈소스 이식분 52.0%와 기존 설계 및 형식 명세를 재구현한 18.3%로 이루어져 있다고 분류했다. 코드 출처를 추적하려는 시도로, 외부 저장소 68곳과 대조한 결과도 함께 제시됐다.",
-    "새 컴파일러 아키텍처는 전체의 약 5.8%인 77만 3천 줄이며, 이 수치에는 Anthropic이 새로 생성한 증명, 테스트, 문서 395만 줄(29.7%)이 포함되지 않았다. Lean 4 수학 라이브러리 Mathlib4 관련 자료 661만 줄을 제외하면 나머지 저장소의 59.2%가 새로 만든 증명, 테스트, 문서였다.",
-    "다른 언어로 다시 작성한 코드는 원본과 구조가 같더라도 정규 표현 기준의 단순 복제 탐지를 피해 가기 쉽다. 이 때문에 대규모 AI 생성 코드의 라이선스와 출처 판단에는 단순 유사도 검사보다 정밀한 계보 분석이 필요하다는 점을 보여준다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39580": {
-   "id": "https://news.hada.io/topic?id=39580",
-   "title": "핀란드, 영공 침범이 의심되는 드론 추정 비행체 격추",
-   "link": "https://news.hada.io/topic?id=39580",
-   "published": "2026-12-24T06:35:29+09:00",
-   "summary": [
-    "핀란드 공군이 12월 23일 동부 국경을 넘어온 것으로 보이는 비행체 한 대를 F/A-18 호넷 전투기 로 추적해 중부 Pihtipudas 인근에서 격추함",
-    "오전 11시 18분 레이더로 국경 통과를 포착한 뒤 11시 43분에 발포 명령을 내리고 11시 55분에 격추함"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=39579": {
-   "id": "https://news.hada.io/topic?id=39579",
-   "title": "Show HN: MesmerTools 무료 TTS 생성기 - 내 기기에서 10가지 목소리로 텍스트 읽기",
-   "link": "https://news.hada.io/topic?id=39579",
-   "published": "2026-12-24T05:33:21+09:00",
-   "summary": [
-    "MesmerTools의 무료 TTS 생성기는 브라우저에서 10가지 영어 목소리로 음성을 합성 하며, 가입이 필요 없고 입력한 텍스트가 기기 밖으로 나가지 않음",
-    "Kokoro-82M의 af_heart 목소리를 증류한 Paradee를 더 경량화한 Heart v4는 압축 모델이 405kB로, WebAssembly 엔진과 발음 변환기를 포함한 최초 다운로드 용량도 0.74MB"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=39578": {
-   "id": "https://news.hada.io/topic?id=39578",
-   "title": "Show GN: Somewhere, 2AM - 수달이 되어 낯선 사람과 함께 쉬는 심야 마을 본문",
-   "link": "https://news.hada.io/topic?id=39578",
-   "published": "2026-12-24T05:12:25+09:00",
-   "summary": [
-    "심야 목욕탕에서 빗소리를 들으며 옆자리 수달에게 귤을 띄워 보내기",
-    "불가능한 우체국에서 편지 쓰기"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/": {
-   "id": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
-   "title": "Casio, 서드파티 Yotpo 침해로 고객 정보 135만 건 노출 확인",
-   "link": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
-   "published": "2026-12-24T05:56:29+09:00",
-   "summary": [
-    "Casio는 리뷰와 고객 충성도 프로그램을 제공하는 e-커머스 마케팅 플랫폼 Yotpo의 침해 사고로 고객 정보가 노출됐다고 확인했다. Yotpo는 12월 10일 침해 사실을 공지했으며, Kmart, Ledger, Barnes & Noble 등 여러 기업이 함께 영향을 받았다.",
-    "Casio의 통지에 따르면 일본, 미국, 영국 온라인 스토어 고객의 이름, 이메일 주소, 전화번호 등 총 1,350,867건이 노출됐을 가능성이 있다. 회사는 자사 시스템은 침해되지 않았으며 신용카드 정보는 Casio가 저장하거나 Yotpo에 제공하지 않아 영향이 없다고 설명했다.",
-    "이번 사고는 고객 정보를 외부 서비스에 맡긴 기업의 공급망 위험을 보여준다. 고객은 피싱 이메일과 문자에 주의하고 의심스러운 링크나 첨부파일을 열지 말아야 하며, Casio는 영향받은 고객에게 개별 이메일로 안내할 예정이다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/": {
-   "id": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
-   "title": "호주 정부기관, 연휴 기간 공격 차단 위해 온라인 서비스 일시 중단",
-   "link": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
-   "published": "2026-12-24T05:19:22+09:00",
-   "summary": [
-    "호주 연방 기관들은 크리스마스와 새해 연휴 동안 사이버 공격을 예방하기 위해 일부 온라인 서비스를 중단한다. 이는 호주 신호국(ASD)이 지난주 중요 인프라 운영자에게 비필수 인터넷 노출 시스템 연결 해제를 권고한 데 따른 조치다.",
-    "ASD에 따르면 2026년 7월 1일부터 12월 21일까지 사이버 사고 신고는 1,089건으로 2025년 같은 기간 639건보다 70% 증가했다. 연휴에는 IT 인력이 부족해 이 추세가 이어질 것으로 예상됐으며, ASD는 의심 트래픽 차단 기준 하향과 기본 차단, 침해 가정 접근법도 제시했다.",
-    "ASIC은 12월 23일 오후 5시부터 2027년 1월 4일 오전 9시까지 온라인 등록부와 거래 서비스를 중단하며, 고용노동관계부(DEWR)도 12월 24일부터 고용 및 직업훈련 서비스를 중단한다. 다만 기관들은 현재까지 호주 정부기관에서 사이버 사고가 발생하지 않았으며 이번 조치는 공격 표면을 줄이기 위한 예방책이라고 밝혔다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=39583": {
    "id": "https://news.hada.io/topic?id=39583",
    "title": "일반 Rust 코드로 최적화된 CUDA보다 18% 더 빠르게",
@@ -114,45 +27,6 @@
    "cat": "ai",
    "score": 2,
    "sent": true
-  },
-  "https://pagedout.institute/download/PagedOut_010.pdf": {
-   "id": "https://pagedout.institute/download/PagedOut_010.pdf",
-   "title": "Paged Out Issue #10 [pdf]",
-   "link": "https://pagedout.institute/download/PagedOut_010.pdf",
-   "published": "2026-12-24T05:57:30+09:00",
-   "summary": [
-    "Article URL: https://pagedout.institute/download/PagedOut_010.pdf Comments URL: https://news.ycombinator.com/item?id=51028780 Points: 104 # Comments: 10"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.ycombinator.com/item?id=51028704": {
-   "id": "https://news.ycombinator.com/item?id=51028704",
-   "title": "Ask HN: Books where one page holds what took you years to learn?",
-   "link": "https://news.ycombinator.com/item?id=51028704",
-   "published": "2026-12-24T05:49:18+09:00",
-   "summary": [
-    "I'm looking for books where almost every paragraph and paragraph teaches you something. And if you already know the subject well, you read the page and can't believe the author fit into it what took you years to figure out. It doesn't have to be about tech. I'd also like to know how well you knew the subject before you read it. Comments URL: https://news.ycombinator.com/item?id=51028704 Points: 1…"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html": {
-   "id": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
-   "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
-   "link": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
-   "published": "2026-12-24T05:02:11+09:00",
-   "summary": [
-    "Article URL: http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html Comments URL: https://news.ycombinator.com/item?id=51028154 Points: 113 # Comments: 29"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210471": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210471",
@@ -349,19 +223,6 @@
    "cat": "ai",
    "score": 2,
    "sent": true
-  },
-  "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e": {
-   "id": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
-   "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
-   "link": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
-   "published": "2026-12-24T06:18:15+09:00",
-   "summary": [
-    "Article URL: https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e Comments URL: https://news.ycombinator.com/item?id=51029028 Points: 107 # Comments: 59"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210472": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210472",
@@ -604,19 +465,6 @@
    "score": 0,
    "sent": false
   },
-  "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/": {
-   "id": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
-   "title": "Exercise does not cause atrial fibrillation in men, new research suggests",
-   "link": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
-   "published": "2026-12-24T06:04:41+09:00",
-   "summary": [
-    "Article URL: https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/ Comments URL: https://news.ycombinator.com/item?id=51028871 Points: 105 # Comments: 37"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://www.dailysecu.com/news/articleView.html?idxno=210478": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210478",
    "title": "완전동형암호 첫 ISO·IEC 국제표준 제정…디사일로 연구진 핵심 역할",
@@ -815,19 +663,6 @@
    "published": "2026-12-24T07:12:22+09:00",
    "summary": [
     "Article URL: https://pion.ly/blog/the-tragedy-of-webrtc/ Comments URL: https://news.ycombinator.com/item?id=51029680 Points: 119 # Comments: 44"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://hexagonmath.org/2612.06298v1": {
-   "id": "https://hexagonmath.org/2612.06298v1",
-   "title": "Integer Factorization Reduces to Finding Nash Equilibrium",
-   "link": "https://hexagonmath.org/2612.06298v1",
-   "published": "2026-12-24T05:45:35+09:00",
-   "summary": [
-    "Article URL: https://hexagonmath.org/2612.06298v1 Comments URL: https://news.ycombinator.com/item?id=51028661 Points: 105 # Comments: 17"
    ],
    "source": "HN",
    "cat": null,
@@ -1778,19 +1613,6 @@
    "score": 0,
    "sent": false
   },
-  "https://adam.am/saysans/": {
-   "id": "https://adam.am/saysans/",
-   "title": "Show HN: Say Sans – see how English sounds",
-   "link": "https://adam.am/saysans/",
-   "published": "2026-12-24T05:34:29+09:00",
-   "summary": [
-    "Article URL: https://adam.am/saysans/ Comments URL: https://news.ycombinator.com/item?id=51028540 Points: 127 # Comments: 68"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://news.hada.io/topic?id=39644": {
    "id": "https://news.hada.io/topic?id=39644",
    "title": "OpenAI Codex와 ChatGPT, Sound 플러그인을 거치지 않는 MIDI, 악보, 코드 기반 작곡 요청 거부",
@@ -1814,19 +1636,6 @@
    "published": "2026-12-24T12:58:11+09:00",
    "summary": [
     "Article URL: https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/ Comments URL: https://news.ycombinator.com/item?id=51032936 Points: 107 # Comments: 38"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html": {
-   "id": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
-   "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
-   "link": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
-   "published": "2026-12-24T05:50:59+09:00",
-   "summary": [
-    "https://archive.ph/oKuMH Comments URL: https://news.ycombinator.com/item?id=51028723 Points: 105 # Comments: 58"
    ],
    "source": "HN",
    "cat": null,
@@ -4609,6 +4418,122 @@
    "source": "HN",
    "cat": null,
    "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39752": {
+   "id": "https://news.hada.io/topic?id=39752",
+   "title": "Maxell이 반긴 영국 옥스팜의 중고 CD 판매 47% 증가",
+   "link": "https://news.hada.io/topic?id=39752",
+   "published": "2026-12-27T05:36:57+09:00",
+   "summary": [
+    "영국 자선단체 옥스팜의 중고 CD 판매는 2024/25년 대비 47% , 중고 DVD 판매는 2년 전보다 32% 늘어남",
+    "공CD와 공DVD를 만드는 일본 기업 Maxell은 스트리밍에 지친 소비자들이 실물 매체를 다시 찾는다는 영국 언론 보도를 SNS에서 환영함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39751": {
+   "id": "https://news.hada.io/topic?id=39751",
+   "title": "Ask HN: 코드를 읽지 말라는 글이 왜 이렇게 많나요?",
+   "link": "https://news.hada.io/topic?id=39751",
+   "published": "2026-12-27T05:33:56+09:00",
+   "summary": [
+    "지난 6개월간 “프로그래밍은 끝났다”, “코드를 읽지 마라”, “LLM에 프롬프트만 입력하라”는 글과 강연이 쏟아졌지만, 여전히 이해하기 어려움",
+    "코드는 프로그램의 동작을 가장 정확하게 명세하는 수단 이며, 숙련자라면 익숙한 코드베이스에서 코드와 문서를 읽는 시간이 대체로 비슷한데 굳이 모호한 자연어 설명을 읽을 이유가 있는지 의문임"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root": {
+   "id": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+   "title": "Proxmox VE 콘솔 결함, 컨테이너 사용자가 호스트에서 root 명령 실행 가능",
+   "link": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+   "published": "2026-12-27T02:35:31+09:00",
+   "summary": [
+    "Proxmox는 2026년 12월 22일 SPICE·noVNC 콘솔 프로그램의 취약점 5건을 수정한 spiceterm 3.4.3과 vncterm 1.9.3을 공개했다. 이 중 CVE-2026-157312는 SPICE 콘솔용 터미널 에뮬레이터인 spiceterm의 정수 오버플로 취약점으로, spiceterm은 호스트에서 root 권한으로 실행된다.",
+    "공격자는 SPICE 클라이언트가 보내는 VD_AGENT_MONITORS_CONFIG 메시지의 화면 크기를 과도하게 조작할 수 있다. spiceterm_resize()는 이 값을 검증하지 않고 init_spiceterm()에 넘기며, 이 함수는 화면 크기 제한 없이 20개 화면 분량의 스크롤백 버퍼를 할당해 메모리를 손상시킨다. VulnCheck는 CVSS 3.1 9.9, CVSS 4.0 9.4(Critical)로 평가했다.",
+    "영향 범위는 spiceterm 3.4.3 이전 버전이며, 공격에는 컨테이너의 VM.Console 권한, 해당 컨테이너 내부 셸, Proxmox API(8006 포트)와 SPICE 프록시(3128 포트)에 대한 네트워크 접근이 필요하다. 연구자 John Jean(Wargan)이 12월 17일 제보했고, 보안 업체는 두 대의 PVE 9.3 호스트에서 root 명령 실행을 재현했으나 코드 실행 시도는 하지 않았다.",
+    "실무적으로는 PVE 9 사용자가 spiceterm 3.4.3으로 즉시 업데이트해야 한다. PVE 8은 2026년 8월 지원이 종료되었고 12월 24일 기준 pve-no-subscription 저장소에 수정 패키지가 확인되지 않았으므로, 해당 환경은 업그레이드 또는 콘솔 접근 권한 축소가 필요하다. 12월 25일 기준 악용 사례는 보고되지 않았고 CISA KEV 목록에도 없다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.ycombinator.com/item?id=51063812": {
+   "id": "https://news.ycombinator.com/item?id=51063812",
+   "title": "Ask HN: How are you hoping to build a business in the AI era?",
+   "link": "https://news.ycombinator.com/item?id=51063812",
+   "published": "2026-12-27T02:23:59+09:00",
+   "summary": [
+    "Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution for the solo hacker out there? Comments URL: https://news.ycombinator.com/item?id=51063812 Points: 133 # Comments: 153"
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://status.blackboard.com/incidents/c35ypdd8l8zq": {
+   "id": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
+   "title": "글로벌 Blackboard LMS, 보안 사고로 서비스 중단",
+   "link": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
+   "published": "2026-12-27T01:09:16+09:00",
+   "summary": [
+    "Blackboard는 12월 26일 04:47 EST경 보안 사고를 조사하기 위해 Blackboard LMS를 예방 차원에서 전 세계적으로 오프라인 전환했다고 공지했다. 교육 현장의 수업과 학습이 중단되는 상황이다.",
+    "상태 페이지에 따르면 영향을 받은 지역은 아프리카, 미주(미국 및 미국 정부 클라우드 포함), 유럽·중동(사우디 포함), 아시아태평양, 글로벌 SaaS 구성 요소와 모바일 서비스다. 회사는 영향을 받은 고객을 식별하는 중이며, 그 범위는 LMS 고객 중 일부로 제한될 것으로 본다고 밝혔다.",
+    "회사는 고객 정보 유출 여부가 확인되면 해당 고객에게 직접 연락하겠다고 밝혔다. 복구 시점은 최소 24시간 이상 걸릴 것으로 예상되며, 공격 방식이나 유출 규모는 본문에서 확인되지 않는다.",
+    "LMS를 사용하는 교육기관은 복구 일정과 고객 대상 개별 안내를 확인하고, 수업 계획과 계정·데이터 관련 공지를 점검할 필요가 있다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://status.gem.com": {
+   "id": "https://status.gem.com",
+   "title": "Gem 플랫폼 보안 사고 조사 중",
+   "link": "https://status.gem.com",
+   "published": "2026-12-26T23:28:07+09:00",
+   "summary": [
+    "Gem은 상태 페이지에서 Gem 플랫폼에 영향을 주는 보안 사고를 조사 중이라고 공지했다. 본문은 상태 페이지의 구독 양식과 국가별 전화번호 목록이 대부분이어서 사고의 구체적 경위가 확인되지 않는다.",
+    "확인 가능한 정보는 사고가 현재 조사 중이며, 이메일과 문자 알림으로 사고 생성·갱신·해결 소식을 받을 수 있다는 점이다. 원문 기준 피해 범위, 공격 기법, 유출 데이터 종류, 복구 일정은 나타나지 않는다.",
+    "HN 게시물은 102점, 댓글 64개를 기록했다. 커뮤니티 논의 내용은 본문에 포함되어 있지 않다.",
+    "Gem 고객사는 공식 상태 페이지 업데이트와 계정 관련 공지를 직접 확인하고, 추가 정보가 공개되기 전까지 연동된 계정과 API 키의 이상 징후를 점검하는 것이 바람직하다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/": {
+   "id": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
+   "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+   "link": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
+   "published": "2026-12-26T15:07:48+09:00",
+   "summary": [
+    "Article URL: https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/ Comments URL: https://news.ycombinator.com/item?id=51057952 Points: 113 # Comments: 16"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://roughlyhere.com/": {
+   "id": "https://roughlyhere.com/",
+   "title": "Roughly Here: 네트워크 지연만으로 사용자 위치 추정",
+   "link": "https://roughlyhere.com/",
+   "published": "2026-12-26T05:55:43+09:00",
+   "summary": [
+    "Roughly Here는 네트워크 지연 시간만으로 접속자의 대략적인 위치를 찾는다고 소개하는 서비스다. 본문에는 사이트 주소와 HN 게시 정보만 있어 기술 방식과 정확도는 확인되지 않는다.",
+    "HN 게시물은 140점, 댓글 66개를 기록했다. 본문에서 확인되는 추가 사실은 없다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 3,
    "sent": false
   }
  },
