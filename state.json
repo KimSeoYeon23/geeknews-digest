@@ -211,48 +211,6 @@
    "score": 3,
    "sent": true
   },
-  "https://news.hada.io/topic?id=39527": {
-   "id": "https://news.hada.io/topic?id=39527",
-   "title": "Claude의 안전장치가 오히려 Anthropic에 대한 신뢰를 해칠까?",
-   "link": "https://news.hada.io/topic?id=39527",
-   "published": "2026-12-23T08:58:34+09:00",
-   "summary": [
-    "한 Hacker News 이용자가 한때 OpenAI의 대안으로 신뢰했던 Anthropic의 안전 정책 에 의문을 갖게 된 과정을 공유함",
-    "초기에는 보안과 책임 있는 AI 사용을 위해 일부 요청을 제한한다는 설명에 수긍했지만, 올해 머신러닝 연구 작업이 사용자 모르게 방해받았다는 이야기를 접하면서 생각이 달라졌음"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39526": {
-   "id": "https://news.hada.io/topic?id=39526",
-   "title": "Ask HN: 2026년에 읽은 책 중 가장 좋았던 책은 무엇인가요?",
-   "link": "https://news.hada.io/topic?id=39526",
-   "published": "2026-12-23T08:56:26+09:00",
-   "summary": [
-    "연말 연휴를 앞두고 Hacker News에 올해 읽은 책 중 가장 좋았던 책 을 묻는 질문이 올라옴",
-    "긱뉴스 독자 여러분은 올해 읽은 책 중 어떤 책이 가장 기억에 남으셨나요? 추천하는 이유도 함께 들려주세요"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=39524": {
-   "id": "https://news.hada.io/topic?id=39524",
-   "title": "Google이 밝힌 Gemini의 선두권 복귀 비결 - 오늘의 실패를 내일의 학습 과제로",
-   "link": "https://news.hada.io/topic?id=39524",
-   "published": "2026-12-23T08:53:37+09:00",
-   "summary": [
-    "Google DeepMind에서 Gemini 사후 학습을 이끄는 Melvin Johnson 부사장이 Gemini 3의 코딩 에이전트 약점 을 보완하기 위해 학습 데이터와 사후 학습 방식, 평가 체계를 어떻게 다시 설계했는지 설명함",
-    "Google 엔지니어 10만 명 이상 이 에이전트 중심으로 일하기 시작했고, 개발팀은 매일 블라인드 테스트에서 발견한 문제를 이튿날 학습 과제로 만듦"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
   "https://news.ycombinator.com/item?id=51016411": {
    "id": "https://news.ycombinator.com/item?id=51016411",
    "title": "Cloudflare, Responsible AI 페이지에서 'LLM 학습 안 함' 문구 삭제",
@@ -3664,7 +3622,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39655": {
    "id": "https://news.hada.io/topic?id=39655",
@@ -3694,7 +3652,7 @@
    "source": "GeekNews",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39653": {
    "id": "https://news.hada.io/topic?id=39653",
@@ -3710,7 +3668,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39652": {
    "id": "https://news.hada.io/topic?id=39652",
@@ -3726,7 +3684,7 @@
    "source": "GeekNews",
    "cat": "security",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39651": {
    "id": "https://news.hada.io/topic?id=39651",
@@ -3756,7 +3714,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39649": {
    "id": "https://news.hada.io/topic?id=39649",
@@ -3800,7 +3758,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39646": {
    "id": "https://news.hada.io/topic?id=39646",
@@ -3829,7 +3787,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/": {
    "id": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
@@ -3858,7 +3816,7 @@
    "source": "HN",
    "cat": "security",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html": {
    "id": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
@@ -3915,7 +3873,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39658": {
    "id": "https://news.hada.io/topic?id=39658",
@@ -3970,7 +3928,7 @@
    "source": "HN",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39665": {
    "id": "https://news.hada.io/topic?id=39665",
@@ -3985,7 +3943,7 @@
    "source": "GeekNews",
    "cat": "security",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39663": {
    "id": "https://news.hada.io/topic?id=39663",
@@ -4028,7 +3986,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://yozm.wishket.com/magazine/detail/4129": {
    "id": "https://yozm.wishket.com/magazine/detail/4129",
@@ -4044,7 +4002,7 @@
    "source": "요즘IT",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39667": {
    "id": "https://news.hada.io/topic?id=39667",
@@ -4060,7 +4018,7 @@
    "source": "GeekNews",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39666": {
    "id": "https://news.hada.io/topic?id=39666",
@@ -4090,7 +4048,7 @@
    "source": "THN",
    "cat": "security",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html": {
    "id": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
@@ -4106,7 +4064,7 @@
    "source": "THN",
    "cat": "security",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html": {
    "id": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
@@ -4122,7 +4080,7 @@
    "source": "THN",
    "cat": "security",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39672": {
    "id": "https://news.hada.io/topic?id=39672",
@@ -4137,7 +4095,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39671": {
    "id": "https://news.hada.io/topic?id=39671",
@@ -4179,7 +4137,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://twitter.com/wufang40615703/status/2136311263143874671": {
    "id": "https://twitter.com/wufang40615703/status/2136311263143874671",
@@ -4194,7 +4152,7 @@
    "source": "HN",
    "cat": "ai",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://nithinbekal.com/posts/ruby-4-1/": {
    "id": "https://nithinbekal.com/posts/ruby-4-1/",
@@ -4222,7 +4180,7 @@
    "source": "HN",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210496": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210496",
@@ -4238,7 +4196,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39682": {
    "id": "https://news.hada.io/topic?id=39682",
@@ -4268,7 +4226,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39679": {
    "id": "https://news.hada.io/topic?id=39679",
@@ -4298,7 +4256,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39677": {
    "id": "https://news.hada.io/topic?id=39677",
@@ -4369,7 +4327,7 @@
    "source": "THN",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html": {
    "id": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
@@ -4385,7 +4343,7 @@
    "source": "THN",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code": {
    "id": "https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code",
@@ -4414,7 +4372,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39683": {
    "id": "https://news.hada.io/topic?id=39683",
@@ -4430,7 +4388,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://yle.fi/a/74-20264001": {
    "id": "https://yle.fi/a/74-20264001",
@@ -4459,7 +4417,7 @@
    "source": "HN",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39687": {
    "id": "https://news.hada.io/topic?id=39687",
@@ -4515,7 +4473,7 @@
    "source": "Bleeping",
    "cat": "security",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793": {
    "id": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
@@ -4530,7 +4488,7 @@
    "source": "HN",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://grugbrain.dev/": {
    "id": "https://grugbrain.dev/",
@@ -4570,7 +4528,7 @@
    "source": "HN",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://japan.kfc.co.jp/news_release/8208": {
    "id": "https://japan.kfc.co.jp/news_release/8208",
@@ -4585,7 +4543,7 @@
    "source": "HN",
    "cat": "security",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39694": {
    "id": "https://news.hada.io/topic?id=39694",
@@ -4600,7 +4558,7 @@
    "source": "GeekNews",
    "cat": "security",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39693": {
    "id": "https://news.hada.io/topic?id=39693",
@@ -4615,7 +4573,7 @@
    "source": "GeekNews",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39692": {
    "id": "https://news.hada.io/topic?id=39692",
@@ -4630,7 +4588,7 @@
    "source": "GeekNews",
    "cat": "security",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39691": {
    "id": "https://news.hada.io/topic?id=39691",
@@ -4686,7 +4644,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 2,
-   "sent": false
+   "sent": true
   },
   "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html": {
    "id": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
@@ -4701,7 +4659,7 @@
    "source": "THN",
    "cat": "security",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html": {
    "id": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
@@ -4716,7 +4674,7 @@
    "source": "THN",
    "cat": "security",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39695": {
    "id": "https://news.hada.io/topic?id=39695",
@@ -4731,7 +4689,7 @@
    "source": "GeekNews",
    "cat": "security",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html": {
    "id": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
@@ -4746,7 +4704,7 @@
    "source": "THN",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://docs.inference.coop/": {
    "id": "https://docs.inference.coop/",
@@ -4761,7 +4719,7 @@
    "source": "HN",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.ycombinator.com/item?id=51050528": {
    "id": "https://news.ycombinator.com/item?id=51050528",
@@ -4774,7 +4732,7 @@
    "source": "HN",
    "cat": "security",
    "score": 2,
-   "sent": false
+   "sent": true
   },
   "https://crypto.news/coinbase-confirms-corporate-funds-theft/": {
    "id": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
@@ -4789,7 +4747,7 @@
    "source": "HN",
    "cat": "security",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://hol.org/blog/france-antai-amendes-fine-payment-suspended": {
    "id": "https://hol.org/blog/france-antai-amendes-fine-payment-suspended",
@@ -4804,7 +4762,7 @@
    "source": "HN",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://news.ycombinator.com/item?id=51048950": {
    "id": "https://news.ycombinator.com/item?id=51048950",
@@ -4889,7 +4847,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39696": {
    "id": "https://news.hada.io/topic?id=39696",
@@ -4905,7 +4863,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://freenet.org/about/news/freenet-1-0/": {
    "id": "https://freenet.org/about/news/freenet-1-0/",
@@ -4974,7 +4932,7 @@
    "source": "GeekNews",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39703": {
    "id": "https://news.hada.io/topic?id=39703",
@@ -4989,7 +4947,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39702": {
    "id": "https://news.hada.io/topic?id=39702",
@@ -5018,7 +4976,7 @@
    "source": "THN",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://twitter.com/_sholtodouglas/status/2136543791209455758": {
    "id": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
@@ -5032,7 +4990,7 @@
    "source": "HN",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://typesafe.ai/blog/jev-1-16": {
    "id": "https://typesafe.ai/blog/jev-1-16",
@@ -5087,5 +5045,5 @@
    "sent": false
   }
  },
- "last_sent": "2026-12-25"
+ "last_sent": "2026-12-26"
 }
