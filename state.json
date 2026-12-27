@@ -14,21 +14,6 @@
    "score": 4,
    "sent": true
   },
-  "https://news.hada.io/topic?id=39642": {
-   "id": "https://news.hada.io/topic?id=39642",
-   "title": "오픈소스 AI 지지자들, 워싱턴 정책 공방 앞두고 결집",
-   "link": "https://news.hada.io/topic?id=39642",
-   "published": "2026-12-25T04:32:42+09:00",
-   "summary": [
-    "AI 연구자, 비영리 단체, 기술 기업들이 새로 출범하는 미국 의회를 앞두고 오픈소스 AI의 가치를 알리고 규제 대안을 제시하기 위한 연합을 구성하고 있다. 오픈소스 AI 진영은 정책 논의에서 목소리를 키우려는 상황이다.",
-    "핵심 우군인 Nvidia와 Jensen Huang이 조사와 의회 감시를 받고 있어 진영의 입지가 흔들릴 수 있다. 반면 막대한 자금력을 가진 Anthropic과 OpenAI의 정책 영향력은 크게 커진 상태라 이에 대응하려는 움직임이 나타나고 있다.",
-    "이들이 반대하는 TRACE Act는 중국 등 미국 적대국의 특정 AI 모델을 업로드하거나 내려받는 이용자의 신원을 플랫폼이 확인하도록 하는 초당적 하원 법안이다. Hugging Face CEO Clément Delangue는 AI 기술 자체보다 위험한 용도를 규제해야 한다는 입장을 밝혔다. 오픈소스 모델 플랫폼과 개발자에게 이용자 신원 확인 의무가 생길 경우 실무 부담이 커질 수 있어 주목할 필요가 있다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
   "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/": {
    "id": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
    "title": "싱가포르 의료 데이터 유출, 110만 명 영향",
@@ -57,21 +42,6 @@
    "source": "HN",
    "cat": "ai",
    "score": 3,
-   "sent": true
-  },
-  "https://www.openwall.com/lists/oss-security/2026/12/24/12": {
-   "id": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-   "title": "2025년 12월부터 upstream anacron에 존재한 백도어",
-   "link": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-   "published": "2026-12-25T04:48:05+09:00",
-   "summary": [
-    "구글 보안 연구진이 Debian 패키지 감사 중 anacron 2.3-46부터 2.3-53 버전에 백도어를 발견했다고 oss-security 메일링 리스트에 보고했다. 이 백도어는 특정 sha256 해시와 일치하는 4KB 페이로드를 root 권한으로 실행할 수 있게 한다.",
-    "백도어는 Debian 버그 1120956을 고치는 커밋(2ae4c00)에 해시 검증 기능을 추가하면서 숨겨졌다. readtab.c의 err_msgs 배열에 Base64로 인코딩된 해시가 포함된 오류 메시지가 들어 있고, read_tab 함수가 /tmp/anacron-XXXXXXX 파일이 정확히 4KB인지 확인한 뒤 이 값을 sha256 해시로 디코딩한다.",
-    "main.c의 fake_jobs와 explain_intentions 함수 수정으로 백도어 작업(sen_job_rec)이 로그 출력에서 숨겨진다. 공격 페이로드 내용은 확인되지 않았으나, 관리자 권한 탈취에 쓰일 수 있으므로 영향받는 버전 사용 여부를 즉시 점검하고 패키지를 신뢰할 수 있는 버전으로 교체해야 한다."
-   ],
-   "source": "HN",
-   "cat": "security",
-   "score": 4,
    "sent": true
   },
   "https://news.hada.io/topic?id=39644": {
@@ -4190,6 +4160,92 @@
    "published": "2026-12-28T00:02:38+09:00",
    "summary": [
     "Article URL: https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/ Comments URL: https://news.ycombinator.com/item?id=51074546 Points: 192 # Comments: 90"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39808": {
+   "id": "https://news.hada.io/topic?id=39808",
+   "title": "개인정보 유출 타임라인 '오늘도 털렸어?' 10일 운영 삽질기 (도메인 이전, 네이버 색인, 무인 수집)",
+   "link": "https://news.hada.io/topic?id=39808",
+   "published": "2026-12-28T04:38:44+09:00",
+   "summary": [
+    "처음엔 Firebase 기본 주소(today-leaked.web.app)로 띄웠다가 트래픽이 몰리면서 당일 leakedtoday.com 도메인을 사서 옮겼습니다. 그냥 리다이렉트하면 기존 주소로 들어오는 유입처(리퍼러)가 다 direct로 뭉개지길래, 이전 시점에 리퍼러를 쿼리로 넘긴 뒤 새 도메인에서 history.replaceState로 지우는 식으로 유실 없이 넘겼습니다."
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39807": {
+   "id": "https://news.hada.io/topic?id=39807",
+   "title": "IEEE가 전화 발명 150주년을 맞아 온라인 전시를 열었다",
+   "link": "https://news.hada.io/topic?id=39807",
+   "published": "2026-12-28T04:38:15+09:00",
+   "summary": [
+    "IEEE가 알렉산더 그레이엄 벨의 전화 특허 150주년을 맞아 첫 전화 통화 와 전화 이외의 연구 를 다룬 온라인 전시 두 편을 공개함",
+    "전화기의 출발점은 서로 다른 주파수의 소리로 여러 메시지를 동시에 보내려던 전신기 였음"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39806": {
+   "id": "https://news.hada.io/topic?id=39806",
+   "title": "JSON Huang - GPU에서 JSON을 병렬로 파싱하는 알고리즘",
+   "link": "https://news.hada.io/topic?id=39806",
+   "published": "2026-12-28T04:35:15+09:00",
+   "summary": [
+    "기존 JSON 파서는 바이트를 처음부터 순서대로 읽는 방식이라 대용량 데이터를 GPU에서 병렬 처리하기 어려웠다. 문자열 안의 쉼표와 값을 구분하는 쉼표를 정확히 가려내는 것이 핵심 난제였다.",
+    "핵심 기법은 유한 상태 머신을 병렬화하는 것이다. 각 스레드는 앞선 바이트의 결과를 기다리지 않고 문자열 밖, 문자열 안, 이스케이프 상태 각각에서 자기 바이트를 읽었을 때의 전이 결과를 미리 계산한다.",
+    "바이트별 상태 전이 함수를 병렬 프리픽스 스캔(prefix scan)으로 합성하면 이스케이프된 따옴표까지 올바르게 구별할 수 있다. 이 방식으로 순차 의존성을 줄여 GPU의 많은 코어를 활용할 수 있다.",
+    "전체 JSON 파싱 과정은 6단계로 구성되며, 이번 글은 Rust 라이브러리 pleasant로 구현한 첫 단계를 다룬다. 후속 단계가 공개되면 GPU 기반 JSON 처리의 전체 구조를 파악할 수 있을 것으로 보인다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39805": {
+   "id": "https://news.hada.io/topic?id=39805",
+   "title": "경쟁 모델 개발을 제한하며 사다리를 걷어차는 AI 기업들",
+   "link": "https://news.hada.io/topic?id=39805",
+   "published": "2026-12-28T03:36:56+09:00",
+   "summary": [
+    "Anthropic과 OpenAI가 안전을 이유로 자사 AI를 경쟁 모델 개발에 사용하지 못하도록 제한하고 있다. 글쓴이는 이를 Intel이 칩 설계를 감지하면 CPU를 꺼 버리는 것에 비유하며 비판한다.",
+    "사이버 보안 분야에서 두 회사는 일반 사용자보다 제약이 적은 모델을 별도 프로그램으로 제공한다. Anthropic의 내부 연구용 모델에는 이러한 제한이 적용되지 않는 것으로 전해진다.",
+    "가장 강력한 모델이 개발사와 자금력 있는 파트너에게만 열린다면, 개인과 소규모 조직에 힘을 실어 주던 AI가 오히려 기술 격차를 키울 수 있다. 본문 일부만 확인되어 세부 조건은 추가 확인이 필요하다.",
+    "글쓴이는 앱 스토어가 실행 가능한 프로그램을 정하듯 LLM이 사용자가 무엇을 배우고 만들 수 있는지를 결정하는 구조를 문제로 본다. 개발사의 정책이 혁신의 범위를 좌우하는 흐름이 실무와 정책 논의에 주는 함의가 크다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39804": {
+   "id": "https://news.hada.io/topic?id=39804",
+   "title": "tinyapps.org - 작고 잘 만든 Windows용 소프트웨어 모음",
+   "link": "https://news.hada.io/topic?id=39804",
+   "published": "2026-12-28T03:33:56+09:00",
+   "summary": [
+    "tinyapps.org는 용량이 작고 잘 만든 소프트웨어 를 모아 온 오래된 카탈로그임",
+    "주로 Windows용 프로그램을 다루며 카테고리별로 분류함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://events.ccc.de/congress/2026/infos/startpage.html": {
+   "id": "https://events.ccc.de/congress/2026/infos/startpage.html",
+   "title": "Model_Citizens: 40th Chaos Communication Congress",
+   "link": "https://events.ccc.de/congress/2026/infos/startpage.html",
+   "published": "2026-12-28T00:05:27+09:00",
+   "summary": [
+    "Article URL: https://events.ccc.de/congress/2026/infos/startpage.html Comments URL: https://news.ycombinator.com/item?id=51074580 Points: 134 # Comments: 69"
    ],
    "source": "HN",
    "cat": null,
