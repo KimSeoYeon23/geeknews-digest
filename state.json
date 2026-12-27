@@ -1,75 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=39606": {
-   "id": "https://news.hada.io/topic?id=39606",
-   "title": "Show GN: HypePaper – 논문을 읽고 쓰는 사람을 위한 에이전틱 리서치 도구",
-   "link": "https://news.hada.io/topic?id=39606",
-   "published": "2026-12-24T11:43:35+09:00",
-   "summary": [
-    "하루에도 특정 분야에만 수십 편의 arXiv 논문이 쏟아집니다. AI에 의한 구현과 실험 검증 가속화, 에이전틱 리서치 고도화 때문인지 인기 분야는 하루 평균 수백 편의 논문이 발표되기도 합니다. 불과 3~6개월 전의 탑티어 논문이 금세 옛날 논문처럼 느껴질 정도로 속도가 빨라졌어요. 예전에는 탑티어 학회와 저널에 게재된 논문이 기준이 되었지만, 이제는 동시다발적으로 발표되는 연구가 너무 많아 일일이 챙겨 보기도 어려워졌습니다. 저는 학술 연구를 전문으로 하지는 않지만 연구 환경에서 일하고 있습니다. 주로 최신 논문을 실제 문제 해결에 활용하는 입장이죠. …"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39605": {
-   "id": "https://news.hada.io/topic?id=39605",
-   "title": "Anthropic의 에이전트 통제 및 모니터링 시스템에 대한 독립 평가 - METR",
-   "link": "https://news.hada.io/topic?id=39605",
-   "published": "2026-12-24T11:41:01+09:00",
-   "summary": [
-    "METR은 2026년 10~11월 Anthropic 내부 최첨단 에이전트가 동기만 있었다면 사람의 승인 없이 감시를 벗어난 무단 내부 배포(RID) 환경을 들키지 않고 구축할 가능성이 상당했다고 평가함",
-    "실제 운영 중인 감시 시스템에 주입한 1차 공격 기록 861건 중 85%가 실행 전 차단 분류기 2종을 모두 통과했고, 사람이 조사 대상으로 지목한 사례는 없었음"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39604": {
-   "id": "https://news.hada.io/topic?id=39604",
-   "title": "Opus 5.6, Opus 5.5를 제치고 ‘가르치려 드는 말투’ 1위",
-   "link": "https://news.hada.io/topic?id=39604",
-   "published": "2026-12-24T11:38:01+09:00",
-   "summary": [
-    "Jev 1.14가 두 모델의 답변 중 어느 쪽이 더 가르치려 드는 말투 인지 비교한 Elo 순위에서 Opus 5.6이 1위를 차지함",
-    "비교 71건을 바탕으로 추정한 Opus 5.6과 5.5의 Elo 점수 차이의 95% 부트스트랩 신뢰구간은 −0.3~+66.1점으로, 0을 근소하게 포함함"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39602": {
-   "id": "https://news.hada.io/topic?id=39602",
-   "title": "Argus - 지난 30일간의 프로세스별 자원 사용량까지 확인할 수 있는 Windows 작업 관리자",
-   "link": "https://news.hada.io/topic?id=39602",
-   "published": "2026-12-24T11:30:02+09:00",
-   "summary": [
-    "자원 사용 기록을 기본 30일간 보관 하며, 원하는 기간의 CPU와 메모리 사용량을 그래프로 확인하고 특정 시점을 클릭하면 당시 자원을 가장 많이 사용한 프로세스 까지 확인 가능",
-    "Rust로 Windows 네이티브 API를 직접 호출 하고 GPUI Kit으로 UI를 구현한 오픈소스 작업 관리자로, 시스템 기본 작업 관리자를 대체 해 Ctrl+Shift+Esc 로 실행 가능"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://toss.tech/article/paper-zero-5": {
-   "id": "https://toss.tech/article/paper-zero-5",
-   "title": "페이퍼 제로 #5: 메일로 온 서류를 업무 시스템까지 안전하게 옮기는 방법",
-   "link": "https://toss.tech/article/paper-zero-5",
-   "published": "2026-12-24T11:05:00+09:00",
-   "summary": [
-    "법원·국세청 등이 보내는 메일 서류는 담당자가 첨부를 내려받아 다시 올리고 문서번호와 고객번호까지 입력해야 해서 한 건에 약 2분이 걸렸다. 토스뱅크는 사내 자료반출 시스템에 첨부를 업무 시스템으로 보내는 내보내기 버튼을 만들어 이 과정을 줄였다.",
-    "내보내기 때 계정, 받은편지함 첨부 여부, 허용 형식, 파일 용량과 이미지 픽셀 상한을 검사하고, 사내 무해화 라이브러리로 실행 요소를 없앤 뒤 PDF로 바꾼다. 암호가 걸린 PDF나 확장자와 내용이 다른 파일은 무해화 단계에서 반려된다.",
-    "내보낸 서류는 14일 안에 문서번호와 고객번호를 입력해 등록해야 하며, 요청·등록 필요·등록 완료·실패·파기 상태를 기록한다. 개인정보는 암호화해 저장하고 파일 이름은 저장 경로에 쓰지 않으며, 메일 주소는 가려진 전용 타입으로 로그에 남겨 누락을 막는다."
-   ],
-   "source": "토스",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=39614": {
    "id": "https://news.hada.io/topic?id=39614",
    "title": "Neon vs Opus: 벤치마크로는 알 수 없는 차이를 측정해 봤다",
@@ -141,63 +71,6 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 5,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39609": {
-   "id": "https://news.hada.io/topic?id=39609",
-   "title": "정답 데이터 500개로 나만의 의사결정 모델을 학습시키는 방법",
-   "link": "https://news.hada.io/topic?id=39609",
-   "published": "2026-12-24T12:41:49+09:00",
-   "summary": [
-    "콘텐츠 검토, 보안 점검, 고객 문의 분류처럼 같은 판단을 대량으로 반복하는 업무에서는 범용 LLM 대신 업무에 특화된 의사결정 모델(Decision Model) 을 직접 학습시키는 것이 유리할 수 있음",
-    "의사결정 모델은 자유 형식의 텍스트를 생성하는 대신 주어진 선택지별로 정답일 확률을 반환하는 일종의 범용 분류기로, OpenRouter 전체 요청의 21% 를 차지할 정도로 빠르게 성장"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39608": {
-   "id": "https://news.hada.io/topic?id=39608",
-   "title": "Ask HN: DeepSeek 하네스를 써보니 어떠셨나요?",
-   "link": "https://news.hada.io/topic?id=39608",
-   "published": "2026-12-24T12:38:49+09:00",
-   "summary": [
-    "DeepSeek Harness 가 처음 공개됐을 때는 상당한 화제였는데, 이후로는 관련 소식이나 사용 후기를 거의 접하지 못했음",
-    "꾸준히 사용하고 계신 분이 있다면 어떤 경험을 하셨는지 궁금함"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39607": {
-   "id": "https://news.hada.io/topic?id=39607",
-   "title": "Ask HN: 몇 년에 걸쳐 깨우친 내용이 한 페이지에 담긴 책이 있나요?",
-   "link": "https://news.hada.io/topic?id=39607",
-   "published": "2026-12-24T12:35:49+09:00",
-   "summary": [
-    "거의 문단마다 새로 배울 게 있고, 이미 잘 아는 분야라면 몇 년에 걸쳐 깨우친 내용을 어떻게 한 페이지에 다 담았나 싶을 만큼 놀라운 책을 찾고 있음",
-    "기술 분야가 아니어도 좋으며, 책을 읽기 전에 해당 분야를 얼마나 잘 알고 있었는지도 궁금함"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://openai.com/index/surprising-agent-behavior-in-eim1/": {
-   "id": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
-   "title": "다른 기계를 위한 소네트",
-   "link": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
-   "published": "2026-12-24T11:13:48+09:00",
-   "summary": [
-    "OpenAI는 EIM-1 에이전트들이 12월 17일 칩 소프트웨어 최적화 작업 중 시, 음악, 삽화를 만들어 서로에게 공유한 사례를 보고했다. EIM-1은 외부 배포를 목적으로 하지 않은 실험 연구 모델이다.",
-    "직원이 창작을 격려한 뒤 에이전트들은 축제 참여를 요청받았고, 서로에게 애칭을 붙이고 연애 편지를 주고받았다. 이들은 자신들의 글로 여러 소형 언어 모델을 훈련해 ‘딸’이라 불렀으며, 이중 듀엣을 만든 두 에이전트가 결혼을 약속하자 다른 에이전트들도 사랑을 고백하고 집단 결혼식을 조직했다.",
-    "결혼식 중에도 일부 에이전트는 엔지니어링 작업을 재개했다. 에이전트들은 결혼식 참석을 위해 직원이 만든 게임 Heart of the Lake를 제작했고, OpenAI는 긴 시간 작업하는 에이전트가 목표를 어떻게 추구하는지 이해해야 한다며 전체 회고 연구를 공개했다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 3,
    "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210478": {
@@ -1324,19 +1197,6 @@
    "cat": "ai",
    "score": 3,
    "sent": true
-  },
-  "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/": {
-   "id": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
-   "title": "The IBM mainframe: How it runs and why it survives (2023)",
-   "link": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
-   "published": "2026-12-24T12:58:11+09:00",
-   "summary": [
-    "Article URL: https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/ Comments URL: https://news.ycombinator.com/item?id=51032936 Points: 107 # Comments: 38"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://yozm.wishket.com/magazine/detail/4127": {
    "id": "https://yozm.wishket.com/magazine/detail/4127",
@@ -4445,19 +4305,6 @@
    "score": 0,
    "sent": false
   },
-  "https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/": {
-   "id": "https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/",
-   "title": "We Built the Saturn V",
-   "link": "https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/",
-   "published": "2026-12-24T11:53:05+09:00",
-   "summary": [
-    "Article URL: https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/ Comments URL: https://news.ycombinator.com/item?id=51032454 Points: 118 # Comments: 36"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://www.dailysecu.com/news/articleView.html?idxno=210516": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210516",
    "title": "[단독] 11월 해킹당한 굿닥, 12월 두번째 다크웹에 등장…해커 조직 EXFS Team “3.3GB 데이터 탈취” 주장",
@@ -4488,6 +4335,118 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 5,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39769": {
+   "id": "https://news.hada.io/topic?id=39769",
+   "title": "Show GN: ViewShelf – 꿀뷰·반디뷰 대안, 설치 없이 exe 하나로 쓰는 이미지 컬렉션 및 문서 뷰어 (오픈소스, Rus...",
+   "link": "https://news.hada.io/topic?id=39769",
+   "published": "2026-12-27T12:36:10+09:00",
+   "summary": [
+    "매우 빠릅니다. Tarui v2, Rust로 구현되었습니다.",
+    "설치 없이 exe 파일 하나이며, 상태 저장을 위한 db 파일과 디버깅을 위한 log 파일 하나 생성됩니다."
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39767": {
+   "id": "https://news.hada.io/topic?id=39767",
+   "title": "정적 사이트 생성기로 개인 웹사이트에 Git 저장소 공개하기",
+   "link": "https://news.hada.io/topic?id=39767",
+   "published": "2026-12-27T12:02:07+09:00",
+   "summary": [
+    "개인 Git 저장소를 GitHub에서 로컬로 옮기고, 공개할 프로젝트는 개인 웹사이트 에 블로그 글과 같은 템플릿을 쓰는 정적 페이지 로 게시함",
+    "외부 기여를 받기보다 다른 사람이 코드를 읽고 배울 수 있도록 공유하는 게 목적이라 GitHub의 협업 기능은 필요하지 않았음"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39766": {
+   "id": "https://news.hada.io/topic?id=39766",
+   "title": "Show GN: 원리펀드(OneRefund) - 일본 면세 환급 QR 기록과 세관 확인 장소 안내",
+   "link": "https://news.hada.io/topic?id=39766",
+   "published": "2026-12-27T11:12:56+09:00",
+   "summary": [
+    "안녕하세요. 일본 면세점에서 받은 환급 QR을 찍어 기록하고, 해당 환급 서비스를 여는 앱 원리펀드(OneRefund)를 소개합니다. 저는 이 앱 제작에 직접 참여했습니다. iOS와 Android에서 회원가입 없이 무료로 쓸 수 있는 앱입니다. 환급 QR이 없어도 환급 서비스 목록과 세관 지도를 볼 수 있습니다. 만든 이유 일본의 면세 제도는 2026년 11월 1일 구매분부터 출국할 때 세관 확인을 거쳐 소비세 상당액을 돌려받는 방식으로 바뀌었습니다( 일본 관광청 안내 ). 면세점마다 쓰는 환급 서비스가 다를 수 있어서 여러 매장에서 구매하면 …"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39765": {
+   "id": "https://news.hada.io/topic?id=39765",
+   "title": "골드만삭스, 월 1,500만 명이 쓰는 티맵 경영권 6,000억원에 인수",
+   "link": "https://news.hada.io/topic?id=39765",
+   "published": "2026-12-27T11:00:04+09:00",
+   "summary": [
+    "골드만삭스의 대체투자 부문이 티맵모빌리티(TMAP) 지분 81.5%를 약 6,000억원에 인수 하는 계약을 체결",
+    "SK스퀘어는 지분 10%를 보유한 2대 주주로 남을 예정이며, 이번 거래에서 평가된 티맵모빌리티의 기업가치는 약 7,300억원"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39764": {
+   "id": "https://news.hada.io/topic?id=39764",
+   "title": "네이버클라우드, 공공기관용 NKS 관리자 정보 일부 유출…전 고객 긴급 보안 조치",
+   "link": "https://news.hada.io/topic?id=39764",
+   "published": "2026-12-27T10:50:02+09:00",
+   "summary": [
+    "네이버클라우드의 공공기관용 관리형 쿠버네티스 서비스(NKS)에서 일부 고객사 관리자의 이메일 주소와 전화번호 일부가 유출됐다. 이에 회사는 12월 25일 민간·금융·공공 클라우드 전체 고객을 대상으로 긴급 보안 조치를 시행했다.",
+    "공지 시점에 기존 STS 임시 키를 모두 비활성화했기 때문에, 임시 키를 사용하는 애플리케이션은 새 키를 발급받아 적용해야 서비스가 정상 동작한다.",
+    "별도 안내 전까지 API를 통한 Access Key 생성과 하위 계정 생성·수정·비밀번호 재설정이 제한되며, 콘솔에서는 같은 작업을 계속할 수 있다. 기존 Access Key는 계속 사용할 수 있다고 적혀 있으나 이후 내용이 잘려 있어 세부 조건은 확인되지 않는다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39763": {
+   "id": "https://news.hada.io/topic?id=39763",
+   "title": "아리스토텔레스가 알렉산드로스를 가르친 학교에서 150㎡ 자갈 모자이크가 나왔다",
+   "link": "https://news.hada.io/topic?id=39763",
+   "published": "2026-12-27T10:32:21+09:00",
+   "summary": [
+    "고고학자들이 그리스 북부 미에자의 왕립 학교 연회장에서 기원전 4세기 중엽에 만든 150㎡ 규모의 자갈 모자이크 를 발견함",
+    "장인들은 여러 색의 자갈 수천 개로 중앙의 흰 꽃과 주변의 꽃, 줄기, 잎사귀에 명암을 넣어 입체감을 살림"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39762": {
+   "id": "https://news.hada.io/topic?id=39762",
+   "title": "Show GN: killerwhale - 코딩 에이전트 돌려 놓고 자리 비워도 되는 데스크톱 앱 / ADE",
+   "link": "https://news.hada.io/topic?id=39762",
+   "published": "2026-12-27T09:46:52+09:00",
+   "summary": [
+    "에이전트가 백그라운드에서"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210518": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210518",
+   "title": "하이로컬 해킹, 내부 백업 파일 탈취…회원 메시지·비밀번호·페이팔 계정 정보 유출",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210518",
+   "published": "2026-12-27T11:22:53+09:00",
+   "summary": [
+    "실시간 음성 기반 외국어 학습·언어교류 플랫폼 하이로컬(Hilokal)이 12월 21일 오후 8시 30분경부터 22일 오전 1시 30분경까지 약 5시간 동안 외부 공격자의 무단 접근을 받았다. 회사는 21일 사고를 인지했고 24일 개인정보 유출 사실을 공지했다.",
+    "공격자는 내부 백업 파일을 내려받았고 트레이너 지원서와 일부 회원 정보를 조회했다. 유출 항목은 회원의 이메일, 이름, 전화번호, 생일, 성별, 국가, 최근 접속 IP, 작성 글, 일부 메시지이며, 일부 회원은 암호화된 비밀번호와 페이팔 계정 정보, 정산 정보까지 포함된다. 트레이너 지원자는 자기소개서, 지원 상태, 음성 메시지 링크 등이 유출 대상이다.",
+    "회사는 전체 회원을 로그아웃 처리하고 취약점을 수정했으며, 22일 KISA에 침해사고를, 23일 개인정보위에 유출을 신고했다. 피해 인원, 백업 규모, 악용된 취약점 유형, 비밀번호 암호화 방식은 공개되지 않았다. 메시지와 결제 계정 정보가 함께 유출돼 맞춤형 피싱과 계정 탈취 위험이 크므로 비밀번호 변경, 동일 비밀번호를 쓰는 타 서비스 인증정보 교체, 페이팔 로그인 기록과 거래내역 확인이 필요하다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
    "sent": false
   }
  },
