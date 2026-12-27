@@ -1,48 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=39641": {
-   "id": "https://news.hada.io/topic?id=39641",
-   "title": "Warn HN: Vultr 서버 한 대에 사흘째 접속 불가, 고객 지원팀은 묵묵부답",
-   "link": "https://news.hada.io/topic?id=39641",
-   "published": "2026-12-25T03:39:15+09:00",
-   "summary": [
-    "Vultr 이용자 한 명이 운영 중인 프로덕션 서버 약 5대 중 1대에 사흘째 네트워크로 접속하지 못하는 상황",
-    "웹 콘솔로는 접속할 수 있지만 인스턴스가 DHCP로 IP 주소를 할당받지 못함"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=39640": {
-   "id": "https://news.hada.io/topic?id=39640",
-   "title": "AMD RDNA3 GPU용 Metal 드라이버를 갖춘 Arm 해킨토시",
-   "link": "https://news.hada.io/topic?id=39640",
-   "published": "2026-12-25T03:36:15+09:00",
-   "summary": [
-    "Jeff Geerling이 Apple Silicon 없이 Thelio Astra 워크스테이션에서 macOS 27을 직접 부팅하고 Raspberry Pi 5에서도 가상화 없이 macOS를 구동함",
-    "직접 개발한 Arm용 Metal 드라이버 Windfall 로 Apple이 지원한 적 없는 일부 RDNA3 GPU를 비롯해 여러 세대의 AMD 외장 GPU를 활용할 수 있음"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210494": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210494",
-   "title": "[단독 후속] 랜섬웨어 조직 건라 해킹 주장 커리어넷, 개인정보 유출 공식 확인…이력서·AI 직무역량검사 결과까지",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210494",
-   "published": "2026-12-25T03:05:41+09:00",
-   "summary": [
-    "배경: 데일리시큐가 앞서 랜섬웨어 조직 건라(Gunra)가 채용 전문기업 커리어넷을 공격해 50GB 규모 데이터를 탈취했다고 주장한 사실을 단독 보도했다. 이후 커리어넷이 실제 개인정보 유출 사고가 발생했다고 공식 인정했다.",
-    "핵심 내용: 커리어넷은 24일 오후 홈페이지를 통해 이날 오전 6시 50분경 유출 사실을 인지했다고 밝혔다. 취업포털 '커리어'에서는 회원정보, 이력서 정보, 해시 처리된 비밀번호가 유출됐고, AI 기반 직무역량검사 서비스 'C16'에서는 회원정보, 검사 결과, 해시 처리된 비밀번호가 유출됐다. 주민등록번호는 수집하지 않는다고 설명했다.",
-    "영향과 시사점: 직무역량 평가 결과까지 유출 범위에 포함돼 맞춤형 채용 사기나 인사담당자 사칭 피싱으로 이어질 우려가 크다. 커리어넷은 비밀번호 변경과 채용 제안을 가장한 의심 문자·이메일 주의를 당부했다. 다만 건라의 주장과 이번 사고의 직접적 연관성, 전체 피해 인원, 랜섬웨어 감염 여부는 아직 확인되지 않았다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=39643": {
    "id": "https://news.hada.io/topic?id=39643",
    "title": "AI 에이전트 샌드박스를 위한 Firecracker와 gVisor 비교",
@@ -384,19 +341,6 @@
    "cat": "security",
    "score": 5,
    "sent": true
-  },
-  "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html": {
-   "id": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
-   "title": "An Ode to Header Files",
-   "link": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
-   "published": "2026-12-25T03:33:57+09:00",
-   "summary": [
-    "Article URL: https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html Comments URL: https://news.ycombinator.com/item?id=51041097 Points: 109 # Comments: 73"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://news.hada.io/topic?id=39661": {
    "id": "https://news.hada.io/topic?id=39661",
@@ -4177,6 +4121,79 @@
    "source": "HN",
    "cat": "ai",
    "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39803": {
+   "id": "https://news.hada.io/topic?id=39803",
+   "title": "Nvidia AI 칩에 쓰이는 세계 EUV 노광 용량 비중, 1%에서 6~9%로",
+   "link": "https://news.hada.io/topic?id=39803",
+   "published": "2026-12-28T02:44:55+09:00",
+   "summary": [
+    "배경으로, 전 세계 극자외선(EUV) 노광 장비 용량 가운데 Nvidia 주력 AI 칩 생산에 쓰이는 비중이 2023년 약 1%에서 2026년 6~9%로 크게 늘어난 것으로 추정된다. 같은 기간 세계 EUV 노광 용량은 약 2배가 됐지만, Nvidia AI 칩에 필요한 노광 횟수는 연간 73만 회에서 1,260만 회로 급증했다.",
+    "증가의 원인은 칩당 메모리 용량 확대와 메모리 제조에 EUV를 쓰는 공정의 확산이다. 고대역폭 메모리(HBM)가 노광 횟수 증가분의 약 60%를 차지하는 것으로 나타났다.",
+    "2026년 생산 노광 횟수 추정치의 절반 이상은 2027년 칩 판매 전망에 근거하고 있어, 수치에는 예측에 따른 불확실성이 포함돼 있다.",
+    "Nvidia가 EUV 용량에서 차지하는 비중이 커질수록 반도체 장비와 공정 자원이 특정 기업의 AI 칩 수요에 묶이는 구조가 강화된다. 이는 다른 반도체 제품의 생산 여력과 공급 안정성에 영향을 줄 수 있다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39802": {
+   "id": "https://news.hada.io/topic?id=39802",
+   "title": "세계적인 수배범이 된 마약상은 시에라리온을 통째로 ‘샀다’",
+   "link": "https://news.hada.io/topic?id=39802",
+   "published": "2026-12-28T02:41:55+09:00",
+   "summary": [
+    "네덜란드 마약상 요스 레이데커르스가 시에라리온을 유럽행 코카인 중계 거점으로 만들면서 밀매 자금이 공무원 급여와 군사비 까지 떠받치게 됨",
+    "이 밀매망이 매년 취급하는 코카인의 가치는 시에라리온 국내총생산(GDP)의 4분의 1 에 맞먹는 규모"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39801": {
+   "id": "https://news.hada.io/topic?id=39801",
+   "title": "Ask HN: 깊이 있거나 우아하거나 아름다운 설명 중 가장 좋아하는 건 무엇인가요?",
+   "link": "https://news.hada.io/topic?id=39801",
+   "published": "2026-12-28T02:38:55+09:00",
+   "summary": [
+    "복잡해 보이던 현상이 단번에 이해되거나, 무관해 보이던 사실들이 하나로 연결되거나, 당연하게 여기던 일이 새삼 흥미로워지는 등 세상을 보는 방식을 근본적으로 바꾼 설명 이 대상",
+    "수학, 물리학, 생물학, 컴퓨터 과학, 경제학, 인간 행동 연구 등 어느 분야든 상관없음"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "http://chunkofcoal.com/posts/gpu-json/": {
+   "id": "http://chunkofcoal.com/posts/gpu-json/",
+   "title": "JSON Huang: GPU에서 JSON을 파싱하는 알고리즘",
+   "link": "http://chunkofcoal.com/posts/gpu-json/",
+   "published": "2026-12-28T01:51:00+09:00",
+   "summary": [
+    "GPU는 병렬 연산 처리량이 매우 크지만, JSON 파싱처럼 앞의 문맥에 의존하는 순차적 문제는 병렬화가 어렵다. 예를 들어 쉼표가 문자열 안에 있는지 판단하려면 앞선 바이트 상태를 알아야 한다.",
+    "이 글은 JSON 문서를 GPU에서 파싱하는 알고리즘을 여러 편에 걸쳐 설명하는 시리즈의 1편이다. 목표는 바이트 배열을 JSON 토큰의 평면 배열인 'tape'로 바꾸는 것이다.",
+    "변환은 6단계로 이뤄진다. 문자열 내부 여부 판별, 토큰 경계 식별, 중첩 깊이 계산, 상위 배열·객체 위치 찾기, tape 조립, RFC 8259 문법 검증 순으로 진행되며, 앞 단계는 바이트 단위, 뒤 단계는 토큰 단위로 스레드가 작업한다.",
+    "1편에서는 SIMT 모델과 유한 상태 기계(finite state machine)를 병렬화해 문자열을 식별하는 방법을 다룬다. 구현은 저자가 만든 Rust 라이브러리 pleasant를 사용한다. 원문 본문이 잘려 있어 이후 세부 구현 내용은 확인되지 않았다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/": {
+   "id": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+   "title": "Pulling Up the Ladder, Locking Down the Future",
+   "link": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+   "published": "2026-12-28T00:02:38+09:00",
+   "summary": [
+    "Article URL: https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/ Comments URL: https://news.ycombinator.com/item?id=51074546 Points: 192 # Comments: 90"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
    "sent": false
   }
  },
