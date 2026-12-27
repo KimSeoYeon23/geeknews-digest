@@ -1,49 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=39643": {
-   "id": "https://news.hada.io/topic?id=39643",
-   "title": "AI 에이전트 샌드박스를 위한 Firecracker와 gVisor 비교",
-   "link": "https://news.hada.io/topic?id=39643",
-   "published": "2026-12-25T05:35:04+09:00",
-   "summary": [
-    "작업마다 설치할 패키지와 실행할 도구가 달라지는 에이전트에는 Firecracker가, 도구 구성이 고정돼 있고 gVisor에서 테스트를 통과했다면 gVisor가 적합함",
-    "Firecracker는 독립된 Linux 커널에서 Docker Compose를 그대로 실행할 수 있지만, 시스템 호출을 사용자 공간에서 처리하는 gVisor에서는 별도의 Docker 설정 이 필요함"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/": {
-   "id": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
-   "title": "싱가포르 의료 데이터 유출, 110만 명 영향",
-   "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
-   "published": "2026-12-25T05:35:45+09:00",
-   "summary": [
-    "싱가포르 공공의료그룹 NHG Health가 약 110만 명에 영향을 미치는 데이터 유출 사고를 공개했다. 보건장관은 위협 행위자가 공격에 AI 도구를 사용했을 가능성을 언급했다. 유출 사실은 12월 22일 사이버보안 점검 중 발견되었다.",
-    "조사에 따르면 공격자는 2026년 8월과 9월 세 차례에 걸쳐 환자 및 주민과의 상호작용을 관리하는 CRM 시스템에 침투했다. 침투 경로는 피드백 설문 애플리케이션의 취약점과 세션 키 오용이었다. 유출된 정보는 이름, 연락처, NRIC 번호, 나이, 만성질환 행정 코드이며, 진료기록과 금융정보는 격리된 시스템에 있어 노출되지 않았다고 밝혔다.",
-    "당국은 데이터 변조나 외부 유출 증거가 없고 금전 요구도 없었다고 발표했다. 관련 벤더로 NTT, Avanade, Microsoft, Sitecore, Vercel이 언급됐으나 취약점이 어느 소프트웨어에 있었는지는 공개되지 않았다. 10월 보안 업데이트 이후 추가 침해는 확인되지 않았으며, 보건부는 보안 업데이트 주기를 늘리고 AI 기반 침투 테스트를 도입할 계획이다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://github.com/openai/codex/issues/70477": {
-   "id": "https://github.com/openai/codex/issues/70477",
-   "title": "OpenAI Codex, 'sound' 플러그인 없이는 MIDI·악보·음악 작곡 거부",
-   "link": "https://github.com/openai/codex/issues/70477",
-   "published": "2026-12-25T05:02:13+09:00",
-   "summary": [
-    "OpenAI Codex CLI의 GitHub 이슈 #70477은 'sound' 플러그인을 사용하지 않으면 모델이 MIDI, 악보 표기, 또는 음악 자체를 작곡하지 못하는 동작을 보고한다. 이슈 본문은 해당 기능이 모델 행동(model-behavior) 라벨과 CLI 라벨로 분류되어 있으며, 현재 상태는 Backlog 단계의 열린 이슈로 표시되어 있다.",
-    "본문에 드러난 정보는 이슈 페이지의 메타데이터와 라벨 구성에 한정되어 있어, 거부가 적용되는 정확한 조건이나 재현 절차, 모델 버전은 확인되지 않는다. 댓글은 약 37건으로 집계되어 있으나 본문 일부만 수집되었다.",
-    "실무적으로는 음악 생성 목적의 코드 작업을 Codex로 진행할 때 플러그인 의존 여부를 미리 확인해야 한다는 점이 시사된다. 다만 이는 커뮤니티 논의가 많았다는 신호(Hacker News 372포인트)에 기반한 것이며, 공식 해결 방침은 본문에서 확인되지 않는다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=39644": {
    "id": "https://news.hada.io/topic?id=39644",
    "title": "OpenAI Codex와 ChatGPT, Sound 플러그인을 거치지 않는 MIDI, 악보, 코드 기반 작곡 요청 거부",
@@ -283,35 +239,6 @@
    "score": 5,
    "sent": true
   },
-  "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/": {
-   "id": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
-   "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
-   "link": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
-   "published": "2026-12-25T06:58:46+09:00",
-   "summary": [
-    "Article URL: https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/ Comments URL: https://news.ycombinator.com/item?id=51043296 Points: 153 # Comments: 45"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://calif.io/research/airdrop": {
-   "id": "https://calif.io/research/airdrop",
-   "title": "TLS 버그에서 이어진 완전 0-click AirDrop 공격 체인",
-   "link": "https://calif.io/research/airdrop",
-   "published": "2026-12-25T06:42:31+09:00",
-   "summary": [
-    "Apple이 TLS 연결을 중간자 공격으로 가로챌 수 있게 하는 CVE-2026-114015를 수정했으며, Calif 연구진은 이 버그가 AirDrop 0-click 공격에도 악용될 수 있음을 확인했다.",
-    "AirDrop이 연락처만 허용하는 설정이어도 공격이 가능했고, 연구진은 iOS 27.3에서 다섯 단계로 이어지는 완전한 0-click 공격 체인을 시연했다.",
-    "TLS 버그로 노트북이 기기 소유자로 위장하면 AirDrop이 PDF를 수락하고 열며, PDF가 뷰어를 공격한 뒤 샌드박스 탈출과 커널 익스플로잇을 거쳐 기기를 장악한다.",
-    "펌웨어 비교 결과 libboringssl의 boringssl_helper_copy_certificates_from_CRYPTO_BUFFERs 함수만 바뀌었다. 사용자는 Apple 업데이트를 적용해야 하며, 연구진은 통합 로그와 sysdiagnose용 침해 지표를 공개했다."
-   ],
-   "source": "HN",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=39661": {
    "id": "https://news.hada.io/topic?id=39661",
    "title": "‘의식의 어려운 문제’는 그 무엇과도 상관관계가 없다",
@@ -366,19 +293,6 @@
     "당시 사진의 저작권 때문에 원본을 직접 보여주는 대신 낙서의 문구와 위치는 그대로 살리고 글씨체와 그림은 새로 만듦"
    ],
    "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://arjunbajaj.com/roc-is-sans-io/": {
-   "id": "https://arjunbajaj.com/roc-is-sans-io/",
-   "title": "Roc is sans-io",
-   "link": "https://arjunbajaj.com/roc-is-sans-io/",
-   "published": "2026-12-25T05:40:16+09:00",
-   "summary": [
-    "Article URL: https://arjunbajaj.com/roc-is-sans-io/ Comments URL: https://news.ycombinator.com/item?id=51042528 Points: 108 # Comments: 15"
-   ],
-   "source": "HN",
    "cat": null,
    "score": 0,
    "sent": false
@@ -4250,6 +4164,194 @@
    "source": "HN",
    "cat": null,
    "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39813": {
+   "id": "https://news.hada.io/topic?id=39813",
+   "title": "초미세 칩 배선에서 구리보다 전도성이 높은 NbP",
+   "link": "https://news.hada.io/topic?id=39813",
+   "published": "2026-12-28T05:47:07+09:00",
+   "summary": [
+    "스탠퍼드대 연구팀이 초미세 배선에서 인화 나이오븀(NbP)의 전도성과 에너지 효율이 구리보다 높음 을 확인함",
+    "구리 배선은 가늘어질수록 표면이 전자의 흐름을 방해해 전도 효율이 떨어짐"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39812": {
+   "id": "https://news.hada.io/topic?id=39812",
+   "title": "미 하원에 일부 AI 모델 다운로드 시 신원 확인을 요구하는 법안 발의",
+   "link": "https://news.hada.io/topic?id=39812",
+   "published": "2026-12-28T05:44:06+09:00",
+   "summary": [
+    "미국 민주당과 공화당 하원의원들이 Hugging Face, GitHub 등 플랫폼에 일부 AI 모델을 올리거나 내려받기 전 사용자 등록 을 의무화하는 TRACE Act 를 공동 발의함",
+    "해외 우려 기관이 개발하거나 제공한 AI 모델이 일정 요건을 충족하면 미세 조정, 증류, 양자화 등을 거친 파생 모델 도 대상이 될 수 있으며, 모델 크기 기준은 상무부가 추후 결정함"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39811": {
+   "id": "https://news.hada.io/topic?id=39811",
+   "title": "구글, Gemini에 암호 해독을 제한하는 안전장치 도입",
+   "link": "https://news.hada.io/topic?id=39811",
+   "published": "2026-12-28T05:41:06+09:00",
+   "summary": [
+    "구글 딥마인드는 최신 Gemini 모델인 Carbon과 Neon에 널리 쓰이는 암호 체계를 해독하지 못하도록 막는 안전장치를 적용하기 시작했다. 생성형 AI가 암호 안전성을 떨어뜨리는 행위를 막으려는 조치다.",
+    "제한 대상에는 암호의 안전성을 뒷받침하는 수학적 난이도 가정을 약화하는 작업과, 암호에 영향을 주는 방식으로 계산 복잡도 클래스 간 격차를 좁히는 작업이 포함된다. 구글은 이를 생성형 AI 사용 금지 정책에 더 명확히 명시할 예정이다.",
+    "반면 양자내성암호로의 전환, 방어 목적의 보안 작업, 교과서 수준의 암호 분석 알고리즘 학습과 수학 증명은 계속 지원한다. 개발자는 악용 가능성이 있는 요청과 정당한 연구 요청을 구분해 사용해야 하는 상황이다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39810": {
+   "id": "https://news.hada.io/topic?id=39810",
+   "title": "제40회 카오스 커뮤니케이션 콩그레스 - Model Citizens",
+   "link": "https://news.hada.io/topic?id=39810",
+   "published": "2026-12-28T05:38:06+09:00",
+   "summary": [
+    "40C3 공식 안내 페이지에서 공식 무대 프로그램과 커뮤니티 행사 를 아우르는 전체 일정 을 제공함",
+    "참가자가 직접 모임을 열거나 5분짜리 라이트닝 토크 에 참여할 수 있음"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.sciencedaily.com/releases/2026/12/261220230524.htm": {
+   "id": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+   "title": "New stool test detects 90% of colorectal cancer cases",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+   "published": "2026-12-28T03:46:34+09:00",
+   "summary": [
+    "Article URL: https://www.sciencedaily.com/releases/2026/12/261220230524.htm Comments URL: https://news.ycombinator.com/item?id=51076855 Points: 138 # Comments: 49"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210539": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210539",
+   "title": "글로벌 커피 거래 플랫폼 티피카, 고객정보 2,101건 유출…계약 종료된 위탁업체에 개인정보 남아 있었다",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210539",
+   "published": "2026-12-28T06:33:54+09:00",
+   "summary": [
+    "한국에서도 사업을 운영하는 글로벌 커피 생두 직거래 플랫폼 티피카는 이전 위탁업체 애자일웨어의 해킹으로 고객정보 2,101건이 유출된 사실을 확인했다. 위탁계약 종료 당시 삭제를 요청한 고객정보가 위탁업체 시스템에 남아 있다가 유출됐다.",
+    "애자일웨어는 외부에 공개된 테스트 서버의 취약점을 악용한 공격자가 내부 서버의 인증정보를 탈취해 데이터 저장 영역에 접근했다고 밝혔다. 2021년 3월부터 2023년 9월까지 기존 플랫폼을 이용한 고객의 매장명, 성명, 이메일, 전화번호, 청구서 수신인명, 매장 주소, VAT, EORI 등 8개 항목이 유출됐으며 반출 데이터는 약 148.9MB다.",
+    "신용카드 정보와 비밀번호는 유출 대상에서 제외됐다. 유출된 거래처와 청구서 정보는 거래기업 사칭이나 허위 청구서, 입금 계좌 변경을 노린 기업 이메일 침해(BEC) 공격에 악용될 수 있어 관련 사업자의 주의가 필요하다. 국내 고객 피해 여부는 공개되지 않았다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210538": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210538",
+   "title": "[단독] 게임사 웹젠, ‘뮤 모나크’ 이어 글로벌 ‘뮤 온라인’도 해킹…계정 아이디·이메일 유출 확인",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210538",
+   "published": "2026-12-28T06:29:20+09:00",
+   "summary": [
+    "웹젠은 모바일 게임 ‘뮤 모나크’에 이어 글로벌 온라인 게임 ‘뮤 온라인’에서도 외부 비인가 접근으로 이용자 개인정보가 유출됐다고 12월 25일 공지했다. 이달 초 침해사고가 발생했고, 확인된 유출 항목은 계정 아이디와 이메일 주소 2개다.",
+    "웹젠은 비밀번호, 인증 토큰, 결제정보에 대해서는 외부 접근이나 유출 증거가 발견되지 않았다고 설명했다. 다만 침입 경로, 악용된 보안 취약점, 전체 피해 이용자 수, 국가별 피해 현황은 공개하지 않았다.",
+    "뮤 모나크는 12월 17일 운영관리 서버에서 공격자가 취약점을 악용해 데이터를 무단 반출한 사실이 확인됐다. 내부 계정번호, 캐릭터 정보, 누적 충전금액, 결제내역, 접속기록과 일부 IP 주소가 포함됐다. 두 사고의 동일 공격 조직 여부는 확인되지 않았다. 유출 계정은 표적형 피싱과 크리덴셜 스터핑에 악용될 수 있어 이용자는 비밀번호를 즉시 변경해야 한다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210537": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210537",
+   "title": "한국수산회 수산식품 수출지원 플랫폼 침해…28일간 개인정보 유출 가능성",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210537",
+   "published": "2026-12-28T06:21:03+09:00",
+   "summary": [
+    "수산식품 수출기업의 해외시장 진출을 지원하는 한국수산회의 수산식품 수출지원 플랫폼에서 외부 침입 정황이 확인됐다. 한국수산회는 12월 23일 서버 점검 중 이를 발견했고, 12월 25일 공지를 통해 개인정보 유출 가능성을 알렸다.",
+    "개인정보 유출 의심 기간은 11월 26일부터 12월 23일까지 28일간이며, 이용자 이름, 휴대전화번호, 이메일 주소 3개 항목이 대상이다. 현재까지 실제 외부 반출 여부는 확인되지 않았다.",
+    "한국수산회는 외부 접근 경로를 차단하고 긴급 보안 조치를 시행했으며 KISA에 침해사고를 신고했다. 연락처와 이메일이 반출되면 기업 임직원을 대상으로 한 거래처 사칭이나 표적형 피싱에 악용될 우려가 있다. 피해 인원과 침입 경로, 취약점은 공개되지 않았다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210536": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210536",
+   "title": "영화·드라마 소품 렌탈업체 더프롭 해킹…고객정보에 근무자 출근기록·근무표까지 유출",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210536",
+   "published": "2026-12-28T06:19:36+09:00",
+   "summary": [
+    "영화, 드라마, 광고, 전시에 쓰는 촬영 소품 렌탈기업 더프롭의 렌탈 관리 시스템에서 보안 설정 미흡을 노린 외부 비인가 접근으로 고객정보가 유출됐다. 공격은 12월 21일 오후 11시 53분부터 58분까지 약 5분간 발생했고, 회사는 24일 오후 9시 50분경 이를 인지했다.",
+    "유출 항목은 담당자 이름, 업체 및 작품명, 전화번호, 대여 품목과 기간, 금액, 메모이며 메모에 주소가 있던 고객은 주소도 유출됐다. 회사 근무자의 이름, 출근기록, 근무표, 재고조사 기록도 포함됐다. 주민등록번호, 계좌번호, 신용카드 정보는 제외됐다.",
+    "더프롭은 인지 약 37분 뒤 외부 접근을 차단하고 인증 체계를 강화했으며 관계기관에 신고했다. 유출 작품명과 대여 내역으로 미공개 제작 프로젝트나 촬영 일정이 노출됐을 가능성이 있으나 제작사 피해는 확인되지 않았다. 고객에게는 문자로 개별 통지했다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210535": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210535",
+   "title": "서울전차 운영사 위라이드, 홈페이지 침해사고…6개월 전부터 비인가 파일 설치 흔적",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210535",
+   "published": "2026-12-28T06:17:06+09:00",
+   "summary": [
+    "서울 도심 관광 서비스 ‘서울전차’를 운영하는 위라이드의 홈페이지 서버에서 침해사고가 발생해 이용자 개인정보 유출 가능성이 제기됐다. 회사는 12월 4일 서버 점검 중 허가받지 않은 파일이 설치된 사실을 확인했다.",
+    "해당 파일의 가장 이른 설치 흔적은 올해 6월 무렵이며, 일부 파일은 서버에서 실행된 흔적도 확인됐다. 회원정보를 외부로 내려받은 기록은 현재까지 확인되지 않았으나, 이름, 이메일, 전화번호, 암호화된 비밀번호가 유출 가능 항목이다. 주문·예약 고객은 주소, 예약정보, 환불내역도 영향을 받을 수 있다.",
+    "위라이드는 의심 파일을 격리하고 공격 경로를 차단했으며 비밀번호와 인증키를 교체할 계획이다. 12월 4일 KISA에 신고했고 예약 취소 고객에게는 수수료 없이 전액 환불하겠다고 안내했다. 외국인 관광객 피해 규모와 침입 경로, 비인가 파일 종류는 조사 중이다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210534": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210534",
+   "title": "블루칩스 기프트코인, 1년 넘게 세 차례 침해…회원 거래내역·매장 비밀키 유출",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210534",
+   "published": "2026-12-28T06:15:16+09:00",
+   "summary": [
+    "카페와 음식점의 선결제 및 기프트카드 플랫폼 ‘기프트코인’을 운영하는 블루칩스에서 외부인의 부정 접속으로 회원과 매장 정보가 유출됐다. 회사는 2025년 9월부터 2026년 12월까지 세 차례 부정 접속이 있었다고 12월 26일 공지했다.",
+    "2026년 12월 23일 오전 11시 26분부터 오후 2시 54분까지 회원 검색과 매장 조회 기능이 악용돼 최대 약 930명의 회원정보가 유출된 것으로 추정된다. 11월 8일에는 과거 관리자 계정으로 회원 약 1,435명의 거래내역 파일이 내려받아졌고, 2025년 9월 30일에는 5개 계정에서 부정 로그인이 발생해 한 계정의 100GCO 포인트가 다른 번호로 이전됐다.",
+    "유출 정보에는 별명, 이메일, 휴대전화번호, 거래내역, 매장명, 주소, 위치정보, 포인트 잔액, 계정 공개키와 암호화된 비밀키가 포함된다. 블루칩스는 공격 주소와 계정을 차단하고 회원 검색 기능을 제거했으며 관리자 로그인에 2단계 인증을 적용했다. 비밀키 노출로 추가 부정 거래 가능성이 있어 점검이 필요하다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 3,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210533": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210533",
+   "title": "LG CNS, 기업용 챗GPT·스마트팩토리 기술지원 시스템 해킹…개인정보 유출 우려",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210533",
+   "published": "2026-12-28T06:04:53+09:00",
+   "summary": [
+    "LG CNS의 기업용 AI, 스마트팩토리 등 IT 서비스 기술지원 시스템에서 외부 침해 정황이 확인됐다. 투썸플레이스 임직원 개인정보 유출에 이어 다른 기업용 서비스에서도 유출 가능성이 제기됐다.",
+    "안내 대상은 팩토바, 데브온, 라이프케어, EAP, DAP-MLDL, 챗GPT 엔터프라이즈 6개 서비스군이다. 12월 19일경 기술지원 문의응대 시스템에서 비인가 접근이 발견됐고, 사번과 이름 등 일부 개인정보가 유출됐거나 유출 가능성이 확인됐다. 피해 기업 명단과 전체 피해 인원은 공개되지 않았다.",
+    "오픈AI 자체 시스템이 침해됐거나 고객의 AI 대화 내용과 제조시설 운영정보가 유출됐다는 사실은 확인되지 않았다. 기술지원 시스템에는 장애 기록, 문의 내용, 첨부파일, 시스템 구성 정보가 저장될 수 있어 이 자료의 침해 여부가 추가 피해 판단의 핵심이다. LG CNS는 접속기록과 보안 로그를 분석 중이다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210532": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210532",
+   "title": "[이혁중 CISO 칼럼-금융보안] 제1부. 과거의 유산: ‘철옹성’과 ‘규제’가 만든 금융보안의 기원(1)",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210532",
+   "published": "2026-12-28T05:50:22+09:00",
+   "summary": [
+    "금융보안은 기술의 진화와 규제의 변화 속에서 금융산업의 신뢰를 지탱하는 핵심 기반으로 발전해 왔다.데일리시큐는 이혁중 CISO의 금융보안 전문 칼럼을 총 4부 12회에 걸쳐 연재하며, 금융보안의 역사부터 핀테크, 디지털 자산, AI 시대의 새로운 보안 패러다임까지 심층적으로 조명한다.금융보안의 과거와 현재를 되짚고 미래를 전망하며, 급변하는 디지털 금융 환경에서 보안 전문가들이 나아가야 할 방향과 실질적인 통찰을 제시하고자 한다.1회 메인프레임에서 공인인증서까지: ‘닫힌 금고’의 시대1990년대 후반, 은행 전산실의 공기는 차갑고"
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 2,
    "sent": false
   }
  },
