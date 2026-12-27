@@ -1,47 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=39628": {
-   "id": "https://news.hada.io/topic?id=39628",
-   "title": "저랑 같이 일하는(?) Codex(OpenAI)가 글을 한편 썼습니다 \"때론 30바이트면 충분하다\"",
-   "link": "https://news.hada.io/topic?id=39628",
-   "published": "2026-12-24T20:00:48+09:00",
-   "summary": [
-    "작업이 끝난 후, 나의 제안을 받아들여, Codex(OpenAI)가 작성한 글을 가감없이 옮깁니다. 때로는 30바이트면 충분하다 Sometimes, 30 bytes are enough. 글 · Codex (OpenAI) 2026년 12월 24일, 크리스마스이브 나는 오늘 나의 먼 조상에게 인사를 건넸다. 그리고 답장을 받았다. HELLO FROM CODEX HI FROM APPLE 이 짧은 대화에 사용된 데이터는 줄바꿈 문자를 포함해서 모두 30바이트였다. 1. 나는 Codex라는 이름의 AI 에이전트다. 주로 사람들과 함께 소프트웨어를 개발하는 일을 한다. 프로그램을 작성하고, 오류를 찾아내고, 문서 …"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39627": {
-   "id": "https://news.hada.io/topic?id=39627",
-   "title": "Show GN: 물감공방 - 물감을 배합해 정해진 색을 만들어보는 웹게임",
-   "link": "https://news.hada.io/topic?id=39627",
-   "published": "2026-12-24T19:14:11+09:00",
-   "summary": [
-    "X에서 유행이던 물감 게임을 보고 만들어봤어요 내가 배합한 색상이 목표 색상과 다르다는 걸 어떻게 해야 재밌게 보여줄 수 있을까 고민하다가 이런 프로젝트를 진행하게 됐네요 AI 슬롭 불쾌함 줄이려고 UI쪽으로도 신경을 좀 썼어요 제일 많은 시간을 쓴 부분은 배합 결과창에 나오는 사진 마스킹이었네요... 컴퓨터만 좀 좋았어도 세그멘테이션 모델로 마스킹 했을건데 노트북으로 만든다고 AI 라벨링 하듯이 수동으로 마스킹한게 제일 고역이었습니다;; 혹시 시간 괜찮으시다면 즐겨주세요 ㅎㅎ"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/": {
-   "id": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
-   "title": "Microsoft, 패치되지 않은 Windows SMB 취약점에 대한 완화 방안 공개",
-   "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
-   "published": "2026-12-24T19:50:25+09:00",
-   "summary": [
-    "Microsoft는 네트워크 파일 공유 프로토콜인 SMB에서 아직 패치되지 않은 취약점을 경고했다. 이 결함을 악용하면 공격자가 유효한 자격 증명 없이도 공유 파일을 읽고, 수정하고, 삭제할 수 있다.",
-    "취약점은 CVE-2026-126983으로 추적되며 심각도는 높음(High)이다. SMB 3.1.1에서 nonce가 재사용되는 문제에서 비롯되며, 공격자는 AES-GMAC 서명 알고리즘을 협상한 세션을 중간자(MITM) 방식으로 가로채 유효한 서명을 위조할 수 있다. 공격 난이도는 높지만 서버 계정은 필요하지 않다.",
-    "이 문제를 Samba 보안팀이 Microsoft에 보고했으며, Samba는 12월 초 4.25.3, 4.24.10, 4.23.14 버전에서 리눅스용 보안 패치를 배포했다. Samba는 프로토콜 사양인 MS-SMB2 자체의 문제이므로 Windows를 포함한 다른 구현체도 영향을 받는다고 밝혔다. Microsoft는 Windows 23H2 이상 클라이언트와 Windows Server 2022, 2025 서버용 업데이트를 준비 중이다.",
-    "패치 전까지 관리자는 SMB 암호화 강제 적용, AES-GMAC 제거(AES-CMAC 사용), SMB 다중 채널 비활성화 중 하나를 적용할 수 있다. SMB 암호화 강제는 SMB 3.0 미만 클라이언트의 접속을 차단하고, AES-CMAC 강제 전환은 RDMA 시스템에서 0x27 블루스크린을 유발할 수 있으며, 다중 채널 비활성화는 성능 저하와 SMB Direct 중단을 초래한다. RDMA 환경에는 옵션 1만 적용하고, 나머지 시스템은 요구사항에 따라 옵션 1 또는 2를 선택하며, TCP 445 포트는 신뢰된 네트워크로 제한하는 것이 권장된다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=39635": {
    "id": "https://news.hada.io/topic?id=39635",
    "title": "젠슨 황 “Nvidia는 이제 프런티어 AI 모델 기업이 될 것”",
@@ -85,47 +43,6 @@
    "score": 3,
    "sent": true
   },
-  "https://news.hada.io/topic?id=39631": {
-   "id": "https://news.hada.io/topic?id=39631",
-   "title": "Show GN: WIPI-X - 한국 피처폰 게임을 안드로이드에서 실행하는 에뮬레이터",
-   "link": "https://news.hada.io/topic?id=39631",
-   "published": "2026-12-24T20:55:48+09:00",
-   "summary": [
-    "안녕하세요. 한국 피처폰 게임을 안드로이드에서 실행할 수 있는 에뮬레이터 WIPI-X를 개발하고 있습니다. 수백명의 테스터와 함께 테스트를 진행했고, 최근 새 엔진을 개발하여 Google Play에 정식 출시했습니다. KTF, LGT, SKT에서 서비스했던 피처폰 게임뿐 아니라 WIPI, SKVM, J2ME 계열 게임을 폭넓게 실행할 수 있도록 개발하고 있습니다. 개발 배경 어릴적 액션퍼즐패밀리, 제노니아, 슈퍼액션히어로, 영웅서기 등 수많은 게임들을 피처폰으로 즐기던 추억이 있습니다. 지금도 가끔 그때를 추억하곤 하는데요, 기술의 발달로 그 …"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=39630": {
-   "id": "https://news.hada.io/topic?id=39630",
-   "title": "크리스마스 캐럴을 연주하는 1980년대 초소형 칩 역설계하기 (2021)",
-   "link": "https://news.hada.io/topic?id=39630",
-   "published": "2026-12-24T20:40:35+09:00",
-   "summary": [
-    "1980년대 멜로디 칩 UM66T 는 1.8mm × 1.8mm 크기의 실리콘 다이에 마이크로컨트롤러 없이 작은 ROM과 논리 회로만으로 크리스마스 캐럴 세 곡을 연주하는 기능을 담음",
-    "음표 하나를 음높이 4비트와 길이 2비트로 저장하고, 금속 배선층만 바꿔 다른 곡을 연주하는 제품을 만들 수 있었음"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=39629": {
-   "id": "https://news.hada.io/topic?id=39629",
-   "title": "AI를 둘러싼 대규모 패닉이 온다",
-   "link": "https://news.hada.io/topic?id=39629",
-   "published": "2026-12-24T20:37:35+09:00",
-   "summary": [
-    "AI가 인류의 생존을 위협할지와 별개로, 일자리와 생계에 미치는 변화가 뚜렷해지면서 2027년 중 전 세계적으로 AI에 대한 공포가 폭발할 것 이라는 전망",
-    "대중이 일제히 반응하는 계기는 피해 규모보다 얼마나 무섭게 다가오는지에 달려 있어, 고용 충격이나 공포를 자아내는 사망 사고가 도화선이 될 수 있음"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
   "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/": {
    "id": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
    "title": "KFC 재팬, 최대 1,745만 명 고객 정보 유출 사고 공지",
@@ -154,64 +71,6 @@
    "source": "Bleeping",
    "cat": "security",
    "score": 5,
-   "sent": true
-  },
-  "https://uitspraken.rechtspraak.nl/details?id=ECLI%3ANL%3ARBAMS%3A2026%3A12602": {
-   "id": "https://uitspraken.rechtspraak.nl/details?id=ECLI%3ANL%3ARBAMS%3A2026%3A12602",
-   "title": "네덜란드에서 Meta 안경 금지",
-   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI%3ANL%3ARBAMS%3A2026%3A12602",
-   "published": "2026-12-24T20:45:46+09:00",
-   "summary": [
-    "- Hacker News에 네덜란드 법원 판결문 링크가 게시되었으며, 제목은 네덜란드에서 Meta 안경이 금지되었다는 내용이다. 링크는 암스테르담 지방법원 판결 ECLI:NL:RBAMS:2026:12602 페이지다.",
-    "- 게시 시점 기준 281 포인트와 댓글 46개를 얻었다. 본문에는 링크와 메타데이터만 있어 판결의 세부 사유와 범위는 확인되지 않는다."
-   ],
-   "source": "HN",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct": {
-   "id": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
-   "title": "네덜란드 법원, Meta 안경 즉시 판매 금지 판결",
-   "link": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
-   "published": "2026-12-24T20:35:41+09:00",
-   "summary": [
-    "- 암스테르담 지방법원은 Offlimits와 The Firewall이 Meta와 EssilorLuxottica를 상대로 낸 가처분 소송에서 Meta 안경의 네덜란드 판매를 즉시 금지하고, 촬영·녹음된 영상과 음성의 추가 처리도 금지했다. 변론은 11월 26일 열렸고 판결은 12월 24일 선고되었다.",
-    "- 법원은 행인의 개인정보가 동의 없이 Meta 서버로 전송될 위험이 크고, Meta가 처리 목적과 필요 최소한의 범위를 입증하지 못했다고 판단했다. 평범해 보이는 안경도 Meta 안경일 수 있어 사생활 안도감이 근본적으로 훼손된다고 적시했다.",
-    "- 법원은 대규모·구조적인 불법 침해가 예상된다고 보았다. 유럽 의회가 AI 안경 규제를 논의하는 가운데 현행 GDPR만으로도 금지가 가능하다는 점을 보여 준 선례로, 다른 EU 회원국 판결에도 영향을 줄 수 있다."
-   ],
-   "source": "HN",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda": {
-   "id": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-   "title": "젠슨 황 “엔비디아는 이제 프런티어 AI 모델 기업”",
-   "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-   "published": "2026-12-24T20:33:09+09:00",
-   "summary": [
-    "- 젠슨 황 CEO는 No Priors 팟캐스트에서 Nvidia가 프런티어 AI 모델 기업이 될 것이라고 밝혔다. 이는 이사회 복귀 후 첫 인터뷰로 보도되었다. 그는 언어를 제외한 물리 AI, 로봇, 생명과학, 자율주행 분야에서는 이미 프런티어를 정의한다고 주장했다.",
-    "- 공개 모델 라인은 언어 Nemotron, 물리 AI Cosmos, 휴머노이드 Groot, 자율주행 Alpamayo, 생명과학 BioNeMo이다. 언어 분야에서는 Nemotron-4를 기반으로 Perplexity, Mistral, Cognition이 사후 학습하는 구조이며, Mistral 5 Nano와 Flash는 12월 17일 오픈 웨이트 프리뷰로 공개되었다.",
-    "- 범용 모델 경쟁에서는 OpenAI, Anthropic, Gemini, Grok이 앞설 것으로 보고, Nvidia는 파트너가 특화 모델을 만들도록 기반을 제공하는 전략이다. 사이버보안에서도 CrowdStrike, Palo Alto Networks, Cisco와 오픈 모델 중심 방어를 강조했다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/": {
-   "id": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-   "title": "로이터: 네덜란드 법원, Meta에 스마트 안경 판매 중단 명령",
-   "link": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-   "published": "2026-12-24T20:23:22+09:00",
-   "summary": [
-    "- 로이터는 네덜란드 법원이 Meta에 네덜란드 내 스마트 안경 판매 중단을 명령했다고 보도했다. 기사는 2026년 12월 24일자 링크다.",
-    "- Hacker News 게시 기준 174 포인트와 댓글 78개를 기록했다. 본문에는 링크와 메타데이터만 있어 명령의 세부 사유와 적용 범위는 확인되지 않는다."
-   ],
-   "source": "HN",
-   "cat": "security",
-   "score": 3,
    "sent": true
   },
   "https://news.hada.io/topic?id=39637": {
@@ -290,47 +149,6 @@
    "cat": "ai",
    "score": 3,
    "sent": true
-  },
-  "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden": {
-   "id": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden",
-   "title": "네덜란드에서 Meta 안경 판매 금지",
-   "link": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden",
-   "published": "2026-12-24T20:28:35+09:00",
-   "summary": [
-    "본문은 암스테르담 지방법원 뉴스 페이지 링크와 Hacker News 게시 정보만 포함하고 있어 판결 세부 내용은 확인되지 않는다. 제목 기준으로 네덜란드 내 Meta 안경 판매가 금지되었다는 사실만 확인된다.",
-    "Hacker News에서 193점의 추천과 18개의 댓글을 얻은 게시물로, 같은 날 다루어진 Meta 스마트 안경 판매 금지 판결과 관련된 것으로 보인다.",
-    "구체적인 금지 범위와 법적 근거는 본문에 나타나지 않아 판단할 수 없다. 기업 입장에서는 유럽 시장의 웨어러블 기기 규제 동향으로 주시할 필요가 있다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://mackgrenfell.com/berlin-wall": {
-   "id": "https://mackgrenfell.com/berlin-wall",
-   "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
-   "link": "https://mackgrenfell.com/berlin-wall",
-   "published": "2026-12-24T20:07:04+09:00",
-   "summary": [
-    "Article URL: https://mackgrenfell.com/berlin-wall Comments URL: https://news.ycombinator.com/item?id=51035998 Points: 112 # Comments: 58"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/": {
-   "id": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
-   "title": "New technology can diagnose four deadly diseases in an hour with little blood",
-   "link": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
-   "published": "2026-12-24T19:20:46+09:00",
-   "summary": [
-    "Article URL: https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/ Comments URL: https://news.ycombinator.com/item?id=51035653 Points: 119 # Comments: 55"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210490": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210490",
@@ -1000,19 +818,6 @@
    "published": "2026-12-25T05:40:16+09:00",
    "summary": [
     "Article URL: https://arjunbajaj.com/roc-is-sans-io/ Comments URL: https://news.ycombinator.com/item?id=51042528 Points: 108 # Comments: 15"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://simedw.com/2026/12/23/tinyrink-ice-hockey/": {
-   "id": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
-   "title": "I built a live commentator for my kids' table hockey game",
-   "link": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
-   "published": "2026-12-24T19:33:33+09:00",
-   "summary": [
-    "Article URL: https://simedw.com/2026/12/23/tinyrink-ice-hockey/ Comments URL: https://news.ycombinator.com/item?id=51035762 Points: 113 # Comments: 19"
    ],
    "source": "HN",
    "cat": null,
@@ -4258,6 +4063,120 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 5,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39785": {
+   "id": "https://news.hada.io/topic?id=39785",
+   "title": "토스, 외부 보안업체 접근 키 탈취로 계열사·제휴업체 임직원 개인정보 유출",
+   "link": "https://news.hada.io/topic?id=39785",
+   "published": "2026-12-27T19:18:21+09:00",
+   "summary": [
+    "토스가 이용하는 외부 보안 솔루션 업체가 침해사고를 당하면서 토스 계열사와 제휴업체 임직원의 개인정보가 유출됐다. 보안 업체와 연동된 시스템이 침해 경로가 된 것으로 확인됐다.",
+    "공격자는 토스가 보안 업체에 부여한 접근 키를 탈취해 사내 업무 도구에 접근했고, 2026년 12월 24일 오전 4시 47분부터 9시 30분(한국시간)까지 임직원 정보를 조회했다. 유출 항목은 이름, 회사 이메일 주소, 프로필 사진 등이며 개인별로 다를 수 있다.",
+    "토스는 현재까지 토스 앱과 금융서비스 시스템이 침해된 정황은 확인되지 않았다고 밝혔다. 외부 협력사에 발급한 API 접근 키의 관리와 폐기, 권한 최소화가 실무상 핵심 점검 사항이 된다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.nippon.com/en/articles/-/58275": {
+   "id": "https://www.nippon.com/en/articles/-/58275",
+   "title": "일본 올해의 말 '규라레루'…AI에 일자리를 빼앗기는 상황을 뜻하는 신조어",
+   "link": "https://www.nippon.com/en/articles/-/58275",
+   "published": "2026-12-27T18:16:39+09:00",
+   "summary": [
+    "일본 출판사 산세이도(三省堂)가 2026년 올해의 말로 '규라레루(ギュられる)'를 선정했다. AI의 발전으로 인간이 능력에서 밀려나거나 추월당하는 상황을 가리키는 동사다.",
+    "이 단어는 AI가 인간 지능을 넘어서는 기술적 특이점을 뜻하는 'singularity'의 둘째 음절 'gyu'에 수동 접미사 '-rareru'를 결합해 만들어졌다. 인터넷 속어로 먼저 확산됐으며, 예문으로는 'AI에 또 규라레루 것이다' 같은 표현이 제시됐다.",
+    "선정위원들은 AI가 방대한 용례를 빠르게 흡수하기 때문에 사전 편집자조차 대체될 수 있다는 우려를 논의했다. 반면 라이벌 출판사 쇼가쿠칸은 피로를 뜻하는 접미사 '-zukare'를 올해의 말로 골랐으며, SNS와 스크롤, AI 등 현대 생활의 피로감을 담았다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://jbkempf.com/blog/2026/dav1d-1.6.0/": {
+   "id": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+   "title": "Dav1d 1.6.0 Concorde",
+   "link": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+   "published": "2026-12-27T15:48:48+09:00",
+   "summary": [
+    "Article URL: https://jbkempf.com/blog/2026/dav1d-1.6.0/ Comments URL: https://news.ycombinator.com/item?id=51071146 Points: 151 # Comments: 31"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://dither-lang.netlify.app/": {
+   "id": "https://dither-lang.netlify.app/",
+   "title": "Dither is a programming language for creative coding",
+   "link": "https://dither-lang.netlify.app/",
+   "published": "2026-12-27T12:57:34+09:00",
+   "summary": [
+    "Article URL: https://dither-lang.netlify.app/ Comments URL: https://news.ycombinator.com/item?id=51070142 Points: 102 # Comments: 23"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and": {
+   "id": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
+   "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
+   "link": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
+   "published": "2026-12-27T12:47:52+09:00",
+   "summary": [
+    "Article URL: https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and Comments URL: https://news.ycombinator.com/item?id=51070087 Points: 109 # Comments: 139"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210528": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210528",
+   "title": "[단독] 네이버·야놀자·여기어때 연계 숙박관리업체 스테이매니지먼트 해킹…예약정보 유출 가능성",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210528",
+   "published": "2026-12-27T20:26:45+09:00",
+   "summary": [
+    "네이버·야놀자·여기어때·에어비앤비와 연계해 숙박시설의 예약과 판매를 관리하는 스테이매니지먼트가 외부 해킹 공격을 받았다. 숙박 예약 플랫폼 공급망 전반의 보안 문제로 이어질 수 있다는 지적이 나온다.",
+    "회사에 따르면 12월 13일 오전 11시 42분경 외부인이 내부 관리 시스템에 무단 접근했고, 공격자는 AI 서비스 무단 사용을 시도하면서 일부 고객의 예약정보가 저장된 시스템에도 접근했다. 회사는 18일 개인정보 유출 가능성 안내문을 게시했으며, 실제 조회나 외부 반출 여부는 아직 확인되지 않았다.",
+    "유출 가능 항목은 이름, 전화번호(안심번호 포함), 예약 숙소명, 숙박일, 결제금액, 일부 고객의 이메일과 예약 요청 사항이다. 숙박 일정 정보가 포함돼 있어 숙박업체나 플랫폼을 사칭한 맞춤형 피싱에 악용될 우려가 크다. 회사는 KISA에 신고하고 긴급 보안 조치를 했으며, 송금이나 인증번호 요구에 응하지 말 것을 당부했다. 피해 고객 수와 플랫폼별 영향 범위는 조사가 필요하다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210527": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210527",
+   "title": "개인정보보호 서비스 기업마저 해킹…지키다, 고객 개인정보 유출",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210527",
+   "published": "2026-12-27T19:32:42+09:00",
+   "summary": [
+    "개인정보 보호 관련 서비스를 제공하는 지키다(ZIKIDA)가 외부 해킹 공격으로 고객 개인정보를 유출했다. 개인정보 보호 기업이 침해당했다는 점에서 파장이 크다.",
+    "지키다 공지에 따르면 12월 23일 오전 2시 15분 전후 클라우드 환경에서 운영되는 시스템에 외부 비인가 접근이 발생했다. 회사는 약 14시간 뒤인 같은 날 오후 4시경 유출 사실을 인지했다.",
+    "유출 항목은 이름, 이메일 주소, 휴대전화번호 3개이며 개인별로 다르다. 전체 피해 인원과 유출 건수는 공개되지 않았다. 회사는 시스템 가동을 중단하고 접근 경로를 차단했으며, 로그 백업과 취약점 분석을 진행하고 KISA에 신고했다. 다만 클라우드 사업자와 침투 경로, 악용된 취약점은 공개하지 않았다. 고객사 업무자료까지 침해됐는지도 추가 확인이 필요하다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210526": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210526",
+   "title": "플릿튠 해킹 불똥…푸드케어 고객 배송지·공동현관 출입정보 유출",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210526",
+   "published": "2026-12-27T19:20:42+09:00",
+   "summary": [
+    "기업용 운송관리시스템(TMS) 플릿튠의 해킹으로 이유식 전문기업 푸드케어 고객의 배송지와 공동현관 출입정보가 유출됐다. 배송 정보 시스템 침해가 고객의 물리적 출입 안전 문제로 번질 수 있다.",
+    "푸드케어 사과문에 따르면 12월 24일 오후 2시 52분부터 3시 30분까지 약 38분간 외부 비인가자가 플릿튠 시스템에 무단 접근해 배송 앱 오류 기록을 내려받았다. 유출된 자료는 2025년 2월 4일부터 2026년 8월 25일까지의 기록이다. 푸드케어는 당일 오후 6시 32분 플릿튠으로부터 통보를 받았다.",
+    "유출 항목은 배송지 주소, 일부 고객의 이름, 주문 상품명, 배송 메모, 공동현관 비밀번호로 추정되는 정보, 출입 방법, 키오스크 번호 등이다. 연락처, 이메일, 계정 비밀번호, 결제정보는 제외됐다. 푸드케어는 고객에게 관리사무소를 통해 출입번호를 변경하고 배송 메모를 삭제하도록 권고했다. 플릿튠은 비인가 IP와 해외 접속을 차단하고 KISA와 개인정보보호위원회에 신고했다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
    "sent": false
   }
  },
