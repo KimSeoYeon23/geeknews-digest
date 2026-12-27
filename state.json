@@ -1,65 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=39635": {
-   "id": "https://news.hada.io/topic?id=39635",
-   "title": "젠슨 황 “Nvidia는 이제 프런티어 AI 모델 기업이 될 것”",
-   "link": "https://news.hada.io/topic?id=39635",
-   "published": "2026-12-24T22:40:16+09:00",
-   "summary": [
-    "- 젠슨 황 Nvidia CEO는 No Priors 인터뷰에서 Nvidia가 프런티어 AI 모델 기업이 되겠다고 밝혔다. 그는 물리 AI, 로봇, 자율주행, 생물학 분야에서는 이미 최전선이라고 주장했다.",
-    "- 언어 모델에서는 범용 1위를 노리기보다 Nemotron 기반 공개 모델을 Perplexity, Mistral, Cognition 등 파트너가 사후 학습해 특정 영역에서 앞서도록 하는 전략이다. Mistral 5 Nano와 Flash는 Nemotron 팀과 공동 사전 학습되었고, 422B 파라미터 Flash는 최신 DeepSeek, GLM, Qwen과 견줄 만하다고 전해졌다.",
-    "- 이는 OpenAI, Anthropic, Gemini 등 범용 프런티어 모델 업체와 직접 경쟁하기보다 고객사와 협력하는 구도로, 칩 공급자가 모델 시장으로 사업 영역을 넓히는 변화를 뜻한다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39634": {
-   "id": "https://news.hada.io/topic?id=39634",
-   "title": "Offlimits와 The Firewall 승소, 네덜란드 법원이 카메라 달린 Meta 안경 판매 즉시 금지",
-   "link": "https://news.hada.io/topic?id=39634",
-   "published": "2026-12-24T22:37:16+09:00",
-   "summary": [
-    "- 암스테르담 지방법원은 Meta에 가처분 결정문이 송달되는 즉시 네덜란드에서 카메라 달린 Meta 안경 판매를 중단하라고 명령했다. 소송은 Offlimits와 The Firewall이 제기했다.",
-    "- 법원은 착용자가 AI에게 주변 상황을 물을 때 주변인의 개인정보가 본인 의사와 무관하게 Meta 서버로 전송될 수 있는 설계가 GDPR을 위반한다고 판단했다. Meta는 개인정보 처리 목적과 범위 제한을 설명하지 못했다.",
-    "- 평범한 안경처럼 보여 누구나 촬영 기기일 수 있다는 점이 사생활에 대한 안도감을 훼손한다는 판단이다. 이 판결은 다른 유럽 국가의 유사 사건에도 선례가 될 수 있다."
-   ],
-   "source": "GeekNews",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/": {
-   "id": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
-   "title": "KFC 재팬, 최대 1,745만 명 고객 정보 유출 사고 공지",
-   "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
-   "published": "2026-12-24T23:00:43+09:00",
-   "summary": [
-    "- KFC 재팬은 회사가 쓰는 제3자 클라우드 기반 데이터 분석 서비스가 해킹되어 KFC 앱 이용자의 개인정보가 유출될 수 있다고 공지했다. 침해는 12월 18일 발견되었다.",
-    "- 영향 가능성은 최대 1,745만 명의 고객과 직원으로, 회원번호, 성명, 전화번호, 생년월일, 이메일, KFC 카드 번호, 외부 서비스 연동 정보가 포함될 수 있다. 신용카드 번호는 저장하지 않아 금융정보 유출은 없다고 밝혔고, 앱이 이메일 인증을 쓰므로 비밀번호는 노출되지 않았을 것이라고 설명했다.",
-    "- 회사는 접근 경로를 차단하고 일부 선불카드 기능을 중지했으며 개인정보보호위원회에 신고했다. 최근 맥도날드 재팬과 10월 버거킹 재팬도 유사한 침해를 겪어 일본 외식업계 전반의 고객 데이터 보안 점검이 요구되는 상황이다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/": {
-   "id": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
-   "title": "PaperCut NG·MF 서버, AI 보조 제로데이 공격 표적",
-   "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
-   "published": "2026-12-24T22:02:50+09:00",
-   "summary": [
-    "- PaperCut은 해커들이 AI 도구로 인터넷에 노출된 NG 및 MF 서버의 복잡한 취약점 연쇄를 악용하고 있다고 경고했다. Anthropic과 보안 인텔리전스 기관이 취약점을 비공개로 제보했다.",
-    "- 패치는 26.0.8과 25.0.15 버전으로 12월 28일 23:00 UTC에 배포되며, 현재 악용 중인 취약점을 대상으로 한다. 영향 버전은 26.0.7과 25.0.14 및 그 이전 버전이고, 24 이하 버전은 백포트되지 않아 상위 브랜치로 업그레이드해야 한다.",
-    "- 업체는 패치 전까지 서버를 인터넷에서 차단하고 비정상 관리자 계정, 플러그인 파일, 로그 변조 등 침해 지표를 점검하며, 의심되면 깨끗한 백업으로 서버를 재구축하라고 권고했다. 자동화된 봇이 24~48시간 내 패치를 역분석해 무기화한다는 점에서 신속한 적용이 중요하며, Hive, Pocket, Mobility Print, Print Deploy는 영향이 없다."
-   ],
-   "source": "Bleeping",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=39637": {
    "id": "https://news.hada.io/topic?id=39637",
    "title": "앱 스토어 없이도 소프트웨어 천국이었던 PalmPilot",
@@ -73,22 +13,6 @@
    "cat": null,
    "score": 0,
    "sent": false
-  },
-  "https://news.hada.io/topic?id=39636": {
-   "id": "https://news.hada.io/topic?id=39636",
-   "title": "네덜란드 법원, Meta 스마트 안경 판매 금지 및 개인정보 처리 제한 명령",
-   "link": "https://news.hada.io/topic?id=39636",
-   "published": "2026-12-24T22:43:16+09:00",
-   "summary": [
-    "암스테르담 법원은 Meta Platforms Technologies Ireland가 직접 또는 제3자를 통해 네덜란드 일반 소비자에게 Meta 스마트 안경을 판매하는 것을 금지했다. 스마트 안경을 둘러싼 프라이버시 논란이 법적 조치로 이어진 사례다.",
-    "별도 가처분 판결에서는 Meta Platforms Ireland가 안경으로 수집한 네덜란드 거주자의 개인정보를 유효한 법적 근거 없이 처리하지 못하도록 명령했다. 이 판결은 데이터 수집 권한을 두고 제기된 쟁점을 직접 다룬다.",
-    "문제로 지적된 부분은 촬영 표시 방식이다. 일반 사진과 동영상 촬영 시에는 LED가 깜빡이지만, AI 비서가 질문에 답하기 위해 주변을 촬영할 때는 LED가 켜지지 않는다.",
-    "법원은 사용자가 직접 촬영과 업로드를 결정하더라도 기기 설계와 기본 설정을 결정하는 쪽은 Meta라는 점을 짚었다. 웨어러블 AI 기기를 출시하는 기업은 기본값과 촬영 고지 방식을 유럽 개인정보 규정에 맞춰 재검토해야 한다는 시사점이 있다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
   },
   "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html": {
    "id": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
@@ -224,19 +148,6 @@
    "cat": null,
    "score": 0,
    "sent": false
-  },
-  "https://loyal.ai/puli1.5": {
-   "id": "https://loyal.ai/puli1.5",
-   "title": "Loyal Puli 1.5",
-   "link": "https://loyal.ai/puli1.5",
-   "published": "2026-12-24T22:33:24+09:00",
-   "summary": [
-    "Article URL: https://loyal.ai/puli1.5 Comments URL: https://news.ycombinator.com/item?id=51037432 Points: 113 # Comments: 33"
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
   },
   "https://news.hada.io/topic?id=39639": {
    "id": "https://news.hada.io/topic?id=39639",
@@ -4204,6 +4115,38 @@
     "영향 대상은 교원웰스 공식 카카오 채팅상담을 이용한 고객이며, 유출 가능 항목은 암호화된 고객 성명이다. 실제 외부 반출 여부와 피해 고객 규모는 아직 확인되지 않았고, 교원웰스 자체 시스템이나 카카오 플랫폼이 직접 침해된 사실도 확인되지 않았다.",
     "스펙트라는 금융·공공·통신·유통 등 400여 개 이상 고객사에 상담 솔루션을 공급하고 있어, 포털 네이트의 고객 이메일 주소 유출에 이어 추가 피해 가능성이 제기되고 있다. 이번 사고는 자체 보안을 갖춰도 외부 상담 솔루션이나 개인정보 처리 위탁업체의 취약점으로 고객정보가 노출될 수 있음을 보여준다.",
     "교원웰스는 회사나 금융기관을 사칭해 비밀번호, 인증번호, 금전을 요구하는 전화·문자·이메일에 주의하라고 고객에게 당부했다. 기업은 위탁업체 보안 관리와 침해 사실 통보 체계를 점검할 필요가 있다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210531": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210531",
+   "title": "티맥스티베로·티맥스소프트 개인정보 유출 가능성…관계사 시스템 침해 여파 주목",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210531",
+   "published": "2026-12-27T22:48:31+09:00",
+   "summary": [
+    "티맥스티베로는 12월 24일 사내 업무시스템 GTIMS에서 비인가 데이터베이스 조회 정황을 확인해 임직원과 협력사 계정정보가 유출됐을 가능성이 있다고 밝혔다. 같은 날 관계사 티맥스소프트도 개인정보 유출 가능성 안내 및 사과문을 게시했다.",
+    "두 회사의 공지는 사고 의심 시점(12월 21일 오후 11시 3분경), 웹 서비스 검색 기능을 통한 비인가 DB 조회라는 침해 방식, 유출 가능 항목(이름, 사번, 회사 이메일, 휴대전화번호, 비밀번호 5개)이 모두 일치한다. 티맥스소프트는 비밀번호가 단방향 해시 처리됐다고 밝혔다.",
+    "GTIMS를 공동으로 이용하는 관계사와 협력사 범위, 전체 등록 계정 수, 퇴직자 정보 보관 여부가 피해 규모를 가늠할 핵심이다. 사번, 회사 이메일, 휴대전화번호가 유출되면 스피어피싱과 계정 탈취, 업무 관계자 사칭에 악용될 수 있다.",
+    "양사는 시스템 운영 중단, DB 계정 접근 권한 회수, 비밀번호 변경 조치를 하고 한국인터넷진흥원에 침해사고를 신고했다. 다만 실제 개인정보 외부 반출 여부와 전체 피해 인원, 관계사별 피해 범위는 아직 공개되지 않았다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210530": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210530",
+   "title": "티맥스소프트, 관계사 시스템 침해로 개인정보 유출 가능성…사번·비밀번호 등 5개 항목",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210530",
+   "published": "2026-12-27T22:04:42+09:00",
+   "summary": [
+    "티맥스소프트는 관계사가 운영하는 서비스 데이터베이스에 대한 비인가 조회로 개인정보가 유출됐을 가능성이 있다고 밝혔다. 회사는 12월 22일 관계사로부터 침해사고 사실을 전달받았고 24일 공식 공지했다.",
+    "침해 의심 시점은 12월 21일 오후 11시 3분경이며, 권한 없는 외부인이 관계사 웹 서비스의 검색 기능을 통해 DB를 비인가 조회한 것으로 파악됐다. 유출 가능 항목은 이름, 사번, 회사 이메일, 휴대전화번호, 단방향 해시 처리된 비밀번호 5개다.",
+    "회사는 관련 사이트 운영을 중단하고 DB 계정 접근 권한 회수와 비밀번호 변경을 실시했으며, KISA에 침해사고를 신고하고 원인분석을 신청했다. 사내 계정과 같은 비밀번호를 쓰는 외부 서비스의 비밀번호도 바꾸도록 당부했다.",
+    "현재까지 티맥스소프트 제품이나 고객사 정보시스템이 침해됐다는 사실은 확인되지 않았다. 실제 외부 반출 여부와 구체적 피해 범위, 전체 피해 인원, 정확한 침해 경위는 조사 중이며, 관계사 간 시스템 연계 구조와 접근권한 관리 실태가 주요 조사 대상이다."
    ],
    "source": "데일리시큐",
    "cat": "security",
