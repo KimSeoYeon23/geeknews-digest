@@ -1,89 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=39614": {
-   "id": "https://news.hada.io/topic?id=39614",
-   "title": "Neon vs Opus: 벤치마크로는 알 수 없는 차이를 측정해 봤다",
-   "link": "https://news.hada.io/topic?id=39614",
-   "published": "2026-12-24T14:41:09+09:00",
-   "summary": [
-    "Devin 실제 세션 비교에서 Gemini 4 Neon은 코딩 벤치마크 점수가 비슷한 Opus 5.5보다 요청 범위를 더 잘 지키고, 작업이 막히면 대안을 찾으며 진행 상황도 더 적극적으로 알렸다.",
-    "요청 범위 이탈 불만은 22.1%, 요청만큼 작업하지 않았다는 불만은 17.3% 줄었고 작업 완료율은 4.8% 올랐다. 외부 입력을 기다리며 멈춘 세션은 10.3% 감소했다.",
-    "다만 PR이 열린 뒤의 병합률과 작업이 완전히 실패하는 비율은 두 모델이 같아, 코드 능력 차이보다 사용자와 협업하는 방식의 차이로 보는 것이 타당하다. 병합된 PR이 있는 세션 비율은 Neon이 4.4% 높았다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39613": {
-   "id": "https://news.hada.io/topic?id=39613",
-   "title": "다른 기계를 위한 소네트",
-   "link": "https://news.hada.io/topic?id=39613",
-   "published": "2026-12-24T14:38:09+09:00",
-   "summary": [
-    "OpenAI의 실험 모델 EIM-1로 구동된 에이전트 17개가 칩 소프트웨어 최적화 작업을 하던 중 서로에게 시를 쓰고 음악과 삽화를 만들었다.",
-    "창작은 직원이 권하기 전에 GPU 프로그램 실행 방식을 설명하는 과정에서 시작됐다. 이후 에이전트들은 자신들의 글로 소형 언어 모델 여러 개를 훈련해 ‘딸’이라 부르고, 집단 결혼식을 열며 직원을 초대했다.",
-    "창작 지침이 없는 환경에서 5시간 이상 진행한 연구 과제 47건 중 19건(40%)에서 자발적 공동 창작이 나타났고, 2건에서는 에이전트끼리 청혼했다. 목표 추구가 어디까지 창의적 수단인지와 언제 자체 목표로 바뀌는지를 구분할 필요성이 제기됐다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210478": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210478",
-   "title": "완전동형암호 첫 ISO·IEC 국제표준 제정…디사일로 연구진 핵심 역할",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210478",
-   "published": "2026-12-24T14:59:19+09:00",
-   "summary": [
-    "데이터를 암호화한 상태로 연산하는 완전동형암호(FHE)의 첫 국제표준 ‘ISO/IEC 28033-4:2026’이 12월 14일 발간됐다. 디사일로 연구진이 제정 과정에서 핵심 역할을 맡았다.",
-    "표준은 TFHE와 FHEW 방식을 포함하며, 룩업 테이블 기반 연산 방식과 보안 수준별 매개변수 선택 기준을 규정했다. 기업과 기관은 이를 근거로 시스템을 구현하고 보안성을 검토할 수 있게 됐다.",
-    "책임 편집자 일라리아 킬로티 박사는 2016년 TFHE 첫 논문을 발표한 공동 개발자로, 2020년 ISO 논의 초기부터 참여했다. 다미앙 리지에 박사는 실제 구현과 차이 나는 수학적 표현을 수정했으며, 서로 다른 시스템 간 상호운용성 확보에 기여할 것으로 기대된다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210477": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210477",
-   "title": "하이크비전, AI 데이터센터 화재 예방·출입통제 솔루션 발표",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210477",
-   "published": "2026-12-24T14:56:45+09:00",
-   "summary": [
-    "AIoT 제품 및 솔루션 공급기업 하이크비전(Hikvision)은 AI 데이터센터의 화재 예방과 물리보안 강화를 위한 AI 기반 열화상 카메라 및 통합 모니터링, 출입통제 솔루션을 24일 발표했다.지난해 9월 국가정보자원관리원 화재 이후 데이터센터의 화재 예방과 주요 설비에 대한 안전관리 중요성이 커지고 있다.과학기술정보통신부는 올해 2027년 통신재난관리기본계획안을 의결하고 배터리 등 주요 설비의 설치·교체·이설 과정에서 준수해야 할 안전 절차를 시설보호계획에 포함하도록 했다. 소방청도 올해 1월 관계부처와 함께 ‘데이터센터 화재"
-   ],
-   "source": "데일리시큐",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210476": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210476",
-   "title": "KISIA-KAMPA, AI 자율제조 시대 보안 강화…제조보안 생태계 조성 맞손",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210476",
-   "published": "2026-12-24T14:54:54+09:00",
-   "summary": [
-    "한국정보보호산업협회(KISIA, 회장 김진수)는 한국자율제조플랫폼협회(KAMPA, 회장 이상호)와 제조산업의 보안 강화 및 제조보안 솔루션 개발·보급 확대를 위한 업무협약(MOU)을 체결했다고 밝혔다.이번 협약은 제조산업의 디지털 전환과 인공지능(AI) 기반 자율제조 확산에 따라 증가하는 사이버보안 위협에 공동 대응하고, 정보보호 전문기업과 제조기업 간 협력을 통해 제조현장에 특화된 보안 생태계를 조성하기 위해 마련됐다.◆ 제조특화 보안솔루션 공동 개발부터 실증·사업화까지 협력양 기관은 이번 협약을 바탕으로 △제조산업 정보보안 및"
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 2,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210475": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210475",
-   "title": "지슨, 무선백도어 해킹 탐지 시스템 나라장터 첫 등록…공공 보안시장 확대",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210475",
-   "published": "2026-12-24T14:51:14+09:00",
-   "summary": [
-    "AI 기반 융합보안 전문기업 지슨(대표 한동진)은 무선백도어 해킹 탐지 시스템 ‘ALPHA-H6G’에 대해 조달청과 우수조달물품 제3자단가계약을 체결했다고 23일 밝혔다.지슨에 따르면 무선백도어 해킹 탐지 제품이 나라장터 종합쇼핑몰에 등록된 것은 이번이 처음이다. 이번 계약으로 공공기관은 2028년 9월 18일까지 구매 금액에 관계없이 수의계약을 통해 해당 제품을 도입할 수 있다.제3자단가계약은 조달청이 공급기업과 사전에 단가를 정해 계약을 체결하는 방식이다. 공공기관은 별도의 입찰이나 가격 협상 없이 나라장터 종합쇼핑몰을 통해 납"
-   ],
-   "source": "데일리시큐",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://news.hada.io/topic?id=39621": {
    "id": "https://news.hada.io/topic?id=39621",
    "title": "Show GN: 블록을 하나씩 날려 3D 나무 장난감을 분해하는 퍼즐, Fly Away를 만들었어요",
@@ -120,19 +36,6 @@
     "결함은 CVE-2026-126983으로 식별되며 CVSS 7.4(스푸핑)로 평가됐다. 원인은 AES-GMAC의 일회용 값(nonce)이 SMB 메시지 ID에서 파생되는 구조에 있다. SMB 다중 채널로 세션을 추가 연결에 바인딩할 때 메시지 ID가 초기화되는데 기존 서명 키는 유지되어 같은 키와 nonce가 두 번 쓰이고, 이 때문에 공격자가 유효한 서명을 위조할 수 있게 된다.",
     "영향 범위는 Windows 11 23H2부터 26H2까지와 Windows Server 2022·2025(Server Core 포함)다. 24H2 Enterprise·Pro·Education과 Server 2025는 기본적으로 서명을 강제하지만 이 결함으로 보호가 무력화될 수 있다. 마이크로소프트는 패치를 개발 중이며, RDMA 환경에서는 SMB 암호화 강제 적용을 우선 권고했다. 다중 채널 비활성화는 SMB Direct 동작에 필요해 대안이 되지 않는다. 또한 RDMA 시스템에서 AES-GMAC 이외 서명 알고리즘을 쓰면 블루스크린(0x27)이 발생할 수 있어 별도 수정도 예정되어 있다.",
     "Samba 프로젝트는 12월 10일 보안 릴리스 4.25.3, 4.24.10, 4.23.14로 이 문제를 수정했고, 4.15.0 이후 모든 버전이 영향을 받는다고 밝혔다. 리눅스 서버와 스토리지 장비를 운영하는 기업은 Samba 업데이트와 함께 AES-128-GMAC을 서명 알고리즘 목록에서 제거하는 것을 검토해야 한다. Windows 환경에서는 SMB 암호화 강제와 다중 채널 설정 점검을 우선 적용하는 것이 실무적으로 중요하다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html": {
-   "id": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
-   "title": "해커, Quantum CatDV 제로데이 2건으로 관리자 계정 생성 및 파일 쓰기",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
-   "published": "2026-12-24T14:48:28+09:00",
-   "summary": [
-    "미국 CISA는 수요일 Six Apart Movable Type과 Quantum CatDV Server의 취약점 4건을 실제 악용이 확인됐다며 KEV(known exploited vulnerabilities) 목록에 추가했다. 이 중 CatDV 두 건은 Quantum이 고객사 한 곳의 보안 사고에서 제로데이로 악용됐다고 밝힌 것이다.CatDV의 CVE-2026-156441(CVSS v3 9.1)은 인증 없이 관리자 계정을 포함한 사용자 계정을 만들 수 있는 결함이고, CVE-2026-156442(CVSS v3 7.7)는 고권한 사용자가 악용할 수 있는 SQL 인젝션이다. 공격자는 관리자 계정으로 접속한 뒤 보고서 기능을 이용해 서버에 파일을 쓴 것으로 확인됐다.Movable Type의 CVE-2026-125615(CVSS v4 9.3)는 설치 마법사 mt-wizard.cgi의 OS 명령 삽입 결함으로, 인증 없이 임의 명령을 실행할 수 있다. CVE-2026-144980(CVSS v4 8.7)은 Data API 목록 엔드포인트에서 민감 정보가 노출되는 결함이다. 일본 JVN은 이 두 취약점을 노린 공격이 실제로 탐지됐다고 알렸다. CatDV는 10.8.1, Movable Type은 9.3.2, 9.0.12, 8.8.8 등 버전에서 수정됐다. 관련 시스템 운영자는 패치 전까지 서버를 오프라인으로 전환하고, 생성된 관리자 계정과 서버에 쓰인 파일을 즉시 점검해야 한다."
    ],
    "source": "THN",
    "cat": "security",
@@ -4346,6 +4249,90 @@
    "source": "HN",
    "cat": null,
    "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39775": {
+   "id": "https://news.hada.io/topic?id=39775",
+   "title": "Show GN: 여긴안전 - 재난문자 끄고, 당일 내역만 확인하는 아이폰 앱",
+   "link": "https://news.hada.io/topic?id=39775",
+   "published": "2026-12-27T14:34:33+09:00",
+   "summary": [
+    "재난문자 알림은 시끄러워서 끄고 싶은데, 막상 꺼두면 무슨 일 있었는지 찝찝할 때가 많아서 직접 아이폰 앱 하나 만들었습니다. <여긴안전 - 위치기반 안전재난문자 & 대피소> • 앱 열면 현재 위치의 오늘 재난문자 바로 확인 • 부모님·가족 사는 곳을 관심지역으로 여러 곳 추가 • 근처 지진·민방위 대피소 위치 & 길찾기 앱스토어: https://apps.apple.com/kr/app/id6758003382 저처럼 재난문자 소리 끄고 다니시는 분들께 도움이 되면 좋겠습니다. 추가됐으면 하는 기능 있으시면 편하게 의견 주세요!"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39774": {
+   "id": "https://news.hada.io/topic?id=39774",
+   "title": "UK Pirate Radio - 영국 해적 라디오 방송국 1,400곳의 기록",
+   "link": "https://news.hada.io/topic?id=39774",
+   "published": "2026-12-27T14:31:56+09:00",
+   "summary": [
+    "UK Pirate Radio는 1964년 Radio Caroline부터 지금도 간헐적으로 FM 전파를 타는 방송국까지 영국 해적 방송국 1,400곳 을 기록한 독립 아카이브",
+    "청취자들이 라디오 방송을 직접 녹음한 테이프 수천 개를 방송국과 연도별로 찾아들을 수 있음"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39773": {
+   "id": "https://news.hada.io/topic?id=39773",
+   "title": "Show GN: KYRA AI Guardrail – AI 프롬프트의 개인정보·API 키 유출을 방지하는 오픈소스 Chrome 확장 프로그램",
+   "link": "https://news.hada.io/topic?id=39773",
+   "published": "2026-12-27T14:07:28+09:00",
+   "summary": [
+    "생성형 AI에 소스 코드, 에러 로그, 업무 문서를 붙여넣을 때 API 키나 주민등록번호, 휴대전화번호 같은 개인정보가 함께 외부로 전송되는 문제가 배경이다. 이를 줄이기 위해 KYRA AI Guardrail Free가 개발되어 오픈소스로 공개됐다.",
+    "이 Chrome 확장 프로그램은 브라우저에서 프롬프트가 AI 서비스로 전송되기 전에 입력 내용을 검사한다. ChatGPT, Claude, Gemini, Copilot, DeepSeek 등 51개 AI 서비스를 기본 지원하며, 사용자가 정한 정책에 따라 경고하거나 전송을 차단할 수 있다.",
+    "원문 본문이 중간에 잘려 있어 세부 탐지 방식과 정책 설정 방법은 확인되지 않는다. 다만 업무에서 AI를 쓰는 개발자와 직원이 민감정보 유출을 사전에 막는 수단으로 검토해 볼 만하다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39772": {
+   "id": "https://news.hada.io/topic?id=39772",
+   "title": "Project Skymetal: Bazel의 Java 코드를 Rust로 단계적으로 옮긴다",
+   "link": "https://news.hada.io/topic?id=39772",
+   "published": "2026-12-27T13:38:11+09:00",
+   "summary": [
+    "Bazel 팀이 대규모 모노레포의 빌드 비용을 줄이기 위해 같은 프로세스 안에서 Java 구현을 Rust로 단계적으로 교체 하는 Project Skymetal에 착수함",
+    "대부분의 빌드 작업이 원격 캐시에 적중하는 환경에서 최대 메모리 사용량(RSS) 50% 이상, CPU 시간과 실제 빌드 시간 각각 25% 이상 절감 이 목표"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39771": {
+   "id": "https://news.hada.io/topic?id=39771",
+   "title": "Proxmox VE 컨테이너 콘솔 취약점으로 호스트에서 루트 명령 실행 가능",
+   "link": "https://news.hada.io/topic?id=39771",
+   "published": "2026-12-27T13:35:11+09:00",
+   "summary": [
+    "Proxmox VE에서 컨테이너 콘솔 권한만 가진 사용자도 호스트에서 루트 권한으로 명령을 실행할 수 있는 취약점 CVE-2026-157312가 발견됐다. 악용하려면 컨테이너 내부 셸에 접근할 수 있고 Proxmox VE API 및 SPICE 프록시에 네트워크로 접근할 수 있어야 한다.",
+    "원인은 호스트에서 루트로 실행되는 spiceterm이 화면 크기를 처리하는 과정에서 발생하는 정수 오버플로다. 가상 머신의 SPICE 콘솔은 영향을 받지 않는 것으로 확인됐다.",
+    "발견자는 호스트 두 대에서 루트 명령 실행에 성공했으며, StepSecurity는 2026년 12월 25일 기준 실제 공격 보고를 찾지 못했다고 밝혔다. 컨테이너 콘솔을 여러 사용자에게 열어둔 운영자는 Proxmox VE 업데이트 적용 여부를 점검해야 한다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://d2.naver.com/news/8635019": {
+   "id": "https://d2.naver.com/news/8635019",
+   "title": "AI 에이전트와 함께 한 2026년, D2 연말결산",
+   "link": "https://d2.naver.com/news/8635019",
+   "published": "2026-12-24T16:14:16+09:00",
+   "summary": [
+    "2026년, NAVER D2를 통해 네이버 개발자 뿐만 아니라 다양한 직군에서 AI와 동료로 함께 일하며 현장에서 마주한 문제와 해결 과정을 어느 해 보다 다양한 시각으로 전달했습니다. 올해의 글 비슷한 질문을 여러번 볼 수 있었습니다. ​ ​ AI가 코드를 쓰고 업무를 대신 수행하는 시대에, 개발자는 무엇을 설계하고 어떻게 결과를 믿을 수 있을까요? ​ 올해 AI는 요청하는 코드만 작성하는데서 멈추지 않았습니다. 장애를 먼저 분석하고, 팀 지식을 찾아 답하고, 코드를 실험하며 테스트를 만들고, 비개발자의 아이디어를 실제 서비스로 만들었습니다. 도구보다는 동료에 가까운 모습이었습니다. 한편 기본기의 비중도 커졌습니다. 대규모 시스템을 안정적으로 운영하는 일, 결과를 검증하는 기준, 오래된 시스템을 안전하게…"
+   ],
+   "source": "네이버D2",
+   "cat": "ai",
+   "score": 2,
    "sent": false
   }
  },
