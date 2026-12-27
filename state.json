@@ -1,21 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=39644": {
-   "id": "https://news.hada.io/topic?id=39644",
-   "title": "OpenAI Codex와 ChatGPT, Sound 플러그인을 거치지 않는 MIDI, 악보, 코드 기반 작곡 요청 거부",
-   "link": "https://news.hada.io/topic?id=39644",
-   "published": "2026-12-25T07:33:12+09:00",
-   "summary": [
-    "Sound 플러그인 도입 이후 ChatGPT와 Codex가 저작권과 무관한 오리지널 음악의 직접 작곡까지 거부한다는 문제가 GitHub 이슈로 제기되었습니다. 사용자들은 이 제한이 AI 음악 생성 기능 전반에 걸쳐 일관되게 나타난다고 보고 있습니다.",
-    "config.toml에서 Sound를 비활성화하거나 플러그인 없이 실행해도 작곡 제한은 그대로 유지되며, 오히려 Sound를 다시 설치하라는 안내가 나온다고 합니다. 즉 설정 문제가 아니라 제품 정책 차원의 제약으로 보입니다.",
-    "Sound가 만드는 결과물은 완성된 오디오 파일이어서 개별 음표와 악기를 고치거나 입력에 따라 곡을 바꾸기 어렵습니다. 편집 가능한 MIDI나 소스 코드 형태의 작곡 결과물을 대체하기 힘들다는 점이 이 문제의 핵심입니다.",
-    "GPT-6.3 Astra 모델을 OpenAI Playground에서 쓰면 멀티트랙 MIDI 생성에 성공한 사례도 있어, 모델 자체의 능력보다는 제품 측 정책과 플러그인 구성이 제한의 원인일 가능성이 큽니다. 편집 가능한 음악 산출물이 필요한 작업자는 대체 경로를 미리 검토해야 합니다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 3,
-   "sent": true
-  },
   "https://yozm.wishket.com/magazine/detail/4127": {
    "id": "https://yozm.wishket.com/magazine/detail/4127",
    "title": "이케아는 AI 시대 오프라인 UX를 어떻게 실험할까?",
@@ -222,22 +206,6 @@
    "cat": null,
    "score": 0,
    "sent": false
-  },
-  "https://news.hada.io/topic?id=39645": {
-   "id": "https://news.hada.io/topic?id=39645",
-   "title": "OpenAI, ChatGPT와 Codex에 Sound 도입 - 게임과 영상에 맞춰 효과음·배경음악·대사 생성",
-   "link": "https://news.hada.io/topic?id=39645",
-   "published": "2026-12-25T08:30:02+09:00",
-   "summary": [
-    "OpenAI가 ChatGPT의 Work와 Codex에 텍스트로 효과음, 환경음, 연주곡, 음성을 생성해 게임·영상·애니메이션에 입히는 Sound 기능을 추가했다.",
-    "여러 추론 모델이 오디오 생성 전용 모델 Sound를 호출하며, GPT-6.3 Astra는 영상과 소리를 함께 이해해 화면 속 움직임에 맞춰 효과음을 배치할 수 있다.",
-    "장면 내내 빗소리를 깔고 번개가 칠 때 천둥이 울리게 한 뒤, 빗소리만 줄이거나 천둥을 2초 늦추는 식으로 세부 조정이 가능하다.",
-    "여러 소리를 겹쳐 고음질 스테레오로 구성할 수 있고 진행 중인 프로젝트에 소리를 추가할 수 있어, 영상과 게임 제작 워크플로에 사운드 작업을 바로 연결하는 효과가 있다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 5,
-   "sent": true
   },
   "https://news.hada.io/topic?id=39661": {
    "id": "https://news.hada.io/topic?id=39661",
@@ -4348,6 +4316,163 @@
    "published": "2026-12-28T05:50:22+09:00",
    "summary": [
     "금융보안은 기술의 진화와 규제의 변화 속에서 금융산업의 신뢰를 지탱하는 핵심 기반으로 발전해 왔다.데일리시큐는 이혁중 CISO의 금융보안 전문 칼럼을 총 4부 12회에 걸쳐 연재하며, 금융보안의 역사부터 핀테크, 디지털 자산, AI 시대의 새로운 보안 패러다임까지 심층적으로 조명한다.금융보안의 과거와 현재를 되짚고 미래를 전망하며, 급변하는 디지털 금융 환경에서 보안 전문가들이 나아가야 할 방향과 실질적인 통찰을 제시하고자 한다.1회 메인프레임에서 공인인증서까지: ‘닫힌 금고’의 시대1990년대 후반, 은행 전산실의 공기는 차갑고"
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 2,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39822": {
+   "id": "https://news.hada.io/topic?id=39822",
+   "title": "AI 기업의 채무불이행에 대비하는 비용이 사상 최고치로 급등",
+   "link": "https://news.hada.io/topic?id=39822",
+   "published": "2026-12-28T08:32:15+09:00",
+   "summary": [
+    "Oracle, Amazon, Nvidia 등 주요 AI 기업의 채무불이행에 대비하는 신용부도스와프(CDS) 프리미엄이 사상 최고치를 기록했다. AI 기업들이 빚을 내 사들인 설비의 가치는 떨어지는데, AI로 투자비를 회수할 만큼 수익을 낼 수 있을지는 불확실하다는 점이 배경이다.",
+    "5년물 CDS 기준 채권 1,000만 달러당 보장 비용은 Oracle이 연 42만 달러, CoreWeave가 연 140만 달러를 넘었다. 2026년 하이퍼스케일러 관련 CDS의 주간 평균 거래액은 전년의 6배 규모로 나타났다.",
+    "소수 AI 기업에 투자가 집중된 금융사들의 위험 관리 수요도 CDS 가격을 끌어올리고 있다. 특정 AI 기업의 신용 리스크가 금융권 전반으로 번질 수 있다는 우려가 커지는 상황이다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39821": {
+   "id": "https://news.hada.io/topic?id=39821",
+   "title": "10년간 100만 달러 넘게 번 내가 인디 해킹을 떠나는 이유",
+   "link": "https://news.hada.io/topic?id=39821",
+   "published": "2026-12-28T07:37:42+09:00",
+   "summary": [
+    "한때 연 30만 달러를 넘던 개인 프로젝트 수입이 2026년에는 약 6만 5천 달러 로 줄어듦",
+    "AI가 코드를 대신 짜 주는 시대가 되면서 웹 앱 개발용 코드를 판매하는 SaaS Pegasus의 연 매출은 2년 전 정점보다 80% 감소"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 2,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39820": {
+   "id": "https://news.hada.io/topic?id=39820",
+   "title": "IBM OS/2 2.x에 포함된 Windows 3.1 소스 코드 유출",
+   "link": "https://news.hada.io/topic?id=39820",
+   "published": "2026-12-28T07:34:42+09:00",
+   "summary": [
+    "크리스마스 연휴에 누군가 IBM OS/2 2.x용 Windows 3.1 소스 코드가 담긴 CD 이미지 를 인터넷 아카이브에 올림",
+    "Microsoft가 공식적으로 오픈소스로 공개한 것이 아니라 소스 코드가 유출된 사례"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39819": {
+   "id": "https://news.hada.io/topic?id=39819",
+   "title": "코딩 에이전트의 파일 작업엔 Bash 하나면 충분하다",
+   "link": "https://news.hada.io/topic?id=39819",
+   "published": "2026-12-28T06:53:30+09:00",
+   "summary": [
+    "코딩 에이전트는 보통 read, write, edit 같은 파일 작업 전용 도구를 따로 갖추는데, ytimesy는 이것이 실제로 필요한지 실험했다. 셸 편집이 까다로운 과제 10개로 비교했다.",
+    "GPT와 Claude는 Bash만으로 120회 시도를 모두 통과했고, 네 가지 도구를 모두 제공해도 결과는 같았다. Bash만 쓴 쪽은 10개 과제 모두에서 입력 토큰을 20~38% 덜 사용했으며, 네 도구를 모두 준 120회 중 read 호출은 한 번도 없었다.",
+    "8주간의 실제 Claude Code 작업 기록에서도 Opus 5.6은 코드 수정에 edit를 한 번도 쓰지 않았다. ytimesy는 파일 작업 전용 도구 세 개를 삭제하고 코드 모드 등 나머지 도구는 유지해, 에이전트 도구 구성을 줄이면 토큰 비용을 낮출 수 있다는 시사점을 제시했다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39818": {
+   "id": "https://news.hada.io/topic?id=39818",
+   "title": "토요타, 전기차용 전고체 배터리 2027~2028년 출시 계획 재확인",
+   "link": "https://news.hada.io/topic?id=39818",
+   "published": "2026-12-28T06:50:30+09:00",
+   "summary": [
+    "토요타가 전기차용 전고체 배터리 개발 단계를 넘어 생산 라인 준비에 착수 하고 2027~2028년 출시 목표를 재확인함",
+    "초기 생산량은 제한적이며 본격적인 양산은 2030년 무렵 으로 예상함"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39817": {
+   "id": "https://news.hada.io/topic?id=39817",
+   "title": "대변 속 세균을 분석해 대장암 환자의 90%를 찾아낸 머신러닝 모델",
+   "link": "https://news.hada.io/topic?id=39817",
+   "published": "2026-12-28T06:47:30+09:00",
+   "summary": [
+    "대장암은 대장내시경으로 진단하는데, 대변 검사는 비침습적인 선별 수단이다. 같은 종에 속한 세균도 암 발생에 미치는 영향이 다를 수 있어, 연구팀은 종과 균주의 중간 단계인 아종(subspecies) 단위로 분석했다.",
+    "제네바대 연구팀이 개발한 머신러닝 모델은 대변 속 세균 정보만으로 대장암 환자의 90%를 식별했다. 비교 기준으로 제시된 대장내시경의 암 검출률은 94%이며, 보도자료에는 암이 없는 사람의 위양성률이 나오지 않았다.",
+    "연구팀은 대변 검사를 1차 선별에 쓰고 양성이 나오면 대장내시경으로 암 여부를 확인하는 방식을 구상 중이다. 암의 진행 단계와 병변 유형별 검출 성능은 추가로 검증해야 한다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39816": {
+   "id": "https://news.hada.io/topic?id=39816",
+   "title": "Dolphin 에뮬레이터 2612 - JIT 재컴파일로 인한 게임 끊김 감소",
+   "link": "https://news.hada.io/topic?id=39816",
+   "published": "2026-12-28T06:44:30+09:00",
+   "summary": [
+    "게임큐브와 Wii 에뮬레이터 Dolphin 2612는 PowerPC 명령어를 더 빠르게 번역해 JIT 재컴파일로 인한 게임 끊김을 줄임",
+    "NBA Live 2005와 06에서는 데이터 캐시를 갱신할 때 번역한 코드까지 지우던 우회 처리를 제거하자 메뉴에서 JIT 끊김이 완전히 사라짐"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39815": {
+   "id": "https://news.hada.io/topic?id=39815",
+   "title": "인텔, GPU D270에서 Qwen4 등 최신 AI 모델 추론 시연",
+   "link": "https://news.hada.io/topic?id=39815",
+   "published": "2026-12-28T06:41:30+09:00",
+   "summary": [
+    "인텔이 출시를 앞둔 GPU D270에서 최신 AI 모델을 구동하고 초기 추론 성능을 공개했다. 출시 전 제품의 실제 추론 능력을 보여준 사례다.",
+    "Xe3P 아키텍처 기반으로 최대 480GB LPDDR5X 메모리를 지원하며 전력 한도는 350W로 설계됐다. vLLM과 SGLang으로 Qwen4 등을 구동했고, Qwen4-35B-A3B를 실행한 시제품 한 장은 출력 토큰당 평균 30ms 미만을 유지하며 동시 요청 합산 초당 2,000토큰 넘게 생성했다.",
+    "Qwen4의 KV 캐시를 MXFP4로 양자화하면 같은 용량에 저장할 수 있는 토큰 수가 BF16 대비 약 3배로 늘어난다. 다만 이 성능은 인텔 자체 시험 결과이므로 독립적인 검증이 필요하다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de": {
+   "id": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+   "title": "AI 부채 보험 비용, 사상 최고치로 급등",
+   "link": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+   "published": "2026-12-28T04:28:49+09:00",
+   "summary": [
+    "원문은 Financial Times 기사이며, AI 기업 부채를 보장하는 보험 비용이 사상 최고치로 올랐다는 제목만 확인된다. 본문 내용은 제공되지 않았다.",
+    "Hacker News에 등록되어 142포인트를 얻었고 댓글은 75개다.",
+    "본문 정보가 제한적이라 구체적인 수치나 기업명은 확인할 수 없다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/": {
+   "id": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
+   "title": "Windows 3.1 source code leaked",
+   "link": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
+   "published": "2026-12-28T01:58:30+09:00",
+   "summary": [
+    "Article URL: https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/ Comments URL: https://news.ycombinator.com/item?id=51075782 Points: 134 # Comments: 27"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210540": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210540",
+   "title": "티오리, 병원정보보안협회와 MOU 체결…AI 기반 의료기관 사이버보안 강화",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210540",
+   "published": "2026-12-28T08:06:37+09:00",
+   "summary": [
+    "AI 기반 오펜시브 사이버보안 전문기업 티오리(Theori, 대표 박세준)가 병원정보보안협회(회장 김진응)와 의료 분야 정보보호 발전을 위한 업무협약(MOU)을 체결했다고 28일 밝혔다.이번 협약은 양 기관의 보안 전문성과 기술 역량을 결합해 의료기관의 정보보호 수준을 높이고 환자 안전과 민감한 의료 데이터를 보호하기 위해 추진됐다.의료기관은 환자의 개인정보와 진료기록 등 민감정보를 대량으로 보유하고 있어 랜섬웨어와 개인정보 탈취 등 사이버 공격의 주요 표적이 되고 있다. 특히 의료 시스템에 대한 사이버 공격은 정보유출뿐 아니라 진"
    ],
    "source": "데일리시큐",
    "cat": "security",
