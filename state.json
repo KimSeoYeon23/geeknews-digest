@@ -1,21 +1,5 @@
 {
  "items": {
-  "https://www.dailysecu.com/news/articleView.html?idxno=210471": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210471",
-   "title": "[김승주 교수 칼럼] 각국의 사이버 위기 대비 권고, 국가 붕괴가 아닌 일시적 마비에 대비하라는 것",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210471",
-   "published": "2026-12-24T08:43:49+09:00",
-   "summary": [
-    "유럽연합(EU)은 2025년 3월 26일 전쟁, 자연재해, 감염병, 사이버 공격 및 핵심 기반시설 마비 등에 대비하는 '유럽연합 위기대비 전략(EU Preparedness Union Strategy)'을 발표했으며, 핵심은 정부의 긴급구호가 이뤄지는 동안 시민이 최소 72시간 동안 스스로 생활을 유지하도록 준비하는 것이다. 프랑스, 아일랜드, 네덜란드는 72시간분 비상물자를, 스웨덴은 일주일 이상, 노르웨이는 일주일, 독일은 약 10일분 대비를 권고하고 있다.",
-    "2026년 12월 뉴질랜드와 캐나다 정부도 AI 발전에 따른 사이버 위협 증가를 배경으로 구체적 지침을 발표했다. 두 나라는 72시간분 비상식량과 생필품, 전자결제 마비에 대비한 소액 현금, 주요 연락처와 의료정보의 종이 사본, 통신 장애에 대비한 대체 연락수단을 권고했고, 캐나다는 대체 수단이 실제로 작동하는지 사전 점검할 것을 강조했다.",
-    "김승주 교수는 이러한 권고를 국가 붕괴나 인류 멸망에 대비하라는 뜻으로 확대해석하면 안 된다고 지적한다. 디지털 시스템 간 연쇄 장애로 금융, 의료, 교통, 통신 등 일상에 불편이 생길 수 있으며, 권고의 취지는 정부와 관계기관이 복구하는 동안 국민이 기본생활을 유지하도록 하는 데 있다는 설명이다.",
-    "한국은 전자정부와 인터넷뱅킹 의존도가 높아 정부가 전력, 수도, 금융, 의료, 통신, 교통, 물류 등 핵심 기반시설에 아날로그 대체수단이나 독립 비상운영체계를 갖췄는지 점검해야 한다고 제시한다. 단순 매뉴얼 확인을 넘어 실제 상황을 가정한 훈련으로 실효성을 검증하고, 점검 결과와 대응계획을 안보에 저촉되지 않는 범위에서 공개해 공포가 아닌 구체적 대비를 이끌어야 한다고 강조한다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
   "https://news.hada.io/topic?id=39600": {
    "id": "https://news.hada.io/topic?id=39600",
    "title": "자전거로 뉴욕 둘러보기",
@@ -153,47 +137,6 @@
    "source": "GeekNews",
    "cat": "security",
    "score": 3,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39585": {
-   "id": "https://news.hada.io/topic?id=39585",
-   "title": "Tell HN: Anthropic이 개발자를 영원히 필요로 하진 않는다",
-   "link": "https://news.hada.io/topic?id=39585",
-   "published": "2026-12-24T08:42:32+09:00",
-   "summary": [
-    "지난 한 주 동안 Anthropic이 Claude 5.6의 사전학습 연구 용도를 제한 한 데 반발해 많은 개발자가 구독을 해지하고 경쟁 서비스로 갈아타며 Anthropic을 압박하려 하고 있음",
-    "하지만 한 가지 짚고 넘어가야 할 점은 개발자가 Anthropic의 최종 목표는 아니라는 것 임"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39584": {
-   "id": "https://news.hada.io/topic?id=39584",
-   "title": "Tell HN: OpenAI도 모델 성능을 제한하고 있음, Daybreak를 켜도 마찬가지",
-   "link": "https://news.hada.io/topic?id=39584",
-   "published": "2026-12-24T08:39:32+09:00",
-   "summary": [
-    "Anthropic에서 겪은 품질 저하가 OpenAI에도 옮았는지 확인하려고 Daybreak Blue로 크리스마스 테마 미니 CTF 를 테스트해 봄",
-    "Daybreak 를 켰는데도 6.1-Sol은 2번 문제의 XOR ‘암호화’를 풀어 달라는 요청을 거절함"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 2,
-   "sent": true
-  },
-  "https://micjm.com/blog/opus-5.6-most-condescending/": {
-   "id": "https://micjm.com/blog/opus-5.6-most-condescending/",
-   "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
-   "link": "https://micjm.com/blog/opus-5.6-most-condescending/",
-   "published": "2026-12-24T08:53:32+09:00",
-   "summary": [
-    "Article URL: https://micjm.com/blog/opus-5.6-most-condescending/ Comments URL: https://news.ycombinator.com/item?id=51030873 Points: 192 # Comments: 104"
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 2,
    "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210472": {
@@ -407,21 +350,6 @@
    "source": "HN",
    "cat": "ai",
    "score": 3,
-   "sent": true
-  },
-  "https://devin.ai/blog/neon-vs-opus": {
-   "id": "https://devin.ai/blog/neon-vs-opus",
-   "title": "Neon vs. Opus: 벤치마크로 알 수 없는 차이를 측정했다",
-   "link": "https://devin.ai/blog/neon-vs-opus",
-   "published": "2026-12-24T08:51:07+09:00",
-   "summary": [
-    "Devin은 코딩 벤치마크 점수가 비슷한 Gemini 4 Neon과 Opus 5.5 중 일부 비企업 세션을 무작위로 Neon에 배정해 실제 사용 품질을 비교했다. 점진적으로 Neon 비중을 늘리며 세션마다 LLM 평가자가 집계한 지표를 측정했다.",
-    "결과적으로 명시적 불만 세션은 9.4%, 사용자 정정은 7.5%, 범위 초과 불만은 22.1%, 미달 불만은 17.3% 줄었다. 완료율은 4.8%, 병합된 PR 세션은 4.4% 늘었으나, PR이 열린 뒤 병합률과 완전 실패율은 두 모델이 같았다.",
-    "결론적으로 Neon이 코드를 더 잘 쓰는 것이 아니라, 요청 범위를 지키고 막힐 때 해결하며 진행 상황을 자주 알리는 방식이 사용자 체감 차이를 만든다. 실무에서는 비동기 작업일수록 이 차이가 커진다는 점이 확인됐다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 4,
    "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210478": {
@@ -1540,19 +1468,6 @@
    "published": "2026-12-25T02:05:01+09:00",
    "summary": [
     "Article URL: https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records Comments URL: https://news.ycombinator.com/item?id=51040075 Points: 151 # Comments: 63"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness": {
-   "id": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
-   "title": "The hard problem of consciousness doesn't correlate with anything",
-   "link": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
-   "published": "2026-12-24T08:50:16+09:00",
-   "summary": [
-    "Article URL: https://www.astralcodexten.com/p/the-hard-problem-of-consciousness Comments URL: https://news.ycombinator.com/item?id=51030842 Points: 118 # Comments: 187"
    ],
    "source": "HN",
    "cat": null,
@@ -3064,7 +2979,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39714": {
    "id": "https://news.hada.io/topic?id=39714",
@@ -3107,7 +3022,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39711": {
    "id": "https://news.hada.io/topic?id=39711",
@@ -3121,7 +3036,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 2,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39710": {
    "id": "https://news.hada.io/topic?id=39710",
@@ -3136,7 +3051,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39709": {
    "id": "https://news.hada.io/topic?id=39709",
@@ -3151,7 +3066,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39708": {
    "id": "https://news.hada.io/topic?id=39708",
@@ -3166,7 +3081,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39707": {
    "id": "https://news.hada.io/topic?id=39707",
@@ -3180,7 +3095,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 2,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210497": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210497",
@@ -3195,7 +3110,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39720": {
    "id": "https://news.hada.io/topic?id=39720",
@@ -3237,7 +3152,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 2,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39717": {
    "id": "https://news.hada.io/topic?id=39717",
@@ -3267,7 +3182,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms": {
    "id": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
@@ -3282,7 +3197,7 @@
    "source": "HN",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://github.com/daedlock/hyperbox": {
    "id": "https://github.com/daedlock/hyperbox",
@@ -3337,7 +3252,7 @@
    "source": "HN",
    "cat": "ai",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/": {
    "id": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
@@ -3392,7 +3307,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39723": {
    "id": "https://news.hada.io/topic?id=39723",
@@ -3462,7 +3377,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39725": {
    "id": "https://news.hada.io/topic?id=39725",
@@ -3492,7 +3407,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39729": {
    "id": "https://news.hada.io/topic?id=39729",
@@ -3507,7 +3422,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39728": {
    "id": "https://news.hada.io/topic?id=39728",
@@ -3549,7 +3464,7 @@
    "source": "THN",
    "cat": "security",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/": {
    "id": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
@@ -3590,7 +3505,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html": {
    "id": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
@@ -3606,7 +3521,7 @@
    "source": "THN",
    "cat": "security",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210503": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210503",
@@ -3622,7 +3537,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210502": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210502",
@@ -3638,7 +3553,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210501": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210501",
@@ -3654,7 +3569,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210500": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210500",
@@ -3670,7 +3585,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39731": {
    "id": "https://news.hada.io/topic?id=39731",
@@ -3713,7 +3628,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210509": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210509",
@@ -3728,7 +3643,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210508": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210508",
@@ -3743,7 +3658,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210507": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210507",
@@ -3758,7 +3673,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210506": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210506",
@@ -3773,7 +3688,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210505": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210505",
@@ -3788,7 +3703,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210504": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210504",
@@ -3803,7 +3718,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210511": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210511",
@@ -3819,7 +3734,7 @@
    "source": "데일리시큐",
    "cat": "ai",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39737": {
    "id": "https://news.hada.io/topic?id=39737",
@@ -3944,7 +3859,7 @@
    "source": "HN",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/": {
    "id": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
@@ -3973,7 +3888,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210512": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210512",
@@ -3989,7 +3904,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39741": {
    "id": "https://news.hada.io/topic?id=39741",
@@ -4047,7 +3962,7 @@
    "source": "Bleeping",
    "cat": "security",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/": {
    "id": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
@@ -4063,7 +3978,7 @@
    "source": "Bleeping",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://namios.dev/": {
    "id": "https://namios.dev/",
@@ -4133,7 +4048,7 @@
    "source": "Bleeping",
    "cat": "security",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://epoch.ai/data-insights/laptop-open-models-eci-gap": {
    "id": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
@@ -4148,7 +4063,7 @@
    "source": "HN",
    "cat": "ai",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/": {
    "id": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
@@ -4163,7 +4078,7 @@
    "source": "HN",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://github.com/CyberTofue/Superintelligence-1": {
    "id": "https://github.com/CyberTofue/Superintelligence-1",
@@ -4179,7 +4094,7 @@
    "source": "HN",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna": {
    "id": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
@@ -4192,7 +4107,7 @@
    "source": "HN",
    "cat": "ai",
    "score": 2,
-   "sent": false
+   "sent": true
   },
   "https://news.ycombinator.com/item?id=51061881": {
    "id": "https://news.ycombinator.com/item?id=51061881",
@@ -4234,7 +4149,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39748": {
    "id": "https://news.hada.io/topic?id=39748",
@@ -4250,7 +4165,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39747": {
    "id": "https://news.hada.io/topic?id=39747",
@@ -4266,7 +4181,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39746": {
    "id": "https://news.hada.io/topic?id=39746",
@@ -4282,7 +4197,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39745": {
    "id": "https://news.hada.io/topic?id=39745",
@@ -4296,7 +4211,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 2,
-   "sent": false
+   "sent": true
   },
   "https://news.ycombinator.com/item?id=51063238": {
    "id": "https://news.ycombinator.com/item?id=51063238",
@@ -4309,7 +4224,7 @@
    "source": "HN",
    "cat": "ai",
    "score": 2,
-   "sent": false
+   "sent": true
   },
   "https://news.ycombinator.com/item?id=51061126": {
    "id": "https://news.ycombinator.com/item?id=51061126",
@@ -4322,7 +4237,7 @@
    "source": "HN",
    "cat": "security",
    "score": 2,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39750": {
    "id": "https://news.hada.io/topic?id=39750",
@@ -4338,7 +4253,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology": {
    "id": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
@@ -4392,7 +4307,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 2,
-   "sent": false
+   "sent": true
   },
   "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root": {
    "id": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
@@ -4408,7 +4323,7 @@
    "source": "HN",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://news.ycombinator.com/item?id=51063812": {
    "id": "https://news.ycombinator.com/item?id=51063812",
@@ -4421,7 +4336,7 @@
    "source": "HN",
    "cat": "ai",
    "score": 2,
-   "sent": false
+   "sent": true
   },
   "https://status.blackboard.com/incidents/c35ypdd8l8zq": {
    "id": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
@@ -4437,7 +4352,7 @@
    "source": "HN",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://status.gem.com": {
    "id": "https://status.gem.com",
@@ -4453,7 +4368,7 @@
    "source": "HN",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/": {
    "id": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
@@ -4480,7 +4395,7 @@
    "source": "HN",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39755": {
    "id": "https://news.hada.io/topic?id=39755",
@@ -4494,7 +4409,7 @@
    "source": "GeekNews",
    "cat": "security",
    "score": 2,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39754": {
    "id": "https://news.hada.io/topic?id=39754",
@@ -4508,7 +4423,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 2,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39753": {
    "id": "https://news.hada.io/topic?id=39753",
@@ -4536,7 +4451,7 @@
    "source": "HN",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://github.com/bazelbuild/bazel/issues/32824": {
    "id": "https://github.com/bazelbuild/bazel/issues/32824",
@@ -4550,7 +4465,79 @@
    "cat": null,
    "score": 0,
    "sent": false
+  },
+  "https://news.hada.io/topic?id=39758": {
+   "id": "https://news.hada.io/topic?id=39758",
+   "title": "Ask HN: AI 시대에 어떻게 사업을 일궈 나갈 생각이신가요?",
+   "link": "https://news.hada.io/topic?id=39758",
+   "published": "2026-12-27T08:32:42+09:00",
+   "summary": [
+    "오늘 아침 HN 첫 화면에는 한 시대가 저물고 AI가 뭐든 만들지만 아무도 쓰지 않는 시대 가 열렸다는 이야기가 많았음",
+    "이런 상황에서 1인 개발자 에게는 어떤 돌파구가 있을지 궁금함"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 2,
+   "sent": true
+  },
+  "https://news.hada.io/topic?id=39757": {
+   "id": "https://news.hada.io/topic?id=39757",
+   "title": "바이브 코딩으로 만든 Go 서플리컨트로 와이파이에 접속했다",
+   "link": "https://news.hada.io/topic?id=39757",
+   "published": "2026-12-27T08:03:04+09:00",
+   "summary": [
+    "라즈베리 파이 커널이 일부 와이파이 칩의 펌웨어 인증 기능을 비활성화하자, 기존 펌웨어에 기대지 않는 소프트웨어 서플리컨트가 필요해졌다. 저자는 9년 전 너무 복잡해서 포기했던 이 구현을 Go 기반 리눅스 플랫폼 gokrazy 위에서 다시 시도했다.",
+    "코딩 에이전트로 만든 vibe-supplicant는 WPA2와 WPA3 네트워크에 접속할 수 있다. 에이전트가 가상 환경과 실제 기기 모두에서 결과를 검증하도록 와이파이 테스트 랩을 구축했고, 서로 다른 모델에 구현과 코드 리뷰를 나눠 맡겼다.",
+    "몇 주 동안 노트북에서 실제로 사용했으며, 독일 철도 열차의 와이파이를 포함한 여러 네트워크에 접속하는 데 성공했다. 이는 AI 코딩 도구로 저수준 네트워크 소프트웨어를 실용적으로 만들 수 있음을 보여주는 사례다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": true
+  },
+  "https://news.hada.io/topic?id=39756": {
+   "id": "https://news.hada.io/topic?id=39756",
+   "title": "Roughly Here - 핑 시간만으로 내 위치를 알 수 있을까?",
+   "link": "https://news.hada.io/topic?id=39756",
+   "published": "2026-12-27T07:32:04+09:00",
+   "summary": [
+    "Roughly Here는 GPS나 IP 주소 조회 없이, 브라우저에서 전 세계 여러 서버의 응답 시간을 측정해 사용자의 대략적인 위치를 추정하는 실험적 도구다. 위치 정보를 직접 수집하지 않고도 네트워크 지연만으로 위치를 좁힐 수 있는지 보여준다.",
+    "신호는 광섬유 속 빛보다 빠르게 이동할 수 없다는 원리를 이용해, 각 서버에서 가능한 최대 거리를 계산하고 그 교집합으로 위치 범위를 줄인다. 3D 지구본에는 사용자가 있을 가능성이 높은 영역과 빛의 속도로 계산한 한계선이 구분되어 표시된다.",
+    "GPS와 비교 기능으로 기기가 보고한 위치와 추정 위치의 차이를 확인할 수 있다. 다만 호기심용 시연 도구이므로, 보안이나 위치 기반 판단 등 중요한 결정에는 이 추정 결과를 근거로 삼으면 안 된다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 3,
+   "sent": true
+  },
+  "https://ukpirateradio.co.uk/": {
+   "id": "https://ukpirateradio.co.uk/",
+   "title": "UK Pirate Radio – Archive of British pirate radio stations",
+   "link": "https://ukpirateradio.co.uk/",
+   "published": "2026-12-27T05:44:20+09:00",
+   "summary": [
+    "Article URL: https://ukpirateradio.co.uk/ Comments URL: https://news.ycombinator.com/item?id=51066416 Points: 106 # Comments: 27"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://cosyai.org/cooperative-self-hosting/": {
+   "id": "https://cosyai.org/cooperative-self-hosting/",
+   "title": "CosyAI: 협동조합형 자가 호스팅 AI 서비스",
+   "link": "https://cosyai.org/cooperative-self-hosting/",
+   "published": "2026-12-26T04:23:56+09:00",
+   "summary": [
+    "최신 오픈 웨이트 AI 모델은 무료로 받을 수 있지만, 실행에는 데이터센터급 하드웨어가 필요해 개인이나 소규모 사업자가 감당하기 어렵다. CosyAI는 협동조합 구조로 고성능 서버를 공동 소유해 이 문제를 해결하려 한다.",
+    "참여자는 1주당 100유로에 조합 지분을 약정하며, 약정은 조합이 설립되기 전까지 구속력이 없다. 단계별 목표액이 채워지면 약정금이 납입되고, 조합이 1단계 3만 유로(NVIDIA H200 1기, 141GB)부터 4단계 100만 유로(NVIDIA B300 8기, 2,304GB)까지 서버를 순차 구매한다.",
+    "지분 수에 따라 Basic(1주), Plus(3주), 10주 등급과 20주 이상 등급이 나뉘며, 상위 등급일수록 대형 모델과 API 용량을 쓸 수 있다. 모델 사용료는 지분과 별도로 서버 운영비와 조합 간접비 수준으로 과금되며, 하드웨어 견적은 2026년 9~10월 기준이다."
+   ],
+   "source": "HN",
+   "cat": "ai",
+   "score": 3,
+   "sent": true
   }
  },
- "last_sent": "2026-12-26"
+ "last_sent": "2026-12-27"
 }
