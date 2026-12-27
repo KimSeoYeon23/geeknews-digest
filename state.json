@@ -1,191 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=39621": {
-   "id": "https://news.hada.io/topic?id=39621",
-   "title": "Show GN: 블록을 하나씩 날려 3D 나무 장난감을 분해하는 퍼즐, Fly Away를 만들었어요",
-   "link": "https://news.hada.io/topic?id=39621",
-   "published": "2026-12-24T15:48:09+09:00",
-   "summary": [
-    "안녕하세요, 메리 크리스마스입니다! 나무 블록으로 된 3D 장난감을 한 조각씩 풀어 내는 퍼즐 게임 Fly Away를 만들고 있어요. 규칙은 하나예요. 블록을 탭하면 화살표 방향으로 날아가고, 앞이 막혀 있으면 부딪히고 제자리로 돌아와요. 그래서 장난감을 이리저리 돌려 보면서 지금 빠질 수 있는 블록을 찾아야 해요. 다 풀면 그 장난감을 하늘에 떠 있는 내 섬에 통째로 올려둘 수 있어요. 브라우저에서 가입이나 광고 없이 장난감 6개를 무료로 해볼 수 있어요 1월 6일까지 크리스마스 장난감 3개를 열어 뒀어요. 트리는 블록이 926 …"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=39618": {
-   "id": "https://news.hada.io/topic?id=39618",
-   "title": "Show GN: AIRLean - CUDA의 TensorLean처럼, 맥 Metal GPU 커널 버그를 Lean 4로 잡는 도구",
-   "link": "https://news.hada.io/topic?id=39618",
-   "published": "2026-12-24T15:12:05+09:00",
-   "summary": [
-    "맥은 많은 local llm 분야에서 매우 일반적인 추론머신으로서 Nvidia GPU와 함께 자주 쓰이고 있습니다. 하지만 현재 맥에서 MLX, PyTorch MPS, llama.cpp 돌릴 때 GPU 커널 버그가 나면 에러도 안 뜨고 결과만 조용히 깨지는 경우가 많습니다. 최근 GPU Kernel을 Lean4로 검증하여 이러한 문제를 해결하는 방법이 떠오르고(TensorLean, lean_kernel_verify, 등) 있지만 이는 어디까지나 CUDA에 한하며 Metal을 위한 커널 검증 디버거는 없었습니다. 그래서 저는 이러한 점을 파고들어 TensorLean에서 영감을 받아 Metal을 위한 AIRLean을 만들었습니다. …"
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html": {
-   "id": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
-   "title": "마이크로소프트, Windows 11·Windows Server SMB 서명 무력화 미패치 취약점 경고",
-   "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
-   "published": "2026-12-24T15:32:03+09:00",
-   "summary": [
-    "Windows 11과 Windows Server의 SMB 서명 기능에 아직 패치되지 않은 결함이 있다고 마이크로소프트가 경고했다. SMB 서명은 파일 공유 트래픽이 전송 중 변조되는 것을 막는 보호 장치인데, AES-GMAC 알고리즘으로 서명된 세션을 가로챌 수 있는 공격자는 서버 계정 없이도 세션 트래픽을 위조해 로그인한 사용자가 접근 가능한 파일을 읽고 변경하고 삭제할 수 있다.",
-    "결함은 CVE-2026-126983으로 식별되며 CVSS 7.4(스푸핑)로 평가됐다. 원인은 AES-GMAC의 일회용 값(nonce)이 SMB 메시지 ID에서 파생되는 구조에 있다. SMB 다중 채널로 세션을 추가 연결에 바인딩할 때 메시지 ID가 초기화되는데 기존 서명 키는 유지되어 같은 키와 nonce가 두 번 쓰이고, 이 때문에 공격자가 유효한 서명을 위조할 수 있게 된다.",
-    "영향 범위는 Windows 11 23H2부터 26H2까지와 Windows Server 2022·2025(Server Core 포함)다. 24H2 Enterprise·Pro·Education과 Server 2025는 기본적으로 서명을 강제하지만 이 결함으로 보호가 무력화될 수 있다. 마이크로소프트는 패치를 개발 중이며, RDMA 환경에서는 SMB 암호화 강제 적용을 우선 권고했다. 다중 채널 비활성화는 SMB Direct 동작에 필요해 대안이 되지 않는다. 또한 RDMA 시스템에서 AES-GMAC 이외 서명 알고리즘을 쓰면 블루스크린(0x27)이 발생할 수 있어 별도 수정도 예정되어 있다.",
-    "Samba 프로젝트는 12월 10일 보안 릴리스 4.25.3, 4.24.10, 4.23.14로 이 문제를 수정했고, 4.15.0 이후 모든 버전이 영향을 받는다고 밝혔다. 리눅스 서버와 스토리지 장비를 운영하는 기업은 Samba 업데이트와 함께 AES-128-GMAC을 서명 알고리즘 목록에서 제거하는 것을 검토해야 한다. Windows 환경에서는 SMB 암호화 강제와 다중 채널 설정 점검을 우선 적용하는 것이 실무적으로 중요하다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://www.fermionresearch.com/research/neutrino-2/": {
-   "id": "https://www.fermionresearch.com/research/neutrino-2/",
-   "title": "Neutrino-2: 4.8GB로 구현한 260억 파라미터급 추론 모델",
-   "link": "https://www.fermionresearch.com/research/neutrino-2/",
-   "published": "2026-12-24T15:01:58+09:00",
-   "summary": [
-    "Fermion Research가 공개한 Neutrino-2는 264억(26.4B) 파라미터 추론 모델을 4.8GB 크기로 압축한 오픈 웨이트 모델이다. 원본 16비트 가중치 대비 약 11배 작으며, 노트북에서도 구동 가능한 것을 목표로 한다. 기반 모델은 Thinking Machines Lab의 Inkling-2-Mini이다.발표에 따르면 공식 릴리스 대비 9개 벤치마크(MMLU-Pro, GPQA-Diamond, MATH-500, HumanEval+, BFCL 등)에서 정확도의 98.8%를 유지했다. MATH-500에서는 동급이고, HumanEval+, BFCL, MGSM에서는 원본을 앞섰다. 밀도 지표는 GB당 16.8점(MMLU-Pro와 GPQA-Diamond 평균 기준)으로 제시됐다. 이 수치들은 제작사의 자체 측정 결과이므로 독립 검증이 필요하다.속도는 16GB 애플 M5 맥북 에어에서 최대 102.1 tok/s, 순간 최대 150 tok/s, CPU만 사용할 때 17.3 tok/s라고 밝혔다. 자체 KV 캐시 압축 Fermion-KV를 쓰면 131,072 토큰 문맥을 6.3GB RAM에 담을 수 있고, H100 한 장에서는 2,073 tok/s를 처리한다고 한다. 온디바이스 추론을 고려하는 개발자는 벤치마크 재현 결과와 실제 메모리 사용량을 직접 확인해 보는 것이 좋다."
-   ],
-   "source": "HN",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210487": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210487",
-   "title": "남양주시 교통약자이동지원센터 개인정보 훼손…백업까지 손상돼 서비스 중단",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210487",
-   "published": "2026-12-24T16:41:28+09:00",
-   "summary": [
-    "남양주시 교통약자이동지원센터의 바우처택시 관제시스템에서 데이터가 훼손되는 사고가 발생했다. 12월 19일 오후 6시 15분경 보안 강화를 위한 서버 교체 작업 중 데이터가 손상됐고, 백업 파일까지 훼손되어 즉시 복원이 불가능했다. 이에 따라 20일부터 바우처택시 서비스가 일시 중단됐다.훼손 대상에는 이용자의 성명, 생년월일, 전화번호, 주소, 자택 위치좌표, 홈페이지 계정 정보와 함께 장애 유형과 장애등급, 장기요양등급, 진단서 관련 정보 같은 민감정보가 포함됐다. 택시 예약과 승하차 기록, 이동 목적, 운전원과 상담원의 계정 정보도 영향을 받았다. 전체 피해 인원과 규모는 공개되지 않았다.남양주시는 21일 제한적으로 운영을 재개했고, 22일 전문 복구업체를 통해 데이터 복구를 마쳤다. 시는 개인정보보호위원회에 신고하고 정보주체에 통지했다. 외부 해킹이 아닌 작업 과정의 사고로 설명되며 외부 유출 정황은 아직 확인되지 않았다고 한다. 공공기관은 시스템 변경 전 백업 검증과 유지보수 업체 관리를 강화할 필요가 있다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210486": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210486",
-   "title": "국제성모병원도 환자정보 유출…한국신용카드결제 해킹 피해 확산",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210486",
-   "published": "2026-12-24T16:14:18+09:00",
-   "summary": [
-    "가톨릭관동대학교 국제성모병원에서도 한국신용카드결제(KOCES) 해킹으로 환자 개인정보가 유출된 사실이 확인됐다. 12월 12일 오전 11시 24분경 외부 공격자가 한국신용카드결제의 가맹점 업무 시스템인 스마트RPA(SmartRPA)에 무단 접근해 관리 정보를 빼냈다. 병원은 사고 9일 후인 12월 21일에야 통보를 받았다.유출 대상은 2020년 7월부터 2025년 12월까지 병원에서 카드 또는 현금영수증으로 결제한 고객 일부이며, 공개된 유출 항목은 환자번호다. 카드 유효기간, CVC, 의료정보, 계정 정보는 포함되지 않았다고 설명했다. 다만 카드번호 유출 여부와 정확한 피해 인원은 공개되지 않았다. 한국신용카드결제는 탈취 계정을 삭제하고 해외 IP 접속을 차단했으며, 유출된 카드 정보는 카드사에 전달됐다.환자번호는 다른 개인정보와 결합하면 의료기관을 사칭한 보이스피싱이나 스미싱에 악용될 수 있어 진료비 환불 안내 전화와 문자에 주의해야 한다. 의료기관은 결제 등 외부 위탁업체의 보안 관리 실태를 점검하고, 같은 업체를 쓰는 다른 기관의 피해 여부도 확인해야 한다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210485": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210485",
-   "title": "개인정보위, 아동·청소년 ‘디지털 잊힐 권리’ 법제화…부모가 올린 자녀 사진도 삭제 지원",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210485",
-   "published": "2026-12-24T15:52:26+09:00",
-   "summary": [
-    "정부가 아동·청소년 개인정보 보호를 강화하기 위해 디지털 잊힐 권리를 법제화하고, 부모가 SNS에 올린 자녀 사진과 영상의 삭제를 지원하는 시범사업을 추진한다. 개인정보보호위원회는 12월 23일 전체회의에서 '아동·청소년 개인정보 보호 제도개선 방안'을 보고했다. 현행법은 만 14세 미만 아동의 법정대리인 동의 등 제한된 보호 조치만 규정하고 있어, AI와 SNS 확산에 따른 침해 위험에 대응하기 위한 조치다.주요 방안은 다음과 같다. 만 14세 미만 아동의 계약 체결·이행 목적 개인정보 처리도 원칙적으로 법정대리인 동의를 받도록 하고, 아동과 함께 사는 성년 친족이나 가정위탁부모 등이 대신 동의할 수 있는 근거를 마련한다. '지우개 서비스'는 법적 근거를 얻고, 만 19세 미만 시기의 본인 게시물뿐 아니라 타인이 게시한 아동·청소년 개인정보까지 단계적으로 지원 범위를 넓힌다. 보호자가 자녀 정보를 올릴 때 자녀의 이익을 우선하고 나이에 따라 자녀 의사를 존중하도록 법률에 명시한다.연령 확인 가이드라인과 연령별 보호조치, 제3자 게시물 삭제 지원의 구체안은 2027년 중 이해관계자 의견수렴을 거쳐 마련될 예정이다. 우선 추진되는 것은 개인정보보호법 개정이다. 서비스 사업자는 연령 확인 과정에서 개인정보를 과도하게 수집하지 않도록 최소 수집 기준을 준비해야 한다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210484": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210484",
-   "title": "API 호출량 10만 배 폭증에도 한 달 넘게 미탐지…델인터내셔널에 과징금 6억3,400만 원",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210484",
-   "published": "2026-12-24T15:50:40+09:00",
-   "summary": [
-    "델인터내셔널이 고객 1만6,420명의 개인정보 유출 사고로 개인정보보호위원회로부터 과징금 6억3,400만 원과 공표명령을 받았다. 위원회는 12월 23일 전체회의에서 개인정보보호법상 안전조치 의무 위반을 근거로 이를 의결했다. 사고 기간 API 호출량은 평상시보다 최대 10만 배까지 늘었지만 회사는 한 달 넘게 이를 탐지하거나 대응하지 못했다.해커는 2024년 2월 델의 제품 보증 및 고객 업무지원 포털에 접속했다. 사전에 탈취한 계정과 새로 만든 계정을 이용했으며, 같은 해 4~5월 제품 정보 조회 API로 기업 고객 임직원과 개인 고객의 성명, 주소, 기기 고유번호, 주문정보, 보증정보를 조회하고 내려받았다. 원인은 API 호출자의 접근 권한을 제대로 검증하지 않은 점과 이상 행위 탐지 체계 부재였다.이번 사고는 로그인 인증만으로는 개인정보를 지키기 어렵다는 점을 보여준다. 개인정보위는 개별 API 요청마다 권한을 확인하고, 단시간의 과도한 요청이나 대량 조회를 탐지·차단하도록 요구했다. API를 운영하는 기업은 인증과 권한 검증, 요청량 제한, 대량 다운로드 통제를 함께 점검해야 한다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210483": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210483",
-   "title": "이반티 연동 키로 고객사 MS 클라우드 침입…새로 만든 인증키로 재접속",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210483",
-   "published": "2026-12-24T15:44:21+09:00",
-   "summary": [
-    "이반티 클라우드 IT 서비스 관리 시스템에 보관된 연동 인증정보가 고객사 마이크로소프트 클라우드 침해로 이어졌다. 마이크로소프트는 12월 22일 공개한 보고서에서 공격자 '스톰-3429(Storm-3429)'가 탈취한 연동 키로 고객 환경에 진입한 뒤, 다른 애플리케이션에 새 인증키를 추가해 이를 실제 로그인에 사용했다고 밝혔다. 이반티는 외부인의 DB 접근을 확인하고 서비스 운영을 일시 중단했다.마이크로소프트는 12월 18일부터 조사해 엔트라 ID(Entra ID)의 키 추가 기록과 이후 로그인 기록을 대조했다. 일부 새 키는 만료일이 2028년 12월로 설정되어 있었다. 처음 탈취된 연동 키를 폐기해도 다른 앱에 추가된 키가 살아 있으면 공격자는 접근을 유지할 수 있다. 피해 범위는 앱에 부여된 권한에 따라 달랐다. 메일함 검색 활동이 확인됐고, 애저 권한이 있는 일부 환경에서는 저장소 접근 키와 AKS 관리자 인증정보도 확보됐다. 마이크로소프트는 공격 과정 일부를 AI 기반 도구로 자동화한 것으로 평가했다.국내 이반티 이용 기업은 엔트라 ID에서 승인 없이 생성된 앱 인증키와 그 로그인 이력을 우선 확인해야 한다. 의심 키는 폐기하고, 해당 앱이 접근할 수 있었던 메일함과 저장소, 관리자 인증정보를 모두 교체 대상으로 봐야 한다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210482": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210482",
-   "title": "서비스나우 AI 플랫폼 취약점, 패치 전 실제 악용…미 연방 민간기관에 25일까지 조치 요구",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210482",
-   "published": "2026-12-24T15:40:57+09:00",
-   "summary": [
-    "서비스나우의 기업용 AI 플랫폼에서 로그인하지 않은 외부인이 원격으로 코드를 실행할 수 있는 취약점이 패치 전에 실제 공격에 악용됐다. 서비스나우는 12월 21일 갱신한 보안 권고에서 일부 고객 환경에서 악용을 확인해 해당 고객에게 개별 통지했다고 밝혔다. 최초 공격일과 피해 고객 수는 공개하지 않았다.취약점은 CVE-2026-138442이며 제조사 평가 심각도는 CVSS 4.0 기준 9.3이다. 서비스나우는 스크립트 실행을 제한하는 '샌드박스'를 두고 있지만, 이 결함을 악용하면 계정이나 비밀번호 없이 샌드박스를 벗어나 고객 환경에서 임의 코드를 실행할 수 있다. 미국 CISA는 12월 22일 이를 KEV 목록에 추가했고, 연방 민간 기관의 조치 기한은 12월 25일이다.서비스나우는 자체 호스팅 고객에게 업데이트를 배포하고 파트너와 자체 구축 고객에게는 수정본을 제공했다. 요코하마, 취리히, 오스트레일리아, 브라질 등 릴리스 계열에 따라 수정 기준이 다르므로 설치된 패치와 핫픽스를 확인해야 한다. 피해 통지를 받은 기업은 패치 전 접속 기록과 설정 변경 이력을 보존하고 비인가 활동의 범위를 조사해야 한다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210481": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210481",
-   "title": "미 오마하·더글러스카운티, 공동 행정망 랜섬웨어 피해…자료 탈취 확인",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210481",
-   "published": "2026-12-24T15:36:27+09:00",
-   "summary": [
-    "미국 네브래스카주 오마하시와 더글러스카운티는 12월 13일부터 행정 서비스 차질의 원인이 랜섬웨어 공격이었다고 밝혔다. 두 지방정부가 함께 쓰는 전산망이 공격 대상이었고, 시장과 카운티 의회 의장은 12월 22일 공동성명에서 공격자가 자료를 탈취했다고 확인했다. 어떤 자료가 유출됐는지, 피해 인원은 아직 조사 중이다.전산망 운영기관 닷컴(DOTComm)의 최고정보책임자는 공격자가 마이크로소프트 웹서버 환경의 취약점인 '네메시스(NemesIIS)'를 악용해 침입했다고 밝혔다. 이 공격으로 행정기관의 인터넷과 전화망, 경찰 업무 시스템에 장애가 발생했다. 웹사이트가 복구된 뒤에도 일부 민원은 지연됐다. 주민들은 서식을 내려받을 수 있었지만 제출은 우편이나 방문으로만 가능했다. 랜섬웨어 조직 'INC'는 자신들의 소행이라며 대금을 내지 않으면 자료를 공개하겠다고 위협했다.시와 카운티는 FBI 등과 수사 중이며 전체 복구 시점은 밝히지 않았다. 지자체는 홈페이지 복구뿐 아니라 전화 상담, 서류 제출, 접수 확인 등 실제 민원 처리가 가능한지 복구 훈련에서 점검할 필요가 있다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 3,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210480": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210480",
-   "title": "스텔스몰, AI 기반 자동화 침투 테스트 ‘ARTEX’ 실전 교육 2027년 1월 7일 개최",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210480",
-   "published": "2026-12-24T15:08:39+09:00",
-   "summary": [
-    "사이버 위협 인텔리전스 전문기업 스텔스몰(StealthMole)은 오는 2027년 1월 7일 AI 기반 자동화 침투 테스트 프레임워크 ‘아르텍스(ARTEX)’ 실전 교육을 개최한다.최근 인공지능(AI) 기술의 발전으로 사이버 공격 방식이 빠르게 진화하면서 취약점 탐지와 침투 테스트 등 공격형 보안 분야에서도 AI 기술 활용이 확대되고 있다.이번 교육은 최신 사이버 공격 동향과 주요 해킹 사례를 분석하고 AI 에이전트(AI Agent)를 활용한 자동화 침투 테스트 기술에 대한 이해와 실무 활용 역량을 높이기 위해 마련됐다.◆ 최신 해"
-   ],
-   "source": "데일리시큐",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210479": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210479",
-   "title": "CMIR “2027년 공공 서버 구매수요 3배 확대…SGA솔루션즈 서버보안 사업 기회 주목”",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210479",
-   "published": "2026-12-24T15:03:07+09:00",
-   "summary": [
-    "2027년 공공부문의 서버 구매수요가 올해 예정조사 대비 약 3배로 확대될 것으로 전망되면서 서버보안 시장의 성장 가능성에도 관심이 모아지고 있다.독립리서치 CMIR은 공공부문의 서버 증설과 정부의 계정 및 접근권한 통제 강화 정책이 맞물리면서 공공 서버보안 시장에서 사업 기반을 확보한 SGA솔루션즈(184230)의 성장 기회에 주목했다고 24일 밝혔다.◆ 공공 서버 구매수요 9,432억 원…정보보호 수요 첫 1조 원 돌파과학기술정보통신부가 지난 21일 발표한 ‘2027년 공공부문 SW·ICT 장비·정보보호 수요예보’에 따르면 내년"
-   ],
-   "source": "데일리시큐",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://news.hada.io/topic?id=39622": {
-   "id": "https://news.hada.io/topic?id=39622",
-   "title": "Paged Out! 10호 [PDF]",
-   "link": "https://news.hada.io/topic?id=39622",
-   "published": "2026-12-24T16:33:51+09:00",
-   "summary": [
-    "기술 잡지 Paged Out! 10호 발간, 알고리즘과 어셈블리부터 레트로 게임, 리버스 엔지니어링, 보안까지 각 기사를 한 페이지에 담은 총 80쪽 분량으로 전자판은 무료",
-    "1992년 세가 제네시스판 모노폴리에서 주사위 두 개가 모두 2이거나 모두 3인 경우가 보이지 않는 이유를 게임의 난수 생성 코드에서 추적"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://news.hada.io/topic?id=39626": {
    "id": "https://news.hada.io/topic?id=39626",
    "title": "Neutrino-2, 4.8GB에 담은 26B급 최첨단 추론 모델",
@@ -776,19 +590,6 @@
     "멜로디 ROM은 워드당 6비트 로, 음높이에 4비트, 음 길이(8분음표, 4분음표, 2분음표)에 2비트를 사용함"
    ],
    "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.science.org/content/blog-post/clinical-trial-nightmare": {
-   "id": "https://www.science.org/content/blog-post/clinical-trial-nightmare",
-   "title": "Derek Lowe: A Clinical Trial Nightmare",
-   "link": "https://www.science.org/content/blog-post/clinical-trial-nightmare",
-   "published": "2026-12-24T16:18:00+09:00",
-   "summary": [
-    "Article URL: https://www.science.org/content/blog-post/clinical-trial-nightmare Comments URL: https://news.ycombinator.com/item?id=51034426 Points: 102 # Comments: 40"
-   ],
-   "source": "HN",
    "cat": null,
    "score": 0,
    "sent": false
@@ -4322,17 +4123,82 @@
    "score": 5,
    "sent": false
   },
-  "https://d2.naver.com/news/8635019": {
-   "id": "https://d2.naver.com/news/8635019",
-   "title": "AI 에이전트와 함께 한 2026년, D2 연말결산",
-   "link": "https://d2.naver.com/news/8635019",
-   "published": "2026-12-24T16:14:16+09:00",
+  "https://news.hada.io/topic?id=39776": {
+   "id": "https://news.hada.io/topic?id=39776",
+   "title": "임의의 도형을 겹치지 않는 꽃무늬로 채우는 알고리즘",
+   "link": "https://news.hada.io/topic?id=39776",
+   "published": "2026-12-27T15:31:55+09:00",
    "summary": [
-    "2026년, NAVER D2를 통해 네이버 개발자 뿐만 아니라 다양한 직군에서 AI와 동료로 함께 일하며 현장에서 마주한 문제와 해결 과정을 어느 해 보다 다양한 시각으로 전달했습니다. 올해의 글 비슷한 질문을 여러번 볼 수 있었습니다. ​ ​ AI가 코드를 쓰고 업무를 대신 수행하는 시대에, 개발자는 무엇을 설계하고 어떻게 결과를 믿을 수 있을까요? ​ 올해 AI는 요청하는 코드만 작성하는데서 멈추지 않았습니다. 장애를 먼저 분석하고, 팀 지식을 찾아 답하고, 코드를 실험하며 테스트를 만들고, 비개발자의 아이디어를 실제 서비스로 만들었습니다. 도구보다는 동료에 가까운 모습이었습니다. 한편 기본기의 비중도 커졌습니다. 대규모 시스템을 안정적으로 운영하는 일, 결과를 검증하는 기준, 오래된 시스템을 안전하게…"
+    "보로노이 다이어그램으로 도형을 나눠 꽃과 잎은 각 칸 안에, 덩굴은 칸 경계에 배치해 서로 가리지 않도록 함",
+    "칸의 꼭짓점을 기준으로 보로노이 다이어그램을 한 번 더 만들어 간격을 고르게 조정하면 덩굴이 급하게 꺾이는 현상을 줄일 수 있음"
    ],
-   "source": "네이버D2",
-   "cat": "ai",
-   "score": 2,
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210522": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210522",
+   "title": "오리온 상생협력포털 해킹…주민등록번호·여권번호·계좌번호 등 개인정보 유출",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210522",
+   "published": "2026-12-27T16:55:46+09:00",
+   "summary": [
+    "오리온이 운영하는 협력사 전용 상생협력포털이 2026년 12월 23일부터 24일까지 외부 침입을 받아 협력사 관계자와 신규 거래 및 대리점 모집 신청자의 개인정보가 유출됐다. 권한 없는 제3자가 포털에 저장된 첨부파일을 내려받고 신규거래 제안 게시글을 무단 조회한 것으로 확인됐다.",
+    "유출 항목은 성명, 생년월일, 주민등록번호, 운전면허번호, 여권번호, 휴대전화번호, 이메일, 주소, 계좌번호, 학력, 경력, 병역 등 12개다. 협력사 등록, 입찰 등록, 신규거래 제안, 대리점 모집 과정에서 제출된 서류가 대상이며 서류와 게시글 내용에 따라 개인별 유출 항목은 다르다. 정확한 피해 인원과 유출 파일 규모는 공개되지 않았다.",
+    "오리온은 외부 침입 확인 후 관련 서버를 일시 격리하고 도용된 클라우드 접근 권한을 회수했으며, 24일 침해사고를 신고하고 접속 기록과 외부 전송 자료를 분석 중이다. 권한이 탈취된 경로, 이용 클라우드 사업자, 최초 침투 경로는 아직 밝혀지지 않았다.",
+    "주민등록번호와 계좌번호가 포함된 만큼 거래처 사칭, 계약 관련 피싱, 계좌 변경을 요구하는 금융사기로 이어질 수 있다. 협력사는 오리온이나 거래처를 사칭해 정보 입력을 요구하면 응하지 말고, 출처가 불분명한 링크와 첨부파일을 열지 않아야 한다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210521": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210521",
+   "title": "웅진, 임직원 개인정보 유출 이어 ERP 고객지원 서버도 악성코드 감염",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210521",
+   "published": "2026-12-27T16:09:22+09:00",
+   "summary": [
+    "웅진그룹 계열사들의 개인정보 유출이 이어지는 가운데 지주사 ㈜웅진에서도 전·현직 임직원 개인정보가 유출됐다. 웅진은 2025년 12월 10일경 외부의 불법 접근을 확인하고 23일 공식 사과문을 게시했다. 유출 항목은 성명, 사번, 일부 대상자의 회사 이메일 주소다.",
+    "웅진은 사고 확인 후 서버를 격리하고 외부 접속 경로와 악성 의심 IP를 차단했으며 관계기관에 신고했다. 전체 피해 인원과 침투 경로, 최초 인지 시점은 공개하지 않았다.",
+    "웅진이 운영하는 SAP 비즈니스원(SAP B1) Help 고객지원 서버에서도 악성코드 감염이 확인됐다. 17일 오전 11시경 시스템 자원 과부하를 점검하던 중 발견됐으며, 이름, 휴대전화번호, 이메일 주소 3개 항목이 유출 가능성 대상이다. 실제 유출은 확인되지 않았고 감염 서버를 분리하고 악성코드를 제거했다.",
+    "웅진씽크빅도 19일 공지를 수정해 임직원, 교사, 출판물 저자 정보가 추가 유출됐고 일부 시스템에서는 암호화된 주민등록번호와 계좌, 급여 정보도 포함됐다고 밝혔다. 동일 공격자 소행인지 공통 취약점인지는 확인되지 않았으므로, 임직원은 사칭 전화나 이메일에 주의해야 한다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210520": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210520",
+   "title": "레디스, 개발 시스템에서 노출된 인증정보로 무단 접속 확인",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210520",
+   "published": "2026-12-27T15:59:50+09:00",
+   "summary": [
+    "레디스(Redis)는 개발 시스템 침해 당시 노출된 인증정보 가운데 일부가 실제 무단 접속에 사용된 사실을 밝혔다. 사용 시도를 추적하던 중 접속에 성공한 사례를 확인해 접근을 차단했으며, 공개 시각은 12월 22일 오후 8시 33분(UTC)이다.",
+    "레디스는 개별 접속 시점과 대상 시스템을 공개하지 않았고, 발표 시점까지 추가 피해 고객을 식별하지 못했다. 고객 데이터베이스 내용이 추가 노출됐다는 증거도 없으며, 정식 배포 소프트웨어에서 변조 흔적도 발견하지 못했다고 설명했다.",
+    "12월 16일 오픈소스 패키지 서명키를 교체하고 APT와 RPM 형식에 각각 다른 키를 적용했다. packages.redis.io 저장소를 사용하는 운영자는 다음 설치나 업데이트 전에 해당 형식의 새 키를 등록해야 하며, 이미 설치한 패키지를 재설치하거나 되돌릴 필요는 없다.",
+    "국내 개발·운영팀은 인증정보 보관 장소와 실제 접속 기록 장소가 다를 수 있음을 유의해야 한다. 노출된 키를 허용했던 서비스의 기록을 조회해 노출 이후 접근 자원을 파악하고, 키 폐기 전에 발급된 세션이 여전히 유효한지도 점검해야 한다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://www.dailysecu.com/news/articleView.html?idxno=210519": {
+   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210519",
+   "title": "토스, 美 보안기업 ‘나이트폴 AI’ 해킹 여파로 개인정보 유출…보안 솔루션 공급망 침해",
+   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210519",
+   "published": "2026-12-27T15:09:39+09:00",
+   "summary": [
+    "토스가 이용하는 외부 보안 솔루션 업체가 해킹당하면서 토스 계열사와 제휴업체 임직원의 개인정보가 유출됐다. 토스는 27일 홈페이지에 공지했으며, 공급사로 미국 데이터 유출 방지(DLP) 기업 나이트폴 AI(Nightfall AI)가 지목됐으나 공식 공지에는 업체명이 명시되지 않았다.",
+    "2026년 12월 24일 오전 4시 47분부터 9시 30분 사이 공격자가 솔루션 업체 침해로 탈취한 접근 키(Access Key)로 토스 사내 업무 도구에 무단 접근했다. 계열사 임직원의 이름, 회사명, 회사 이메일, 프로필 사진, 내부관리번호와 제휴업체 임직원의 계정 아이디 등이 유출됐으며 피해 인원은 총 4,507명으로 알려졌다.",
+    "토스는 24일 오후 5시 2분 업체 공지로 침해를 인지한 뒤 솔루션 연동을 해제하고 유출된 접근 키를 폐기했으며 의심 IP를 차단했다. 토스 앱과 금융서비스 시스템 침해 정황은 확인되지 않았다고 밝혔다. 공격자는 슬랙과 구글 업무 환경에도 접근한 것으로 알려졌다.",
+    "보안 솔루션이 고객사 침해 경로로 악용된 공급망 침해 사례다. 나이트폴 AI는 슬랙, 구글 드라이브, 깃허브, 마이크로소프트 365, 세일즈포스와 연동되므로 기업들은 외부 솔루션의 접근 권한과 API 인증정보 관리, 최소권한 원칙, 비정상 데이터 조회 탐지 체계를 점검해야 한다. 유출된 임직원 정보는 스피어피싱과 계정 탈취에 악용될 수 있다."
+   ],
+   "source": "데일리시큐",
+   "cat": "security",
+   "score": 4,
    "sent": false
   }
  },
