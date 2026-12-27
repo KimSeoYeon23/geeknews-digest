@@ -1,99 +1,5 @@
 {
  "items": {
-  "https://news.hada.io/topic?id=39637": {
-   "id": "https://news.hada.io/topic?id=39637",
-   "title": "앱 스토어 없이도 소프트웨어 천국이었던 PalmPilot",
-   "link": "https://news.hada.io/topic?id=39637",
-   "published": "2026-12-24T23:32:40+09:00",
-   "summary": [
-    "PalmPilot은 1996년 출시 후 12년간 자체 앱 스토어 없이도 풍부한 앱 생태계를 키웠음",
-    "출시 2년 만인 1998년에는 Palm 플랫폼에서 활동하는 개발자가 7,000명 을 넘어섰음"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html": {
-   "id": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
-   "title": "해커, 결제 페이지 300여 곳에 카드 스키머 심어…세금·사회보장 포털까지 피해",
-   "link": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
-   "published": "2026-12-24T23:09:37+09:00",
-   "summary": [
-    "11월 미국 신문사 결제 페이지 수십 곳에서 발견된 카드 정보 탈취 코드가 300개 이상의 결제 페이지, 8개국에 걸친 대규모 작전의 일부로 확인됐다. Guardio Labs는 이 작전을 PartyLine이라는 코드명으로 부른다.",
-    "초기 캠페인 PaperCut에서는 결제 처리업체 Payway의 공유 결제 폼이 변조돼 미국 신문 약 80곳에 스키머가 삽입됐다. 악성 스크립트는 GitHub에 호스팅되고 jsDelivr로 배포됐으며, WebRTC 데이터 채널을 통해 UDP 40000번 포트로 스키머를 내려받아 실행했다.",
-    "이후 Vue, jQuery, Bootstrap으로 위장한 코드와 UserWay 접근성 위젯(widget.js) 변조, ArrowPOS 및 RenCommerce 스크립트 감염 등으로 수법이 확대됐다. Sansec은 공격 조직을 QuickFetch로 추적하며 DigiCert와 Barnes & Noble의 제3자 스크립트도 악용된 것으로 보고 있다.",
-    "주차 과태료, 공과금, 지방세, 사회보장 등 공공 납부 포털도 공격 대상에 포함됐다. 웹 트래픽 도구와 CSP가 탐지하기 어려운 방식이므로, 결제 페이지의 외부 스크립트 무결성 점검과 WebRTC 연결 모니터링이 필요하다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html": {
-   "id": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
-   "title": "ThreatsDay: Signal 제보 창구 탈취, 악성 AI 모델 저장소, 83개국 봇넷 외 17건",
-   "link": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
-   "published": "2026-12-24T23:06:20+09:00",
-   "summary": [
-    "호주 연방 기관들이 연말 연휴 기간 온라인 서비스를 중단했다. 호주 증권투자위원회(ASIC)는 2026년 12월 23일 오후 5시부터 2027년 1월 4일 오전 9시까지 온라인 등록부와 거래 서비스 접근을 차단한다고 밝혔다.",
-    "호주 신호정보국(ASD)은 2026년 7월 1일부터 12월 21일까지 사이버 사고 신고가 1,089건으로, 작년 같은 기간 639건보다 크게 늘었다고 밝혔다. ASD는 필수적이지 않은 시스템 연결을 끊고 업무 외 시간 접근을 제한하라고 권고했다.",
-    "PyPI 패키지 pyxcp의 악성 릴리스 2개(2026년 12월 9일 게시)가 발견됐다. 리눅스 배포본에는 런처와 원격 페이로드 다운로더가 모두 들어 있었고, Socket은 GitHub 악성 워크플로와 릴리스 자산을 통해 인증정보를 수집한 것으로 확인했다.",
-    "pyxcp 악성 코드는 UCX라는 커스텀 로더를 사용해 추가 페이로드를 전달했다. PyPI는 악성 버전을 삭제했으며, 세 차례 공격이 동일 위협 행위자의 소행인지는 아직 확인되지 않았다. 오픈소스 유지관리자 계정과 배포 워크플로 보안 점검이 필요하다."
-   ],
-   "source": "THN",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210490": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210490",
-   "title": "서울대병원, 결제 위탁업체 해킹으로 환자정보 유출…부산교통공사도 모바일앱 뚫려",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210490",
-   "published": "2026-12-25T00:13:04+09:00",
-   "summary": [
-    "서울대병원은 카드결제 업무를 위탁한 한국결제네트웍스의 가맹점 시스템(SmartRPA)에 지난 12일 오전 6시 58분경 외부인이 비인가 접근한 사실을 확인했다. 병원은 사고 11일 만인 23일에야 위탁업체로부터 통보를 받았다.",
-    "유출 정보는 2026년 1~3월과 8월 결제 고객의 환자번호, 암호화 또는 일부 가림 처리된 카드번호이며, 2014년 카드번호와 유효기간도 포함됐다. CVC와 진료정보는 유출되지 않았다고 병원은 설명했으며, 피해 인원은 공개되지 않았다.",
-    "부산교통공사는 23일 공식 홈페이지와 부산도시철도 모바일 앱에 외부의 불법 접근이 있었다고 밝혔다. 홈페이지는 피해가 없었으나 앱에서 성명, 생년월일, ID, 연락처, 이메일, CI, 비밀번호 유출 의심 정황이 발견됐다.",
-    "두 사건 모두 명의도용, 보이스피싱, 파밍 등 2차 피해 가능성이 제기됐다. 외부 위탁 결제 시스템과 모바일 본인인증 서비스의 접근 통제와 보안 모니터링 강화가 필요하다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210489": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210489",
-   "title": "일본 호텔 체인 토요코인, 호텔 위탁 시스템 해킹…629개 시설 영향, 한국 여행객도 피해 우려",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210489",
-   "published": "2026-12-24T23:26:44+09:00",
-   "summary": [
-    "토요코인은 외부 위탁업체 액티밸류즈(ActiValues) 시스템에 12월 5일 외부인이 불법 접근한 사실을 한국어 홈페이지에 공지했다. 2026년 4월 13일부터 12월 5일까지 체크인 시간 변경, 결제 오류 신고, 외국어 문의 서비스를 이용한 고객이 대상이다.",
-    "유출 가능성이 있는 정보는 이름, 전화번호, 이메일 주소, 문의 내용이다. 원인은 비인가 사용자의 접근을 제한하는 프로그램의 결함으로 확인됐으며, 위탁업체는 당일 접근을 차단하고 프로그램을 수정했다.",
-    "액티밸류즈가 23일 공개한 추가 공지에 따르면 영향 범위는 210개 기업, 629개 시설에 이른다. ANA 크라운플라자 히로시마 호텔도 같은 위탁 시스템 침해로 고객 정보 유출 가능성을 공지했다.",
-    "액티밸류즈는 12월 7일 일본 개인정보보호위원회에 사고를 신고했고, 비정상 접근을 자동 탐지·차단하는 기능을 도입했다. 한국인 여행객은 호텔을 사칭한 피싱과 스미싱, 숙박비 재결제 사기에 주의해야 한다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 4,
-   "sent": true
-  },
-  "https://www.dailysecu.com/news/articleView.html?idxno=210488": {
-   "id": "https://www.dailysecu.com/news/articleView.html?idxno=210488",
-   "title": "[단독] 국민체육진흥공단 사이버 침해 정황…외부 인력 모집 공고에 서버 65대 보안 위협 명시",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210488",
-   "published": "2026-12-24T23:20:01+09:00",
-   "summary": [
-    "국민체육진흥공단에서 사이버 침해사고가 발생한 것으로 의심되는 정황이 외부 IT 인력 모집 공고에서 확인됐다. 인력 매칭 플랫폼 링크어스에 침해사고 후속 조치를 담당할 보안 전문인력의 긴급 모집 공고가 게시되어 있었다.",
-    "공고에는 대응 대상 서버 230대 중 65대(약 28.3%)에서 보안 위협이 발견됐다고 명시되어 있다. 주요 업무는 디지털 증거 보존, 악성 프로세스와 웹셸·백도어 제거, 침투 경로 분석, 인증정보 일괄 교체, 방화벽 정비다.",
-    "11월 26일 잡코리아에 게시된 다른 채용 공고에도 같은 내용이 있었고, 전문인력 투입 예정일은 12월 14일, 업무 기간은 3개월로 기재됐다. 재발 방지를 위해 EDR 솔루션을 새로 구축하고 SIEM과 연계하는 업무도 포함됐다.",
-    "공고만으로는 실제 감염 서버 수와 공격자의 내부 접근 범위를 확정할 수 없다. 공공기관 보안 담당자는 서버 인증정보 교체와 웹셸 점검 등 유사 침해 여부를 즉시 확인할 필요가 있다."
-   ],
-   "source": "데일리시큐",
-   "cat": "security",
-   "score": 5,
-   "sent": true
-  },
   "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html": {
    "id": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
    "title": "PaperCut, 인터넷 노출 NG/MF 서버 겨냥 AI 생성 공격 경고",
@@ -109,45 +15,6 @@
    "cat": "security",
    "score": 4,
    "sent": true
-  },
-  "https://news.ycombinator.com/item?id=51039205": {
-   "id": "https://news.ycombinator.com/item?id=51039205",
-   "title": "Merry Christmas!",
-   "link": "https://news.ycombinator.com/item?id=51039205",
-   "published": "2026-12-25T00:58:26+09:00",
-   "summary": [
-    "Virtual UM66T -- melody ROM dump (reconstruction) Source: Ken Shirriff, 'Reverse-engineering a tiny 1980s chip that plays Christmas tunes' Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half) w00: 000100 START/loop code w01: 011100 E5 eighth Jingle Bells w02: 011100 E5 eighth w03: 011101 E5 quarter w04: 011100 E5 eighth w05: 011100 E5 eighth w06: 011101 E5 quarter w07: 0…"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/": {
-   "id": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-   "title": "The Hackintosh Is Back",
-   "link": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-   "published": "2026-12-25T00:42:51+09:00",
-   "summary": [
-    "Article URL: https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/ Comments URL: https://news.ycombinator.com/item?id=51039008 Points: 120 # Comments: 52"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
-  "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/": {
-   "id": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
-   "title": "Rust 1.101.0",
-   "link": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
-   "published": "2026-12-24T23:10:34+09:00",
-   "summary": [
-    "Article URL: https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/ Comments URL: https://news.ycombinator.com/item?id=51037898 Points: 108 # Comments: 13"
-   ],
-   "source": "HN",
-   "cat": null,
-   "score": 0,
-   "sent": false
   },
   "https://news.hada.io/topic?id=39639": {
    "id": "https://news.hada.io/topic?id=39639",
@@ -4150,6 +4017,122 @@
    ],
    "source": "데일리시큐",
    "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39795": {
+   "id": "https://news.hada.io/topic?id=39795",
+   "title": "Asahi Linux, M3 맥에서도 KVM 하드웨어 가속 지원",
+   "link": "https://news.hada.io/topic?id=39795",
+   "published": "2026-12-27T23:36:52+09:00",
+   "summary": [
+    "Asahi Linux 팀이 자체 커널에 패치를 적용해 M3 계열 전 기종에서 KVM 하드웨어 가속 가상 머신을 실행할 수 있게 됐다. 또한 M5 계열 기기에서 리눅스 부팅 로고를 띄울 수 있는 초기 DeviceTree를 업스트림에 제출했다.",
+    "Linux 7.4에는 일부 M1 맥북에서 96kHz 오디오를 재생할 때 스피커 보호 프로그램이 비정상 종료되던 문제를 고친 패치가 반영됐다.",
+    "동영상 크기 조절과 색 공간 변환을 GPU 대신 전용 하드웨어 MSR에 맡길 수 있도록 Asahi의 VAAPI 래퍼에 MSR 드라이버를 연동했다. 이를 통해 맥에서 미디어 처리 부하를 GPU에서 분담할 수 있게 된다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39794": {
+   "id": "https://news.hada.io/topic?id=39794",
+   "title": "37단계와 38단계 SHA-512에서 표준 초깃값으로 첫 충돌 확인",
+   "link": "https://news.hada.io/topic?id=39794",
+   "published": "2026-12-27T23:33:52+09:00",
+   "summary": [
+    "연구진은 SHA-512를 37단계와 38단계로 줄인 축약 버전에서 표준 초깃값을 사용한 충돌을 처음으로 입증했다. 기존 연구에서 표준 초깃값으로 실제 충돌을 확인한 범위는 36단계까지였다.",
+    "두 버전 모두에서 서로 다른 메시지가 같은 해시값을 내는 메시지 쌍을 실제로 찾아냈다. 39단계에서는 이론적 공격 복잡도만 낮췄고, 실제 충돌은 연구진이 정한 초깃값으로 확인됐다.",
+    "이번 결과는 연산 단계를 줄인 SHA-512를 대상으로 하며 전체 SHA-512의 충돌을 입증한 것은 아니다. 다만 표준 초깃값에서 실제 충돌이 나타나는 단계 범위가 넓어졌다는 점에서 해시 함수의 안전 마진 평가에 중요한 참고 자료가 된다."
+   ],
+   "source": "GeekNews",
+   "cat": "security",
+   "score": 5,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39793": {
+   "id": "https://news.hada.io/topic?id=39793",
+   "title": "Show GN: ImageWorker – Python 없이 실행하는 로컬 AI 이미지·동영상 생성 도구",
+   "link": "https://news.hada.io/topic?id=39793",
+   "published": "2026-12-27T23:31:15+09:00",
+   "summary": [
+    "ImageWorker는 ComfyUI의 긴 시작 시간과 복잡한 노드 구성 문제를 줄이기 위해 만든 Windows용 로컬 AI 이미지·동영상 생성 앱이다. UI는 Rust와 GPUI로 구현했다.",
+    "추론 엔진으로 stable-diffusion.cpp와 GGML CUDA를 사용해 Python이나 PyTorch 실행 환경 없이 동작한다. 기존 ComfyUI 모델 폴더를 그대로 활용할 수 있다.",
+    "이미지 생성 및 편집은 FLUX.3, Qwen-Image 2.1, Z-Image, Anima, SDXL, Krea 2, MOSS-Image 등을 지원하고, 동영상 생성은 Wan 2.2, LTX 2.5 등을 지원한다. 설치와 실행 환경을 단순화하려는 로컬 생성형 AI 사용자에게 유용하다."
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 3,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39791": {
+   "id": "https://news.hada.io/topic?id=39791",
+   "title": "dav1d 1.6.0 - 1080p AV1 디코딩이 64스레드에서 약 40% 빨라짐",
+   "link": "https://news.hada.io/topic?id=39791",
+   "published": "2026-12-27T22:38:14+09:00",
+   "summary": [
+    "VideoLAN이 처리할 작업이 있을 때만 스레드를 깨우도록 스케줄러를 개편한 AV1 소프트웨어 디코더 dav1d 1.6.0 출시",
+    "1080p 영상으로 새 스케줄러를 시험한 결과 64스레드에서 약 40%, 32스레드에서 약 12% 빨라졌으며 4스레드와 8스레드에서도 2~3% 향상"
+   ],
+   "source": "GeekNews",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://news.hada.io/topic?id=39790": {
+   "id": "https://news.hada.io/topic?id=39790",
+   "title": "AI에 밀리다? 일본 산세이도가 뽑은 올해의 신조어 ‘규라레루’",
+   "link": "https://news.hada.io/topic?id=39790",
+   "published": "2026-12-27T22:35:14+09:00",
+   "summary": [
+    "일본 사전 출판사 산세이도가 인터넷 은어 규라레루(ギュられる) 를 2026년 신조어 1위 로 선정",
+    "AI에 일자리를 빼앗길 때뿐 아니라 특정 작업에서 AI에 뒤처질 때 도 쓰는 동사"
+   ],
+   "source": "GeekNews",
+   "cat": "ai",
+   "score": 1,
+   "sent": false
+  },
+  "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/": {
+   "id": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+   "title": "로저스, 인터넷·TV 고객 대상 데이터 유출 경고",
+   "link": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+   "published": "2026-12-28T00:37:46+09:00",
+   "summary": [
+    "캐나다 통신사 Rogers Communications는 고객 정보가 담긴 내부 시스템에 제3자가 무단 접근해 데이터 유출 사고가 발생했다고 고객에게 알렸다. 회사는 12월 20일 사고를 발견하고 해당 플랫폼을 즉시 보호 조치했다고 밝혔다.",
+    "유출 대상은 온타리오, 뉴브런즈윅, 뉴펀들랜드 지역의 인터넷·TV 고객을 지원하는 직원 시스템이며, 이름, 주소, 이메일, 전화번호, Rogers 계정 번호가 노출됐다. 신용카드 번호, 생년월일, 비밀번호는 노출되지 않았다고 설명했다.",
+    "회사는 법 집행기관에 신고하고 조사를 계속하고 있지만, 영향받은 고객 수와 침투 경로, 데이터 탈취 여부는 공개하지 않았다. 고객에게는 피싱과 사칭 사기에 주의하고, 강력하고 고유한 비밀번호를 사용하며 보안 질문을 정기적으로 바꾸라고 권고했다."
+   ],
+   "source": "Bleeping",
+   "cat": "security",
+   "score": 4,
+   "sent": false
+  },
+  "https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone": {
+   "id": "https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone",
+   "title": "He was one of the World's most wanted men. So he bought a west African country",
+   "link": "https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone",
+   "published": "2026-12-27T19:48:46+09:00",
+   "summary": [
+    "Article URL: https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone Comments URL: https://news.ycombinator.com/item?id=51072509 Points: 101 # Comments: 36"
+   ],
+   "source": "HN",
+   "cat": null,
+   "score": 0,
+   "sent": false
+  },
+  "https://yozm.wishket.com/magazine/detail/4124": {
+   "id": "https://yozm.wishket.com/magazine/detail/4124",
+   "title": "AI 에이전트 10개를 MCP 공용 기억으로 묶은 관제 구축기",
+   "link": "https://yozm.wishket.com/magazine/detail/4124",
+   "published": "2026-12-28T01:01:09.438019+09:00",
+   "summary": [
+    "여러 기기에 흩어진 AI 에이전트의 맥락을 모으기 위해 MCP로 연동되는 에이전트 메모리 시스템 '애트리멤(AtriMem)'을 직접 만들어 맥 미니에서 24시간 운영하고 GitHub에 오픈소스로 공개했다.",
+    "에이전트 10개를 총괄 매니저 중심으로 묶고 판단 요청 양식을 적용한 결과, 하루 판단과 의사 결정 건수가 40~50개에서 20~30개로 줄었다. 총괄 매니저 대화창에 요청이 몰리고 프로젝트 매니저와 직접 소통하면 맥락이 흩어지는 문제를 공용 기억으로 해결하려 했다.",
+    "애트리멤은 연결된 모든 AI 세션의 기록을 남기고 사람이 기록을 확인하고 되돌릴 수 있도록 설계됐다. 머지와 운영 반영을 에이전트에 맡긴 결과 이틀 동안 PR 100여 건이 머지됐지만, 보안과 운영 점검은 아직 직접 챙기고 있다고 한다."
+   ],
+   "source": "요즘IT",
+   "cat": "ai",
    "score": 4,
    "sent": false
   }
