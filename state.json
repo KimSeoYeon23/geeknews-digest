@@ -178,35 +178,6 @@
    "score": 0,
    "sent": false
   },
-  "https://news.hada.io/topic?id=39647": {
-   "id": "https://news.hada.io/topic?id=39647",
-   "title": "Freefall - 원하는 AI 모델로 음성과 화면을 이용해 컴퓨터를 조작하는 오픈소스 Skydive 대안",
-   "link": "https://news.hada.io/topic?id=39647",
-   "published": "2026-12-25T09:00:03+09:00",
-   "summary": [
-    "OpenAI의 Skydive처럼 사용자의 화면을 실시간으로 보면서 음성이나 텍스트 지시를 받아 컴퓨터 작업을 대신 수행하는 오픈소스 AI 에이전트다.",
-    "말을 끝내기 전에도 작업을 시작할 수 있도록 음성 인식 중간 결과를 분석하고, 모델이 생성한 명령어를 한 줄씩 즉시 실행한다.",
-    "복잡한 계획은 대형 모델이 맡고, 명령 완료 여부나 위험 행동 판단은 빠른 소형 모델이 담당한다. 스크롤, 탭 전환, 확대, 앱 실행 같은 자주 쓰는 명령은 모델 호출 없이 약 1ms 만에 처리된다.",
-    "실제 클릭 없이 계획만 확인하는 Dry-run 등 4가지 조작 모드를 지원해, 사용자가 실행 위험을 단계적으로 통제할 수 있다."
-   ],
-   "source": "GeekNews",
-   "cat": "ai",
-   "score": 4,
-   "sent": true
-  },
-  "https://news.hada.io/topic?id=39646": {
-   "id": "https://news.hada.io/topic?id=39646",
-   "title": "Show GN: jhu.icon - 한글로 검색되는 무료 SVG 아이콘 10,000종 (API·MCP 지원)",
-   "link": "https://news.hada.io/topic?id=39646",
-   "published": "2026-12-25T08:48:45+09:00",
-   "summary": [
-    "한글 이름으로도 검색되는 무료 SVG 아이콘 10,000종을 공개했습니다. 가입·로그인·API 키 없이 https://icon.jhu.kr/ 에서 바로 찾아볼 수 있고, 선형과 채움형을 합쳐 SVG 20,000개를 MIT 라이선스로 내려받거나 API로 불러올 수 있습니다. 만든 이유는 한글로 아이콘을 찾기가 어려워서입니다. 무료 아이콘 세트는 대부분 파일 이름과 검색어가 영어라서 '기도손', '장바구니'처럼 먼저 떠오르는 말로는 잘 찾히지 않았습니다. 그래서 10,000종에 한글 검색어를 붙이고, 한글이나 영어 어느 쪽으로 쳐도 같은 아이콘이 나오게 했습니다. 주요 기능 …"
-   ],
-   "source": "GeekNews",
-   "cat": null,
-   "score": 0,
-   "sent": false
-  },
   "https://news.hada.io/topic?id=39661": {
    "id": "https://news.hada.io/topic?id=39661",
    "title": "‘의식의 어려운 문제’는 그 무엇과도 상관관계가 없다",
@@ -2951,7 +2922,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39760": {
    "id": "https://news.hada.io/topic?id=39760",
@@ -2966,7 +2937,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39759": {
    "id": "https://news.hada.io/topic?id=39759",
@@ -2980,7 +2951,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b": {
    "id": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
@@ -2995,7 +2966,7 @@
    "source": "HN",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://rysana.com/ftlc": {
    "id": "https://rysana.com/ftlc",
@@ -3024,7 +2995,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210515": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210515",
@@ -3040,7 +3011,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39769": {
    "id": "https://news.hada.io/topic?id=39769",
@@ -3110,7 +3081,7 @@
    "source": "GeekNews",
    "cat": "security",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39763": {
    "id": "https://news.hada.io/topic?id=39763",
@@ -3137,7 +3108,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 2,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210518": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210518",
@@ -3152,7 +3123,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/": {
    "id": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
@@ -3207,7 +3178,7 @@
    "source": "GeekNews",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39772": {
    "id": "https://news.hada.io/topic?id=39772",
@@ -3236,7 +3207,7 @@
    "source": "GeekNews",
    "cat": "security",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39776": {
    "id": "https://news.hada.io/topic?id=39776",
@@ -3266,7 +3237,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210521": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210521",
@@ -3282,7 +3253,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210520": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210520",
@@ -3298,7 +3269,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210519": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210519",
@@ -3314,7 +3285,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39783": {
    "id": "https://news.hada.io/topic?id=39783",
@@ -3357,7 +3328,7 @@
    "source": "GeekNews",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39780": {
    "id": "https://news.hada.io/topic?id=39780",
@@ -3373,7 +3344,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39779": {
    "id": "https://news.hada.io/topic?id=39779",
@@ -3417,7 +3388,7 @@
    "source": "GeekNews",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://osaidefense.org/": {
    "id": "https://osaidefense.org/",
@@ -3459,7 +3430,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210524": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210524",
@@ -3475,7 +3446,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210523": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210523",
@@ -3491,7 +3462,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39785": {
    "id": "https://news.hada.io/topic?id=39785",
@@ -3506,7 +3477,7 @@
    "source": "GeekNews",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://www.nippon.com/en/articles/-/58275": {
    "id": "https://www.nippon.com/en/articles/-/58275",
@@ -3521,7 +3492,7 @@
    "source": "HN",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://jbkempf.com/blog/2026/dav1d-1.6.0/": {
    "id": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
@@ -3575,7 +3546,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210527": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210527",
@@ -3590,7 +3561,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210526": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210526",
@@ -3605,7 +3576,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39788": {
    "id": "https://news.hada.io/topic?id=39788",
@@ -3635,7 +3606,7 @@
    "source": "HN",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://asahilinux.org/2026/12/progress-report-7-4/": {
    "id": "https://asahilinux.org/2026/12/progress-report-7-4/",
@@ -3664,7 +3635,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210531": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210531",
@@ -3680,7 +3651,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210530": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210530",
@@ -3696,7 +3667,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39795": {
    "id": "https://news.hada.io/topic?id=39795",
@@ -3711,7 +3682,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39794": {
    "id": "https://news.hada.io/topic?id=39794",
@@ -3726,7 +3697,7 @@
    "source": "GeekNews",
    "cat": "security",
    "score": 5,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39793": {
    "id": "https://news.hada.io/topic?id=39793",
@@ -3741,7 +3712,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39791": {
    "id": "https://news.hada.io/topic?id=39791",
@@ -3769,7 +3740,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 1,
-   "sent": false
+   "sent": true
   },
   "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/": {
    "id": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
@@ -3784,7 +3755,7 @@
    "source": "Bleeping",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone": {
    "id": "https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone",
@@ -3812,7 +3783,7 @@
    "source": "요즘IT",
    "cat": "ai",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39799": {
    "id": "https://news.hada.io/topic?id=39799",
@@ -3856,7 +3827,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39796": {
    "id": "https://news.hada.io/topic?id=39796",
@@ -3872,7 +3843,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/": {
    "id": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
@@ -3888,7 +3859,7 @@
    "source": "Bleeping",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/": {
    "id": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
@@ -3903,7 +3874,7 @@
    "source": "HN",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://tinyapps.org/": {
    "id": "https://tinyapps.org/",
@@ -3932,7 +3903,7 @@
    "source": "HN",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.ycombinator.com/item?id=51073273": {
    "id": "https://news.ycombinator.com/item?id=51073273",
@@ -3973,7 +3944,7 @@
    "source": "HN",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39803": {
    "id": "https://news.hada.io/topic?id=39803",
@@ -3989,7 +3960,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39802": {
    "id": "https://news.hada.io/topic?id=39802",
@@ -4033,7 +4004,7 @@
    "source": "HN",
    "cat": "ai",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/": {
    "id": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
@@ -4089,7 +4060,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39805": {
    "id": "https://news.hada.io/topic?id=39805",
@@ -4105,7 +4076,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39804": {
    "id": "https://news.hada.io/topic?id=39804",
@@ -4160,7 +4131,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39811": {
    "id": "https://news.hada.io/topic?id=39811",
@@ -4175,7 +4146,7 @@
    "source": "GeekNews",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39810": {
    "id": "https://news.hada.io/topic?id=39810",
@@ -4217,7 +4188,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210538": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210538",
@@ -4232,7 +4203,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210537": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210537",
@@ -4247,7 +4218,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210536": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210536",
@@ -4262,7 +4233,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210535": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210535",
@@ -4277,7 +4248,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210534": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210534",
@@ -4292,7 +4263,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210533": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210533",
@@ -4307,7 +4278,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://www.dailysecu.com/news/articleView.html?idxno=210532": {
    "id": "https://www.dailysecu.com/news/articleView.html?idxno=210532",
@@ -4320,7 +4291,7 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 2,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39822": {
    "id": "https://news.hada.io/topic?id=39822",
@@ -4335,7 +4306,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39821": {
    "id": "https://news.hada.io/topic?id=39821",
@@ -4349,7 +4320,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 2,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39820": {
    "id": "https://news.hada.io/topic?id=39820",
@@ -4378,7 +4349,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39818": {
    "id": "https://news.hada.io/topic?id=39818",
@@ -4407,7 +4378,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 3,
-   "sent": false
+   "sent": true
   },
   "https://news.hada.io/topic?id=39816": {
    "id": "https://news.hada.io/topic?id=39816",
@@ -4436,7 +4407,7 @@
    "source": "GeekNews",
    "cat": "ai",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de": {
    "id": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
@@ -4451,7 +4422,7 @@
    "source": "HN",
    "cat": "ai",
    "score": 4,
-   "sent": false
+   "sent": true
   },
   "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/": {
    "id": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
@@ -4477,8 +4448,23 @@
    "source": "데일리시큐",
    "cat": "security",
    "score": 2,
-   "sent": false
+   "sent": true
+  },
+  "https://www.keyspace.blog/p/the-anime-girl-protecting-websites": {
+   "id": "https://www.keyspace.blog/p/the-anime-girl-protecting-websites",
+   "title": "봇을 막는 애니메이션 소녀 — Anubis 작동 원리",
+   "link": "https://www.keyspace.blog/p/the-anime-girl-protecting-websites",
+   "published": "2026-12-28T04:34:00+09:00",
+   "summary": [
+    "기존 CAPTCHA는 자전거·고양이 고르기 같은 논리 퍼즐이나 쿠키·기록 같은 추적 정보로 봇을 가려내지만, 이 방식은 실사용자에게 불편을 주고 서버 비용도 늘린다. ETH 취리히 연구진이 2024년 이미지 모델로 reCAPTCHA v2를 100% 풀어냈다고 보고된 만큼 논리 퍼즐 방식의 효과는 크게 떨어진 상태다.",
+    "reCAPTCHA v3나 Cloudflare Turnstile은 IP 주소와 기기 정보 등을 조합해 판별하지만 개인정보 보호 문제가 따른다. Anubis는 퍼즐 대신 추적 정보 없이 계산 퍼즐만 사용하는 방식을 택한다.",
+    "Anubis는 브라우저로 접속하는 것처럼 보이면 무작위 숫자 챌린지를 발급하고, 클라이언트가 이에 덧붙일 숫자를 찾아 SHA-256 해시값이 조건을 만족하도록 계산하게 한다. 기본 난이도는 5로 설정되어 있으며, 사람은 몇 초 정도만 기다리면 되지만 대량 스크래핑 봇은 계산 비용이 누적되어 접근이 어려워진다."
+   ],
+   "source": "HN",
+   "cat": "security",
+   "score": 3,
+   "sent": true
   }
  },
- "last_sent": "2026-12-27"
+ "last_sent": "2026-12-28"
 }
